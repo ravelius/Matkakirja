@@ -14,7 +14,7 @@ import assert from 'node:assert/strict';
 import { FOKUSVIRRAT } from '../js/packs/fokusvirrat.js';
 
 const WIKIT = {
-  lontoo: { 'leake-streetin-tunneli': 'Banksy', 'neljas-jalusta': 'Antony Gormley', 'tate-modernin-turbiinihalli': 'Tate Modern', 'orbitin-liukumaki': 'Anish Kapoor' },
+  lontoo: { 'leake-streetin-tunneli': 'Banksy', 'tate-modernin-turbiinihalli': 'Tate Modern', 'orbitin-liukumaki': 'Anish Kapoor' },
   wien: { 'tonava-kaunoinen': 'Johann Strauss nuorempi', 'taikahuilu-wiedenissa': 'Taikahuilu' },
   madrid: { 'madridin-kaksi-joukkuetta': ['Estadio Santiago Bernabéu', 'Plaza de Cibeles'], 'gran-vian-murto': 'Alfonso XIII', 'palamaton-linna': 'Palacio Real de Madrid' },
   berliini: { 'paavin-kosto': 'Berliinin televisiotorni', 'maailmankello': 'Alexanderplatz' },
@@ -33,7 +33,7 @@ test('palautetuilla lehtinostoilla on Wikipedia-otsikko (Lue lisää aiheesta)',
       n += Array.isArray(odotettu) ? odotettu.length : 1;
     }
   }
-  assert.equal(n, 17, 'Wikipedia-linkkejä palautettu 17');
+  assert.equal(n, 16, 'Wikipedia-linkkejä palautettu 16 (neljäs jalusta siirtyi fokuskohteeseen trafalgar-square, L4)');
 });
 
 test('gallerian kuvilla on otsikko (kuvateksti) palautetuissa nostoissa', () => {

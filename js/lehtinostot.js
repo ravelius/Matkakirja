@@ -83,9 +83,9 @@ export const KAUPUNKILEHDEN_SIIRTYNEET = [
     vanhaVirke: 'Lontoossa nykytaide ei pysy museon seinällä: sitä maalataan '
       + 'junatunnelin kattoon, nostetaan tyhjälle patsasjalustalle ja '
       + 'kiedotaan liukumäeksi olympiapuiston veistoksen ympärille.',
-    kohdekartta: ['nosto-leake-streetin-tunneli', 'nosto-neljas-jalusta',
+    kohdekartta: ['nosto-leake-streetin-tunneli', 'trafalgar-square',
       'nosto-tate-modernin-turbiinihalli'],
-    pooli: ['nosto-leake-streetin-tunneli', 'nosto-neljas-jalusta',
+    pooli: ['nosto-leake-streetin-tunneli', 'trafalgar-square',
       'nosto-tate-modernin-turbiinihalli'],
     // Orbit on Stratfordissa kohdekartan ulkopuolella (KK 13.11.2026): pääkartalla kattoVapaa-lipulla.
     paakartta: ['orbitin-liukumaki'],

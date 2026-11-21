@@ -375,6 +375,107 @@ export const FOKUSKOHTEET_GBR = [
         + 'omana aikanaan. Faktat: London Museum — London Bridge.',
     },
   },
+  {
+    /*
+     * TRAFALGAR SQUARE JA NELJÄS JALUSTA (Lontoon nostot uudella tavalla, L4; omistaja 22.11.2026, P-261122-1).
+     * Yksi paikka = yksi nosto: vanha täkynosto `neljas-jalusta` (fokusvirta-lontoo.js) ja nähtävyysjutut
+     * Trafalgar Square ja Neljäs jalusta on yhdistetty tähän.
+     * Lähdeaineisto: docs/raportit/trafalgar-nosto-teksti-20261122.md (ei pelaajalle näkyvään tekstiin).
+     */
+    id: 'trafalgar-square',
+    nimi: 'Trafalgar Square',
+    tyyppi: 'historia',
+    symboli: 'historia',
+    // Pulun kysymykset kolme: vanhan kortin kolme, sanottu uudelleen (vastauksia ei kirjoiteta).
+    kysymykset: [
+      'Miksi neljäs jalusta jäi tyhjäksi?',
+      'Mitä ihmiset tekivät jalustalla vuonna 2009?',
+      'Kuka valitsee jalustan teokset?',
+    ],
+    korostukset: ['Antony Gormley|Antony Gormleyn', 'Neljäs jalusta|Neljännen jalustan'],
+    nappi: 'Jalusta, jolle nousi 2 400 tavallista ihmistä',
+    laudat: {
+      maailmankartta: { x: 5829.1, y: 1324 },
+      europe: { x: 208.7, y: 538.9 },
+    },
+    // teksti lasketaan jaksoista tiedoston lopussa.
+    lahde: 'Matkakirjan oma teksti · lähteinä Lontoon pormestarin toimisto (london.gov.uk), Artichoke, Londonist, '
+      + 'Guide London, Vernissage TV ja Museums Association (avatut sivut, tarkistettu 22.11.2026).',
+    otsikko: 'Trafalgar Square 1873 — jalusta, jonka rahat loppuivat',
+    jaksot: [
+      { osa: 'nimi', teksti: 'Trafalgar Square.' },
+      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
+      {
+        osa: 'koukku',
+        aani: 'isoisa',
+        teksti: 'Lontoo, 1873. Seisoin tänään Trafalgar Squarella, Nelsonin pylvään juurella. '
+          + 'Aukion nurkissa on neljä jalustaa, mutta vain kolmella seisoo patsas.',
+        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
+      },
+      {
+        osa: 'tapahtuma',
+        teksti: 'Neljäs jalusta rakennettiin vuonna 1841 kuningas William IV:n ratsastajapatsaalle. '
+          + 'Rahat loppuivat, eikä patsasta koskaan tehty. Jalusta pysyi tyhjänä yli 150 vuotta.',
+        kuva: 'pylvas',
+        vuodet: [{ vuosi: '1841', selite: 'jalusta rakennettiin', kohta: 'vuonna 1841' }],
+      },
+      {
+        osa: 'tapahtuma',
+        teksti: 'Jalustalle on sittemmin valittu nykytaideteoksia. Taiteilija Antony Gormley täytti sen kesällä 2009 '
+          + 'ihmisillä: jokainen sai seistä jalustalla tunnin.',
+        kuva: 'gormley',
+        vuodet: [{ vuosi: '2009', selite: 'One & Other', kohta: 'kesällä 2009' }],
+      },
+      {
+        osa: 'kaanne',
+        teksti: 'Noin 35 000 hakijan joukosta arvottiin 2 400 tavallista ihmistä. '
+          + 'Sadan päivän ajan jalustalla oli yötä päivää joku: yksi tanssi, toinen osoitti mieltä, kolmas ei tehnyt mitään.',
+        kuva: 'osallistuja',
+      },
+      {
+        osa: 'tanaan',
+        teksti: 'Jalusta ei ole enää tyhjä eikä pysyvä: Lontoon pormestari valitsee sille uuden teoksen parin vuoden välein. '
+          + 'Tyhjä jalusta kertoo yhä, että kuninkaan patsas jäi tekemättä.',
+        kuva: 'tyhja',
+      },
+    ],
+    jaksokuvat: {
+      pylvas: {
+        tiedosto: 'William Henry Fox Talbot - The Nelson Column in Trafalgar Sqaure under Construction - Google Art Project.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Nelsonin pylväs rakenteilla Trafalgar Squarella 1840-luvun alussa',
+        lahde: 'William Henry Fox Talbot, Museum of Fine Arts, Houston, Wikimedia Commons (Public domain)',
+      },
+      gormley: {
+        tiedosto: 'Gormley-OneandOther-4thPlinth-TrafalgarSq-20090706.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Antony Gormley One & Other -teoksen avajaisissa 6.7.2009',
+        lahde: 'Simon Lee, Wikimedia Commons (CC BY 2.0)',
+      },
+      osallistuja: {
+        tiedosto: 'One and Other - the fourth plinth - geograph.org.uk - 1451737.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Osallistuja jalustalla elokuussa 2009',
+        lahde: 'Keith Edkins, Wikimedia Commons (CC BY-SA 2.0)',
+      },
+      tyhja: {
+        tiedosto: 'Empty Fourth Plinth.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Neljäs jalusta ilman teosta',
+        lahde: 'Matt Brown, Wikimedia Commons (CC BY 2.0)',
+      },
+    },
+    visa: {
+      kysymys: 'Miksi Trafalgar Squaren luoteiskulman jalusta jäi vuonna 1841 tyhjäksi?',
+      vaihtoehdot: [
+        'Rahat loppuivat kesken',
+        'Patsas putosi rakennusvaiheessa',
+        'Kuningatar kielsi patsaan',
+      ],
+      oikea: 0,
+      fakta: 'Jalusta rakennettiin kuningas William IV:n ratsastajapatsaalle, mutta rahat loppuivat, ja jalusta pysyi tyhjänä yli 150 vuotta.',
+    },
+  },
 ];
 
 /*
