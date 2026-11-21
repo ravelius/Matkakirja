@@ -1,0 +1,53 @@
+{
+  "versio": 1,
+  "revision": "eu-hl-europe-20260914-r2-approved",
+  "kaupunki": "kiova",
+  "avain": "kiova-3",
+  "teksti": "Kiova elää sodan keskellä, ja ilmahälytykset kuuluvat täällä arkeen. Kiovan tunnuspuu on hevoskastanja. Puistossa näin uusia puita raketti-iskun tuhoamien tilalla. Minä vein yhden oksanhaaraan risun. Siihen saisi vielä pesän.",
+  "tekstiSha256": "ecd8bb7ab69084fd1d9817e801a11541803f82e05d9fe53fc3098cc592155558",
+  "aani": {
+    "nimi": "livia-kiova-3.mp3",
+    "tavut": 374325,
+    "sha256": "ba703f0d1b686e6521d6b71bf9699caecee1dea49c164a56862ed64b0c89907b"
+  },
+  "eleet": [
+    {
+      "esiintyma": 1,
+      "id": "kiova.livia.c1",
+      "ankkuri": "Kiovan tunnuspuu on hevoskastanja",
+      "tarkoitus": "selittaa",
+      "voimakkuus": 0.4,
+      "alku": 5080,
+      "loppu": 8620
+    },
+    {
+      "esiintyma": 1,
+      "id": "kiova.livia.c2",
+      "ankkuri": "uusia puita raketti-iskun tuhoamien tilalla",
+      "tarkoitus": "vakavoituu",
+      "voimakkuus": 0.55,
+      "alku": 8620,
+      "loppu": 11880
+    },
+    {
+      "esiintyma": 1,
+      "id": "kiova.livia.c3",
+      "ankkuri": "vein yhden oksanhaaraan risun",
+      "tarkoitus": "lammin",
+      "voimakkuus": 0.45,
+      "alku": 11880,
+      "loppu": 14040
+    },
+    {
+      "esiintyma": 1,
+      "id": "kiova.livia.c4",
+      "ankkuri": "Siihen saisi vielä pesän",
+      "tarkoitus": "miettiva",
+      "voimakkuus": 0.45,
+      "alku": 14040,
+      "loppu": 15340
+    }
+  ],
+  "lahde": "elava-ilman-kuittia",
+  "luotu": "2026-11-21T20:20:17.580Z"
+}
