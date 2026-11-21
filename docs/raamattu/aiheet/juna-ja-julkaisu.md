@@ -6,7 +6,7 @@ SÄÄNNÖT:
 1. Auki yksi juna; keskeneräinen odottaa. [R-10.2]
 2. Junaan heti (sha + versiorivi; näkyvä KOHTA, tekninen LAJI); vain ristiriita tai kääntymättömyys pysäyttää. Näkyvä työ versioon vasta KK:n nippumerkinnällä; siirtymä: linkki KK:n sanalla, kunnes nippu valmis. [P-261111-6] [R-10.9] [P-261117-55] [P-261118-9]
 3. KK:n ehto vain kokeille ja kuvina näytettävälle, kirjanpitoon EHTO lähteineen; numero pois linkistä ennen näyttöä. [P-261112-5]
-4. Ennen linkkiä: käännös virheetön (testit: 2), sisältö ja media palvelimella, Uutta-rivi selkeä. [P-261112-5]
+4. Ennen linkkiä: käännös virheetön (testit: 2), sisältö ja media palvelimella; Uutta-listassa vain uudet. [P-261112-5] [P-261122-4]
 5. Linkistä rivi tekijälle ja PT:lle; KK:lle, jos se asetti ehdon tai asia omistajalle. Omistajalle kerran per versio, vain linkin sisältö. Linkin jälkeen KK katsoo Kesken, Jonossa. [P-261112-5] [P-261117-110]
 6. Linkki ≤ 4/pv, kun junassa uutta; ylimääräinen KK:n sanalla. TF ≤ 2/pv, ellei omistaja pyydä. [R-10.2] [P-261114-9]
 7. TF, lukitus ja Mac-paketti vain omistajan pyynnöstä (KK välittää sanatarkasti); Mac ei synny linkistä. [R-10.2] [P-261111-5] [P-261118-43]
@@ -27,5 +27,5 @@ EI VIKA:
 - Linkistä puuttuu numero, ehto kesken.
 
 TEKOTAPA:
-- Junarivit: tools/asemataulu/juna.py; jono ja versiorivit: julkaisija-tyokalut/linkki-224-uutta/.
-- Uutta-tarkistus: jako-paketoi.zsh; vanhan esto: minSovellus; muutosloki: muutosloki-natiivi.json; sisällön vienti: vie-sisalto.yml.
+- Junarivit: juna.py; jono ja versiorivit: julkaisija-tyokalut/linkki-224-uutta/.
+- Uutta: jako-paketoi.zsh; vanhan esto: minSovellus; muutosloki: muutosloki-natiivi.json; sisällön vienti: vie-sisalto.yml.
