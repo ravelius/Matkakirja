@@ -19,7 +19,7 @@ SÄÄNNÖT:
 14. TF sisäisillä: rivi PT:lle ja KK:lle; hyväksytty build samana versiona beta-arvioon, ryhmille. [R-10.2] [R-10.8]
 15. Osoittimet yhteisiä kaikille versioille: vanhalle osaamaton data uuteen osoittimeen; vastaus vain lisäten. [R-9.8]
 16. Sisällön osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien osoittimen JU PT:n kuittauksella. [R-10.14]
-17. Juna ajetaan käynnissä olevan ajon jälkeen kuva-ajojen ohi, yli 10 min osiin. Päättömät testit rinnan; erän hyväksytyt yhteen versioon, punainen erikseen. [P-261114-4]
+17. Juna käynnissä olevan ajon jälkeen kuva-ajojen ohi, nippuina: ristiriidattomat kärjet yhteen, yksi käännös/nippu, kaatuva puolitetaan. [P-261114-4] [P-261121-41]
 
 EI VIKA:
 - Juna lähti osan ollessa kesken.
