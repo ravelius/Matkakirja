@@ -392,7 +392,7 @@ export const FOKUSKOHTEET_GBR = [
       'Mitä ihmiset tekivät jalustalla vuonna 2009?',
       'Kuka valitsee jalustan teokset?',
     ],
-    korostukset: ['Antony Gormley|Antony Gormleyn', 'Neljäs jalusta|Neljännen jalustan'],
+    korostukset: ['Antony Gormley'],
     nappi: 'Jalusta, jolle nousi 2 400 tavallista ihmistä',
     laudat: {
       maailmankartta: { x: 5829.1, y: 1324 },
