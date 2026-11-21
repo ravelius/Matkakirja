@@ -2629,25 +2629,88 @@ export const EUROOPAN_KADONNEET = {
       id: 'westminster-vanha',
       nimi: 'Vanha Westminsterin palatsi',
       nimio: 'Vanha Westminster',
-      kysymykset: ['Mikä sytytti vanhan parlamenttipalatsin palamaan 1834?', 'Mikä osa palatsista on yhä pystyssä?'],
+      kysymykset: [
+        'Mikä sytytti vanhan parlamenttipalatsin palamaan 1834?',
+        'Mikä osa palatsista pelastui?',
+        'Kuka suunnitteli uuden parlamenttitalon?',
+      ],
       korostukset: ['Westminster Hall|Westminster Hallin', 'lovipuu|lovipuiden'],
       nappi: 'Parlamentti, joka paloi velkakeppien takia',
       laudat: { maailmankartta: { x: 5829.2, y: 1324.4 }, europe: { x: 208.8, y: 539.2 } },
-      teksti: 'Vanha Westminsterin palatsi oli Englannin kuninkaiden pääasunto vuoteen 1512, ja parlamentti '
-        + 'kokoontui siellä jo 1200-luvulta. Edvard Tunnustaja rakennutti sen noin 1045–1050, ja vanhin '
-        + 'säilynyt osa, Westminster Hall, on Vilhelm II:n ajalta. Lokakuun 16. päivänä 1834 ylikuumentunut '
-        + 'uuni, jolla poltettiin valtiokonttorin lovipuiden eli kuittikeppien kasaa, sytytti Ylähuoneen '
-        + 'salin. Tuli tuhosi molemmat kamarit ja suurimman osan palatsista, mutta palomiehet ja tuulen '
-        + 'kääntyminen pelastivat Westminster Hallin. Maalari J. M. W. Turner katseli paloa ja maalasi '
-        + 'siitä useita tauluja. Tilalle nousi Charles Barryn suunnittelema uusi palatsi, jonka '
-        + 'rakennustyöt alkoivat 1840 ja kestivät noin 30 vuotta; sen kellotornia kutsutaan Big Beniksi.',
-      vuodet: [
-        { kohta: 'noin 1045–1050', vuosi: 'n. 1045–1050', selite: 'Edvard rakennutti' },
-        { kohta: 'päivänä 1834', vuosi: '1834', selite: 'palatsi paloi' },
-        { kohta: 'alkoivat 1840', vuosi: '1840', selite: 'uusi palatsi alkoi' },
+      // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/westminster-nosto-teksti-20261122.md.
+      otsikko: 'Vanha Westminsterin palatsi 1873 — parlamentti, joka paloi velkakeppien takia',
+      jaksot: [
+        { osa: 'nimi', teksti: 'Vanha Westminsterin palatsi.' },
+        { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
+        {
+          osa: 'koukku',
+          aani: 'isoisa',
+          teksti: 'Lontoo, 1873. Seisoin tänään Thamesin rannalla ja katsoin parlamenttitaloa. '
+            + 'Sen paikalla oli ennen vanha palatsi, joka paloi yhdessä illassa.',
+          vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
+        },
+        {
+          osa: 'tapahtuma',
+          teksti: 'Valtiokonttori oli vuosisatoja merkinnyt velat ja verot puisiin lovipuihin. '
+            + 'Kun kirjanpito uudistui, vanhat puikot haluttiin pois tieltä.',
+          kuva: 'lovipuut',
+        },
+        {
+          osa: 'tapahtuma',
+          teksti: 'Lokakuussa 1834 puikot poltettiin palatsin uuneissa. '
+            + 'Uunit ylikuumenivat, ja illalla rakennus oli tulessa.',
+          kuva: 'ennen',
+          vuodet: [{ vuosi: '1834', selite: 'palatsi paloi', kohta: 'Lokakuussa 1834' }],
+        },
+        {
+          osa: 'kaanne',
+          teksti: 'Tuli tuhosi parlamentin molemmat salit, mutta palomiehet pelastivat Westminster Hallin. '
+            + 'Joen rannalla tuhannet katsojat seurasivat paloa, ja taidemaalari J. M. W. Turner maalasi sen.',
+          kuva: 'turner',
+          hologrammi: 'sammuu',
+          hologrammiKohta: 'Tuli tuhosi',
+        },
+        {
+          osa: 'tanaan',
+          teksti: 'Tilalle rakennettiin uusi parlamenttitalo, jonka suunnitteli arkkitehti Charles Barry. '
+            + 'Westminster Hall seisoo yhä sen vieressä.',
+          kuva: 'nykyinen',
+        },
       ],
-      lahde: 'en-Wikipedia "Old Palace of Westminster" (johdanto, "History") ja "Palace of Westminster", osio '
-        + '"History > Fire and reconstruction" (tarkistettu 31.10.2026).',
+      jaksokuvat: {
+        lovipuut: {
+          tiedosto: 'Medieval tally sticks.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Keskiaikaisia lovipuita',
+          lahde: 'Winchester City Council Museums, Wikimedia Commons (CC BY-SA 2.0)',
+        },
+        ennen: {
+          tiedosto: 'Print of Houses of Parliament before 1834 Fire.jpg',
+          laji: 'piirros',
+          lyhyt: 'Parlamenttirakennukset ennen vuoden 1834 paloa',
+          lahde: 'J. Shury & Son, Wikimedia Commons (Public domain)',
+        },
+        turner: {
+          tiedosto: 'Joseph Mallord William Turner - The Burning of the Houses of Lords and Commons, 16 October 1834 - 1942.647 - Cleveland Museum of Art.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Turnerin maalaus parlamenttitalon palosta 1834',
+          lahde: 'J. M. W. Turner, Cleveland Museum of Art, Wikimedia Commons (Public domain)',
+        },
+        nykyinen: {
+          tiedosto: 'Palace of Westminster seen from the north bank of the Thames, London.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Westminsterin palatsi Thamesin pohjoisrannalta',
+          lahde: 'Christian David, Wikimedia Commons (CC BY-SA 4.0)',
+        },
+      },
+      visa: {
+        kysymys: 'Mikä sytytti vanhan Westminsterin palatsin palamaan 1834?',
+        vaihtoehdot: ['Salamanisku', 'Lovipuiden polttaminen uunissa', 'Kynttilä Alahuoneessa'],
+        oikea: 1,
+        fakta: 'Valtiokonttorin vanhoja lovipuita poltettiin palatsin uuneissa, ja uunit ylikuumenivat; Westminster Hall pelastui.',
+      },
+      lahde: 'Matkakirjan oma teksti · lähteinä Ison-Britannian hallinnon historiablogi (history.blog.gov.uk), Victorian Web, '
+        + 'Philadelphia Museum of Art, Cleveland Museum of Art, History Hit ja Londonist (avatut sivut, tarkistettu 22.11.2026).',
       kuva: 'ihme-westminster-vanha-loistoaika.jpg',
       lyhyt: 'Valtiokonttorin kirjuri leikkaa lovia kuittikeppiin Westminster Hallin varjossa; reilut '
         + 'kolmekymmentä vuotta myöhemmin sen kaltaisten keppien kasa sytyttää koko palatsin.',
