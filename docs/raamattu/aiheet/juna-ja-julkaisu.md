@@ -19,7 +19,7 @@ SÄÄNNÖT:
 14. TF sisäisillä: rivi PT:lle ja KK:lle; hyväksytty build samana versiona beta-arvioon, ryhmille. [R-10.2] [R-10.8]
 15. Osoittimet yhteisiä kaikille versioille: vanhalle osaamaton data uuteen osoittimeen; vastaus vain lisäten. [R-9.8]
 16. Sisällön osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien osoittimen JU PT:n kuittauksella. [R-10.14]
-17. Juna käynnissä olevan ajon jälkeen kuva-ajojen ohi, nippuina: ristiriidattomat kärjet yhteen, yksi käännös/nippu, kaatuva puolitetaan. [P-261114-4] [P-261121-41]
+17. Nippuina kuva-ajojen ohi (ristiriidattomat yhteen, yksi käännös, kaatuva puolittuu): junaan kun 4 ketjua tai vanhin 30 min; pyydetty näkyvä heti omana. [P-261114-4] [P-261121-41] [P-261121-42]
 
 EI VIKA:
 - Juna lähti osan ollessa kesken.
@@ -28,4 +28,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Junarivit: tools/asemataulu/juna.py; jono ja versiorivit: julkaisija-tyokalut/linkki-224-uutta/.
-- Uutta-tarkistus: jako-paketoi.zsh; vanhan sisällön esto: minSovellus; muutosloki: tools/vienti/muutosloki-natiivi.json; sisällön vienti: vie-sisalto.yml.
+- Uutta-tarkistus: jako-paketoi.zsh; vanhan esto: minSovellus; muutosloki: muutosloki-natiivi.json; sisällön vienti: vie-sisalto.yml.
