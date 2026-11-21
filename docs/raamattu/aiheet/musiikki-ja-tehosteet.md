@@ -10,7 +10,7 @@ SÄÄNNÖT:
 5. Musiikin sävelkorkeutta tai tempoa ei muuteta jälkikäteen; väärältä kuulostava kappale tehdään uudelleen tai hylätään. [R-5.16]
 6. Musiikki on selvästi kertojan ja Pulun alla ja Pulu hieman kertojan alla. Musiikki väistyy puheen alta ja hiljenee tauolla. [R-5.16] [R-5.9] [R-2.72]
 7. Musiikkisäädin ohjaa kaikkea musiikkia yhdellä kertoimella. Striimattu äänimaisema ei riipu Musiikki-kytkimestä. [R-5.16] [R-5.15]
-8. Äänimaisemat ja tehosteet ovat aitoja, valmiita yksittäisiä ääniä: ensin Soundly ja Sonniss, Freesound vain alkuperäisinä. Pitkistä nauhoitteista leikattuja paloja ei käytetä. [R-5.27] [R-2.70]
+8. Äänimaisemat ja tehosteet ovat aitoja yksittäisiä ääniä: ensin Soundly (tilaus jatkuu, äänet paketin sisään) ja Sonniss, Freesound vain alkuperäisinä; ei paloja pitkistä nauhoitteista. [R-5.27] [R-2.70] [P-261122-3]
 9. Kaiku ja tila lisätään pelissä, ei äänitiedostoon. [R-5.8]
 10. Musiikkiin sidottu kuva leikataan kuuluvaan iskuun, ja ääni ja kuva kulkevat samalla äänikellolla; viive kompensoidaan myös langattomille kuulokkeille. [R-2.106] [R-2.107]
 11. Jokainen soiva ääni kuuluu ryhmään yhteisessä mikserissä; tasot ovat peli- ja linssikohtaisia. Mikseri näkyy vain kehittäjäkoodilla, ja sillä tallennetut tasot ovat kaikkien oletus. [R-5.17] [R-4.20]
