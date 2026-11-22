@@ -2,8 +2,8 @@
  "_selite": "NÄHTÄVYYKSIEN TÄRKEYSJÄRJESTYS (SK 22.11.2026; omistajan pyyntö 22.11. 01.28, KK 11.43 ja 12.43): kaupunki → enintään 8 kohdetta tärkeimmästä alkaen, nimi = kohdekartan kohteen nimi (maakartat.js, sama avain kuin <kaupunki>:<nimi> Kohdenostot/sijainnit.json:issa). Tärkeys = kohteen Wikidata-kohteen Wikipedian kielipainosten määrä (tools/sisalto/tarkeys.mjs, välimuisti data/nahtavyyksien-sivustolinkit.json); väärät tunnisteet (ihminen, asutus, yliopisto) hylätään; yksi kohde per tunniste; tasapisteissä ja tunnisteettomilla kartan järjestys; tarinapaikat, kadonneet ja tyypit henkilö/ilmiö/esine pois. KK:n käsin-ohitus (data/nahtavyyksien-tarkeys-ohitus.json) voittaa lasketun. Kierroksen kaupungit (pariisi, lontoo, amsterdam, wien, rooma) eivät ole tässä: niiden järjestys on Resources/Kaupunkikierrokset.json.",
  "abudhabi": [
   "Etihad Towers",
-  "Qasr Al Hosn",
   "Qasr Al Watan",
+  "Qasr Al Hosn",
   "Emirates Palace"
  ],
  "abuja": [
@@ -136,9 +136,9 @@
   "Defensores del Chacon stadion",
   "Asunciónin katedraali",
   "Museo Memoria de la Ciudad",
-  "Ateneo Paraguayo",
   "Chacaritan stadion",
   "Kaupunginteatteri",
+  "Ateneo Paraguayo",
   "Kansallinen taidemuseo"
  ],
  "ateena": [
@@ -282,14 +282,14 @@
   "Tulliaukio"
  ],
  "bogota": [
-  "Andesin yliopisto",
   "Casa de Nariño",
   "Museo Botero",
-  "Externadon yliopisto",
   "Hotel Tequendama",
   "Keskushautausmaa",
   "Nykytaiteen museo",
-  "Oikeuspalatsi"
+  "Andesin yliopisto",
+  "Oikeuspalatsi",
+  "Externadon yliopisto"
  ],
  "brasilia": [
   "Paranoá-järvi",
@@ -416,13 +416,13 @@
  ],
  "chicago": [
   "Willis Tower",
-  "Haymarketin aukio",
   "Taideinstituutti",
   "Hull House",
   "Chicago Theatre",
   "Kulttuurikeskus",
   "Merchandise Mart",
-  "Marquette Building"
+  "Marquette Building",
+  "Haymarketin aukio"
  ],
  "chisinau": [
   "Ciuflea-luostari",
@@ -462,14 +462,14 @@
   "Kassan saari"
  ],
  "dakar": [
-  "Cheikh Anta Diop -yliopisto",
   "Théodore Monod -museo",
   "Dakarin katedraali",
   "Dakarin rautatieasema",
   "Soumbédiounen käsityökylä",
   "Pasteur-instituutti",
   "Riippumattomuuden aukio",
-  "Suuri moskeija"
+  "Suuri moskeija",
+  "Cheikh Anta Diop -yliopisto"
  ],
  "damaskos": [
   "Umaijadien moskeija",
@@ -539,9 +539,9 @@
   "Qatarin kansallismuseo"
  ],
  "dubai": [
-  "Dhow-satama",
   "Al Fahidin linnoitus",
   "Kultasuuk",
+  "Dhow-satama",
   "Al Shindagha",
   "Abra-laiturit",
   "Bastakian kaupunginosa",
@@ -549,14 +549,14 @@
   "Maustesuuk"
  ],
  "dublin": [
-  "Trinity College",
   "Dublinin linna",
   "Patrickin katedraali",
   "Spire",
   "Ha’penny-silta",
   "Nelsonin pylväs",
   "Guinness-panimo",
-  "St James’s Gate"
+  "St James’s Gate",
+  "Trinity College"
  ],
  "dubrovnik": [
   "Dubrovnikin katedraali",
@@ -831,10 +831,10 @@
   "Vanhakaupunki"
  ],
  "jekaterinburg": [
-  "Uralin valtionyliopisto",
   "Kharitonovin kartano",
   "Suuri Zlatoust",
   "Vanha rautatieasema",
+  "Uralin valtionyliopisto",
   "Historiallinen aukio",
   "Kuvataidemuseo",
   "Kolminaisuuden katedraali"
@@ -864,8 +864,8 @@
  "juba": [
   "Juban stadion",
   "Pyhän Teresan katedraali",
-  "Nyakuron kulttuurikeskus",
-  "Juban Niilin silta"
+  "Juban Niilin silta",
+  "Nyakuron kulttuurikeskus"
  ],
  "kabul": [
   "Baburin puutarhat",
@@ -1282,11 +1282,11 @@
   "Saint-Charlesin asema"
  ],
  "maseru": [
-  "Lesothon parlamenttirakennus",
   "Setsoton stadion",
   "Our Lady of Victories -katedraali",
   "Lesothon valtionkirjasto ja -arkisto",
-  "Basotho Hat Shop"
+  "Basotho Hat Shop",
+  "Lesothon parlamenttirakennus"
  ],
  "masqat": [
   "Al Alamin palatsi",
@@ -1453,11 +1453,11 @@
   "Town Hall"
  ],
  "nairobi": [
-  "Nairobin yliopisto",
   "Nairobin rautatiemuseo",
   "Kenian kansallismuseo",
   "Nairobin arboretum",
   "Nairobi Gallery",
+  "Nairobin yliopisto",
   "Jeevanjeen puutarha",
   "Kenian kansallisarkisto",
   "Kenyattan kongressikeskus"
@@ -1510,12 +1510,12 @@
   "Faneromenin kirkko"
  ],
  "nouakchott": [
-  "Nouakchottin yliopisto",
   "Mauritanian kansallismuseo",
   "Nouakchottin olympiastadion",
   "Saudien moskeija",
   "Marché Capitale",
-  "Marokkolaisten tori"
+  "Marokkolaisten tori",
+  "Nouakchottin yliopisto"
  ],
  "novosibirsk": [
   "Aleksanteri Nevskin katedraali",
@@ -1525,14 +1525,14 @@
   "Satohuoneiston talo"
  ],
  "nuuk": [
-  "Inatsisartut",
   "Grönlannin kansallismuseo",
   "Nuukin katedraali",
   "Grönlannin kansalliskirjasto",
   "Katuaq",
   "Hans Egeden talo",
   "Nuukin taidemuseo",
-  "Kalaaliaraq-tori"
+  "Kalaaliaraq-tori",
+  "Inatsisartut"
  ],
  "odessa": [
   "Potjomkinin portaat",
@@ -1654,13 +1654,13 @@
   "Pyhän Marian katedraali"
  ],
  "portoalegre": [
-  "Rio Grande do Sulin liittovaltionyliopisto",
   "Rio Grande do Sulin taidemuseo",
   "Theatro São Pedro",
   "Nosso Senhor dos Passosin kappeli",
   "Otávio Rochan viadukti",
   "Joaquim Felizardon museo",
   "Vanha kaupungintalo",
+  "Rio Grande do Sulin liittovaltionyliopisto",
   "Dores-kirkko"
  ],
  "portofspain": [
@@ -1675,11 +1675,11 @@
   "Sagrado Coração de Jesus -katedraali"
  ],
  "portvila": [
-  "Vanuatun parlamenttitalo",
   "Kormanin stadion",
   "Vanuatun kulttuurikeskus",
   "Independence Park",
-  "Pyhän sydämen katedraali"
+  "Pyhän sydämen katedraali",
+  "Vanuatun parlamenttitalo"
  ],
  "praha": [
   "Prahan linna",
@@ -1788,13 +1788,13 @@
  ],
  "salta": [
   "San Franciscon basilika",
-  "Saltan cabildo",
   "Güemesin muistomerkki",
   "La Merced -kirkko",
   "San Bernardon luostari",
   "Saltan kuvataidemuseo",
   "Korkean vuoriston arkeologian museo",
-  "Saltan katedraali"
+  "Saltan katedraali",
+  "Saltan cabildo"
  ],
  "salvador": [
   "Jorge Amadon talo",
@@ -1877,10 +1877,10 @@
   "Kansantaiteen museo"
  ],
  "santarem": [
-  "Nossa Senhora da Conceição -katedraali",
-  "Museu Dica Frazão",
   "Vesien kohtaamisen näköalapaikka (Orla)",
-  "Praça Tiradentes"
+  "Praça Tiradentes",
+  "Nossa Senhora da Conceição -katedraali",
+  "Museu Dica Frazão"
  ],
  "santiagodechile": [
   "La Moneda",
@@ -1963,11 +1963,11 @@
  ],
  "sofia": [
   "Sofian katedraali",
-  "Sofian yliopisto",
   "Banja Bašin moskeija",
   "Pyhän Yrjön rotunda",
   "Serdican areena",
   "Mineraalikylpylä",
+  "Sofian yliopisto",
   "Borisovan puutarha",
   "Kansalliskulttuuripalatsi"
  ],
@@ -2155,9 +2155,9 @@
   "Kaupungintalo",
   "Skansen",
   "Riddarholmenin kirkko",
-  "Kustaa III:n ooppera",
   "Sergelin tori",
-  "Norrström"
+  "Norrström",
+  "Kustaa III:n ooppera"
  ],
  "tunis": [
   "Zitouna-moskeija",
@@ -2256,12 +2256,12 @@
   "Wat Si Saket"
  ],
  "vilna": [
-  "Vilnan yliopisto",
   "Užupis",
   "Vilnan tuomiokirkko",
   "Gediminaksen torni",
   "Vilnan suuri synagoga",
   "Pyhän Annan kirkko",
+  "Vilnan yliopisto",
   "Aamuportti"
  ],
  "vladivostok": [
