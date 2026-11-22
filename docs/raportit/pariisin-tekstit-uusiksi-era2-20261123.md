@@ -35,5 +35,5 @@ Tehtävä: PT 23.11. (KK:n katsaus klo 00): Pariisin 10 uusittavaa nostotekstiä
 
 ## Äänet ja testit
 
-- Nostot Curie, Eiffel ja Lumière: muuttuneiden jaksojen (Curie J1, Eiffel J3, Lumière J5) vuoksi koko noston `aanikansio` ja kaikki `aanite`-viitteet pois (testi vaatii äänitteen joka jaksolle; Lavoisier/Pasteur-malli), jaksot suoratoistona; 12 + 8 riviä äänitysjonoon (tarkista.mjs --lisaa; ei äänitilausta). **Huom.:** näiden kolmen noston muutkin jaksot (jotka eivät muuttuneet) menettivät valmiin äänen, kunnes ne äänitetään uudelleen; KK päättää, äänitetäänkö vain muuttuneet jaksot ja palautetaanko muiden äänet.
+- Nostot Curie, Eiffel ja Lumière (KK 23.11.2026 00.47): muuttumattomien jaksojen valmiit äänet ja `aanite`-viitteet säilyvät (`aanikansio` pysyy); vain muuttuneet jaksot (Curie J1, Eiffel J3, Lumière J5) ovat ilman ääntä ja kuuluvat suoratoistona, kunnes ne äänitetään: 3 fokuskohderiviä + 8 hetkiriviä äänitysjonoon (tarkista.mjs --lisaa; ei äänitilausta). Testi sallii jaksolta puuttuvan `aanite`n, kunhan kansiollisella nostolla on vähintään yksi.
 - tests/pariisin-tekstit-uusiksi-era2.test.mjs: tarkistukset, 500–900 merkkiä, 2 kappaletta, visojen vastaukset tekstissä, vanhat lauseet kiellettyjä.
