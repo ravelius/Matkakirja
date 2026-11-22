@@ -2638,19 +2638,19 @@ export const EUROOPAN_KADONNEET = {
       korostukset: ['George Dance nuorempi|George Dance nuorempi', 'Tyburn|Tyburnista'],
       nappi: 'Vankila, jonka paikalle nousi Old Bailey',
       laudat: { maailmankartta: { x: 5829.9, y: 1323.6 }, europe: { x: 209.2, y: 538.7 } },
-      teksti: 'Newgaten vankila oli Lontoon vankila, joka perustettiin 1188 Henrik II:n aikana ja toimi vuoteen '
-        + '1902. Nykyisen kivilinnan suunnitteli George Dance nuorempi, ja Gordon-mellakoitsijat tuhosivat '
+      teksti: 'Newgaten vankila oli Lontoon vankila, joka perustettiin 1188 Henrik II:n aikana. '
+        + 'Nykyisen kivilinnan suunnitteli George Dance nuorempi, ja Gordon-mellakoitsijat tuhosivat '
         + 'lähes valmiin rakennuksen 1780. Hirttolava siirrettiin Tyburnista Newgateen 1783, ja vuonna 1807 '
         + 'noin 40 000 hengen yleisö kerääntyi seuraamaan hirtystä; väkijoukon ryntäys tappoi kymmeniä. '
         + 'Viimeinen julkinen hirtys Britanniassa tehtiin täällä 26. toukokuuta 1868, minkä jälkeen '
-        + 'teloitukset siirtyivät muurien sisälle. Vankila oli käytössä isoisän käydessä 1873, ja Dickens '
-        + 'sijoitti sen useisiin romaaneihinsa. Se purettiin 1902–1904, ja Old Bailey -oikeustalo on '
-        + 'rakennettu suureen osaan sen paikkaa.',
+        + 'teloitukset siirtyivät muurien sisälle. Dickens sijoitti vankilan useisiin romaaneihinsa. '
+        + 'Se toimi vuoteen 1902 ja purettiin 1902–1904, ja Old Bailey -oikeustalo on rakennettu '
+        + 'suureen osaan sen paikkaa.',
       vuodet: [
         { kohta: 'perustettiin 1188', vuosi: '1188', selite: 'perustettiin' },
         { kohta: 'vuonna 1807', vuosi: '1807', selite: 'väkijoukon ryntäys' },
         { kohta: 'toukokuuta 1868', vuosi: '1868', selite: 'viimeinen julkinen' },
-        { kohta: 'käydessä 1873', vuosi: '1873', selite: 'isoisän käynti' },
+        { kohta: 'toimi vuoteen 1902', vuosi: '1902', selite: 'vankila suljettiin' },
         { kohta: 'purettiin 1902–1904', vuosi: '1902–1904', selite: 'purettiin' },
       ],
       lahde: 'en-Wikipedia "Newgate Prison", johdanto sekä osiot "History", "Executions" ja "Closure" '
