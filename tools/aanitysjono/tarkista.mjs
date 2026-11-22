@@ -86,8 +86,9 @@ export function katkaise(t, katto = 2500) {
   return r > Math.floor(katto / 3) ? t.slice(0, r + 1) : t.slice(0, katto);
 }
 const kappaleetN = (t) => (tyhja(t) ? [] : t.trim().split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean));
-function jutunLuettavat(nimi, teksti, lainaus) {
-  const l = nimi ? [nimi] : []; const k = kappaleetN(teksti);
+// Pelin sääntö (L5-1, KK 22.11.2026 20.04): nähtävyysjutun luettavat = kappaleet + lainaus, EI jutun nimeä (NostoJaksot.JutunLeipa).
+function jutunLuettavat(_nimi, teksti, lainaus) {
+  const l = []; const k = kappaleetN(teksti);
   const la = lainaus ? Math.floor((k.length + 1) / 2) : -1;
   k.forEach((x, i) => { l.push(x); if (i + 1 === la) l.push(lainaus); });
   return l;
@@ -116,7 +117,8 @@ function jaa(t) {
   return [v.slice(0, p).join(' '), v.slice(p).join(' ')].filter(Boolean);
 }
 const ilmanB = (x) => x.replace(/<\/?b>/g, '').trim();
-const nostoLuettavat = (otsikko, ingressi, teksti) => [otsikko, ingressi, ...jaa(teksti)].filter((x) => !tyhja(x)).map(ilmanB);
+// Pelin sääntö (L5-1, KK 22.11.2026 20.04): ingressi + leipätekstin kappaleet, EI otsikkoa (NostoJaksot.LeipaTeksti).
+const nostoLuettavat = (_otsikko, ingressi, teksti) => [ingressi, ...jaa(teksti)].filter((x) => !tyhja(x)).map(ilmanB);
 /**
  * Jaksollisen noston luettavat (L5-7, KK 20.11.2026; lukija lukee vain leipätekstin, NUI L5-1): jaksot ilman nimi- ja esittelyjaksoa
  * ja ilman isoisän jaksoa (aani "isoisa"; kuten NostoJaksot.IlmanIsoisaa + nimijakso pois), ei erillistä otsikkoa. Jakso = yksi pala.
