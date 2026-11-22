@@ -57,7 +57,7 @@ test('otsikko: epäyksikäsitteinen tai tuntematon hylätään ehdokkailla eikä
 
 test('lisaa: uusi rivi alkuun, kaksoisrivi hylätään', () => {
   const k = uusi();
-  let r = aja(k, 'lisaa', 'Uusi asia', '--teksti', 'Pyysit', '--lisa', 'PT', '--tilanne', 'aloitettu');
+  let r = aja(k, 'lisaa', 'Uusi asia', '--teksti', 'Pyysit', '--lisa', 'PT', '--tilanne', 'aloitettu', '--tekija', 'PT', '--omistajalle', 'Uusi asia hoituu');
   assert.equal(r.status, 0, r.stdout);
   const rivi = lue(k).rivit[0];
   assert.equal(rivi.otsikko, 'Uusi asia');
@@ -177,7 +177,7 @@ test('avaa: ilman lähdettä tai väärällä lähteellä hylätään eikä tall
   assert.match(t, /EHDOT:\n– A-\d+-2 ei junaan ennen laitelukuja \[KK:n oma ehto, bck\]/);
   assert.doesNotMatch(t, /KATSO NYT:/); // NS:n asia ei näy KK:lle
   // vanhat komennot toimivat edelleen, kun asiat-avain on olemassa
-  assert.equal(aja(k, 'lisaa', 'Uusi rivi', '--teksti', 'x').status, 0);
+  assert.equal(aja(k, 'lisaa', 'Uusi rivi', '--teksti', 'x', '--tila', 'myöhemmin').status, 0); // P-261122-31: tekijätön ei työn alle
   assert.equal(aja(k, 'seuraava').status, 0);
 });
 
@@ -282,4 +282,110 @@ test('paketti: palat kenttiin (lisaa ja jono), palan tila riveistä (valmis vain
   assert.equal(j.seuraavaksi, 'T2'); // aloitettu tai jonossa-rivillinen ennen odottavaa
   assert.equal(j.palat[2].tila, 'ei aloitettu');
   assert.equal(aja(k, 'paketti', 'B1 Juna').status, 1);
+});
+
+// PORTTI (KK:N PÄÄTÖS 22.11.2026 klo 19.23, P-261122-31): työn alla vain selkotekstillä, ilman koodeja, tasan yhdellä tekijällä.
+const sha = (k) => readFileSync(join(k, 'tyolista.json'), 'utf8');
+function porttiData() {
+  return uusi([
+    { otsikko: 'K3 Sauma (PK)', teksti: 't', edistys: 1, tila: 'työn alla', tekija: 'PK', omistajalle: 'Kamera ei nytkähdä', ts: 5 },
+    { otsikko: 'Jonossa ilman tekstiä', teksti: 't', edistys: 1, tila: 'jonossa', tekija: 'PK', jarj: 1, ts: 5 },
+    { otsikko: 'Jonossa tekstillä', teksti: 't', edistys: 1, tila: 'jonossa', tekija: 'PK', jarj: 2, omistajalle: 'Seuraava selkeä työ', ts: 5 },
+    { otsikko: 'Tekijätön', teksti: 't', edistys: 1, tila: 'jonossa', omistajalle: 'Joku tekee tämän', ts: 5 },
+    { otsikko: 'Kaksi tekijää', teksti: 't', edistys: 1, tila: 'jonossa', tekija: 'PK+NS', omistajalle: 'Kaksi tekee yhdessä', ts: 5 },
+  ]);
+}
+
+test('portti (a): lisaa työn alle ilman --omistajalle hylätään, tiedosto ennallaan; --tila jonossa sallitaan', () => {
+  const k = porttiData();
+  const e = sha(k);
+  const r = aja(k, 'lisaa', 'Uusi työ', '--teksti', 't', '--tekija', 'NS');
+  assert.equal(r.status, 1, r.stdout);
+  assert.match(r.stdout, /HYLÄTTY[\s\S]*lisää --omistajalle 'selkokielinen lause'/);
+  assert.equal(sha(k), e);
+  assert.equal(aja(k, 'lisaa', 'Uusi työ', '--teksti', 't', '--tekija', 'NS', '--tila', 'jonossa').status, 0);
+});
+
+test('portti (b): koodi omistajalle-tekstissä hylätään heti (lisaa ja tilanne); KOODINIMI-esimerkit', () => {
+  const k = porttiData();
+  const e = sha(k);
+  let r = aja(k, 'lisaa', 'Uusi työ', '--teksti', 't', '--tekija', 'NS', '--omistajalle', 'Sauma ja leikkaus (S2, S4)');
+  assert.equal(r.status, 1);
+  assert.match(r.stdout, /poista koodi S2 omistajalle-tekstistä/);
+  for (const t of ['K3a kamera', 'L-2b haku', 'Päätös P-261122-31', 'Asia A-261117-1', 'sha a03802f9b', 'NS tekee', 'Leikkaa(syy) kuntoon', 'V8b ja JU-1']) {
+    r = aja(k, 'tilanne', 'K3 Sauma', 'x', '--omistajalle', t);
+    assert.equal(r.status, 1, t);
+    assert.match(r.stdout, /poista koodi/, t);
+  }
+  assert.equal(sha(k), e);
+  for (const t of ['Pariisin kartta 3D-muodossa', 'Louvren altaat (pyysit 22.11.)', 'Notre-Dame kello 12']) {
+    assert.equal(aja(k, 'tilanne', 'K3 Sauma', 'x', '--omistajalle', t).status, 0, t);
+  }
+});
+
+test('portti (c): jono --tila "työn alla" tekijälle, jolla on jo työ, hylätään ja neuvoo --nyt', () => {
+  const k = porttiData();
+  const e = sha(k);
+  const r = aja(k, 'jono', 'Jonossa tekstillä', '--tila', 'työn alla');
+  assert.equal(r.status, 1);
+  assert.match(r.stdout, /tekijällä PK on jo työn alla K3 Sauma[\s\S]*käytä --nyt tai valmis\/tehty\/este ensin/);
+  assert.equal(sha(k), e);
+});
+
+test('portti (d): tekijätön tai monen tekijän rivi työn alle hylätään', () => {
+  const k = porttiData();
+  const e = sha(k);
+  let r = aja(k, 'jono', 'Tekijätön', '--tila', 'työn alla');
+  assert.equal(r.status, 1);
+  assert.match(r.stdout, /tasan yksi tekijä/);
+  r = aja(k, 'jono', 'Kaksi tekijää', '--tila', 'työn alla');
+  assert.equal(r.status, 1);
+  assert.match(r.stdout, /tasan yksi tekijä \(nyt 'PK\+NS'\)/);
+  assert.equal(sha(k), e);
+});
+
+test('portti (e): kelpaava rivi pyynto-kentällä; --pyynto tilanne ja jono, tyhjä poistaa', () => {
+  const k = porttiData();
+  let r = aja(k, 'lisaa', 'Vesi altaisiin', '--teksti', 't', '--tekija', 'VS', '--omistajalle', 'Louvren altaiden vesi näyttää vedeltä', '--pyynto', 'omistaja 22.11. 16.53');
+  assert.equal(r.status, 0, r.stdout);
+  assert.equal(lue(k).rivit[0].pyynto, 'omistaja 22.11. 16.53');
+  assert.equal(lue(k).rivit[0].tila, 'työn alla');
+  assert.equal(aja(k, 'jono', 'Jonossa tekstillä', '--pyynto', 'P-261122-31').status, 0);
+  assert.equal(lue(k).rivit.find((x) => x.otsikko === 'Jonossa tekstillä').pyynto, 'P-261122-31');
+  assert.equal(aja(k, 'tilanne', 'Vesi altaisiin', 'x', '--pyynto', '').status, 0);
+  assert.equal(lue(k).rivit[0].pyynto, undefined);
+});
+
+test('portti (f): olemassa oleva rikkova rivi vain varoittaa luettaessa, komento onnistuu', () => {
+  const k = uusi([
+    { otsikko: 'Vanha rike', teksti: 't', edistys: 1, tila: 'työn alla', tekija: 'LAV', ts: 5 },
+    { otsikko: 'Muu rivi', teksti: 't', edistys: 1, tila: 'myöhemmin', ts: 5 },
+  ]);
+  const r = aja(k, 'tilanne', 'Muu rivi', 'eteni');
+  assert.equal(r.status, 0, r.stdout + r.stderr);
+  const v = r.stderr.split('\n').filter((x) => x.startsWith('TYOLISTA PORTTI|'));
+  assert.equal(v.length, 1);
+  assert.equal(v[0], 'TYOLISTA PORTTI|LAV|Vanha rike|ei omistajalle-tekstiä');
+  assert.equal(aja(k, 'tilanne', 'Vanha rike', 'yhä työssä').status, 0); // oma rike ei ole uusi
+});
+
+test('portti: automaattinen nosto ohittaa jonorivin ilman omistajalle-tekstiä (EI NOSTETTU), valmis onnistuu', () => {
+  const k = porttiData();
+  const r = aja(k, 'valmis', 'K3 Sauma', 'valmis');
+  assert.equal(r.status, 0, r.stdout);
+  assert.match(r.stdout, /EI NOSTETTU PK: rivillä Jonossa ilman tekstiä ei omistajalle-tekstiä/);
+  const d = lue(k);
+  assert.equal(d.rivit.filter((x) => x.tekija === 'PK' && x.tila === 'työn alla').length, 0);
+  assert.equal(d.rivit.find((x) => x.otsikko === 'Jonossa ilman tekstiä').tila, 'jonossa');
+});
+
+test('portti: automaattinen nosto nostaa kelpaavan rivin (tehty)', () => {
+  const k = uusi([
+    { otsikko: 'Nykyinen', teksti: 't', edistys: 1, tila: 'työn alla', tekija: 'NS', omistajalle: 'Kartta mahtuu muistiin', ts: 5 },
+    { otsikko: 'Seuraava', teksti: 't', edistys: 1, tila: 'jonossa', tekija: 'NS', jarj: 1, omistajalle: 'Lontoon kartta tarkemmaksi', ts: 5 },
+  ]);
+  const r = aja(k, 'tehty', 'Nykyinen', 'tehty');
+  assert.equal(r.status, 0, r.stdout);
+  assert.match(r.stdout, /SEURAAVA NS: Seuraava/);
+  assert.equal(lue(k).rivit[1].tila, 'työn alla');
 });
