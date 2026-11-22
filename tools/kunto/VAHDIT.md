@@ -15,6 +15,7 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - launchagent | app.matkakirja.natiivi-bundle | NS | natiivin paketti 04
 - launchagent | actions.runner.ravelius-Matkakirja.SamiMacStudio2 | JU | Actions-runner
 - launchagent | actions.runner.ravelius-Matkakirja.SamiMacStudio2-testit | JU | Actions-runner (testit)
+- launchagent | fi.matkakirja.tyo-osio | JU | asennussivun Työn alla 60 s
 
 ## Julkaisijan vahdit (/Users/Shared/Claude/julkaisija-tyokalut/)
 - prosessi | lukkovahti.zsh | JU | Macin ajolukko
