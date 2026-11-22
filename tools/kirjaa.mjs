@@ -365,7 +365,7 @@ if (komento === 'hae') {
   if (!sanat.length) kuolema('omistajan sanat puuttuvat');
   const d = p ? new Date(p.split('.').reverse().join('-')) : nyt;
   const vvkkpp = `${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
-  const n = paatokset().filter((x) => x.tunnus.startsWith(`P-${vvkkpp}-`)).length + 1;
+  const n = Math.max(0, ...paatokset().filter((x) => x.tunnus.startsWith(`P-${vvkkpp}-`)).map((x) => +x.tunnus.split('-')[2] || 0)) + 1; // suurin + 1: poistettu tupla ei toista numeroa (PT 22.11.)
   const tunnus = `P-${vvkkpp}-${n}`;
   const teksti = sanat.join(' ');
   let j = null, y = null;

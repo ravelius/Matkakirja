@@ -9,7 +9,7 @@ SÄÄNNÖT:
 4. Teksti 3–5 virkettä; laajassa ingressi ja 160–240 sanaa. [R-2.146] [R-2.11]
 5. Jokaisella nostolla on Pulun kysymykset; testi vaatii ne. Kolmasosassa maan nostoista on visa, jonka vastaus on noston tekstissä; vihreä Visa-nappi avaa sen. [R-2.218] [P-261113-10] [P-261117-118]
 6. Noston kuvien säännöt (kuvat, eläinkuva, kuvat kartalla): → kortti noston-kuvat. [P-261117-119]
-7. Nosto alkaa kertojan äänellä paikan nimellä; isoisä vain, jos hänen havaintonsa ulkonäöstä 1873 tuo lisää, ei pohdintoja. [P-261117-90] [P-261122-32]
+7. Nosto on vain kertojan jaksot: ei nimiriviä, esittelyä eikä isoisää; paikan nimi jakson 1 lauseessa. [P-261119-32] [P-261122-39]
 8. Historian hetki: katsoja paikalla, lähi- ja kaukokuva, teksti alkaa ihmisen kokemuksesta; keksitty minitarina merkitään. [R-2.13]
 9. Maassa 2–3 todellista skandaalia, ei verta eikä nykyihmisten yksityisasioita. [R-2.11] [R-2.12]
 10. Nostoja: EU-maa 40–50, pieni ≥15, muu Eurooppa 30; luontoa, historiaa, kulttuuria, ruokaa ja tekniikkaa. [R-11.15]
@@ -20,7 +20,7 @@ SÄÄNNÖT:
 15. Tuhoutuneen kaupungin nykykuvat ja syy neutraalisti, ei taistelukuvia. [R-11.24]
 16. Kertojan vuodet oikeaan reunaan: näkyvissä ≤ 4 (iPhone 2); napautus avaa kaikki ja laatikko laajenee alas, ei vieritystä; piilossa kortti auki. [P-261117-70] [P-261118-14] [P-261119-5]
 17. Nostovalikko: vaalea luettelo, joka tasolla noin 80 % nostopalkin leveydestä; Lehti väistyy, tagit kerralla; kategorian symboli pienenä rivin edessä; maan nimen perässä lippu ja valittu isona suluissa. [P-261117-79] [P-261117-120] [P-261121-17]
-18. Nostopalkki on keskitetty; iPhonella vihreä palkkionappi on palkin sisällä. [P-261118-40]
+18. Nostopalkki keskellä (myös iPad, kortti auki), iPhonella palkkionappi palkissa; ei kohdenumeroa. [P-261118-40] [P-261122-42]
 19. Tarina kytketään äänitteisiin vasta kokonaisena. [P-261121-16]
 
 EI VIKA:
