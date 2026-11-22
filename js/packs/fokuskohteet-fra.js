@@ -681,10 +681,12 @@ export const FOKUSKOHTEET_FRA = [
       },
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-3-jakso3',
         kuva: 'nayttely1889',
-        teksti: 'Kaksikymmentä vuotta kului, mutta kukaan ei purkanut tornia. Sen huipulla oli radioantenni, ja '
-          + 'armeijalle siitä oli niin paljon hyötyä, että torni sai jäädä.',
+        teksti: 'Tornin lupa oli kaksikymmentä vuotta. Vuonna 1898 sen huipulta lähetettiin ensimmäinen '
+          + 'radioyhteys Panthéoniin, ja tornista tuli radioasema, joten sitä ei purettu.',
+        vuodet: [
+          { vuosi: '1898', selite: 'radioyhteys', kohta: 'Vuonna 1898' },
+        ],
       },
       {
         osa: 'kaanne',
@@ -932,10 +934,9 @@ export const FOKUSKOHTEET_FRA = [
     jaksot: [
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-1-jakso1',
         kuva: 'vaja',
         teksti: 'Curien vaja oli Pariisin fysiikan ja kemian koulun pihalla seissyt vaja, jossa Marie ja Pierre '
-          + 'Curie eristivät radiumin. Se oli ennen ollut ruumiinavaussali.',
+          + 'Curie eristivät radiumin. Se oli ennen ollut ruumiiden leikkelysali.',
       },
       {
         osa: 'tapahtuma',
@@ -1069,9 +1070,9 @@ export const FOKUSKOHTEET_FRA = [
       + 'Science and Media Museum, Google Arts & Culture ja Un jour de plus à Paris (tarkistettu 18.11.2026).',
     otsikko: 'Ilta, jona kuvat alkoivat liikkua',
     /*
-     * Äänitteitä ei ole vielä: `aanikansio` ja jaksojen `aanite` lisätään, kun Äänittäjä on
-     * äänittänyt (äänitysjonon rivit ovat data/aanitysjono.tsv:ssä). Siihen asti jaksot
-     * kuuluvat suoratoistona.
+     * Jakso 5 (teksti muuttui 23.11.2026) ei ole vielä äänitetty: sillä ei ole `aanite`-kenttää ja
+     * sen rivi on data/aanitysjono.tsv:ssä; siihen asti se kuuluu suoratoistona. Muut jaksot
+     * käyttävät valmiita äänitteitä (`aanikansio` + `aanite`).
      */
     aanikansio: 'lumiere-1895/v2',
     jaksot: [
@@ -1117,10 +1118,8 @@ export const FOKUSKOHTEET_FRA = [
       },
       {
         osa: 'tanaan',
-        aanite: 'kertoja-5-jakso5',
         kuva: 'scribe',
-        teksti: 'Grand Cafén paikalla on nykyään Hôtel Scribe. Sen ravintoloiden sisäänkäynnillä on laatta, joka '
-          + 'kertoo näytöksestä.',
+        teksti: 'Grand Cafén paikalla on nykyään Hôtel Scribe. Kellarisali, jossa näytös pidettiin, oli ennen biljardisali.',
       },
     ],
     /*

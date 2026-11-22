@@ -97,8 +97,10 @@ test('äänitteet: kansio ja jokaisella jaksolla oma äänite (Tuileries 17.11.2
   for (const { id, n } of NOSTOT) {
     if (n.aanikansio == null) continue;
     if (!/^[a-z0-9-]+\/v\d+$/.test(n.aanikansio)) virheet.push(`${id}: aanikansio ${n.aanikansio}`);
-    const nimet = n.jaksot.map((x) => x.aanite);
-    if (nimet.some((a) => typeof a !== 'string' || !/^[a-z0-9-]+$/.test(a))) virheet.push(`${id}: jaksolta puuttuu aanite`);
+    // Muuttunut, vielä äänittämätön jakso saa olla ilman äänitettä (suoratoisto; rivi data/aanitysjono.tsv:ssä, KK 23.11.2026).
+    const nimet = n.jaksot.map((x) => x.aanite).filter((a) => a !== undefined);
+    if (nimet.some((a) => typeof a !== 'string' || !/^[a-z0-9-]+$/.test(a))) virheet.push(`${id}: jaksolla virheellinen aanite`);
+    if (nimet.length === 0) virheet.push(`${id}: aanikansio mutta yhdelläkään jaksolla ei aanitetta`);
     if (new Set(nimet).size !== nimet.length) virheet.push(`${id}: sama äänite kahdesti`);
   }
   assert.deepEqual(virheet, []);

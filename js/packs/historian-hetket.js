@@ -2092,30 +2092,20 @@ export const HISTORIAN_HETKET = [
     iso: 'FRA',
     lat: 48.8420, lon: 2.3476,
     kuvaversio: 4,
-    teksti: 'Pariisissa Marie ja Pierre Curie ilmoittavat vuonna 1898 '
-      + 'löytäneensä kaksi uutta alkuainetta, poloniumin ja radiumin, ja '
-      + 'todistavat sen sitten vuosia vuotavassa vajassa keittämällä '
-      + 'tonneittain kaivosjätettä. Olkapäät ovat puutuneet jo '
-      + 'aamupäivällä, mutta tankoa ei voi laskea. Marie sekoittaa kiehuvaa '
-      + 'pikivälkeliuosta rautakattilassa, ja vaja, joka oli ennen '
-      + 'lääketieteellisen koulun ruumiinavaussali, vuotaa sateella '
-      + 'katosta. Pierre mittaa vieressä säteilyä; luku on se, joka kertoo '
-      + 'työn kannattavan. Polonium on ilmoitettu heinäkuussa 1898 ja '
-      + 'radium 26. joulukuuta samana vuonna, mutta ilmoitus ei riitä '
-      + 'kemisteille — uusi alkuaine on saatava käteen puhtaana. Se '
-      + 'tarkoittaa tonneittain kaivosten pikivälkejätettä, joka keitetään, '
-      + 'suodatetaan ja kiteytetään yhä uudelleen. Työ vie vuoteen 1902, '
-      + 'jolloin tonnista malmia on eristetty kymmenesosagramma '
-      + 'radiumkloridia. Aviopari ei tiedä, mitä näkymätön säteily tekee '
-      + 'käsille ja verelle; Marie kantaa koeputkia taskussaan ja ihailee '
-      + 'niiden hohdetta pimeässä. Vuonna 1903 hän jakaa fysiikan Nobelin '
-      + 'Pierren ja Henri Becquerelin kanssa, ensimmäisenä naisena, ja '
-      + 'vuonna 1911 saa kemian palkinnon yksin.',
+    teksti: 'Joulukuun 26. päivänä 1898 Marie ja Pierre Curie ilmoittivat Pariisissa löytäneensä radiumin; '
+      + 'poloniumin he olivat ilmoittaneet jo heinäkuussa. Ilmoitus ei kuitenkaan riittänyt kemisteille, '
+      + 'sillä alkuaine piti saada käteen puhtaana. Malmi tuli Böömin Joachimsthalin kaivoksen jätteestä, '
+      + 'jonka Itävalta antoi tutkijoille ensin ilmaiseksi ja jota kului tonneittain. Työpaikaksi Curiet '
+      + 'saivat koulun pihalla olevan hylätyn vajan, jota oli ennen käytetty ruumiiden leikkelysalina ja '
+      + 'jonka katto vuoti.\n\n'
+      + 'Marie keitti ja sekoitti massaa raskaalla rautatangolla, ja Pierre mittasi säteilyn. Yli kolmen '
+      + 'vuoden työn jälkeen, vuonna 1902, heillä oli kymmenesosagramma radiumkloridia. Iltaisin radium hohti '
+      + 'pimeässä, ja Curiet ihailivat sitä, vaikka eivät tienneet säteilyn haitoista. Vuonna 1903 he saivat '
+      + 'Becquerelin kanssa fysiikan Nobelin, ja Marie oli ensimmäinen nainen palkinnon saajana.',
     vuodet: [
-      { kohta: 'ilmoittavat vuonna 1898', vuosi: '1898', selite: 'löytö ilmoitettiin' },
-      { kohta: 'vuoteen 1902', vuosi: '1902', selite: 'radiumkloridi' },
+      { kohta: 'päivänä 1898', vuosi: '1898', selite: 'radium ilmoitettiin' },
+      { kohta: 'vuonna 1902', vuosi: '1902', selite: 'radiumkloridi' },
       { kohta: 'Vuonna 1903', vuosi: '1903', selite: 'fysiikan Nobel' },
-      { kohta: 'vuonna 1911', vuosi: '1911', selite: 'kemian Nobel' },
     ],
     kysymykset: [
       'Miksi uuden alkuaineen ilmoittaminen ei vielä riittänyt kemisteille?',
@@ -2126,11 +2116,10 @@ export const HISTORIAN_HETKET = [
         rooli: 'lahi',
         tiedosto: 'hetki-marie-curie-hangaari-1898-lahi-photo-v4.jpg',
         lyhyt: 'Marie Curie käsittelee tonnikaupalla malmia saadakseen esiin vain hitusen radiumia.',
-        kuvateksti: 'Jokainen tankoa kiertävä liike nostaa padasta happamia '
-          + 'höyryjä, mutta Marie Curie jatkaa, koska mittari kertoo '
-          + 'jäännöksessä olevan jotakin uraania voimakkaampaa. Tuhansien '
-          + 'kilojen käsittely kuluttaa ruumista ennen kuin radiumia saadaan '
-          + 'näkyviin edes suolanjyvän verran.',
+        kuvateksti: 'Marie Curie sekoittaa kiehuvaa massaa raskaalla '
+          + 'rautatangolla, ja Pierre mittaa säteilyn. Malmia kuluu '
+          + 'tonneittain, ennen kuin radiumia saadaan näkyviin edes '
+          + 'suolanjyvän verran.',
         lahde: 'Matkakirjan havainnekuva. Faktat: Musée Curie — '
           + 'näyttelyaineisto, tarkistettu 5.9.2026.',
         url: 'https://musee.curie.fr/.uploads/2022-10/5257_curie-expo-10-ans_ok_ok-rvb-ce9c3f83.pdf',
@@ -2140,10 +2129,9 @@ export const HISTORIAN_HETKET = [
         tiedosto: 'hetki-marie-curie-hangaari-1898-kauko-photo-v4.jpg',
         lyhyt: 'Curien pariskunnan laboratorio on kylmä pihavaja, jonka säteilyriskejä kumpikaan ei vielä tunne.',
         kuvateksti: 'Marie ja Pierre Curien laboratorio ei ole loistokas '
-          + 'tiedepalatsi vaan kylmä pihavaja, jossa säkit, padat ja '
-          + 'mittaukset täyttävät päivän. Kumpikaan ei vielä tiedä, kuinka '
-          + 'kalliin hinnan jatkuva säteilyaltistus heidän terveydeltään '
-          + 'perii.',
+          + 'tiedepalatsi vaan koulun pihan hylätty vaja, jossa katto '
+          + 'vuotaa ja säkit, padat ja mittaukset täyttävät päivän. '
+          + 'Kumpikaan ei vielä tiedä säteilyn haitoista.',
         lahde: 'Matkakirjan havainnekuva. Faktat: Musée Curie — '
           + 'näyttelyaineisto, tarkistettu 5.9.2026.',
         url: 'https://musee.curie.fr/.uploads/2022-10/5257_curie-expo-10-ans_ok_ok-rvb-ce9c3f83.pdf',
@@ -2157,11 +2145,11 @@ export const HISTORIAN_HETKET = [
       + 'kohdekartan piste',
     lehti: { laji: 'kaupunki', avain: 'pariisi' },
     lehtiJohdanto: 'Marie ja Pierre Curie ilmoittivat vuonna 1898 löytäneensä '
-      + 'poloniumin ja radiumin; Rue Lhomondin pihan vuotavassa vajassa he '
+      + 'poloniumin ja radiumin; koulun pihan vuotavassa vajassa he '
       + 'keittivät tonneittain kaivosjätettä saadakseen niitä puhtaana '
       + 'suolanjyvän verran.',
     lehtiTehtava: {
-      kysymys: 'Paljonko radiumkloridia Curiet saivat eristettyä tonnista '
+      kysymys: 'Paljonko radiumkloridia Curiet saivat eristettyä tonneista '
         + 'pikivälkettä vuoteen 1902 mennessä?',
       vaihtoehdot: [
         'Kymmenesosagramman',
@@ -2170,8 +2158,8 @@ export const HISTORIAN_HETKET = [
         'Kymmenen grammaa',
       ],
       oikea: 0,
-      fakta: 'Puhtaan radiummetallin Marie Curie eristi vasta 1910; '
-        + 'poloniumia hän ei saanut koskaan puhtaana talteen.',
+      fakta: 'Curiet eivät hakeneet radiumille patenttia vaan lähettivät '
+        + 'näytteitä vapaasti tutkijoille.',
     },
   },
   /*
@@ -3048,44 +3036,36 @@ export const HISTORIAN_HETKET = [
     iso: 'FRA',
     lat: 48.8582, lon: 2.2945,
     kuvaversio: 4,
-    teksti: 'Pariisin Champ de Marsilla kootaan elokuussa 1888 Eiffel-tornia '
-      + 'vuoden 1889 maailmannäyttelyyn: toinen kerros on valmis, ja '
-      + 'kolmisensataa rakentajaa niittaa rautaristikkoa yhä ylemmäs. Tuuli '
-      + 'tuntuu 115 metrin korkeudessa aivan toiselta kuin maassa, ja '
-      + 'niittaajan on osattava seistä siinä koko päivä. Rautaristikko '
-      + 'jatkuu yläpuolella tyhjään. Työ on toistoa: pajassa kuumennettu '
-      + 'niitti lennätetään pihdeillä, painetaan reikään, ja kaksi miestä '
-      + 'takoo sen kannan kiinni ennen kuin se jäähtyy. Niittejä tulee '
-      + 'tornin valmistuessa 2,5 miljoonaa. Yhtään reikää ei porata paikan '
-      + 'päällä: jokainen 18 038 osasta on piirretty Levallois-Perret\'n '
-      + 'konepajalla kymmenesosamillin tarkkuudella, ja jos osa ei sovi, se '
-      + 'lähetetään takaisin. Työn aikana kuolee yksi rakentaja. '
-      + 'Suunnittelijat ovat Gustave Eiffelin insinöörit Maurice Koechlin '
-      + 'ja Émile Nouguier; Eiffel osti heidän patenttinsa. Pariisin '
-      + 'taiteilijat, Maupassant ja Garnier mukana, ovat vastustaneet '
-      + 'tornia julkisella vetoomuksella, ja sen luvattiin seisovan vain '
-      + 'kaksikymmentä vuotta. Torni valmistuu 31. maaliskuuta 1889 '
-      + 'maailmannäyttelyyn — ja jää, koska sen huipulle sopii '
-      + 'radioantenni.',
+    teksti: 'Eiffel-tornin rakennus alkoi Pariisin Champ de Marsilla tammikuussa 1887. Helmikuussa Le Temps '
+      + 'julkaisi taiteilijoiden vetoomuksen, jossa Garnier, Maupassant ja muut sanoivat tornia hyödyttömäksi '
+      + 'ja hirviömäiseksi. Elokuussa 1888 valmistui tornin toinen kerros noin 115 metrin korkeudessa. Osat '
+      + 'oli tehty valmiiksi konepajalla, ja korkealla jokaisen niitin kiinnitti neljän miehen ryhmä: yksi '
+      + 'kuumensi, yksi piti paikallaan, yksi muotoili kannan ja yksi löi vasaralla.\n\n'
+      + 'Torni valmistui 31. maaliskuuta 1889 maailmannäyttelyyn, ja siinä oli 18 038 osaa ja noin 2,5 '
+      + 'miljoonaa niittiä. Lupa oli vain 20 vuodeksi, ja sen jälkeen torni piti purkaa. Eiffel pelasti sen '
+      + 'tutkimuksella: hän kutsui tornille fyysikko Eugène Ducretet\'n, joka lähetti 5. marraskuuta 1898 '
+      + 'huipulta ensimmäisen radioyhteyden Panthéonille. Tornista tuli radioasema, ja siksi sitä ei purettu.',
     vuodet: [
-      { kohta: 'elokuussa 1888', vuosi: '1888', selite: 'torni nousee' },
+      { kohta: 'tammikuussa 1887', vuosi: '1887', selite: 'työt alkoivat' },
+      { kohta: 'Elokuussa 1888', vuosi: '1888', selite: 'toinen kerros' },
       { kohta: 'maaliskuuta 1889', vuosi: '1889', selite: 'torni valmis' },
+      { kohta: 'marraskuuta 1898', vuosi: '1898', selite: 'radioyhteys' },
     ],
     kysymykset: [
       'Miten niittaajat kiinnittivät kuumat niitit yli sadan metrin korkeudessa?',
-      'Miksi tornia ei purettu, vaikka sen luvattiin seisovan vain kaksikymmentä vuotta?',
+      'Miksi tornia ei purettu, vaikka lupa oli vain kaksikymmentä vuotta?',
     ],
     kuvat: [
       {
         rooli: 'lahi',
         versio: 5,
         tiedosto: 'hetki-eiffel-torni-1888-lahi-photo-v5.jpg',
-        lyhyt: 'Neljän miehen ketju niittaa Eiffel-tornia ilman suojakaiteita, joka isku toisen varassa.',
+        lyhyt: 'Neljän miehen ketju niittaa Eiffel-tornia, joka isku toisen varassa.',
         kuvateksti: 'Kuuma niitti ehtii jäähtyä nopeasti, joten neljän miehen '
           + 'työketju ei saa katketa: yksi lämmittää, toinen pitää '
           + 'paikoillaan, kolmas muotoilee kannan ja neljäs lyö liitoksen '
-          + 'kiinni. Korkealla ei ole suojakaiteita; jokainen vasaranisku '
-          + 'riippuu siitä, että työtoveri tekee oman osuutensa oikein.',
+          + 'kiinni. Jokainen vasaranisku riippuu siitä, että työtoveri '
+          + 'tekee oman osuutensa oikein.',
         lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Faktat: Eiffel Tower official site — '
           + 'history, tarkistettu 5.9.2026.',
         laji: 'havainnekuva',
@@ -3123,21 +3103,20 @@ export const HISTORIAN_HETKET = [
       + 'hetki ei ole pääkartalla (omistaja 3.9.2026) vaan Pariisin '
       + 'kohdekartan piste',
     lehti: { laji: 'kaupunki', avain: 'pariisi' },
-    lehtiJohdanto: 'Pariisin Champ de Marsilla niittaajat kokosivat kesällä 1888 '
+    lehtiJohdanto: 'Pariisin Champ de Marsilla niittaajat kokosivat elokuussa 1888 '
       + 'Eiffel-tornia maailmannäyttelyyn: yli sadan metrin korkeudessa he '
-      + 'takoivat kuumia niittejä rautaan, jonka piti seisoa vain '
+      + 'takoivat kuumia niittejä rautaan, jonka lupa oli vain '
       + 'kaksikymmentä vuotta.',
     lehtiTehtava: {
-      kysymys: 'Miksi Eiffel-tornin osiin ei porattu yhtään reikää '
-        + 'työmaalla?',
+      kysymys: 'Montako miestä tarvittiin yhden niitin kiinnittämiseen '
+        + 'Eiffel-tornissa?',
       vaihtoehdot: [
-        'Porat eivät toimineet korkeudessa',
-        'Torni koottiin pulteilla ilman reikiä',
-        'Reiät porattiin vasta valmistumisen jälkeen',
-        'Osat oli valmistettu konepajalla niin tarkasti, että sopimaton osa '
-          + 'lähetettiin takaisin',
+        'Kaksi miestä',
+        'Neljä miestä',
+        'Kuusi miestä',
+        'Kymmenen miestä',
       ],
-      oikea: 3,
+      oikea: 1,
       fakta: 'Tornissa on 18 038 osaa ja 2,5 miljoonaa niittiä; se valmistui '
         + '31. maaliskuuta 1889 maailmannäyttelyyn.',
     },
@@ -4364,35 +4343,21 @@ export const HISTORIAN_HETKET = [
     iso: 'FRA',
     lat: 48.8533, lon: 2.3692,
     kuvaversio: 4,
-    teksti: 'Pariisin kansa hyökkää 14. heinäkuuta 1789 Bastiljin linnoitukseen '
-      + 'hakemaan sinne siirrettyä ruutia, ja illalla kuvernööri de Launay '
-      + 'antautuu. Musketti painaa olkapäällä, mutta siihen ei ole ruutia. '
-      + 'Aamulla väkijoukko on tyhjentänyt Invalidien sotilaskodin '
-      + 'asevaraston: lähes 30 000 kivääriä, ei panoksia. Ruuti — 250 '
-      + 'tynnyriä — on siirretty muutama päivä sitten Bastiljiin, '
-      + 'keskiaikaiseen linnoitukseen Saint-Antoinen esikaupungin reunalle. '
-      + 'Siksi kansa on siellä. Kuningas on erottanut suositun '
-      + 'rahaministeri Neckerin, ja kaupungin ympärille on koottu joukkoja; '
-      + 'Camille Desmoulins on huutanut Palais-Royalissa pöydältä, että '
-      + 'verilöyly on tulossa. Bastiljissa on kuvernööri de Launay, 82 '
-      + 'invalidisotilasta, 32 sveitsiläistä krenatööriä ja seitsemän '
-      + 'vankia, joista neljä on väärentäjiä. Neuvottelut kestävät koko '
-      + 'päivän. Iltapäivällä joukko pääsee ulkopihalle, varuskunta ampuu, '
-      + 'ja lähes sata hyökkääjää kuolee. Kello viiden jälkeen de Launay '
-      + 'antautuu; hänet raahataan kaupungintalolle ja surmataan sen '
-      + 'edessä. Linnoitus puretaan seuraavina kuukausina. Kolme päivää '
-      + 'myöhemmin Ludvig XVI tulee Versailles\'sta Pariisin '
-      + 'kaupungintalolle, ja hänelle annetaan vallankumouksen kokardi '
-      + 'hattuun kiinnitettäväksi. Perimätiedon mukaan Lafayette lisää '
-      + 'kaupungin siniseen ja punaiseen valkoisen, vanhastaan Ranskan ja '
-      + 'sen kuninkaiden värin, ja siitä tulee trikolori; tarkalleen ei '
-      + 'tiedetä, kuka värit yhdisti.',
+    teksti: 'Bastilji oli keskiaikainen linnoitus Pariisin itäreunalla. Siitä oli tullut valtionvankila, jonne '
+      + 'kuningas saattoi lähettää ihmisen kirjeellä ilman oikeudenkäyntiä. Kesällä 1789 hän erotti suositun '
+      + 'ministerin Neckerin ja kokosi joukkoja kaupungin ympärille. Heinäkuun 14. aamuna kansa otti '
+      + 'Invalidien sotilaskodista yli 30 000 kivääriä, mutta ruutia sillä ei ollut. Sitä uskottiin olevan '
+      + 'Bastiljissa.\n\n'
+      + 'Linnaa puolusti noin sata sotilasta kuvernööri de Launayn johdolla. Neuvottelut katkesivat, '
+      + 'laukaukset alkoivat ja noin sata hyökkääjää kuoli, ennen kuin puolustajat antautuivat illalla. '
+      + 'Vankeja oli vain seitsemän. De Launay surmattiin kaupungintalon luona. Samana iltana urakoitsija '
+      + 'Palloy aloitti purun luvatta, ja puolentoista vuoden päästä linnasta ei ollut jäljellä mitään.',
     vuodet: [
-      { kohta: 'heinäkuuta 1789', vuosi: '1789', selite: 'valtaus' },
+      { kohta: 'Kesällä 1789', vuosi: '1789', selite: 'valtaus' },
     ],
     kysymykset: [
       'Miksi isoisä ei enää nähnyt Bastiljia Pariisissa?',
-      'Miten Ranskan sinivalkopunainen trikolori syntyi?',
+      'Miksi väkijoukko meni Bastiljiin, vaikka siellä oli vain seitsemän vankia?',
     ],
     kuvat: [
       {
@@ -4455,7 +4420,7 @@ export const HISTORIAN_HETKET = [
       ],
       oikea: 1,
       fakta: 'Vankeja oli seitsemän; kuvernööri de Launay antautui kello '
-        + 'viiden jälkeen ja surmattiin matkalla kaupungintalolle.',
+        + 'viiden jälkeen ja surmattiin kaupungintalon luona.',
     },
   },
   /*
@@ -4651,29 +4616,19 @@ export const HISTORIAN_HETKET = [
     iso: 'FRA',
     lat: 48.8703, lon: 2.3294,
     kuvaversio: 4,
-    teksti: 'Veljekset Auguste ja Louis Lumière pitävät 28. joulukuuta 1895 '
-      + 'Pariisin Grand Cafén kellarisalissa maksullisen '
-      + 'elokuvanäytöksen, jota pidetään elokuvan syntyhetkenä, ja muutama kymmenen katsojaa näkee kankaalla '
-      + 'liikkuvan kuvan. Miten seinä voi liikkua? Boulevard des '
-      + 'Capucines\'illa muutama kymmenen ihmistä on maksanut frangin '
-      + 'nähdäkseen jotakin, jota mainoksessa kutsutaan Cinématographeksi. '
-      + 'Valkokankaalla Lumièren tehtaan portti Lyonissa aukeaa, ja '
-      + 'työläiset kävelevät ulos, naiset hameissaan, pyörä, koira. Kuva on '
-      + '46 sekuntia pitkä. Kymmenen filmiä kestää yhteensä noin '
-      + 'kaksikymmentä minuuttia, ja niiden joukossa on puutarhuri, joka '
-      + 'kastelee itsensä letkulla — ensimmäinen elokuvavitsi. Auguste ja '
-      + 'Louis Lumière ovat valokuvalevytehtailijoita Lyonista; heidän '
-      + 'laitteensa, patentoitu helmikuussa 1895, sekä kuvaa, kopioi että '
-      + 'heijastaa, ja sitä pyöritetään käsin. He olivat esittäneet filmejä '
-      + 'jo maaliskuussa tiedeyleisölle, mutta tämä on ensimmäinen '
-      + 'maksullinen näytös. Yleisössä istuu taikuri Georges Méliès, joka '
-      + 'yrittää heti ostaa laitteen; Lumièret kieltäytyvät ja sanovat, '
-      + 'ettei keksinnöllä ole tulevaisuutta. Méliès rakentaa omansa ja '
-      + 'keksii temppuelokuvan. Viikon päästä ovella jonottaa satoja, ja '
-      + 'lehdet, Le Radical yhtenä, yrittävät selittää lukijoille, mitä '
-      + 'liikkuva valokuva on.',
+    teksti: 'Lumièren veljekset Auguste ja Louis esittelivät Pariisissa 28. joulukuuta 1895 keksintönsä, mutta '
+      + 'Grévin-museo ja Folies Bergère olivat kieltäytyneet vuokraamasta heille salia, joten näytös '
+      + 'pidettiin Grand Cafén kellarin entisessä biljardisalissa. Kolmisenkymmentä katsojaa maksoi frangin '
+      + 'ja näki kankaalla työläisten kävelevän ulos Lyonin tehtaasta. Ohjelmassa oli kymmenen lyhytelokuvaa, '
+      + 'joista kukin kesti alle minuutin.\n\n'
+      + 'Iltapäivän kutsuvieraiden joukossa oli taikuri Georges Méliès, joka halusi ostaa laitteen. Lumièret '
+      + 'kieltäytyivät: heidän mukaansa se oli tieteellinen uteliaisuus, jolla ei ollut kaupallista '
+      + 'tulevaisuutta. Muutamassa viikossa jono ulottui kadulle, ja päivän tulo nousi yli 2 000 frangiin. '
+      + 'Méliès rakensi oman kameransa englantilaisesta projektorista ja teki ensimmäisen elokuvansa vuonna '
+      + '1896.',
     vuodet: [
       { kohta: 'joulukuuta 1895', vuosi: '1895', selite: 'Lumièren näytös' },
+      { kohta: 'vuonna 1896', vuosi: '1896', selite: 'Mélièsin elokuva' },
     ],
     kysymykset: [
       'Mitä Grand Cafén kellarissa näytettiin Lumièren veljesten ensimmäisessä maksullisessa näytöksessä?',
@@ -4698,7 +4653,7 @@ export const HISTORIAN_HETKET = [
         tiedosto: 'hetki-lumiere-elokuva-1895-kauko-photo-v4.jpg',
         lyhyt: 'Avustaja pitää kameran kammen tasaisena, jotta Lumièren elokuvan ihmiset jatkavat kävelyään.',
         kuvateksti: 'Koneen takana nuori avustaja pitää kammen tasaisena, '
-          + 'vaikka 33 katsojan jokainen naurahdus ja henkäys kuuluu pimeässä '
+          + 'vaikka kolmenkymmenen katsojan jokainen naurahdus ja henkäys kuuluu pimeässä '
           + 'kellarissa. Jos käsi nykäisee, kuva värisee; jos se pysyy '
           + 'rytmissä, valokuvan ihmiset jatkavat kävelemistä vielä senkin '
           + 'jälkeen, kun oikea hetki on jo ohi.',
@@ -4728,22 +4683,22 @@ export const HISTORIAN_HETKET = [
       + 'kohdekartan piste',
     lehti: { laji: 'kaupunki', avain: 'pariisi' },
     lehtiJohdanto: 'Veljekset Lumière pitivät Pariisin Grand Cafén kellarissa 28. '
-      + 'joulukuuta 1895 maksullisen elokuvanäytöksen, jota pidetään elokuvan syntyhetkenä: muutama '
-      + 'kymmenen ihmistä maksoi frangin ja näki tehtaan portin aukeavan '
-      + 'valkokankaalla — yleisön joukossa taikuri, joka halusi heti ostaa '
+      + 'joulukuuta 1895 maksullisen elokuvanäytöksen, jota pidetään elokuvan syntyhetkenä: '
+      + 'kolmisenkymmentä ihmistä maksoi frangin ja näki tehtaan portin aukeavan '
+      + 'valkokankaalla; kutsuvieraiden joukossa oli taikuri, joka halusi ostaa '
       + 'koneen.',
     lehtiTehtava: {
       kysymys: 'Mitä Lumièren veljekset vastasivat Georges Mélièsille, kun '
         + 'tämä halusi ostaa Cinématographen?',
       vaihtoehdot: [
         'He myivät sen kaksinkertaiseen hintaan',
-        'He kieltäytyivät ja sanoivat, ettei keksinnöllä ole tulevaisuutta',
+        'He kieltäytyivät ja sanoivat, ettei sillä ole kaupallista tulevaisuutta',
         'He palkkasivat Mélièsin kuvaajakseen',
         'He lahjoittivat koneen Ranskan tiedeakatemialle',
       ],
       oikea: 1,
-      fakta: 'Méliès rakensi oman laitteensa ja keksi temppuelokuvan; '
-        + 'Lumièret keskittyivät myöhemmin värivalokuvaukseen.',
+      fakta: 'Méliès rakensi oman kameransa ja teki ensimmäisen elokuvansa '
+        + 'vuonna 1896; Lumièret keskittyivät myöhemmin värivalokuvaukseen.',
     },
   },
   /* suuri-piiritys-paattyy-1565 — Heritage Malta, The Great Siege / Victory Day; tarkistettu 27.9.2026. */
