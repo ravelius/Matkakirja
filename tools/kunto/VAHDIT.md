@@ -1,6 +1,6 @@
 # Talon vahdit (Raamattu 7.41; KK 12.11.2026: kuntotarkastus vertaa tätä ajossa oleviin)
 
-Kuntotarkastus (luku 14) lukee rivit, joiden muoto on `- tyyppi | tunniste | omistaja | kuvaus`:
+Kuntotarkastus (päiväajon luku 14 ja pikatarkistuksen K5) lukee rivit, joiden muoto on `- tyyppi | tunniste | omistaja | kuvaus`:
 - `launchagent`: tunniste on launchctl-nimike; pitää olla ladattuna (`launchctl list`).
 - `prosessi`: tunniste on komentorivin osa; pitää olla käynnissä (`pgrep -f`).
 - `tiedosto`: tunniste on polku; pitää olla olemassa.
@@ -8,18 +8,19 @@ Sessiokohtaiset ajastukset (CronCreate, ScheduleWakeup) eivät näy ulospäin, e
 Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 
 ## LaunchAgentit (~/Library/LaunchAgents)
-- launchagent | fi.matkakirja.juna | JU | juna 08–22 joka toinen tunti
-- launchagent | fi.matkakirja.juna-vahti | JU | junan vahti 10 min
 - launchagent | fi.matkakirja.naytto-auki | omistaja | näyttö auki etäyhteyttä varten (ei poisteta eikä pysäytetä)
 - launchagent | fi.matkakirja.siivous | PT | yösiivous 03
 - launchagent | app.matkakirja.natiivi-bundle | NS | natiivin paketti 04
 - launchagent | actions.runner.ravelius-Matkakirja.SamiMacStudio2 | JU | Actions-runner
 - launchagent | actions.runner.ravelius-Matkakirja.SamiMacStudio2-testit | JU | Actions-runner (testit)
+- launchagent | fi.matkakirja.tyo-osio | JU | asennussivun Työn alla ja Menossa ajoihin (ajot-nyt.py, vain lukee) 60 s
+- launchagent | fi.matkakirja.kunto | PT | kuntotarkastus.py --pika 10 min: _kunto/kunto-nyt.json, viat.tsv, kooste.tsv (PT-3; tools/kunto/fi.matkakirja.kunto.plist)
+- launchagent | fi.matkakirja.kunto-paiva | PT | kuntotarkastus.py --kirjaa klo 06.30: päivän luvut historia.csv:hen (PT-3; tools/kunto/fi.matkakirja.kunto-paiva.plist)
 
 ## Julkaisijan vahdit (/Users/Shared/Claude/julkaisija-tyokalut/)
 - prosessi | lukkovahti.zsh | JU | Macin ajolukko
-- prosessi | jono-ika-vahti.zsh | JU | yli 30 min odottanut ajo → rivi PT:lle
 - prosessi | unity-cpu-vahti.zsh | JU | jumittunut Unity-käännös → rivi PT:lle
+- prosessi | ajoportti-vahti.zsh | JU | ajoportti; jono odottanut > 60 min → rivi PT:lle (korvasi jono-ika-vahdin 16.11.)
 - prosessi | valoseppa-vahti.zsh | JU | Valosepän ajot
 
 ## PT:n Monitorit (/Users/Shared/Claude/hooks/)

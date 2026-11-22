@@ -1,31 +1,31 @@
 {
  "aiheet.json": {
-  "sha": "23be03aacb5f560d",
-  "aika": "2026-11-18T13:16:08.659Z"
+  "sha": "d657d7354d7aadcd",
+  "aika": "2026-11-22T10:07:34.236Z"
  },
  "AIHEET.md": {
-  "sha": "9cf160892355d6ac",
-  "aika": "2026-11-21T23:29:43.716Z"
+  "sha": "808f4926bc4cb6b4",
+  "aika": "2026-11-22T10:22:06.000Z"
  },
  "KIRJASTOT.md": {
-  "sha": "d2eeace0ebbc6850",
-  "aika": "2026-11-21T15:45:46.278Z"
+  "sha": "5da79bb2514ffda7",
+  "aika": "2026-11-22T06:12:03.578Z"
  },
  "aiheet/kamera.md": {
-  "sha": "b9d5cfd0a8aa9a0f",
-  "aika": "2026-11-21T23:25:13.932Z"
+  "sha": "13f278b1cc52b731",
+  "aika": "2026-11-22T10:21:05.278Z"
  },
  "aiheet/juna-ja-julkaisu.md": {
-  "sha": "77305de964231716",
-  "aika": "2026-11-21T22:58:10.308Z"
+  "sha": "3d054879bd265fe9",
+  "aika": "2026-11-22T09:31:55.760Z"
  },
  "aiheet/juoksupeli.md": {
   "sha": "c0d3719144597b8b",
   "aika": "2026-11-14T21:05:14.060Z"
  },
  "paatokset/2026-11.md": {
-  "sha": "3614780c385af137",
-  "aika": "2026-11-21T23:29:24.765Z"
+  "sha": "31546fd756ff624b",
+  "aika": "2026-11-22T10:21:39.274Z"
  },
  "aiheet/nahtavyydet.md": {
   "sha": "c2f3f3ba50b70862",
@@ -132,8 +132,8 @@
   "aika": "2026-11-20T20:41:47.060Z"
  },
  "aiheet/tyolista-ja-karjet.md": {
-  "sha": "3b0831fd57a266c3",
-  "aika": "2026-11-21T22:12:28.883Z"
+  "sha": "b48466d5c45e2483",
+  "aika": "2026-11-22T10:22:06.000Z"
  },
  "aiheet/agentit-ja-komennot.md": {
   "sha": "f82300a1cdb79494",
@@ -236,12 +236,12 @@
   "aika": "2026-11-12T16:10:52.198Z"
  },
  "pysyvat.json": {
-  "sha": "d79f16fcecb7d365",
-  "aika": "2026-11-21T13:16:20.882Z"
+  "sha": "fff11bcca6235dd6",
+  "aika": "2026-11-22T09:42:25.358Z"
  },
  "aihepyynnot.md": {
-  "sha": "2c581ffbece63667",
-  "aika": "2026-11-18T13:09:11.022Z"
+  "sha": "cb6ae66432a85e9d",
+  "aika": "2026-11-22T10:06:36.648Z"
  },
  "aiheet/latausruutu.md": {
   "sha": "368e948a31209ee0",
@@ -258,5 +258,9 @@
  "aiheet/noston-kuvat.md": {
   "sha": "52bd0bee77959c27",
   "aika": "2026-11-21T23:16:28.508Z"
+ },
+ "aiheet/ohjain.md": {
+  "sha": "1c5911b0a7b0f2e1",
+  "aika": "2026-11-22T10:09:12.917Z"
  }
 }

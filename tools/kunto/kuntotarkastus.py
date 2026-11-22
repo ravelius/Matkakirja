@@ -2,8 +2,10 @@
 """TALON KUNTOTARKASTUS (omistaja 12.11.2026 klo 08.5x, KK 08.57; suunnitelma
 scratchpad/keskustelukanava/suunnitelmat/20261112-kuntotarkastus.md). Mittaa, ei kysy.
 
-Ajo kerran päivässä klo 06.30 ajastetulla Sonnet-sessiolla (scheduled task matkakirja-kuntotarkastus):
+Ajo kerran päivässä klo 06.30 (launchd fi.matkakirja.kunto-paiva, PT-3; ennen ajastettu Sonnet-sessio):
   python3 -I kuntotarkastus.py [--viikko PROS --nollaus ISO] [--kirjaa]
+Pikatila 10 min välein (launchd fi.matkakirja.kunto, PT-3): --pika, --tulosta, --posti, --lahetetty, --kuittaa;
+katso lohko PIKATARKISTUS alempana.
 Tulostaa KK:lle menevän viestin (≤ 15 riviä). --kirjaa lisää päivän rivin historiaan (yksi rivi per päivä;
 saman päivän uusinta korvaa rivin). Vain luku: ei muuta mitään muuta.
 
@@ -300,12 +302,13 @@ def mittaa(a):
     return nyt_l, L
 
 
-def vahdit_puuttuu(teksti):
+def vahdit_puuttuu(teksti, ladatut=None):
     """VAHDIT.md:n (origin/main) rivit '- tyyppi | tunniste | omistaja | kuvaus' → lista puuttuvista 'omistaja:tunniste'."""
     rivit = [r[2:].split("|") for r in (teksti or "").splitlines() if r.startswith("- ") and r.count("|") >= 3]
     if not rivit:
         return None
-    ladatut = subprocess.run(["launchctl", "list"], capture_output=True, text=True).stdout
+    if ladatut is None:
+        ladatut = subprocess.run(["launchctl", "list"], capture_output=True, text=True).stdout
     puuttuu = []
     for osat in rivit:
         tyyppi, tunniste, omistaja = (x.strip() for x in osat[:3])
@@ -339,12 +342,754 @@ def lue_historia():
         return []
 
 
+# ---------------------------------------------------------------------------------------------------------------
+# PIKATARKISTUS (PT-3; suunnitelma scratchpad/keskustelukanava/suunnitelmat/20261122-tyon-alla-nakyma.md luku 4;
+# KK:N PÄÄTÖS 22.11. 11.17, omistaja P-261122-12: kokonaisuus tarkistetaan, kooste 3 h välein).
+#   --pika                 vain lukee (ei git fetchiä, ei mallia), alle 5 s; laskee L1–L14 ja K1–K13, kirjoittaa
+#                          _kunto/kunto-nyt.json ja ylläpitää _kunto/viat.tsv:tä; klo 09/12/15/18/21 ensimmäinen ajo
+#                          tasatunnin jälkeen lisää rivin _kunto/kooste.tsv:hen.
+#   --tulosta              ≤ 8 riviä KK:lle (punaiset ja keltaiset). Ilman --pika lukee viimeisimmän kunto-nyt.json:n.
+#   --posti                1–4 riviä Postivahdille ("KUNTO OK HH.MM · levy N Gi" tai valmiit "→ X: …" -rivit);
+#                          sama viesti enintään kerran 3 tunnissa (tila _kunto/posti-tila.json).
+#   --lahetetty ID [ID…]   Postivahti merkitsee rivin lähetetyksi (ID on rivin lopun suluissa: "(kunto L4-ÄÄ)").
+#   --kuittaa T "teksti"   KK kirjaa kuittauksen kunto-nyt.json:iin ja viat.tsv:n avoimelle riville.
+# Tarkistus, jonka lähde puuttuu, saa värin "ei mitattu" eikä kaada ajoa. Tiedostot kirjoitetaan .tmp → os.replace.
+# Odotetut tulevat lähteet: _kunto/kiintio.json (Postivahti-1: {"viikko": prosentti, "nollaus": ISO, "ikkuna5h": prosentti}),
+# _kunto/viestiraja.log (PT-4: rivi per epäonnistunut lähetys, alussa "YYYY-MM-DD HH:MM" tai "HH.MM").
+# ---------------------------------------------------------------------------------------------------------------
+import fcntl
+import time
+import urllib.request
+
+KUNTO = os.path.dirname(HIST)
+NYT_JSON = f"{KUNTO}/kunto-nyt.json"
+VIAT = f"{KUNTO}/viat.tsv"
+KOOSTE = f"{KUNTO}/kooste.tsv"
+POSTI_TILA = f"{KUNTO}/posti-tila.json"
+KIINTIO = f"{KUNTO}/kiintio.json"
+VIESTIRAJA = f"{KUNTO}/viestiraja.log"
+SESSIOT = os.path.expanduser("~/.claude/sessions")
+JUNA_LOG = "/Users/Shared/Claude/proto-3d/lokit/kaannospalvelu/juna.log"
+SIVU = "/Users/Shared/Claude/proto-3d/jako/index.html"
+SIVU_URL = "http://127.0.0.1:8743/"
+KOOTTU = f"{LINKKI}/seuraava-koottu.txt"
+LINKKI_NRO = f"{JU}/linkki-224-numero.txt"
+LUKOT = ["/tmp/matkakirja-ipad.lukko", "/tmp/ju-laite.lukko"]
+POYTA = f"{REPO}/scratchpad/keskustelukanava/poyta.md"
+HOOKIT = "/Users/Shared/Claude/hooks"
+KOOSTE_TUNNIT = (9, 12, 15, 18, 21)
+VALI_POSTI = 3 * 3600
+KK_SAA = {"K1", "K3", "K4", "K8", "K9", "K10", "K13"}  # talon viat, jotka menevät KK:lle suoraan (luku 4.4)
+
+# Session nimi (ennen " (") → työlistan tekijälyhenne. Sama nimen luku kuin hooks/odottajat-vahti.py:n rooli().
+NIMI_LYH = {
+    "PÄÄTOIMITTAJA": "PT", "CHAT": "KK", "KESKUSTELUKANAVA": "KK", "Julkaisija": "JU", "Natiiviseppä": "NS",
+    "Natiivi-UI": "NUI", "Pelikoodari": "PK", "Valoseppä": "VS", "Karttaseppä": "KS", "Lavastaja": "LAV",
+    "Sisältökirjuri": "SK", "Äänittäjä": "ÄÄ", "TARKASTAJA": "TARK", "Postivahti": "PV", "KIRJURI": "KIR",
+    "Kirjuri": "KIR", "SUUNNITTELU": "SUUNNITTELU", "Linssiseppä": "LS", "Laitetestaaja": "LT",
+}
+TUNNETUT = set(NIMI_LYH.values()) | {"Codex"}
+ILMAN_SESSIOTA = {"Codex"}             # tekijä, jolla ei ole Claude-sessiota
+PALVELUROOLIT = {"KK", "PV", "KIR", "TARK"}  # eivät tee työlistan rivejä; L4/L5/L9 eivät koske
+TYOROOLIT = {"JU", "NS", "NUI", "PK", "VS", "KS", "LAV", "SK", "ÄÄ"}  # L9 jonon vajaus
+AVOIN = ("työn alla", "jonossa", "odottaa")
+VARIT = ("punainen", "keltainen", "vihreä", "ei mitattu")
+
+
+def _lue_json(p, oletus=None):
+    try:
+        with open(p, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return oletus
+
+
+def _kirjoita(p, teksti):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p + ".tmp", "w", encoding="utf-8") as f:
+        f.write(teksti)
+    os.replace(p + ".tmp", p)
+
+
+def _lukko():
+    os.makedirs(KUNTO, exist_ok=True)
+    h = open(f"{KUNTO}/.lukko", "w")
+    fcntl.flock(h, fcntl.LOCK_EX)
+    return h
+
+
+def _hhmm(t):
+    return t.strftime("%H.%M")
+
+
+def _mtime(p):
+    try:
+        return os.path.getmtime(p)
+    except OSError:
+        return None
+
+
+def _elossa(pid):
+    try:
+        os.kill(int(pid), 0)
+        return True
+    except PermissionError:
+        return True
+    except (OSError, ValueError):
+        return False
+
+
+def _num(x, oletus=9999):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return oletus
+
+
+def lue_sessiot(hetki):
+    """{lyhenne: {"tila", "min", "nimi"}} ~/.claude/sessions/*.json:sta (odottajat-vahti.py:n tapa); sama rooli
+    useaan kertaan → uusin updatedAt. Kuolleen PID:n tiedosto ohitetaan."""
+    out = {}
+    for p in glob.glob(os.path.join(SESSIOT, "*.json")):
+        d = _lue_json(p, {}) or {}
+        nimi = str(d.get("name") or "").split(" (")[0].strip()
+        if not nimi or (d.get("pid") and not _elossa(d["pid"])):
+            continue
+        lyh = NIMI_LYH.get(nimi, nimi)
+        alku = (d.get("statusUpdatedAt") or 0) / 1000.0
+        x = {"tila": str(d.get("status", "")), "min": int((hetki - alku) / 60) if alku else 0, "nimi": nimi,
+             "paiv": d.get("updatedAt") or 0}
+        if lyh not in out or x["paiv"] > out[lyh]["paiv"]:
+            out[lyh] = x
+    return out
+
+
+def jonoloki_hanta(nyt_l, minuutit, tavua=200_000):
+    """[(hetki, rivi)] jonolokin lopusta viimeisiltä `minuutit` minuutilta (lokissa vain HH.MM; vuorokausiraja kuten macloki)."""
+    try:
+        with open(MACLOKI, "rb") as f:
+            f.seek(0, 2)
+            koko = f.tell()
+            f.seek(max(0, koko - tavua))
+            rivit = f.read().decode("utf-8", "replace").splitlines()
+    except OSError:
+        return None
+    out, paiva, edel = [], nyt_l.date(), None
+    for r in reversed(rivit):
+        m = re.match(r"(\d\d)\.(\d\d) ", r)
+        if not m or int(m.group(1)) > 23:
+            continue
+        t = dt.time(int(m.group(1)), int(m.group(2)))
+        if edel is not None and t > edel:
+            paiva -= dt.timedelta(days=1)
+        edel = t
+        hetki = dt.datetime.combine(paiva, t)
+        if hetki > nyt_l + dt.timedelta(minutes=1):  # huomisen näköinen = eiliseltä
+            hetki -= dt.timedelta(days=1)
+        if hetki < nyt_l - dt.timedelta(minutes=minuutit):
+            break
+        out.append((hetki, r))
+    return out
+
+
+def lukot():
+    """[(polku, pid, kuka, elossa)] Julkaisijan ajolukoista."""
+    out = []
+    for p in LUKOT:
+        if not os.path.isdir(p):
+            continue
+        try:
+            kuka = open(f"{p}/kuka", encoding="utf-8", errors="replace").read().strip()
+        except OSError:
+            kuka = ""
+        try:
+            pid = open(f"{p}/pid", encoding="utf-8").read().strip()
+        except OSError:
+            osat = kuka.split()
+            pid = osat[1] if len(osat) > 1 and osat[1].isdigit() else ""
+        out.append((p, pid, kuka, _elossa(pid) if pid else None))
+    return out
+
+
+def T(tunnus, nimi, vari, luku, selite, kenelle, **muut):
+    return {"tunnus": tunnus, "nimi": nimi, "vari": vari, "luku": luku, "selite": selite, "kenelle": kenelle, **muut}
+
+
+def lista_tarkistukset(rivit, ses, loki, lukko, nyt_l, hetki):
+    """L1–L14 (luku 4.2)."""
+    out = []
+    tyon_alla = [x for x in rivit if x.get("tila") == "työn alla"]
+    tekijan = {}
+    for x in rivit:
+        if x.get("tekija"):
+            tekijan.setdefault(str(x["tekija"]), []).append(x)
+    ota = lambda xs, n=3: "; ".join(str(x.get("otsikko", ""))[:40] for x in xs[:n])
+
+    # L1 työn alla ilman tekijää
+    l1 = [x for x in tyon_alla if not str(x.get("tekija") or "").strip()]
+    out.append(T("L1", "Työn alla ilman tekijää", "punainen" if l1 else "vihreä", len(l1), ota(l1), ["PT"]))
+    # L2 roolilla kaksi työn alla
+    l2 = {t: xs for t, xs in tekijan.items() if sum(1 for x in xs if x.get("tila") == "työn alla") > 1}
+    out.append(T("L2", "Roolilla kaksi työn alla", "punainen" if l2 else "vihreä", len(l2),
+                 ", ".join(f"{t} {sum(1 for x in xs if x.get('tila') == 'työn alla')}" for t, xs in l2.items()), ["PT"]))
+    # L3 tekijä ei ole yksi tunnettu lyhenne (avoimet rivit)
+    l3 = sorted({str(x.get("tekija")) for x in rivit if x.get("tila") in AVOIN and x.get("tekija")
+                 and str(x.get("tekija")) not in TUNNETUT})
+    out.append(T("L3", "Tekijä ei ole tunnettu lyhenne", "punainen" if l3 else "vihreä", len(l3), ", ".join(l3)[:120], ["PT"]))
+
+    # roolin ajo Julkaisijan jonossa: jonolokin rivi "HH.MM [AJO ]<LYH> …" 30 min sisällä tai lukon kuka-kentässä
+    def ajossa(lyh, minuutit=30):
+        raja = nyt_l - dt.timedelta(minutes=minuutit)
+        for h, r in loki or []:
+            m = re.match(r"\d\d\.\d\d (?:AJO )?(\S+) ", r)
+            if h >= raja and m and m.group(1) == lyh:
+                return True
+        return any(re.search(r"(^|[\s-])%s(\s|$)" % re.escape(lyh), " ".join(k.split()[3:])) for _, _, k, _ in lukko)
+
+    # L4 työn alla, rooli levossa yli 30 min, ei ajoa
+    l4, viestit = [], []
+    for x in tyon_alla:
+        t = str(x.get("tekija") or "")
+        s = ses.get(t)
+        if not t or t in PALVELUROOLIT or t in ILMAN_SESSIOTA or not s or s["tila"] != "idle" or s["min"] < 30:
+            continue
+        if loki is not None and ajossa(t):
+            continue
+        l4.append(f"{t} {s['min']} min")
+        otsikko = str(x.get("otsikko", ""))[:90]
+        viestit.append({"id": f"L4-{t}", "kenelle": t, "teksti": f"Jatka: {otsikko}"})
+        if s["min"] >= 60:
+            viestit.append({"id": f"L4-PT-{t}", "kenelle": "PT",
+                            "teksti": f"KUNTO L4: {t} levossa {s['min']} min, rivi työn alla: {otsikko[:60]}"})
+    out.append(T("L4", "Työn alla, rooli levossa yli 30 min", "punainen" if l4 else "vihreä", len(l4), ", ".join(l4),
+                 sorted({v["kenelle"] for v in viestit}) or ["rooli", "PT"], viestit=viestit))
+    # L5 rooli töissä yli 20 min ilman työn alla -riviä ("tekee muuta kuin rivinsä" ei mitattavissa)
+    tyossa_t = {str(x.get("tekija")) for x in tyon_alla}
+    l5 = [f"{r} {s['min']} min" for r, s in ses.items() if s["tila"] == "busy" and s["min"] >= 20
+          and r not in PALVELUROOLIT and r in TUNNETUT and r not in tyossa_t]
+    out.append(T("L5", "Rooli töissä ilman työn alla -riviä", "punainen" if l5 else "vihreä", len(l5),
+                 ", ".join(l5) + ("" if l5 else "(osa 'tekee muuta kuin rivinsä' ei mitattu)"), ["PT"]))
+    # L6 ajo jonossa, ei riviä työn alla (punainen vasta, kun vika on kestänyt 10 min: katso kesto_rajat)
+    if loki is None:
+        out.append(T("L6", "Ajo jonossa ilman työn alla -riviä", "ei mitattu", None, "jonoloki ei luettavissa", ["PT"]))
+    else:
+        roolit = set()
+        for h, r in loki:
+            m = re.match(r"\d\d\.\d\d (?:AJO )?(\S+) ", r)
+            if m and h >= nyt_l - dt.timedelta(minutes=30) and m.group(1) in TUNNETUT - {"JU", "PT", "KK"}:
+                roolit.add(m.group(1))
+        l6 = sorted(r for r in roolit if r not in tyossa_t)
+        out.append(T("L6", "Ajo jonossa ilman työn alla -riviä", "punainen" if l6 else "vihreä", len(l6), ", ".join(l6),
+                     ["PT"], punainen_vasta_min=10))
+    # jonot
+    jonot = {t: sorted((x for x in xs if x.get("tila") == "jonossa"), key=lambda x: (_num(x.get("jarj")), -_num(x.get("ts"), 0)))
+             for t, xs in tekijan.items()}
+    # L7 jonon kaksi ensimmäistä samalla paikalla
+    l7 = [t for t, j in jonot.items() if len(j) >= 2 and _num(j[0].get("jarj")) == _num(j[1].get("jarj"))]
+    out.append(T("L7", "Jonon kaksi ensimmäistä samalla paikalla", "keltainen" if l7 else "vihreä", len(l7), ", ".join(sorted(l7)), ["KK"]))
+    # L8 VIKA-rivi ei jonon alussa
+    l8 = []
+    for t, j in jonot.items():
+        vika = [i for i, x in enumerate(j) if str(x.get("otsikko", "")).upper().startswith("VIKA")]
+        muu = [i for i, x in enumerate(j) if i not in vika]
+        if vika and muu and max(vika) > min(muu):
+            l8.append(t)
+    out.append(T("L8", "VIKA-rivi ei jonon alussa", "keltainen" if l8 else "vihreä", len(l8), ", ".join(sorted(l8)), ["KK"]))
+    # L9 jono vajaa (alle kaksi aloitettavaa)
+    l9 = [f"{t} {len(jonot.get(t, []))}" for t in sorted(TYOROOLIT) if t in ses and len(jonot.get(t, [])) < 2]
+    out.append(T("L9", "JONO VAJAA (alle 2 aloitettavaa)", "keltainen" if l9 else "vihreä", len(l9), ", ".join(l9), ["KK"]))
+    # L10 kärkirivi työn alla tai jonon ensimmäisenä ilman omistajalle-tekstiä
+    ehd = tyon_alla + [j[0] for j in jonot.values() if j]
+    l10 = [x for x in ehd if x.get("karki") and not str(x.get("omistajalle") or "").strip()]
+    out.append(T("L10", "Kärkirivi ilman omistajalle-tekstiä", "keltainen" if l10 else "vihreä", len(l10), ota(l10, 2), ["KK"]))
+    # L11 tila ja vaihe ristiriidassa
+    l11 = [x for x in rivit if (x.get("tila") in ("tehty", "valmis") and x.get("omistaja_vaihe") in ("kesken", "ei aloitettu"))
+           or (x.get("tila") == "jonossa" and x.get("omistaja_vaihe") == "valmis")]
+    out.append(T("L11", "Tila ja vaihe ristiriidassa", "punainen" if l11 else "vihreä", len(l11), ota(l11, 2), ["PT"]))
+    # L12 sivun työosio vanhempi kuin työlista yli 3 min
+    ms, mt = _mtime(SIVU), _mtime(TYOLISTA)
+    if ms is None or mt is None:
+        out.append(T("L12", "Sivu vanhempi kuin työlista", "ei mitattu", None, "sivu tai työlista puuttuu", ["JU"]))
+    else:
+        ero = round((mt - ms) / 60)
+        pun = ero > 3 and hetki - mt > 180
+        out.append(T("L12", "Sivu vanhempi kuin työlista", "punainen" if pun else "vihreä", max(ero, 0),
+                     f"sivu {_hhmm(dt.datetime.fromtimestamp(ms))}, lista {_hhmm(dt.datetime.fromtimestamp(mt))}", ["JU"]))
+    # L13 ajo jonossa ilman työlistan riviä: vaatii jonoloki-rivin kentän RIVI (JU-4)
+    rivilliset = [r for _, r in (loki or []) if " RIVI " in r or "RIVI=" in r]
+    if not rivilliset:
+        out.append(T("L13", "Ajo ilman työlistan riviä", "ei mitattu", None,
+                     "jonoloki ei vielä kirjaa rivin otsikkoa (JU-4)", ["JU"]))
+    else:
+        otsikot = {str(x.get("otsikko", "")) for x in rivit}
+        ilman = [r for r in rivilliset if not any(o and o in r for o in otsikot)]
+        out.append(T("L13", "Ajo ilman työlistan riviä", "keltainen" if ilman else "vihreä", len(ilman), ilman[0][:60] if ilman else "", ["JU"]))
+    # L14 kirjastorivi ilman palaa (pala ilman riviä vaatii palaluettelon: PT-2/KK-3)
+    l14 = [x for x in rivit if x.get("tila") not in ("valmis",) and "kirjasto" in str(x.get("otsikko", "")).lower()
+           and not x.get("pala")]
+    l14 += [x for x in rivit if x.get("pala") and not x.get("paketti")]
+    out.append(T("L14", "Kirjastorivi ilman palaa", "keltainen" if l14 else "vihreä", len(l14),
+                 ota(l14, 2) + " (pala ilman riviä: ei mitattu ennen PT-2:ta)", ["PT"]))
+    return out
+
+
+def talo_tarkistukset(rivit, ses, loki, lukko, nyt_l, hetki, ladatut, edellinen):
+    """K1–K13 (luku 4.3)."""
+    out = []
+    agentit = {}
+    for r in ladatut.splitlines()[1:]:
+        o = r.split("\t")
+        if len(o) == 3:
+            agentit[o[2]] = (o[0], o[1])
+    paiva = 8 <= nyt_l.hour < 22
+
+    # K1 junan kulku; juna on pysyvällä tauolla (launchd palauttaa 78) → "tauolla", ei punaista
+    try:
+        with open(JUNA_LOG, "rb") as f:
+            f.seek(0, 2)
+            f.seek(max(0, f.tell() - 4000))
+            viim = f.read().decode("utf-8", "replace").strip().splitlines()[-1]
+    except (OSError, IndexError):
+        viim = None
+    JUNA_AGENTIT = ("fi.matkakirja.juna", "fi.matkakirja.juna-vahti")
+    puuttuu = [a for a in JUNA_AGENTIT if a not in agentit]
+    # tauko: juna.login viimeisin rivi "tauko …" tai agentti palauttaa 78 (EX_CONFIG); tauolla agentin puuttuminen ei ole vika
+    tauko = (viim is not None and "tauko" in viim.lower()) or agentit.get("fi.matkakirja.juna", ("", ""))[1] == "78"
+    if tauko:
+        tila = "ladattu" if not puuttuu else "ei ladattuna: " + ", ".join(puuttuu)
+        out.append(T("K1", "Junan kulku", "vihreä", "tauolla", f"juna pysyvällä tauolla (launchd {tila}); ei mitata",
+                     ["JU", "KK"], tauolla=True))
+    elif puuttuu:
+        out.append(T("K1", "Junan kulku", "punainen", len(puuttuu), "agentti ei ladattuna: " + ", ".join(puuttuu), ["JU", "KK"]))
+    elif viim is None:
+        out.append(T("K1", "Junan kulku", "ei mitattu", None, "juna.log puuttuu", ["JU", "KK"]))
+    else:
+        ika = round((hetki - (_mtime(JUNA_LOG) or hetki)) / 60)
+        pun = paiva and ika > 150
+        out.append(T("K1", "Junan kulku", "punainen" if pun else "vihreä", ika, f"viimeisin rivi {ika} min sitten", ["JU", "KK"]))
+
+    # K2 valmiit odottavat versiota
+    try:
+        koottu = [r for r in open(KOOTTU, encoding="utf-8", errors="replace").read().splitlines() if r.strip()]
+        nro = (open(LINKKI_NRO, encoding="utf-8").read().split() or ["?"])[0]  # "228 0abf21e89"
+        aika = _mtime(f"{LINKKI}/224.{nro}.aika")
+    except OSError:
+        koottu, aika = None, None
+    if koottu is None or aika is None:
+        out.append(T("K2", "Valmiit odottavat versiota", "ei mitattu", None, "seuraava-koottu.txt tai linkin aika puuttuu", ["KK"]))
+    else:
+        h = round((hetki - aika) / 3600, 1)
+        kelt = bool(koottu) and paiva and h > 6
+        out.append(T("K2", "Valmiit odottavat versiota", "keltainen" if kelt else "vihreä", len(koottu),
+                     f"{len(koottu)} riviä odottaa; viimeisin linkki 224.{nro} {h} h sitten", ["KK"]))
+
+    # K3 ajojono: JUMI tai yli 60 min odotus 30 min sisällä → punainen; muut KK-HÄLYTYKSET → keltainen; kuollut lukko → punainen
+    if loki is None:
+        out.append(T("K3", "Ajojono", "ei mitattu", None, "jonoloki ei luettavissa", ["JU", "KK"]))
+    else:
+        raja = nyt_l - dt.timedelta(minutes=30)
+        hal = [r for h, r in loki if h >= raja and ("KK-HÄLYTYS" in r or "HÄLYTYS JUMI" in r) and "KOE" not in r]
+        jumi = [r for r in hal if "JUMI" in r or "odottanut yli 60 min" in r]
+        kuolleet = [f"{os.path.basename(p)} PID {pid}" for p, pid, _, e in lukko if e is False]
+        if jumi or kuolleet:
+            vari, sel = "punainen", "; ".join(kuolleet + [r[6:90] for r in jumi[:2]])
+        elif hal:
+            vari, sel = "keltainen", f"{len(hal)} KK-hälytystä 30 min sisällä (menevät jo KK:lle): {hal[0][6:80]}"
+        else:
+            vari, sel = "vihreä", "ei hälytyksiä 30 min; lukot " + (", ".join(f"{os.path.basename(p)} elossa" for p, *_ in lukko) or "vapaat")
+        out.append(T("K3", "Ajojono", vari, len(jumi) + len(kuolleet) + len(hal), sel, ["JU", "KK"]))
+
+    # K4 roolien lepo: waiting yli 30 min; rooli, jolla rivi työn alla mutta ei sessiota
+    odott = [f"{r} {s['min']} min" for r, s in ses.items() if s["tila"] == "waiting" and s["min"] >= 30]
+    tyossa_t = {str(x.get("tekija")) for x in rivit if x.get("tila") == "työn alla" and x.get("tekija")}
+    ilman = sorted(t for t in tyossa_t if t not in ses and t not in ILMAN_SESSIOTA and t in TUNNETUT)
+    out.append(T("K4", "Roolien lepo", "punainen" if odott or ilman else "vihreä", len(odott) + len(ilman),
+                 ", ".join(["odottaa " + x for x in odott] + ["ei sessiota " + x for x in ilman]), ["PT", "KK"]))
+
+    # K5 vahdit: VAHDIT.md vs. ajossa; luettelosta puuttuvat käynnissä olevat; asennetun hookin ero repoon
+    teksti = git("show", "origin/main:tools/kunto/VAHDIT.md")
+    puuttuu = vahdit_puuttuu(teksti, ladatut)
+    if puuttuu is not None and tauko:  # tauolla olevan junan agentit eivät ole puuttuvia vahteja
+        puuttuu = [p for p in puuttuu if p.split(":", 1)[1] not in JUNA_AGENTIT]
+    if puuttuu is None:
+        out.append(T("K5", "Vahdit", "ei mitattu", None, "VAHDIT.md puuttuu", ["PT", "JU"]))
+    else:
+        tunnisteet = {os.path.basename(r[2:].split("|")[1].strip()) for r in teksti.splitlines()
+                      if r.startswith("- ") and r.count("|") >= 3}
+        ps = subprocess.run(["pgrep", "-fl", "vahti"], capture_output=True, text=True).stdout
+        kaynnissa = set(re.findall(r"([\w.-]*vahti[\w.-]*\.(?:zsh|sh|py))", ps))
+        omat = {a for a in agentit if a.startswith(("fi.matkakirja.", "app.matkakirja."))}
+        luetteloton = sorted((kaynnissa - tunnisteet) | (omat - tunnisteet))
+        hookit = []
+        try:
+            puu = {r.split("\t")[1].rsplit("/", 1)[1]: r.split()[2] for r in git("ls-tree", "origin/main", "tools/hooks/").splitlines()}
+            asennetut = [n for n in puu if os.path.isfile(f"{HOOKIT}/{n}")]
+            if asennetut:
+                hashit = git("hash-object", *[f"{HOOKIT}/{n}" for n in asennetut]).split()
+                hookit = [n for n, hh in zip(asennetut, hashit) if hh != puu[n]]
+        except (IndexError, ValueError):
+            pass
+        kenelle = sorted({p.split(":")[0] for p in puuttuu} | ({"PT"} if hookit else set())) or ["PT", "JU"]
+        osat = (["puuttuu " + ", ".join(p.split(":", 1)[1] for p in puuttuu)] if puuttuu else []) + \
+               (["asennettu hook eroaa reposta: " + ", ".join(hookit)] if hookit else []) + \
+               (["luettelosta puuttuu " + ", ".join(luetteloton)] if luetteloton else [])
+        vari = "punainen" if puuttuu or hookit else ("keltainen" if luetteloton else "vihreä")
+        # viestit omistajittain: kukin saa vain omat puuttuvansa; PT myös hookien eron
+        viestit = []
+        for om in sorted({p.split(":")[0] for p in puuttuu} | ({"PT"} if hookit else set())):
+            omat_p = [p.split(":", 1)[1] for p in puuttuu if p.split(":")[0] == om]
+            teksti = "; ".join((["vahti ei käynnissä: " + ", ".join(omat_p)] if omat_p else []) +
+                               (["asennettu hook eroaa reposta: " + ", ".join(hookit)] if hookit and om == "PT" else []))
+            if om in TUNNETUT:
+                viestit.append({"id": f"K5-{om}", "kenelle": om, "teksti": f"KUNTO K5: {teksti} (tools/kunto/VAHDIT.md)"})
+        out.append(T("K5", "Vahdit", vari, len(puuttuu) + len(hookit) + len(luetteloton), "; ".join(osat)[:300], kenelle,
+                     viestit=viestit))
+
+    # K6 Postivahdin kirjaus _kunto/kiintio.json
+    mk = _mtime(KIINTIO)
+    if mk is None:
+        out.append(T("K6", "Postivahti", "ei mitattu", None, "kiintio.json puuttuu (Postivahti-1)", ["PT"]))
+    else:
+        ika = round((hetki - mk) / 60)
+        out.append(T("K6", "Postivahti", "punainen" if ika > 30 else "vihreä", ika, f"kirjaus {ika} min sitten", ["PT"]))
+
+    # K7 Kirjuri: päivän tapahtumaloki uudempi kuin poyta.md yli 30 min
+    ml, mp = _mtime(f"{KK_ARKISTO}/tapahtumat-{nyt_l:%Y%m%d}.tsv"), _mtime(POYTA)
+    if ml is None or mp is None:
+        out.append(T("K7", "Kirjuri", "ei mitattu", None, "päivän tapahtumaloki tai poyta.md puuttuu", ["PT"]))
+    else:
+        ero = round((ml - mp) / 60)
+        out.append(T("K7", "Kirjuri", "punainen" if ero > 30 else "vihreä", max(ero, 0),
+                     f"loki {_hhmm(dt.datetime.fromtimestamp(ml))}, pöytä {_hhmm(dt.datetime.fromtimestamp(mp))}", ["PT"]))
+
+    # K8 viestiraja: 3 epäonnistumista 30 min sisällä
+    try:
+        vr = open(VIESTIRAJA, encoding="utf-8", errors="replace").read().splitlines()[-200:]
+    except OSError:
+        vr = None
+    if vr is None:
+        out.append(T("K8", "Viestit", "ei mitattu", None, "viestiraja.log puuttuu (PT-4)", ["KK", "PT"]))
+    else:
+        n = 0
+        for r in vr:
+            m = re.match(r"(\d{4}-\d\d-\d\d)[ T](\d\d)[:.](\d\d)", r) or re.match(r"()(\d\d)\.(\d\d) ", r)
+            if not m:
+                continue
+            pv = dt.date.fromisoformat(m.group(1)) if m.group(1) else nyt_l.date()
+            h = dt.datetime.combine(pv, dt.time(int(m.group(2)), int(m.group(3))))
+            if dt.timedelta(0) <= nyt_l - h <= dt.timedelta(minutes=30):
+                n += 1
+        out.append(T("K8", "Viestit", "punainen" if n >= 3 else "vihreä", n, f"{n} epäonnistunutta lähetystä 30 min", ["KK", "PT"]))
+
+    # K9 levy
+    st = os.statvfs("/System/Volumes/Data")
+    gi = round(st.f_bavail * st.f_frsize / 2**30)
+    vari = "punainen" if gi < 100 else ("keltainen" if gi < 110 else "vihreä")
+    out.append(T("K9", "Levy", vari, gi, f"{gi} Gi vapaana (raja 110 / 100)", ["JU", "KK"]))
+
+    # K10 kiintiö Postivahdin kirjauksesta
+    k = _lue_json(KIINTIO)
+    try:
+        viikko = float(k["viikko"])
+        loppu = dt.datetime.fromisoformat(str(k["nollaus"]))
+        if loppu.tzinfo is None:
+            loppu = loppu.astimezone()
+        osuus = (dt.datetime.now(dt.timezone.utc) - (loppu - dt.timedelta(days=7))).total_seconds() / (7 * 86400)
+        pun = viikko >= 95 or (viikko > 50 and osuus > 0 and viikko / 100 > 1.15 * osuus)
+        out.append(T("K10", "Kiintiö", "punainen" if pun else "vihreä", viikko,
+                     f"viikko {viikko:.0f} %, aikaa kulunut {100 * osuus:.0f} %", ["KK"]))
+    except (TypeError, KeyError, ValueError):
+        out.append(T("K10", "Kiintiö", "ei mitattu", None, "kiintio.json puuttuu tai ilman kenttiä viikko ja nollaus", ["KK"]))
+
+    # K11 KK itse: waiting yli 10 min (konteksti ei mitattu: aloituslukemat.json kertoo vain aloituslukeman)
+    kk = ses.get("KK")
+    if kk is None:
+        out.append(T("K11", "KK itse", "punainen", None, "KK:n sessiota ei löydy", ["PT"]))
+    else:
+        pun = kk["tila"] == "waiting" and kk["min"] >= 10
+        out.append(T("K11", "KK itse", "punainen" if pun else "vihreä", kk["min"],
+                     f"KK {kk['tila']} {kk['min']} min (konteksti ei mitattu)", ["PT"]))
+
+    # K12 sivu ja palvelin
+    try:
+        with urllib.request.urlopen(SIVU_URL, timeout=2) as v:
+            vastaa = v.status == 200
+    except Exception:  # noqa: BLE001 – mikä tahansa verkkovirhe = ei vastaa
+        vastaa = False
+    osat = [] if "fi.matkakirja.jako-palvelin" in agentit else ["jako-palvelin ei ladattuna"]
+    if not vastaa:
+        osat.append("sivu ei vastaa (127.0.0.1:8743)")
+    tyo = "fi.matkakirja.tyo-osio" in agentit
+    vari = "punainen" if osat else ("vihreä" if tyo else "keltainen")
+    out.append(T("K12", "Sivu ja palvelin", vari, int(vastaa),
+                 "; ".join(osat) or ("sivu vastaa" + ("" if tyo else "; tyo-osio-agentti ei vielä ladattuna (JU-2)")), ["JU"]))
+
+    # K13 tarkistus itse: edellisen kunto-nyt.json:n ikä tämän ajon alkaessa
+    try:
+        ed = dt.datetime.fromisoformat(edellinen["aikaleima"]).timestamp()
+        ika = round((hetki - ed) / 60)
+        out.append(T("K13", "Tarkistus itse", "punainen" if ika > 30 else "vihreä", ika,
+                     f"edellinen tarkistus {ika} min sitten", ["KK"]))
+    except (TypeError, KeyError, ValueError):
+        out.append(T("K13", "Tarkistus itse", "ei mitattu", None, "ensimmäinen ajo (ei edellistä kunto-nyt.json:ia)", ["KK"]))
+    return out
+
+
+# --- viat.tsv: tunnus, tila (auki/kiinni), alku, loppu, kesto_min, kuittaus, selite ---------------------------
+VIAT_KENTAT = ["tunnus", "tila", "alku", "loppu", "kesto_min", "kuittaus", "selite"]
+AIKA = "%Y-%m-%d %H.%M"
+
+
+def lue_viat():
+    try:
+        return list(csv.DictReader(open(VIAT, encoding="utf-8"), delimiter="\t"))
+    except OSError:
+        return []
+
+
+def kirjoita_viat(viat):
+    import io
+    b = io.StringIO()
+    w = csv.DictWriter(b, fieldnames=VIAT_KENTAT, delimiter="\t", lineterminator="\n", extrasaction="ignore")
+    w.writeheader()
+    w.writerows(viat[-2000:])
+    _kirjoita(VIAT, b.getvalue())
+
+
+def paivita_viat(tarkistukset, nyt_l):
+    """Avaa viat punaisille, sulkee palanneet. Palauttaa avointen rivien sanakirjan {tunnus: rivi}."""
+    viat = lue_viat()
+    auki = {v["tunnus"]: v for v in viat if v.get("tila") == "auki"}
+    for t in tarkistukset:
+        pun = t["vari"] == "punainen"
+        v = auki.get(t["tunnus"])
+        if pun and v is None:
+            v = {"tunnus": t["tunnus"], "tila": "auki", "alku": nyt_l.strftime(AIKA), "loppu": "", "kesto_min": "",
+                 "kuittaus": "", "selite": str(t["selite"])[:160].replace("\t", " ")}
+            viat.append(v)
+            auki[t["tunnus"]] = v
+        elif v is not None and not pun:
+            v["tila"], v["loppu"] = "kiinni", nyt_l.strftime(AIKA)
+            v["kesto_min"] = str(round((nyt_l - dt.datetime.strptime(v["alku"], AIKA)).total_seconds() / 60))
+            del auki[t["tunnus"]]
+        elif v is not None:
+            v["selite"] = str(t["selite"])[:160].replace("\t", " ")
+    kirjoita_viat(viat)
+    return auki, viat
+
+
+def kooste(viat, nyt_l):
+    """Klo 09/12/15/18/21 ensimmäinen ajo tasatunnin jälkeen: rivi kooste.tsv:hen (viat ja pisin vika jaksolla)."""
+    if nyt_l.hour not in KOOSTE_TUNNIT:
+        return
+    avain = f"{nyt_l:%Y-%m-%d}\t{nyt_l.hour:02d}"
+    try:
+        vanhat = open(KOOSTE, encoding="utf-8").read()
+    except OSError:
+        vanhat = "pvm\ttunti\tjakso\tviat\tpisin_min\tpisin\tauki_nyt\n"
+    if any(r.startswith(avain + "\t") for r in vanhat.splitlines()):
+        return
+    loppu = nyt_l.replace(minute=0, second=0, microsecond=0)
+    alku = loppu - dt.timedelta(hours=3)
+    jaksolla = []
+    for v in viat:
+        try:
+            a = dt.datetime.strptime(v["alku"], AIKA)
+            l = dt.datetime.strptime(v["loppu"], AIKA) if v.get("loppu") else nyt_l
+        except (KeyError, ValueError):
+            continue
+        if a < loppu and l > alku:
+            jaksolla.append((round((l - a).total_seconds() / 60), v["tunnus"]))
+    pisin = max(jaksolla, default=(0, "-"))
+    auki = sum(1 for v in viat if v.get("tila") == "auki")
+    rivi = f"{avain}\t{alku:%H.%M}–{loppu:%H.%M}\t{len(jaksolla)}\t{pisin[0]}\t{pisin[1]}\t{auki}\n"
+    _kirjoita(KOOSTE, vanhat + rivi)
+
+
+def pika():
+    alku_t = time.time()
+    nyt_l = dt.datetime.now().astimezone()
+    nyt_n = nyt_l.replace(tzinfo=None)
+    hetki = alku_t
+    edellinen = _lue_json(NYT_JSON)
+    try:
+        rivit = [x for x in json.load(open(TYOLISTA, encoding="utf-8"))["rivit"] if isinstance(x, dict)]
+    except (OSError, ValueError, KeyError, TypeError):
+        rivit = None
+    ses = lue_sessiot(hetki)
+    loki = jonoloki_hanta(nyt_n, 24 * 60)
+    lukko = lukot()
+    ladatut = subprocess.run(["launchctl", "list"], capture_output=True, text=True).stdout
+    tark = []
+    if rivit is None:
+        tark += [T(f"L{i}", "Työlista", "ei mitattu", None, "tyolista.json ei luettavissa", ["PT"]) for i in range(1, 15)]
+        rivit = []
+    else:
+        tark += lista_tarkistukset(rivit, ses, loki, lukko, nyt_n, hetki)
+    tark += talo_tarkistukset(rivit, ses, loki, lukko, nyt_n, hetki, ladatut, edellinen)
+
+    with _lukko():
+        auki, viat = paivita_viat(tark, nyt_n)
+        for t in tark:
+            v = auki.get(t["tunnus"])
+            t["alku"] = v["alku"] if v else None
+            t["kuittaus"] = v["kuittaus"] or None if v else None
+            # punainen vasta, kun vika on kestänyt rajan yli (L6: 10 min); sitä ennen keltainen
+            raja = t.pop("punainen_vasta_min", None)
+            if raja and v and (nyt_n - dt.datetime.strptime(v["alku"], AIKA)).total_seconds() < raja * 60:
+                t["vari"] = "keltainen"
+        kooste(viat, nyt_n)
+        d = {"aikaleima": nyt_l.isoformat(timespec="seconds"), "klo": _hhmm(nyt_l),
+             "kesto_s": round(time.time() - alku_t, 2),
+             "levy_gi": next((t["luku"] for t in tark if t["tunnus"] == "K9"), None),
+             **{v: sum(1 for t in tark if t["vari"] == v) for v in VARIT},
+             "tarkistukset": tark}
+        d["kesto_s"] = round(time.time() - alku_t, 2)
+        _kirjoita(NYT_JSON, json.dumps(d, ensure_ascii=False, indent=1))
+    return d
+
+
+def tulosta(d):
+    """≤ 8 riviä KK:lle."""
+    if not d:
+        print("KUNTO: kunto-nyt.json puuttuu (aja --pika)")
+        return
+    ika = round((time.time() - dt.datetime.fromisoformat(d["aikaleima"]).timestamp()) / 60)
+    vanha = f" · MYÖHÄSSÄ {ika} min" if ika > 30 else ""
+    print(f"KUNTO klo {d['klo']}{vanha}: {d['punainen']} punaista, {d['keltainen']} keltaista, "
+          f"{d['ei mitattu']} ei mitattu · levy {d.get('levy_gi')} Gi")
+    rivit = [t for t in d["tarkistukset"] if t["vari"] == "punainen"] + [t for t in d["tarkistukset"] if t["vari"] == "keltainen"]
+    nayta = rivit[:7] if len(rivit) <= 7 else rivit[:6]
+    for t in nayta:
+        k = f" · kuitattu: {t['kuittaus']}" if t.get("kuittaus") else ""
+        a = f" (vika klo {t['alku'][-5:]} alkaen)" if t.get("alku") else ""
+        print(f"{t['vari']} {t['tunnus']} {t['nimi']}: {t['luku']} – {str(t['selite'])[:110]}{a}{k} → {', '.join(t['kenelle'])}")
+    if len(rivit) > len(nayta):
+        print(f"… ja {len(rivit) - len(nayta)} muuta: {', '.join(t['tunnus'] for t in rivit[len(nayta):])} ({NYT_JSON})")
+
+
+def posti_rivit(d, tila, hetki):
+    """[(id, rivi)] lähetettävät; tila = posti-tila.json ({"lahetetty": {id: aika}, "ensin": {id: aika}})."""
+    lah, ensin = tila.setdefault("lahetetty", {}), tila.setdefault("ensin", {})
+    pun = {t["tunnus"]: t for t in d["tarkistukset"] if t["vari"] == "punainen"}
+    # suljetut viat pois tilasta (sama vika voi taas lähteä heti, kun se avautuu uudelleen)
+    for tila_d in (lah, ensin):
+        for i in list(tila_d):
+            if i == "K13-myöhässä":
+                continue
+            tun = i.split("-")[0] if not i.startswith("KK-") else i.split("-")[1]
+            if tun not in pun:
+                del tila_d[i]
+    ehd = []  # (järjestys, id, rivi)
+    for tun, t in pun.items():
+        sel = str(t["selite"])[:140]
+        if t.get("viestit"):
+            for v in t["viestit"]:
+                ehd.append((2 if v["kenelle"] == "PT" else 3, v["id"], f"→ {v['kenelle']}: {v['teksti']} (kunto {v['id']})"))
+        else:
+            for k in t["kenelle"]:
+                if k == "KK" or k not in TUNNETUT:
+                    continue
+                ehd.append((2 if k == "PT" else 3, f"{tun}-{k}", f"→ {k}: KUNTO {tun} klo {d['klo']}: {t['nimi']}: {sel} (kunto {tun}-{k})"))
+        muut = sorted({v["kenelle"] for v in t.get("viestit") or []} or {k for k in t["kenelle"] if k != "KK" and k in TUNNETUT})
+        mennyt = f" Mennyt myös {', '.join(muut)}:lle." if muut else ""
+        kuittaa = f' Kuittaa: kuntotarkastus.py --kuittaa {tun} "<mitä tehdään>"'
+        if tun in KK_SAA and "KK" in t["kenelle"]:
+            ehd.append((1, f"KK-{tun}", f"→ KK: KUNTO klo {d['klo']}: {t['nimi']}: {sel}.{mennyt}{kuittaa} (kunto KK-{tun})"))
+        elif not t.get("kuittaus"):
+            # PT:lle tai JU:lle mennyt punainen, jota ei ole kuitattu 60 minuutissa → KK:lle
+            ekat = [a for i, a in ensin.items() if i.split("-")[0] == tun]
+            if ekat and hetki - min(ekat) >= 3600:
+                ehd.append((1, f"KK-{tun}", f"→ KK: KUNTO klo {d['klo']}: {t['nimi']}: {sel}. Mennyt {', '.join(muut)}:lle "
+                                            f"klo {time.strftime('%H.%M', time.localtime(min(ekat)))}, ei kuitattu.{kuittaa} (kunto KK-{tun})"))
+    ehd = [(j, i, r) for j, i, r in sorted(ehd) if hetki - float(lah.get(i, 0)) >= VALI_POSTI]
+    return [(i, r) for _, i, r in ehd]
+
+
+def posti(d):
+    hetki = time.time()
+    if not d:
+        print("KUNTO MYÖHÄSSÄ: kunto-nyt.json puuttuu")
+        return
+    ika = round((hetki - dt.datetime.fromisoformat(d["aikaleima"]).timestamp()) / 60)
+    with _lukko():
+        tila = _lue_json(POSTI_TILA, {}) or {}
+        rivit = posti_rivit(d, tila, hetki)
+        _kirjoita(POSTI_TILA, json.dumps(tila, ensure_ascii=False))
+    out = []
+    if ika > 30 and hetki - float(tila.get("lahetetty", {}).get("K13-myöhässä", 0)) >= VALI_POSTI:
+        out.append(f"→ KK: KUNTO MYÖHÄSSÄ (viimeksi klo {d['klo']}, {ika} min sitten): launchd fi.matkakirja.kunto ei aja. "
+                   f"(kunto K13-myöhässä)")
+    out += [r for _, r in rivit]
+    if not out:
+        n = d.get("punainen", 0)
+        print(f"KUNTO OK {d['klo']} · levy {d.get('levy_gi')} Gi" if not n else
+              f"KUNTO {d['klo']} · {n} punaista (jo lähetetty) · levy {d.get('levy_gi')} Gi")
+        return
+    print("\n".join(out[:4]))
+
+
+def lahetetty(idt):
+    hetki = time.time()
+    with _lukko():
+        tila = _lue_json(POSTI_TILA, {}) or {}
+        for i in idt:
+            tila.setdefault("lahetetty", {})[i] = hetki
+            tila.setdefault("ensin", {}).setdefault(i, hetki)
+        _kirjoita(POSTI_TILA, json.dumps(tila, ensure_ascii=False))
+    print("merkitty lähetetyksi: " + ", ".join(idt))
+
+
+def kuittaa(tunnus, teksti):
+    nyt = dt.datetime.now()
+    merkinta = f"{nyt:%H.%M} {teksti}".replace("\t", " ").replace("\n", " ")
+    with _lukko():
+        viat = lue_viat()
+        osui = [v for v in viat if v.get("tunnus") == tunnus and v.get("tila") == "auki"]
+        for v in osui:
+            v["kuittaus"] = merkinta
+        if osui:
+            kirjoita_viat(viat)
+        d = _lue_json(NYT_JSON)
+        if d:
+            for t in d["tarkistukset"]:
+                if t["tunnus"] == tunnus:
+                    t["kuittaus"] = merkinta
+            _kirjoita(NYT_JSON, json.dumps(d, ensure_ascii=False, indent=1))
+    print(f"kuitattu {tunnus}: {merkinta}" + ("" if osui else " (ei avointa vikaa viat.tsv:ssä; kirjattu vain kunto-nyt.json:iin)"))
+
+
+def pika_main(a):
+    if a.kuittaa:
+        kuittaa(a.kuittaa[0], a.kuittaa[1])
+        return
+    if a.lahetetty:
+        lahetetty(a.lahetetty)
+        return
+    d = pika() if a.pika else _lue_json(NYT_JSON)
+    if a.tulosta:
+        tulosta(d)
+    if a.posti:
+        posti(d)
+    if a.pika and not (a.tulosta or a.posti):
+        print(f"KUNTO {d['klo']}: {d['punainen']} punaista, {d['keltainen']} keltaista, {d['ei mitattu']} ei mitattu; "
+              f"{d['kesto_s']} s")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--viikko", type=float, help="viikkorajan käyttö prosentteina (get_usage)")
     ap.add_argument("--nollaus", help="viikkorajan nollaushetki ISO")
     ap.add_argument("--kirjaa", action="store_true")
+    ap.add_argument("--pika", action="store_true", help="L1–L14 ja K1–K13 → _kunto/kunto-nyt.json, viat.tsv, kooste.tsv")
+    ap.add_argument("--tulosta", action="store_true", help="≤ 8 riviä KK:lle (punaiset ja keltaiset)")
+    ap.add_argument("--posti", action="store_true", help="1–4 riviä Postivahdille")
+    ap.add_argument("--lahetetty", nargs="+", metavar="ID", help="Postivahti: rivi lähetetty")
+    ap.add_argument("--kuittaa", nargs=2, metavar=("TUNNUS", "TEKSTI"), help="KK kuittaa vian")
     a = ap.parse_args()
+    if a.pika or a.tulosta or a.posti or a.lahetetty or a.kuittaa:
+        pika_main(a)  # pikatila ei koske historia.csv:hen eikä aja git fetchiä
+        return
     nyt, L = mittaa(a)
     hist = lue_historia()
     paiva = nyt.strftime("%Y-%m-%d")
