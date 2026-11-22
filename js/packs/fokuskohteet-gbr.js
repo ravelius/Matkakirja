@@ -434,7 +434,7 @@ export const FOKUSKOHTEET_GBR = [
       },
       {
         osa: 'tanaan',
-        teksti: 'Nykyään Lontoon pormestarin toimikunta valitsee jalustalle uuden teoksen parin vuoden välein. '
+        teksti: 'Nykyään Lontoon pormestari valitsee toimikunnan ehdotuksesta jalustalle uuden teoksen parin vuoden välein. '
           + 'Pysyvää patsasta sille ei ole tullut vieläkään.',
         kuva: 'tyhja',
       },

@@ -14,7 +14,7 @@ Tehtävä: tehtavat/20261122-sk-6-lontoon-nostot-tarinoiksi-sk (omistaja 22.11. 
 | 2 | tapahtuma | Neljäs jalusta rakennettiin 1840-luvulla kuningas Vilhelm IV:n patsaalle. Rahat loppuivat, eikä patsasta koskaan tehty. Jalusta pysyi tyhjänä yli 150 vuotta. | pylvas (Talbot, valokuva) |
 | 3 | tapahtuma | Jalustalle on sittemmin valittu nykytaideteoksia. Taiteilija Antony Gormley täytti sen kesällä 2009 ihmisillä: jokainen sai seistä jalustalla tunnin. | gormley (valokuva) |
 | 4 | käänne | Noin 35 000 hakijan joukosta valittiin 2 400 tavallista ihmistä. Sadan päivän ajan jalustalla oli yötä päivää joku: yksi tanssi, toinen osoitti mieltä, kolmas ei tehnyt mitään. | osallistuja (valokuva) |
-| 5 | tänään | Nykyään Lontoon pormestarin toimikunta valitsee jalustalle uuden teoksen parin vuoden välein. Pysyvää patsasta sille ei ole tullut vieläkään. | tyhja (valokuva) |
+| 5 | tänään | Nykyään Lontoon pormestari valitsee toimikunnan ehdotuksesta jalustalle uuden teoksen parin vuoden välein. Pysyvää patsasta sille ei ole tullut vieläkään. | tyhja (valokuva) |
 
 Vuosirivit: 1873 isoisän matka; 1841 jalusta rakennettiin; 2009 One & Other. Visa (vastaus jaksossa 2): Miksi luoteiskulman jalusta jäi 1841 tyhjäksi? **Rahat loppuivat kesken** · Patsas putosi · Kuningatar kielsi. Pulun kysymykset: Miksi neljäs jalusta jäi tyhjäksi? · Mitä ihmiset tekivät jalustalla vuonna 2009? · Kuka valitsee jalustan teokset? Otsikko: "Trafalgar Square 1873 — jalusta, jonka rahat loppuivat". Nappi: "Jalusta, jolle nousi 2 400 tavallista ihmistä".
 
@@ -60,4 +60,4 @@ Lehden "nykytaide"-sivun nostossa Wikipedia-linkki (Antony Gormley) oli täkynos
 
 ## 6. KK:n korjaukset 22.11.2026 klo 07.11 (tehty)
 1. Jakso 2: "kuningas Vilhelm IV:n" (myös visan fakta).
-2. Jakso 5 ristiriita korjattu: toimikunta valitsee, pysyvää patsasta ei ole tullut. Pulun kysymys "Kuka valitsee jalustan teokset?" ennallaan, vastaus = pormestarin toimikunta.
+2. Jakso 5 ristiriita korjattu: toimikunta valitsee, pysyvää patsasta ei ole tullut. Pulun kysymys "Kuka valitsee jalustan teokset?" ennallaan, vastaus = pormestari toimikunnan ehdotuksesta.
