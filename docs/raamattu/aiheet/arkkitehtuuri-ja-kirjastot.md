@@ -4,7 +4,7 @@ TAVOITE: Peli on natiivi iOS-sovellus, joka on koottu yhteisistä osista. Sama o
 
 SÄÄNNÖT:
 1. Peli tehdään iOS-sovellukseksi Unitylla ja Cesiumilla omin karttalaatoin. Selainversio on ylläpidossa (media-ja-ampari). [R-6.3]
-2. Unity vaihdetaan LTS-versioon sen ilmestyttyä, siihen asti uusimpaan beetaan koehaaran kautta; App Storeen vain lopullisella, edellinen käännösketju säilyy. [R-6.3]
+2. Unity LTS:ään sen ilmestyttyä, siihen asti uusin beeta heti (tarkistus päivittäin); App Storeen vain lopullisella, edellinen ketju säilyy. [R-6.3] [P-261122-45]
 3. Osa tehdään kerran yhteiseksi niin, että sillä voi tehdä erityylisiä pelejä: tyyli tulee asetuksista, ei kopiosta. Ero korjataan yhteiseen osaan. [P-261112-1] [R-2.201]
 4. Uusi yhteinen osa saa KIRJASTOT-rivin samassa muutoksessa. [P-261112-1]
 5. Tiedolla ja suureella on yksi paikka ja yksi kirjoittaja; muut lukevat. [P-261112-18] [P-261111-3]
