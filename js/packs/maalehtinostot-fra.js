@@ -562,17 +562,7 @@ const JAKO = [
     nimio: 'Tour 1903',
     symboli: 'urheilu',
     lahi: true,
-    teksti: "L'Auto-lehti oli häviämässä lukijataistelun "
-      + 'kilpailijalleen, kun toimittaja Géo Lefèvre ehdotti '
-      + 'epätoivoisena kisaa koko Ranskan ympäri — idea pelasti '
-      + 'lehden, mutta seuraavana vuonna kisa oli vaarassa loppua, '
-      + 'kun ajajat matkustivat osan matkasta junalla ja katsojat '
-      + 'hakkasivat kilpailijoita nuijilla. Ensimmäinen Tour de '
-      + 'France ajettiin heinäkuussa 1903: kuusi osuutta ja 2 428 '
-      + 'kilometriä, keskimäärin yli 400 kilometriä päivässä, lähtö '
-      + 'yleensä ennen aamunkoittoa. Kuudestakymmenestä lähtijästä '
-      + 'voittajaksi tuli Maurice Garin lähes kolmen tunnin erolla. '
-      + 'Keltainen johtajan paita otettiin käyttöön vasta 1919.',
+    teksti: "L'Auto-lehti oli häviämässä lukijataistelua kilpailijalleen, kun toimittaja Géo Lefèvre ehdotti lounaalla usean päivän pyöräkisaa halki Ranskan. Viikkoa ennen lähtöä ilmoittautuneita oli vain 15, joten päätoimittaja Henri Desgrange siirsi kisan heinäkuulle. Ensimmäinen Tour de France lähti 1. heinäkuuta 1903 Pariisin eteläpuolelta: kuudessa osuudessa ajettiin 2 428 kilometriä, ja useimmat osuudet alkoivat yöllä. Kuudestakymmenestä lähtijästä 21 pääsi maaliin, ja voittaja Maurice Garin oli lähes kolme tuntia kakkosta edellä. Vuonna 1904 Garin hylättiin jälkikäteen, mutta Tour jatkui. Keltainen paita, lehden paperin värinen, tuli käyttöön vasta 1919.",
     /*
      * 2,351 E / 48,857 N — Pariisi, js/packs/maakartat.js FRA. Kisan
      * keksi L'Auto-lehti, joka ilmestyi Pariisissa, ja ensimmäinen

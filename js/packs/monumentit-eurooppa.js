@@ -306,15 +306,15 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'tapahtuma',
           kuva: 'linnoitus',
-          teksti: 'Temple-torni kohosi temppeliritarien Pariisin päämajan linnoituksessa. Philippe Augusten '
-            + 'ajoista kuninkaan aarre talletettiin ritarien linnoitukseen, ja sen muurien suojaan hakeutui '
-            + 'myöhemmin Pariisin veroista vapaita käsityöläisiä.',
+          teksti: 'Temple-torni rakennettiin Pariisiin 1200-luvulla temppeliritarien, keskiajan sotilasritarikunnan, linnoitetulle alueelle. Kuningas Filip IV pidätytti ritarit vuonna 1307, ja heidän omaisuutensa siirtyi johanniittaritarikunnalle.',
+          vuodet: [
+            { vuosi: '1307', selite: 'ritarit pidätettiin', kohta: 'vuonna 1307' },
+          ],
         },
         {
           osa: 'tapahtuma',
           kuva: 'vangiksi',
-          teksti: 'Elokuussa 1792 kuningasperhe vietiin Templeen vangiksi. Ludvig XVI vietiin sieltä '
-            + 'giljotiinille, ja hänen poikansa Ludvig XVII kuoli Templessä vuonna 1795.',
+          teksti: 'Elokuussa 1792 kuningasperhe vietiin Temple-torniin vangiksi. Ludvig XVI vietiin sieltä giljotiinille seuraavan vuoden tammikuussa, ja hänen poikansa Ludvig XVII kuoli tornissa vuonna 1795.',
           vuodet: [
             { vuosi: '1792', selite: 'perhe Templeen', kohta: 'Elokuussa 1792' },
             { vuosi: '1795', selite: 'Ludvig XVII kuoli', kohta: 'vuonna 1795' },
@@ -323,18 +323,15 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'tapahtuma',
           kuva: 'kadonnut',
-          teksti: 'Vuonna 1798 brittiamiraali Sidney Smith pakeni Templen vankilasta väärennetyillä '
-            + 'siirtomääräyksillä: häntä oltiin muka viemässä toiseen vankilaan. Huhtikuussa 1804 kenraali '
-            + 'Pichegru löydettiin kuolleena Templen vankilan sellistään.',
+          teksti: 'Torni pysyi valtionvankilana. Brittiupseeri Sidney Smith pakeni sieltä vuonna 1798 väärennetyllä siirtomääräyksellä, jonka mukaan hänet muka vietiin toiseen vankilaan. Huhtikuussa 1804 Napoleonia vastaan juonitellut kenraali Pichegru löydettiin sellistään kuolleena.',
           vuodet: [
-            { vuosi: '1798', selite: 'Smithin pako', kohta: 'Vuonna 1798' },
+            { vuosi: '1798', selite: 'Smithin pako', kohta: 'vuonna 1798' },
             { vuosi: '1804', selite: 'Pichegru kuoli', kohta: 'Huhtikuussa 1804' },
           ],
         },
         {
           osa: 'kaanne',
-          teksti: 'Napoleon määräsi tornin purettavaksi vuonna 1808, koska halusi lopettaa rojalistien '
-            + 'pyhiinvaellukset paikalle, jossa kuningasperhe oli ollut vankina.',
+          teksti: 'Napoleon määräsi tornin purettavaksi vuonna 1808, koska siitä oli tullut rojalistien pyhiinvaelluskohde, paikka, jossa kuningasperhe oli ollut vankina.',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Napoleon määräsi tornin purettavaksi',
           vuodet: [
@@ -344,8 +341,7 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'tanaan',
           kuva: 'nykyinen',
-          teksti: 'Tornista ei ole jäänyt mitään. Sen paikan vieressä on nykyisin Square du Temple -puisto, ja '
-            + 'Rue Eugène-Spullerilla seisoo kaupunginosan kaupungintalo.',
+          teksti: 'Tornista ei jäänyt mitään. Sen paikalla kulkee nykyisin Rue Eugène-Spuller kaupungintalon ja Square du Temple -puiston välissä.',
         },
       ],
       jaksokuvat: {
@@ -390,9 +386,8 @@ export const EUROOPAN_KADONNEET = {
           korkeus: 800,
         },
       },
-      lahde: 'Matkakirjan oma teksti · lähteinä Histoires de Paris, Paris Centre -kaupunginosan sivut, '
-        + 'Parcours Révolution, Paris révolutionnaire, templiers.org, More Than Nelson, James Gillray '
-        + '-sivusto, French Empire -sivusto ja Geri Walton (avatut sivut, tarkistettu 20.11.2026).',
+      lahde: 'Matkakirjan oma teksti · lähteinä Parcours Révolution, Britannica, Archives nationales, Ville de Paris, '
+        + 'Histoires de Paris, templiers.org, More Than Nelson ja James Gillray -sivusto (avatut sivut, tarkistettu 22.11.2026).',
       // Vaatetorikuva -v2 (omistaja 9.11. 19.06 "teksti kuvan mukaiseksi", PT B): vanhalla nimellä CDN tarjosi
       // 31.10. 14.02 torikuvaa ja alkuperä ritarikuvaa; uusi nimi ohittaa välimuistin, vanha nimi jää ämpäriin.
       kuva: null, ihmeJaksokuva: 'linnoitus', // vanha ihmekuva ihme-temple-torni-loistoaika-v2.jpg korvattu noston J1:llä
