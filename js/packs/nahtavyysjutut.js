@@ -3998,23 +3998,6 @@ export const NAHTAVYYSJUTUT = {
       ],
       lahde: 'Matkakirjan oma teksti · lähteinä Hearsum Collection ja London Museum',
     },
-    'Old St Paul\'s': {
-      aika: '1087–1666',
-      teksti: 'Old St Paul\'s oli Lontoon keskiaikainen katedraali Ludgate Hillillä. Sen rakentaminen alkoi vuonna 1087 edellisen kirkon palon jälkeen, ja se valmistui vuonna 1314.'
-        + '\n\n'
-        + 'Katedraalin torni paloi vuonna 1561. Lontoon suuri palo tuhosi koko rakennuksen vuonna 1666. Sen tilalle rakennettiin Christopher Wrenin suunnittelema nykyinen St Paulin katedraali, joka valmistui vuonna 1710.'
-        + '\n\n'
-        + 'Isoisäsi vuonna 1873 vanhaa katedraalia ei ollut ollut enää yli kahteensataan vuoteen.',
-      vuodet: [
-        { kohta: 'vuonna 1087', vuosi: '1087', selite: 'rakentaminen alkoi' },
-        { kohta: 'vuonna 1314', vuosi: '1314', selite: 'kirkko valmistui' },
-        { kohta: 'vuonna 1561', vuosi: '1561', selite: 'torni paloi' },
-        { kohta: 'vuonna 1666', vuosi: '1666', selite: 'suurpalo' },
-        { kohta: 'vuonna 1710', vuosi: '1710', selite: 'nykyinen valmistui' },
-        { kohta: 'vuonna 1873', vuosi: '1873', selite: 'isoisän vuosi' },
-      ],
-      lahde: 'Matkakirjan oma teksti · lähteinä Wikipedia ja Museum of London',
-    },
   },
   /*
    * TEKSTIREMONTTI 20.8.2026, ERÄ E3 (Raamattu, "TEKSTIEN PAINOPISTE"):
