@@ -11,10 +11,10 @@ Tehtävä: tehtavat/20261122-sk-6-lontoon-nostot-tarinoiksi-sk (omistaja 22.11. 
 | nimi | | Trafalgar Square. | |
 | esittely | | Isoisäsi kulki tästä matkallaan. | |
 | 1 | koukku / isoisä | Lontoo, 1873. Seisoin tänään Trafalgar Squarella, Nelsonin pylvään juurella. Aukion nurkissa on neljä jalustaa, mutta vain kolmella seisoo patsas. | ei kuvaa |
-| 2 | tapahtuma | Neljäs jalusta rakennettiin vuonna 1841 kuningas William IV:n ratsastajapatsaalle. Rahat loppuivat, eikä patsasta koskaan tehty. Jalusta pysyi tyhjänä yli 150 vuotta. | pylvas (Talbot, valokuva) |
+| 2 | tapahtuma | Neljäs jalusta rakennettiin vuonna 1841 kuningas Vilhelm IV:n ratsastajapatsaalle. Rahat loppuivat, eikä patsasta koskaan tehty. Jalusta pysyi tyhjänä yli 150 vuotta. | pylvas (Talbot, valokuva) |
 | 3 | tapahtuma | Jalustalle on sittemmin valittu nykytaideteoksia. Taiteilija Antony Gormley täytti sen kesällä 2009 ihmisillä: jokainen sai seistä jalustalla tunnin. | gormley (valokuva) |
 | 4 | käänne | Noin 35 000 hakijan joukosta arvottiin 2 400 tavallista ihmistä. Sadan päivän ajan jalustalla oli yötä päivää joku: yksi tanssi, toinen osoitti mieltä, kolmas ei tehnyt mitään. | osallistuja (valokuva) |
-| 5 | tänään | Jalusta ei ole enää tyhjä eikä pysyvä: Lontoon pormestari valitsee sille uuden teoksen parin vuoden välein. Tyhjä jalusta kertoo yhä, että kuninkaan patsas jäi tekemättä. | tyhja (valokuva) |
+| 5 | tänään | Nykyään Lontoon pormestarin toimikunta valitsee jalustalle uuden teoksen parin vuoden välein. Pysyvää patsasta sille ei ole tullut vieläkään. | tyhja (valokuva) |
 
 Vuosirivit: 1873 isoisän matka; 1841 jalusta rakennettiin; 2009 One & Other. Visa (vastaus jaksossa 2): Miksi luoteiskulman jalusta jäi 1841 tyhjäksi? **Rahat loppuivat kesken** · Patsas putosi · Kuningatar kielsi. Pulun kysymykset: Miksi neljäs jalusta jäi tyhjäksi? · Mitä ihmiset tekivät jalustalla vuonna 2009? · Kuka valitsee jalustan teokset? Otsikko: "Trafalgar Square 1873 — jalusta, jonka rahat loppuivat". Nappi: "Jalusta, jolle nousi 2 400 tavallista ihmistä".
 
@@ -24,7 +24,7 @@ Vuosirivit: 1873 isoisän matka; 1841 jalusta rakennettiin; 2009 One & Other. Vi
 |---|---|---|
 | Neljä jalustaa, kolmella patsas (t.13) | london.gov.uk https://www.london.gov.uk/who-we-are/city-halls-buildings-and-squares/trafalgar-square ; Google Arts & Culture (pormestarin toimisto) https://artsandculture.google.com/story/trafalgar-square-and-the-four-plinths-mayor-of-london/owXRc9xtxmF0WA ; walks.com | 3 lähdettä |
 | Jalusta rakennettiin 1841 (t.14) | Google Arts & Culture; Londonist https://londonist.com/london/art-and-photography/every-work-of-art-on-the-fourth-plinth-so-far | 2 lähdettä |
-| William IV:n ratsastajapatsas ei toteutunut (t.15) | Google Arts & Culture; Londonist; walks.com; Guide London https://www.guidelondon.org.uk/blog/around-london/fourth-plinth-in-trafalgar-square/ | 4 lähdettä |
+| Vilhelm IV:n ratsastajapatsas ei toteutunut (t.15) | Google Arts & Culture; Londonist; walks.com; Guide London https://www.guidelondon.org.uk/blog/around-london/fourth-plinth-in-trafalgar-square/ | 4 lähdettä |
 | Rahat loppuivat (t.16) | Londonist ("insufficient funds"); walks.com; Guide London ("lack of funds") | 3 lähdettä |
 | Tyhjänä yli 150 vuotta (t.17) | Londonist; walks.com | 2 lähdettä |
 | One & Other: Gormley, 2 400 ihmistä, tunti kullekin, 100 päivää yötä päivää (t.21) | Artichoke https://www.artichoke.uk.com/project/one-other/ ; Vernissage TV https://vernissage.tv/2009/10/21/antony-gormley-one-other-finale/ ; Museums Association | 3+ lähdettä |
@@ -55,4 +55,9 @@ Varakuvat: `Another one on the fourth plinth - geograph.org.uk - 2901225.jpg` (P
 
 ## 5. Avoin KK:lle
 
-Lehden "nykytaide"-sivun nostossa Wikipedia-linkki (Antony Gormley) oli täkynostossa; se poistui sen mukana. Jos "Lue lisää" halutaan säilyttää, NUI lisää linkin fokuskohteelle. Ääntämislista Äänittäjälle: William IV, Gormley, Trafalgar.
+Lehden "nykytaide"-sivun nostossa Wikipedia-linkki (Antony Gormley) oli täkynostossa; se poistui sen mukana. Jos "Lue lisää" halutaan säilyttää, NUI lisää linkin fokuskohteelle. Ääntämislista Äänittäjälle: Vilhelm IV, Gormley, Trafalgar.
+
+
+## 6. KK:n korjaukset 22.11.2026 klo 07.11 (tehty)
+1. Jakso 2: "kuningas Vilhelm IV:n" (myös visan fakta).
+2. Jakso 5 ristiriita korjattu: toimikunta valitsee, pysyvää patsasta ei ole tullut. Pulun kysymys "Kuka valitsee jalustan teokset?" ennallaan, vastaus = pormestarin toimikunta.

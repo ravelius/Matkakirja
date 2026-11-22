@@ -414,7 +414,7 @@ export const FOKUSKOHTEET_GBR = [
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Neljäs jalusta rakennettiin vuonna 1841 kuningas William IV:n ratsastajapatsaalle. '
+        teksti: 'Neljäs jalusta rakennettiin vuonna 1841 kuningas Vilhelm IV:n ratsastajapatsaalle. '
           + 'Rahat loppuivat, eikä patsasta koskaan tehty. Jalusta pysyi tyhjänä yli 150 vuotta.',
         kuva: 'pylvas',
         vuodet: [{ vuosi: '1841', selite: 'jalusta rakennettiin', kohta: 'vuonna 1841' }],
@@ -434,8 +434,8 @@ export const FOKUSKOHTEET_GBR = [
       },
       {
         osa: 'tanaan',
-        teksti: 'Jalusta ei ole enää tyhjä eikä pysyvä: Lontoon pormestari valitsee sille uuden teoksen parin vuoden välein. '
-          + 'Tyhjä jalusta kertoo yhä, että kuninkaan patsas jäi tekemättä.',
+        teksti: 'Nykyään Lontoon pormestarin toimikunta valitsee jalustalle uuden teoksen parin vuoden välein. '
+          + 'Pysyvää patsasta sille ei ole tullut vieläkään.',
         kuva: 'tyhja',
       },
     ],
@@ -473,7 +473,7 @@ export const FOKUSKOHTEET_GBR = [
         'Kuningatar kielsi patsaan',
       ],
       oikea: 0,
-      fakta: 'Jalusta rakennettiin kuningas William IV:n ratsastajapatsaalle, mutta rahat loppuivat, ja jalusta pysyi tyhjänä yli 150 vuotta.',
+      fakta: 'Jalusta rakennettiin kuningas Vilhelm IV:n ratsastajapatsaalle, mutta rahat loppuivat, ja jalusta pysyi tyhjänä yli 150 vuotta.',
     },
   },
 ];
