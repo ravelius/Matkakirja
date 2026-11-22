@@ -281,7 +281,7 @@
 | townsville | 8 | 5 | Queens Gardens (2), Tobruk Memorial Baths (1), St James -katedraali (1), School of Arts (1), Great Northern Hotel (1), Vanha tullitalo (–), Tropiikin museo (–), Vanha postitalo (–) |
 | tripoli | 7 | 5 | Gurgin moskeija (18), Karamanlin moskeija (13), Darghutin moskeija (11), Marcus Aureliuksen riemukaari (10), an-Naqan moskeija (0), Vanhankaupungin kellotorni (–), Punainen linna (–) |
 | tromssa | 5 | 4 | Jäämerenkatedraali (29), Tromssan tuomiokirkko (16), Polaria (10), Polaarimuseo (5), Tromssan silta (–) |
-| tukholma | 9 | 7 | Kuninkaanlinna (44), Vasa-museo (39), Kaupungintalo (38), Skansen (38), Riddarholmenin kirkko (30), Sergelin tori (21), Norrström (21), Kustaa III:n ooppera (–) |
+| tukholma | 9 | 8 | Kuninkaanlinna (44), Vasa-museo (39), Kaupungintalo (38), Skansen (38), Riddarholmenin kirkko (30), Sergelin tori (21), Norrström (21), Kustaa III:n ooppera (2) |
 | tunis | 6 | 6 | Zitouna-moskeija (22), Bab el Bhar – Merenportti (11), Kasbah-moskeija (10), Dar Hussein (8), Dar Othman (6), Dar Lasram (5) |
 | ulanbator | 8 | 7 | Gandantegchinlenin luostari (22), Sükhbaatarin aukio (19), Choijin Laman temppeli (16), Mongolian kansallismuseo (15), Rautatieasema (15), Bogd Khanin talvipalatsi (11), Zaisanin muistomerkki (11), Kansallisstadion (–) |
 | vaduz | 4 | 3 | Vaduzin linna (40), St. Florinin katedraali (24), Liechtensteinin kansallismuseo (17), Kunstmuseum Liechtenstein (–) |
@@ -309,7 +309,7 @@
 | yellowknife | 8 | 5 | Prince of Walesin pohjoinen perintökeskus (3), Wildcat Cafe (2), Bank of Toronton hirsimökki (1), Weaver & Devoren kauppa (1), Ragged Ass Road (1), Back Bayn hautausmaa (–), Luoteisterritorioiden parlamenttitalo (–), Hirsikoulu (–) |
 | zagreb | 5 | 4 | Zagrebin tuomiokirkko (40), Taidepaviljonki (15), Lotrščakin torni (14), Zrinjevac (13), Kivinen portti (–) |
 
-## Hylätyt tunnisteet (ihminen, asutus tai yliopisto; kohde kuin tunnisteeton; KS korjaa kohdetunnisteet) (32)
+## Hylätyt tunnisteet (ihminen, asutus tai yliopisto; kohde kuin tunnisteeton; KS korjaa kohdetunnisteet) (31)
 - abudhabi:Qasr Al Hosn (Q7267042 = väärä tyyppi (Q726: ei paikka eikä rakennelma), luku 12)
 - andorralavella:Santa Coloman kirkko (Q24597 = asutus tai alue (väkiluku), luku 34)
 - asuncion:Ateneo Paraguayo (Q123337857 = väärä tyyppi (Q43229: ei paikka eikä rakennelma), luku 2)
@@ -339,7 +339,6 @@
 - timbuktu:Sankorén moskeija (Q1265294 = yliopisto (kohde ei ole yliopisto nimeltään), luku 27)
 - tirana:Tiranan kellotorni (Q19689 = asutus tai alue (väkiluku), luku 258)
 - tirana:Tiranan linnoitus (Q13037436 = asutus tai alue (väkiluku), luku 5)
-- tukholma:Kustaa III:n ooppera (Q254283 = väärä tyyppi (Q1548406,Q20819922: ei paikka eikä rakennelma), luku 27)
 - valparaiso:Valparaíson katedraali (Q33986 = asutus tai alue (väkiluku), luku 222)
 - yaren:Moquan maanalainen järvi (Q31026 = asutus tai alue (väkiluku), luku 113)
 
@@ -415,7 +414,7 @@
 - podgorica: Vanha silta Ribnican yli (sama kuin jo listalla, Q5260605)
 - tampere: Tuomiokirkko (sama kuin jo listalla, Q1236638)
 
-## P576 (purettu/lakkautettu) listalla: ei varmistettu kadonneeksi (33)
+## P576 (purettu/lakkautettu) listalla: ei varmistettu kadonneeksi (34)
 - alicesprings: Stuart Town Gaol (Q72151744, purettu/lakkautettu 1938)
 - bagdad: Bagdadin museo (Q10424690, purettu/lakkautettu 2003)
 - barcelona: Barcelonan Ciutadellan linnake (Q11922635, purettu/lakkautettu 1869)
@@ -444,6 +443,7 @@
 - samarkand: Ulugbekin observatorio (Q608580, purettu/lakkautettu 1449)
 - sydney: Pyhän Marian katedraali (Q971514, purettu/lakkautettu 1865)
 - tbilisi: Siionin katedraali (Q248050, purettu/lakkautettu 1226)
+- tukholma: Kustaa III:n ooppera (Q10511176, purettu/lakkautettu 1892)
 - varsova: Saksin palatsi (Q1393493, purettu/lakkautettu 1944)
 - varsova: Varsovan suuri synagoga (Q1548454, purettu/lakkautettu 1943)
 - varsova: Aleksanteri Nevskin katedraali (Q2091893, purettu/lakkautettu 1924)
