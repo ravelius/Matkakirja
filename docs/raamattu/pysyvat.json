@@ -610,6 +610,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-20",
+   "nimi": "kamera liikkuu aina pehmeästi",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "22.11.2026",
+     "klo": "11.42",
+     "lahde": "P-261122-15",
+     "sanat": "Jos noston pitää muuttaa kameran kulmaa esim. Silloin kun pelaaja painaa Jatka kierrosta niin se pitää tapahtua nykyistä pehmeämmin. Yleisenä sääntönä kamera pitää liikkua aina pehmeästi. Suunnittelija voisi miettiä miten tämän saisi toteutettua kirjastoon niin että se tapahtuu aina ja että liikutuksissa on myös ease in out aina käytössä. ja miettiä samalla kamera muutenkin kirjastoon jos sitä ei ole vielä tehty",
+     "sha": "c8dd7b0131cffa27",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-22T09:42:25.358Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
