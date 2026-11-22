@@ -2486,29 +2486,83 @@ export const EUROOPAN_KADONNEET = {
     ihmeKohde({
       id: 'old-tolbooth',
       nimi: 'Old Tolbooth',
-      kysymykset: ['Minkä kirjailijan kartanossa Old Tolboothin ovi on?', 'Mikä merkitsee Old Tolboothin sisäänkäynnin paikan?'],
-      korostukset: ['Walter Scott|Walter Scott', 'Maria Stuart|Maria Stuart', 'Abbotsford|Abbotsfordiin'],
+      kysymykset: [
+        'Minkä kirjailijan kartanossa Old Tolboothin ovi on?',
+        'Mikä merkitsee Old Tolboothin paikan High Streetillä?',
+        'Kuka hirtettiin Grassmarketilla 1736?',
+      ],
+      korostukset: ['Porteous|Porteousin', 'Walter Scott|Walter Scott', 'Abbotsford|Abbotsfordiin'],
       nappi: 'Vankila, jonka ovi päätyi kirjailijan kartanoon',
       laudat: { maailmankartta: { x: 5727.0, y: 1121.5 }, europe: { x: 149.9, y: 422.1 } },
-      teksti: 'Old Tolbooth oli Edinburghin High Streetillä St Gilesin katedraalin luoteiskulmassa seissyt '
-        + 'raatihuone ja vankila. Kuningas Robert II myönsi paikasta peruskirjan 1386. Parlamentti '
-        + 'kokoontui siellä jo 1438, ja Maria Stuart määräsi 1560-luvun alussa rakennuksen '
-        + 'korvattavaksi uudella. Parlamentti muutti omaan taloonsa 1639, ja '
-        + 'rakennuksesta tuli ennen kaikkea vankila; vuodesta 1785 teloitukset toimitettiin sen '
-        + 'laajennuksen luona. Rakennus purettiin 1817, ja Walter Scott sai sen rautaoven '
-        + 'avaimineen '
-        + 'kartanoonsa Abbotsfordiin. Scott kirjoitti vankilasta romaanin The Heart of Midlothian (1818), '
-        + 'ja Heart of Midlothian -nimiset kivet merkitsevät sisäänkäynnin paikan.',
-      lahde: 'en-Wikipedia "Old Tolbooth", johdanto ja osiot historiasta, purosta ja Walter Scottista '
-        + '(tarkistettu 31.10.2026).',
+      // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/lontoo-era2-nostot-teksti-20261122.md.
+      otsikko: 'Vankila, jonka ovi poltettiin yöllä',
+      jaksot: [
+        {
+          osa: 'tapahtuma',
+          teksti: 'Old Tolbooth oli Edinburghin High Streetillä seissyt raatihuone ja vankila, joka kavensi '
+            + 'kadun kapeimmillaan neljään metriin. Siellä istui kaupunginvartioston kapteeni John '
+            + 'Porteous, joka oli tuomittu kuolemaan murhasta.',
+          kuva: 'highstreet',
+        },
+        {
+          osa: 'tapahtuma',
+          teksti: 'Kun kuningatar oli lykännyt Porteousin teloitusta, joukko sulki Edinburghin portit syyskuun '
+            + 'yönä 1736 ja poltti Tolboothin oven. Se haki Porteousin vankilasta ja hirtti hänet '
+            + 'Grassmarketilla.',
+          kuva: 'porteous',
+          vuodet: [{ vuosi: '1736', selite: 'Porteousin hirtys', kohta: '1736' }],
+        },
+        {
+          osa: 'kaanne',
+          teksti: 'Joukko oli niin järjestäytynyt, että sen kerrotaan jättäneen rahaa tarvitsemastaan köydestä. '
+            + 'Kaupunki lupasi 200 punnan palkkion tiedosta, mutta kukaan ei kertonut mitään, eikä ketään '
+            + 'koskaan syytetty.',
+        },
+        {
+          osa: 'tanaan',
+          teksti: 'Rakennus purettiin 1817, ja kirjailija Walter Scott sai Tolboothin oven kotiinsa '
+            + 'Abbotsfordiin, jossa se on yhä seinässä. High Streetin kivetyksessä oleva sydän merkitsee '
+            + 'vankilan paikkaa.',
+          kuva: 'ovi',
+          vuodet: [{ vuosi: '1817', selite: 'rakennus purettiin', kohta: '1817' }],
+        },
+      ],
+      jaksokuvat: {
+        highstreet: {
+          tiedosto: 'The \'Heart of Midlothian\', High Street, Edinburgh.jpg',
+          laji: 'piirros',
+          lyhyt: 'High Street ja vanha Tolbooth litografiassa 1852',
+          lahde: 'W. ja A. K. Johnston, Wikimedia Commons (Public domain)',
+        },
+        porteous: {
+          tiedosto: 'The Porteous Mob James Drummond.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Porteous-joukko maalauksessa 1855',
+          lahde: 'James Drummond, Wikimedia Commons (Public domain)',
+        },
+        ovi: {
+          tiedosto: 'Door of the Edinburgh tolbooth, Abbotsford, Scottish Borders.JPG',
+          laji: 'valokuva',
+          lyhyt: 'Tolboothin ovi Abbotsfordin seinässä',
+          lahde: 'Kim Traynor, Wikimedia Commons (CC BY-SA 3.0)',
+        },
+      },
+      visa: {
+        kysymys: 'Mitä joukko teki Tolboothin ovelle 1736?',
+        vaihtoehdot: ['Poltti sen', 'Murtautui sorkkaraudalla', 'Räjäytti sen ruudilla'],
+        oikea: 0,
+        fakta: 'Joukko poltti Tolboothin oven ja haki Porteousin vankilasta.',
+      },
+      lahde: 'Matkakirjan oma teksti · lähteinä Old Edinburgh Club, Parliament Square Edinburgh, Escape '
+            + 'the Past, Abbotsford ja Edinburgh Unwrapped (avatut sivut, tarkistettu 22.11.2026).',
       kuva: 'ihme-old-tolbooth-loistoaika.jpg',
       lyhyt: 'Raatihuone ja vankila nojaavat St Gilesin katedraalin kulmaan High Streetillä; vajaat '
         + 'kolmekymmentä vuotta myöhemmin rakennus puretaan.',
       selite: 'Noin vuonna 1790 High Streetin kulkijat ohittavat St Gilesin katedraalin kulmassa seisovan Old '
         + 'Tolboothin, joka on kiinni Luckenbooths-nimisessä rakennusrivissä. Sisällä toimivat vankila ja '
         + 'kaupungin hallinto, ja viereisissä kojuissa käydään kauppaa. Parlamentti on jo 1639 muuttanut '
-        + 'omaan taloonsa, ja kapealla kadulla kärryt kolisevat raatihuoneen ohi. Valtuusto muuttaa pois '
-        + '1811, rakennus puretaan 1817, ja sen ovi päätyy Walter Scottin kartanoon.',
+        + 'omaan taloonsa, ja kapealla kadulla kärryt kolisevat raatihuoneen ohi. Rakennus puretaan '
+        + '1817, ja sen ovi päätyy Walter Scottin kartanoon.',
       ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (n. 1790). Faktat: '
         + 'en-Wikipedia "Old Tolbooth", tarkistettu 31.10.2026.',
       url: 'https://en.wikipedia.org/wiki/Old_Tolbooth',
@@ -2605,27 +2659,66 @@ export const EUROOPAN_KADONNEET = {
       id: 'newgate',
       nimi: 'Newgaten vankila',
       nimio: 'Newgate',
-      kysymykset: ['Milloin Britannian viimeinen julkinen hirtys tehtiin Newgatessa?', 'Mikä rakennus seisoo vankilan paikalla?'],
-      korostukset: ['George Dance nuorempi|George Dance nuorempi', 'Tyburn|Tyburnista'],
+      kysymykset: [
+        'Milloin Britannian viimeinen julkinen hirtys tehtiin Newgaten edessä?',
+        'Mikä rakennus seisoo vankilan paikalla?',
+        'Kuinka monta ihmistä kuoli ryntäyksessä 1807?',
+      ],
+      korostukset: ['Newgate|Newgaten', 'John Holloway|John Holloway', 'Old Bailey|Old Bailey'],
       nappi: 'Vankila, jonka paikalle nousi Old Bailey',
       laudat: { maailmankartta: { x: 5829.9, y: 1323.6 }, europe: { x: 209.2, y: 538.7 } },
-      teksti: 'Newgaten vankila oli Lontoon vankila, joka perustettiin 1188 Henrik II:n aikana. '
-        + 'Nykyisen kivilinnan suunnitteli George Dance nuorempi, ja Gordon-mellakoitsijat tuhosivat '
-        + 'lähes valmiin rakennuksen 1780. Hirttolava siirrettiin Tyburnista Newgateen 1783, ja vuonna 1807 '
-        + 'noin 40 000 hengen yleisö kerääntyi seuraamaan hirtystä; väkijoukon ryntäys tappoi kymmeniä. '
-        + 'Viimeinen julkinen hirtys Britanniassa tehtiin täällä 26. toukokuuta 1868, minkä jälkeen '
-        + 'teloitukset siirtyivät muurien sisälle. Dickens sijoitti vankilan useisiin romaaneihinsa. '
-        + 'Se toimi vuoteen 1902 ja purettiin 1902–1904, ja Old Bailey -oikeustalo on rakennettu '
-        + 'suureen osaan sen paikkaa.',
-      vuodet: [
-        { kohta: 'perustettiin 1188', vuosi: '1188', selite: 'perustettiin' },
-        { kohta: 'vuonna 1807', vuosi: '1807', selite: 'väkijoukon ryntäys' },
-        { kohta: 'toukokuuta 1868', vuosi: '1868', selite: 'viimeinen julkinen' },
-        { kohta: 'toimi vuoteen 1902', vuosi: '1902', selite: 'vankila suljettiin' },
-        { kohta: 'purettiin 1902–1904', vuosi: '1902–1904', selite: 'purettiin' },
+      // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/lontoo-era2-nostot-teksti-20261122.md.
+      otsikko: 'Hirtys, joka keräsi 40 000 katsojaa',
+      jaksot: [
+        {
+          osa: 'tapahtuma',
+          teksti: 'Newgaten vankilan edessä Lontoossa kerääntyi 1807 noin 40 000 ihmistä katsomaan kolmen '
+            + 'ihmisen hirtystä. Yksi tuomituista, John Holloway, huusi syyttömyyttään.',
+          kuva: 'newgate',
+          vuodet: [{ vuosi: '1807', selite: 'hirtys ja ryntäys', kohta: '1807' }],
+        },
+        {
+          osa: 'kaanne',
+          teksti: 'Väkijoukossa syntyi ryntäys, ja noin kolmekymmentä katsojaa kuoli. Jälkeenpäin monet '
+            + 'epäilivät, että Holloway ja hänen kanssaan hirtetty Owen Haggerty olivat syyttömiä.',
+          kuva: 'hirtys',
+        },
+        {
+          osa: 'tapahtuma',
+          teksti: 'Newgaten edessä tehtiin myös Britannian viimeinen julkinen hirtys 26. toukokuuta 1868. Kolme '
+            + 'päivää myöhemmin tuli voimaan laki, joka siirsi teloitukset vankilan muurien sisälle.',
+          vuodet: [{ vuosi: '1868', selite: 'viimeinen julkinen', kohta: '1868' }],
+        },
+        {
+          osa: 'tanaan',
+          teksti: 'Vankila purettiin 1900-luvun alussa, ja sen paikalle rakennettiin oikeustalo Old Bailey, '
+            + 'joka avattiin 1907. Sen julkisivussa on puretun vankilan kiviä.',
+          vuodet: [{ vuosi: '1907', selite: 'oikeustalo avattiin', kohta: '1907' }],
+        },
       ],
-      lahde: 'en-Wikipedia "Newgate Prison", johdanto sekä osiot "History", "Executions" ja "Closure" '
-        + '(tarkistettu 31.10.2026).',
+      jaksokuvat: {
+        newgate: {
+          tiedosto: 'West View of Newgate by George Shepherd (1784-1862).jpg',
+          laji: 'piirros',
+          lyhyt: 'Newgaten vankila lännestä noin vuonna 1810',
+          lahde: 'George Shepherd, Wikimedia Commons (Public domain)',
+        },
+        hirtys: {
+          tiedosto: 'Anonymous - An Execution Scene Outside Newgate - B1977.14.17797 - Yale Center for British Art.jpg',
+          laji: 'piirros',
+          lyhyt: 'Teloitus Newgaten edessä vedoksessa',
+          lahde: 'Tuntematon, Yale Center for British Art, Wikimedia Commons (CC0 1.0)',
+        },
+      },
+      visa: {
+        kysymys: 'Mikä rakennus nousi Newgaten vankilan paikalle?',
+        vaihtoehdot: ['Old Bailey', 'Tower of London', 'Westminster Hall'],
+        oikea: 0,
+        fakta: 'Newgaten paikalle rakennettiin oikeustalo Old Bailey, ja sen julkisivussa on puretun '
+            + 'vankilan kiviä.',
+      },
+      lahde: 'Matkakirjan oma teksti · lähteinä Naomi Clifford, Executed Today, Irish Times, COVE, City of '
+            + 'London Corporation ja Historic UK (avatut sivut, tarkistettu 22.11.2026).',
       kuva: 'ihme-newgate-loistoaika.jpg',
       lyhyt: 'Kulkija kiirehtii Newgaten korkean kivimuurin ohi eikä nosta katsettaan, ja Dickensin kuvaama '
         + 'vankila tuijottaa takaisin; noin kolmekymmentä vuotta myöhemmin se puretaan.',
@@ -2816,39 +2909,89 @@ export const EUROOPAN_KADONNEET = {
       id: 'whitehall',
       nimi: 'Whitehallin palatsi',
       nimio: 'Whitehall',
-      kysymykset: ['Miten Euroopan suurin palatsi tuhoutui?', 'Mikä palatsista on yhä pystyssä?'],
-      korostukset: ['Inigo Jones|Inigo Jonesin', 'Banqueting House|Banqueting House'],
-      nappi: 'Palatsi, jonka tuhosi märkä pyykki',
-      laudat: { maailmankartta: { x: 5829.2, y: 1324.2 }, europe: { x: 208.8, y: 539.1 } },
-      teksti: 'Whitehallin palatsi oli Englannin kuninkaiden pääasunto Lontoossa vuodesta 1530 vuoteen 1698. '
-        + 'Henrik VIII otti paikan haltuunsa 1530, kun kardinaali Wolsey oli menettänyt asemansa. '
-        + 'Palatsissa oli yli 1 500 huonetta, ja se peitti suurimmillaan noin yhdeksän '
-        + 'hehtaaria. Se oli aikansa Euroopan suurimpia palatseja. Juhlasali Banqueting House '
-        + 'valmistui 1622 Inigo Jonesin suunnittelemana, '
-        + 'ja sen edessä mestattiin Kaarle I vuonna 1649. Tammikuun 4. päivänä 1698 palvelija ripusti '
-        + 'märkää pyykkiä hiilipannun viereen, ja syttynyt tuli tuhosi lähes kaikki asuin- '
-        + 'ja hallintorakennukset. Banqueting House säilyi, ja palatsin osia on yhä '
-        + 'valtionhallinnon Cabinet Officen rakennuksen sisällä. Palatsia ei koskaan '
-        + 'rakennettu '
-        + 'uudelleen.',
-      vuodet: [
-        { kohta: 'haltuunsa 1530', vuosi: '1530', selite: 'Henrik otti haltuun' },
-        { kohta: 'valmistui 1622', vuosi: '1622', selite: 'juhlasali valmis' },
-        { kohta: 'vuonna 1649', vuosi: '1649', selite: 'Kaarle I mestattiin' },
-        { kohta: 'päivänä 1698', vuosi: '1698', selite: 'palatsi paloi' },
+      kysymykset: [
+        'Miten Whitehallin palatsi tuhoutui?',
+        'Kuka mestattiin Banqueting Housen edessä?',
+        'Mikä palatsista on yhä pystyssä?',
       ],
-      lahde: 'en-Wikipedia "Palace of Whitehall", johdanto sekä osiot "History", "Destruction" ja "Present '
-        + 'day" (tarkistettu 31.10.2026).',
+      korostukset: ['Inigo Jones|Inigo Jonesin', 'Banqueting House|Banqueting House', 'Kaarle I|Kaarle I'],
+      nappi: 'Palatsi, jonka tuhosi kuivumaan jätetty pyykki',
+      laudat: { maailmankartta: { x: 5829.2, y: 1324.2 }, europe: { x: 208.8, y: 539.1 } },
+      // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/lontoo-era2-nostot-teksti-20261122.md.
+      otsikko: 'Palatsi, jonka tuhosi kuivumaan jätetty pyykki',
+      jaksot: [
+        {
+          osa: 'tapahtuma',
+          teksti: 'Whitehallin palatsi oli Englannin kuninkaiden pääasunto Lontoossa. Henrik VIII otti sen '
+            + 'haltuunsa kardinaali Wolseyn kaaduttua, ja se oli todennäköisesti Euroopan suurin palatsi.',
+          kuva: 'hollar',
+        },
+        {
+          osa: 'tapahtuma',
+          teksti: 'Palatsin juhlasali Banqueting House valmistui 1622 Inigo Jonesin suunnitelmien mukaan. Sen '
+            + 'edessä mestattiin kuningas Kaarle I vuonna 1649.',
+          kuva: 'mestaus',
+          vuodet: [{ vuosi: '1622', selite: 'juhlasali valmistui', kohta: '1622' }, { vuosi: '1649', selite: 'Kaarle I mestattiin', kohta: '1649' }],
+        },
+        {
+          osa: 'kaanne',
+          teksti: 'Tammikuussa 1698 hollantilainen palvelija jätti pyykin kuivumaan liian lähelle hiilitulta. '
+            + 'Tuli levisi, ja rakennusten räjäyttäminen ruudilla pahensi sitä vain. Palatsin suurin osa '
+            + 'tuhoutui, mutta Banqueting House säilyi.',
+          kuva: 'knijff',
+          vuodet: [{ vuosi: '1698', selite: 'palatsin palo', kohta: '1698' }],
+        },
+        {
+          osa: 'tanaan',
+          teksti: 'Banqueting House seisoo yhä Whitehall-kadun varrella, ja Henrik VIII:n aikainen viinikellari '
+            + 'on säilynyt Puolustusministeriön rakennuksen alla. Uutta palatsia ei koskaan rakennettu.',
+          kuva: 'nykyinen',
+        },
+      ],
+      jaksokuvat: {
+        hollar: {
+          tiedosto: 'Wenceslaus Hollar - Palatium Regis Prope Londinum, Vulgo Whitehall - Google Art Project.jpg',
+          laji: 'piirros',
+          lyhyt: 'Whitehallin palatsi Thamesilta noin 1647',
+          lahde: 'Wenceslaus Hollar, Yale Center for British Art, Wikimedia Commons (Public domain)',
+        },
+        mestaus: {
+          tiedosto: 'Contemporary German print depicting Charles Is beheading.jpg',
+          laji: 'piirros',
+          lyhyt: 'Aikalaiskaiverrus mestauksesta Banqueting Housen edessä',
+          lahde: 'Tuntematon, Wikimedia Commons (Public domain)',
+        },
+        knijff: {
+          tiedosto: 'Whitehall Palace Leonard Knijff.jpg',
+          laji: 'piirros',
+          lyhyt: 'Whitehallin palatsi noin 1695–1697, vähän ennen paloa',
+          lahde: 'Leonard Knijff, Wikimedia Commons (Public domain)',
+        },
+        nykyinen: {
+          tiedosto: 'Banqueting House, Whitehall, London.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Banqueting House Whitehall-kadulta nykyään',
+          lahde: 'Paul the Archivist, Wikimedia Commons (CC BY-SA 4.0)',
+        },
+      },
+      visa: {
+        kysymys: 'Mikä sytytti Whitehallin palatsin palon 1698?',
+        vaihtoehdot: ['Kuivumaan jätetty pyykki', 'Salamanisku', 'Kaatunut kynttilä'],
+        oikea: 0,
+        fakta: 'Palon sytytti hollantilainen palvelija, joka jätti pyykin kuivumaan liian lähelle '
+            + 'hiilitulta.',
+      },
+      lahde: 'Matkakirjan oma teksti · lähteinä Historic Royal Palaces, Survey of London, The Arts Society '
+            + 'ja Google Arts & Culture (avatut sivut, tarkistettu 22.11.2026).',
       kuva: 'ihme-whitehall-loistoaika.jpg',
       lyhyt: 'Hovin pyykkäri kantaa puhtaita liinavaatteita pitkää galleriaa pitkin Kaarle I:n aikaan; reilut '
-        + 'kuusikymmentä vuotta myöhemmin palatsin tuhoaa palvelijan kuivattama märkä pyykki.',
+        + 'kuusikymmentä vuotta myöhemmin palatsin tuhoaa kuivumaan jätetty pyykki.',
       selite: 'Kaarle I:n hovissa noin vuonna 1630 pyykkäri kiirehtii puhtaat liinavaatteet kainalossa pitkää '
         + 'galleriaa pitkin, ohi kirjurien ja vartijoiden, kun toiset palvelijat kantavat pöytiä '
-        + 'juhlasaliin. Yli 1 500 huoneen ja pihojen sokkelo on pieni kaupunki, jossa jokaisella on '
+        + 'juhlasaliin. Huoneiden ja pihojen sokkelo on pieni kaupunki, jossa jokaisella on '
         + 'tehtävänsä ja jokainen tuntee hovin juonien hinnan. Pyykkäri ei vilkaise seiniä, sillä hänelle '
-        + 'ne ovat työpaikka eivätkä ihme. Tammikuun 4. päivänä 1698 palvelija ripustaa märkää pyykkiä '
-        + 'hiilipannun viereen, ja noin 15 tuntia kestävä palo vie lähes koko palatsin; jäljelle jää vain '
-        + 'Banqueting House, ainoa osa, jonka isoisäkin vielä näki.',
+        + 'ne ovat työpaikka eivätkä ihme. Tammikuussa 1698 palvelija jättää pyykin kuivumaan '
+        + 'hiilipannun viereen, ja palo vie lähes koko palatsin; Banqueting House säilyy.',
       ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (n. 1630). Faktat: '
         + 'en-Wikipedia "Palace of Whitehall", osiot "History" ja "Destruction", tarkistettu 31.10.2026.',
       url: 'https://en.wikipedia.org/wiki/Palace_of_Whitehall',

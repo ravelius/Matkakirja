@@ -264,30 +264,83 @@ export const FOKUSKOHTEET_GBR = [
     tyyppi: 'tekniikka',
     symboli: 'tekniikka',
     kysymykset: [
-      'Miten näin suuri lasirakennus saatiin pystyyn 39 viikossa?',
-      'Miksi rakennusta ei koskaan rakennettu uudelleen?',
+        'Miten näin suuri lasirakennus saatiin pystyyn?',
+        'Miksi rakennusta ei koskaan rakennettu uudelleen?',
+        'Miksi rakennus siirrettiin Hyde Parkista?',
     ],
-    korostukset: ['maailmannäyttely|maailmannäyttelyä',
-      'Joseph Paxton|Joseph Paxtonin'],
-    nappi: 'Lasipalatsi, joka nousi 39 viikossa',
+    korostukset: ['maailmannäyttely|maailmannäyttelyä', 'Joseph Paxton|Joseph Paxton'],
+    nappi: 'Lasipalatsi, joka nousi muutamassa kuukaudessa',
     laudat: {
       maailmankartta: { x: 5830.8, y: 1327.8 },
       europe: { x: 209.7, y: 541.2 },
     },
-    teksti: 'Crystal Palace oli valuraudasta ja tasolasista tehty '
-      + 'rakennus, joka pystytettiin Hyde Parkiin vuoden 1851 suurta '
-      + 'maailmannäyttelyä varten. Puutarhuri Joseph Paxtonin '
-      + 'suunnittelema halli oli 564 metriä pitkä ja sisältä 39 metriä '
-      + 'korkea, ja sen 293 000 lasiruutua saatiin paikoilleen 39 '
-      + 'viikossa. Seinät ja katto olivat läpinäkyvät, joten sisällä ei '
-      + 'tarvittu lamppuja lainkaan. Näyttelyn jälkeen rakennus '
-      + 'purettiin ja koottiin uudelleen Sydenham Hillille Etelä-'
-      + 'Lontooseen, missä se avattiin kesäkuussa 1854 entistä '
-      + 'suurempana: 490 metriä pitkänä ja tynnyriholvikattoisena. '
-      + 'Siellä se palveli konserttitalona ja näyttelyhallina '
-      + 'kahdeksankymmentä vuotta.',
-    lahde: 'en-Wikipedia "The Crystal Palace", johdanto, tietolaatikko '
-      + 'ja osio "Sydenham Hill" (tarkistettu 27.8.2026).',
+    // teksti lasketaan jaksoista tiedoston lopussa. Lähdeaineisto: docs/raportit/lontoo-era2-nostot-teksti-20261122.md.
+    otsikko: 'Lasipalatsi, jonka alla toimi televisiostudio',
+    jaksot: [
+      {
+        osa: 'tapahtuma',
+        teksti: 'Crystal Palace oli lasista ja valuraudasta tehty halli, jonka puutarhuri Joseph Paxton '
+          + 'suunnitteli Hyde Parkiin vuoden 1851 maailmannäyttelyä varten. Rakennus pystytettiin '
+          + 'muutamassa kuukaudessa.',
+        kuva: 'sisatila',
+        vuodet: [{ vuosi: '1851', selite: 'maailmannäyttely', kohta: '1851' }],
+      },
+      {
+        osa: 'tapahtuma',
+        teksti: 'Näyttelyn jälkeen halli ostettiin 70 000 punnalla, purettiin ja koottiin uudelleen Sydenham '
+          + 'Hillille Etelä-Lontooseen. Kuningatar Victoria avasi sen kesäkuussa 1854.',
+        kuva: 'sydenham',
+        vuodet: [{ vuosi: '1854', selite: 'avattiin uudelleen', kohta: '1854' }],
+      },
+      {
+        osa: 'kaanne',
+        teksti: 'Sydenhamissa halli seisoi yli 80 vuotta, kunnes se paloi 30. marraskuuta 1936. Sen alla '
+          + 'toimi silloin John Logie Bairdin televisiostudio, jonka laitteet tuhoutuivat tulessa.',
+        kuva: 'lasi',
+        vuodet: [{ vuosi: '1936', selite: 'palatsi paloi', kohta: '1936' }],
+      },
+      {
+        osa: 'tanaan',
+        teksti: 'Palatsia ei koskaan rakennettu uudelleen. Sen paikalla on Crystal Palace Park, jossa on yhä '
+          + 'sfinksejä, terasseja ja viktoriaanisia dinosaurusveistoksia.',
+        kuva: 'terassit',
+      },
+    ],
+    jaksokuvat: {
+      sisatila: {
+        tiedosto: 'Crystal Palace - interior.jpg',
+        laji: 'piirros',
+        lyhyt: 'Crystal Palacen sisätila Hyde Parkissa 1851',
+        lahde: 'J. McNeven, Victoria and Albert Museum, Wikimedia Commons (Public domain)',
+      },
+      sydenham: {
+        tiedosto: 'Progress of the Crystal Palace at Sydenham MET DP109624.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Crystal Palacen rakennustyö Sydenhamissa',
+        lahde: 'Philip Henry Delamotte, Metropolitan Museum of Art, Wikimedia Commons (CC0 1.0)',
+      },
+      lasi: {
+        tiedosto: 'Melted glass from the Crystal Palace.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Crystal Palacen palossa sulanutta lasia',
+        lahde: 'Matt Brown, Wikimedia Commons (CC BY 2.0)',
+      },
+      terassit: {
+        tiedosto: 'Italian terraces, Crystal Palace Park (2) - geograph.org.uk - 2329765.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Italialaiset terassit Crystal Palace Parkissa',
+        lahde: 'Jim Osley, Wikimedia Commons (CC BY-SA 2.0)',
+      },
+    },
+    visa: {
+      kysymys: 'Mitä Crystal Palacen alla toimi, kun se paloi 1936?',
+      vaihtoehdot: ['Televisiostudio', 'Sairaala', 'Postikonttori'],
+      oikea: 0,
+      fakta: 'Palatsin alla toimi John Logie Bairdin televisiostudio, jonka laitteet tuhoutuivat palossa.',
+    },
+    lahde: 'Matkakirjan oma teksti · lähteinä Science and Media Museum, Parks & Gardens (Historic '
+            + 'England), Crystal Palace Foundation, Historic England ja bairdtelevision.com (avatut sivut, '
+            + 'tarkistettu 22.11.2026).',
     /*
      * MATKAKIRJAN IHME (kadonnut) — säännöt js/packs/fokuskohteet-grc.js:n
      * samannimisessä lohkossa. Rakennus paloi 1936, joten
@@ -308,9 +361,8 @@ export const FOKUSKOHTEET_GBR = [
       selite: 'Kuvan perheen nuorin näkee mäen laelta rakennuksen, joka '
         + 'näyttää olevan tehty lähes kokonaan valosta. Vanhemmille päivä '
         + 'Crystal Palacessa maksaa aikaa ja rahaa, mutta sisällä odottavat '
-        + 'Egypti, Assyria, Alhambra ja kokonainen maailmannäyttely samojen '
-        + 'lasiseinien alla — juuri sellainen ihme, jonka isoisäkin olisi '
-        + 'vuonna 1873 voinut kokea.',
+        + 'Egypti, Alhambra ja kokonainen maailmannäyttely samojen '
+        + 'lasiseinien alla.',
       lahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana '
         + 'aikanaan. Faktat: Victoria and Albert Museum — Philip Henry '
         + 'Delamotte and Crystal Palace, tarkistettu 5.9.2026.',
@@ -334,30 +386,83 @@ export const FOKUSKOHTEET_GBR = [
     tyyppi: 'tekniikka',
     symboli: 'tekniikka',
     kysymykset: [
-      'Millaista oli asua sillalla?',
-      'Miksi sillan alitse oli vaarallista soutaa?',
+        'Millaista oli asua sillalla?',
+        'Miksi sillan alitse oli vaarallista soutaa?',
+        'Mikä pysäytti Lontoon suuren palon sillalla?',
     ],
-    korostukset: ['Peter de Colechurch',
-      'Nonsuch House|Nonsuch Housella'],
-    nappi: 'Silta, jolla oli oma katu ja 140 taloa',
+    korostukset: ['Lake Havasu|Lake Havasu', 'London Bridge|London Bridge'],
+    nappi: 'Silta, jonka päällä oli noin 140 taloa',
     laudat: {
       maailmankartta: { x: 5830.4, y: 1324.0 },
       europe: { x: 209.5, y: 538.9 },
     },
-    teksti: 'Thamesin ylitse rakennettiin 1176 alkaen kivisilta, joka '
-      + 'valmistui 1209. Sen aloitti pappi Peter de Colechurch, ja '
-      + 'lopputulos oli noin 282 metriä pitkä: yhdeksäntoista pilaria '
-      + 'ja yhdeksäntoista kaarta sekä nostosilta. Sillalla oli taloja '
-      + 'alusta asti, koska niiden vuokrat maksoivat sillan '
-      + 'kunnossapidon — 1300-luvun lopulla niitä oli 140, ja '
-      + '1600-luvulla lähes kaikissa oli neljä tai viisi kerrosta. '
-      + 'Jokainen talo oli myös kauppa, ja silta oli yksi Lontoon '
-      + 'tärkeimmistä ostoskaduista. Vuosina 1577–1579 nostosillan '
-      + 'torni korvattiin Nonsuch Housella, kaksoistalolla, joka oli '
-      + 'aikanaan Lontoon toinen klassisin julkisivu. Talot purettiin '
-      + 'vuodesta 1758 alkaen ja koko silta 1831.',
-    lahde: 'en-Wikipedia "London Bridge", osio "Old London Bridge '
-      + '(1209–1831)" ja tietolaatikko (tarkistettu 27.8.2026).',
+    // teksti lasketaan jaksoista tiedoston lopussa. Lähdeaineisto: docs/raportit/lontoo-era2-nostot-teksti-20261122.md.
+    otsikko: 'Silta, jonka päällä asuttiin',
+    jaksot: [
+      {
+        osa: 'tapahtuma',
+        teksti: 'Vanha London Bridge oli kivinen silta Thamesin yli, ja sen päällä oli taloja ja kauppoja. '
+          + 'Sillan rakentaminen alkoi 1176, ja se valmistui 1209.',
+        kuva: 'maalaus',
+        vuodet: [{ vuosi: '1176', selite: 'rakentaminen alkoi', kohta: '1176' }, { vuosi: '1209', selite: 'silta valmistui', kohta: '1209' }],
+      },
+      {
+        osa: 'tapahtuma',
+        teksti: 'Taloja oli noin 140, ja jotkin niistä olivat viisikerroksisia ja riippuivat joen yllä. '
+          + 'Vuokrat maksoivat sillan kunnossapidon.',
+        kuva: 'talot',
+      },
+      {
+        osa: 'kaanne',
+        teksti: 'Vuonna 1633 palvelija jätti kuumaa tuhkaa portaiden alle, ja sillan pohjoisosan talot '
+          + 'paloivat. Aukko jäi pitkäksi aikaa rakentamatta, ja sen uskotaan pysäyttäneen Lontoon suuren '
+          + 'palon 1666 ennen etelärantaa.',
+        kuva: 'palo',
+        vuodet: [{ vuosi: '1633', selite: 'sillan palo', kohta: '1633' }, { vuosi: '1666', selite: 'Lontoon suuri palo', kohta: '1666' }],
+      },
+      {
+        osa: 'tanaan',
+        teksti: 'Kun uusi silta avattiin 1831, vanhan sillan purku alkoi. Uusi silta myytiin 1968 '
+          + 'Yhdysvaltoihin, ja Arizonan Lake Havasu Cityssä seisoo yhä sen graniittikuori.',
+        kuva: 'havasu',
+        vuodet: [{ vuosi: '1831', selite: 'uusi silta avattiin', kohta: '1831' }, { vuosi: '1968', selite: 'uusi silta myytiin', kohta: '1968' }],
+      },
+    ],
+    jaksokuvat: {
+      maalaus: {
+        tiedosto: 'Claude de Jongh - View of London Bridge - Google Art Project.jpg',
+        laji: 'maalaus',
+        lyhyt: 'Vanha London Bridge maalauksessa noin 1632',
+        lahde: 'Claude de Jongh, Yale Center for British Art, Wikimedia Commons (Public domain)',
+      },
+      talot: {
+        tiedosto: 'London Bridge (1616) by Claes Van Visscher.jpg',
+        laji: 'piirros',
+        lyhyt: 'Vanha London Bridge talojen peittämänä 1616',
+        lahde: 'Claes Jansz. Visscher, Wikimedia Commons (Public domain)',
+      },
+      palo: {
+        tiedosto: 'London Bridge Fire of 1632.jpg',
+        laji: 'piirros',
+        lyhyt: 'Sillan palo 1600-luvun kuvassa',
+        lahde: 'Englantilainen koulu, Wikimedia Commons (Public domain)',
+      },
+      havasu: {
+        tiedosto: 'Lake Havasu City-London Bridge-1831-2.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Lontoon silta Lake Havasu Cityssä',
+        lahde: 'Marine 69-71, Wikimedia Commons (CC BY-SA 4.0)',
+      },
+    },
+    visa: {
+      kysymys: 'Mihin Yhdysvaltain osavaltioon vuonna 1831 avattu London Bridge siirrettiin?',
+      vaihtoehdot: ['Arizonaan', 'Texasiin', 'Floridaan'],
+      oikea: 0,
+      fakta: 'Vuonna 1831 avattu London Bridge myytiin 1968, ja sen graniittikuori seisoo Arizonan Lake '
+          + 'Havasu Cityssä.',
+    },
+    lahde: 'Matkakirjan oma teksti · lähteinä Institution of Civil Engineers, Country Life, The Gazette, '
+            + 'Londonist, Royal Collection, Go Lake Havasu ja AARP (avatut sivut, tarkistettu 22.11.2026).',
     /*
      * MATKAKIRJAN IHME (kadonnut) — säännöt fokuskohteet-grc.js:ssä.
      * `kadonnut: true`, ja selite tekee saman työn kuin vanhan St
