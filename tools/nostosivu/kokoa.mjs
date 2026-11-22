@@ -205,7 +205,6 @@ function palaHtml(p, nro, nimike) {
 function nostoHtml(n, osioId) {
   const l = n.palat.length;
   const merkit = [TYYPPI[n.paketti] ? (n.jaksollinen ? 'jaksollinen' : TYYPPI[n.paketti]) : n.paketti];
-  if (n.uusiMalli) merkit.push('uusi malli');
   if (osioId === 'pariisi' && kortinNosto(n)) merkit.push('äänityskortin joukko');
   let s = `<h2 id="${esc(sivuId(n.paketti + '-' + n.kohde))}">${esc(n.nimi)}</h2><div class="pieni">${merkit.map((m) => `<span class="tag">${esc(m)}</span>`).join('')} · ${l} palaa · <span class="${n.puuttuu ? 'puuttuu' : 'ok'}">ääntä puuttuu ${n.puuttuu}/${l}</span>${n.tiedot.otsikko ? '<br>' + esc(n.tiedot.otsikko) : ''}</div>`;
   const jaksot = n.tiedot.jaksot;
@@ -215,7 +214,8 @@ function nostoHtml(n, osioId) {
     for (const j of jaksot) {
       if (!j || tyhja(j.teksti)) continue;
       const pelissa = !UUSI_OSA(j);
-      if (pelissa) jn++;
+      if (!pelissa) continue;   // nimi-, esittely- ja isoisäosa pois sivulta (omistaja 22.11. klo 21.00: "Ei otsikkoa eikä isoisää")
+      jn++;
       const osaAani = n.osaAani?.get(j);
       s += `<div class="osa${pelissa ? '' : ' ei-pala'}">${esc(osaOtsikko(j, nro, jn))}${pelissa ? '' : ' · kuuluu pelissä ennen jaksoja'}</div>${pelissa ? '' : ` <span class="${osaAani ? 'ok' : 'ei-aanta'}">${osaAani ? 'ääni: oma tiedosto' : 'ei ääntä'}</span>`}`;
       if (pelissa) { const p = n.palat[pi++]; s += p && n.palat.length === jaksot.filter((x) => x && !tyhja(x.teksti) && !UUSI_OSA(x)).length ? palaHtml(p, pi, null) : `<p>${esc(j.teksti)}</p>`; }
@@ -233,8 +233,7 @@ writeFileSync(join(ULOS, 'tyyli.css'), CSS);
 for (const o of kaikkiOsiot) {
   const l = lukuOsio(o);
   const toc = o.nostot.map((n) => `<li><a href="#${esc(sivuId(n.paketti + '-' + n.kohde))}">${esc(n.nimi)}</a> <span class="pieni">· ${n.palat.length} palaa${n.puuttuu ? ` · <span class="puuttuu">ei ääntä ${n.puuttuu}</span>` : ''}</span></li>`).join('');
-  const uusiToc = o.nostot.filter((n) => n.uusiMalli);
-  const ryhmaToc = VAIN ? `${uusiToc.length ? `<h2>Uuden mallin nostot (${uusiToc.length})</h2><p class="pieni">Nimi → esittely → isoisän lause → jaksot.</p><ul class="toc">${uusiToc.map((n) => `<li><a href="#${esc(sivuId(n.paketti + '-' + n.kohde))}">${esc(n.nimi)}</a> <span class="pieni">· ${n.palat.length} palaa${n.puuttuu ? ` · <span class="puuttuu">ei ääntä ${n.puuttuu}</span>` : ''}</span></li>`).join('')}</ul><h2>Kaikki nostot (${o.nostot.length})</h2>` : ''}` : '';
+  const ryhmaToc = VAIN ? `<h2>Nostot (${o.nostot.length})</h2>` : '';
   const ylos = VAIN ? '' : '<p><a href="index.html">← Sisällysluettelo</a></p>';
   writeFileSync(join(ULOS, VAIN ? 'index.html' : tunnus(o.id)), sivu(VAIN ? `${o.nimi}: nostojen tekstit` : `${o.nimi}: nostot`, `${ylos}<h1>${esc(o.nimi)}${VAIN ? ': nostojen tekstit' : ''}</h1><p class="pieni">${lukuSana(l)}</p>${VAIN ? '<p class="pieni">Kappaleet ovat täsmälleen niin kuin peli lukee ne ääneen. Punainen pala = ääntä ei vielä ole.</p>' : ''}${ryhmaToc}<ul class="toc">${toc}</ul>${o.nostot.map((n) => nostoHtml(n, o.id)).join('')}`));
 }
