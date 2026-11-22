@@ -14,7 +14,7 @@ SÄÄNNÖT:
 9. Iltaisin PT laatii työlistasta yösuunnitelman: jokaisen roolin jono täyteen ja raskaat ajot yöhön. Tehdyt rivit suljetaan, päätöstä vaativat KK:lle; aamulla KK kertoo omistajalle, mitä valmistui. [R-7.46]
 10. Omistajan myöhemmäksi ajoittamaa työtä ei aikaisteta, vaikka konetta tai kiintiötä vapautuisi. [R-7.46]
 11. Asemataulu on jäädytetty omistajan sanaan asti. Työlista ja junatiedot säilyvät; tilannekuvan antaa KK. [R-7.39]
-12. Kone mittaa talon kunnon ja lähettää luvut KK:lle; KK tarkistaa kokonaisuuden 3 h välein (pullonkaulat, roolien työt, turha työ, pitkät ajot, parannukset) ja korjaa punaiset samalla vuorolla. [P-261112-11] [P-261122-12]
+12. Kone mittaa talon kunnon ja lähettää luvut KK:lle; KK tarkistaa kokonaisuuden 3 h välein (pullonkaulat, roolien työt, turha työ, pitkät ajot; väli korjattavien mukaan) ja korjaa punaiset samalla vuorolla. [P-261112-11] [P-261122-12] [P-261122-13]
 13. Käytössä olevat vahdit ja ajastukset ovat kuntotarkastuksen vahtiluettelossa; lopetettu vahti poistetaan heti ajosta ja luettelosta. [R-7.41]
 
 EI VIKA:
