@@ -3,6 +3,12 @@
 Nollaustarve: roolin konteksti ylittää pehmeän rajan (liukuma, omistaja 14.10. 22.55/22.58; ks. KIERROS.md Hälytysrajat): nollaus ensimmäisellä luontevalla tauolla, viimeistään kovalla rajalla (+10 %-yks.). Rooli saa nollata itsensä heti luovutuksen jälkeen kysymättä omistajalta (pysyvä lupa 22.52). Päätoimittaja käskee roolia tekemään luovutuksen.
 Kaikki muu on Postivahdin työtä. Osoitteet: /Users/Shared/Claude/osoitekirja.md (send_message id:llä, ei nimellä).
 
+
+## KOKO JONO KERRALLA (KK:N PÄÄTÖS 22.11.2026 klo 18.50, P-261122-30; aiempi: P-261122-29, P-261114-10, P-261105-6)
+Puret KOKO nollausjonon SAMASSA vuorossa: yksi rooli kerrallaan peräkkäin (kulku 1–5), ET lopeta vuoroa jonon ollessa kesken.
+Joka kierroksella katso /Users/Shared/Claude/luovutukset/: onko roolin luovutus uudempi kuin sen viimeisin aloitusviesti → rooli kuuluu jonoon.
+Yli 10 min nollausta odottanut rooli → heti rivi PT:lle `ODOTTAA NOLLAUSTA <rooli> <min> min`. (Syy: 22.11. kuusi roolia odotti, LAV 17.56 alkaen; omistaja 18.46 "Miksi sessiot levossa?")
+
 ## Kulku
 1. Rooli tekee luovutuksen (siirtoraportti + push) ja lähettää Postivahdille rivin `LUOVUTUS VALMIS <sha>`.
 2. Kun roolin jono on tyhjä (list_events: ei käsittelemättömiä viestejä, isRunning false) → send_message roolille:
