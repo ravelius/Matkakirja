@@ -77,6 +77,7 @@ const SALLITUT_JUURET = new Set([
   'Q38723',    // korkeakoulu
   'Q62079009', // yliopiston osakorkeakoulu (constituent college; Trinity College, University College)
   'Q3354859',  // collegiate university
+  'Q2434238',  // perintökohde (heritage; kohteen nimi on rakennus: Saltan cabildo, Santarémin kirkko ja museo; KK 22.11. 16.27 a)
   'Q483110',   // stadion
 ]);
 const MAX = 8;

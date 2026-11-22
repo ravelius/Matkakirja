@@ -85,3 +85,8 @@ test('tärkeyslista: oikean tunnisteen yliopistot eivät putoa listan loppuun (t
   assert.equal(T.nairobi[0], 'Nairobin yliopisto');
   assert.equal(T.bogota[0], 'Andesin yliopisto');
 });
+
+test('tärkeyslista: rakennuksen tunniste luokalla "perintökohde" ei hylkää kohdetta (Saltan cabildo, Santarémin kirkko ja museo)', () => {
+  assert.equal(T.salta[1], 'Saltan cabildo');
+  assert.deepEqual(T.santarem.slice(0, 2), ['Nossa Senhora da Conceição -katedraali', 'Museu Dica Frazão']);
+});

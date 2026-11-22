@@ -235,7 +235,7 @@
 | roseau | 2 | 1 | Old Market (2), Dominican kasvitieteellinen puutarha (–) |
 | saintjohns | 3 | 3 | Saint John’sin katedraali (6), Antiguan ja Barbudan museo (6), Fort James (3) |
 | salalah | 7 | 1 | Al-Husnin palatsi (0), Sultan Qaboosin moskeija (–), Al-Haffan basaari (–), Nabi Umranin hauta (–), Burj an-Nahda (–), Al-Baleedin puisto (–), Suitsukemuseo (–) |
-| salta | 8 | 4 | San Franciscon basilika (6), Güemesin muistomerkki (2), La Merced -kirkko (1), San Bernardon luostari (1), Saltan kuvataidemuseo (–), Korkean vuoriston arkeologian museo (–), Saltan katedraali (–), Saltan cabildo (–) |
+| salta | 8 | 5 | San Franciscon basilika (6), Saltan cabildo (3), Güemesin muistomerkki (2), La Merced -kirkko (1), San Bernardon luostari (1), Saltan kuvataidemuseo (–), Korkean vuoriston arkeologian museo (–), Saltan katedraali (–) |
 | salvador | 8 | 6 | Jorge Amadon talo (3), Sobrado Azulejado (2), São Miguelin kirkko (2), Mourarian Santo Antônio (2), Vila Velhan teatteri (2), Solar do Unhão (0), Kauppakamarin talo (–), Anglikaanisen kappelin paikka (–) |
 | samarkand | 9 | 8 | Registanin aukio (56), Gur-e-Amir (46), Bibi-Khanymin moskeija (42), Ulugbekin observatorio (37), Shah-i-Zindan hautakuja (31), Afrasiyabin rauniokumpu (23), Hazrat Khizrin moskeija (13), Khoja Doniyorin mausoleumi (11) |
 | sana | 6 | 3 | Al-Mahdin moskeija (9), Talhan moskeija (7), Al-Bakiriyyan moskeija (0), Suolatori (–), Suuri moskeija (–), Bab al-Yaman (–) |
@@ -246,7 +246,7 @@
 | sansibar | 8 | 6 | Pyhän Joosefin katedraali (9), Sulttaanin palatsi (8), Darajanin tori (4), Hamamnin kylpylä (4), Tippu Tipin talo (2), Michenzanin korttelit (1), Vanha apteekki (–), Sansibarin valtionyliopisto (–) |
 | santacruz | 8 | 6 | Tahuichi Aguileran stadion (11), San Lorenzon katedraali (6), Avión Pirata (4), El Arenalin puisto (2), Plaza 24 de Septiembre (2), Noel Kempff Mercadon museo (1), Gabriel René Moreno -yliopisto (–), Yleinen hautausmaa (–) |
 | santafe | 8 | 6 | New Mexicon osavaltiotalo (11), Loreton kappeli (10), San Miguelin kirkko (9), Pyhän Franciscuksen katedraali (8), Georgia O'Keeffen museo (6), New Mexicon taidemuseo (5), Guadalupen pyhäkkö (–), Kansantaiteen museo (–) |
-| santarem | 4 | 0 | Vesien kohtaamisen näköalapaikka (Orla) (–), Praça Tiradentes (–), Nossa Senhora da Conceição -katedraali (–), Museu Dica Frazão (–) |
+| santarem | 4 | 2 | Nossa Senhora da Conceição -katedraali (0), Museu Dica Frazão (0), Vesien kohtaamisen näköalapaikka (Orla) (–), Praça Tiradentes (–) |
 | santiagodechile | 4 | 4 | La Moneda (29), Santa Lucían kukkula (12), Plaza de Armas (9), Mercado Central (3) |
 | santodomingo | 2 | 2 | Ozaman linnoitus (20), Santo Domingon katedraali (16) |
 | saopaulo | 8 | 6 | Edifício Copan (30), Pinacoteca (16), Sala São Paulo (7), São Benton luostari (5), Viaduto do Chá (4), Solar da Marquesa de Santos (2), Mustien veljeskunnan kirkko (–), Oikeustieteellinen tiedekunta (–) |
@@ -309,7 +309,7 @@
 | yellowknife | 8 | 5 | Prince of Walesin pohjoinen perintökeskus (3), Wildcat Cafe (2), Bank of Toronton hirsimökki (1), Weaver & Devoren kauppa (1), Ragged Ass Road (1), Back Bayn hautausmaa (–), Luoteisterritorioiden parlamenttitalo (–), Hirsikoulu (–) |
 | zagreb | 5 | 4 | Zagrebin tuomiokirkko (40), Taidepaviljonki (15), Lotrščakin torni (14), Zrinjevac (13), Kivinen portti (–) |
 
-## Hylätyt tunnisteet (ihminen, asutus tai yliopisto; kohde kuin tunnisteeton; KS korjaa kohdetunnisteet) (35)
+## Hylätyt tunnisteet (ihminen, asutus tai yliopisto; kohde kuin tunnisteeton; KS korjaa kohdetunnisteet) (32)
 - abudhabi:Qasr Al Hosn (Q7267042 = väärä tyyppi (Q726: ei paikka eikä rakennelma), luku 12)
 - andorralavella:Santa Coloman kirkko (Q24597 = asutus tai alue (väkiluku), luku 34)
 - asuncion:Ateneo Paraguayo (Q123337857 = väärä tyyppi (Q43229: ei paikka eikä rakennelma), luku 2)
@@ -333,9 +333,6 @@
 - nuuk:Inatsisartut (Q1257966 = väärä tyyppi (Q35749: ei paikka eikä rakennelma), luku 33)
 - portvila:Vanuatun parlamenttitalo (Q764201 = väärä tyyppi (Q37002670: ei paikka eikä rakennelma), luku 17)
 - salta:Saltan katedraali (Q36307 = asutus tai alue (väkiluku), luku 68)
-- salta:Saltan cabildo (Q8254481 = väärä tyyppi (Q2434238: ei paikka eikä rakennelma), luku 3)
-- santarem:Nossa Senhora da Conceição -katedraali (Q120935887 = väärä tyyppi (Q2434238: ei paikka eikä rakennelma), luku 0)
-- santarem:Museu Dica Frazão (Q120935951 = väärä tyyppi (Q2434238: ei paikka eikä rakennelma), luku 0)
 - skopje:Skopjen linnoitus (Kale) (Q21115 = asutus tai alue (väkiluku), luku 34)
 - sofia:Sofia-patsas (Q472 = asutus tai alue (väkiluku), luku 201)
 - teheran:Dar al-Fonun (Q1165599 = yliopisto (kohde ei ole yliopisto nimeltään), luku 17)
@@ -346,7 +343,7 @@
 - valparaiso:Valparaíson katedraali (Q33986 = asutus tai alue (väkiluku), luku 222)
 - yaren:Moquan maanalainen järvi (Q31026 = asutus tai alue (väkiluku), luku 113)
 
-## Epäillyt ykköset (luku yli 2 × seuraava; tarkista silmin) (62)
+## Epäillyt ykköset (luku yli 2 × seuraava; tarkista silmin) (61)
 - abuja: Abujan kansallismoskeija (30) yli 2 × seuraava State House (Aso Rock Villa) (9)
 - addisabeba: Etiopian kansallismuseo (20) yli 2 × seuraava Hager Fikir -teatteri (6)
 - ateena: Akropolis (93) yli 2 × seuraava Kallimarmaro (46)
@@ -396,7 +393,6 @@
 - ramallah: Tell en-Nasbeh (17) yli 2 × seuraava Al-Manaran aukio (5)
 - riad: Masmakin linnoitus (21) yli 2 × seuraava Murabban palatsi (10)
 - rio: Maracanãn stadion (84) yli 2 × seuraava Theatro Municipal (15)
-- salta: San Franciscon basilika (6) yli 2 × seuraava Güemesin muistomerkki (2)
 - santiagodechile: La Moneda (29) yli 2 × seuraava Santa Lucían kukkula (12)
 - tabriz: Tabrizin basaari (44) yli 2 × seuraava Azerbaidžanin museo (16)
 - taipei: Taipei 101 (83) yli 2 × seuraava Chiang Kai-shek -muistosali (32)
