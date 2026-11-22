@@ -19,7 +19,7 @@ SÄÄNNÖT:
 14. Liikkeen lopussa tarvittava ladataan ennen alkua. Yli 20 ms:n ruutu liikkeen aikana tai 1 s sen jälkeen hylkää ajon. [R-4.24]
 15. Pelaaja panoroi ja loitontaa vapaasti koko pallolla ja pääsee joka kaupungissa yhtä lähelle; nipistyksen alle 15–20°:n kierto ohitetaan. [R-2.15] [R-6.11] [P-261121-12]
 16. Vanha kohtaus siirtyy kirjastoon työlistan järjestyksessä. Valmis, kun vanha on poistettu. [P-261112-1]
-17. Kartan sauvat ovat piilossa Ohjain-napin takana ja palaavat sinne 10 s käyttämättöminä. Nappi näkyy aina eikä syki. [P-261113-19]
+17. Kartan sauvat ovat piilossa Ohjain-napin takana ja palaavat sinne 10 s käyttämättöminä. Nappi näkyy aina eikä syki. Sauvat rauhalliset, eteen-taakse nopea. [P-261113-19] [P-261122-8]
 
 EI VIKA:
 - Kamera ei nyökkää kiihdytyksessä eikä jarrutuksessa.
@@ -27,5 +27,5 @@ EI VIKA:
 - Käsikirjoitettu liike asettuu perille pienellä viiveellä.
 
 TEKOTAPA:
-- Kirjasto: KIRJASTOT.md rivi kamera. Vahdit (lähtötaso saa vain pienentyä): tyokalut/kameravahti.py (suorat kirjoitukset), tyokalut/liikevahti.py (omat pehmennykset).
+- Kirjasto: KIRJASTOT.md rivi kamera. Vahdit (lähtötaso saa vain pienentyä): kameravahti.py, liikevahti.py.
 - Radan rajat: Kameratarkastus, Linssit-testit ja kasialamittarin R- ja K-rivit; käsiala tallenteesta.
