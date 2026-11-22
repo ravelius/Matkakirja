@@ -424,16 +424,6 @@ export const EUROOPAN_KADONNEET = {
       otsikko: 'Palatsi, jonka paikalle tuli asema',
       aanikansio: 'palais-orsay/v2',
       jaksot: [
-        // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02, taulu SK 22.11.): nimi → esittely → isoisän lause → jaksot.
-        // Isoisän lause = äänitteen sanat sanatarkasti (äänikansion isoisa.sanat.json); isoisä vain havaintona paikan ulkonäöstä 1873.
-        { osa: 'nimi', aanite: 'nimi', teksti: 'Palais d\'Orsay.' },
-        { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
-        {
-          osa: 'koukku',
-          aanite: 'isoisa',
-          aani: 'isoisa',
-          teksti: 'Pariisi, 1873. Kävelin tänään Seinen rantaa pitkin. Rannalla seisoi keskellä kaupunkia palaneen palatsin rauniot.',
-        },
         {
           osa: 'tapahtuma',
           aanite: 'kertoja-1-jakso1',
@@ -555,16 +545,6 @@ export const EUROOPAN_KADONNEET = {
       otsikko: 'Halli, jonka paikalle tuli Grand Palais',
       aanikansio: 'palais-industrie/v2',
       jaksot: [
-        // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02 ja 20.20): nimi → esittely → isoisän lause → jaksot.
-        // Isoisän lause = uusinnan äänitteen (isoisa-2) sanat sanatarkasti; "Pariisi, 1873." pitää preesensin ajassa (KK 20.20).
-        { osa: 'nimi', aanite: 'nimi', teksti: 'Palais de l\'Industrie.' },
-        { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
-        {
-          osa: 'koukku',
-          aanite: 'isoisa-2',
-          aani: 'isoisa',
-          teksti: 'Pariisi, 1873. Suuri näyttelyhalli seisoo yhä paikallaan Champs-Élysées\'n tuntumassa.',
-        },
         {
           osa: 'tapahtuma',
           aanite: 'kertoja-1-jakso1',
@@ -947,16 +927,6 @@ export const EUROOPAN_KADONNEET = {
       // paketti proto-3d/_valmiit/les-halles-v2-vienti-20261121 (viisi jaksoa, kertoja-N-jaksoN). v1 ei muutu.
       aanikansio: 'les-halles/v2',
       jaksot: [
-        // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02, taulu SK 22.11.): nimi → esittely → isoisän lause → jaksot.
-        // Isoisän lause = äänitteen sanat sanatarkasti (äänikansion isoisa.sanat.json); isoisä vain havaintona paikan ulkonäöstä 1873.
-        { osa: 'nimi', aanite: 'nimi', teksti: 'Les Hallesin hallit.' },
-        { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
-        {
-          osa: 'koukku',
-          aanite: 'isoisa',
-          aani: 'isoisa',
-          teksti: 'Pariisi, 1873. Kävelin Les Hallesin paviljonkien välissä. Yhdessä myytiin vihanneksia, toisessa kalaa ja kolmannessa lihaa.',
-        },
         {
           osa: 'tapahtuma',
           kuva: 'marville',
@@ -2558,15 +2528,6 @@ export const EUROOPAN_KADONNEET = {
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/greenwichin-palatsi-nosto-teksti-20261118.md.
       otsikko: 'Greenwichin palatsi 1873 — palatsi, josta tuli vanhojen merimiesten koti',
       jaksot: [
-        { osa: 'nimi', teksti: 'Greenwichin palatsi.' },
-        { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-        {
-          osa: 'koukku',
-          aani: 'isoisa',
-          teksti: 'Lontoo, 1873. Kävelin tänään Greenwichiin, Thamesin rannalle. '
-            + 'Tällä paikalla oli ennen kuninkaiden palatsi.',
-          vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
-        },
         {
           osa: 'tapahtuma',
           teksti: 'Greenwichin palatsi oli Tudorien kuninkaallinen asunto joen rannalla. '
@@ -2692,15 +2653,6 @@ export const EUROOPAN_KADONNEET = {
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/euston-arch-nosto-teksti-20261118.md.
       otsikko: 'Euston Arch 1873 — portti, joka päätyi joen pohjaan',
       jaksot: [
-        { osa: 'nimi', teksti: 'Euston Arch.' },
-        { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-        {
-          osa: 'koukku',
-          aani: 'isoisa',
-          teksti: 'Lontoo, 1873. Kävelin tänään Eustonin asemalle. '
-            + 'Aseman edessä kohosi valtava doorilainen pylväsportti.',
-          vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
-        },
         {
           osa: 'tapahtuma',
           teksti: 'Portin suunnitteli arkkitehti Philip Hardwick Lontoon ja Birminghamin rautatielle 1830-luvun lopulla. '
@@ -2784,15 +2736,6 @@ export const EUROOPAN_KADONNEET = {
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/westminster-nosto-teksti-20261122.md.
       otsikko: 'Vanha Westminsterin palatsi 1873 — parlamentti, joka paloi lovipuiden takia',
       jaksot: [
-        { osa: 'nimi', teksti: 'Vanha Westminsterin palatsi.' },
-        { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-        {
-          osa: 'koukku',
-          aani: 'isoisa',
-          teksti: 'Lontoo, 1873. Seisoin tänään Thamesin rannalla ja katsoin parlamenttitaloa. '
-            + 'Sen paikalla oli ennen vanha palatsi, joka paloi yhdessä illassa.',
-          vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
-        },
         {
           osa: 'tapahtuma',
           teksti: 'Valtiokonttori oli vuosisatoja merkinnyt velat ja verot puisiin lovipuihin. '
