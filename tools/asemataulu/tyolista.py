@@ -40,6 +40,11 @@ siitä, mitä joku odottaa ja mitä sitten tehdään. Rivi kirjoitetaan kerran; 
   KK:<päiväkirjan tunnus> tai rooli:<nimi>. Ilman lähdettä avaa hylätään; EHTO ilman omistajan lähdettä tulostuu "KK:n oma ehto".
 - Sulkeminen vaatii näytön: polku, sha (7–40 heksaa), PR (#N), versio/juna/TF N, "kerrottu omistajalle klo hh.mm" tai
   "peruttu: <lähde>". Asia-komennot eivät muuta työlistan ts:ää (vanhenemisvahti katsoo työlistan rivejä).
+PORTTI (KK:N PÄÄTÖS 22.11.2026 klo 19.23, P-261122-31): työn alla -rivillä pitää olla omistajalle-teksti ilman koodeja
+(KOODINIMI) ja tasan yksi tekijä. Tarkistus vain ennen tallennusta ja vain komennon omille uusille rikkeille; luettaessa
+olemassa oleva rike tulostaa varoituksen "TYOLISTA PORTTI|tekijä|otsikko|syy" ja komento jatkuu. Automaattinen nosto
+(tehty, este, valmis) ohittaa portin hylkäämän jonorivin: "EI NOSTETTU X: …". Kenttä pyynto (--pyynto lisaa/tilanne/jono):
+omistajan pyyntö, esim. "omistaja 22.11. 16.53"; asennussivu näyttää pyydetyt ensin.
 Junavaihe ajetaan ensin: jos juna.py hylkää, työlistaan ei kirjoiteta mitään. Ylätason ts päivitetään nykyhetkeen.
 Tallennus: .tmp + os.replace + copymode, tarkistus ennen tallennusta. Paluukoodi 0 = ok, 1 = hylätty, 2 = käyttövirhe.
 """
@@ -78,12 +83,58 @@ def paiva(nyt_s):
 OMISTAJA_VAIHEET = ("ei aloitettu", "kesken", "seuraavaan", "valmis")
 
 
+# KOODINIMI (KK:N PÄÄTÖS 22.11. 19.23, P-261122-31): koodi tai sisäinen tunnus omistajalle-tekstissä. Sama lauseke
+# julkaisija-tyokalut/tyo-osio.py:ssä (asennussivun viimeinen suodatin). Osat: kirjain-numerokoodi (K3, K3a, L-2b, V8b, S2,
+# E2, P-2, JU-1; myös P-yymmdd-n ja A-yymmdd-n), sha 7–40 heksaa (sekä numero että kirjain), roolilyhenne, funktiokutsu Leikkaa(syy).
+KOODINIMI = re.compile(
+    r"\b[A-ZÅÄÖ]{1,3}-?\d+[a-zåäö]?\b"
+    r"|\b(?=[0-9a-f]*\d)(?=[0-9a-f]*[a-f])[0-9a-f]{7,40}\b"
+    r"|(?<![\wÅÄÖåäö])(?:NS|PK|KS|LAV|JU|VS|NUI|PT|KK|LS|SK|PS|ÄÄ)(?![\wÅÄÖåäö])"
+    r"|[A-Za-zÅÄÖåäö_]\w*\(\w*\)")
+TYON_ALLA = "työn alla"
+
+
 def omistajalle_teksti(t):
-    """Omistajan kielellä, enintään 12 sanaa (KK 16.11. 16.1x, omistaja 15.50/15.55): asennussivun rivi = versiorivi."""
+    """Omistajan kielellä, enintään 12 sanaa (KK 16.11. 16.1x, omistaja 15.50/15.55): asennussivun rivi = versiorivi.
+    Ei koodeja eikä sisäisiä tunnuksia (KOODINIMI, P-261122-31)."""
     t = " ".join(str(t).split())
     if not t or len(t.split()) > 12:
         raise Virhe("--omistajalle: 1–12 sanaa (nyt %d)" % len(t.split()))
+    m = KOODINIMI.search(t)
+    if m:
+        raise Virhe("--omistajalle: poista koodi %s omistajalle-tekstistä (selkokielinen lause ilman koodeja ja lyhenteitä)" % m.group())
     return t
+
+
+def yksi_tekija(t):
+    t = str(t or "").strip()
+    return bool(t) and not re.search(r"[+/,\s]", t)
+
+
+def portti_rivi(r):
+    """Työn alla -rivin portti (P-261122-31): [(syylaji, viesti)] ilman tekijäkohtaista tuplatarkistusta."""
+    v = []
+    om = " ".join(str(r.get("omistajalle") or "").split())
+    if not om:
+        v.append(("omistajalle", "ei omistajalle-tekstiä: lisää --omistajalle 'selkokielinen lause'"))
+    else:
+        m = KOODINIMI.search(om)
+        if m:
+            v.append(("koodi", "poista koodi %s omistajalle-tekstistä (tilanne --omistajalle 'selkokielinen lause')" % m.group()))
+    if not yksi_tekija(r.get("tekija")):
+        v.append(("tekija", "rivillä pitää olla tasan yksi tekijä (nyt %r): jono --tekija X" % (r.get("tekija") or "")))
+    return v
+
+
+def portti(tl):
+    """Kaikki työn alla -rivien rikkeet: [(id(rivi), syylaji, tekijä, otsikko, viesti)]. Tekijällä enintään yksi työn alla
+    tarkistetaan tarkista()-funktiossa (vanha sääntö, pätee myös luettaessa)."""
+    tulos = []
+    for r in tl.get("rivit", []):
+        if isinstance(r, dict) and str(r.get("tila", "")) == TYON_ALLA:
+            for laji, viesti in portti_rivi(r):
+                tulos.append((id(r), laji, str(r.get("tekija") or ""), str(r.get("otsikko", "")), viesti))
+    return tulos
 
 
 ASIA_LAJIT = ("ODOTTAA", "KATSO", "LUPAUS", "KYSYMYS", "EHTO")
@@ -193,7 +244,8 @@ def tarkista(tl):
             tyossa.setdefault(str(r["tekija"]), []).append(str(r.get("otsikko", ""))[:40])
     for t, o in sorted(tyossa.items()):
         if len(o) > 1:
-            virheet.append("tekijällä %s on %d työn alla -riviä (enintään 1): %s" % (t, len(o), " | ".join(o)))
+            virheet.append("tekijällä %s on jo työn alla %s (%d riviä, enintään 1: %s): käytä --nyt tai valmis/tehty/este ensin"
+                           % (t, o[0], len(o), " | ".join(o)))
     return virheet + tarkista_asiat(tl.get("asiat"))
 
 
@@ -374,6 +426,10 @@ def seuraava_tyon_alle(tl, tekija, nyt):
     jono = sorted((r for r in rivit if str(r.get("tila", "")) == "jonossa"), key=jarj_avain)
     if not jono:
         return None
+    esteet = portti_rivi(jono[0])  # P-261122-31: vain portin läpäisevä rivi nousee; muuten jää jonoon
+    if esteet:
+        print("EI NOSTETTU %s: rivillä %s %s" % (tekija, jono[0].get("otsikko", "")[:60], esteet[0][1].split(":")[0]))
+        return None
     jono[0]["tila"] = "työn alla"
     jono[0]["ts"] = nyt
     jono[0].pop("vahti", None)
@@ -455,6 +511,11 @@ def toiminta(args):
     tl = lue(polku)
     if tarkista(tl):
         raise Virhe("tiedosto on jo virheellinen, korjaa ensin:\n" + "\n".join("  VIRHE: " + v for v in tarkista(tl)))
+    # KK:N PÄÄTÖS 22.11. 19.23 (kohta 7): luettaessa portti vain varoittaa; tallennus hylätään vain komennon omasta uudesta rikkeestä
+    ennen = portti(tl)
+    for _, laji, tek, ots, viesti in ennen:
+        print("TYOLISTA PORTTI|%s|%s|%s" % (tek, ots[:80], viesti.split(":")[0]), file=sys.stderr)
+    args._portti_ennen = {(i, laji) for i, laji, *_ in ennen}
     nyt_s = time.time()
     nyt = int(nyt_s * 1000)
 
@@ -494,6 +555,8 @@ def toiminta(args):
             rivi["tilanne"] = "%s: %s" % (aikaleima(nyt_s), " ".join(args.tilanne.split()))
         if args.tila:
             rivi["tila"] = args.tila
+        if getattr(args, "pyynto", None):
+            rivi["pyynto"] = " ".join(args.pyynto.split())
         rivi["ts"] = nyt
         tl["rivit"].insert(0, rivi)
         nimi = otsikko
@@ -513,6 +576,7 @@ def toiminta(args):
                 rivi["omistaja_vaihe"] = "kesken"
             if args.edistys is not None:
                 rivi["edistys"] = args.edistys
+            aseta_pyynto(rivi, args)
             if args.pidata_kesken is not None:
                 if args.pidata_kesken.strip():
                     rivi["pidata_kesken"] = " ".join(args.pidata_kesken.split())
@@ -550,7 +614,7 @@ def toiminta(args):
             print("%s: %s%s" % (nimi, args.vaihe, " (%s)" % args.versio if args.versio else ""))
         elif args.komento == "jono":
             pala_muuttui = aseta_pala(rivi, args)
-            vain_pala = all(getattr(args, k) is None for k in ("tekija", "jarj", "karki", "este", "tila"))
+            vain_pala = all(getattr(args, k) is None for k in ("tekija", "jarj", "karki", "este", "tila", "pyynto"))
             if vain_pala:  # pelkkä palakirjaus: rivin ts ja vahti ennallaan (työ ei edennyt)
                 tl["ts"] = nyt
                 virheet = tarkista(tl)
@@ -570,6 +634,7 @@ def toiminta(args):
                 rivi["este"] = args.este
             if args.tila is not None:
                 rivi["tila"] = args.tila
+            aseta_pyynto(rivi, args)
         else:  # valmis
             oli_tyossa = str(rivi.get("tila", "")) == "työn alla"
             if args.juna is not None:
@@ -588,11 +653,24 @@ def toiminta(args):
     tl["ts"] = nyt
 
     virheet = tarkista(tl)
+    uudet = [x for x in portti(tl) if (x[0], x[1]) not in args._portti_ennen]
+    virheet += ["%s (%s): %s" % (ots[:60], tek or "ei tekijää", viesti) for _, _, tek, ots, viesti in uudet]
     if virheet:
         raise Virhe("tarkistin hylkäsi muutoksen, mitään ei tallennettu:\n" + "\n".join("  VIRHE: " + v for v in virheet))
     kirjoita(polku, tl)
     print("%s: ok (%s)" % (nimi[:60], args.komento))
     return 0
+
+
+def aseta_pyynto(rivi, args):
+    """--pyynto: omistajan pyyntö (esim. 'omistaja 22.11. 16.53' tai P-tunnus); '' poistaa."""
+    p = getattr(args, "pyynto", None)
+    if p is None:
+        return
+    if p.strip():
+        rivi["pyynto"] = " ".join(p.split())
+    else:
+        rivi.pop("pyynto", None)
 
 
 def uusi_tunnus(asiat, nyt_s):
@@ -763,6 +841,7 @@ def main(argv):
     s.add_argument("--nyt", action="store_true")
     s.add_argument("--omistajalle", help="≤ 12 sanaa omistajan kielellä: asennussivun rivi ja versiorivi")
     s.add_argument("--tila", choices=("työn alla", "jonossa", "odottaa", "myöhemmin"), help="oletus työn alla (tai jonossa, jos tekijällä on jo työ)")
+    s.add_argument("--pyynto", help="omistajan pyyntö: 'omistaja 22.11. 16.53' tai P-tunnus (asennussivulla ylimpänä)")
     lisaa_pala_liput(s)
     s = sub.add_parser("jono")
     s.add_argument("otsikko")
@@ -771,6 +850,7 @@ def main(argv):
     s.add_argument("--karki")
     s.add_argument("--este")
     s.add_argument("--tila", choices=("työn alla", "jonossa", "odottaa", "tehty", "myöhemmin"))
+    s.add_argument("--pyynto", help="omistajan pyyntö ('' poistaa)")
     lisaa_pala_liput(s)
     s = sub.add_parser("paketti", help="paketin palat tiloineen ja yhteenveto (ei kirjoita)")
     s.add_argument("nimi")
@@ -789,6 +869,7 @@ def main(argv):
     s.add_argument("--edistys", type=int)
     s.add_argument("--juna", type=int)
     s.add_argument("--omistajalle", help="≤ 12 sanaa omistajan kielellä (asettaa tai korvaa)")
+    s.add_argument("--pyynto", help="omistajan pyyntö ('' poistaa)")
     s.add_argument("--pidata-kesken", dest="pidata_kesken", metavar="SYY",
                    help="ESI-ISÄTARKISTUS ei siirrä riviä Valmiina-osioon (KK 20.11. 09.33); tyhjä poistaa")
     s = sub.add_parser("vaihe", help="asennussivun tila: juna-yhdista.zsh (seuraavaan) ja linkin julkaisu (valmis --versio)")

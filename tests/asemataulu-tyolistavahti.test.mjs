@@ -1,7 +1,7 @@
 /*
  * ASEMATAULUN TYÖLISTAVAHTI (omistaja 20.10.2026 klo 23.12, Raamattu 7.39 TYÖLISTAVAHTI).
  * Ajaa tools/asemataulu/tyolistavahti.py:n esimerkkityölistalla kiinteällä nykyhetkellä ja tarkistaa säännöt:
- * yli 24 h vanha merkintä, yli 48 h pitoon, puuttuva ts ei pitoon, valmiit ja edistys 5 Valmistuneisiin, edistys ≤ 5,
+ * yli 12 h vanha merkintä (P-261122-31, ennen 24 h), yli 48 h pitoon, puuttuva ts ei pitoon, valmiit ja edistys 5 Valmistuneisiin, edistys ≤ 5,
  * tuplat, yli 15 työn alla, ts:n normalisointi ja dokumentin vahti-kenttä.
  */
 import test from 'node:test';
@@ -33,19 +33,25 @@ const etsi = (tl, o) => tl.rivit.find((x) => x.otsikko === o);
 test('vanhat, pito ja puuttuva ts', () => {
   const { r, tl, rivit } = aja({ rivit: [
     rivi('Tuore', { ts: NYT - 2 * H }),
+    rivi('Yksitoista', { ts: NYT - 11 * H }),
+    rivi('Kolmetoista', { ts: NYT - 13 * H }),
     rivi('Vuorokausi', { ts: NYT - 30 * H }),
     rivi('Kaksi vuorokautta', { ts: String(NYT - 50 * H) }),
     rivi('Ilman aikaa'),
   ], ts: NYT });
   assert.equal(r.status, 0, r.stderr);
   assert.equal(etsi(tl, 'Tuore').vahti, undefined);
+  assert.equal(etsi(tl, 'Yksitoista').vahti, undefined); // raja 12 h (P-261122-31)
+  assert.match(etsi(tl, 'Kolmetoista').vahti, /ei päivitystä 13 h/);
+  assert.equal(etsi(tl, 'Kolmetoista').tila, 'työn alla'); // pidossa vasta 48 h
+  assert.ok(rivit.includes('TYOLISTA VANHA|Kolmetoista|13 h'), r.stdout);
   assert.match(etsi(tl, 'Vuorokausi').vahti, /ei päivitystä 30 h/);
   assert.equal(etsi(tl, 'Vuorokausi').tila, 'työn alla');
   assert.equal(etsi(tl, 'Kaksi vuorokautta').tila, 'pidossa');
   assert.equal(typeof etsi(tl, 'Kaksi vuorokautta').ts, 'number', 'ts normalisoitu luvuksi');
   assert.equal(etsi(tl, 'Ilman aikaa').tila, 'työn alla', 'ei pitoon ilman ts:ää');
   assert.equal(etsi(tl, 'Ilman aikaa').vahti, 'ei päivitysaikaa');
-  assert.equal(tl.vahti, '2 vanhaa riviä');
+  assert.equal(tl.vahti, '3 vanhaa riviä');
   assert.ok(rivit.includes('TYOLISTA VANHA|Vuorokausi|30 h'), r.stdout);
   assert.ok(rivit.includes('TYOLISTA PIDOSSA|Kaksi vuorokautta|50 h'), r.stdout);
   assert.ok(rivit.includes('TYOLISTA EI TS|Ilman aikaa'), r.stdout);

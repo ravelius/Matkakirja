@@ -3,7 +3,7 @@
 
 Ajetaan jokaisessa taulun viennissä (synkka.py kutsuu ennen tarkistinta) PT:n tiedostolle data/talo/tyolista.json:
 
-  1) työn alla ilman päivitystä (rivin ts) yli 24 h → rivin kenttä "vahti" = "ei päivitystä N h" (taululla punaisena) ja
+  1) työn alla ilman päivitystä (rivin ts) yli 12 h (P-261122-31; ennen 24 h) → rivin kenttä "vahti" = "ei päivitystä N h" (taululla punaisena) ja
      rivi "TYOLISTA VANHA|<otsikko>|<h>" PT:lle; yli 48 h → tila "pidossa" (taululla Odottaa) ja "TYOLISTA PIDOSSA|…",
      ellei PT ole uusinut riviä (uusi ts).
   2) tila valmis tai edistys ≥ 5 → tila "valmis", edistys 5, valmistui = päivä (pp.kk.), jos puuttuu → taululla Valmistuneet
@@ -25,7 +25,7 @@ import re
 import time
 
 TUNTI_MS = 3600 * 1000
-RAJA_VANHA_H = 24
+RAJA_VANHA_H = 12  # KK:N PÄÄTÖS 22.11.2026 klo 19.23 (P-261122-31): sama raja kuin asennussivun Työn alla (aiemmin 24)
 RAJA_PIDOSSA_H = 48
 RAJA_TYON_ALLA = 15
 TUPLA_SUHDE = 0.88
