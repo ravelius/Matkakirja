@@ -141,7 +141,7 @@ export const FOKUSKOHTEET_FRA = [
       /*
        * NOSTON ALKU (omistaja 22.11.2026 19.23 F; KK 19.37, 19.42 ja 19.52, P-261117-90): nimi → esittely → isoisän lause → kertojan
        * jaksot. Kertojan äänellä paikan nimi ensin ja isoisän esittely ("Isoisäsi kulki tästä."; kuukausi jää isoisän omaan lauseeseen),
-       * sitten isoisän oma lause, jonka sanat ovat äänitteen sanat sanatarkasti (aanet/tuileries/v2/isoisa.sanat.json). Isoisä vain
+       * sitten isoisän oma lause, jonka sanat ovat äänitteen sanat sanatarkasti (äänikansio tuileries/v2, isoisa.sanat.json). Isoisä vain
        * havaintona paikan ulkonäöstä 1873: raunio. Käynti 1873 on pelin tarinaa, ei historiaväite; Pariisin ankkuri lokakuu 1873
        * (docs/mantereet-tyoaineisto/takyt-pariisi.md), rauniot seisoivat 1871–1883. Muilla Pariisin nostoilla alku vasta KK:n sanasta.
        */
