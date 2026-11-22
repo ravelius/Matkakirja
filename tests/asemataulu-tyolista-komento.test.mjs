@@ -267,12 +267,12 @@ test('paketti: palat kenttiin (lisaa ja jono), palan tila riveistä (valmis vain
   assert.match(rivit[1], /1\. Puut · aloitettu/);
   assert.match(rivit[2], /2\. Sillat · tekeillä/);
   assert.match(rivit[3], /3\. Osien haku · ei aloitettu/);
-  assert.match(rivit[6], /^valmiina 0 \/ 5, nyt: Sillat \(KS\), seuraavaksi: Puut$/);
+  assert.match(rivit[6], /^valmiina 0 \/ 5, nyt: Sillat \(KS\), seuraavaksi: T2$/); // KK 22.04: Puut (tehty + odottaa) on pysäköity, T2:lla jonossa-rivi
   aja(k, 'tehty', 'Puurivi B', 'ok');
   let j = JSON.parse(aja(k, 'paketti', P, '--json').stdout);
   assert.equal(j.valmiina, 0); // KK 13.14: kaikki rivit tehty ei vielä tee palasta valmista
   assert.equal(j.palat[0].tila, 'aloitettu');
-  assert.equal(j.seuraavaksi, 'Puut');
+  assert.equal(j.seuraavaksi, 'T2'); // KK 22.04: pelkät tehty-rivit eivät tee palasta liikkeellä olevaa
   assert.match(aja(k, 'paketti', P).stdout, /valmiina 0 \/ 5/);
   for (const o of ['Puurivi A', 'Puurivi B']) assert.equal(aja(k, 'valmis', o, 'ok').status, 0);
   j = JSON.parse(aja(k, 'paketti', P, '--json').stdout);
