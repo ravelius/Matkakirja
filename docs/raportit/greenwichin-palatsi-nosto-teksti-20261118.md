@@ -14,7 +14,7 @@ Tehtävä: suunnitelman L1 (Lontoon yhdistettävät paikat) ja omistaja 17.11. k
 | 2 | tapahtuma | Greenwichin palatsi oli Tudorien kuninkaallinen asunto joen rannalla. Siellä syntyivät Henrik VIII ja hänen tyttärensä Maria ja Elisabet. | loisto (havainnekuva) |
 | 3 | tapahtuma | Englannin sisällissodassa palatsi rapistui. Kuningas Kaarle II halusi rakentaa uuden palatsin, mutta siitä valmistui vain osa, (poistettu: vain yksi lähde). | palatsi (maalaus 1600-luvun alku) |
 | 4 | käänne | Vanha palatsi purettiin, ja keskeneräinen uudisrakennus muutettiin merimiesten sairaalaksi Thamesin rannalla. | sairaala (Canaletto); hologrammi sammuu kohdassa "Vanha palatsi purettiin" |
-| 5 | tänään | Palatsin perustuksia on yhä Greenwichin maan alla, ja palatsin ajalta on säilynyt Queen's House. | ornc (valokuva) |
+| 5 | tänään | Palatsin perustuksia on yhä Greenwichin maan alla, ja palatsin ajalta on yhä säilynyt Queen's House. | ornc (valokuva) |
 
 Vuosirivit: 1873 isoisän matka.
 Visa (vastaus jaksossa 5): Mikä Greenwichin palatsin aikainen rakennus on yhä pystyssä? **Queen's House** (oikea) · Westminster Hall · Kensingtonin palatsi.

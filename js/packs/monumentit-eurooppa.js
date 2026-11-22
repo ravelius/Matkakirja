@@ -2104,7 +2104,7 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'tanaan',
           teksti: 'Palatsin perustuksia on yhä Greenwichin maan alla, '
-            + 'ja palatsin ajalta on säilynyt yksi rakennus: Queen\'s House.',
+            + 'ja palatsin ajalta on yhä säilynyt Queen\'s House.',
           kuva: 'ornc',
         },
       ],
