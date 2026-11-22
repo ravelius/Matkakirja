@@ -2,7 +2,7 @@
 
 Koe: "ääneen luettuna ilman otsikkoa ja kuvaa: selviääkö kuka, missä, milloin, mitä tapahtui ja miksi sillä on väliä". Luettu jokaisen noston koko leipäteksti (tools/sisalto/noston-tarkistus.mjs `keraaPariisinNostot`). Mitään ei ole kirjoitettu uusiksi tämän taulun perusteella; Lavoisier ja Pasteur ovat jo uusittu PR 7394:ssä.
 
-**Määrä: tarkistin 46 nostoa, en 65.** Työkalu antaa Pariisille 46: 17 jaksollista (erät 1–2), 14 nähtävyysjuttua (c:), 9 tarinapaikkaa (d:) ja 6 historian hetkeä (f:). Loput 19 eivät löydy samasta kokoelmasta (maalehden ja täkynostojen Pariisi-aiheiset eivät ole "Pariisin" nostoja tässä laskussa). Jos KK:n 65 sisältää jonkin muun joukon, kerro mikä, niin luen sen.
+**Määrä: luettu 64 / 65.** Työkalu antaa Pariisille 46: 17 jaksollista (erät 1–2), 14 nähtävyysjuttua (c:), 9 tarinapaikkaa (d:) ja 6 historian hetkeä (f:). KK:n lisäyksen (22.11. 21.23) mukaan sivulla ovat mukana täkyt: luin myös 18 maalehden täkynostoa (`MAALEHTINOSTOT_FRA`, m:, ks. alla). **Yksi rivi puuttuu vielä (65. rivi):** sivun sisällysluetteloa ei ole repossa, joten en voinut tunnistaa sitä; kerro sen otsikko tai anna lista, niin luen sen.
 
 Arvot: **kelpaa** · **kelpaa, huom.** (ymmärtää, mutta yksi selvä heikkous; ei pakko korjata) · **uusiksi**.
 
@@ -40,6 +40,21 @@ tuileries (malli) · louvre · bastilji · curie-1898 · lumiere-1895 · lavoisi
 
 (Kaikissa: nimi tai paikka ensimmäisessä virkkeessä, aikajärjestys, loppu kertoo mitä on nyt. Vähäiset huomiot: bukinistien jakso 2 on päivämäärälista; Trocadéron jakso 2 (urut ja Franck) on sivupolku.)
 
+## Maalehden täkynostot (m:, 18 riviä, lisätty 22.11.)
+
+Muoto: yksi kappale (lunastus), ei jaksoja. Sama koe.
+
+| Nosto | Arvo | Syy |
+|---|---|---|
+| m:Tour de France 1903 | **uusiksi** | Järjestys hyppii: ensimmäisen kisan idea → "seuraavana vuonna kisa oli vaarassa" ennen kuin kerrotaan ensimmäisestä kisasta (heinäkuu 1903); loppu ("keltainen paita 1919") ilmassa. |
+| m:Roquefort | kelpaa, huom. | Ei sano heti, että roquefort on juusto (selviää "lampaanjuustosta"); legenda ennen faktoja. |
+| m:Michelin-opas | kelpaa, huom. | Anekdootti ensin, vuosi 1900 vasta sen jälkeen; selviää kuitenkin kuka, mitä ja miksi. |
+| m:Braille | kelpaa, huom. | Vuosi puuttuu ("1800-luvun alussa"), muuten selkeä: ongelma → Braillen ratkaisu. |
+| m:Camarguen hevoset | kelpaa, huom. | Kuvailua ilman tapahtumaa; "course camarguaise" vaikea kuultuna. |
+| m:Marseillen saippua | kelpaa, huom. | Loppu ilmaan ("vuonna 1913 kaupunki tuotti 180 000 tonnia"); alku selkeä. |
+| m:Bouquinistit | kelpaa, huom. | Sama aihe kuin d:Bukinistit 1859 (päällekkäisyys); muuten selkeä. |
+| m:Peilisali, Chandeleur, Montgolfier, Cinématographe, Pasteur ja Meister, Dune du Pilat, Chaîne des Puys, Couesnon (Mont-Saint-Michel), Pétanque, Roland Garros, Le Mans | kelpaa | Kuka, missä, milloin ja mitä selviää ilman otsikkoa; aikajärjestys kunnossa. (Pasteur ja Meister: "Kemisti, joka ei ollut lääkäri" on selkeä; Cinématographe sama aihe kuin Lumière-nosto, mutta eri kulma.) |
+
 ## Yhteenveto
 
-46 luettu: **30 kelpaa, 7 kelpaa huom., 9 uusiksi** (3 nostoa + 6 hetkeä). Lavoisier ja Pasteur kuuluvat ensimmäiseen ryhmään, koska ne on uusittu; niiden hetki-versiot (f:) ovat rivit "uusiksi". Ei kirjoitettu mitään uusiksi ennen KK:n lukua.
+64 luettu: **41 kelpaa, 13 kelpaa huom., 10 uusiksi** (Vrain-Lucas, Temple-torni, Petit Palais, Tour de France 1903 + 6 hetkeä). Lavoisier ja Pasteur: hetket f: on uusittu PR 7394:ssä (rivit ovat vanhan tilan arvio); 1 rivi (65.) vielä lukematta. Ei kirjoitettu mitään uusiksi ennen KK:n lukua.
