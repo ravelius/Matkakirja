@@ -515,6 +515,29 @@ def T(tunnus, nimi, vari, luku, selite, kenelle, **muut):
     return {"tunnus": tunnus, "nimi": nimi, "vari": vari, "luku": luku, "selite": selite, "kenelle": kenelle, **muut}
 
 
+def _tyhja(v):
+    return v is None or v == "" or v == []
+
+
+def l14_viat(rivit):
+    """L14 (KK 13.14): rivit, joilla on kenttä pala mutta puuttuu paketti tai pala_nro, sekä kirjaston palat ilman riviä.
+    Palat johdetaan riveistä (palaluetteloa ei ole), joten 'pala ilman riviä' = Kirjasto-paketin pala, jonka nimi on tyhjä.
+    Palauttaa (viat, ilman_rivia), viat sisältää molemmat."""
+    viat, ilman_rivia = [], []
+    for x in rivit:
+        if not isinstance(x, dict) or _tyhja(x.get("pala")):
+            continue
+        if _tyhja(x.get("paketti")) or _tyhja(x.get("pala_nro")):
+            viat.append(x)
+            continue
+        if str(x.get("paketti", "")).lower().startswith("kirjasto"):
+            nimet = x["pala"] if isinstance(x["pala"], list) else [x["pala"]]
+            if any(not str(n or "").strip() for n in nimet):
+                viat.append(x)
+                ilman_rivia.append(str(x.get("otsikko", ""))[:40])
+    return viat, ilman_rivia
+
+
 def lista_tarkistukset(rivit, ses, loki, lukko, nyt_l, hetki):
     """L1–L14 (luku 4.2)."""
     out = []
@@ -624,12 +647,10 @@ def lista_tarkistukset(rivit, ses, loki, lukko, nyt_l, hetki):
         otsikot = {str(x.get("otsikko", "")) for x in rivit}
         ilman = [r for r in rivilliset if not any(o and o in r for o in otsikot)]
         out.append(T("L13", "Ajo ilman työlistan riviä", "keltainen" if ilman else "vihreä", len(ilman), ilman[0][:60] if ilman else "", ["JU"]))
-    # L14 kirjastorivi ilman palaa (pala ilman riviä vaatii palaluettelon: PT-2/KK-3)
-    l14 = [x for x in rivit if x.get("tila") not in ("valmis",) and "kirjasto" in str(x.get("otsikko", "")).lower()
-           and not x.get("pala")]
-    l14 += [x for x in rivit if x.get("pala") and not x.get("paketti")]
-    out.append(T("L14", "Kirjastorivi ilman palaa", "keltainen" if l14 else "vihreä", len(l14),
-                 ota(l14, 2) + " (pala ilman riviä: ei mitattu ennen PT-2:ta)", ["PT"]))
+    # L14 pala-kenttään (KK 13.14): kirjaston pala ilman riviä TAI rivi, jolla pala mutta ei paketti/pala_nro
+    l14, ilman_rivia = l14_viat(rivit)
+    out.append(T("L14", "Pala ilman pakettia, numeroa tai riviä", "keltainen" if l14 else "vihreä", len(l14),
+                 ota(l14, 2) or ("" if not ilman_rivia else "; ".join(ilman_rivia[:2])), ["PT"]))
     return out
 
 

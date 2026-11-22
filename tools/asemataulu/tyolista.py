@@ -24,8 +24,8 @@ PAKETIT JA PALAT (suunnitelma 20261122-tyon-alla-nakyma luku 3 osa 3, PT-2): iso
   … lisaa|jono "OTSIKKO" --paketti "Kirjasto: …" --pala "palan nimi" --pala-nro N   (lisaa myös --tila odottaa|jonossa|myöhemmin)
   … paketti "NIMI" [--json]    (palat pala_nro-järjestyksessä tiloineen + "valmiina x / y, nyt: …, seuraavaksi: …"; ei kirjoita)
 - Pala voi koostua useasta rivistä. Rivi voi kuulua kahteen palaan: --pala ja --pala-nro toistetaan (kentät listoina).
-- Palan tila riveistä: kaikki tehty tai valmis = valmis; jokin työn alla = tekeillä (näkyy kohdassa nyt);
-  jokin tehty tai valmis = aloitettu; muuten ei aloitettu. Pelkkä pala-kenttien kirjaus (jono) ei muuta rivin ts:ää.
+- Palan tila riveistä (KK 13.14, P-261122-19): kaikki rivit valmis = valmis (tehty ei riitä); jokin työn alla = tekeillä
+  (näkyy kohdassa nyt); jokin tehty tai valmis = aloitettu; muuten ei aloitettu. Pelkkä pala-kenttien kirjaus (jono) ei muuta rivin ts:ää.
   Seuraavaksi = pienin numero niistä, jotka eivät ole valmiita eivätkä tekeillä: ensin aloitettu tai jonossa-rivillinen.
 - Paketti ilman pala-kenttiä (vanhat B1–D) toimii kuten ennen; paketti-komento näyttää vain rivit, joilla on pala.
 - valmis vapauttaa myös roolin: jos rivi oli työn alla, seuraava jonossa-rivi nousee työn alle.
@@ -292,7 +292,7 @@ def aseta_pala(rivi, args):
 
 def pala_tila(rivit):
     tilat = [str(r.get("tila", "")) for r in rivit]
-    if tilat and all(t in ("tehty", "valmis") for t in tilat):
+    if tilat and all(t == "valmis" for t in tilat):  # KK 13.14: tehty (odottaa kuittausta) ei tee palasta valmista
         return "valmis"
     if "työn alla" in tilat:
         return "tekeillä"
