@@ -9,7 +9,7 @@ Aiheita 55 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kartta-ja-pallo | Kartta ja pallo | KS | 3.0 kt | 12.11.2026 |
 | kartan-merkit-ja-nimet | Kartan merkit ja nimet | KS | 3.0 kt | 18.11.2026 |
 | kaupungit | Kaupungit | KS | 3.0 kt | 22.11.2026 |
-| nahtavyydet | Nähtävyydet | KS | 2.8 kt | 12.11.2026 |
+| nahtavyydet | Nähtävyydet | KS | 3.0 kt | 12.11.2026 |
 | opas-ja-kuumailmapallo | Opas ja kuumailmapallo | KS | 3.0 kt | 18.11.2026 |
 | kamera | Kamera | PK | 3.0 kt | 22.11.2026 |
 | juoksupeli | Juoksupeli | PK | 3.0 kt | 12.11.2026 |
