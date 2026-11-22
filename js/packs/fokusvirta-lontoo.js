@@ -319,21 +319,17 @@ export const FOKUSVIRTA_LONTOO = {
       ],
       nappi: 'Ranta, joka paljastuu kahdesti päivässä',
       otsikko: 'Thamesin laskuvesiranta',
-      teksti: 'Se sumu, joka söi äänet, nousi joesta — ja se joki ei ole '
-        + 'Lontoossa tavallinen joki. Thames on vuorovesijoki '
-        + 'Teddingtonin sulkuun asti: vesi nousee ja laskee kahdesti '
-        + 'vuorokaudessa, keskustassa parhaimmillaan noin seitsemän '
-        + 'metriä. Laskuveden aikaan kivinen ranta paljastuu keskellä '
-        + 'miljoonakaupunkia, ja sinne lasketaan portaita pitkin '
-        + 'etsimään savipiippuja ja astiansirpaleita. Etsijöitä sanotaan '
-        + 'mudlarkeiksi, ja ammatti on isoisääsi vanhempi. Ranta ei '
-        + 'silti ole vapaata riistaa: lupa on ostettava '
-        + 'satamaviranomaiselta, ja kun lupia oli kertynyt noin 5 000, '
-        + 'myynti keskeytettiin vuonna 2022. Se avattiin uudelleen 2024, '
-        + 'mutta lupia jaetaan enintään 4 000. Arkeologisesti kiinnostavat '
-        + 'löydöt, kuten yli kolmesataa vuotta vanhat esineet, on '
-        + 'ilmoitettava Lontoon museolle — joki antaa, '
-        + 'mutta se mitä se antaa, ei aina jää löytäjälle.',
+      teksti: 'Millennium Bridgen portaat johtavat Thamesin rantaan, ja Thames ei ole Lontoossa '
+        + 'tavallinen joki. Se on vuorovesijoki Teddingtonin sulkuun asti: vesi nousee ja laskee '
+        + 'kahdesti vuorokaudessa, keskustassa parhaimmillaan noin seitsemän metriä. Laskuveden '
+        + 'aikaan kivinen ranta paljastuu keskellä miljoonakaupunkia, ja sinne lasketaan portaita '
+        + 'pitkin etsimään savipiippuja ja astiansirpaleita. Etsijöitä sanotaan mudlarkeiksi, ja '
+        + 'ammatti on vanha. Ranta ei silti ole vapaata riistaa: lupa on ostettava '
+        + 'satamaviranomaiselta, ja kun lupia oli kertynyt noin 5 000, myynti keskeytettiin '
+        + 'vuonna 2022. Se avattiin uudelleen 2024, mutta lupia jaetaan enintään 4 000. '
+        + 'Arkeologisesti kiinnostavat löydöt, kuten yli kolmesataa vuotta vanhat esineet, on '
+        + 'ilmoitettava Lontoon museolle — joki antaa, mutta se mitä se antaa, ei aina jää '
+        + 'löytäjälle.',
       lahde: 'pelin oma tarkistettu aineisto js/packs/maa-kategoriat.js '
         + '(GBR/luonto). Tarkistettu 1.9.2026.',
       /*
@@ -466,24 +462,19 @@ export const FOKUSVIRTA_LONTOO = {
       ],
       nappi: 'Laatikko, joka odotti kellarissa kolmesataa vuotta',
       otsikko: 'Cheapsiden kätkö',
-      teksti: 'Isoisäsi sääntö sai Lontoossa todisteen — vain '
-        + 'nelisenkymmentä vuotta hänen käyntinsä jälkeen. Vuonna 1912 '
-        + 'työmiehet hakkasivat hakulla kellarin lattiaa osoitteessa '
-        + '30–32 Cheapside, Friday Streetin kulmassa, ja lattian alta '
-        + 'tuli puinen laatikko. Sen sisällä oli yli neljäsataa '
-        + 'korukappaletta: sormuksia, rintaneuloja, ketjuja, hajuvesipulloja '
-        + 'ja kameoita. Kivet tulivat ympäri maailmaa: smaragdi '
-        + 'Kolumbiasta, topaasi Brasiliasta, timantti Intiasta, lapislatsuli Afganistanista, '
-        + 'turkoosi Persiasta, '
-        + 'helmet Bahrainista. Oudoin esine on kellonkuori, joka oli '
-        + 'koverrettu yhdestä suuresta kolumbialaisesta smaragdista ja jonka '
-        + 'sisään oli sovitettu noin vuoden 1600 sveitsiläinen '
-        + 'kellokoneisto. Yksi pieni sinettikivi kertoo, milloin '
-        + 'laatikko pantiin maahan: siinä on Staffordin viscountin '
-        + 'vaakuna, ja arvonimen hän sai vasta marraskuussa 1640. Kellarin päällä '
-        + 'ollut talo paloi Lontoon suurpalossa syyskuussa 1666. Jossain '
-        + 'noiden kahden vuosiluvun välissä joku kaivoi laatikon lattiaansa '
-        + 'eikä koskaan palannut hakemaan sitä.',
+      teksti: 'Cheapsiden kätkö on Lontoon kellarin lattian alle haudattu laatikollinen koruja. Sen '
+        + 'sisällä oli yli neljäsataa korukappaletta: sormuksia, rintaneuloja, ketjuja, '
+        + 'hajuvesipulloja ja kameoita. Kivet tulivat ympäri maailmaa: smaragdi Kolumbiasta, '
+        + 'topaasi Brasiliasta, timantti Intiasta, lapislatsuli Afganistanista, turkoosi '
+        + 'Persiasta, helmet Bahrainista. Oudoin esine on kellonkuori, joka oli koverrettu '
+        + 'yhdestä suuresta kolumbialaisesta smaragdista ja jonka sisään oli sovitettu noin '
+        + 'vuoden 1600 sveitsiläinen kellokoneisto. Pieni sinettikivi kertoo, milloin laatikko '
+        + 'pantiin maahan: siinä on Staffordin viscountin vaakuna, ja arvonimen hän sai vasta '
+        + 'marraskuussa 1640. Kellarin päällä ollut talo paloi Lontoon suurpalossa syyskuussa '
+        + '1666. Jossain kahden viimeksi mainitun vuoden välissä joku kaivoi laatikon lattiaansa '
+        + 'eikä koskaan palannut hakemaan sitä. Vuonna 1912 työmiehet hakkasivat kellarin lattiaa '
+        + 'osoitteessa 30–32 Cheapside, Friday Streetin kulmassa, ja lattian alta paljastui '
+        + 'laatikko.',
       lahde: 'en-Wikipedia "Cheapside Hoard". Tarkistettu 1.9.2026.',
       /*
        * Commons 29.8.2026: 4252×2329, CC0, Vassil, kuvattu 11.4.2019,
@@ -1392,20 +1383,15 @@ export const FOKUSVIRTA_LONTOO = {
         fakta: 'Joulukuun 1952 savusumussa kaikki joukkoliikenne metroa lukuun ottamatta pysähtyi.',
       },
       lunastus: [
-        'Joulukuussa 1952 Lontoon kadut katosivat viideksi päiväksi. Korkeapaine '
-          + 'painoi kivihiilen savun kadun tasalle ja tuuli tyyntyi: näkyvyys putosi '
-          + 'paikoin noin kolmeenkymmeneen senttiin, konsertteja ja elokuvanäytöksiä '
-          + 'peruttiin, ja kaikki joukkoliikenne metroa lukuun ottamatta pysähtyi. '
-          + 'Kuolleita arvioitiin ensin neljätuhatta, myöhemmissä laskelmissa '
-          + '10 000–12 000.',
-        'Joki on nähnyt sumun ennenkin. Isoisäsi matkavuonna 1873 tämä rantakatu '
-          + 'oli kolmen vuoden ikäinen. Joulukuussa pikimusta sumu pysäytti Thamesin '
-          + 'höyrylaivat, ja samana vuonna yhdeksäntoista ihmistä hukkui pudottuaan '
-          + 'sumussa jokeen, kanavaan tai satama-altaaseen.',
-        'Neljä vuotta savusumun jälkeen, vuonna 1956, säädettiin laki, joka puuttui '
-          + 'siihen, mistä savu tuli: piipusta ei enää saanut päästää tummaa savua, ja '
-          + 'kunnat saivat oikeuden määrätä kokonaisia alueita savuttomiksi, jolloin '
-          + 'kodin tulisijassa sai polttaa vain savutonta polttoainetta.',
+        'Joulukuussa 1952 Lontoon kadut katosivat savusumuun viideksi päiväksi. Korkeapaine '
+          + 'painoi kivihiilen savun kadun tasalle ja tuuli tyyntyi: näkyvyys putosi paikoin noin '
+          + 'kolmeenkymmeneen senttiin, konsertteja ja elokuvanäytöksiä peruttiin, ja kaikki '
+          + 'joukkoliikenne metroa lukuun ottamatta pysähtyi. Kuolleita arvioitiin ensin '
+          + 'neljätuhatta, myöhemmissä laskelmissa 10 000–12 000.',
+        'Neljä vuotta savusumun jälkeen, vuonna 1956, säädettiin laki, joka puuttui siihen, '
+          + 'mistä savu tuli: piipusta ei enää saanut päästää tummaa savua, ja kunnat saivat '
+          + 'oikeuden määrätä kokonaisia alueita savuttomiksi, jolloin kodin tulisijassa sai '
+          + 'polttaa vain savutonta polttoainetta.',
       ],
       lahde: 'en-Wikipedia "Great Smog of London" ja "Clean Air Act 1956" sekä pelin '
         + 'hyväksytty Lontoo-aineisto (oppitunti ja maalehti, sumu 1873); '
@@ -1453,16 +1439,15 @@ export const FOKUSVIRTA_LONTOO = {
         fakta: 'Händel sävelsi Messiaan elokuun 22. ja syyskuun 14. päivän välillä 1741. Hänen kotinsa viereisessä talossa asui 1968–69 Jimi Hendrix.',
       },
       lunastus: [
-        'Mayfairin Brook Streetillä on kaksi vierekkäistä taloa, joissa asui kaksi '
-          + 'kuuluisaa muusikkoa. Säveltäjä Georg Friedrich Händel muutti numeroon 25 vuonna 1723 '
-          + 'ja asui siellä kuolemaansa saakka 14. huhtikuuta 1759. Elokuun 22. ja syyskuun 14. '
-          + 'päivän välillä 1741 hän sävelsi 24 päivässä Messias-oratorion, joka syntyi '
-          + 'todennäköisesti juuri tässä talossa.',
+        'Händel ja Hendrix asuivat Mayfairin Brook Streetillä vierekkäisissä taloissa. '
+          + 'Säveltäjä Georg Friedrich Händel muutti numeroon 25 vuonna 1723. Elokuun 22. ja '
+          + 'syyskuun 14. päivän välillä 1741 hän sävelsi 24 päivässä Messias-oratorion, joka '
+          + 'syntyi todennäköisesti juuri tässä talossa. Händel asui talossa kuolemaansa saakka 14. '
+          + 'huhtikuuta 1759.',
         'Reilut kaksisataa vuotta myöhemmin viereisessä talossa, numerossa 23, asui vuosina '
           + '1968–69 kitaristi Jimi Hendrix. Kerrotaan, että kun hän sai tietää Händelin asuneen '
           + 'naapurissa, hän osti Messias-levyn.',
-        'Isoisäsi matkavuonna 1873 Händel oli ollut kuolleena jo yli sata vuotta. Nykyään talot '
-          + 'ovat yhdessä museo.',
+        'Nykyään talot ovat yhdessä museo.',
       ],
       // Lähdemuistiinpano (SK 14.11.2026): English Heritage (siniset laatat), Handel Hendrix House -museo (Learn about Handel/Hendrix), en-Wikipedia "Handel & Hendrix in London" ja "Messiah (Handel)"; kaksi itsenäistä lähdettä.
       lahde: 'Matkakirjan oma teksti · lähteinä English Heritage, Handel Hendrix House -museo ja Wikipedia',
@@ -1509,13 +1494,12 @@ export const FOKUSVIRTA_LONTOO = {
       },
       lunastus: [
         '1740-luvun puolivälissä joukko lontoolaisia kustantajia palkkasi kirjailija Samuel '
-          + 'Johnsonin laatimaan englannin kielen sanakirjaa. Palkkio oli 1 500 guineaa. Työ '
-          + 'kesti lähes vuosikymmenen, ja kirja ilmestyi vuonna 1755.',
+          + 'Johnsonin laatimaan englannin kielen sanakirjaa. Palkkio oli 1 500 guineaa. Työ kesti '
+          + 'lähes vuosikymmenen, ja kirja ilmestyi vuonna 1755.',
         'Johnson asui työn aikana osan ajasta Gough Squarella Fleet Streetin pohjoispuolella, '
-          + 'talossa numero 17. Hän merkitsi kirjoihin kohdat, joissa sana esiintyi esimerkkinä, '
-          + 'ja apulaiset kopioivat ne paperiliuskoille. Talo oli täynnä kirjoja ja apulaisia.',
-        'Isoisäsi matkavuonna 1873 Johnson oli ollut kuolleena lähes 90 vuotta, mutta hänen '
-          + 'vuokraamansa talo seisoi yhä Gough Squarella. Nykyään siinä on museo.',
+          + 'talossa numero 17. Hän merkitsi kirjoihin kohdat, joissa sana esiintyi esimerkkinä, ja '
+          + 'apulaiset kopioivat ne paperiliuskoille. Talo oli täynnä kirjoja ja apulaisia.',
+        'Johnsonin vuokraama talo seisoo yhä Gough Squarella, ja nykyään siinä on museo.',
       ],
       // Lähdemuistiinpano (SK 14.11.2026): drjohnsonshouse.org (Johnson's Dictionary, 17 Gough Square); Boswell, Life of Johnson (1791, Gutenberg); EB 1911 "Johnson, Samuel" (Wikisource): 1 500 guineaa, julkaisu 1755. Sopimusvuosi jätetty pois tarkoituksella (lähteet 1746/1747). Paikka ja museo: en-Wikipedia "Dr Johnson's House".
       lahde: 'Matkakirjan oma teksti · lähteinä Dr Johnson\'s House -museo, Boswellin Life of Johnson, Encyclopaedia Britannica (1911) ja Wikipedia',
@@ -1561,17 +1545,16 @@ export const FOKUSVIRTA_LONTOO = {
         fakta: 'Pepys kirjasi 9. toukokuuta 1662 nähneensä Covent Gardenissa italialaisen nukketeatterin ja piti sitä hyvin sievänä.',
       },
       lunastus: [
-        'Toukokuun 9. päivänä 1662 Samuel Pepys kirjasi päiväkirjaansa käyneensä Covent '
-          + 'Gardenissa katsomassa italialaista nukketeatteria, jota esitettiin aitauksen sisällä. '
-          + 'Hänen mielestään se oli hyvin sievä, parasta mitä hän oli nähnyt, ja katsojia '
-          + 'riitti. Merkintä ei mainitse Punchia nimeltä, mutta perinteen mukaan päivä on Punchin '
-          + 'syntymäpäivä.',
-        'Vuonna 1669 Pepys kirjasi toisen merkinnän: kujalla hän kuuli köyhien kutsuvan '
-          + 'lihavaa lastaan Punchiksi, ja se ilahdutti häntä, koska sana oli tullut yleiseen '
-          + 'käyttöön kaikesta paksusta ja lyhyestä. Nimi on lyhennys Punchinellosta, joka tulee '
+        'Punchin syntymäpäivä on perinteen mukaan toukokuun 9. päivä 1662, jolloin Samuel Pepys '
+          + 'kirjasi päiväkirjaansa käyneensä Covent Gardenissa katsomassa italialaista '
+          + 'nukketeatteria, jota esitettiin aitauksen sisällä. Hänen mielestään se oli hyvin '
+          + 'sievä, parasta mitä hän oli nähnyt, ja katsojia riitti. Merkintä ei mainitse Punchia '
+          + 'nimeltä.',
+        'Vuonna 1669 Pepys kirjasi toisen merkinnän: kujalla hän kuuli köyhien kutsuvan lihavaa '
+          + 'lastaan Punchiksi, ja se ilahdutti häntä, koska sana oli tullut yleiseen käyttöön '
+          + 'kaikesta paksusta ja lyhyestä. Nimi on lyhennys Punchinellosta, joka tulee '
           + 'italialaisesta Pulcinellasta.',
-        'Isoisäsi matkavuonna 1873 Pepysin merkinnästä oli kulunut yli 200 vuotta. St Paulin '
-          + 'kirkon seinällä Covent Gardenissa on laatta, joka muistuttaa Pepysin '
+        'St Paulin kirkon seinällä Covent Gardenissa on laatta, joka muistuttaa Pepysin '
           + 'merkinnästä.',
       ],
       // Lähdemuistiinpano (SK 14.11.2026): Pepysin päiväkirja 9.5.1662 ja huhtikuu 1669 (en-Wikisource); EB 1911 "Punch (puppet)" (Wikisource); laatta nähty Commons-kuvasta. Pepysin päivä on juliaaninen. "Punchin syntymäpäivä" = perinne (vain Wikipedia, KK 23.31 sallii). Gimonde, swazzle ja "pleased as Punch" jätetty pois (yksi lähde).
@@ -1617,17 +1600,14 @@ export const FOKUSVIRTA_LONTOO = {
         fakta: 'Nuken päätä kutsuttiin Stooky Billiksi. Tammikuussa 1926 Baird esitteli televisiotaan Royal Institutionin jäsenille Sohossa.',
       },
       lunastus: [
-        'Tammikuussa 1926 keksijä John Logie Baird esitteli Royal '
-          + 'Institutionin jäsenille laitettaan laboratoriossa, joka oli yläkerran huoneessa '
+        'John Logie Bairdin televisio oli mekaaninen, ja sen ytimessä oli pyörivä kiekko, jonka '
+          + 'saksalainen Paul Nipkow oli keksinyt jo vuonna 1884. Tammikuussa 1926 Baird esitteli '
+          + 'laitettaan Royal Institutionin jäsenille laboratoriossa, joka oli yläkerran huoneessa '
           + 'Frith Streetillä Sohossa. Vieraat näkivät, miten liikkuva kuva siirtyi huoneesta '
           + 'toiseen. The Times kirjoitti esityksestä 28. tammikuuta. Tätä tilaisuutta pidetään '
           + 'ensimmäisenä todellisen television esityksenä.',
-        'Bairdin televisio oli mekaaninen, ja sen ytimessä oli pyörivä kiekko, jonka '
-          + 'saksalainen Paul Nipkow oli keksinyt jo vuonna 1884. Kokeissa kuvattavana oli '
-          + 'vatsastapuhujan nuken pää, jota kutsuttiin Stooky Billiksi. Kuvaamiseen tarvittiin '
-          + 'kirkkaita lamppuja, joiden alla ihmisen oli tukala olla.',
-        'Isoisäsi matkavuonna 1873 televisiota ei vielä ollut, eikä Baird ollut edes '
-          + 'syntynyt. Nipkow\'n kiekon keksimiseen oli vielä yksitoista vuotta.',
+        'Kokeissa kuvattavana oli vatsastapuhujan nuken pää, jota kutsuttiin Stooky Billiksi. '
+          + 'Kuvaamiseen tarvittiin kirkkaita lamppuja, joiden alla ihmisen oli tukala olla.',
       ],
       // Lähdemuistiinpano (SK 15.11.2026, hakukierros 6 kohta 5): Royal Institution ja tammikuu 1926 = Moseley ja Barton Chapple,
       // Television To-day and To-morrow (1930) + Larner, Practical Television (1928); Frith Street, yläkerran huone, huoneesta toiseen
@@ -1677,14 +1657,12 @@ export const FOKUSVIRTA_LONTOO = {
         fakta: 'Patentin sähköttimessä oli viisi neulaa. Heinäkuussa 1837 sähkötintä kokeiltiin Euston-aseman ja Camden Townin välillä.',
       },
       lunastus: [
-        'Toukokuussa 1837 William Cooke ja Charles Wheatstone sopivat yhteistyöstä, ja '
-          + 'samana vuonna he saivat sähköttimelleen yhteisen patentin. Heinäkuussa 1837 laitetta '
+        'Toukokuussa 1837 William Cooke ja Charles Wheatstone sopivat yhteistyöstä, ja samana '
+          + 'vuonna he saivat sähköttimelleen yhteisen patentin. Heinäkuussa 1837 laitetta '
           + 'kokeiltiin London and Birmingham -radalla Euston-aseman ja Camden Townin välillä.',
-        'Patentin sähköttimessä oli viisi neulaa. Ne osoittivat taululta kirjaimia: kaksi neulaa '
-          + 'kääntyi osoittamaan samaa kirjainta. Myöhemmin Great Western Railway otti sähköttimen '
-          + 'käyttöön radallaan, joka lähti Paddingtonin asemalta.',
-        'Isoisäsi matkavuonna 1873 Eustonin kokeesta oli kulunut 36 vuotta. Molemmat keksijät '
-          + 'olivat vielä elossa: Wheatstone kuoli 1875 ja Cooke 1879.',
+        'Patentin sähköttimessä oli viisi neulaa. Ne osoittivat taululta kirjaimia: kaksi '
+          + 'neulaa kääntyi osoittamaan samaa kirjainta. Myöhemmin Great Western Railway otti '
+          + 'sähköttimen käyttöön radallaan, joka lähti Paddingtonin asemalta.',
       ],
       // Lähdemuistiinpano (SK 15.11.2026, hakukierros 6 kohta 6): yhteistyö toukokuussa 1837 = The Electric Telegraph: Was it
       // invented by Professor Wheatstone? (1856, molempien osapuolten kiistakirjoitukset) + Munro, Heroes of the Telegraph (1891)

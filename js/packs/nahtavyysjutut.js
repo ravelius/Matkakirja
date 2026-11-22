@@ -2717,27 +2717,26 @@ export const NAHTAVYYSJUTUT = {
     },
     'Cheapsiden kätkö': {
       nosto: 'syvennys-lontoo-cheapside',
-      teksti: 'Isoisäsi sääntö sai Lontoossa todisteen — vain nelisenkymmentä vuotta '
-        + 'hänen käyntinsä jälkeen. Vuonna 1912 työmiehet hakkasivat hakulla '
-        + 'kellarin lattiaa osoitteessa 30–32 Cheapside, Friday Streetin '
-        + 'kulmassa, ja lattian alta tuli puinen laatikko. Sen sisällä oli yli '
-        + 'neljäsataa korukappaletta: sormuksia, rintaneuloja, ketjuja, '
+      teksti: 'Cheapsiden kätkö on Lontoon kellarin lattian alle haudattu laatikollinen koruja. '
+        + 'Sen sisällä oli yli neljäsataa korukappaletta: sormuksia, rintaneuloja, ketjuja, '
         + 'hajuvesipulloja ja kameoita. Kivet tulivat ympäri maailmaa: smaragdi '
         + 'Kolumbiasta, topaasi Brasiliasta, timantti Intiasta, lapislatsuli Afganistanista, '
         + 'turkoosi Persiasta, helmet Bahrainista. '
         + 'Oudoin esine on kellonkuori, joka oli koverrettu yhdestä suuresta '
         + 'kolumbialaisesta smaragdista ja jonka sisään oli sovitettu noin '
-        + 'vuoden 1600 '
-        + 'sveitsiläinen kellokoneisto. Yksi pieni sinettikivi kertoo, milloin '
+        + 'vuoden 1600 sveitsiläinen kellokoneisto. Pieni sinettikivi kertoo, milloin '
         + 'laatikko pantiin maahan: siinä on Staffordin viscountin vaakuna, ja arvonimen '
         + 'hän sai vasta marraskuussa 1640. Kellarin päällä ollut talo paloi Lontoon '
-        + 'suurpalossa syyskuussa 1666. Jossain noiden kahden vuosiluvun välissä joku '
-        + 'kaivoi laatikon lattiaansa eikä koskaan palannut hakemaan sitä.',
+        + 'suurpalossa syyskuussa 1666. Jossain kahden viimeksi mainitun vuoden välissä joku '
+        + 'kaivoi laatikon lattiaansa eikä koskaan palannut hakemaan sitä. '
+        + 'Vuonna 1912 työmiehet hakkasivat '
+        + 'kellarin lattiaa osoitteessa 30–32 Cheapside, Friday Streetin '
+        + 'kulmassa, ja lattian alta paljastui laatikko.',
       vuodet: [
-        { kohta: 'Vuonna 1912', vuosi: '1912', selite: 'laatikko esiin' },
         { kohta: 'vuoden 1600', vuosi: 'n. 1600', selite: 'smaragdikello' },
         { kohta: 'marraskuussa 1640', vuosi: '1640', selite: 'arvonimi saatiin' },
         { kohta: 'syyskuussa 1666', vuosi: '1666', selite: 'talo paloi' },
+        { kohta: 'Vuonna 1912', vuosi: '1912', selite: 'laatikko esiin' },
       ],
       kuvat: [
         {
@@ -2751,13 +2750,13 @@ export const NAHTAVYYSJUTUT = {
     },
     'Millennium Bridgen portaat': {
       nosto: 'syvennys-lontoo-vuorovesi',
-      teksti: 'Se sumu, joka söi äänet, nousi joesta — ja se joki ei ole Lontoossa '
-        + 'tavallinen joki. Thames on vuorovesijoki Teddingtonin sulkuun asti: '
+      teksti: 'Millennium Bridgen portaat johtavat Thamesin rantaan, ja Thames ei ole Lontoossa '
+        + 'tavallinen joki. Se on vuorovesijoki Teddingtonin sulkuun asti: '
         + 'vesi nousee ja laskee kahdesti vuorokaudessa, keskustassa '
         + 'parhaimmillaan noin seitsemän metriä. Laskuveden aikaan kivinen ranta '
         + 'paljastuu keskellä miljoonakaupunkia, ja sinne lasketaan portaita '
         + 'pitkin etsimään savipiippuja ja astiansirpaleita. Etsijöitä sanotaan '
-        + 'mudlarkeiksi, ja ammatti on isoisääsi vanhempi. Ranta ei silti ole '
+        + 'mudlarkeiksi, ja ammatti on vanha. Ranta ei silti ole '
         + 'vapaata riistaa: lupa on ostettava satamaviranomaiselta, ja kun lupia '
         + 'oli kertynyt noin 5 000, myynti keskeytettiin vuonna 2022. Se '
         + 'avattiin '
@@ -3265,17 +3264,12 @@ export const NAHTAVYYSJUTUT = {
     'Savusumu 1952': {
       aika: '1952',
       nosto: 'nosto-lontoon-savusumu-1952',
-      teksti: 'Joulukuussa 1952 Lontoon kadut katosivat viideksi päiväksi. Korkeapaine '
+      teksti: 'Joulukuussa 1952 Lontoon kadut katosivat savusumuun viideksi päiväksi. Korkeapaine '
           + 'painoi kivihiilen savun kadun tasalle ja tuuli tyyntyi: näkyvyys putosi '
           + 'paikoin noin kolmeenkymmeneen senttiin, konsertteja ja elokuvanäytöksiä '
           + 'peruttiin, ja kaikki joukkoliikenne metroa lukuun ottamatta pysähtyi. '
           + 'Kuolleita arvioitiin ensin neljätuhatta, myöhemmissä laskelmissa '
           + '10 000–12 000.'
-        + '\n\n'
-        + 'Joki on nähnyt sumun ennenkin. Isoisäsi matkavuonna 1873 tämä rantakatu '
-          + 'oli kolmen vuoden ikäinen. Joulukuussa pikimusta sumu pysäytti Thamesin '
-          + 'höyrylaivat, ja samana vuonna yhdeksäntoista ihmistä hukkui pudottuaan '
-          + 'sumussa jokeen, kanavaan tai satama-altaaseen.'
         + '\n\n'
         + 'Neljä vuotta savusumun jälkeen, vuonna 1956, säädettiin laki, joka puuttui '
           + 'siihen, mistä savu tuli: piipusta ei enää saanut päästää tummaa savua, ja '
@@ -3283,7 +3277,6 @@ export const NAHTAVYYSJUTUT = {
           + 'kodin tulisijassa sai polttaa vain savutonta polttoainetta.',
       vuodet: [
         { kohta: 'Joulukuussa 1952', vuosi: '1952', selite: 'savusumu' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
         { kohta: 'vuonna 1956', vuosi: '1956', selite: 'laki säädettiin' },
       ],
       kuvat: [
@@ -3304,24 +3297,22 @@ export const NAHTAVYYSJUTUT = {
     'Händel ja Hendrix': {
       aika: '1723–1969',
       nosto: 'nosto-handel-hendrix-brook-street',
-      teksti: 'Mayfairin Brook Streetillä on kaksi vierekkäistä taloa, joissa asui kaksi kuuluisaa '
-        + 'muusikkoa. Säveltäjä Georg Friedrich Händel muutti numeroon 25 vuonna 1723 ja asui '
-        + 'siellä kuolemaansa saakka 14. huhtikuuta 1759. Elokuun 22. ja syyskuun 14. päivän '
-        + 'välillä 1741 hän sävelsi 24 päivässä Messias-oratorion, joka syntyi todennäköisesti '
-        + 'juuri tässä talossa.'
+      teksti: 'Händel ja Hendrix asuivat Mayfairin Brook Streetillä vierekkäisissä taloissa. '
+        + 'Säveltäjä Georg Friedrich Händel muutti numeroon 25 vuonna 1723. Elokuun 22. ja '
+        + 'syyskuun 14. päivän välillä 1741 hän sävelsi 24 päivässä Messias-oratorion, joka '
+        + 'syntyi todennäköisesti juuri tässä talossa. Händel asui talossa kuolemaansa saakka '
+        + '14. huhtikuuta 1759.'
         + '\n\n'
         + 'Reilut kaksisataa vuotta myöhemmin viereisessä talossa, numerossa 23, asui vuosina '
         + '1968–69 kitaristi Jimi Hendrix. Kerrotaan, että kun hän sai tietää Händelin asuneen '
         + 'naapurissa, hän osti Messias-levyn.'
         + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 Händel oli ollut kuolleena jo yli sata vuotta. Nykyään talot ovat '
-        + 'yhdessä museo.',
+        + 'Nykyään talot ovat yhdessä museo.',
       vuodet: [
         { kohta: 'vuonna 1723', vuosi: '1723', selite: 'Händel muutti' },
-        { kohta: 'huhtikuuta 1759', vuosi: '1759', selite: 'Händel kuoli' },
         { kohta: 'välillä 1741', vuosi: '1741', selite: 'Messias sävelletty' },
+        { kohta: 'huhtikuuta 1759', vuosi: '1759', selite: 'Händel kuoli' },
         { kohta: 'vuosina 1968–69', vuosi: '1968–69', selite: 'Hendrix asui' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
       ],
       kuvat: [
         {
@@ -3349,11 +3340,9 @@ export const NAHTAVYYSJUTUT = {
         + 'talossa numero 17. Hän merkitsi kirjoihin kohdat, joissa sana esiintyi esimerkkinä, ja '
         + 'apulaiset kopioivat ne paperiliuskoille. Talo oli täynnä kirjoja ja apulaisia.'
         + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 Johnson oli ollut kuolleena lähes 90 vuotta, mutta hänen '
-        + 'vuokraamansa talo seisoi yhä Gough Squarella. Nykyään siinä on museo.',
+        + 'Johnsonin vuokraama talo seisoo yhä Gough Squarella, ja nykyään siinä on museo.',
       vuodet: [
         { kohta: 'vuonna 1755', vuosi: '1755', selite: 'sanakirja ilmestyi' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
       ],
       kuvat: [
         {
@@ -3373,24 +3362,22 @@ export const NAHTAVYYSJUTUT = {
     'Punch 1662': {
       aika: '1662',
       nosto: 'nosto-punch-pepys-1662',
-      teksti: 'Toukokuun 9. päivänä 1662 Samuel Pepys kirjasi päiväkirjaansa käyneensä Covent '
-        + 'Gardenissa katsomassa italialaista nukketeatteria, jota esitettiin aitauksen sisällä. '
+      teksti: 'Punchin syntymäpäivä on perinteen mukaan toukokuun 9. päivä 1662, jolloin Samuel '
+        + 'Pepys kirjasi päiväkirjaansa käyneensä Covent Gardenissa katsomassa italialaista '
+        + 'nukketeatteria, jota esitettiin aitauksen sisällä. '
         + 'Hänen mielestään se oli hyvin sievä, parasta mitä hän oli nähnyt, ja katsojia riitti. '
-        + 'Merkintä ei mainitse Punchia nimeltä, mutta perinteen mukaan päivä on Punchin '
-        + 'syntymäpäivä.'
+        + 'Merkintä ei mainitse Punchia nimeltä.'
         + '\n\n'
         + 'Vuonna 1669 Pepys kirjasi toisen merkinnän: kujalla hän kuuli köyhien kutsuvan lihavaa '
         + 'lastaan Punchiksi, ja se ilahdutti häntä, koska sana oli tullut yleiseen käyttöön '
         + 'kaikesta paksusta ja lyhyestä. Nimi on lyhennys Punchinellosta, joka tulee '
         + 'italialaisesta Pulcinellasta.'
         + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 Pepysin merkinnästä oli kulunut yli 200 vuotta. St Paulin kirkon '
-        + 'seinällä Covent Gardenissa on laatta, joka muistuttaa Pepysin '
+        + 'St Paulin kirkon seinällä Covent Gardenissa on laatta, joka muistuttaa Pepysin '
         + 'merkinnästä.',
       vuodet: [
-        { kohta: 'päivänä 1662', vuosi: '1662', selite: 'Pepysin merkintä' },
+        { kohta: 'päivä 1662', vuosi: '1662', selite: 'Pepysin merkintä' },
         { kohta: 'Vuonna 1669', vuosi: '1669', selite: 'toinen merkintä' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
       ],
       kuvat: [
         {
@@ -3410,22 +3397,18 @@ export const NAHTAVYYSJUTUT = {
     'Baird 1926': {
       aika: '1926',
       nosto: 'nosto-baird-televisio-1926',
-      teksti: 'Tammikuussa 1926 keksijä John Logie Baird esitteli Royal Institutionin jäsenille '
-        + 'laitettaan laboratoriossa, joka oli yläkerran huoneessa Frith Streetillä Sohossa. Vieraat '
-        + 'näkivät, miten liikkuva kuva siirtyi huoneesta toiseen. The Times kirjoitti esityksestä '
-        + '28. tammikuuta. Tätä tilaisuutta pidetään ensimmäisenä todellisen television esityksenä.'
+      teksti: 'John Logie Bairdin televisio oli mekaaninen, ja sen ytimessä oli pyörivä kiekko, '
+        + 'jonka saksalainen Paul Nipkow oli keksinyt jo vuonna 1884. Tammikuussa 1926 Baird '
+        + 'esitteli laitettaan Royal Institutionin jäsenille laboratoriossa, joka oli yläkerran '
+        + 'huoneessa Frith Streetillä Sohossa. Vieraat näkivät, miten liikkuva kuva siirtyi '
+        + 'huoneesta toiseen. The Times kirjoitti esityksestä 28. tammikuuta. Tätä tilaisuutta '
+        + 'pidetään ensimmäisenä todellisen television esityksenä.'
         + '\n\n'
-        + 'Bairdin televisio oli mekaaninen, ja sen ytimessä oli pyörivä kiekko, jonka saksalainen '
-        + 'Paul Nipkow oli keksinyt jo vuonna 1884. Kokeissa kuvattavana oli vatsastapuhujan nuken '
-        + 'pää, jota kutsuttiin Stooky Billiksi. Kuvaamiseen tarvittiin kirkkaita lamppuja, joiden '
-        + 'alla ihmisen oli tukala olla.'
-        + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 televisiota ei vielä ollut, eikä Baird ollut edes syntynyt. '
-        + 'Nipkow\'n kiekon keksimiseen oli vielä yksitoista vuotta.',
+        + 'Kokeissa kuvattavana oli vatsastapuhujan nuken pää, jota kutsuttiin Stooky Billiksi. '
+        + 'Kuvaamiseen tarvittiin kirkkaita lamppuja, joiden alla ihmisen oli tukala olla.',
       vuodet: [
-        { kohta: 'Tammikuussa 1926', vuosi: '1926', selite: 'television esitys' },
         { kohta: 'vuonna 1884', vuosi: '1884', selite: 'Nipkow\'n kiekko' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
+        { kohta: 'Tammikuussa 1926', vuosi: '1926', selite: 'television esitys' },
       ],
       kuvat: [
         {
@@ -3452,15 +3435,9 @@ export const NAHTAVYYSJUTUT = {
         + '\n\n'
         + 'Patentin sähköttimessä oli viisi neulaa. Ne osoittivat taululta kirjaimia: kaksi neulaa '
         + 'kääntyi osoittamaan samaa kirjainta. Myöhemmin Great Western Railway otti sähköttimen '
-        + 'käyttöön radallaan, joka lähti Paddingtonin asemalta.'
-        + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 Eustonin kokeesta oli kulunut 36 vuotta. Molemmat keksijät '
-        + 'olivat vielä elossa: Wheatstone kuoli 1875 ja Cooke 1879.',
+        + 'käyttöön radallaan, joka lähti Paddingtonin asemalta.',
       vuodet: [
         { kohta: 'Heinäkuussa 1837', vuosi: '1837', selite: 'koe Eustonilla' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
-        { kohta: 'kuoli 1875', vuosi: '1875', selite: 'Wheatstone kuoli' },
-        { kohta: 'Cooke 1879', vuosi: '1879', selite: 'Cooke kuoli' },
       ],
       kuvat: [
         {
@@ -3988,13 +3965,10 @@ export const NAHTAVYYSJUTUT = {
       aika: '1851',
       teksti: 'Crystal Palace oli suuri näyttelyhalli Lontoon Hyde Parkin eteläreunalla. Se pystytettiin vuoden 1851 suurta maailmannäyttelyä varten, ja kuningatar Victoria avasi näyttelyn 1. toukokuuta 1851. Näyttely päättyi lokakuussa.'
         + '\n\n'
-        + 'Halli oli alun perin tarkoitettu väliaikaiseksi. Näyttelyn jälkeen se purettiin ja koottiin uudelleen Sydenham Hillille Etelä-Lontooseen. Siellä se paloi vuonna 1936.'
-        + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 paikka Hyde Parkissa oli ollut tyhjänä yli kaksikymmentä vuotta, ja halli seisoi jo Sydenhamissa.',
+        + 'Halli oli alun perin tarkoitettu väliaikaiseksi. Näyttelyn jälkeen se purettiin ja koottiin uudelleen Sydenham Hillille Etelä-Lontooseen. Siellä se paloi vuonna 1936.',
       vuodet: [
         { kohta: 'toukokuuta 1851', vuosi: '1851', selite: 'näyttely avattiin' },
         { kohta: 'vuonna 1936', vuosi: '1936', selite: 'paloi' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
       ],
       lahde: 'Matkakirjan oma teksti · lähteinä Hearsum Collection ja London Museum',
     },
