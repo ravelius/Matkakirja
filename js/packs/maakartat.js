@@ -6382,7 +6382,7 @@ export const KAUPUNKIKARTAT = {
       { nimi: 'Anhalter Bahnhof', lat: 52.5036, lon: 13.3818, wiki: 'Anhalter Bahnhof', nosto: 'hahmotelma-anhalter-bahnhof' },
       // KADONNUT IHME LOISTONSA AIKANA (omistaja 31.10.2026 klo 12.49; teksti PT): nimi = fokuskohde hahmotelma-palast-der-republik
       // (monumentit-eurooppa.js), joten ihmetähti ja ihmekortti osuvat nimellä.
-      { nimi: 'Palast der Republik', lat: 52.5178, lon: 13.4022, wiki: 'Palast der Republik', nosto: 'hahmotelma-palast-der-republik' },
+      { nimi: 'Palast der Republik', tagi: 'kadonneet', lat: 52.5178, lon: 13.4022, wiki: 'Palast der Republik', nosto: 'hahmotelma-palast-der-republik' },
       /*
        * Järjestys on kartan numerointi (omistajan taittopäätös
        * 7.8.2026: numeroympyrät kartalla, selitteet tekstinä sen

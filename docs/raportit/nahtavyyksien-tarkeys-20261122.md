@@ -1,14 +1,10 @@
 # Nähtävyyksien tärkeysjärjestys kaupungeittain saapumisruudun kuville (SK 22.11.2026)
 
-Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data: `data/nahtavyyksien-tarkeys.json` (kaupunki → enintään 8 kohteen nimeä tärkeimmästä alkaen; nimi = kohdekartan kohteen nimi, sama avain kuin `<kaupunki>:<nimi>`). Tuotanto: `node tools/sisalto/tarkeys.mjs [--hae] [--raportti <polku>]`.
+Omistajan pyyntö 22.11. 01.28; KK 11.43 ja 12.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data: `data/nahtavyyksien-tarkeys.json` (kaupunki → enintään 8 kohteen nimeä tärkeimmästä alkaen; nimi = kohdekartan kohteen nimi). Tuotanto: `node tools/sisalto/tarkeys.mjs [--hae] [--raportti <polku>]`. KK:n käsin-ohitus: `data/nahtavyyksien-tarkeys-ohitus.json` (kaupunki → nimilista voittaa lasketun; tyhjä oletuksena).
 
-**Menetelmä.** Tärkeys = kohteen Wikidata-kohteen Wikipedian kielipainosten (sivustolinkkien) määrä; tasapisteissä ja tunnisteettomilla kartan järjestys. Pois: tarinapaikat, `kadonneet`-tagi, tyypit henkilö, ilmiö ja esine. Kierroksen kaupungit (Pariisi, Lontoo, Amsterdam, Wien, Rooma) eivät ole mukana: niiden järjestys on `Resources/Kaupunkikierrokset.json` (KK 16.11.2026 10.52). 308 kaupunkia; 14 kaupungilla ei ole yhtään kohdetta kartalla (ei listaa).
+**Menetelmä.** Tärkeys = kohteen Wikidata-kohteen Wikipedian kielipainosten määrä (KK 12.43 KELPAA); alle 3 kohteen kaupunki näyttää ne jotka on. Pois: tarinapaikat, `kadonneet`-tagi, tyypit henkilö, ilmiö ja esine; kierroksen kaupungit (niiden järjestys on `Kaupunkikierrokset.json`). Tarkastajan korjaukset (7354 KORJATTAVA): väärä Wikidata-tunniste (kohde on ihminen tai asutus tai, kun kohde ei ole yliopisto, yliopisto) hylätään ja kohde menee tunnisteettomana loppuun (22 kohdetta, lista alla; virhe on `kohdetunnisteet.json`/`kohdekartat-sijainnit.json`:ssa, KS korjaa); yksi kohde per tunniste (7 kaksoiskohdetta pois, kartan kaksoiskappaleet KS:lle); `maxlag=5` hakuun.
 
-**Rajoitukset (KK:n katsottavaksi).**
-- Mitta on tunnettuuden eikä matkailun mitta; se osuu useimmiten oikein (Hagia Sofia 141, Sagrada Família 104), mutta ei tunne kaupungin omaa painotusta, ja lista rajautuu kartan kohteisiin (esim. Tokiossa Sensō-ji on 3. koska Skytree ei ole kohdekartalla).
-- 60 kaupungilla on alle 3 kohdetta, 84 kaupungilla alle 3 lukuun perustuvaa (tunnisteeton kohde menee loppuun kartan järjestyksessä).
-- Kohde voi olla purettu mutta ei `kadonneet`-tagilla (esim. Palast der Republik Berliinissä); Wikidatan P576-huomautukset alla eivät ole luotettava suodatin (esiintyy myös pystyssä olevilla), joten ne on vain listattu.
-- Wikidatan haku: 1 367 tunnistetta, 28 pyyntöä 0,3 s välein, vain luku; välimuisti `data/nahtavyyksien-sivustolinkit.json`.
+**Purettu kohde (KK 12.43).** 34 kohdetta oli P576-listalla. Lähteestä varmistettu purettu: **Palast der Republik** (visitberlin.de ja humboldtforum.org; purettu 2006–2008) → `tagi: 'kadonneet'` maakartat.js:ssä, joten se jää listalta pois. Yhä olemassa (varmistettu, P576 koskee muuta): Stuart Town Gaol, Hagia Sofia, Kiovan Pyhän Sofian katedraali, San Ildefonso, Moskovan Vapahtajan katedraali, Mustapäiden talo. EPÄSELVÄ 27 (Britannica 403, UNESCO/Wikipedian API/dw.com robots; omaan tietoon perustuvat kallistumat, esim. Maison du Peuple, Nelsonin pylväs, Varsovan synagoga todennäköisesti purettuja, merkitty tiedostoon, EI tuomioiksi): lähteet ja perustelut `docs/raportit/nahtavyyksien-tarkeys-p576-20261122.md` ja lista alla. KK päättää, merkitäänkö nämä käsin.
 
 ## Taulukko
 
@@ -24,7 +20,7 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | alicesprings | 8 | 6 | ANZAC Hill (8), Australian naisten museo (7), Olive Pinkin puutarha (3), Totem-teatteri (1), Stuart Town Gaol (1), Pioneer-teatteri (1), Rautatieasema (–), Kaupunginkirjasto (–) |
 | amman | 7 | 4 | Rooman teatteri (17), Odeon (11), Suuri Husseinin moskeija (11), Duke's Diwan (3), Suuri temppeli (–), Umaijadien palatsi (–), Nymfaion (–) |
 | anchorage | 8 | 6 | Anchoragen rautatieasema (2), Alaska Center for the Performing Arts (2), Anchorage Museum (2), Oscar Andersonin talo (2), A.E.C.:n mökki 23 (1), Delaney Park Strip (1), Wendlerin talo (–), Anchoragen vanha hautausmaa (–) |
-| andorralavella | 4 | 4 | Santa Coloman kirkko (34), Casa de la Vall (21), Sant Esteven kirkko (13), Caldea (9) |
+| andorralavella | 4 | 3 | Casa de la Vall (21), Sant Esteven kirkko (13), Caldea (9), Santa Coloman kirkko (–) |
 | ankara | 6 | 4 | Anatolian sivilisaatioiden museo (40), Ankaran linna (22), Augustuksen temppeli (21), Julianuksen pylväs (8), Roomalainen kylpylä (–), Linnanportin kellotorni (–) |
 | antananarivo | 1 | 1 | Anosy-järvi (11) |
 | antofagasta | 8 | 5 | Antofagastan katedraali (4), Antofagastan museo (2), Colónin aukio (1), Gibbsin talo (1), Giménezin talo (1), Salpietarilaituri (–), Bolivian kauppapankin talo (–), Kaupunginteatteri (–) |
@@ -48,7 +44,7 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | belgrad | 8 | 6 | Pyhän Savan temppeli (46), Kalemegdanin puisto (32), Pyhän arkkienkeli Mikaelin katedraali (23), Skadarlija (18), Nebojšan torni (6), Belgradin linnoitus (1), Tasavallan aukio (–), Suuri sotasaari (–) |
 | belmopan | 1 | 1 | Guanacasten kansallispuisto (8) |
 | bergen | 8 | 6 | Yliopistomuseo (17), Korskirken (8), Kaupunginkirjasto (7), Munkelivin luostari (6), Fredriksbergin linnake (4), Permanenten (4), Nykirken (–), Pyhän Yrjänän kirkko (–) |
-| berliini | 12 | 10 | Brandenburgin portti (84), Valtiopäivätalo (72), Museosaari (56), Tv-torni (56), Checkpoint Charlie (49), Palast der Republik (28), East Side Gallery (27), Anhalter Bahnhof (20) |
+| berliini | 11 | 9 | Brandenburgin portti (84), Valtiopäivätalo (72), Museosaari (56), Tv-torni (56), Checkpoint Charlie (49), East Side Gallery (27), Anhalter Bahnhof (20), Maailmankello (20) |
 | bern | 5 | 4 | Zytglogge (24), Bernin tuomiokirkko (20), Einsteinhaus (10), Bärengraben ja BärenPark (7), Liittopalatsi (–) |
 | biskek | 1 | 1 | Osh-tori (6) |
 | bissau | 3 | 1 | Pidjiguitin laituri (0), Amuran linnoitus (–), Tulliaukio (–) |
@@ -62,11 +58,11 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | bryssel | 8 | 7 | Manneken Pis (65), Grand-Place (55), Kuninkaanpalatsi (30), Brysselin pörssi (24), Galeries Royales Saint-Hubert (14), Mont des Arts (13), Maison du Peuple (8), Oikeuspalatsi (–) |
 | budapest | 9 | 7 | Parlamenttitalo (56), Ketjusilta (45), Sankarien aukio (45), Pyhän Tapanin kirkko (42), Kalastajanlinnake (36), Gellértinvuori (30), Alkuperäinen Erzsébet-silta (28), Suuri kauppahalli (–) |
 | buenosaires | 10 | 9 | Palacio Barolo (28), Buenos Airesin katedraali (24), Kongressipalatsi (23), Café Tortoni (15), Plaza San Martín (13), Palacio de Aguas Corrientes (9), Santo Domingon luostari (6), Museo Mitre (5) |
-| bukarest | 9 | 7 | Vanha ruhtinaanhovi (84), Parlamenttipalatsi (44), Romanian ateneum (30), Stavropoleoksen kirkko (16), Cișmigiun puutarha (13), Antipan museo (7), Văcărești-luostari (4), Yliopiston aukio (–) |
+| bukarest | 9 | 6 | Parlamenttipalatsi (44), Romanian ateneum (30), Stavropoleoksen kirkko (16), Cișmigiun puutarha (13), Antipan museo (7), Văcărești-luostari (4), Yliopiston aukio (–), Vanha ruhtinaanhovi (–) |
 | cairns | 8 | 2 | St Monican katedraali (4), Cairnsin rautatieasema (2), Vapaamuurarien temppeli (–), Sotamuistomerkki (–), Kaupunginvaltuuston talo (–), Oikeustalojen kortteli (–), Tullitalo (–), Vanha satamalaituri (–) |
 | canberra | 3 | 2 | Mount Ainslie (9), Mount Majura (8), Galambary – Black Mountain (–) |
 | caracas | 8 | 3 | Parque Centralin tornit (9), Santa Teresan basilika (4), Quinta de Anauco (2), Las Mercedesin kirkko (–), Ensimmäisten kirjainten talo (–), Keltainen talo (–), Kaupunginteatteri (–), Kansallinen taidegalleria (–) |
-| castries | 3 | 3 | Castriesin tori (122), Derek Walcottin aukio (2), Morne Fortune (2) |
+| castries | 3 | 2 | Derek Walcottin aukio (2), Morne Fortune (2), Castriesin tori (–) |
 | cayenne | 2 | 2 | Fort Cépérou (3), Place des Palmistes (3) |
 | chennai | 10 | 9 | San Thomen basilika (25), Fort St. George (24), Marina Beach (20), Chennai Centralin asema (19), Kapaleeshwararin temppeli (16), Chennai Egmoren asema (12), Government Museum (10), Ripon Building (7) |
 | chicago | 8 | 8 | Willis Tower (96), Haymarketin aukio (50), Taideinstituutti (40), Hull House (16), Chicago Theatre (15), Kulttuurikeskus (9), Merchandise Mart (8), Marquette Building (3) |
@@ -81,11 +77,11 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | delhi | 8 | 7 | Punainen linnoitus (75), Humayunin mausoleumi (69), Jama Masjid (58), Fatehpuri-moskeija (16), Gurdwara Sis Ganj Sahib (11), Delhi Junction (10), Chandni Chowk (5), Delhin kaupungintalo (–) |
 | denver | 8 | 5 | Denverin taidemuseo (25), Coors Field (24), Daniels & Fisherin torni (2), Molly Brownin talo (2), Brown Palace -hotelli (1), Esittävän taiteen keskus (–), Katedraalibasilika (–), Kasvitieteellinen puutarha (–) |
 | dhaka | 2 | 1 | Lalbaghin linnake (30), Armenialainen kirkko (–) |
-| dili | 8 | 1 | Motaelin kirkko (4), Dilin satama (–), Hallituspalatsi (–), BNU-pankkitalo (–), Kansallisstadion (–), Tuomiokirkko (–), Kansallisarkisto (–), Kaupungin torihalli (–) |
-| djibouti | 5 | 5 | Notre-Dame du Bon-Pasteur -katedraali (17), Djiboutin satama (14), Hamoudin moskeija (11), Abdülhamid II:n moskeija (10), Kansanpalatsi (4) |
+| dili | 8 | 0 | Motaelin kirkko (–), Dilin satama (–), Hallituspalatsi (–), BNU-pankkitalo (–), Kansallisstadion (–), Tuomiokirkko (–), Kansallisarkisto (–), Kaupungin torihalli (–) |
+| djibouti | 5 | 4 | Djiboutin satama (14), Hamoudin moskeija (11), Abdülhamid II:n moskeija (10), Kansanpalatsi (4), Notre-Dame du Bon-Pasteur -katedraali (–) |
 | dodoma | 0 | 0 | (ei kohteita kartalla: ei listaa) |
 | doha | 6 | 4 | Islamilaisen taiteen museo (27), Souq Waqif (14), Msheireb (8), Al Koot -linnake (7), Corniche (–), Qatarin kansallismuseo (–) |
-| dubai | 10 | 3 | Dhow-satama (43), Al Fahidin linnoitus (25), Al Shindagha (14), Kultasuuk (–), Abra-laiturit (–), Bastakian kaupunginosa (–), Al Ahmadiyan koulu (–), Maustesuuk (–) |
+| dubai | 10 | 2 | Dhow-satama (43), Al Fahidin linnoitus (25), Kultasuuk (–), Al Shindagha (–), Abra-laiturit (–), Bastakian kaupunginosa (–), Al Ahmadiyan koulu (–), Maustesuuk (–) |
 | dublin | 8 | 8 | Trinity College (45), Dublinin linna (38), Patrickin katedraali (33), Spire (31), Ha’penny-silta (19), Nelsonin pylväs (18), Guinness-panimo (12), St James’s Gate (4) |
 | dubrovnik | 6 | 5 | Dubrovnikin katedraali (25), Sponzan palatsi (20), Lovrijenacin linnake (19), Pilen portti (9), Minčetan torni (8), Vanhasatama (–) |
 | dunedin | 8 | 6 | Baldwin Street (27), Dunedinin rautatieasema (10), Otagon museo (7), Knoxin kirkko (2), Otago Boys High School (2), Queens Gardens (1), Kasvitieteellinen puutarha (–), Speightsin panimo (–) |
@@ -100,20 +96,20 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | georgetown | 3 | 3 | Georgetownin majakka (4), Guyana Botanical Gardens (2), Promenade Gardens (1) |
 | geraldton | 2 | 1 | Point Mooren majakka (1), Geraldtonin rautatieasema (–) |
 | gitega | 0 | 0 | (ei kohteita kartalla: ei listaa) |
-| granada | 9 | 5 | Alhambra (91), Manuel de Fallan talo (51), Generalife (46), Albaicínin näköalapaikka (41), Alcaicería (2), Sacromonten luolat (–), Granadan katedraali (–), Leijonain piha (–) |
+| granada | 9 | 4 | Alhambra (91), Generalife (46), Albaicínin näköalapaikka (41), Alcaicería (2), Sacromonten luolat (–), Granadan katedraali (–), Manuel de Fallan talo (–), Leijonain piha (–) |
 | guatemala | 8 | 6 | Kansalliskirjasto (10), Santo Domingon kirkko (4), Instituto Nacional Central (2), La Recolecciónin kirkko (1), Cerrito del Carmen (1), San Juan de Diosin sairaala (1), Kansallispalatsi (–), Postipalatsi (–) |
 | halab | 6 | 4 | Aleppon linnoitus (30), Qinnesrinin portti (10), Antiokian portti (8), Beit Ajiqbash (3), Saippuakhan (–), Arghunin sairaala (–) |
 | halifax | 8 | 4 | Atlantin merimuseo (6), Pier 21 (6), Halifaxin linnoitus (5), Point Pleasant Park (2), Vanha kellotorni (–), Pyhän Paavalin kirkko (–), Julkinen puutarha (–), Vanha hautausmaa (–) |
 | hanoi | 8 | 6 | Kirjallisuuden temppeli (29), Yhden pilarin pagodi (16), Long Biênin silta (15), Pyhän Joosefin katedraali (13), Đồng Xuânin tori (8), Ngọc Sơnin temppeli (6), Thăng Longin keisarilinna (–), Hanoin lippulinna (–) |
 | harare | 6 | 6 | Zimbabwen kansallisgalleria (12), Harare Sports Club (9), Ihmistieteiden museo (6), Pyhän Sydämen katedraali (4), Kansallinen kasvitieteellinen puutarha (4), Pyhän Marian ja Kaikkien Pyhien katedraali (2) |
 | havanna | 8 | 5 | El Capitolio (21), San Franciscon basilika (10), Plaza Vieja (7), Bacardí-talo (6), Plaza de Armas (5), Katedraaliaukio (–), Intiaanittaren lähde (–), Pyhän Hengen kirkko (–) |
-| helsinki | 11 | 11 | Suomenlinna (52), Tuomiokirkko (49), Helsingin vanha rautatieasema (34), Päärautatieasema (34), Temppeliaukion kirkko (27), Uspenskin katedraali (26), Linnanmäki (21), Kallion kirkko (17) |
+| helsinki | 10 | 10 | Suomenlinna (52), Tuomiokirkko (49), Helsingin vanha rautatieasema (34), Temppeliaukion kirkko (27), Uspenskin katedraali (26), Linnanmäki (21), Kallion kirkko (17), Johanneksenkirkko (15) |
 | hobart | 8 | 7 | Hobartin synagoga (9), Tasmanian museo (7), St Maryn katedraali (6), Campbell Streetin vankila (1), St Davidin katedraali (1), Parlamenttitalo (1), Anglesean kasarmi (1), Sotamuistomerkki (–) |
 | hongkong | 9 | 6 | Victoria Peak (35), Tsim Sha Tsuin kellotorni (26), Western Market (6), Tai Kwun (5), Star Ferryn laituri (4), Man Mo -temppeli (4), Pyhän Johanneksen katedraali (–), Sininen talo (–) |
 | honiara | 5 | 3 | Holy Crossin katedraali (6), Point Cruz (3), Guadalcanalin muistomerkki (2), Salomonsaarten kansallismuseo (–), Parlamenttitalo (–) |
 | houston | 8 | 5 | Astrosin stadion (23), Menilin kokoelma (8), Market Squaren puisto (1), Buffalo Bayoun puisto (1), Sam Houstonin puisto (1), Julia Idesonin kirjastotalo (–), Kongressikeskus (–), Hermann Park (–) |
 | iqaluit | 8 | 2 | Apex eli Niaqunngut (5), Nunatta Sunakkutaangit -museo (2), Iqaluitin lentoasema (–), Sylvia Grinnellin puisto (–), Nunavutin parlamenttitalo (–), Inuksuk-lukio (–), Pyhän Juudaksen katedraali (–), Astro Hill (–) |
-| iquitos | 8 | 6 | Iquitosin katedraali (12), Hotel Palace (2), Casa Morey (1), Malecón Tarapacá (1), Casa Strassberger (1), Plaza 28 de Julio (1), Kuvataidekoulu (–), Mercado Central (–) |
+| iquitos | 8 | 5 | Hotel Palace (2), Casa Morey (1), Malecón Tarapacá (1), Casa Strassberger (1), Plaza 28 de Julio (1), Kuvataidekoulu (–), Mercado Central (–), Iquitosin katedraali (–) |
 | irkutsk | 7 | 4 | Rautatieasema (11), Epifanian katedraali (6), Jäänmurtaja Angara (6), 130. kortteli (2), Znamenskin luostari (–), Taivaaseenastumisen kirkko (–), Ristin ylentämisen kirkko (–) |
 | isfahan | 6 | 5 | Jameh-moskeija (50), Shaahin moskeija (48), Ali Qapu (26), Hasht Behesht (25), Chahar Baghin koulu (12), Isfahanin basaari (–) |
 | islamabad | 2 | 0 | Margallan kansallispuisto (–), Rawal-järvi (–) |
@@ -144,12 +140,12 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | kinshasa | 6 | 6 | Kansakunnan palatsi (9), Kongon demokraattisen tasavallan kansallismuseo (9), Kansanpalatsi (6), Kongon Neitsyt Marian katedraali (4), Kinshasan keskustori (2), Sainte-Annen kirkko (1) |
 | kioto | 10 | 10 | Kiyomizu-dera (77), Kinkaku-ji (57), Fushimi Inari-taisha (39), Keisarillinen palatsi (33), Ginkaku-ji (32), Gion (31), Tō-ji (30), Nijō-linna (29) |
 | kiova | 6 | 6 | Pyhän Sofian katedraali (62), Itsenäisyyden aukio (53), Pyhän Mikaelin luostari (44), Andreaksen kirkko (38), Kiovan kultainen portti (38), Kontraktovan aukio (13) |
-| kobenhavn | 10 | 10 | Amalienborg (44), Christiansborgin linna (39), Tivoli (39), Tivolin portti (39), Rosenborgin linna (38), Nyhavn (29), Rundetårn (28), Vor Frue Kirke (22) |
+| kobenhavn | 9 | 9 | Amalienborg (44), Christiansborgin linna (39), Tivoli (39), Rosenborgin linna (38), Nyhavn (29), Rundetårn (28), Vor Frue Kirke (22), Vapahtajan kirkko (22) |
 | kolkata | 10 | 10 | Victoria Memorial (31), Howrah-silta (27), Intian museo (27), Howrahin rautatieasema (21), Nakhodan moskeija (11), Marble Palace (9), St. John’sin kirkko (7), Shaheed Minar (7) |
 | kosice | 8 | 3 | Pyhän Elisabetin tuomiokirkko (23), Immaculata (9), Miklušin vankila (4), Urbanin torni (–), Hlavná-katu (–), Valtionteatteri (–), Pyövelin bastioni (–), Jakabin palatsi (–) |
-| krakova | 7 | 7 | Collegium Maius (70), Mariankirkko (37), Wawelin lohikäärme (34), Wawel (34), Wawelin linna (31), Barbakaani (20), Kazimierz (20) |
+| krakova | 6 | 5 | Mariankirkko (37), Wawelin lohikäärme (34), Wawelin linna (31), Barbakaani (20), Kazimierz (20), Collegium Maius (–) |
 | kualalumpur | 2 | 2 | Kuala Lumpurin historiallinen rautatieasema (13), Bukit Nanas (8) |
-| kumasi | 8 | 6 | Kumasin eläintarha (89), Kejetian tori (6), Prempeh II:n museo (5), Komfo Anokyen sairaala (3), Rattrayn puisto (3), Kumasin linnake (1), Ramseyerin muistokirkko (–), Baba Yaran stadion (–) |
+| kumasi | 8 | 5 | Kejetian tori (6), Prempeh II:n museo (5), Komfo Anokyen sairaala (3), Rattrayn puisto (3), Kumasin linnake (1), Kumasin eläintarha (–), Ramseyerin muistokirkko (–), Baba Yaran stadion (–) |
 | kuwait | 6 | 4 | Al Hamra -torni (37), Kuwait-tornit (35), Seifin palatsi (5), Sadu House (3), Kuwaitin suurmoskeija (–), Mubarakiyan tori (–) |
 | lagos | 8 | 5 | Nigerian kansallismuseo (14), Tinubun aukio (7), Tafawa Balewan aukio (7), King's College (4), Ajelen hautausmaa (3), Lagosin keskusmoskeija (–), Kristuksen katedraali (–), Vapauden puisto (–) |
 | lalibela | 8 | 6 | Biete Giyorgis (33), Biete Maryam (9), Biete Medhane Alem (9), Biete Abba Libanos (7), Biete Gabriel-Rufael (6), Biete Lehem (4), Biete Golgotha Mikael (–), Biete Amanuel (–) |
@@ -175,7 +171,7 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | manama | 7 | 6 | Al-Fatih-suurmoskeija (29), Beit Al Quran (26), Bahrain World Trade Center (25), Bahrain Financial Harbour (7), Bab Al Bahrain (6), Manaman souk (6), Bahrainin kansallismuseo (–) |
 | manaus | 8 | 3 | Amazonas-areena (47), Colinan stadion (7), Beit Yaacovin synagoga (3), Osavaltion parlamentti (–), Amazonin tutkimuslaitos (–), Maantieteen ja historian instituutti (–), Osavaltion kirjasto (–), Katedraali (–) |
 | mandalay | 9 | 9 | Mandalayn palatsi (17), Mahamuni-temppeli (12), Kuthodaw-pagodi (10), Mandalay-kukkula (8), Shwenandaw-luostari (8), Kyauktawgyi-pagodi (5), Sandamuni-pagodi (5), Zegyo-tori (4) |
-| manila | 10 | 9 | San Agustinin kirkko (29), Manilan katedraali (21), Rizal-puisto (21), Binondon kirkko (16), Fort Santiago (12), Quiapon kirkko (10), Escolta-katu (6), Jones-silta (5) |
+| manila | 10 | 7 | San Agustinin kirkko (29), Manilan katedraali (21), Rizal-puisto (21), Fort Santiago (12), Escolta-katu (6), Jones-silta (5), Baluarte de San Diego (2), Binondon kirkko (–) |
 | maputo | 7 | 7 | Maputo–Katemben silta (12), Maputon katedraali (10), Maputon rautatieasema (10), Ponta Vermelhan palatsi (7), Casa de Ferro (5), Maputon pääposti (5), Nossa Senhora da Conceição -linnake (3) |
 | marrakech | 8 | 7 | Ben Youssefin medresa (24), El Badin palatsi (20), Bab Agnaou (19), Bahian palatsi (17), Dar Si Said (10), Dar el Bacha (6), Mouassinen suihkulähde (6), Saadilaisten haudat (–) |
 | marseille | 7 | 7 | Notre-Dame de la Garde (30), Marseillen katedraali (26), MuCEM (22), Saint-Victorin kirkko (16), Vanhasatama (16), Marseillen siirtosilta (8), Saint-Charlesin asema (5) |
@@ -208,13 +204,13 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | newyork | 10 | 10 | Empire State Building (119), Metropolitan-museo (84), Times Square (70), Amerikan luonnonhistoriallinen museo (57), Flatiron Building (49), Pyhän Patrickin katedraali (41), Trinity Church (30), Washington Squaren riemukaari (27) |
 | ngerulmud | 1 | 1 | Ngardok-järvi (8) |
 | niamey | 3 | 1 | Trois Sœursin kukkulat (1), Gounti Yénan suu (–), Néini Goungoun saari (–) |
-| nikosia | 6 | 6 | Selimiyen moskeija (39), Kyproksen museo (27), Büyük Han (21), Leventis-museo (10), Faneromenin kirkko (3), Omeryen hamam (2) |
+| nikosia | 6 | 5 | Selimiyen moskeija (39), Kyproksen museo (27), Büyük Han (21), Leventis-museo (10), Omeryen hamam (2), Faneromenin kirkko (–) |
 | nouakchott | 6 | 6 | Nouakchottin yliopisto (16), Mauritanian kansallismuseo (14), Nouakchottin olympiastadion (11), Saudien moskeija (7), Marché Capitale (2), Marokkolaisten tori (2) |
 | novosibirsk | 5 | 2 | Aleksanteri Nevskin katedraali (21), Novosibirsk-Glavnyi (17), Kaupungin kauppatalo (–), Taidemuseo (–), Satohuoneiston talo (–) |
 | nukualofa | 0 | 0 | (ei kohteita kartalla: ei listaa) |
 | nuuk | 8 | 8 | Inatsisartut (33), Grönlannin kansallismuseo (19), Nuukin katedraali (19), Grönlannin kansalliskirjasto (19), Katuaq (14), Hans Egeden talo (13), Nuukin taidemuseo (11), Kalaaliaraq-tori (5) |
-| odessa | 7 | 4 | Potjomkinin portaat (33), Potjomkin-portaat (33), Odessan oopperatalo (31), Vorontsovin majakka (11), Odessan satama (–), Kaupunginpuisto (–), Privozin tori (–) |
-| oslo | 7 | 7 | Oopperatalo (43), Akershusin linnoitus (37), Akershus (37), Kuninkaanlinna (33), Oslon tuomiokirkko (33), Kaupungintalo (28), Karl Johans gate (20) |
+| odessa | 6 | 3 | Potjomkinin portaat (33), Odessan oopperatalo (31), Vorontsovin majakka (11), Odessan satama (–), Kaupunginpuisto (–), Privozin tori (–) |
+| oslo | 6 | 6 | Oopperatalo (43), Akershusin linnoitus (37), Kuninkaanlinna (33), Oslon tuomiokirkko (33), Kaupungintalo (28), Karl Johans gate (20) |
 | ottawa | 3 | 3 | Rideau-putoukset (6), Dows Lake (6), Dominion Arboretum (2) |
 | ouagadougou | 5 | 5 | Ouagadougoun katedraali (18), Kunnallisstadion (11), Kansallinen musiikkimuseo (6), Maison du peuple (4), Ouagadougoun suurmoskeija (3) |
 | palikir | 0 | 0 | (ei kohteita kartalla: ei listaa) |
@@ -227,7 +223,7 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | phnompenh | 1 | 0 | Kambodžan kansallismuseo (–) |
 | pietari | 8 | 8 | Talvipalatsi (74), Mariinski-teatteri (52), Pietari-Paavalin linnoitus (50), Kazanin katedraali (46), Verikirkko (44), Vaskiratsastaja (35), Nyenskans (18), Fabergé-museo (12) |
 | pjongjang | 1 | 1 | Moran-kukkula (13) |
-| podgorica | 6 | 3 | Millennium-silta (20), Ribnican linnoitus (8), Vanha silta Ribnican yli (8), Sahat kula -kellotorni (–), Itsenäisyydenaukio (–), Kristuksen ylösnousemuksen katedraali (–) |
+| podgorica | 5 | 2 | Millennium-silta (20), Ribnican linnoitus (8), Sahat kula -kellotorni (–), Itsenäisyydenaukio (–), Kristuksen ylösnousemuksen katedraali (–) |
 | portauprince | 0 | 0 | (ei kohteita kartalla: ei listaa) |
 | portlouis | 2 | 2 | Aapravasi Ghat (35), Champ de Marsin laukkarata (4) |
 | portmoresby | 8 | 5 | Sir Hubert Murrayn stadion (10), Sir John Guisen stadion (9), Hoholan moskeija (7), Amini Park (4), Parlamenttitalo (3), Kansalliskirjasto (–), St Josephin koulu (–), Pyhän Marian katedraali (–) |
@@ -249,7 +245,7 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | roseau | 2 | 1 | Old Market (2), Dominican kasvitieteellinen puutarha (–) |
 | saintjohns | 3 | 3 | Saint John’sin katedraali (6), Antiguan ja Barbudan museo (6), Fort James (3) |
 | salalah | 7 | 1 | Al-Husnin palatsi (0), Sultan Qaboosin moskeija (–), Al-Haffan basaari (–), Nabi Umranin hauta (–), Burj an-Nahda (–), Al-Baleedin puisto (–), Suitsukemuseo (–) |
-| salta | 8 | 6 | Saltan katedraali (68), San Franciscon basilika (6), Saltan cabildo (3), Güemesin muistomerkki (2), La Merced -kirkko (1), San Bernardon luostari (1), Saltan kuvataidemuseo (–), Korkean vuoriston arkeologian museo (–) |
+| salta | 8 | 5 | San Franciscon basilika (6), Saltan cabildo (3), Güemesin muistomerkki (2), La Merced -kirkko (1), San Bernardon luostari (1), Saltan kuvataidemuseo (–), Korkean vuoriston arkeologian museo (–), Saltan katedraali (–) |
 | salvador | 8 | 6 | Jorge Amadon talo (3), Sobrado Azulejado (2), São Miguelin kirkko (2), Mourarian Santo Antônio (2), Vila Velhan teatteri (2), Solar do Unhão (0), Kauppakamarin talo (–), Anglikaanisen kappelin paikka (–) |
 | samarkand | 9 | 8 | Registanin aukio (56), Gur-e-Amir (46), Bibi-Khanymin moskeija (42), Ulugbekin observatorio (37), Shah-i-Zindan hautakuja (31), Afrasiyabin rauniokumpu (23), Hazrat Khizrin moskeija (13), Khoja Doniyorin mausoleumi (11) |
 | sana | 6 | 3 | Al-Mahdin moskeija (9), Talhan moskeija (7), Al-Bakiriyyan moskeija (0), Suolatori (–), Suuri moskeija (–), Bab al-Yaman (–) |
@@ -270,8 +266,8 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | shanghai | 9 | 5 | Bund (36), Shanghain museo (35), Yu-puutarha (29), Nanjing-katu (28), Dajingin pavilonki (4), Waibaidun silta (–), Rauhanhotelli (–), Kaupunginjumalan temppeli (–) |
 | singapore | 10 | 10 | Gardens by the Bay (36), Merlion-puisto (33), Raffles Hotel (26), Sultan-moskeija (21), Sri Mariamman -temppeli (17), Thian Hock Keng -temppeli (10), Clarke Quay (8), Boat Quay (7) |
 | sisilia | 5 | 5 | Palermon katedraali (35), Teatro Massimo (26), Normannien palatsi (24), Quattro Canti (16), Piazza Marina (6) |
-| skopje | 7 | 6 | Skopjen linnoitus (Kale) (34), Vanha basaari (26), Mustafa-pasan moskeija (21), Kuršumli An (20), Makedonia-aukio (18), Daut-pasan hamam (12), Kivisilta (–) |
-| sofia | 9 | 6 | Sofia-patsas (201), Sofian katedraali (51), Sofian yliopisto (41), Banja Bašin moskeija (33), Pyhän Yrjön rotunda (20), Serdican areena (6), Mineraalikylpylä (–), Borisovan puutarha (–) |
+| skopje | 7 | 5 | Vanha basaari (26), Mustafa-pasan moskeija (21), Kuršumli An (20), Makedonia-aukio (18), Daut-pasan hamam (12), Kivisilta (–), Skopjen linnoitus (Kale) (–) |
+| sofia | 9 | 5 | Sofian katedraali (51), Sofian yliopisto (41), Banja Bašin moskeija (33), Pyhän Yrjön rotunda (20), Serdican areena (6), Mineraalikylpylä (–), Borisovan puutarha (–), Kansalliskulttuuripalatsi (–) |
 | soul | 9 | 9 | Changdeokgung (50), Gyeongbokgung (45), Jongmyo (45), Gwanghwamun (20), Insadong (17), Bukchonin hanok-kylä (11), Jogyesa (11), Tapgol-puisto (10) |
 | southtarawa | 0 | 0 | (ei kohteita kartalla: ei listaa) |
 | stgeorges | 2 | 1 | Fort George (2), Grenadan kansallismuseo (–) |
@@ -281,15 +277,15 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | tabriz | 6 | 4 | Tabrizin basaari (44), Azerbaidžanin museo (16), Arg (14), Saat-torni (9), Perustuslakitalo (–), Sininen moskeija (–) |
 | taipei | 10 | 10 | Taipei 101 (83), Chiang Kai-shek -muistosali (32), Presidentinlinna (16), Lungshan-temppeli (14), Kasvitieteellinen puutarha (7), Baoan-temppeli (5), Pohjoisportti (5), Punainen talo (5) |
 | tallinna | 7 | 6 | Nevskin katedraali (40), Olevisten kirkko (34), Raatihuoneentori (28), Paksu Margareeta (21), Matkustajasatama (18), Virun portti (8), Lyhyen jalan torni (–) |
-| tampere | 10 | 10 | Tampereen tuomiokirkko (22), Tuomiokirkko (22), Näsinneula (18), Museokeskus Vapriikki (7), Hämeensilta (6), Pyynikin näkötorni (6), Finlaysonin tehdasalue (5), Tallipiha (3) |
+| tampere | 9 | 9 | Tampereen tuomiokirkko (22), Näsinneula (18), Museokeskus Vapriikki (7), Hämeensilta (6), Pyynikin näkötorni (6), Finlaysonin tehdasalue (5), Tallipiha (3), Finlayson (3) |
 | tanger | 8 | 4 | Gran Teatro Cervantes (7), Mendoubin residenssi (5), Hotelli Continental (5), Café Hafa (4), Kasbahin palatsi (–), Tangerin suurmoskeija (–), Pyhän Andreaksen kirkko (–), Amerikan lähetystö (–) |
 | taskent | 1 | 1 | Kukeldashin medresa (21) |
 | tbilisi | 7 | 6 | Narikalan linnoitus (28), Siionin katedraali (28), Anchiskhatin basilika (18), Kansallinen kasvitieteellinen puutarha (17), Abanotubanin rikkikylpylät (16), Metekhin kirkko (13), Vapaudenaukio (–) |
 | tegucigalpa | 0 | 0 | (ei kohteita kartalla: ei listaa) |
-| teheran | 8 | 7 | Golestanin palatsi (59), Iranin kansallismuseo (34), Dar al-Fonun (17), Sepahsalarin moskeija (9), Toopkhanen aukio (8), Bagh-e Mellin portti (6), Masoudiehin talo (3), Teheranin basaari (–) |
+| teheran | 8 | 6 | Golestanin palatsi (59), Iranin kansallismuseo (34), Sepahsalarin moskeija (9), Toopkhanen aukio (8), Bagh-e Mellin portti (6), Masoudiehin talo (3), Teheranin basaari (–), Dar al-Fonun (–) |
 | thimphu | 1 | 1 | Simtokhan dzong (15) |
-| timbuktu | 8 | 6 | Sankorén moskeija (27), Djinguereberin moskeija (23), Sidi Yahyan moskeija (11), Ahmed Baba -instituutti (10), Gordon Laingin talo (0), René Cailliéen talo (0), al-Wangarin kirjasto (–), Heinrich Barthin talo (–) |
-| tirana | 8 | 6 | Tiranan kellotorni (258), Skanderbeg-aukio (29), Et'hem Beyn moskeija (29), Tiranan pyramidi (21), Kokonozin moskeija (10), Tiranan linnoitus (5), Tabakkien silta (–), Rinian puisto (–) |
+| timbuktu | 8 | 5 | Djinguereberin moskeija (23), Sidi Yahyan moskeija (11), Ahmed Baba -instituutti (10), Gordon Laingin talo (0), René Cailliéen talo (0), al-Wangarin kirjasto (–), Heinrich Barthin talo (–), Sankorén moskeija (–) |
+| tirana | 8 | 4 | Skanderbeg-aukio (29), Et'hem Beyn moskeija (29), Tiranan pyramidi (21), Kokonozin moskeija (10), Tiranan kellotorni (–), Tiranan linnoitus (–), Tabakkien silta (–), Rinian puisto (–) |
 | tokio | 10 | 10 | Tokion kansallismuseo (52), Uenon puisto (36), Sensō-ji (32), Uenon asema (25), Ueno Tōshō-gū (12), Kaminarimon (9), Kan'ei-ji (9), Hanayashiki (8) |
 | toronto | 8 | 4 | Ontarion kuninkaallinen museo (36), Kaupungintalo (20), Kensingtonin tori (8), University College (3), Ontarion taidegalleria (–), Elgin ja Winter Garden (–), Jääkiekkomuseo (–), Rautatieasema (–) |
 | townsville | 8 | 5 | Queens Gardens (2), Tobruk Memorial Baths (1), St James -katedraali (1), School of Arts (1), Great Northern Hotel (1), Vanha tullitalo (–), Tropiikin museo (–), Vanha postitalo (–) |
@@ -300,7 +296,7 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | ulanbator | 8 | 7 | Gandantegchinlenin luostari (22), Sükhbaatarin aukio (19), Choijin Laman temppeli (16), Mongolian kansallismuseo (15), Rautatieasema (15), Bogd Khanin talvipalatsi (11), Zaisanin muistomerkki (11), Kansallisstadion (–) |
 | vaduz | 4 | 3 | Vaduzin linna (40), St. Florinin katedraali (24), Liechtensteinin kansallismuseo (17), Kunstmuseum Liechtenstein (–) |
 | valletta | 6 | 4 | Pyhän Johanneksen ko-katedraali (34), Suurmestarin palatsi (26), Auberge de Castille (25), Pyhän Elmon linnake (21), Yläbarrakan puutarhat (–), Piirityskello-muistomerkki (–) |
-| valparaiso | 8 | 4 | Valparaíson katedraali (222), Katolinen yliopisto (16), Plaza Sotomayor (4), Baburizzan palatsi (3), Anglikaaninen katedraali (–), Valparaíson yliopisto (–), Toisinajattelijoiden hautausmaa (–), Pyhien sydänten kirkko (–) |
+| valparaiso | 8 | 3 | Katolinen yliopisto (16), Plaza Sotomayor (4), Baburizzan palatsi (3), Anglikaaninen katedraali (–), Valparaíson yliopisto (–), Toisinajattelijoiden hautausmaa (–), Valparaíson katedraali (–), Pyhien sydänten kirkko (–) |
 | vancouver | 8 | 5 | Vancouverin taidegalleria (19), Harbour Centre (13), Sun Tower (7), Orpheum-teatteri (6), Hotel Europe (3), Pyhän ruusukon katedraali (–), Keskuskirjasto (–), Sun Yat-senin puutarha (–) |
 | varanasi | 8 | 7 | Kashi Vishwanath -temppeli (34), Dhamek-stupa (17), Chaukhandi-stupa (16), Ramnagarin linnoitus (14), Manikarnika Ghat (12), Assi Ghat (12), Dashashwamedh Ghat (11), Durga Kund -temppeli (–) |
 | varsova | 10 | 8 | Kulttuuri- ja tiedepalatsi (49), Varsovan linna (40), Varsovan kansallismuseo (35), Saksin palatsi (22), Pyhän ristin kirkko (21), Varsovan suuri synagoga (19), Aleksanteri Nevskin katedraali (18), Kopernikuksen tiedekeskus (14) |
@@ -319,9 +315,139 @@ Omistajan pyyntö 22.11. 01.28; KK 11.43; NUI:n KYSYMYS-NUI.md kohta 1 (b). Data
 | yamoussoukro | 0 | 0 | (ei kohteita kartalla: ei listaa) |
 | yangon | 9 | 7 | Shwedagon-pagodi (53), Sule-pagodi (20), Chaukhtatgyin temppeli (10), Yangonin keskusasema (10), Botataung-pagodi (10), Bogyoken markkinat (7), Strand-hotelli (2), Kandawgyi-järvi ja Karaweik (–) |
 | yaounde | 4 | 3 | Mvog-Betsin zoo-botaaninen puisto (6), Mont Fébé (1), Mont Eloundem (1), Yaoundén kunnallinen järvi (–) |
-| yaren | 1 | 1 | Moquan maanalainen järvi (113) |
+| yaren | 1 | 0 | Moquan maanalainen järvi (–) |
 | yellowknife | 8 | 5 | Prince of Walesin pohjoinen perintökeskus (3), Wildcat Cafe (2), Bank of Toronton hirsimökki (1), Weaver & Devoren kauppa (1), Ragged Ass Road (1), Back Bayn hautausmaa (–), Luoteisterritorioiden parlamenttitalo (–), Hirsikoulu (–) |
 | zagreb | 5 | 4 | Zagrebin tuomiokirkko (40), Taidepaviljonki (15), Lotrščakin torni (14), Zrinjevac (13), Kivinen portti (–) |
 
-HUOMIO (Wikidatassa P576 purettu/lakkautettu; ei suodata, tarkista silmin), 34 kohdetta:
-alicesprings:Stuart Town Gaol, bagdad:Bagdadin museo, barcelona:Barcelonan Ciutadellan linnake, berliini:Palast der Republik, berliini:Checkpoint Charlie, bryssel:Maison du Peuple, bukarest:Văcărești-luostari, dublin:Nelsonin pylväs, istanbul:Hagia Sofia, izmir:Hisarin moskeija, jekaterinburg:Uralin valtionyliopisto, jekaterinburg:Suuri Zlatoust, kathmandu:Dharahara, kiova:Pyhän Mikaelin luostari, kiova:Pyhän Sofian katedraali, lagos:Ajelen hautausmaa, mexico:San Ildefonson kollegio, mogadishu:Mogadishun katedraalin rauniot, moskova:Tšudovin ja Taivaaseenastumisen luostarit, moskova:Sukharevin torni, moskova:Vapahtajan katedraali, mosul:Al-Nurin moskeija, riika:Gogolin kadun synagoga, riika:Pyhän Pietarin kirkko, riika:Mustapäiden talo, samarkand:Ulugbekin observatorio, samarkand:Registanin aukio, sydney:Pyhän Marian katedraali, tbilisi:Siionin katedraali, varsova:Aleksanteri Nevskin katedraali, varsova:Varsovan suuri synagoga, varsova:Saksin palatsi, venetsia:San Geminianon kirkko, vilna:Vilnan suuri synagoga
+## Hylätyt tunnisteet (ihminen, asutus tai yliopisto; kohde kuin tunnisteeton; KS korjaa kohdetunnisteet) (22)
+- andorralavella:Santa Coloman kirkko (Q24597 = asutus tai alue (väkiluku), luku 34)
+- bukarest:Vanha ruhtinaanhovi (Q43715 = henkilö, luku 84)
+- castries:Castriesin tori (Q41699 = asutus tai alue (väkiluku), luku 122)
+- dili:Motaelin kirkko (Q1949584 = asutus tai alue (väkiluku), luku 4)
+- djibouti:Notre-Dame du Bon-Pasteur -katedraali (Q868508 = asutus tai alue (väkiluku), luku 17)
+- dubai:Al Shindagha (Q746705 = asutus tai alue (väkiluku), luku 14)
+- granada:Manuel de Fallan talo (Q193283 = henkilö, luku 51)
+- iquitos:Iquitosin katedraali (Q383734 = asutus tai alue (väkiluku), luku 12)
+- krakova:Collegium Maius (Q189441 = yliopisto (kohde ei ole yliopisto nimeltään), luku 70)
+- kumasi:Kumasin eläintarha (Q182059 = asutus tai alue (väkiluku), luku 89)
+- manila:Binondon kirkko (Q1903520 = asutus tai alue (väkiluku), luku 16)
+- manila:Quiapon kirkko (Q1075125 = asutus tai alue (väkiluku), luku 10)
+- nikosia:Faneromenin kirkko (Q47319762 = asutus tai alue (väkiluku), luku 3)
+- salta:Saltan katedraali (Q36307 = asutus tai alue (väkiluku), luku 68)
+- skopje:Skopjen linnoitus (Kale) (Q21115 = asutus tai alue (väkiluku), luku 34)
+- sofia:Sofia-patsas (Q472 = asutus tai alue (väkiluku), luku 201)
+- teheran:Dar al-Fonun (Q1165599 = yliopisto (kohde ei ole yliopisto nimeltään), luku 17)
+- timbuktu:Sankorén moskeija (Q1265294 = yliopisto (kohde ei ole yliopisto nimeltään), luku 27)
+- tirana:Tiranan kellotorni (Q19689 = asutus tai alue (väkiluku), luku 258)
+- tirana:Tiranan linnoitus (Q13037436 = asutus tai alue (väkiluku), luku 5)
+- valparaiso:Valparaíson katedraali (Q33986 = asutus tai alue (väkiluku), luku 222)
+- yaren:Moquan maanalainen järvi (Q31026 = asutus tai alue (väkiluku), luku 113)
+
+## Epäillyt ykköset (luku yli 2 × seuraava; tarkista silmin) (60)
+- abuja: Abujan kansallismoskeija (30) yli 2 × seuraava State House (Aso Rock Villa) (9)
+- addisabeba: Etiopian kansallismuseo (20) yli 2 × seuraava Hager Fikir -teatteri (6)
+- ateena: Akropolis (93) yli 2 × seuraava Kallimarmaro (46)
+- auckland: Eden Park (35) yli 2 × seuraava Maungawhau (7)
+- bandarseribegawan: Kampong Ayer (17) yli 2 × seuraava Tasek Lama (2)
+- barcelona: Sagrada Família (104) yli 2 × seuraava Casa Batlló (49)
+- bergen: Yliopistomuseo (17) yli 2 × seuraava Korskirken (8)
+- caracas: Parque Centralin tornit (9) yli 2 × seuraava Santa Teresan basilika (4)
+- christchurch: Canterburyn museo (14) yli 2 × seuraava Victorian kellotorni (1)
+- damaskos: Umaijadien moskeija (74) yli 2 × seuraava Damaskoksen linnoitus (19)
+- dunedin: Baldwin Street (27) yli 2 × seuraava Dunedinin rautatieasema (10)
+- freetown: Kansallisstadion (15) yli 2 × seuraava Pyhän Yrjön katedraali (5)
+- guatemala: Kansalliskirjasto (10) yli 2 × seuraava Santo Domingon kirkko (4)
+- halab: Aleppon linnoitus (30) yli 2 × seuraava Qinnesrinin portti (10)
+- havanna: El Capitolio (21) yli 2 × seuraava San Franciscon basilika (10)
+- houston: Astrosin stadion (23) yli 2 × seuraava Menilin kokoelma (8)
+- iqaluit: Apex eli Niaqunngut (5) yli 2 × seuraava Nunatta Sunakkutaangit -museo (2)
+- izmir: İzmirin kellotorni (19) yli 2 × seuraava Kemeraltin basaari (7)
+- jekaterinburg: Uralin valtionyliopisto (23) yli 2 × seuraava Kharitonovin kartano (8)
+- joaopessoa: São Franciscon luostari (4) yli 2 × seuraava Teatro Santa Roza (0)
+- juba: Juban stadion (19) yli 2 × seuraava Pyhän Teresan katedraali (7)
+- kanton: Huaisheng-moskeija (30) yli 2 × seuraava Pyhän sydämen katedraali (14)
+- kapkaupunki: Hyväntoivonlinnoitus (27) yli 2 × seuraava V&A Waterfront (11)
+- kashgar: Id Kahin moskeija (31) yli 2 × seuraava Afaq Khojan mausoleumi (15)
+- khartum: Tutin saari (10) yli 2 × seuraava Souq al Arabi (1)
+- kosice: Pyhän Elisabetin tuomiokirkko (23) yli 2 × seuraava Immaculata (9)
+- lalibela: Biete Giyorgis (33) yli 2 × seuraava Biete Maryam (9)
+- lappi: Arktikum (16) yli 2 × seuraava Jätkänkynttilä (6)
+- lhasa: Potala-palatsi (82) yli 2 × seuraava Jokhang-temppeli (39)
+- libreville: Omar Bongon stadion (14) yli 2 × seuraava Mont-Bouët'n tori (3)
+- losangeles: Walt Disney -konserttitalo (35) yli 2 × seuraava Angels Flight (13)
+- macapa: Marco Zero -muistomerkki (6) yli 2 × seuraava Fortaleza de São José de Macapá (2)
+- manaus: Amazonas-areena (47) yli 2 × seuraava Colinan stadion (7)
+- melbourne: Pyhän Paavalin katedraali (11) yli 2 × seuraava Princess-teatteri (5)
+- miami: Bayfront Park (8) yli 2 × seuraava Lyric-teatteri (2)
+- monrovia: Bushrod Island (12) yli 2 × seuraava Kansallismuseon vanha oikeustalo (5)
+- monterrey: Monterreyn katedraali (9) yli 2 × seuraava La Purísiman kirkko (4)
+- mosul: Al-Nurin moskeija (33) yli 2 × seuraava Bash Tapian linna (15)
+- nairobi: Nairobin yliopisto (32) yli 2 × seuraava Nairobin rautatiemuseo (13)
+- panama: Ancónin kukkula (15) yli 2 × seuraava Biomuseo (6)
+- persepolis: Apadana (34) yli 2 × seuraava Tachara (16)
+- podgorica: Millennium-silta (20) yli 2 × seuraava Ribnican linnoitus (8)
+- portlouis: Aapravasi Ghat (35) yli 2 × seuraava Champ de Marsin laukkarata (4)
+- portofspain: Queen's Park Savannah (5) yli 2 × seuraava Royal Botanic Gardens (2)
+- portovelho: Madeira-Mamoré-rautatien vanha asema (10) yli 2 × seuraava Sagrado Coração de Jesus -katedraali (4)
+- ramallah: Tell en-Nasbeh (17) yli 2 × seuraava Al-Manaran aukio (5)
+- riad: Masmakin linnoitus (21) yli 2 × seuraava Murabban palatsi (10)
+- rio: Maracanãn stadion (84) yli 2 × seuraava Theatro Municipal (15)
+- santiagodechile: La Moneda (29) yli 2 × seuraava Santa Lucían kukkula (12)
+- tabriz: Tabrizin basaari (44) yli 2 × seuraava Azerbaidžanin museo (16)
+- taipei: Taipei 101 (83) yli 2 × seuraava Chiang Kai-shek -muistosali (32)
+- timbuktu: Djinguereberin moskeija (23) yli 2 × seuraava Sidi Yahyan moskeija (11)
+- valparaiso: Katolinen yliopisto (16) yli 2 × seuraava Plaza Sotomayor (4)
+- vladivostok: Sukellusvene S-56 (12) yli 2 × seuraava Pokrovskin puisto (1)
+- washington: Washington-monumentti (67) yli 2 × seuraava Thomas Jefferson -kirjastotalo (16)
+- whitehorse: Whitehorsen lentoasema (20) yli 2 × seuraava SS Klondike (5)
+- xian: Suuri villihanhipagoda (36) yli 2 × seuraava Shaanxin historiallinen museo (12)
+- yangon: Shwedagon-pagodi (53) yli 2 × seuraava Sule-pagodi (20)
+- yaounde: Mvog-Betsin zoo-botaaninen puisto (6) yli 2 × seuraava Mont Fébé (1)
+- zagreb: Zagrebin tuomiokirkko (40) yli 2 × seuraava Taidepaviljonki (15)
+
+## Kaksoiskohteet pois (sama tunniste tai nimi kahdesti kartalla; KS:lle) (7)
+- helsinki: Päärautatieasema (sama kuin jo listalla, Q1044613)
+- kobenhavn: Tivolin portti (sama kuin jo listalla, Q110289)
+- krakova: Wawel (sama kuin jo listalla, Q743704)
+- odessa: Potjomkin-portaat (sama kuin jo listalla, Q1413595)
+- oslo: Akershus (sama kuin jo listalla, Q644464)
+- podgorica: Vanha silta Ribnican yli (sama kuin jo listalla, Q5260605)
+- tampere: Tuomiokirkko (sama kuin jo listalla, Q1236638)
+
+## P576 (purettu/lakkautettu) listalla: ei varmistettu kadonneeksi (33)
+- alicesprings: Stuart Town Gaol (Q72151744, purettu/lakkautettu 1938)
+- bagdad: Bagdadin museo (Q10424690, purettu/lakkautettu 2003)
+- barcelona: Barcelonan Ciutadellan linnake (Q11922635, purettu/lakkautettu 1869)
+- berliini: Checkpoint Charlie (Q68689, purettu/lakkautettu 1990)
+- bryssel: Maison du Peuple (Q1103761, purettu/lakkautettu 1965)
+- bukarest: Văcărești-luostari (Q18542351, purettu/lakkautettu 1986)
+- dublin: Nelsonin pylväs (Q2350741, purettu/lakkautettu 1966)
+- istanbul: Hagia Sofia (Q12506, purettu/lakkautettu 0404)
+- izmir: Hisarin moskeija (Q6035023, purettu/lakkautettu 1872)
+- jekaterinburg: Uralin valtionyliopisto (Q1851014, purettu/lakkautettu 2011)
+- jekaterinburg: Suuri Zlatoust (Q4092626, purettu/lakkautettu 1930)
+- kathmandu: Dharahara (Q5269090, purettu/lakkautettu 1934)
+- kiova: Pyhän Sofian katedraali (Q830054, purettu/lakkautettu 1934)
+- kiova: Pyhän Mikaelin luostari (Q1142386, purettu/lakkautettu 1934)
+- lagos: Ajelen hautausmaa (Q22919803, purettu/lakkautettu 1971)
+- mexico: San Ildefonson kollegio (Q2297137, purettu/lakkautettu 1978)
+- mogadishu: Mogadishun katedraalin rauniot (Q962672, purettu/lakkautettu 2008)
+- moskova: Vapahtajan katedraali (Q194474, purettu/lakkautettu 1931)
+- moskova: Tšudovin ja Taivaaseenastumisen luostarit (Q1950863, purettu/lakkautettu 1930)
+- moskova: Sukharevin torni (Q913949, purettu/lakkautettu 1934)
+- mosul: Al-Nurin moskeija (Q5599605, purettu/lakkautettu 2017)
+- riika: Pyhän Pietarin kirkko (Q727809, purettu/lakkautettu 1941)
+- riika: Mustapäiden talo (Q74736, purettu/lakkautettu 1948)
+- riika: Gogolin kadun synagoga (Q1846204, purettu/lakkautettu 1941)
+- samarkand: Registanin aukio (Q1373583, purettu/lakkautettu 1420)
+- samarkand: Ulugbekin observatorio (Q608580, purettu/lakkautettu 1449)
+- sydney: Pyhän Marian katedraali (Q971514, purettu/lakkautettu 1865)
+- tbilisi: Siionin katedraali (Q248050, purettu/lakkautettu 1226)
+- varsova: Saksin palatsi (Q1393493, purettu/lakkautettu 1944)
+- varsova: Varsovan suuri synagoga (Q1548454, purettu/lakkautettu 1943)
+- varsova: Aleksanteri Nevskin katedraali (Q2091893, purettu/lakkautettu 1924)
+- venetsia: San Geminianon kirkko (Q3670210, purettu/lakkautettu 1807)
+- vilna: Vilnan suuri synagoga (Q1548437, purettu/lakkautettu 1944)
+
+## KK:n käsin ohittamat kaupungit (0)
+(ei yhtään)

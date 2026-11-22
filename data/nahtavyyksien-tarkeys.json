@@ -1,5 +1,5 @@
 {
- "_selite": "NÄHTÄVYYKSIEN TÄRKEYSJÄRJESTYS (SK 22.11.2026; omistajan pyyntö 22.11. 01.28, KK 11.43): kaupunki → enintään 8 kohdetta tärkeimmästä alkaen, nimi = kohdekartan kohteen nimi (maakartat.js, sama avain kuin <kaupunki>:<nimi> Kohdenostot/sijainnit.json:issa). Tärkeys = kohteen Wikidata-kohteen Wikipedian kielipainosten määrä (tools/sisalto/tarkeys.mjs, välimuisti data/nahtavyyksien-sivustolinkit.json); tasapisteissä ja tunnisteettomilla kartan järjestys; tarinapaikat, kadonneet ja tyypit henkilö/ilmiö/esine pois. Kierroksen kaupungit (pariisi, lontoo, amsterdam, wien, rooma) eivät ole tässä: niiden järjestys on Resources/Kaupunkikierrokset.json.",
+ "_selite": "NÄHTÄVYYKSIEN TÄRKEYSJÄRJESTYS (SK 22.11.2026; omistajan pyyntö 22.11. 01.28, KK 11.43 ja 12.43): kaupunki → enintään 8 kohdetta tärkeimmästä alkaen, nimi = kohdekartan kohteen nimi (maakartat.js, sama avain kuin <kaupunki>:<nimi> Kohdenostot/sijainnit.json:issa). Tärkeys = kohteen Wikidata-kohteen Wikipedian kielipainosten määrä (tools/sisalto/tarkeys.mjs, välimuisti data/nahtavyyksien-sivustolinkit.json); väärät tunnisteet (ihminen, asutus, yliopisto) hylätään; yksi kohde per tunniste; tasapisteissä ja tunnisteettomilla kartan järjestys; tarinapaikat, kadonneet ja tyypit henkilö/ilmiö/esine pois. KK:n käsin-ohitus (data/nahtavyyksien-tarkeys-ohitus.json) voittaa lasketun. Kierroksen kaupungit (pariisi, lontoo, amsterdam, wien, rooma) eivät ole tässä: niiden järjestys on Resources/Kaupunkikierrokset.json.",
  "abudhabi": [
   "Etihad Towers",
   "Qasr Al Hosn",
@@ -87,10 +87,10 @@
   "Anchoragen vanha hautausmaa"
  ],
  "andorralavella": [
-  "Santa Coloman kirkko",
   "Casa de la Vall",
   "Sant Esteven kirkko",
-  "Caldea"
+  "Caldea",
+  "Santa Coloman kirkko"
  ],
  "ankara": [
   "Anatolian sivilisaatioiden museo",
@@ -262,9 +262,9 @@
   "Museosaari",
   "Tv-torni",
   "Checkpoint Charlie",
-  "Palast der Republik",
   "East Side Gallery",
-  "Anhalter Bahnhof"
+  "Anhalter Bahnhof",
+  "Maailmankello"
  ],
  "bern": [
   "Zytglogge",
@@ -361,14 +361,14 @@
   "Museo Mitre"
  ],
  "bukarest": [
-  "Vanha ruhtinaanhovi",
   "Parlamenttipalatsi",
   "Romanian ateneum",
   "Stavropoleoksen kirkko",
   "Cișmigiun puutarha",
   "Antipan museo",
   "Văcărești-luostari",
-  "Yliopiston aukio"
+  "Yliopiston aukio",
+  "Vanha ruhtinaanhovi"
  ],
  "cairns": [
   "St Monican katedraali",
@@ -396,9 +396,9 @@
   "Kansallinen taidegalleria"
  ],
  "castries": [
-  "Castriesin tori",
   "Derek Walcottin aukio",
-  "Morne Fortune"
+  "Morne Fortune",
+  "Castriesin tori"
  ],
  "cayenne": [
   "Fort Cépérou",
@@ -524,11 +524,11 @@
   "Kaupungin torihalli"
  ],
  "djibouti": [
-  "Notre-Dame du Bon-Pasteur -katedraali",
   "Djiboutin satama",
   "Hamoudin moskeija",
   "Abdülhamid II:n moskeija",
-  "Kansanpalatsi"
+  "Kansanpalatsi",
+  "Notre-Dame du Bon-Pasteur -katedraali"
  ],
  "doha": [
   "Islamilaisen taiteen museo",
@@ -541,8 +541,8 @@
  "dubai": [
   "Dhow-satama",
   "Al Fahidin linnoitus",
-  "Al Shindagha",
   "Kultasuuk",
+  "Al Shindagha",
   "Abra-laiturit",
   "Bastakian kaupunginosa",
   "Al Ahmadiyan koulu",
@@ -632,12 +632,12 @@
  ],
  "granada": [
   "Alhambra",
-  "Manuel de Fallan talo",
   "Generalife",
   "Albaicínin näköalapaikka",
   "Alcaicería",
   "Sacromonten luolat",
   "Granadan katedraali",
+  "Manuel de Fallan talo",
   "Leijonain piha"
  ],
  "guatemala": [
@@ -700,11 +700,11 @@
   "Suomenlinna",
   "Tuomiokirkko",
   "Helsingin vanha rautatieasema",
-  "Päärautatieasema",
   "Temppeliaukion kirkko",
   "Uspenskin katedraali",
   "Linnanmäki",
-  "Kallion kirkko"
+  "Kallion kirkko",
+  "Johanneksenkirkko"
  ],
  "hobart": [
   "Hobartin synagoga",
@@ -754,14 +754,14 @@
   "Astro Hill"
  ],
  "iquitos": [
-  "Iquitosin katedraali",
   "Hotel Palace",
   "Casa Morey",
   "Malecón Tarapacá",
   "Casa Strassberger",
   "Plaza 28 de Julio",
   "Kuvataidekoulu",
-  "Mercado Central"
+  "Mercado Central",
+  "Iquitosin katedraali"
  ],
  "irkutsk": [
   "Rautatieasema",
@@ -1003,11 +1003,11 @@
   "Amalienborg",
   "Christiansborgin linna",
   "Tivoli",
-  "Tivolin portti",
   "Rosenborgin linna",
   "Nyhavn",
   "Rundetårn",
-  "Vor Frue Kirke"
+  "Vor Frue Kirke",
+  "Vapahtajan kirkko"
  ],
  "kolkata": [
   "Victoria Memorial",
@@ -1030,25 +1030,24 @@
   "Jakabin palatsi"
  ],
  "krakova": [
-  "Collegium Maius",
   "Mariankirkko",
   "Wawelin lohikäärme",
-  "Wawel",
   "Wawelin linna",
   "Barbakaani",
-  "Kazimierz"
+  "Kazimierz",
+  "Collegium Maius"
  ],
  "kualalumpur": [
   "Kuala Lumpurin historiallinen rautatieasema",
   "Bukit Nanas"
  ],
  "kumasi": [
-  "Kumasin eläintarha",
   "Kejetian tori",
   "Prempeh II:n museo",
   "Komfo Anokyen sairaala",
   "Rattrayn puisto",
   "Kumasin linnake",
+  "Kumasin eläintarha",
   "Ramseyerin muistokirkko",
   "Baba Yaran stadion"
  ],
@@ -1248,11 +1247,11 @@
   "San Agustinin kirkko",
   "Manilan katedraali",
   "Rizal-puisto",
-  "Binondon kirkko",
   "Fort Santiago",
-  "Quiapon kirkko",
   "Escolta-katu",
-  "Jones-silta"
+  "Jones-silta",
+  "Baluarte de San Diego",
+  "Binondon kirkko"
  ],
  "maputo": [
   "Maputo–Katemben silta",
@@ -1507,8 +1506,8 @@
   "Kyproksen museo",
   "Büyük Han",
   "Leventis-museo",
-  "Faneromenin kirkko",
-  "Omeryen hamam"
+  "Omeryen hamam",
+  "Faneromenin kirkko"
  ],
  "nouakchott": [
   "Nouakchottin yliopisto",
@@ -1537,7 +1536,6 @@
  ],
  "odessa": [
   "Potjomkinin portaat",
-  "Potjomkin-portaat",
   "Odessan oopperatalo",
   "Vorontsovin majakka",
   "Odessan satama",
@@ -1547,7 +1545,6 @@
  "oslo": [
   "Oopperatalo",
   "Akershusin linnoitus",
-  "Akershus",
   "Kuninkaanlinna",
   "Oslon tuomiokirkko",
   "Kaupungintalo",
@@ -1638,7 +1635,6 @@
  "podgorica": [
   "Millennium-silta",
   "Ribnican linnoitus",
-  "Vanha silta Ribnican yli",
   "Sahat kula -kellotorni",
   "Itsenäisyydenaukio",
   "Kristuksen ylösnousemuksen katedraali"
@@ -1791,14 +1787,14 @@
   "Suitsukemuseo"
  ],
  "salta": [
-  "Saltan katedraali",
   "San Franciscon basilika",
   "Saltan cabildo",
   "Güemesin muistomerkki",
   "La Merced -kirkko",
   "San Bernardon luostari",
   "Saltan kuvataidemuseo",
-  "Korkean vuoriston arkeologian museo"
+  "Korkean vuoriston arkeologian museo",
+  "Saltan katedraali"
  ],
  "salvador": [
   "Jorge Amadon talo",
@@ -1957,23 +1953,23 @@
   "Piazza Marina"
  ],
  "skopje": [
-  "Skopjen linnoitus (Kale)",
   "Vanha basaari",
   "Mustafa-pasan moskeija",
   "Kuršumli An",
   "Makedonia-aukio",
   "Daut-pasan hamam",
-  "Kivisilta"
+  "Kivisilta",
+  "Skopjen linnoitus (Kale)"
  ],
  "sofia": [
-  "Sofia-patsas",
   "Sofian katedraali",
   "Sofian yliopisto",
   "Banja Bašin moskeija",
   "Pyhän Yrjön rotunda",
   "Serdican areena",
   "Mineraalikylpylä",
-  "Borisovan puutarha"
+  "Borisovan puutarha",
+  "Kansalliskulttuuripalatsi"
  ],
  "soul": [
   "Changdeokgung",
@@ -2044,13 +2040,13 @@
  ],
  "tampere": [
   "Tampereen tuomiokirkko",
-  "Tuomiokirkko",
   "Näsinneula",
   "Museokeskus Vapriikki",
   "Hämeensilta",
   "Pyynikin näkötorni",
   "Finlaysonin tehdasalue",
-  "Tallipiha"
+  "Tallipiha",
+  "Finlayson"
  ],
  "tanger": [
   "Gran Teatro Cervantes",
@@ -2077,32 +2073,32 @@
  "teheran": [
   "Golestanin palatsi",
   "Iranin kansallismuseo",
-  "Dar al-Fonun",
   "Sepahsalarin moskeija",
   "Toopkhanen aukio",
   "Bagh-e Mellin portti",
   "Masoudiehin talo",
-  "Teheranin basaari"
+  "Teheranin basaari",
+  "Dar al-Fonun"
  ],
  "thimphu": [
   "Simtokhan dzong"
  ],
  "timbuktu": [
-  "Sankorén moskeija",
   "Djinguereberin moskeija",
   "Sidi Yahyan moskeija",
   "Ahmed Baba -instituutti",
   "Gordon Laingin talo",
   "René Cailliéen talo",
   "al-Wangarin kirjasto",
-  "Heinrich Barthin talo"
+  "Heinrich Barthin talo",
+  "Sankorén moskeija"
  ],
  "tirana": [
-  "Tiranan kellotorni",
   "Skanderbeg-aukio",
   "Et'hem Beyn moskeija",
   "Tiranan pyramidi",
   "Kokonozin moskeija",
+  "Tiranan kellotorni",
   "Tiranan linnoitus",
   "Tabakkien silta",
   "Rinian puisto"
@@ -2196,13 +2192,13 @@
   "Piirityskello-muistomerkki"
  ],
  "valparaiso": [
-  "Valparaíson katedraali",
   "Katolinen yliopisto",
   "Plaza Sotomayor",
   "Baburizzan palatsi",
   "Anglikaaninen katedraali",
   "Valparaíson yliopisto",
   "Toisinajattelijoiden hautausmaa",
+  "Valparaíson katedraali",
   "Pyhien sydänten kirkko"
  ],
  "vancouver": [
