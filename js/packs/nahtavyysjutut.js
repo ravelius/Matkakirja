@@ -2653,7 +2653,7 @@ export const NAHTAVYYSJUTUT = {
           + 'vastapainojen ansiosta viidessä minuutissa.'
         + '\n\n'
         + 'Silta sekoitetaan yhä naapuriinsa London Bridgeen. Kun '
-          + 'vanha London Bridge myytiin 1968 amerikkalaiselle '
+          + '1800-luvulla rakennettu London Bridge myytiin 1968 amerikkalaiselle '
           + 'liikemiehelle ja koottiin uudelleen Arizonaan, syntyi '
           + 'tarina, että ostaja luuli saavansa juuri tämän sillan.',
       vuodet: [
