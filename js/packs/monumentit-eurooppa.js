@@ -341,7 +341,7 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'tanaan',
           kuva: 'nykyinen',
-          teksti: 'Tornista ei jäänyt mitään. Sen paikalla kulkee nykyisin Rue Eugène-Spuller kaupungintalon ja Square du Temple -puiston välissä.',
+          teksti: 'Tornista ei jäänyt mitään. Sen paikalla kulkee nykyisin Rue Eugène-Spuller kaupunginosan kaupungintalon ja Square du Temple -puiston välissä.',
         },
       ],
       jaksokuvat: {
@@ -393,13 +393,13 @@ export const EUROOPAN_KADONNEET = {
       kuva: null, ihmeJaksokuva: 'linnoitus', // vanha ihmekuva ihme-temple-torni-loistoaika-v2.jpg korvattu noston J1:llä
       lyhyt: 'Vaatekauppiaat tinkivät kankaista Templen alueella, ja vanha ritaritorni kohoaa torin yllä; '
         + 'muutaman vuoden päästä Napoleon käskee purkaa sen.',
-      selite: 'Noin vuonna 1805 vaatekauppiaat ovat levittäneet pöydilleen takkeja, liinavaatteita ja '
+      selite: 'Vuosisadan vaihteen jälkeen, 1800-luvun alussa, vaatekauppiaat ovat levittäneet pöydilleen takkeja, liinavaatteita ja '
         + 'kangaspakkoja Templen alueella, ja ostajat '
         + 'hieraisevat villaa sormiensa välissä. Temppeliritarit ovat olleet poissa jo puolituhatta vuotta, '
-        + 'mutta heidän tornistaan neljine kulmatorneineen on tullut torin maamerkki. Vuosina 1792–1795 torni '
-        + 'oli kuningasperheen vankila, ja vuonna 1808 Napoleon käskee purkaa sen. Tornista ei ole jäänyt '
+        + 'mutta heidän tornistaan neljine kulmatorneineen on tullut torin maamerkki. Vuodesta 1792 torni '
+        + 'oli vankila, ensin kuningasperheen ja sitten monien muiden, ja vuonna 1808 Napoleon käskee purkaa sen. Tornista ei ole jäänyt '
         + 'mitään; sen paikan vieressä on nyt Square du Temple -puisto.',
-      ihmeLahde: 'Matkakirjan havainnekuva: Templen alue vaatetorina 1800-luvun alussa (n. 1805). Faktat: '
+      ihmeLahde: 'Matkakirjan havainnekuva: Templen alue vaatetorina 1800-luvun alussa. Faktat: '
         + 'parcoursrevolution.paris.fr ja fr-Wikipedia "Tour du Temple" ja "Carreau du Temple", tarkistettu 15.11.2026.',
       url: 'https://en.wikipedia.org/wiki/Tour_du_Temple',
     }),

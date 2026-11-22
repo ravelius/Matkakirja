@@ -5911,7 +5911,7 @@ export const NAHTAVYYSJUTUT = {
         + '\n\n'
         + 'Työ alkoi vuonna 1897, ja kun maailmannäyttely avautui vuonna 1900, talossa oli ranskalaisen taiteen näyttely. Vuonna 1902 rakennuksesta tuli Pariisin kaupungin kuvataidemuseo.'
         + '\n\n'
-        + 'Samana vuonna kaupungille testamentattiin Dutuit-veljesten noin 20 000 teoksen kokoelma. Pariisin kaupungin oman kertomuksen mukaan siitä ilmoitti Rouenin notaarin kirje, ja lahjoitukseen kuului ehto, että pääsy museoon on ilmainen. Pääsy pysyvään kokoelmaan on yhä ilmainen, ja siellä on antiikista 1900-luvun alkuun ulottuvia teoksia, muun muassa Courbet’n, Monet’n ja Delacroix’n maalauksia.',
+        + 'Samana vuonna kaupungille testamentattiin Dutuit-veljesten noin 20 000 teoksen kokoelma. Pariisin kaupungin mukaan lahjoitukseen kuului ehto, että pääsy museoon on ilmainen. Pääsy pysyvään kokoelmaan on yhä ilmainen, ja siellä on antiikista 1900-luvun alkuun ulottuvia teoksia, muun muassa Courbet’n, Monet’n ja Delacroix’n maalauksia.',
       vuodet: [
         { kohta: 'vuonna 1894', vuosi: '1894', selite: 'ideakilpailu' },
         { kohta: 'vuonna 1897', vuosi: '1897', selite: 'työ alkoi' },

@@ -18,7 +18,7 @@ Uusi teksti ensin, vanha alla. Jokainen on kirjoitettu imperfektissä, ensimmäi
 
 > Vrain-Lucasin väärentämässä kirjeessä Kleopatra kirjoitti Julius Caesarille ranskaksi, vesileimatulle paperille — ja kuuluisa matemaatikko osti kirjeen ilomielin, ja perään kymmeniätuhansia muita. Kansallisylpeys teki ostajasta sokean: olihan kirjeissä todiste, että painovoima keksittiin Ranskassa. Tiedeakatemia ei ollut aivan yhtä ilahtunut.
 
-## N2 Temple-torni (jaksollinen nosto, 961 merkkiä, 5 jaksoa)
+## N2 Temple-torni (jaksollinen nosto, 975 merkkiä, 5 jaksoa)
 
 ### UUSI
 
@@ -30,7 +30,7 @@ Uusi teksti ensin, vanha alla. Jokainen on kirjoitettu imperfektissä, ensimmäi
 
 **Jakso 4** (kaanne): Napoleon määräsi tornin purettavaksi vuonna 1808, koska siitä oli tullut rojalistien pyhiinvaelluskohde, paikka, jossa kuningasperhe oli ollut vankina.
 
-**Jakso 5** (tanaan, kuva nykyinen): Tornista ei jäänyt mitään. Sen paikalla kulkee nykyisin Rue Eugène-Spuller kaupungintalon ja Square du Temple -puiston välissä.
+**Jakso 5** (tanaan, kuva nykyinen): Tornista ei jäänyt mitään. Sen paikalla kulkee nykyisin Rue Eugène-Spuller kaupunginosan kaupungintalon ja Square du Temple -puiston välissä.
 
 Vuosirivit: 1307 ritarit pidätettiin · 1792 perhe Templeen · 1795 Ludvig XVII kuoli · 1798 Smithin pako · 1804 Pichegru kuoli · 1808 purkumääräys
 
@@ -46,7 +46,7 @@ Vuosirivit: 1307 ritarit pidätettiin · 1792 perhe Templeen · 1795 Ludvig XVII
 
 **Jakso 5**: Tornista ei ole jäänyt mitään. Sen paikan vieressä on nykyisin Square du Temple -puisto, ja Rue Eugène-Spullerilla seisoo kaupunginosan kaupungintalo.
 
-## N3 Petit Palais (nähtävyysjuttu, 896 merkkiä)
+## N3 Petit Palais (nähtävyysjuttu, 837 merkkiä)
 
 ### UUSI
 
@@ -54,7 +54,7 @@ Vuosirivit: 1307 ritarit pidätettiin · 1792 perhe Templeen · 1795 Ludvig XVII
 >
 > Työ alkoi vuonna 1897, ja kun maailmannäyttely avautui vuonna 1900, talossa oli ranskalaisen taiteen näyttely. Vuonna 1902 rakennuksesta tuli Pariisin kaupungin kuvataidemuseo.
 >
-> Samana vuonna kaupungille testamentattiin Dutuit-veljesten noin 20 000 teoksen kokoelma. Pariisin kaupungin oman kertomuksen mukaan siitä ilmoitti Rouenin notaarin kirje, ja lahjoitukseen kuului ehto, että pääsy museoon on ilmainen. Pääsy pysyvään kokoelmaan on yhä ilmainen, ja siellä on antiikista 1900-luvun alkuun ulottuvia teoksia, muun muassa Courbet’n, Monet’n ja Delacroix’n maalauksia.
+> Samana vuonna kaupungille testamentattiin Dutuit-veljesten noin 20 000 teoksen kokoelma. Pariisin kaupungin mukaan lahjoitukseen kuului ehto, että pääsy museoon on ilmainen. Pääsy pysyvään kokoelmaan on yhä ilmainen, ja siellä on antiikista 1900-luvun alkuun ulottuvia teoksia, muun muassa Courbet’n, Monet’n ja Delacroix’n maalauksia.
 
 Vuosirivit: 1894 ideakilpailu · 1897 työ alkoi · 1900 maailmannäyttely · 1902 kaupungin museo
 
@@ -68,11 +68,11 @@ Vuosirivit: 1894 ideakilpailu · 1897 työ alkoi · 1900 maailmannäyttely · 19
 
 Vanhat vuosirivit: 1897 työ alkoi · 1900 valmistui · 1902 kaupungin museo · 1975 suojeltu
 
-## N4 Tour de France 1903 (täky, 656 merkkiä, yksi kappale)
+## N4 Tour de France 1903 (täky, 657 merkkiä, yksi kappale)
 
 ### UUSI
 
-> L'Auto-lehti oli häviämässä lukijataistelua kilpailijalleen, kun toimittaja Géo Lefèvre ehdotti lounaalla usean päivän pyöräkisaa halki Ranskan. Viikkoa ennen lähtöä ilmoittautuneita oli vain 15, joten päätoimittaja Henri Desgrange siirsi kisan heinäkuulle. Ensimmäinen Tour de France lähti 1. heinäkuuta 1903 Pariisin eteläpuolelta: kuudessa osuudessa ajettiin 2 428 kilometriä, ja useimmat osuudet alkoivat yöllä. Kuudestakymmenestä lähtijästä 21 pääsi maaliin, ja voittaja Maurice Garin oli lähes kolme tuntia kakkosta edellä. Vuonna 1904 Garin hylättiin jälkikäteen, mutta Tour jatkui. Keltainen paita, lehden paperin värinen, tuli käyttöön vasta 1919.
+> L'Auto-lehti oli häviämässä lukijataistelua kilpailijalleen, kun toimittaja Géo Lefèvre ehdotti lounaalla pyöräkisaa halki Ranskan. Viikkoa ennen lähtöä ilmoittautuneita oli vain 15, joten päätoimittaja Henri Desgrange siirsi kisan heinäkuulle. Ensimmäinen Tour de France lähti 1. heinäkuuta 1903 Pariisin eteläpuolelta: kuudessa osuudessa ajettiin 2 428 kilometriä, ja useimmat osuudet alkoivat yöllä. Kuudestakymmenestä lähtijästä 21 pääsi maaliin, ja voittaja Maurice Garin oli lähes kolme tuntia kakkosta edellä. Vuonna 1904 Garin voitti kisan uudestaan, mutta hänet hylättiin siitä jälkikäteen. Keltainen paita, lehden paperin värinen, tuli vasta 1919.
 
 ### VANHA
 
@@ -85,9 +85,20 @@ Vanhat vuosirivit: 1897 työ alkoi · 1900 valmistui · 1902 kaupungin museo · 
 - Petit Palais: "Champs-Élysées'n tuntumassa" (ei avattua lähdettä), kuukaudet lokakuu 1897 ja huhtikuu 1900 (yksi lähde), "kullattua metallia" (lähes lähteetön), "suojeltu vuodesta 1975" (yksi avattu lähde, Mérimée esti), Injalbertin veistos ja pylväskäytävä (rakennuskuvailu pois kuvasta riippuvaisena), museon alku 1901 (yksi lähde), Dutuit-ehto "ilmainen pääsy" kerrottu kaupungin oman kertomuksen mukaan (yksi lähde).
 - Tour de France: "epätoivoisena" (ei vahvistu), "katsojat hakkasivat nuijilla" (nuijia ei löydy mistään lähteestä), "ajajat matkustivat junalla" (vain syytös, ei todistettu), "yli 400 km päivässä" (väärin: osuutta kohti, lepopäiviä välissä), "kisa oli vaarassa loppua 1904" (korvattu: Garin hylättiin jälkikäteen, Tour jatkui), tarkka marginaali sekunteina, voittorahat, hylättyjen lukumäärä.
 
-## Ristiriidat muiden versioiden kanssa (EI muutettu, tehtävän rajaus)
+## KK:n korjaukset 22.52 (tehty samaan PR:ään)
 
-- **Temple-torni, ihmekortin selite/lyhyt** (js/packs/monumentit-eurooppa.js): "noin 1805 vaatekauppiaat" (yksi toissijainen lähde, vuosi ei vahvistu; "1800-luvun alussa" olisi turvallinen); "Temppeliritarit ovat olleet poissa jo puolituhatta vuotta" (OK pyöristys, mutta Maltan ritarikunnan vaihe 1312–1792 puuttuu); "Vuosina 1792–1795 torni oli kuningasperheen vankila" (torni oli valtionvankila purkuun asti: Smith 1798 ja Pichegru 1804 uudessa jaksossa 3); ihmeLahde nojaa fr-Wikipediaan. Jaksojen lahde-kenttä päivitetty avattuihin lähteisiin (tarkistettu 22.11.2026).
-- **Tour de France, FRA-lehtisivu** (js/packs/maa-kategoriat.js, sivu urheilu, nosto "Voittaja tuli maaliin kolme tuntia muita edellä"): sisältää yhä vanhan "keskimäärin yli 400 kilometriä päivässä" ja vastaavat lauseet; täkyn visa ja lehtisivun tehtävä (keltainen paita, L'Auto) ennallaan.
-- **Petit Palais**: museoluettelon sivumaininta (js/packs/maa-kategoriat.js) ei muutu; aika-kenttä '1897–1900' jäi ennalleen vaikka vuosirivit ovat nyt 1894–1902.
-- **Vrain-Lucas**: skandaalin pitkä teksti (skandaalit.js, kenttä teksti) ei muutu; siinä "noin 27 000" ja "Boylen, Newtonin ja Pascalin kirjeitä 1861" ovat edelleen (lähteiden mukaan epävarma ensimmäisen kirjeen osalta).
+1. Temple jakso 5: "kaupunginosan kaupungintalon" (ei pelkkä "kaupungintalon").
+2. Tour: "Vuonna 1904 Garin voitti kisan uudestaan, mutta hänet hylättiin siitä jälkikäteen." (1904 kisan voitto ja hylkäys vahvistettu kahdesta lähteestä: bikeraceinfo 1904 ja velodisco). "Tour jatkui" -lause pois pituusrajan takia.
+3. Petit Palais: notaarin kirje pois; "Pariisin kaupungin mukaan lahjoitukseen kuului ehto, että pääsy museoon on ilmainen."
+
+## Ristiriidat korjattu samaan PR:ään (yksi tieto, yksi paikka)
+
+- **Temple-ihmekortin selite** (monumentit-eurooppa.js): "noin vuonna 1805" -> "Vuosisadan vaihteen jälkeen, 1800-luvun alussa"; "Vuosina 1792–1795 torni oli kuningasperheen vankila" -> "Vuodesta 1792 torni oli vankila, ensin kuningasperheen ja sitten monien muiden"; ihmeLahde: "(n. 1805)" pois. Lyhyt ei muuttunut. Jaksojen lahde-kenttä päivitetty avattuihin lähteisiin.
+- **FRA-lehtisivun Tour-nosto** (maa-kategoriat.js, "Voittaja tuli maaliin kolme tuntia muita edellä"): "keskimäärin yli 400 kilometriä päivässä" pois (osuutta kohti, ei päivässä); lause jatkuu "ja startti oli yleensä ennen aamunkoittoa". Muu lehtisivu ennallaan.
+- **Vrain-Lucasin pitkä skandaaliteksti** (skandaalit.js, kenttä teksti): "noin 27 000 kirjettä" -> "yli 27 000 kirjettä" (alaraja, lähteissä 27 000–30 000); "myi Chaslesille Boylen, Newtonin ja Pascalin kirjeitä" -> "myi matemaatikko Michel Chaslesille väärennettyjä kirjeitä, joiden väitettiin olevan Boylen, Newtonin ja Pascalin"; "anakronismeista eli ajan virheistä" -> "ajan virheistä"; "Yhdessä niistä" ja "väärentää kirjeitä" säilyttävät sanamäärän (testin alaraja 120 sanaa, yläraja 1 000 merkkiä: nyt 121 sanaa, 998 merkkiä).
+
+## Jäi ennalleen (KK:n päätös tai raja)
+
+- Petit Palais'n aika-kenttä '1897–1900' (rakennusvuodet).
+- Skandaalin otsikko "Vrain-Lucas 1861–1870 — 27 000 väärennettyä kirjettä" ja kysymykset: otsikko on tarinarivi (KK:n päätös 20.11.) ja siihen nojaa Pulu-esigenerointi; luku 27 000 on lähteissä vaihteleva (27 000–30 000). KK päättää, vaihdetaanko.
+- Temple-ihmekortin lyhyt ja ihmeLahde-kentän fr-Wikipedia-maininta.
