@@ -10,8 +10,8 @@ Tehtävä: suunnitelman L2 (Lontoon yhdistettävät paikat) ja omistaja 17.11. k
 |---|---|---|---|
 | nimi | | Euston Arch. | |
 | esittely | | Isoisäsi kulki tästä matkallaan. | |
-| 1 | koukku / isoisä | Lontoo, 1873. Kävelin tänään Euston-asemalle. Aseman edessä kohosi valtava doorilainen pylväsportti. | ei kuvaa |
-| 2 | tapahtuma | Portin suunnitteli arkkitehti Philip Hardwick Lontoon ja Birminghamin rautatielle 1830-luvun lopulla. Pylväät olivat doorilaista tyyliä, ja portti oli yli kaksikymmentä metriä korkea. | loisto (havainnekuva) |
+| 1 | koukku / isoisä | Lontoo, 1873. Kävelin tänään Eustonin asemalle. Aseman edessä kohosi valtava doorilainen pylväsportti. | ei kuvaa |
+| 2 | tapahtuma | Portin suunnitteli arkkitehti Philip Hardwick Lontoon ja Birminghamin rautatielle 1830-luvun lopulla. Portti oli yli kaksikymmentä metriä korkea. | loisto (havainnekuva) |
 | 3 | tapahtuma | Aseman uudistuksen tieltä portti päätettiin purkaa 1960-luvun alussa. John Betjeman ja moni muu vastusti päätöstä, mutta vetoomukset eivät auttaneet. | ei kuvaa |
 | 4 | käänne | Portti purettiin, ja sen kivet heitettiin Lea-joen pohjaan täytteeksi. Joen pohjassa ne makasivat monta vuosikymmentä. | purku (valokuva 1962); hologrammi sammuu kohdassa "Portti purettiin" |
 | 5 | tänään | Vuonna 1994 historioitsija Dan Cruickshank löysi suuren osan kivistä. ja portin rakentamisesta uudelleen on tehty suunnitelmia. (Vartiotalojen nykytila pois tekstistä: vain yksi lähde.) | vartiotalot (valokuva) |
@@ -62,3 +62,7 @@ Lisenssit luettu Commons-rajapinnasta 18.11.2026. Jaksoilla 1 ja 3 ei kuvaa (ei 
 ## 5. Avoin KK:lle
 
 Sähkötin 1837 pysyy omana tarinanaan (rajaus yllä). Ääntämislista Äänittäjälle: Euston Arch, Lea, Cruickshank, Betjeman, Hardwick.
+
+
+## 6. KK 22.11.2026 klo 07.55 (tehty)
+1. "Eustonin asemalle". 2. J2:sta pois "Pylväät olivat doorilaista tyyliä, ja" (toisto J1:stä). 3. Kivien nykytila J4: Euston Arch Trustin (eustonarch.org) sivut eivät antaneet aiheesta tekstiä eikä Urban Collective avattu; vain en-Wikipedia (Euston Arch, "Remains") sanoo, että vähintään 60 % kivistä oli Lea-joen pohjassa 1994 ja pylväänpala nostettiin joesta. Lähde ei siis tarkenna kahdella itsenäisellä lähteellä: lause "makasivat monta vuosikymmentä" jää.

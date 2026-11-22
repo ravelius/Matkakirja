@@ -2151,14 +2151,14 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'koukku',
           aani: 'isoisa',
-          teksti: 'Lontoo, 1873. Kävelin tänään Euston-asemalle. '
+          teksti: 'Lontoo, 1873. Kävelin tänään Eustonin asemalle. '
             + 'Aseman edessä kohosi valtava doorilainen pylväsportti.',
           vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
         },
         {
           osa: 'tapahtuma',
           teksti: 'Portin suunnitteli arkkitehti Philip Hardwick Lontoon ja Birminghamin rautatielle 1830-luvun lopulla. '
-            + 'Pylväät olivat doorilaista tyyliä, ja portti oli yli kaksikymmentä metriä korkea.',
+            + 'Portti oli yli kaksikymmentä metriä korkea.',
           kuva: 'loisto',
         },
         {
