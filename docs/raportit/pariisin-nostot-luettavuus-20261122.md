@@ -2,7 +2,7 @@
 
 Koe: "ääneen luettuna ilman otsikkoa ja kuvaa: selviääkö kuka, missä, milloin, mitä tapahtui ja miksi sillä on väliä". Luettu jokaisen noston koko leipäteksti (tools/sisalto/noston-tarkistus.mjs `keraaPariisinNostot`). Mitään ei ole kirjoitettu uusiksi tämän taulun perusteella; Lavoisier ja Pasteur ovat jo uusittu PR 7394:ssä.
 
-**Määrä: luettu 64 / 65.** Työkalu antaa Pariisille 46: 17 jaksollista (erät 1–2), 14 nähtävyysjuttua (c:), 9 tarinapaikkaa (d:) ja 6 historian hetkeä (f:). KK:n lisäyksen (22.11. 21.23) mukaan sivulla ovat mukana täkyt: luin myös 18 maalehden täkynostoa (`MAALEHTINOSTOT_FRA`, m:, ks. alla). **Yksi rivi puuttuu vielä (65. rivi):** sivun sisällysluetteloa ei ole repossa, joten en voinut tunnistaa sitä; kerro sen otsikko tai anna lista, niin luen sen.
+**Määrä: luettu 65 / 65** (sivun sisällysluettelo, KK 21.33). Työkalu antaa Pariisille 46: 17 jaksollista (erät 1–2), 14 nähtävyysjuttua (c:), 9 tarinapaikkaa (d:) ja 6 historian hetkeä (f:). KK:n lisäyksen (22.11. 21.23) mukaan sivulla ovat mukana täkyt: luin myös 18 maalehden täkynostoa (`MAALEHTINOSTOT_FRA`, m:, ks. alla). Sivun 65. rivi oli c:Orsayn taidemuseo (nähtävyysjuttu, ei jaksollinen): luettu, arvio alla.
 
 Arvot: **kelpaa** · **kelpaa, huom.** (ymmärtää, mutta yksi selvä heikkous; ei pakko korjata) · **uusiksi**.
 
@@ -46,6 +46,7 @@ Muoto: yksi kappale (lunastus), ei jaksoja. Sama koe.
 
 | Nosto | Arvo | Syy |
 |---|---|---|
+| c:Orsayn taidemuseo | kelpaa, huom. | 1. kappale ei sano kaupunkia (Pariisi selviää vasta kappaleessa 2: "Pariisin museot"); kappale 3 on taiteilijaluettelo ja "postikorttimyynnin perusteella suosituin teos" -lause sivupolku. Aseman → museon kaari on selkeä. |
 | m:Tour de France 1903 | **uusiksi** | Järjestys hyppii: ensimmäisen kisan idea → "seuraavana vuonna kisa oli vaarassa" ennen kuin kerrotaan ensimmäisestä kisasta (heinäkuu 1903); loppu ("keltainen paita 1919") ilmassa. |
 | m:Roquefort | kelpaa, huom. | Ei sano heti, että roquefort on juusto (selviää "lampaanjuustosta"); legenda ennen faktoja. |
 | m:Michelin-opas | kelpaa, huom. | Anekdootti ensin, vuosi 1900 vasta sen jälkeen; selviää kuitenkin kuka, mitä ja miksi. |
@@ -57,4 +58,4 @@ Muoto: yksi kappale (lunastus), ei jaksoja. Sama koe.
 
 ## Yhteenveto
 
-64 luettu: **41 kelpaa, 13 kelpaa huom., 10 uusiksi** (Vrain-Lucas, Temple-torni, Petit Palais, Tour de France 1903 + 6 hetkeä). Lavoisier ja Pasteur: hetket f: on uusittu PR 7394:ssä (rivit ovat vanhan tilan arvio); 1 rivi (65.) vielä lukematta. Ei kirjoitettu mitään uusiksi ennen KK:n lukua.
+65 luettu: **41 kelpaa, 14 kelpaa huom., 10 uusiksi** (Vrain-Lucas, Temple-torni, Petit Palais, Tour de France 1903 + 6 hetkeä). Lavoisier ja Pasteur: hetket f: on uusittu PR 7394:ssä (rivit ovat vanhan tilan arvio). Ei kirjoitettu mitään uusiksi ennen KK:n lukua.
