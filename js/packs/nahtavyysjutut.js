@@ -5907,16 +5907,16 @@ export const NAHTAVYYSJUTUT = {
     },
     'Petit Palais': {
       aika: '1897–1900',
-      teksti: 'Petit Palais eli pieni palatsi rakennettiin maailmannäyttelyyn, mutta toisin kuin monet näyttelyn rakennukset, sen oli tarkoitus jäädä pysyväksi taidemuseoksi. Arkkitehti Charles Girault aloitti työn Champs-Élysées’n tuntumassa, Grand Palais’ta vastapäätä, lokakuussa 1897, ja rakennus valmistui huhtikuussa 1900.'
+      teksti: 'Petit Palais eli pieni palatsi rakennettiin Pariisiin 1890-luvulla maailmannäyttelyä varten. Kaupunki järjesti rakennuksista ideakilpailun vuonna 1894, ja Petit Palais’n suunnitteli arkkitehti Charles Girault. Näyttelyrakennukset yleensä purettiin lopuksi, mutta Petit Palais ja sen vastapäinen Grand Palais tehtiin kestämään.'
         + '\n\n'
-        + 'Vuonna 1902 siitä tuli Pariisin kaupungin kuvataidemuseo, ja samana vuonna museo sai Dutuitin veljesten keräämän taidekokoelman. Julkisivun päätyä koristaa Jean Antoine Injalbertin veistämä Pariisi muusien ympäröimänä.'
+        + 'Työ alkoi vuonna 1897, ja kun maailmannäyttely avautui vuonna 1900, talossa oli ranskalaisen taiteen näyttely. Vuonna 1902 rakennuksesta tuli Pariisin kaupungin kuvataidemuseo.'
         + '\n\n'
-        + 'Rakennuksen keskellä on puoliympyrän muotoinen pylväskäytävä, joka avautuu puutarhaan. Koristeissa on kullattua metallia. Rakennus on ollut suojeltu historiallinen monumentti vuodesta 1975.',
+        + 'Samana vuonna kaupungille testamentattiin Dutuit-veljesten noin 20 000 teoksen kokoelma. Pariisin kaupungin mukaan lahjoitukseen kuului ehto, että pääsy museoon on ilmainen. Pääsy pysyvään kokoelmaan on yhä ilmainen, ja siellä on antiikista 1900-luvun alkuun ulottuvia teoksia, muun muassa Courbet’n, Monet’n ja Delacroix’n maalauksia.',
       vuodet: [
-        { kohta: 'lokakuussa 1897', vuosi: '1897', selite: 'työ alkoi' },
-        { kohta: 'huhtikuussa 1900', vuosi: '1900', selite: 'valmistui' },
+        { kohta: 'vuonna 1894', vuosi: '1894', selite: 'ideakilpailu' },
+        { kohta: 'vuonna 1897', vuosi: '1897', selite: 'työ alkoi' },
+        { kohta: 'vuonna 1900', vuosi: '1900', selite: 'maailmannäyttely' },
         { kohta: 'Vuonna 1902', vuosi: '1902', selite: 'kaupungin museo' },
-        { kohta: 'vuodesta 1975', vuosi: '1975', selite: 'suojeltu' },
       ],
       kuvat: [
         {
@@ -6188,10 +6188,17 @@ export const NAHTAVYYSJUTUT = {
     'Vrain-Lucas': {
       aika: '1861–1870',
       nosto: 'skandaali-vrain-lucas-kirjevaarennokset',
-      teksti: 'Vrain-Lucasin väärentämässä kirjeessä Kleopatra kirjoitti Julius Caesarille ranskaksi, vesileimatulle '
-        + 'paperille — ja kuuluisa matemaatikko osti kirjeen ilomielin, ja perään kymmeniätuhansia muita. Kansallisylpeys teki ostajasta sokean: olihan kirjeissä '
-        + 'todiste, että painovoima keksittiin Ranskassa. Tiedeakatemia ei ollut '
-        + 'aivan yhtä ilahtunut.',
+      teksti: 'Denis Vrain-Lucas, entinen lakikirjuri, alkoi vuonna 1861 myydä Pariisissa väärennettyjä kirjeitä keräilijä Michel Chaslesille, joka oli Sorbonnen geometrian professori ja Tiedeakatemian jäsen. Hän kirjoitti kirjeet itse vanhalle paperille, myös Kleopatran kirjeen Julius Caesarille, ja kaikki ne olivat ranskaksi. Chasles maksoi kirjeistä vuosien mittaan noin 140 000 frangia.'
+        + '\n\n'
+        + 'Heinäkuussa 1867 Chasles vei Tiedeakatemialle kirjeet, joiden mukaan Pascal oli keksinyt painovoiman lait ennen Newtonia, vaikka Newton oli kirjeiden päiväyksen aikaan vielä lapsi. Kun tutkijat osoittivat virheitä, Vrain-Lucas kirjoitti jokaiseen uuden kirjeen, joka selitti virheen pois.'
+        + '\n\n'
+        + 'Vuonna 1869 Chasles pelkäsi myyjän vievän uudet kirjeet ulkomaille, ja poliisi alkoi vahtia Vrain-Lucasia, joka pidätettiin. Helmikuussa 1870 tuomioistuin antoi hänelle kaksi vuotta vankeutta, ja valtaosa kirjeistä tuhottiin.',
+      vuodet: [
+        { kohta: 'vuonna 1861', vuosi: '1861', selite: 'myynti alkoi' },
+        { kohta: 'Heinäkuussa 1867', vuosi: '1867', selite: 'akatemia epäilee' },
+        { kohta: 'Vuonna 1869', vuosi: '1869', selite: 'pidätys' },
+        { kohta: 'Helmikuussa 1870', vuosi: '1870', selite: 'tuomio' },
+      ],
       kuvat: [
         {
           osoite: 'https://media.matkakirja.app/kuvat/vrain-lucas-vaarennos.jpg',

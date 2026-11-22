@@ -2193,21 +2193,22 @@ export const SKANDAALIT = {
       ],
       paikka: 'Institut de France (tiedeakatemia), Pariisi',
       lat: 48.8573, lon: 2.3372,
-      kortti: 'Vrain-Lucasin väärentämässä kirjeessä Kleopatra kirjoitti Julius Caesarille ranskaksi, vesileimatulle '
-        + 'paperille — ja kuuluisa matemaatikko osti kirjeen ilomielin, ja perään kymmeniätuhansia muita. Kansallisylpeys teki ostajasta sokean: olihan '
-        + 'kirjeissä todiste, että painovoima keksittiin Ranskassa. '
-        + 'Tiedeakatemia ei ollut aivan yhtä ilahtunut.',
-      teksti: 'Denis Vrain-Lucas oli lakikirjurina työskennellyt ranskalainen, joka väärensi Pariisissa '
-        + 'noin 27 000 kirjettä, muun muassa Kleopatran kirjeen Caesarille. Kaikki kirjeet oli '
-        + 'kirjoitettu ranskaksi, myös Kleopatran, vaikka niiden piti olla paljon vanhempia. Hän alkoi '
-        + 'väärentää 1850-luvulla, hankki aikakauden paperia ja valmisti musteensa itse.'
+      kortti: 'Denis Vrain-Lucas, entinen lakikirjuri, alkoi vuonna 1861 myydä Pariisissa väärennettyjä kirjeitä keräilijä Michel Chaslesille, joka oli Sorbonnen geometrian professori ja Tiedeakatemian jäsen. Hän kirjoitti kirjeet itse vanhalle paperille, myös Kleopatran kirjeen Julius Caesarille, ja kaikki ne olivat ranskaksi. Chasles maksoi kirjeistä vuosien mittaan noin 140 000 frangia.'
         + '\n\n'
-        + 'Vuonna 1861 hän myi kuuluisalle matemaatikolle ja keräilijälle Michel Chaslesille Boylen, '
-        + 'Newtonin ja Pascalin kirjeitä. Yhdessä niistä Pascal ilmoitti keksineensä painovoiman lait '
+        + 'Heinäkuussa 1867 Chasles vei Tiedeakatemialle kirjeet, joiden mukaan Pascal oli keksinyt painovoiman lait ennen Newtonia, vaikka Newton oli kirjeiden päiväyksen aikaan vielä lapsi. Kun tutkijat osoittivat virheitä, Vrain-Lucas kirjoitti jokaiseen uuden kirjeen, joka selitti virheen pois.'
+        + '\n\n'
+        + 'Vuonna 1869 Chasles pelkäsi myyjän vievän uudet kirjeet ulkomaille, ja poliisi alkoi vahtia Vrain-Lucasia, joka pidätettiin. Helmikuussa 1870 tuomioistuin antoi hänelle kaksi vuotta vankeutta, ja valtaosa kirjeistä tuhottiin.',
+      teksti: 'Denis Vrain-Lucas oli lakikirjurina työskennellyt ranskalainen, joka väärensi Pariisissa '
+        + 'yli 27 000 kirjettä, muun muassa Kleopatran kirjeen Caesarille. Kaikki kirjeet oli '
+        + 'kirjoitettu ranskaksi, myös Kleopatran, vaikka niiden piti olla paljon vanhempia. Hän alkoi '
+        + 'väärentää kirjeitä 1850-luvulla, hankki aikakauden paperia ja valmisti musteensa itse.'
+        + '\n\n'
+        + 'Vuonna 1861 hän myi matemaatikko Michel Chaslesille '
+        + 'väärennettyjä kirjeitä, joiden väitettiin olevan Boylen, Newtonin ja Pascalin. Yhdessä niistä Pascal ilmoitti keksineensä painovoiman lait '
         + 'ennen Newtonia, ja Chasles maksoi vuosien mittaan kaikkiaan noin 140 000 frangia.'
         + '\n\n'
         + 'Heinäkuussa 1867 Chasles vei Pascal-kirjeet tiedeakatemialle, mutta käsiala ei vastannut '
-        + 'Pascalin varmoja kirjeitä. Kun akatemia huomautti anakronismeista eli ajan virheistä, '
+        + 'Pascalin varmoja kirjeitä. Kun akatemia huomautti ajan virheistä, '
         + 'Vrain-Lucas väärensi lisää kirjeitä selittämään edelliset.'
         + '\n\n'
         + 'Vrain-Lucas pidätettiin, ja helmikuussa 1870 tuomioistuin antoi hänelle kaksi vuotta '

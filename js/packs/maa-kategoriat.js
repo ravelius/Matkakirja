@@ -9812,7 +9812,7 @@ export const MAA_KATEGORIAT = {
             + 'toimittaja Géo Lefèvre ehdotti kisaa, jossa ajettaisiin koko '
             + 'Ranskan ympäri. Ensimmäinen Tour de France ajettiin '
             + 'heinäkuussa 1903: kuusi osuutta ja 2 428 kilometriä, '
-            + 'keskimäärin yli 400 kilometriä päivässä. Startti oli yleensä '
+            + 'ja startti oli yleensä '
             + 'ennen aamunkoittoa. Kuudestakymmenestä lähtijästä voittajaksi '
             + 'tuli Maurice Garin lähes kolmen tunnin erolla. Keltainen paita '
             + 'tuli vasta 1919, ja väri selitetään sillä, että L\'Auto '
