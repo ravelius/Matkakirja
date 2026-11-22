@@ -14,7 +14,7 @@ SÄÄNNÖT:
 9. Kuumailmapallokartalla oma malli korvaa vain Googlen heikon tai sumennetun kohteen, Googlen versio piilotetaan ja korkeus tulee omasta korkeusmallista. Eiffel ja Tukholman kaupungintalo jäävät siellä Googlen; piirretyllä kartalla Eiffel saa oman mallin. [R-2.91] [R-2.92]
 10. Koodimalli tai korjattu nähtävyys hyväksytään esityskameran (napautuslento, noin 110–145 m) kuvilla neljästä suunnasta ennen junaa; pelikameran kuva ei yksin riitä. [R-2.204]
 11. Kaupungissa ilman piirrettyä karttaa kohdekartta on pelkkä värikartta: 6–8 kohdetta pohjana, enintään 15, numeroympyrät ilman miniatyyrejä. Uusi kohde vaatii kuratoidun jutun lähteineen; täytekohteita ei ole. [R-2.140]
-12. Louvren altaat tehdään altaan ja veden näköisiksi; kuvat KK:lle ja omistajalle ennen kuin mitään jää peliin. [P-261122-28]
+12. Louvren altaat tehdään altaan ja veden näköisiksi; lähteen vesi huipusta maljoja pitkin altaaseen; kuvat KK:lle ja omistajalle ennen peliin jäämistä. [P-261122-28] [P-261122-44]
 
 EI VIKA:
 - Vanhan Tripo-mallin muoto, kuten Notre-Damen levenevät tornit, säilyy, kunnes malli korvataan.
