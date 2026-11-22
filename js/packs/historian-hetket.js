@@ -2353,23 +2353,17 @@ export const HISTORIAN_HETKET = [
     iso: 'FRA',
     lat: 48.8503, lon: 2.3635,
     kuvaversio: 4,
-    teksti: 'Pariisin Arsenaalin laboratoriossa syntyy 1770- ja 1780-luvuilla moderni '
-      + 'kemia. Antoine Lavoisier osoittaa siellä, ettei palaessa mikään '
-      + 'katoa eikä synny tyhjästä: palaminen on yhtymistä ilman osaan, '
-      + 'jonka hän nimeää hapeksi. Todiste on vaaka. Se on huoneen kallein '
-      + 'esine ja tarkempi kuin mikään, mitä Pariisin kello- tai kultasepät '
-      + 'myyvät, sillä Lavoisier punnitsee kaiken ennen koetta ja sen '
-      + 'jälkeen. Vastapäätä istuu hänen vaimonsa Marie-Anne Paulze '
-      + 'Lavoisier. Hän on oppinut englannin kääntääkseen Priestleyn ja '
-      + 'Kirwanin kirjoitukset, ja hän piirtää laitteet niin tarkasti, että '
-      + 'muutkin voivat toistaa kokeet. Vuonna 1789 ilmestyy ensimmäinen '
-      + 'moderni kemian oppikirja, jossa on kolmetoista Marie-Annen '
-      + 'piirrosta. Viisi vuotta myöhemmin, 8. toukokuuta 1794, '
-      + 'vallankumous mestaa Lavoisierin, koska hän on rikastunut '
-      + 'veronkantajana.',
+    teksti: 'Kemisti Antoine Lavoisier johti 1770-luvulla ruudin valmistusta Pariisin Arsenaalissa, ja '
+      + 'hänen laboratorionsa oli siellä asunnon vieressä. Hän punnitsi kaiken ennen koetta ja sen jälkeen, ja '
+      + 'tuloksista hän päätteli, että ainetta on kokeen jälkeen yhtä paljon kuin ennen sitä. Hän huomasi '
+      + 'myös, että palaessa aine yhtyy yhteen ilman kaasuista, jonka hän nimesi hapeksi.\n\n'
+      + 'Hänen vaimonsa Marie-Anne Paulze Lavoisier käänsi ulkomaisia tutkimuksia ranskaksi ja piirsi '
+      + 'laitteiden kuvat Lavoisierin oppikirjaan, joka ilmestyi vuonna 1789. Lavoisier oli kuulunut ennen '
+      + 'vallankumousta yhtiöön, joka kantoi veroja valtiolle. Vallankumouksen tuomioistuin tuomitsi hänet '
+      + 'kuolemaan entisenä veronkantajana, ja hänet mestattiin toukokuun 8. päivänä 1794.',
     vuodet: [
-      { kohta: 'Vuonna 1789', vuosi: '1789', selite: 'oppikirja' },
-      { kohta: 'toukokuuta 1794', vuosi: '1794', selite: 'Lavoisier mestattiin' },
+      { kohta: 'vuonna 1789', vuosi: '1789', selite: 'oppikirja' },
+      { kohta: 'päivänä 1794', vuosi: '1794', selite: 'Lavoisier mestattiin' },
     ],
     kysymykset: [
       'Miksi vaaka oli Lavoisierin laboratorion tärkein esine?',
@@ -2620,23 +2614,18 @@ export const HISTORIAN_HETKET = [
     iso: 'FRA',
     lat: 48.8419, lon: 2.3444,
     kuvaversio: 4,
-    teksti: 'Louis Pasteur osoittaa Pariisissa joutsenkaulapulloillaan, ettei '
-      + 'elämä synny itsestään mätänevästä aineesta vaan näkymätön elämä '
-      + 'tulee ulkoa, ja voittaa kiistan ratkaisijalle luvatun palkinnon. '
-      + 'Kalenterissa on kulunut jo viikkoja, ja pullo on yhä '
-      + 'kirkas. Pasteur nostaa sen valoa vasten École normale supérieuren '
-      + 'laboratoriossa rue d\'Ulmilla: keitetty lihaliemi, jonka '
-      + 'joutsenkaulan muotoinen lasikaula päästää ilman sisään mutta '
-      + 'pysäyttää pölyn mutkaansa. Kysymys, jota Pasteur ratkoo, on '
-      + 'vanha ja kiihkeä: syntyykö elämä itsestään mätänevästä aineesta? '
-      + 'Félix Pouchet vakuuttaa, että ilma itsessään '
-      + 'riittää synnyttämään sen. Tiedeakatemia on luvannut palkinnon '
-      + 'sille, joka ratkaisee kiistan kokeellisesti. '
-      + 'Pasteur vie pullojaan Alppien jäätikölle ja avaa niitä siellä. '
-      + 'Samaan aikaan hän on osoittanut, että käyminen on elävien '
-      + 'mikrobien työtä, ja viinin kuumennuksen keksinnölle haettiin '
+    teksti: 'Kemisti Louis Pasteur tuli vuonna 1857 Pariisin École normale supérieure -korkeakouluun '
+      + 'johtajaksi, ja hänen laboratorionsa oli koulun tiloissa rue d\'Ulmilla. Kiista koski sitä, voiko '
+      + 'elämä syntyä itsestään mätänevästä aineesta. Pasteurin vastustaja Félix Pouchet uskoi, että voi, ja '
+      + 'Tiedeakatemia lupasi palkinnon sille, joka ratkaisee kiistan kokeilla.\n\n'
+      + 'Pasteur keitti lientä lasipulloissa, joiden kaula oli joutsenen kaulan muotoinen. Ilma pääsi pulloon, '
+      + 'mutta pöly ja mikrobit jäivät mutkaan, ja liemi pysyi kirkkaana. Vuonna 1860 hän avasi pulloja '
+      + 'Alppien jäätiköllä, ja lähes kaikki pysyivät kirkkaina. Hän voitti kiistan: mikrobit tulevat ilman '
+      + 'mukana eivätkä synny itsestään. Viinin tauteja torjuttiin kuumentamalla viiniä, ja keksinnölle haettiin '
       + 'patentti vuonna 1865. Menetelmää kutsutaan pastöroinniksi.',
     vuodet: [
+      { kohta: 'vuonna 1857', vuosi: '1857', selite: 'tulee kouluun' },
+      { kohta: 'Vuonna 1860', vuosi: '1860', selite: 'pullot jäätiköllä' },
       { kohta: 'vuonna 1865', vuosi: '1865', selite: 'pastörointipatentti' },
     ],
     kysymykset: [
@@ -2674,9 +2663,8 @@ export const HISTORIAN_HETKET = [
       + 'kohdekartan piste',
     lehti: { laji: 'kaupunki', avain: 'pariisi' },
     lehtiJohdanto: 'Louis Pasteur osoitti Pariisin rue d\'Ulmin laboratoriossa, '
-      + 'ettei elämä synny itsestään: rivi keitettyjä liemipulloja '
-      + 'odotti viikkoja samenemista, joka ei tullut, ja vanha usko menetti '
-      + 'palkintokilpailun.',
+      + 'ettei elämä synny itsestään: joutsenkaulapulloissa liemi pysyi '
+      + 'kirkkaana, vaikka ilma pääsi sisään.',
     lehtiTehtava: {
       kysymys: 'Miksi joutsenkaulapullon liemi pysyi kirkkaana, vaikka ilma '
         + 'pääsi sisään?',

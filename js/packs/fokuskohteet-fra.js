@@ -1220,15 +1220,15 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         kuva: 'koe',
-        teksti: 'Lavoisierin laboratorio oli Pariisin Arsenaalissa, jossa valmistettiin ruutia. Antoine Lavoisier johti '
-          + 'ruudin valmistusta 1770-luvulla, ja hänen laboratorionsa oli hänen asuntonsa vieressä.',
+        teksti: 'Kemisti Antoine Lavoisier johti 1770-luvulla ruudin valmistusta Pariisin Arsenaalissa, ja Lavoisierin '
+          + 'laboratorio oli siellä hänen asuntonsa vieressä.',
       },
       {
         osa: 'tapahtuma',
         kuva: 'koe',
         teksti: 'Lavoisier punnitsi kaiken ennen koetta ja sen jälkeen. Tuloksista hän päätteli, että ainetta on '
-          + 'kokeen jälkeen yhtä paljon kuin ennen sitä. Hän huomasi myös, että palaessa aine yhtyy ilman osaan, '
-          + 'jonka hän nimesi hapeksi. Hänen kokeitaan sanotaan kemian vallankumoukseksi.',
+          + 'kokeen jälkeen yhtä paljon kuin ennen sitä. Hän huomasi myös, että palaessa aine yhtyy yhteen ilman '
+          + 'kaasuista, jonka hän nimesi hapeksi.',
       },
       {
         osa: 'tapahtuma',
@@ -1245,9 +1245,9 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tanaan',
         kuva: 'valineet',
-        teksti: 'Lavoisier oli kuulunut ennen vallankumousta veronkantajiin. Vallankumouksen tuomioistuin tuomitsi '
-          + 'hänet kuolemaan, ja hänet mestattiin toukokuun 8. päivänä 1794. Hänen laboratorionsa välineitä on '
-          + 'nykyään Arts et Métiers -museossa Pariisissa.',
+        teksti: 'Lavoisier oli kuulunut ennen vallankumousta yhtiöön, joka kantoi veroja valtiolle. Vallankumouksen '
+          + 'tuomioistuin tuomitsi hänet kuolemaan entisenä veronkantajana, ja hänet mestattiin toukokuun 8. päivänä '
+          + '1794. Hänen laboratorionsa välineitä on nykyään Arts et Métiers -museossa Pariisissa.',
         vuodet: [
           { vuosi: '1794', selite: 'Lavoisier mestattiin', kohta: 'päivänä 1794' },
         ],
@@ -1344,8 +1344,8 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         kuva: 'piha',
-        teksti: 'Pasteurin laboratorio oli École normale supérieure -korkeakoulun tiloissa rue d\'Ulmilla Pariisissa. '
-          + 'Louis Pasteur tuli kouluun vuonna 1857 tieteellisten opintojen johtajaksi.',
+        teksti: 'Kemisti Louis Pasteur tuli vuonna 1857 Pariisin École normale supérieure -korkeakouluun johtajaksi, '
+          + 'ja Pasteurin laboratorio oli koulun tiloissa rue d\'Ulmilla.',
         vuodet: [
           { vuosi: '1857', selite: 'tulee kouluun', kohta: 'vuonna 1857' },
         ],
@@ -1353,15 +1353,15 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         kuva: 'pullo',
-        teksti: 'Pasteurin vastustaja Félix Pouchet uskoi, että elämä voi syntyä itsestään mätänevästä aineesta. '
-          + 'Tiedeakatemia lupasi palkinnon sille, joka ratkaisee kiistan kokeilla.',
+        teksti: 'Kiista koski sitä, voiko elämä syntyä itsestään mätänevästä aineesta. Pasteurin vastustaja Félix '
+          + 'Pouchet uskoi, että voi. Tiedeakatemia lupasi palkinnon sille, joka ratkaisee sen kokeilla.',
       },
       {
         osa: 'tapahtuma',
         kuva: 'pullo',
-        teksti: 'Pasteur keitti lientä lasipulloissa, joiden kaula oli taivutettu joutsenen kaulan muotoon. Ilma '
-          + 'pääsi pulloon, mutta pöly ja mikrobit jäivät mutkaan, ja liemi pysyi kirkkaana. Vuonna 1860 hän vei '
-          + 'pulloja Alppien jäätikölle, jossa pölyä oli vain vähän.',
+        teksti: 'Pasteur keitti lientä lasipulloissa, joiden kaula oli joutsenen kaulan muotoinen. Ilma pääsi '
+          + 'pulloon, mutta pöly ja mikrobit jäivät mutkaan, ja liemi pysyi kirkkaana. Vuonna 1860 hän avasi pulloja '
+          + 'Alppien jäätiköllä, jossa pölyä oli vähän, ja lähes kaikki pysyivät kirkkaina.',
         vuodet: [
           { vuosi: '1860', selite: 'pullot jäätiköllä', kohta: 'Vuonna 1860' },
         ],
@@ -1370,18 +1370,15 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'kaanne',
         kuva: 'maalaus',
         teksti: 'Pasteur voitti kiistan ja julkaisi tuloksensa 1860-luvun alussa: mikrobit tulevat ilman mukana '
-          + 'eivätkä synny itsestään. Käyminen on myös elävien mikrobien työtä, ja viinin tauteja torjuttiin '
-          + 'kuumentamalla viiniä. Keksinnölle haettiin patentti vuonna 1865, ja menetelmää kutsutaan pastöroinniksi.',
-        vuodet: [
-          { vuosi: '1865', selite: 'pastörointipatentti', kohta: 'vuonna 1865' },
-        ],
+          + 'eivätkä synny itsestään. Hän osoitti myös, että käyminen on elävien mikrobien työtä.',
       },
       {
         osa: 'tanaan',
         kuva: 'ens',
-        teksti: 'Vuonna 1888 avattiin tutkimuslaitos Institut Pasteur. École normale supérieure toimii yhä '
-          + 'rue d\'Ulmilla.',
+        teksti: 'Viinin tauteja torjuttiin kuumentamalla viiniä, ja keksinnölle haettiin patentti vuonna 1865. '
+          + 'Menetelmää kutsutaan pastöroinniksi. Vuonna 1888 avattiin Institut Pasteur, joka kantaa hänen nimeään.',
         vuodet: [
+          { vuosi: '1865', selite: 'pastörointipatentti', kohta: 'vuonna 1865' },
           { vuosi: '1888', selite: 'Institut Pasteur', kohta: 'Vuonna 1888' },
         ],
       },
