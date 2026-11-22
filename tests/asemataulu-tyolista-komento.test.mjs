@@ -235,7 +235,7 @@ test('tilanne --pidata-kesken asettaa ja tyhjä poistaa kentän (ESI-ISÄTARKIST
   assert.equal('pidata_kesken' in lue(k).rivit[0], false);
 });
 
-test('paketti: palat kenttiin (lisaa ja jono), palan tila riveistä, yhteenveto ja --json; vanha paketti ilman palaa ennallaan', () => {
+test('paketti: palat kenttiin (lisaa ja jono), palan tila riveistä (valmis vain valmis-riveistä), yhteenveto ja --json; vanha paketti ilman palaa ennallaan', () => {
   const k = uusi([
     { otsikko: 'Puurivi A', teksti: 't', edistys: 4, tila: 'tehty', ts: 5 },
     { otsikko: 'Puurivi B', teksti: 't', edistys: 1, tila: 'odottaa', ts: 5 },
@@ -269,7 +269,13 @@ test('paketti: palat kenttiin (lisaa ja jono), palan tila riveistä, yhteenveto 
   assert.match(rivit[3], /3\. Osien haku · ei aloitettu/);
   assert.match(rivit[6], /^valmiina 0 \/ 5, nyt: Sillat \(KS\), seuraavaksi: Puut$/);
   aja(k, 'tehty', 'Puurivi B', 'ok');
-  const j = JSON.parse(aja(k, 'paketti', P, '--json').stdout);
+  let j = JSON.parse(aja(k, 'paketti', P, '--json').stdout);
+  assert.equal(j.valmiina, 0); // KK 13.14: kaikki rivit tehty ei vielä tee palasta valmista
+  assert.equal(j.palat[0].tila, 'aloitettu');
+  assert.equal(j.seuraavaksi, 'Puut');
+  assert.match(aja(k, 'paketti', P).stdout, /valmiina 0 \/ 5/);
+  for (const o of ['Puurivi A', 'Puurivi B']) assert.equal(aja(k, 'valmis', o, 'ok').status, 0);
+  j = JSON.parse(aja(k, 'paketti', P, '--json').stdout);
   assert.equal(j.valmiina, 1);
   assert.equal(j.yhteensa, 5);
   assert.equal(j.palat[0].tila, 'valmis');
