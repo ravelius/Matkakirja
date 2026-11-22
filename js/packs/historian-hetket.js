@@ -2615,13 +2615,13 @@ export const HISTORIAN_HETKET = [
     lat: 48.8419, lon: 2.3444,
     kuvaversio: 4,
     teksti: 'Kemisti Louis Pasteur tuli vuonna 1857 Pariisin École normale supérieure -korkeakouluun '
-      + 'johtajaksi, ja hänen laboratorionsa oli koulun tiloissa rue d\'Ulmilla. Kiista koski sitä, voiko '
-      + 'elämä syntyä itsestään mätänevästä aineesta. Pasteurin vastustaja Félix Pouchet uskoi, että voi, ja '
-      + 'Tiedeakatemia lupasi palkinnon sille, joka ratkaisee kiistan kokeilla.\n\n'
+      + 'tieteellisten opintojen johtajaksi, ja hänen laboratorionsa oli koulun tiloissa rue d\'Ulmilla. Tuohon '
+      + 'aikaan kiisteltiin siitä, voiko elämä syntyä itsestään mätänevästä aineesta. Pasteurin vastustaja '
+      + 'Félix Pouchet uskoi, että voi, ja Tiedeakatemia lupasi palkinnon sille, joka ratkaisee kiistan kokeilla.\n\n'
       + 'Pasteur keitti lientä lasipulloissa, joiden kaula oli joutsenen kaulan muotoinen. Ilma pääsi pulloon, '
       + 'mutta pöly ja mikrobit jäivät mutkaan, ja liemi pysyi kirkkaana. Vuonna 1860 hän avasi pulloja '
       + 'Alppien jäätiköllä, ja lähes kaikki pysyivät kirkkaina. Hän voitti kiistan: mikrobit tulevat ilman '
-      + 'mukana eivätkä synny itsestään. Viinin tauteja torjuttiin kuumentamalla viiniä, ja keksinnölle haettiin '
+      + 'mukana eivätkä synny itsestään. Hän torjui viinin tauteja kuumentamalla viiniä, ja keksinnölle haettiin '
       + 'patentti vuonna 1865. Menetelmää kutsutaan pastöroinniksi.',
     vuodet: [
       { kohta: 'vuonna 1857', vuosi: '1857', selite: 'tulee kouluun' },

@@ -1220,8 +1220,8 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         kuva: 'koe',
-        teksti: 'Kemisti Antoine Lavoisier johti 1770-luvulla ruudin valmistusta Pariisin Arsenaalissa, ja Lavoisierin '
-          + 'laboratorio oli siellä hänen asuntonsa vieressä.',
+        teksti: 'Lavoisierin laboratorio oli Pariisin Arsenaalissa, jossa kemisti Antoine Lavoisier johti 1770-luvulla '
+          + 'ruudin valmistusta. Hänen asuntonsa oli sen vieressä.',
       },
       {
         osa: 'tapahtuma',
@@ -1344,8 +1344,8 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         kuva: 'piha',
-        teksti: 'Kemisti Louis Pasteur tuli vuonna 1857 Pariisin École normale supérieure -korkeakouluun johtajaksi, '
-          + 'ja Pasteurin laboratorio oli koulun tiloissa rue d\'Ulmilla.',
+        teksti: 'Pasteurin laboratorio oli École normale supérieure -korkeakoulun tiloissa rue d\'Ulmilla. '
+          + 'Kemisti Louis Pasteur tuli kouluun vuonna 1857 tieteellisten opintojen johtajaksi.',
         vuodet: [
           { vuosi: '1857', selite: 'tulee kouluun', kohta: 'vuonna 1857' },
         ],
@@ -1353,15 +1353,15 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         kuva: 'pullo',
-        teksti: 'Kiista koski sitä, voiko elämä syntyä itsestään mätänevästä aineesta. Pasteurin vastustaja Félix '
-          + 'Pouchet uskoi, että voi. Tiedeakatemia lupasi palkinnon sille, joka ratkaisee sen kokeilla.',
+        teksti: 'Tuohon aikaan kiisteltiin siitä, voiko elämä syntyä itsestään mätänevästä aineesta. Pasteurin '
+          + 'vastustaja Félix Pouchet uskoi, että voi. Tiedeakatemia lupasi palkinnon kiistan kokeelliselle ratkaisijalle.',
       },
       {
         osa: 'tapahtuma',
         kuva: 'pullo',
-        teksti: 'Pasteur keitti lientä lasipulloissa, joiden kaula oli joutsenen kaulan muotoinen. Ilma pääsi '
+        teksti: 'Pasteur keitti lientä pulloissa, joiden kaula oli joutsenkaulan muotoinen. Ilma pääsi '
           + 'pulloon, mutta pöly ja mikrobit jäivät mutkaan, ja liemi pysyi kirkkaana. Vuonna 1860 hän avasi pulloja '
-          + 'Alppien jäätiköllä, jossa pölyä oli vähän, ja lähes kaikki pysyivät kirkkaina.',
+          + 'Alppien jäätiköllä, jossa pölyä oli vähän: lähes kaikki pysyivät kirkkaina.',
         vuodet: [
           { vuosi: '1860', selite: 'pullot jäätiköllä', kohta: 'Vuonna 1860' },
         ],
@@ -1370,12 +1370,12 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'kaanne',
         kuva: 'maalaus',
         teksti: 'Pasteur voitti kiistan ja julkaisi tuloksensa 1860-luvun alussa: mikrobit tulevat ilman mukana '
-          + 'eivätkä synny itsestään. Hän osoitti myös, että käyminen on elävien mikrobien työtä.',
+          + 'eivätkä synny itsestään. Hän osoitti myös käymisen elävien mikrobien työksi.',
       },
       {
         osa: 'tanaan',
         kuva: 'ens',
-        teksti: 'Viinin tauteja torjuttiin kuumentamalla viiniä, ja keksinnölle haettiin patentti vuonna 1865. '
+        teksti: 'Hän torjui viinin tauteja kuumentamalla viiniä, ja siitä haettiin patentti vuonna 1865. '
           + 'Menetelmää kutsutaan pastöroinniksi. Vuonna 1888 avattiin Institut Pasteur, joka kantaa hänen nimeään.',
         vuodet: [
           { vuosi: '1865', selite: 'pastörointipatentti', kohta: 'vuonna 1865' },
