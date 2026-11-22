@@ -1028,17 +1028,6 @@ export const FOKUSKOHTEET_ITA = [
     aaniLahde: '"Trevi Fountain" — Josue Amador, radio aporee (public domain)',
     otsikko: 'Trevi 1762 — lähde, jonka kolikot ruokkivat',
     jaksot: [
-      // Noston alku: kertojan nimi ja esittely ennen isoisän lausetta (omistaja 19.23 F; sama kuin Tuileries).
-      { osa: 'nimi', teksti: 'Trevin suihkulähde.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kuunteli tässä veden kohinaa.' },
-      {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Rooma, 1873. Seisoin tänään Trevin lähteen luona ja kuuntelin veden kohinaa. '
-          + 'Vesi tulee tänne yhä vanhaa roomalaista vesijohtoa pitkin.',
-        kuva: 'photochrom',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Rooma, 1873' }],
-      },
       {
         // Ei kuvaa: havainnekuvaa (kolikoiden keruu) ei tilata (P-261117-96); edellinen kuva jää näkyviin.
         osa: 'tapahtuma',

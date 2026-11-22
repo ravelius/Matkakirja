@@ -110,16 +110,6 @@ export const FOKUSKOHTEET_GBR = [
     // docs/raportit/st-paul-nosto-teksti-20261122.md). Entinen 1561-nosto jäi koukun yhdeksi lauseeksi.
     otsikko: 'Pyhän Paavalin katedraali 1873 — kirjat, jotka paloivat kryptassa',
     jaksot: [
-      { osa: 'nimi', teksti: 'Pyhän Paavalin katedraali.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-      {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Lontoo, 1873. Seisoin tänään Ludgate Hillillä, kupolikirkon edessä. '
-          + 'Samalla kukkulalla seisoi ennen keskiaikainen kirkko, jonka torninhuippu paloi jo vuonna 1561.',
-        kuva: 'huipulla',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
-      },
       {
         osa: 'tapahtuma',
         teksti: 'Elokuussa 1666 kirkossa pidettiin kokous arkkitehti Christopher Wrenin suunnitelmasta: '
@@ -420,15 +410,6 @@ export const FOKUSKOHTEET_GBR = [
       + 'Guide London, Vernissage TV ja Museums Association (avatut sivut, tarkistettu 22.11.2026).',
     otsikko: 'Trafalgar Square 1873 — jalusta, jonka rahat loppuivat',
     jaksot: [
-      { osa: 'nimi', teksti: 'Trafalgar Square.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-      {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Lontoo, 1873. Seisoin tänään Trafalgar Squarella, Nelsonin pylvään juurella. '
-          + 'Aukion nurkissa on neljä jalustaa, mutta vain kolmella seisoo patsas.',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
-      },
       {
         osa: 'tapahtuma',
         teksti: 'Neljäs jalusta rakennettiin 1840-luvulla kuningas Vilhelm IV:n patsaalle. '

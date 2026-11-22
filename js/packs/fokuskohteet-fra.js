@@ -138,21 +138,6 @@ export const FOKUSKOHTEET_FRA = [
     otsikko: 'Palatsi, joka myytiin kivinä',
     aanikansio: 'tuileries/v2',
     jaksot: [
-      /*
-       * NOSTON ALKU (omistaja 22.11.2026 19.23 F; KK 19.37, 19.42 ja 19.52, P-261117-90): nimi → esittely → isoisän lause → kertojan
-       * jaksot. Kertojan äänellä paikan nimi ensin ja isoisän esittely ("Isoisäsi kulki tästä."; kuukausi jää isoisän omaan lauseeseen),
-       * sitten isoisän oma lause, jonka sanat ovat äänitteen sanat sanatarkasti (äänikansio tuileries/v2, isoisa.sanat.json). Isoisä vain
-       * havaintona paikan ulkonäöstä 1873: raunio. Käynti 1873 on pelin tarinaa, ei historiaväite; Pariisin ankkuri lokakuu 1873
-       * (docs/mantereet-tyoaineisto/takyt-pariisi.md), rauniot seisoivat 1871–1883. Muilla Pariisin nostoilla alku vasta KK:n sanasta.
-       */
-      { osa: 'nimi', aanite: 'nimi', teksti: 'Tuileries\'n palatsi.' },
-      { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
-      {
-        osa: 'koukku',
-        aanite: 'isoisa',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Kävelin tänään poltetun palatsin ohi. Katto on poissa, ja ikkuna-aukoista näkyy pelkkää taivasta.',
-      },
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-1-jakso1',
@@ -675,16 +660,6 @@ export const FOKUSKOHTEET_FRA = [
     otsikko: 'Torni, joka myytiin romuksi',
     aanikansio: 'eiffel/v2',
     jaksot: [
-      // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02 ja 20.20): nimi → esittely → isoisän lause → jaksot.
-      // Isoisän lause = uusinnan äänitteen (isoisa-2) sanat sanatarkasti; "Pariisi, 1873." pitää preesensin ajassa (KK 20.20).
-      { osa: 'nimi', aanite: 'nimi', teksti: 'Eiffel-torni.' },
-      { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
-      {
-        osa: 'koukku',
-        aanite: 'isoisa-2',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Champ de Mars on sotilaiden harjoituskenttä, tasainen kuin pöytä.',
-      },
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-1-jakso1',
@@ -1512,16 +1487,6 @@ export const FOKUSKOHTEET_FRA = [
     otsikko: 'Ooppera, joka odotti',
     aanikansio: 'palais-garnier/v2',
     jaksot: [
-      // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02 ja 20.20): nimi → esittely → isoisän lause → jaksot.
-      // Isoisän lause = uusinnan äänitteen (isoisa-2) sanat sanatarkasti; "Pariisi, 1873." pitää preesensin ajassa (KK 20.20).
-      { osa: 'nimi', aanite: 'nimi', teksti: 'Palais Garnier.' },
-      { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
-      {
-        osa: 'koukku',
-        aanite: 'isoisa-2',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Suuren oopperatalon julkisivu seisoo jo valmiina, mutta sisällä työ jatkuu vielä.',
-      },
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-1-jakso1',
