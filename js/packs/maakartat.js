@@ -6124,7 +6124,7 @@ export const KAUPUNKIKARTAT = {
         lat: 51.508,
         lon: -0.1281,
         wiki: 'Trafalgar Square',
-        nosto: 'nosto-neljas-jalusta',
+        nosto: 'trafalgar-square',  // yksi nosto (L4, SK 22.11.2026): fokuskohde trafalgar-square
       },
       {
         nimi: 'Big Ben', tagi: 'historia',

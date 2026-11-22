@@ -2523,52 +2523,6 @@ export const NAHTAVYYSJUTUT = {
       ],
       lahde: 'Wikipedia',
     },
-    'Trafalgar Square': {
-      aika: '1844',
-      teksti: 'Ennen aukiota tässä olivat kuninkaan tallit. Kun ne '
-          + 'siirrettiin pois, tontti vapautui ja aukio avattiin '
-          + 'yleisölle 1844. Keskellä seisova pylväs muistaa Horatio '
-          + 'Nelsonia, joka voitti meritaistelun 1805 ja kuoli siinä.'
-        + '\n\n'
-        + 'Pronssileijonat tulivat vasta 1867. Kuvanveistäjä pyysi '
-          + 'mallikseen kuolleen leijonan eläintarhasta, mutta piirsi '
-          + 'niin hitaasti, että raato ehti mädäntyä — siksi tassut '
-          + 'muistuttavat enemmän kissaa kuin leijonaa.'
-        + '\n\n'
-        + 'Aukio oli pitkään kuuluisa kyyhkyistään: parvi kasvoi '
-          + 'pahimmillaan noin 35 000 linnun kokoiseksi. Ruokinta '
-          + 'kiellettiin 2003, ja tilalle tuotiin haukka partioimaan.',
-      vuodet: [
-        { kohta: 'yleisölle 1844', vuosi: '1844', selite: 'aukio avattiin' },
-        { kohta: 'meritaistelun 1805', vuosi: '1805', selite: 'Nelsonin taistelu' },
-        { kohta: 'vasta 1867', vuosi: '1867', selite: 'leijonat tulivat' },
-        { kohta: 'kiellettiin 2003', vuosi: '2003', selite: 'ruokinta kiellettiin' },
-      ],
-      lainaus: {
-        teksti: 'Englanti odottaa jokaisen tekevän velvollisuutensa.',
-        lahde: 'Horatio Nelsonin lippuviesti laivastolleen '
-          + 'Trafalgarin taistelun alkaessa 21. lokakuuta 1805',
-      },
-      kuvat: [
-        {
-          tiedosto: 'Trafalgar Square (21178394832).jpg',
-          lyhyt: 'Trafalgar Square avattiin 1844, keskellä pylväs muistaa meritaistelun 1805 voittaneen Nelsonin.',
-          selite: 'Aukio avattiin yleisölle 1844 kuninkaan entisten tallien '
-            + 'paikalle, ja keskellä seisova pylväs muistaa Horatio Nelsonia, '
-            + 'joka voitti meritaistelun 1805 ja kuoli siinä.',
-          lahde: 'Markus Trienke, Wikimedia Commons (CC BY-SA 2.0)',
-        },
-        {
-          tiedosto: "Landseer's lion and the clock tower seen from Trafalgar Square.jpg",
-          lyhyt: 'Pronssileijonat tulivat aukiolle 1867, tassut muistuttavat kissaa mallileijonan mädännyttyä.',
-          selite: 'Pronssileijonat tulivat aukiolle vasta 1867, ja niiden tassut '
-            + 'muistuttavat kissaa, koska kuvanveistäjän mallina ollut kuollut '
-            + 'leijona ehti mädäntyä työn kestäessä.',
-          lahde: 'Maggie Jones, Wikimedia Commons (PD)',
-        },
-      ],
-      lahde: 'Wikipedia',
-    },
     'Big Ben': {
       aika: '1859',
       teksti: 'Big Ben ei ole torni, vaan kello, joka roikkuu tornin '
@@ -3250,29 +3204,6 @@ export const NAHTAVYYSJUTUT = {
           lyhyt: "Leake Streetin tunnelien holveja Waterloon aseman alla",
           selite: "Pimeä holvikäytävä Leake Streetin tunneleissa Waterloon aseman alla. Kuva on mustavalkoinen ja vuodelta 2011.",
           lahde: "maggie jones., Wikimedia Commons (PD)",
-        },
-      ],
-      lahde: 'Wikipedia',
-    },
-    'Neljäs jalusta': {
-      nosto: 'nosto-neljas-jalusta',
-      teksti: 'Trafalgar Squarella on neljä jalustaa. Kolmelle nousi patsas, mutta '
-        + 'luoteiskulman jalusta jäi vuonna 1841 tyhjäksi, koska rahat '
-        + 'loppuivat kesken. Yli 150 vuoden väittelyn jälkeen päätettiin, '
-        + 'ettei sille tule pysyvää patsasta lainkaan: jalustalle nostetaan '
-        + 'vuorotellen uusia nykytaideteoksia. Kesällä 2009 teoksena olivat '
-        + 'ihmiset itse. Sadan päivän ajan, yötä päivää, 2 400 tavallista '
-        + 'ihmistä sai kukin tunnin jalustan päällä ja teki siellä mitä halusi.',
-      vuodet: [
-        { kohta: 'vuonna 1841', vuosi: '1841', selite: 'jalusta jäi tyhjäksi' },
-        { kohta: 'Kesällä 2009', vuosi: '2009', selite: 'ihmiset jalustalla' },
-      ],
-      kuvat: [
-        {
-          tiedosto: "Empty Fourth Plinth.jpg",
-          lyhyt: "Tyhjä neljäs jalusta Trafalgar Squarella",
-          selite: "Tyhjä neljäs jalusta Trafalgar Squarella. Taustalla näkyvät National Galleryn kupoli ja St Martin-in-the-Fields -kirkon torni.",
-          lahde: "Matt Brown, Wikimedia Commons (CC BY 2.0)",
         },
       ],
       lahde: 'Wikipedia',
