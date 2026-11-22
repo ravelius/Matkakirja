@@ -1248,56 +1248,6 @@ export const FOKUSVIRTA_LONTOO = {
       },
     },
     {
-      id: 'neljas-jalusta',
-      wiki: 'Antony Gormley',
-      nimio: 'Neljäs jalusta',
-      otsikko: 'Tyhjä jalusta ja 2 400 ihmistä',
-      symboli: 'kulttuuri',
-      visa: {
-        kysymys: 'Miksi Trafalgar Squaren luoteiskulman jalusta jäi vuonna 1841 tyhjäksi?',
-        vaihtoehdot: [
-          'Rahat loppuivat kesken',
-          'Patsas putosi rakennusvaiheessa',
-          'Kuningatar kielsi patsaan',
-        ],
-        oikea: 0,
-        fakta: 'Kolmelle jalustalle nousi patsas, mutta luoteiskulman jalusta jäi vuonna 1841 tyhjäksi, koska rahat loppuivat kesken.',
-      },
-      lunastus: [
-        'Trafalgar Squarella on neljä jalustaa. Kolmelle nousi patsas, '
-          + 'mutta luoteiskulman jalusta jäi vuonna 1841 tyhjäksi, koska rahat '
-          + 'loppuivat kesken. Yli 150 vuoden väittelyn jälkeen päätettiin, '
-          + 'ettei sille tule pysyvää patsasta lainkaan: jalustalle nostetaan '
-          + 'vuorotellen uusia nykytaideteoksia. Kesällä 2009 teoksena olivat '
-          + 'ihmiset itse. Sadan päivän ajan, yötä päivää, 2 400 tavallista '
-          + 'ihmistä sai kukin tunnin jalustan päällä ja teki siellä mitä '
-          + 'halusi.',
-      ],
-      lahde: 'Lontoon kaupunkilehden nosto "Tyhjä jalusta ja 2 400 ihmistä" '
-        + '(js/packs/kulttuuri-kategoriat.js). Teksti siirretty sanatarkasti '
-        + 'karttauudistuksen erässä 10, 13.9.2026.',
-      kuva: {
-        tiedosto: "Empty Fourth Plinth.jpg",
-        lyhyt: 'One & Other -teoksessa 2 400 ihmistä sai vuorollaan tunnin Trafalgar Squaren jalustalla 2009.',
-        selite: 'One & Other -teoksessa 2 400 tavallista ihmistä sai kukin tunnin '
-          + 'Trafalgar Squaren neljännellä jalustalla sadan päivän ajan '
-          + 'kesällä 2009.',
-        lahde: "Matt Brown, Wikimedia Commons (CC BY 2.0)",
-      },
-      kysymykset: [
-        'Mitä ihmiset tekivät sillä tunnilla, jonka saivat jalustan päällä?',
-        'Miksi neljännelle jalustalle ei koskaan tullut pysyvää patsasta?',
-        'Kuka valitsee jalustan seuraavan teoksen?',
-      ],
-      paikka: {
-        nimi: 'Neljäs jalusta',
-        laudat: {
-          maailmankartta: { x: 5829.1, y: 1324 },
-          europe: { x: 208.7, y: 538.9 },
-        },
-      },
-    },
-    {
       id: 'tate-modernin-turbiinihalli',
       wiki: 'Tate Modern',
       nimio: 'Turbiinihalli',
