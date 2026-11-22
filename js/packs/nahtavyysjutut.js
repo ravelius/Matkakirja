@@ -2717,21 +2717,21 @@ export const NAHTAVYYSJUTUT = {
     },
     'Cheapsiden kätkö': {
       nosto: 'syvennys-lontoo-cheapside',
-      teksti: 'Cheapsiden kätkö on Lontoon kellarin lattian alta löytynyt koruvarasto. '
-        + 'Sen oudoin esine on kellonkuori, joka oli koverrettu yhdestä suuresta '
+      teksti: 'Cheapsiden kätkö on Lontoon kellarin lattian alle haudattu laatikollinen koruja. '
+        + 'Sen sisällä oli yli neljäsataa korukappaletta: sormuksia, rintaneuloja, ketjuja, '
+        + 'hajuvesipulloja ja kameoita. Kivet tulivat ympäri maailmaa: smaragdi '
+        + 'Kolumbiasta, topaasi Brasiliasta, timantti Intiasta, lapislatsuli Afganistanista, '
+        + 'turkoosi Persiasta, helmet Bahrainista. '
+        + 'Oudoin esine on kellonkuori, joka oli koverrettu yhdestä suuresta '
         + 'kolumbialaisesta smaragdista ja jonka sisään oli sovitettu noin '
-        + 'vuoden 1600 sveitsiläinen kellokoneisto. Yksi pieni sinettikivi kertoo, milloin '
+        + 'vuoden 1600 sveitsiläinen kellokoneisto. Pieni sinettikivi kertoo, milloin '
         + 'laatikko pantiin maahan: siinä on Staffordin viscountin vaakuna, ja arvonimen '
         + 'hän sai vasta marraskuussa 1640. Kellarin päällä ollut talo paloi Lontoon '
-        + 'suurpalossa syyskuussa 1666. Jossain kahden viimeksi mainitun vuosiluvun välissä joku '
+        + 'suurpalossa syyskuussa 1666. Jossain kahden viimeksi mainitun vuoden välissä joku '
         + 'kaivoi laatikon lattiaansa eikä koskaan palannut hakemaan sitä. '
         + 'Vuonna 1912 työmiehet hakkasivat '
         + 'kellarin lattiaa osoitteessa 30–32 Cheapside, Friday Streetin '
-        + 'kulmassa, ja lattian alta tuli laatikko. Sen sisällä oli yli '
-        + 'neljäsataa korukappaletta: sormuksia, rintaneuloja, ketjuja, '
-        + 'hajuvesipulloja ja kameoita. Kivet tulivat ympäri maailmaa: smaragdi '
-        + 'Kolumbiasta, topaasi Brasiliasta, timantti Intiasta, lapislatsuli Afganistanista, '
-        + 'turkoosi Persiasta, helmet Bahrainista.',
+        + 'kulmassa, ja lattian alta paljastui laatikko.',
       vuodet: [
         { kohta: 'vuoden 1600', vuosi: 'n. 1600', selite: 'smaragdikello' },
         { kohta: 'marraskuussa 1640', vuosi: '1640', selite: 'arvonimi saatiin' },
@@ -3264,12 +3264,7 @@ export const NAHTAVYYSJUTUT = {
     'Savusumu 1952': {
       aika: '1952',
       nosto: 'nosto-lontoon-savusumu-1952',
-      teksti: 'Savusumu ei ollut Lontoossa uutta. Vuonna 1873 tämä rantakatu '
-          + 'oli kolmen vuoden ikäinen, ja joulukuussa pikimusta sumu pysäytti Thamesin '
-          + 'höyrylaivat. Samana vuonna yhdeksäntoista ihmistä hukkui pudottuaan '
-          + 'sumussa jokeen, kanavaan tai satama-altaaseen.'
-        + '\n\n'
-        + 'Joulukuussa 1952 Lontoon kadut katosivat viideksi päiväksi. Korkeapaine '
+      teksti: 'Joulukuussa 1952 Lontoon kadut katosivat savusumuun viideksi päiväksi. Korkeapaine '
           + 'painoi kivihiilen savun kadun tasalle ja tuuli tyyntyi: näkyvyys putosi '
           + 'paikoin noin kolmeenkymmeneen senttiin, konsertteja ja elokuvanäytöksiä '
           + 'peruttiin, ja kaikki joukkoliikenne metroa lukuun ottamatta pysähtyi. '
@@ -3281,7 +3276,6 @@ export const NAHTAVYYSJUTUT = {
           + 'kunnat saivat oikeuden määrätä kokonaisia alueita savuttomiksi, jolloin '
           + 'kodin tulisijassa sai polttaa vain savutonta polttoainetta.',
       vuodet: [
-        { kohta: 'Vuonna 1873', vuosi: '1873', selite: 'sumu, hukkumiset' },
         { kohta: 'Joulukuussa 1952', vuosi: '1952', selite: 'savusumu' },
         { kohta: 'vuonna 1956', vuosi: '1956', selite: 'laki säädettiin' },
       ],
@@ -3441,13 +3435,9 @@ export const NAHTAVYYSJUTUT = {
         + '\n\n'
         + 'Patentin sähköttimessä oli viisi neulaa. Ne osoittivat taululta kirjaimia: kaksi neulaa '
         + 'kääntyi osoittamaan samaa kirjainta. Myöhemmin Great Western Railway otti sähköttimen '
-        + 'käyttöön radallaan, joka lähti Paddingtonin asemalta.'
-        + '\n\n'
-        + 'Wheatstone kuoli 1875 ja Cooke 1879.',
+        + 'käyttöön radallaan, joka lähti Paddingtonin asemalta.',
       vuodet: [
         { kohta: 'Heinäkuussa 1837', vuosi: '1837', selite: 'koe Eustonilla' },
-        { kohta: 'kuoli 1875', vuosi: '1875', selite: 'Wheatstone kuoli' },
-        { kohta: 'Cooke 1879', vuosi: '1879', selite: 'Cooke kuoli' },
       ],
       kuvat: [
         {

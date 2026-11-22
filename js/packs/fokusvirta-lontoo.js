@@ -462,19 +462,19 @@ export const FOKUSVIRTA_LONTOO = {
       ],
       nappi: 'Laatikko, joka odotti kellarissa kolmesataa vuotta',
       otsikko: 'Cheapsiden kätkö',
-      teksti: 'Cheapsiden kätkö on Lontoon kellarin lattian alta löytynyt koruvarasto. Sen oudoin '
-        + 'esine on kellonkuori, joka oli koverrettu yhdestä suuresta kolumbialaisesta '
-        + 'smaragdista ja jonka sisään oli sovitettu noin vuoden 1600 sveitsiläinen '
-        + 'kellokoneisto. Yksi pieni sinettikivi kertoo, milloin laatikko pantiin maahan: siinä '
-        + 'on Staffordin viscountin vaakuna, ja arvonimen hän sai vasta marraskuussa 1640. '
-        + 'Kellarin päällä ollut talo paloi Lontoon suurpalossa syyskuussa 1666. Jossain kahden '
-        + 'viimeksi mainitun vuosiluvun välissä joku kaivoi laatikon lattiaansa eikä koskaan '
-        + 'palannut hakemaan sitä. Vuonna 1912 työmiehet hakkasivat kellarin lattiaa osoitteessa '
-        + '30–32 Cheapside, Friday Streetin kulmassa, ja lattian alta tuli laatikko. Sen sisällä '
-        + 'oli yli neljäsataa korukappaletta: sormuksia, rintaneuloja, ketjuja, hajuvesipulloja '
-        + 'ja kameoita. Kivet tulivat ympäri maailmaa: smaragdi Kolumbiasta, topaasi Brasiliasta, '
-        + 'timantti Intiasta, lapislatsuli Afganistanista, turkoosi Persiasta, helmet '
-        + 'Bahrainista.',
+      teksti: 'Cheapsiden kätkö on Lontoon kellarin lattian alle haudattu laatikollinen koruja. Sen '
+        + 'sisällä oli yli neljäsataa korukappaletta: sormuksia, rintaneuloja, ketjuja, '
+        + 'hajuvesipulloja ja kameoita. Kivet tulivat ympäri maailmaa: smaragdi Kolumbiasta, '
+        + 'topaasi Brasiliasta, timantti Intiasta, lapislatsuli Afganistanista, turkoosi '
+        + 'Persiasta, helmet Bahrainista. Oudoin esine on kellonkuori, joka oli koverrettu '
+        + 'yhdestä suuresta kolumbialaisesta smaragdista ja jonka sisään oli sovitettu noin '
+        + 'vuoden 1600 sveitsiläinen kellokoneisto. Pieni sinettikivi kertoo, milloin laatikko '
+        + 'pantiin maahan: siinä on Staffordin viscountin vaakuna, ja arvonimen hän sai vasta '
+        + 'marraskuussa 1640. Kellarin päällä ollut talo paloi Lontoon suurpalossa syyskuussa '
+        + '1666. Jossain kahden viimeksi mainitun vuoden välissä joku kaivoi laatikon lattiaansa '
+        + 'eikä koskaan palannut hakemaan sitä. Vuonna 1912 työmiehet hakkasivat kellarin lattiaa '
+        + 'osoitteessa 30–32 Cheapside, Friday Streetin kulmassa, ja lattian alta paljastui '
+        + 'laatikko.',
       lahde: 'en-Wikipedia "Cheapside Hoard". Tarkistettu 1.9.2026.',
       /*
        * Commons 29.8.2026: 4252×2329, CC0, Vassil, kuvattu 11.4.2019,
@@ -1383,12 +1383,8 @@ export const FOKUSVIRTA_LONTOO = {
         fakta: 'Joulukuun 1952 savusumussa kaikki joukkoliikenne metroa lukuun ottamatta pysähtyi.',
       },
       lunastus: [
-        'Savusumu ei ollut Lontoossa uutta. Vuonna 1873 tämä rantakatu oli kolmen vuoden '
-          + 'ikäinen, ja joulukuussa pikimusta sumu pysäytti Thamesin höyrylaivat. Samana vuonna '
-          + 'yhdeksäntoista ihmistä hukkui pudottuaan sumussa jokeen, kanavaan tai '
-          + 'satama-altaaseen.',
-        'Joulukuussa 1952 Lontoon kadut katosivat viideksi päiväksi. Korkeapaine painoi '
-          + 'kivihiilen savun kadun tasalle ja tuuli tyyntyi: näkyvyys putosi paikoin noin '
+        'Joulukuussa 1952 Lontoon kadut katosivat savusumuun viideksi päiväksi. Korkeapaine '
+          + 'painoi kivihiilen savun kadun tasalle ja tuuli tyyntyi: näkyvyys putosi paikoin noin '
           + 'kolmeenkymmeneen senttiin, konsertteja ja elokuvanäytöksiä peruttiin, ja kaikki '
           + 'joukkoliikenne metroa lukuun ottamatta pysähtyi. Kuolleita arvioitiin ensin '
           + 'neljätuhatta, myöhemmissä laskelmissa 10 000–12 000.',
@@ -1667,7 +1663,6 @@ export const FOKUSVIRTA_LONTOO = {
         'Patentin sähköttimessä oli viisi neulaa. Ne osoittivat taululta kirjaimia: kaksi '
           + 'neulaa kääntyi osoittamaan samaa kirjainta. Myöhemmin Great Western Railway otti '
           + 'sähköttimen käyttöön radallaan, joka lähti Paddingtonin asemalta.',
-        'Wheatstone kuoli 1875 ja Cooke 1879.',
       ],
       // Lähdemuistiinpano (SK 15.11.2026, hakukierros 6 kohta 6): yhteistyö toukokuussa 1837 = The Electric Telegraph: Was it
       // invented by Professor Wheatstone? (1856, molempien osapuolten kiistakirjoitukset) + Munro, Heroes of the Telegraph (1891)
