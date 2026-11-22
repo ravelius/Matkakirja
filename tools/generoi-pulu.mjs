@@ -706,6 +706,14 @@ TAGIT['rooma-3'] = { alku: '[amused]', kohdat: [['Colosseumilla', '[warmly]']] }
  */
 TAGIT['amsterdam-3'] = { alku: '[amused]', kohdat: [['Ankka ui yllä', '[warmly]']] };
 
+/*
+ * KIOVAN JA ODESSAN SODAN LAUSE (omistaja 21.11.2026 klo 21.41 P-261121-39; KK:N PÄÄTÖS 21.52; SK 5ddfd10f90): pulun kommentin
+ * ensimmäinen virke kertoo rauhallisesti ja toteavasti, että kaupunki elää sodan keskellä. EI alkutagia [curious] (se antaisi
+ * virkkeelle uteliaan sävyn): alku on [serious], ja pulun oma kevyt sävy palaa vasta seuraavasta virkkeestä. Muut kohdat kuten ennen.
+ */
+TAGIT['kiova-3'] = { alku: '[serious]', kohdat: [['Kiovan tunnuspuu', '[curious]'], ['Puistossa', '[warmly]'], ['Minä vein', '[warmly]'], ['Siihen saisi', '[warmly]']] };
+TAGIT['odessa-3'] = { alku: '[serious]', kohdat: [['Odessan Privozin', '[curious]'], ['Minä tuijotin', '[amused]'], ['Myyjä kysyi', '[mischievously]'], ['Pörhistin', '[happily]']] };
+
 /** Tagi pois tekstistä: `[excited] Hei` → `Hei`. */
 export function ilmanTageja(teksti) {
   return String(teksti ?? '').replace(/\[[^\]]+\]\s*/g, '').trim();

@@ -102,7 +102,7 @@ export const FOKUSKOHTEET_FRA = [
     ],
     // Näkyvät muodot jaksojen tekstistä (Tuileries-koe 17.11.2026).
     korostukset: ['Katariina de Medici', 'Pariisin kommuuni'],
-    nappi: 'Palatsi, jonka isoisä näki raunioina',
+    nappi: 'Palatsi, joka myytiin kivinä',
     laudat: {
       maailmankartta: { x: 5911.1, y: 1439.4 },
       europe: { x: 256.0, y: 608.5 },
@@ -116,7 +116,8 @@ export const FOKUSKOHTEET_FRA = [
      * JAKSOT (TUILERIES-KOE; omistaja 17.11.2026 klo 10.58 ja 10.51, KK 11.11
      * ja 11.16; suunnitelma scratchpad/keskustelukanava/suunnitelmat/
      * 20261117-nostot-tarinoiksi.md luku 8, sitova). Nosto kuunneltavana,
-     * kuvitettuna tarinana: isoisän lause ja neljä kertojan jaksoa (8.1),
+     * kuvitettuna tarinana: kertojan jaksot (8.1; ERÄ 1, 20.11.2026, P-261120-3: ei nimi-, esittely- eikä isoisäjaksoa,
+     * leipäteksti alkaa paikan nimellä ja etenee vuosi vuodelta, raportti docs/raportit/pariisi-nostot-era1-teksti-20261120.md),
      * seitsemän kuvaa (8.2), tahdistus jaksoista ja tekstikohdista (8.3).
      * jaksot[].teksti on ainoa luettava teksti; kuva, toinen kuva
      * (`lisakuva` tekstikohdassa), vuosirivit, hologrammi ja karttapiste
@@ -133,80 +134,58 @@ export const FOKUSKOHTEET_FRA = [
      * jaksot. Syvennystarina `tuileriat` (fokusvirta-pariisi.js) ja sen
      * kopio (nahtavyysjutut.js) poistettu: pisteellä on yksi nosto.
      */
-    // Tarinan otsikko (SK:n raportti, KK 11.24): kertoja lukee sen ensimmäisen kertojan jakson alussa; lehti käyttää sitä.
-    otsikko: 'Tuileries 1871 — palatsi, joka myytiin kivinä',
-    /*
-     * Äänitteet (Äänittäjä 17.11.2026, KK:n äänityssana 11.29; avain PK
-     * 17.11. 11.4x, KK 11.32 "vienti kun avain sovittu"): ämpäri
-     * äänikansion polku <aanikansio>/<aanite>.mp3 ja .sanat.json (sanakohtaiset ajat).
-     * Versiokansio on muuttumaton: uusi otto → v2 ja uusi aanikansio tähän.
-     * Kertojan ensimmäinen äänite sisältää otsikon.
-     */
-    aanikansio: 'tuileries-koe/v1',
+    // Tarinarivi (enintään 40 merkkiä, ei vuotta; KK 20.11.2026, P-261120-3): näkyy otsikon alla, kertoja ei lue sitä.
+    otsikko: 'Palatsi, joka myytiin kivinä',
+    aanikansio: 'tuileries/v2',
     jaksot: [
-      /*
-       * NOSTON ALKU (omistaja 17.11.2026 klo 19.23, kohta F, PYSYVÄ; KK 19.26; PT F4):
-       * nosto alkaa KERTOJAN äänellä paikan nimellä, ja isoisän lausetta edeltää kertojan
-       * esittely. Soitto datan järjestyksessä: nimi → esittely → isoisän koukku → jaksot.
-       * Esittely ei toista päivämäärää eikä paljasta rauniota (isoisän oma lause kertoo
-       * sen); isoisän käynti lokakuussa 1873 on pelin tarinaa, ei historiaväite.
-       * Osat `nimi` ja `esittely` ovat lyhyitä ilman kuvaa; kuva tulee vasta koukulla.
-       */
-      { osa: 'nimi', aanite: 'nimi', teksti: 'Tuileries\'n palatsi.' },
-      { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-      {
-        osa: 'koukku',
-        aanite: 'isoisa',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Kävelin tänään poltetun palatsin ohi. Katto on '
-          + 'poissa, ja ikkuna-aukoista näkyy pelkkää taivasta.',
-        kuva: 'raunio1873',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
-      },
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-1-otsikko-jakso2',
-        teksti: 'Kaksi vuotta aiemmin, toukokuussa 1871, Pariisin kommuuni oli '
-          + 'kukistumassa. Sen kannattajat sytyttivät Tuileries\'n palatsin. '
-          + 'Tuli paloi yli kaksi vuorokautta ja poltti talon sisältä tyhjäksi.',
-        kuva: 'palo',
-        vuodet: [{ vuosi: '1871', selite: 'palatsi sytytetään', kohta: 'toukokuussa 1871' }],
-      },
-      {
-        osa: 'tapahtuma',
-        aanite: 'kertoja-2-jakso3',
-        teksti: 'Palatsi oli seissyt Louvren vieressä yli kolmesataa vuotta. '
-          + 'Kuningatar Katariina de Medici aloitti sen, ja siitä tuli Ranskan '
-          + 'hallitsijoiden koti Pariisissa. Palon jälkeen kivimuurit jäivät '
-          + 'pystyyn, vaikka katto ja sisustus olivat poissa. Poltettu '
-          + 'kaupungintalo rakennettiin uudelleen, Tuileries\'ta ei.',
+        aanite: 'kertoja-1-jakso1',
         kuva: 'loisto',
-        lisakuva: { kuva: 'rauniot1871', kohta: 'Palon jälkeen' },
-        vuodet: [{ vuosi: '1564', selite: 'rakentaminen alkaa' }],
+        teksti: 'Tuileries\'n palatsi oli Ranskan hallitsijoiden koti Pariisissa, ennen kuin se poltettiin ja '
+          + 'myytiin kivinä. Kuningatar Katariina de Medici aloitti sen rakentamisen Louvren viereen vuonna '
+          + '1564, ja palatsi seisoi yli kolmesataa vuotta.',
+        vuodet: [
+          { vuosi: '1564', selite: 'rakentaminen alkaa', kohta: 'vuonna 1564' },
+        ],
+      },
+      {
+        osa: 'tapahtuma',
+        aanite: 'kertoja-2-jakso2',
+        kuva: 'palo',
+        teksti: 'Toukokuussa 1871 Pariisin kommuuni oli kukistumassa. Sen kannattajat sytyttivät Tuileries\'n '
+          + 'palatsin. Tuli paloi yli kaksi vuorokautta ja poltti talon sisältä tyhjäksi.',
+        vuodet: [
+          { vuosi: '1871', selite: 'palatsi sytytetään', kohta: 'Toukokuussa 1871' },
+        ],
+      },
+      {
+        osa: 'tapahtuma',
+        aanite: 'kertoja-3-jakso3',
+        kuva: 'purku',
+        teksti: 'Palon jälkeen kivimuurit jäivät pystyyn, vaikka katto ja sisustus olivat poissa. Poltettu '
+          + 'kaupungintalo rakennettiin uudelleen, Tuileries\'ta ei. Rauniot seisoivat katottomina yli '
+          + 'kymmenen vuotta.',
       },
       {
         osa: 'kaanne',
-        aanite: 'kertoja-3-jakso4',
-        teksti: 'Tuileries seisoi katottomana yli kymmenen vuotta. Sitten kolmas '
-          + 'tasavalta päätti purkaa sen. Purkuyrittäjä myi kiviä ja marmoria, '
-          + 'ja suuresta erästä rakennettiin linna Korsikalle.',
+        aanite: 'kertoja-4-jakso4',
         kuva: 'purku',
-        lisakuva: { kuva: 'punta', kohta: 'rakennettiin linna Korsikalle' },
+        teksti: 'Vuonna 1882 kolmas tasavalta päätti purkaa raunion, ja purku valmistui 1883. Purkuyrittäjä myi '
+          + 'kiviä ja marmoria, ja suuresta erästä rakennettiin linna Korsikalle.',
         hologrammi: 'sammuu',
         hologrammiKohta: 'päätti purkaa',
         vuodet: [
-          { vuosi: '1882', selite: 'purkupäätös', kohta: 'päätti purkaa' },
-          { vuosi: '1883', selite: 'purku valmis', kohta: 'päätti purkaa' },
+          { vuosi: '1882', selite: 'purkupäätös', kohta: 'Vuonna 1882' },
+          { vuosi: '1883', selite: 'purku valmis', kohta: 'valmistui 1883' },
         ],
       },
       {
         osa: 'tanaan',
-        aanite: 'kertoja-4-jakso5',
-        teksti: 'Palatsin paikalla on nyt avointa tilaa Louvren ja puutarhan '
-          + 'välissä. Yksi sen paloista seisoo yhä Pariisissa: keskipaviljongin '
-          + 'päätykolmio on puistossa nimeltä Square Georges Cain.',
+        aanite: 'kertoja-5-jakso5',
         kuva: 'paatykolmio',
-        // Piste fr-Wikipedia "Square Georges-Cain" (48°51′29″N 2°21′46″E).
+        teksti: 'Palatsin paikalla on nyt avointa tilaa Louvren ja puutarhan välissä. Yksi sen paloista seisoo '
+          + 'yhä Pariisissa: keskipaviljongin päätykolmio on puistossa nimeltä Square Georges Cain.',
         kartta: { nimi: 'Square Georges Cain', lat: 48.8581, lon: 2.3628 },
       },
     ],
@@ -216,59 +195,45 @@ export const FOKUSKOHTEET_FRA = [
      * `tulossa` = tilattu (osoite vielä null): esitys näyttää paikkamerkin.
      */
     jaksokuvat: {
-      raunio1873: {
-        osoite: 'assets/kartat/nostot/nosto-tuileriat-loistoaika.webp',
-        laji: 'havainnekuva',
-        lyhyt: 'Poltetun palatsin rauniot vuonna 1873',
-        lahde: 'Matkakirjan havainnekuva: rauniot isoisän matkavuonna',
-      },
-      palo: {
-        // Tilaus 8.4 A valmis; KK hyväksyi 17.11.2026 klo 14.42 (P-261117-61). Ämpäri kuvat/ (vienti
-        // proto-3d/_valmiit/tuileries-palo-kuva-vienti-20261117), SHA-256 874c9bb4…da2e631a, 2400 × 1600.
-        osoite: 'https://media.matkakirja.app/kuvat/tuileries-palo-1871.jpg',
-        laji: 'havainnekuva',
-        lyhyt: 'Tuileries palaa, toukokuu 1871',
-        lahde: 'Tekoälyllä tuotettu havainnekuva; rakennusreferenssit Achille Quinet PH14096 ja '
-          + 'Godefroy PH83415, Paris Musées / Carnavalet, CC0',
-      },
       loisto: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-tuileries-loistoaika-v2.jpg',
+        osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-tuileries-loistoaika-v2-3x2.jpg',
         laji: 'havainnekuva',
         lyhyt: 'Tuileries\'n palatsi loistoaikanaan',
-        lahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana '
-          + 'aikanaan. Faktat: Musée du Louvre, tarkistettu 5.9.2026.',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Faktat: Musée du Louvre, rajattu',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
       },
-      rauniot1871: {
-        tiedosto: "Vue des Tuileries après l'incendie de 1871, PH83415.jpg",
-        laji: 'valokuva',
-        lyhyt: 'Palatsin rauniot palon jälkeen',
-        lahde: 'Godefroy, Henri Emile Cimarosa, Wikimedia Commons (CC0)',
+      palo: {
+        osoite: 'https://media.matkakirja.app/kuvat/tuileries-palo.jpg',
+        laji: 'havainnekuva',
+        lyhyt: 'Tuileries palaa, toukokuu 1871',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; rakennusreferenssit Achille Quinet PH14096 ja Godefroy PH83415, Paris Musées / Carnavalet, CC0, rajattu',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva); referenssit Quinet ja Godefroy',
+        lisenssi: 'Matkakirjan oma; referenssit CC0',
+        leveys: 1200,
+        korkeus: 800,
       },
       purku: {
-        // Tilaus 8.4 B valmis; KK hyväksyi 17.11.2026 klo 14.43 (P-261117-61); KK 15.53–15.54 korvasi B3-versiolla
-        // (friisit häivytetty). Ämpäri kuvat/ (lähde proto-3d/_review-tarina-pariisi-20261117/
-        // tarina-tuileries-5-purku-b3-friisi.jpg), SHA-256 f6032dfdb5147a4bec7bdd390f8474a5b2be83c347d07f6f7f7861379538d8b5.
-        osoite: 'https://media.matkakirja.app/kuvat/tuileries-purku-1880-luku-b3.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/tuileries-purku.jpg',
         laji: 'havainnekuva',
         lyhyt: 'Palatsin purku ja kivien myynti',
-        lahde: 'Tekoälyllä tuotettu havainnekuva; rakennusreferenssit Godefroy PH83415 ja PH20009, '
-          + 'Paris Musées / Carnavalet, CC0',
-      },
-      punta: {
-        // Ämpärissä pienin kirjaimin (JU 11.32); osoite voittaa, tiedosto = Commons-nimi tekijätarkistukselle.
-        osoite: 'https://media.matkakirja.app/kuvat/la-punta.jpg',
-        tiedosto: 'La-punta.JPG',
-        laji: 'valokuva',
-        lyhyt: 'Château de la Punta, Korsika',
-        lahde: 'Patricia Ripnel, Wikimedia Commons (CC BY-SA 3.0)',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; rakennusreferenssit Godefroy PH83415 ja PH20009, Paris Musées / Carnavalet, CC0, rajattu',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva); referenssit Godefroy',
+        lisenssi: 'Matkakirjan oma; referenssit CC0',
+        leveys: 1200,
+        korkeus: 800,
       },
       paatykolmio: {
-        // Ämpärissä pienin kirjaimin (JU 11.32); osoite voittaa, tiedosto = Commons-nimi tekijätarkistukselle.
-        osoite: 'https://media.matkakirja.app/kuvat/georges-cain-05.jpg',
-        tiedosto: 'Georges-cain-05.JPG',
+        osoite: 'https://media.matkakirja.app/kuvat/tuileries-paatykolmio.jpg',
         laji: 'valokuva',
-        lyhyt: 'Päätykolmio, Square Georges Cain',
-        lahde: 'Marais, Wikimedia Commons (CC BY-SA 3.0)',
+        lyhyt: 'Palatsin päätykolmio Square Georges Cainissa',
+        lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0), rajattu',
+        tekija: 'Guilhem Vellut',
+        lisenssi: 'CC BY 2.0',
+        leveys: 1200,
+        korkeus: 800,
       },
     },
     /*
@@ -313,7 +278,7 @@ export const FOKUSKOHTEET_FRA = [
      * omana aikanaan, ei nykyajan elementtejä.
      */
     ihme: {
-      osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-tuileries-loistoaika-v2.jpg',
+      osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-tuileries-loistoaika-v2-3x2.jpg',
       kadonnut: true,
       lyhyt: 'Palatsin ompelijan tytär ihastelee kristallikruunua; neljä vuotta myöhemmin palatsi palaa poroksi.',
       selite: 'Palatsin ompelija kiirehtii iltavastaanoton pukua sisään, mutta '
@@ -359,60 +324,57 @@ export const FOKUSKOHTEET_FRA = [
     // teksti lasketaan jaksoista tiedoston lopussa.
     lahde: 'Matkakirjan oma teksti · lähteinä Musée du Louvre, Sortiraparis, Europeana, CrimeReads ja '
       + 'Spokesman-Review / Washington Post (tarkistettu 17.11.2026).',
-    otsikko: 'Mona Lisa 1911 — taulu, joka katosi',
-    /*
-     * Äänitteitä ei ole vielä: `aanikansio` ja jaksojen `aanite` lisätään, kun Äänittäjä on
-     * äänittänyt (äänitysjonon rivit ovat data/aanitysjono.tsv:ssä). Siihen asti jaksot
-     * kuuluvat suoratoistona.
-     */
+    otsikko: 'Päivä, jona Mona Lisa katosi',
+    aanikansio: 'louvre/v2',
     jaksot: [
-      // Noston alku (omistaja 17.11.2026 klo 19.23 F, PYSYVÄ): kertojan nimi, esittely, sitten isoisä.
-      { osa: 'nimi', teksti: 'Louvre.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä ohi matkallaan.' },
       {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Kävelin tänään pitkin Louvren julkisivua ja yritin '
-          + 'laskea ikkunat. Menetin laskun kolmesti.',
+        osa: 'tapahtuma',
+        aanite: 'kertoja-1-jakso1',
         kuva: 'julkisivu',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
+        teksti: 'Louvre oli ennen kuninkaiden palatsi, ja museoksi se avattiin vuonna 1793. Yli sata vuotta '
+          + 'myöhemmin sen seinältä varastettiin Mona Lisa.',
+        vuodet: [
+          { vuosi: '1793', selite: 'Louvre museoksi', kohta: 'vuonna 1793' },
+        ],
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Lähes neljäkymmentä vuotta myöhemmin, maanantaina elokuussa, Louvre '
-          + 'oli suljettu. Valkoiseen työtakkiin pukeutunut mies nosti Mona Lisan '
-          + 'seinältä ja jätti kehyksen portaikkoon. Lukitun oven avasi hänelle '
-          + 'putkimies, ja taulu lähti ulos.',
+        aanite: 'kertoja-2-jakso2',
         kuva: 'varkaus',
-        lisakuva: { kuva: 'monalisa', kohta: 'Mona Lisan' },
-        vuodet: [{ vuosi: '1911', selite: 'taulu varastetaan', kohta: 'elokuussa' }],
+        teksti: 'Maanantaina elokuussa 1911 Louvre oli suljettu. Valkoiseen työtakkiin pukeutunut mies nosti Mona '
+          + 'Lisan seinältä, ja lukitun oven avasi hänelle putkimies.',
+        vuodet: [
+          { vuosi: '1911', selite: 'taulu varastetaan', kohta: 'elokuussa 1911' },
+        ],
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Kukaan ei huomannut mitään ennen seuraavaa päivää. Silloin maalari '
-          + 'tuli kopioimaan taulua ja löysi tyhjän seinän. Poliisi pidätti runoilija '
-          + 'Guillaume Apollinairen, ja Pablo Picasso joutui epäillyksi. Ihmiset '
-          + 'jonottivat katsomaan tyhjää seinää.',
-        kuva: 'tyhja-seina',
+        aanite: 'kertoja-3-jakso3',
+        teksti: 'Kukaan ei huomannut mitään ennen seuraavaa päivää. Silloin maalari tuli kopioimaan taulua ja '
+          + 'löysi tyhjän seinän. Poliisi pidätti runoilija Guillaume Apollinairen, ja Pablo Picasso joutui '
+          + 'epäillyksi.',
       },
       {
         osa: 'kaanne',
-        teksti: 'Varas oli Louvressa työskennellyt lasittaja Vincenzo Peruggia. '
-          + 'Poliisi oli kuulustellut häntä ja uskonut hänen selityksensä. Taulu '
-          + 'odotti laatikossa yli kaksi vuotta. Sitten hän tarjosi sitä '
-          + 'firenzeläiselle taidekauppiaalle, joka hälytti poliisin. Peruggia '
-          + 'väitti vieneensä sen takaisin Italiaan, vaikka Leonardo oli itse '
-          + 'tuonut taulun Ranskaan.',
-        kuva: 'peruggia',
-        vuodet: [{ vuosi: '1913', selite: 'varas jää kiinni', kohta: 'Sitten hän tarjosi' }],
+        aanite: 'kertoja-4-jakso4',
+        kuva: 'uffizi1913',
+        teksti: 'Varas oli Louvressa työskennellyt lasittaja Vincenzo Peruggia, jonka poliisi oli jo '
+          + 'kuulustellut. Taulu odotti laatikossa yli kaksi vuotta, kunnes hän tarjosi sitä vuonna 1913 '
+          + 'firenzeläiselle taidekauppiaalle, joka hälytti poliisin. Peruggia väitti vieneensä taulun '
+          + 'takaisin Italiaan.',
+        vuodet: [
+          { vuosi: '1913', selite: 'varas jää kiinni', kohta: 'vuonna 1913' },
+        ],
       },
       {
         osa: 'tanaan',
-        teksti: 'Mona Lisa palasi Louvreen, ja varkaus teki siitä entistä '
-          + 'kuuluisamman. Nykyään se on Louvren ensimmäisessä kerroksessa. Sen '
-          + 'edessä on jono, ja taulua vartioidaan tarkasti.',
+        aanite: 'kertoja-5-jakso5',
         kuva: 'jono',
-        vuodet: [{ vuosi: '1914', selite: 'taulu palaa Louvreen', kohta: 'palasi Louvreen' }],
+        teksti: 'Mona Lisa palasi Louvreen vuonna 1914, ja varkaus teki siitä entistä kuuluisamman. Nykyään se on '
+          + 'Louvren ensimmäisessä kerroksessa. Sen edessä on jono, ja taulua vartioidaan tarkasti.',
+        vuodet: [
+          { vuosi: '1914', selite: 'taulu palaa Louvreen', kohta: 'vuonna 1914' },
+        ],
       },
     ],
     /*
@@ -421,42 +383,45 @@ export const FOKUSKOHTEET_FRA = [
      * Viimeinen kuva on aito nykyvalokuva.
      */
     jaksokuvat: {
+      varkaus: {
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-louvre-2-varkaus-1200.jpg',
+        laji: 'havainnekuva',
+        lyhyt: 'Valkotakkinen mies Salon Carrén seinän edessä, jossa on tyhjä ripustuspaikka',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Rekonstruktio vuoden 1911 varkaudesta; viitteinä Salon Carrén vanhat kuvat ja Mona Lisan tyhjä paikka (Wikimedia Commons, public domain), Musée du Louvre',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
+      },
       julkisivu: {
-        tiedosto: 'Paris 1er Louvre Colonnade 559.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/louvre-julkisivu.jpg',
         laji: 'valokuva',
         lyhyt: 'Louvren itäjulkisivu',
-        lahde: 'GFreihalter, Wikimedia Commons (CC BY-SA 4.0)',
+        lahde: 'GFreihalter, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'GFreihalter',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
-      varkaus: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/kuvajono/skandaali-mona-lisan-varkaus-1911-photo-v1.jpg',
-        laji: 'havainnekuva',
-        lyhyt: 'Peruggia kantaa taulun ulos Louvresta',
-        lahde: 'Tekoälyllä tuotettu havainnekuva. Faktat: Musée du Louvre (The theft of the century); '
-          + 'huoltoportaikon kohtaus on dramatisoitu.',
-      },
-      monalisa: {
-        tiedosto: 'Leonardo da Vinci - Mona Lisa (Louvre, Paris).jpg',
-        laji: 'maalaus',
-        lyhyt: 'Leonardo da Vincin Mona Lisa',
-        lahde: 'Leonardo da Vinci, Musée du Louvre; Wikimedia Commons (public domain)',
-      },
-      'tyhja-seina': {
-        tiedosto: 'Mona Lisa stolen-1911.jpg',
+      uffizi1913: {
+        osoite: 'https://media.matkakirja.app/kuvat/louvre-uffizi1913.jpg',
         laji: 'valokuva',
-        lyhyt: 'Tyhjä seinä Louvressa, elokuu 1911',
-        lahde: 'Tuntematon kuvaaja, 1911, Wikimedia Commons (public domain)',
-      },
-      peruggia: {
-        tiedosto: 'Vincenzo Perugia.jpg',
-        laji: 'valokuva',
-        lyhyt: 'Vincenzo Peruggian poliisikortti',
-        lahde: 'Tuntematon tekijä, Pariisin poliisin kortti 1909, Wikimedia Commons (public domain)',
+        lyhyt: 'Mona Lisa löydön jälkeen, 1913',
+        lahde: 'Tuntematon kuvaaja, 1913, Wikimedia Commons (public domain), rajattu',
+        tekija: 'Tuntematon kuvaaja',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
       },
       jono: {
-        tiedosto: 'Crowd in front of the Mona Lisa 1.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/louvre-jono.jpg',
         laji: 'valokuva',
         lyhyt: 'Jono Mona Lisan edessä Louvressa',
-        lahde: 'Amaury Laporte, Wikimedia Commons (CC BY 2.0)',
+        lahde: 'Amaury Laporte, Wikimedia Commons (CC BY 2.0), rajattu',
+        tekija: 'Amaury Laporte',
+        lisenssi: 'CC BY 2.0',
+        leveys: 1200,
+        korkeus: 800,
       },
     },
     /*
@@ -529,108 +494,91 @@ export const FOKUSKOHTEET_FRA = [
      * faktat kahdesta itsenäisestä lähteestä, raportti docs/raportit/bastilji-nosto-teksti-20261117.md.
      * Historian hetki `ranskan-vallankumous-bastilji-1789` (lehden sivu ja sen kartapiste) jää ennalleen.
      */
-    otsikko: 'Bastilji 1789 — linna, joka jaettiin kivinä',
+    otsikko: 'Linna, joka jaettiin kivinä',
     aanikansio: 'bastilji/v1',
     jaksot: [
-      { osa: 'nimi', aanite: 'nimi', teksti: 'Bastilji.' },
-      { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-      {
-        osa: 'koukku',
-        aanite: 'isoisa',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Kartassani lukee Bastilji, ja astuin aukiolle mitta kädessä. '
-          + 'Linnaa ei ole. Keskellä seisoo vain korkea pylväs, jonka päällä on patsas.',
-        kuva: 'pylvas1860',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
-      },
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-1-otsikko-jakso2',
-        teksti: 'Bastilji rakennettiin 1300-luvun lopulla vartioimaan Pariisin itäistä porttia, '
-          + 'ja siinä oli kahdeksan tornia. Myöhemmin siitä tuli valtionvankila. Kuningas saattoi '
-          + 'lähettää sinne ihmisen kirjeellä, ilman oikeudenkäyntiä, ja linnasta tuli mielivallan symboli.',
         kuva: 'loisto',
-        lisakuva: { kuva: 'silvestre', kohta: 'kahdeksan tornia' },
+        aanite: 'kertoja-1-otsikko-jakso2',
+        teksti: 'Bastilji rakennettiin 1300-luvun lopulla vartioimaan Pariisin itäistä porttia, ja siinä oli '
+          + 'kahdeksan tornia. Myöhemmin siitä tuli valtionvankila. Kuningas saattoi lähettää sinne ihmisen '
+          + 'kirjeellä, ilman oikeudenkäyntiä, ja linnasta tuli mielivallan symboli.',
       },
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-2-jakso3',
-        teksti: 'Heinäkuun 14. päivänä 1789 pariisilaisilla oli Invalidien sotilaskodista otettuja '
-          + 'aseita mutta ei ruutia, ja ruutia uskottiin olevan Bastiljissa. Vankeja oli vain seitsemän. '
-          + 'Silti väkijoukko valtasi linnan, ja kuvernööri surmattiin.',
         kuva: 'valtaus',
-        lisakuva: { kuva: 'portti', kohta: 'Silti väkijoukko valtasi linnan' },
-        vuodet: [{ vuosi: '1789', selite: 'valtaus', kohta: 'päivänä 1789' }],
+        aanite: 'kertoja-2-jakso3',
+        teksti: 'Heinäkuun 14. päivänä 1789 pariisilaisilla oli Invalidien sotilaskodista otettuja aseita mutta '
+          + 'ei ruutia, ja ruutia uskottiin olevan Bastiljissa. Vankeja oli vain seitsemän. Silti väkijoukko '
+          + 'valtasi linnan, ja kuvernööri surmattiin.',
+        vuodet: [
+          { vuosi: '1789', selite: 'valtaus', kohta: 'päivänä 1789' },
+        ],
       },
       {
         osa: 'kaanne',
-        aanite: 'kertoja-3-jakso4',
-        teksti: 'Purku alkoi jo samana iltana. Työmaata johti Palloy, jonka työpajassa kivistä '
-          + 'veistettiin pienoismalleja ja muistoesineitä. Osa kivistä päätyi Pariisin siltoihin, ja '
-          + 'muutamassa vuodessa linnasta ei jäänyt pystyyn mitään.',
         kuva: 'purku',
+        aanite: 'kertoja-3-jakso4',
+        teksti: 'Purku alkoi jo samana iltana. Työmaata johti Palloy, jonka työpajassa kivistä veistettiin '
+          + 'pienoismalleja ja muistoesineitä. Osa kivistä päätyi Pariisin siltoihin, ja muutamassa vuodessa '
+          + 'linnasta ei jäänyt pystyyn mitään.',
         hologrammi: 'sammuu',
         hologrammiKohta: 'Purku alkoi',
       },
       {
         osa: 'tanaan',
+        kuva: 'nyt',
         aanite: 'kertoja-4-jakso5',
-        teksti: 'Linnan paikalla on nyt aukio. Aukion pylväs muistuttaa vuoden 1830 vallankumouksesta, '
-          + 'ei 1789:stä. Tornin pohjakiviä on koottu Henri-Galli-puistoon, ja metroaseman laiturilla '
-          + 'näkyy pala vallihaudan muuria.',
-        kuva: 'metro',
+        teksti: 'Linnan paikalla on nyt aukio. Aukion pylväs muistuttaa vuoden 1830 vallankumouksesta, ei '
+          + '1789:stä. Tornin pohjakiviä on koottu Henri-Galli-puistoon, ja metroaseman laiturilla näkyy pala '
+          + 'vallihaudan muuria.',
         vuodet: [
           { vuosi: '1830', selite: 'vallankumous', kohta: '1830' },
-          { vuosi: '1840', selite: 'pylväs valmistuu', kohta: 'pylväs' },
-          { vuosi: '1899', selite: 'tornin pohja löytyy', kohta: 'pohjakiviä' },
         ],
-        // Square Henri-Galli 48,8513 N / 2,3618 E (fr-Wikipedia ja OpenStreetMap).
         kartta: { nimi: 'Square Henri-Galli', lat: 48.8513, lon: 2.3618 },
       },
     ],
     jaksokuvat: {
-      pylvas1860: {
-        tiedosto: 'Colonne de Juillet, Place de la Bastille, 11ème arrondissement, Paris. Vers 1865. PH18320.jpg',
-        laji: 'valokuva',
-        lyhyt: 'Bastiljin aukio ja pylväs 1860-luvulla',
-        lahde: 'Pierre Emonts, Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0)',
-      },
       loisto: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-bastilji-loistoaika-v2.jpg',
+        osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-bastilji-loistoaika-v2-3x2.jpg',
         laji: 'havainnekuva',
         lyhyt: 'Bastilji loistoaikanaan',
-        lahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan. '
-          + 'Faktat: Musée Carnavalet — La Bastille au XVIIIe siècle, tarkistettu 5.9.2026.',
-      },
-      silvestre: {
-        tiedosto: 'Le Chasteau de la Bastille de Paris, hors la Porte Sainct Antoine. G.285.jpg',
-        laji: 'piirros',
-        lyhyt: 'Bastiljin linnoitus 1600-luvulla',
-        lahde: 'Israël Silvestre 1650–1660, Musée Carnavalet, Wikimedia Commons (CC0)',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Faktat: Musée Carnavalet, La Bastille au XVIIIe siècle, rajattu',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
       },
       valtaus: {
-        tiedosto: 'Jean-Baptiste Lallemand - La prise de la Bastille, le 14 juillet 1789 - P1718 - Musée Carnavalet.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/bastilji-valtaus.jpg',
         laji: 'maalaus',
         lyhyt: 'Bastiljin valtaus 14. heinäkuuta 1789',
-        lahde: 'Jean-Baptiste Lallemand 1789, Musée Carnavalet, Wikimedia Commons (PD)',
-      },
-      portti: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/historian-hetket/hetki-ranskan-vallankumous-bastilji-1789-lahi-photo-v4.jpg',
-        laji: 'havainnekuva',
-        lyhyt: 'Pariisilainen Bastiljin portilla 1789',
-        lahde: 'Matkakirjan havainnekuva. Faktat: Musée Carnavalet — Taking of the Bastille, tarkistettu 5.9.2026.',
+        lahde: 'Jean-Baptiste Lallemand 1789, Musée Carnavalet, Wikimedia Commons (PD), rajattu',
+        tekija: 'Jean-Baptiste Lallemand',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
       },
       purku: {
-        tiedosto: 'The Bastille in the first days of its demolition, by Hubert Robert.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/bastilji-purku.jpg',
         laji: 'maalaus',
-        lyhyt: 'Bastiljin purku alkaa heinäkuussa 1789',
-        lahde: 'Hubert Robert 1789, Wikimedia Commons (PD)',
+        lyhyt: 'Bastiljin purku, Hubert Robertin maalaus',
+        lahde: 'Hubert Robert 1789, Wikimedia Commons (PD), rajattu',
+        tekija: 'Hubert Robert',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
       },
-      metro: {
-        tiedosto: 'Bastille Metro 2, August 18, 2012.jpg',
+      nyt: {
+        osoite: 'https://media.matkakirja.app/kuvat/bastilji-nyt.jpg',
         laji: 'valokuva',
-        lyhyt: 'Muurin pala metroaseman laiturilla',
-        lahde: 'Shihchuan, Wikimedia Commons (CC BY-SA 2.0)',
+        lyhyt: 'Place de la Bastille ja heinäkuun pylväs nykyään',
+        lahde: 'Guillaume Flament, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'Guillaume Flament',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
     },
     /*
@@ -664,7 +612,7 @@ export const FOKUSKOHTEET_FRA = [
      * omana aikanaan, ei nykyajan elementtejä.
      */
     ihme: {
-      osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-bastilji-loistoaika-v2.jpg',
+      osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-bastilji-loistoaika-v2-3x2.jpg',
       kadonnut: true,
       lyhyt: 'Käsityöläinen katsoo Bastillin kahdeksaa tornia, jotka symboloivat kuninkaan rajatonta valtaa.',
       selite: 'Faubourg Saint-Antoinen käsityöläinen pysäyttää kärrynsä '
@@ -699,7 +647,7 @@ export const FOKUSKOHTEET_FRA = [
       'Miksi tornia ei purettu, vaikka sen luvattiin seisovan vain kaksikymmentä vuotta?',
       'Oliko Eiffel-tornin purkamisesta oikeasti puhetta?',
     ],
-    korostukset: ['Victor Lustig', 'Champ de Mars|Champ de Marsin'],
+    korostukset: ['Victor Lustig', 'Champ de Mars|Champ de Mars'],
     nappi: 'Torni, jonka piti seistä vain kaksikymmentä vuotta',
     laudat: {
       maailmankartta: { x: 5909.8, y: 1439.5 },
@@ -709,85 +657,95 @@ export const FOKUSKOHTEET_FRA = [
     lahde: 'Matkakirjan oma teksti · lähteinä Mental Floss, Ripley\'s, Today I Found Out ja The Hustle (Lustig), Snippets of Paris, '
       + 'Science News Explores, Architizer ja Mental Floss (torni) sekä introducingparis.com ja en-Wikipedia "Champ de Mars" '
       + '(tarkistettu 17.11.2026).',
-    otsikko: 'Eiffel-torni 1925 — myyty romuksi',
+    otsikko: 'Torni, joka myytiin romuksi',
+    aanikansio: 'eiffel/v2',
     jaksot: [
-      // Noston alku: kertojan nimi ja esittely ennen isoisän lausetta (omistaja 19.23 F; sama kuin Tuileries).
-      { osa: 'nimi', teksti: 'Eiffel-torni.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
       {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Mittasin tänään Champ de Marsin askelin. Se on sotilaiden harjoituskenttä, '
-          + 'tasainen kuin pöytä.',
-        // Koukulla ei ole kuvaa (KK 17.11.2026 21.57): kenttää ennen tornia ei löytynyt; ei paikkamerkkiä pelaajalle.
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
+        osa: 'tapahtuma',
+        aanite: 'kertoja-1-jakso1',
+        kuva: 'rakenteilla',
+        teksti: 'Eiffel-torni rakennettiin seisomaan vain kaksikymmentä vuotta, ja kerran huijari myi sen '
+          + 'romuksi. Ennen tornia paikalla oli Champ de Mars, sotilaiden harjoituskenttä.',
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Neljätoista vuotta myöhemmin kentälle alettiin rakentaa rautatornia. Se koottiin tuhansista osista, '
-          + 'jotka työmiehet niittasivat yhteen yhä korkeammalla. Moni pariisilainen vihasi tornia, '
-          + 'ja sen piti seistä vain kaksikymmentä vuotta.',
+        aanite: 'kertoja-2-jakso2',
         kuva: 'rakenteilla',
-        lisakuva: { kuva: 'niittaus', kohta: 'työmiehet niittasivat yhteen' },
+        teksti: 'Vuonna 1887 kentälle alettiin koota rautatornia maailmannäyttelyä varten. Työmiehet niittasivat '
+          + 'tuhansia osia yhteen yhä korkeammalla. Moni pariisilainen vastusti tornia, mutta vuonna 1889 se '
+          + 'oli valmis.',
         vuodet: [
-          { vuosi: '1887', selite: 'taiteilijavetoomus', kohta: 'vihasi tornia' },
-          { vuosi: '1889', selite: 'torni valmis' },
+          { vuosi: '1887', selite: 'rakentaminen alkaa', kohta: 'Vuonna 1887' },
+          { vuosi: '1889', selite: 'torni valmis', kohta: 'vuonna 1889' },
         ],
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Kaksikymmentä vuotta kului, mutta kukaan ei purkanut tornia. Sen huipulla oli radioantenni, '
-          + 'ja armeijalle siitä oli niin paljon hyötyä, että torni sai jäädä.',
-        kuva: 'photochrom1900',
-        vuodet: [{ vuosi: '1909', selite: 'tornin purkuaika' }],
+        aanite: 'kertoja-3-jakso3',
+        kuva: 'nayttely1889',
+        teksti: 'Kaksikymmentä vuotta kului, mutta kukaan ei purkanut tornia. Sen huipulla oli radioantenni, ja '
+          + 'armeijalle siitä oli niin paljon hyötyä, että torni sai jäädä.',
       },
       {
         osa: 'kaanne',
+        aanite: 'kertoja-4-jakso4',
+        kuva: 'lustig',
         teksti: 'Vuonna 1925 huijari Victor Lustig luki lehdestä, että tornin kunnossapito on kallista. '
           + 'Väärennetyin virkapaperein hän esiintyi ministeriön apulaisjohtajana ja myi muka tornin '
-          + 'romukauppiaalle, joka maksoi hänelle myös lahjuksen. Kauppias häpesi eikä ilmoittanut '
-          + 'poliisille, joten Lustig palasi ja yritti uudestaan.',
-        kuva: 'lustig',
-        vuodet: [{ vuosi: '1925', selite: 'Lustigin huijaus', kohta: 'Vuonna 1925' }],
+          + 'romukauppiaalle. Kauppias häpesi eikä ilmoittanut poliisille, joten Lustig palasi ja yritti '
+          + 'uudestaan.',
+        vuodet: [
+          { vuosi: '1925', selite: 'Lustigin huijaus', kohta: 'Vuonna 1925' },
+        ],
       },
       {
         osa: 'tanaan',
-        teksti: 'Torni seisoo yhä, ja se maalataan uudelleen noin seitsemän vuoden välein. '
-          + 'Kenttä, jonka isoisäsi mittasi, on nykyään puisto tornin jalalla. Tornin ensimmäisen kerroksen '
-          + 'alle on kirjoitettu 72 ranskalaisen tiedemiehen ja insinöörin nimeä kullatuin kirjaimin.',
+        aanite: 'kertoja-5-jakso5',
         kuva: 'nykyinen',
+        teksti: 'Torni seisoo yhä. Vanha harjoituskenttä on nykyään puisto sen jalalla, ja ensimmäisen kerroksen '
+          + 'alle on kirjoitettu kullatuin kirjaimin 72 ranskalaisen tiedemiehen ja insinöörin nimeä.',
       },
     ],
     jaksokuvat: {
-      rakenteilla: {
-        tiedosto: 'Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg',
-        laji: 'valokuva',
-        lyhyt: 'Torni rakenteilla vuonna 1888',
-        lahde: 'Louis-Émile Durandelle 1888, Wikimedia Commons (PD)',
-      },
-      niittaus: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/historian-hetket/hetki-eiffel-torni-1888-lahi-photo-v4.jpg',
-        laji: 'havainnekuva',
-        lyhyt: 'Niittaajat tornin työmaalla',
-        lahde: 'Matkakirjan havainnekuva. Faktat: Eiffel Tower official site — history, tarkistettu 5.9.2026.',
-      },
-      photochrom1900: {
-        tiedosto: 'Eiffel Tower, full-view looking toward the Trocadero, Exposition Universal, 1900, Paris, France.jpg',
-        laji: 'valokuva',
-        lyhyt: 'Eiffel-torni noin vuonna 1900',
-        lahde: 'Library of Congress, Wikimedia Commons (PD)',
-      },
       lustig: {
-        osoite: 'assets/kartat/nostot/nosto-lustig-eiffel-loistoaika.webp',
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-eiffel-torni-4-lustig-1200.jpg',
         laji: 'havainnekuva',
-        lyhyt: 'Huijaus hotellin salongissa',
-        lahde: 'Matkakirjan havainnekuva: hetki, jona torni myytiin',
+        lyhyt: 'Hotellin salongissa neuvotellaan tornin kaupasta, ikkunasta näkyy Eiffel-torni',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Salongin asettelu on rekonstruktio; viitteinä Hôtel de Crillonin salonki, Eiffel-tornin rakenne ja aikakauden asu (Wikimedia Commons, public domain ja CC0)',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      rakenteilla: {
+        osoite: 'https://media.matkakirja.app/kuvat/eiffel-torni-rakenteilla.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Eiffel-torni rakenteilla 1888',
+        lahde: 'Neurdein, 1888, Wikimedia Commons (public domain), rajattu',
+        tekija: 'Neurdein',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      nayttely1889: {
+        osoite: 'https://media.matkakirja.app/kuvat/eiffel-torni-nayttely1889.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Eiffel-torni ja Champ de Mars näyttelyssä 1889',
+        lahde: 'Tuntematon valokuvaaja, 1889, Wikimedia Commons (public domain), rajattu',
+        tekija: 'Tuntematon valokuvaaja',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
       },
       nykyinen: {
-        tiedosto: 'Eiffel Tower from Champ-de-Mars, Paris 5 February 2019.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/eiffel-torni-nykyinen.jpg',
         laji: 'valokuva',
-        lyhyt: 'Eiffel-torni Champ de Marsilta',
-        lahde: 'Alexandre Prévot, Wikimedia Commons (CC BY-SA 2.0)',
+        lyhyt: 'Eiffel-torni ja Champ de Mars ylhäältä katsottuna',
+        lahde: 'Carlos Delgado, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+        tekija: 'Carlos Delgado',
+        lisenssi: 'CC BY-SA 3.0',
+        leveys: 1200,
+        korkeus: 800,
       },
     },
     // Yksi kysymys (vanhasta Lustig-kortista): vastaus on jaksossa 5, eikä mikään näkyvä ennen sitä paljasta sitä.
@@ -829,37 +787,34 @@ export const FOKUSKOHTEET_FRA = [
     // teksti lasketaan jaksoista tiedoston lopussa.
     lahde: 'Matkakirjan oma teksti · lähteinä Château de Versailles, Hérodote, History Is Now, HistorySkills ja '
       + 'Sortiraparis (tarkistettu 17.11.2026).',
-    otsikko: 'Kaulanauha 1785 — huijaus kuningattaren nimissä',
-    /*
-     * Äänitteitä ei ole vielä: `aanikansio` ja jaksojen `aanite` lisätään, kun Äänittäjä on
-     * äänittänyt (äänitysjonon rivit ovat data/aanitysjono.tsv:ssä). Siihen asti jaksot
-     * kuuluvat suoratoistona.
-     */
+    otsikko: 'Kappeli ja kuningattaren kaulanauha',
+    aanikansio: 'sainte-chapelle/v2',
     jaksot: [
-      { osa: 'nimi', teksti: 'Sainte-Chapelle.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
       {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Löysin Sainte-Chapellen oikeuspalatsin pihalta. '
-          + 'Ikkunat ovat niin täynnä pieniä kuvia, että luovutin niiden laskemisen.',
+        osa: 'tapahtuma',
+        aanite: 'kertoja-1-jakso1',
         kuva: 'piha',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
+        teksti: 'Sainte-Chapelle on kappeli Cité-saaren palatsin pihalla. Kuningas Ludvig IX rakennutti sen '
+          + 'säilyttämään Kristuksen orjantappurakruunua, ja se vihittiin vuonna 1248. Samassa palatsissa '
+          + 'ratkaistiin kuningattaren kaulanauhajuttu.',
+        vuodet: [
+          { vuosi: '1248', selite: 'kappeli vihitään', kohta: 'vuonna 1248' },
+        ],
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Kuninkaan jalokivikauppiaat tekivät timanttikaulanauhan, jossa oli lähes 650 kiveä. '
-          + 'Hinta oli 1,6 miljoonaa livreä, ja Marie Antoinette kieltäytyi ostamasta sitä. '
-          + 'Huijari Jeanne de La Motte sai kardinaali de Rohanin uskomaan, että kuningatar halusi nauhan salaa.',
-        kuva: 'nauha',
-        lisakuva: { kuva: 'juoni', kohta: 'Huijari Jeanne de La Motte' },
+        aanite: 'kertoja-2-jakso2',
+        teksti: '1770-luvulla jalokivikauppiaat tekivät timanttikaulanauhan. Marie Antoinette kieltäytyi '
+          + 'ostamasta sitä, mutta huijari Jeanne de La Motte sai kardinaali de Rohanin uskomaan, että '
+          + 'kuningatar halusi nauhan salaa.',
       },
       {
         osa: 'tapahtuma',
+        aanite: 'kertoja-3-jakso3',
+        kuva: 'kaulanauha',
         teksti: 'Elokuussa 1784 kardinaali tapasi Versailles\'n puistossa naisen, jonka hän luuli kuningattareksi. '
-          + 'Alkuvuodesta 1785 hän sai nauhan kauppiailta ja luovutti sen Jeannelle. Kun kauppiaat '
-          + 'pyysivät maksua, kuningatar vaati selvitystä, ja kardinaali pidätettiin.',
-        kuva: 'rohan',
+          + 'Alkuvuodesta 1785 hän sai nauhan kauppiailta ja luovutti sen Jeannelle. Kun kauppiaat pyysivät '
+          + 'maksua, kuningatar vaati selvitystä, ja kardinaali pidätettiin.',
         vuodet: [
           { vuosi: '1784', selite: 'yöllinen tapaaminen', kohta: 'Elokuussa 1784' },
           { vuosi: '1785', selite: 'nauha luovutetaan', kohta: 'Alkuvuodesta 1785' },
@@ -867,18 +822,20 @@ export const FOKUSKOHTEET_FRA = [
       },
       {
         osa: 'kaanne',
-        teksti: 'Oikeudenkäynti pidettiin Pariisin parlamentissa, joka istui Cité-saaren palatsissa. '
-          + 'Toukokuussa 1786 kardinaali vapautettiin. Jeanne leimattiin varkaaksi ja vietiin vankilaan. '
-          + 'Timantit oli jo myyty, moni niistä Lontoossa, ja kuningattaren maine kärsi pahasti.',
-        kuva: 'viuhka',
-        vuodet: [{ vuosi: '1786', selite: 'Rohan vapautetaan', kohta: 'Toukokuussa 1786' }],
+        aanite: 'kertoja-4-jakso4',
+        kuva: 'parlamentti',
+        teksti: 'Oikeudenkäynti pidettiin Pariisin parlamentissa. Toukokuussa 1786 kardinaali vapautettiin, ja '
+          + 'Jeanne leimattiin varkaaksi ja vietiin vankilaan. Kuningattaren maine kärsi.',
+        vuodet: [
+          { vuosi: '1786', selite: 'Rohan vapautetaan', kohta: 'Toukokuussa 1786' },
+        ],
       },
       {
         osa: 'tanaan',
-        teksti: 'Sainte-Chapelle on yhä saman palatsin pihalla. Kuningas Ludvig IX rakennutti sen 1240-luvulla '
-          + 'säilyttämään Kristuksen orjantappurakruunua. Ikkunoissa on yli tuhat kohtausta, ja kappeliin '
-          + 'mennään turvatarkastuksen kautta.',
+        aanite: 'kertoja-5-jakso5',
         kuva: 'ikkunat',
+        teksti: 'Sainte-Chapelle on yhä saman palatsin pihalla. Sen ikkunoissa on yli tuhat kohtausta, ja '
+          + 'kappeliin mennään turvatarkastuksen kautta.',
       },
     ],
     /*
@@ -886,42 +843,45 @@ export const FOKUSKOHTEET_FRA = [
      * ämpärikuvasta, muut Commonsin vapaita kuvia (lisenssit luettu 17.11.2026).
      */
     jaksokuvat: {
-      piha: {
-        tiedosto: 'Paris Sainte Chapelle East View 02.JPG',
-        laji: 'valokuva',
-        lyhyt: 'Sainte-Chapellen torni oikeuspalatsin rakennusten yllä',
-        lahde: 'Uoaei1, Wikimedia Commons (CC BY-SA 4.0)',
-      },
-      nauha: {
-        tiedosto: 'Collier de la Reine.jpg',
-        laji: 'valokuva',
-        lyhyt: 'Kuningattaren kaulanauhan jäljitelmä Breteuilin linnassa',
-        lahde: 'Château de Breteuil, Wikimedia Commons (CC BY-SA 3.0); kuvassa on jäljitelmä, alkuperäinen on kadonnut',
-      },
-      juoni: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/kuvajono/skandaali-kaulanauhajuttu-1785-photo-v1.jpg',
+      parlamentti: {
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-sainte-chapelle-4-parlamentti-1200.jpg',
         laji: 'havainnekuva',
-        lyhyt: 'Huijarin juoni kuningattaren nimissä',
-        lahde: 'Tekoälyllä tuotettu havainnekuva. Faktat: Château de Versailles — L\'affaire du collier de la Reine; '
-          + 'oppipojan kohtaus on dramatisoitu.',
+        lyhyt: 'Pariisin parlamentin istuntosali, ikkunasta näkyy kappelin torni',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Tornin näkyminen ikkunasta on sommitteluratkaisu; viitteinä Carnavalet\'n istuntosalin piirros (CC0) ja Château de Versailles',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
       },
-      rohan: {
-        tiedosto: 'Cardinal Rohan2.jpg',
-        laji: 'maalaus',
-        lyhyt: 'Kardinaali de Rohan',
-        lahde: 'Tuntematon taidemaalari, 1700-luku, Wikimedia Commons (public domain)',
+      kaulanauha: {
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-sainte-chapelle-2-kaulanauha-1200.jpg',
+        laji: 'havainnekuva',
+        lyhyt: 'Yöllinen kuja Versailles\'n puistossa, kaukana kaksi hahmoa',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Kuja on havainnollistettu, ei pohjapiirroksen kopio; viitteinä Bosquet de la Reine (Wikimedia Commons, CC BY-SA 3.0) ja Château de Versailles',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
       },
-      viuhka: {
-        tiedosto: 'L\'Affaire du Collier de la Reine, EV0120.jpg',
-        laji: 'valokuva',
-        lyhyt: 'Viuhka, jossa on kaulanauhajutun henkilöiden muotokuvat',
-        lahde: 'Tuntematon tekijä, 1700-luku, Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0)',
+      piha: {
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-sainte-chapelle-1-piha-1200.jpg',
+        laji: 'havainnekuva',
+        lyhyt: 'Sainte-Chapelle palatsin pihalla',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Rekonstruktio; viitteinä Martinetin 1780-luvun näkymät sekä kappelin rungon valokuvat (Wikimedia Commons, public domain, CC0 ja CC BY-SA 4.0), Centre des monuments nationaux',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
       },
       ikkunat: {
-        tiedosto: 'Sainte-Chapelle, Paris, upper chapel windows.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/sainte-chapelle-ikkunat.jpg',
         laji: 'valokuva',
         lyhyt: 'Yläkappelin lasimaalaukset',
-        lahde: 'Gerda Arendt, Wikimedia Commons (CC0)',
+        lahde: 'Gerda Arendt, Wikimedia Commons (CC0), rajattu',
+        tekija: 'Gerda Arendt',
+        lisenssi: 'CC0',
+        leveys: 1200,
+        korkeus: 800,
       },
     },
     visa: {
@@ -967,55 +927,52 @@ export const FOKUSKOHTEET_FRA = [
     // teksti lasketaan jaksoista tiedoston lopussa.
     lahde: 'Matkakirjan oma teksti · lähteinä AIP, History.com, Science Museum Group, Paris.fr ja Institut Curie '
       + '(tarkistettu 18.11.2026).',
-    otsikko: 'Curie 1898 — hohtava alkuaine',
-    /*
-     * Äänitteitä ei ole vielä: `aanikansio` ja jaksojen `aanite` lisätään, kun Äänittäjä on
-     * äänittänyt (äänitysjonon rivit ovat data/aanitysjono.tsv:ssä). Siihen asti jaksot
-     * kuuluvat suoratoistona.
-     */
+    otsikko: 'Vaja, jossa radium hohti',
+    aanikansio: 'curie/v2',
     jaksot: [
-      { osa: 'nimi', teksti: 'Curien vaja.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-      {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Eksyin tänään Latinalaiskortteliin. '
-          + 'Kaduilla käveli opiskelijoita, ja jokaisella oli kirjoja kainalossa.',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
-      },
       {
         osa: 'tapahtuma',
-        teksti: 'Marie ja Pierre Curie tutkivat uraanimalmin sisältämää säteilyä. '
-          + 'Heinäkuussa 1898 he ilmoittivat löytäneensä uuden alkuaineen. '
-          + 'He nimesivät sen Marien kotimaan Puolan mukaan poloniumiksi. '
-          + 'Joulukuussa he ilmoittivat toisen, radiumin.',
-        kuva: 'marie',
-        vuodet: [{ vuosi: '1898', selite: 'löytö ilmoitettu', kohta: 'Heinäkuussa 1898' }],
-      },
-      {
-        osa: 'tapahtuma',
-        teksti: 'Pelkkä ilmoitus ei riittänyt, vaan alkuaine piti saada puhtaana erilleen malmista. '
-          + 'Työ tehtiin koulun pihan toisella puolella olevassa vajassa, joka oli ennen ollut ruumiinavaussali. '
-          + 'Vaja oli huonosti tuuletettu eikä pitänyt sadetta, ja malmia kului tonneittain.',
+        aanite: 'kertoja-1-jakso1',
         kuva: 'vaja',
+        teksti: 'Curien vaja oli Pariisin fysiikan ja kemian koulun pihalla seissyt vaja, jossa Marie ja Pierre '
+          + 'Curie eristivät radiumin. Se oli ennen ollut ruumiinavaussali.',
+      },
+      {
+        osa: 'tapahtuma',
+        aanite: 'kertoja-2-jakso2',
+        teksti: 'Marie ja Pierre Curie tutkivat uraanimalmin sisältämää säteilyä. Heinäkuussa 1898 he ilmoittivat '
+          + 'löytäneensä uuden alkuaineen. He nimesivät sen Marien kotimaan Puolan mukaan poloniumiksi. '
+          + 'Joulukuussa he ilmoittivat toisen, radiumin.',
+        vuodet: [
+          { vuosi: '1898', selite: 'löytö ilmoitettu', kohta: 'Heinäkuussa 1898' },
+        ],
+      },
+      {
+        osa: 'tapahtuma',
+        aanite: 'kertoja-3-jakso3',
+        kuva: 'radiumtyo',
+        teksti: 'Pelkkä ilmoitus ei riittänyt, vaan alkuaine piti saada puhtaana erilleen malmista. Vaja oli '
+          + 'huonosti tuuletettu eikä pitänyt sadetta, ja malmia kului tonneittain.',
       },
       {
         osa: 'kaanne',
-        teksti: 'Työ vei yli kolme vuotta, ja lopulta heillä oli kymmenesosagramma puhdasta radiumkloridia. '
-          + 'Iltaisin radium hohti pimeässä, ja Curiet ihailivat sitä. '
-          + 'Marie sai fysiikan Nobelin Pierren ja Henri Becquerelin kanssa ja myöhemmin kemian Nobelin yksin.',
-        kuva: 'laboratorio',
+        aanite: 'kertoja-4-jakso4',
+        kuva: 'hohto',
+        teksti: 'Työ vei yli kolme vuotta, ja vuonna 1902 heillä oli kymmenesosagramma puhdasta radiumkloridia. '
+          + 'Iltaisin radium hohti pimeässä, ja Curiet ihailivat sitä. Marie sai fysiikan Nobelin vuonna 1903 '
+          + 'Pierren ja Henri Becquerelin kanssa ja kemian Nobelin vuonna 1911 yksin.',
         vuodet: [
-          { vuosi: '1902', selite: 'radiumkloridi', kohta: 'kymmenesosagramma' },
-          { vuosi: '1903', selite: 'fysiikan Nobel', kohta: 'fysiikan Nobelin' },
-          { vuosi: '1911', selite: 'kemian Nobel', kohta: 'kemian Nobelin' },
+          { vuosi: '1902', selite: 'radiumkloridi', kohta: 'vuonna 1902' },
+          { vuosi: '1903', selite: 'fysiikan Nobel', kohta: 'vuonna 1903' },
+          { vuosi: '1911', selite: 'kemian Nobel', kohta: 'vuonna 1911' },
         ],
       },
       {
         osa: 'tanaan',
-        teksti: 'Koulun seinässä on laatta, joka kertoo löydöstä. '
-          + 'Marien myöhempi laboratorio on lähellä Curie-museona.',
+        aanite: 'kertoja-5-jakso5',
         kuva: 'laatta',
+        teksti: 'Koulun seinässä on laatta, joka kertoo löydöstä. Marien myöhempi laboratorio on lähellä '
+          + 'Curie-museona.',
       },
     ],
     /*
@@ -1024,29 +981,45 @@ export const FOKUSKOHTEET_FRA = [
      * Viimeinen kuva on aito nykyvalokuva.
      */
     jaksokuvat: {
-      marie: {
-        tiedosto: 'Marie Curie c. 1898.jpg',
-        laji: 'valokuva',
-        lyhyt: 'Marie Curie noin 1898',
-        lahde: 'Tuntematon valokuvaaja, noin 1898, Wikimedia Commons (public domain)',
+      hohto: {
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-curie-1898-4-hohto-1200.jpg',
+        laji: 'havainnekuva',
+        lyhyt: 'Hämärä vaja, pöydällä pulloja ja putkia, jotka hohtavat himmeästi',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Haalea sinivihreä hohto on kuvituksen tulkinta; viitteinä AIP (Marie Curien muistelmat) ja Wikimedia Commons (public domain)',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      radiumtyo: {
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-curie-1898-2-radiumtyo-1200.jpg',
+        laji: 'havainnekuva',
+        lyhyt: 'Marie ja Pierre Curie työssä vajassa, jonka katto vuotaa',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Rekonstruktio; työtilan ja asujen viitteinä Wikimedia Commons (public domain), AIP (Marie Curien muistelmat)',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
       },
       vaja: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/historian-hetket/hetki-marie-curie-hangaari-1898-kauko-photo-v4.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-curie-1898-1-vaja-1200.jpg',
         laji: 'havainnekuva',
-        lyhyt: 'Curien laboratorio oli pihavaja',
-        lahde: 'Tekoälyllä tuotettu havainnekuva. Faktat: AIP ja Paris.fr; vajan sisustus on dramatisoitu.',
-      },
-      laboratorio: {
-        tiedosto: 'Maria Skłodowska-Curie i Pierre Curie w laboratorium (1900).jpg',
-        laji: 'valokuva',
-        lyhyt: 'Marie ja Pierre Curie laboratoriossa noin 1900',
-        lahde: 'Tuntematon valokuvaaja, noin 1900, Wikimedia Commons (public domain)',
+        lyhyt: 'Curien työtilana toiminut pihavaja koulun pihalla',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Vajan julkisivu on rekonstruktio; viitteinä AIP (Marie Curien muistelmat) ja Wikimedia Commons (public domain), Musée Curien arkistokuvaa ei käytetty',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
+        leveys: 1200,
+        korkeus: 800,
       },
       laatta: {
-        tiedosto: 'Plaque - Location de découvert du radium - rue Pierre Brossolette, Paris 5.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/curie-1898-laatta.jpg',
         laji: 'valokuva',
         lyhyt: 'Laatta kertoo radiumin löydöstä koulun seinässä',
-        lahde: 'Monceau from San Antonio, Wikimedia Commons (CC BY 2.0)',
+        lahde: 'Monceau from San Antonio, Wikimedia Commons (CC BY 2.0), rajattu',
+        tekija: 'Monceau from San Antonio',
+        lisenssi: 'CC BY 2.0',
+        leveys: 1200,
+        korkeus: 800,
       },
     },
     /*
@@ -1094,49 +1067,60 @@ export const FOKUSKOHTEET_FRA = [
     // teksti lasketaan jaksoista tiedoston lopussa.
     lahde: 'Matkakirjan oma teksti · lähteinä Hérodote, Paris ZigZag, Guinness World Records, '
       + 'Science and Media Museum, Google Arts & Culture ja Un jour de plus à Paris (tarkistettu 18.11.2026).',
-    otsikko: 'Lumière 1895 — kuvat alkavat liikkua',
+    otsikko: 'Ilta, jona kuvat alkoivat liikkua',
     /*
      * Äänitteitä ei ole vielä: `aanikansio` ja jaksojen `aanite` lisätään, kun Äänittäjä on
      * äänittänyt (äänitysjonon rivit ovat data/aanitysjono.tsv:ssä). Siihen asti jaksot
      * kuuluvat suoratoistona.
      */
+    aanikansio: 'lumiere-1895/v2',
     jaksot: [
-      { osa: 'nimi', teksti: 'Grand Café.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
       {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Kävelin tänään Capucines-bulevardia pitkin. '
-          + 'Ihmisiä oli niin paljon, että jouduin astumaan kadulle.',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
+        osa: 'tapahtuma',
+        aanite: 'kertoja-1-jakso1',
+        kuva: 'bulevardi',
+        teksti: 'Grand Café oli kahvila Capucines-bulevardilla Pariisissa, ja sen kellarissa maksava yleisö '
+          + 'katsoi Lumièren veljesten elokuvaa.',
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Lumièren veljekset patentoivat keksintönsä helmikuussa 1895. '
-          + 'Laite oli kamera ja projektori yhdessä, ja sillä kuvattu filmi oli noin minuutin pituinen.',
-        kuva: 'veljekset',
-        vuodet: [{ vuosi: '1895', selite: 'patentti', kohta: 'helmikuussa 1895' }],
+        aanite: 'kertoja-2-jakso2',
+        kuva: 'portti',
+        teksti: 'Lumièren veljekset patentoivat keksintönsä helmikuussa 1895. Laite oli kamera ja projektori '
+          + 'yhdessä, ja sillä kuvattu filmi oli noin minuutin pituinen.',
+        vuodet: [
+          { vuosi: '1895', selite: 'patentti', kohta: 'helmikuussa 1895' },
+        ],
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Saman vuoden joulukuun 28. päivänä Grand Cafén kellarisalissa Capucines-bulevardilla '
-          + 'pidettiin maksullinen näytös. Lippu maksoi frangin, ja illalla katsojia oli vain kolmisenkymmentä. '
-          + 'Valkokankaalla Lumièren tehtaan portti Lyonissa aukesi, ja työläiset kävelivät ulos.',
-        kuva: 'juliste',
-        vuodet: [{ vuosi: '1895', selite: 'Grand Cafén näytös', kohta: 'joulukuun 28. päivänä' }],
+        aanite: 'kertoja-3-jakso3',
+        kuva: 'portti',
+        teksti: 'Joulukuun 28. päivänä 1895 Grand Cafén kellarisalissa pidettiin maksullinen näytös. Lippu maksoi '
+          + 'frangin, ja illalla katsojia oli vain kolmisenkymmentä. Valkokankaalla Lumièren tehtaan portti '
+          + 'Lyonissa aukesi, ja työläiset kävelivät ulos.',
+        vuodet: [
+          { vuosi: '1895', selite: 'Grand Cafén näytös', kohta: 'päivänä 1895' },
+        ],
       },
       {
         osa: 'kaanne',
-        teksti: 'Kutsuvieraiden joukossa oli taikuri Georges Méliès. Hän halusi ostaa laitteen, '
-          + 'mutta Lumièret eivät myyneet sitä. Puhe levisi, ja kadulle syntyi jono. '
-          + 'Méliès alkoi tehdä omia elokuviaan.',
+        aanite: 'kertoja-4-jakso4',
         kuva: 'melies',
+        teksti: 'Kutsuvieraiden joukossa oli taikuri Georges Méliès. Hän halusi ostaa laitteen, mutta Lumièret '
+          + 'eivät myyneet sitä. Puhe levisi, ja kadulle syntyi jono. Méliès alkoi tehdä omia elokuviaan: '
+          + 'ensimmäisen hän teki vuonna 1896 ja Matkan kuuhun vuonna 1902.',
+        vuodet: [
+          { vuosi: '1896', selite: 'Mélièsin elokuva', kohta: 'vuonna 1896' },
+          { vuosi: '1902', selite: 'Matka kuuhun', kohta: 'vuonna 1902' },
+        ],
       },
       {
         osa: 'tanaan',
-        teksti: 'Grand Cafén paikalla on nykyään Hôtel Scribe. '
-          + 'Sen ravintoloiden sisäänkäynnillä on laatta, joka kertoo näytöksestä.',
-        kuva: 'laatta',
+        aanite: 'kertoja-5-jakso5',
+        kuva: 'scribe',
+        teksti: 'Grand Cafén paikalla on nykyään Hôtel Scribe. Sen ravintoloiden sisäänkäynnillä on laatta, joka '
+          + 'kertoo näytöksestä.',
       },
     ],
     /*
@@ -1144,30 +1128,45 @@ export const FOKUSKOHTEET_FRA = [
      * ämpärikuvasta, muut Commonsin vapaita kuvia. Viimeinen kuva on aito nykyvalokuva.
      */
     jaksokuvat: {
-      veljekset: {
-        tiedosto: 'Fratelli Lumiere.jpg',
+      bulevardi: {
+        osoite: 'https://media.matkakirja.app/kuvat/lumiere-1895-bulevardi.jpg',
         laji: 'valokuva',
-        lyhyt: 'Auguste ja Louis Lumière noin 1895',
-        lahde: 'Wikimedia Commons (public domain)',
+        lyhyt: 'Capucines-bulevardi 1890-luvulla, Café de la Paix oikealla',
+        lahde: 'Tuntematon valokuvaaja, Wikimedia Commons (Public domain), rajattu',
+        tekija: 'Tuntematon kuvaaja',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
       },
-      juliste: {
-        tiedosto: 'Cinematograph Lumiere advertisement 1895.jpg',
+      portti: {
+        osoite: 'https://media.matkakirja.app/kuvat/lumiere-1895-portti.jpg',
         laji: 'valokuva',
-        lyhyt: 'Lumièren Cinématographen mainos 1895',
-        lahde: 'Cinématographe Lumièren mainos 1895, Wikimedia Commons (public domain)',
+        lyhyt: 'Ruutu Lumièren tehtaan elokuvasta',
+        lahde: 'Louis Lumière (ruutu elokuvasta), Wikimedia Commons (Public domain), rajattu',
+        tekija: 'Tuntematon (Louis Lumièren elokuva)',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
       },
       melies: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/historian-hetket/hetki-lumiere-elokuva-1895-lahi-photo-v4.jpg',
-        laji: 'havainnekuva',
-        lyhyt: 'Georges Méliès katsoo, kun valkokankaalla tehtaan portti aukeaa',
-        lahde: 'Tekoälyllä tuotettu havainnekuva. Faktat: Hérodote ja Science and Media Museum; '
-          + 'Mélièsin ilme on dramatisoitu.',
-      },
-      laatta: {
-        tiedosto: 'Plaque Lumière.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/lumiere-1895-melies.jpg',
         laji: 'valokuva',
-        lyhyt: 'Laatta Boulevard des Capucinesilla kertoo näytöksestä',
-        lahde: 'Tangopaso, Wikimedia Commons (public domain)',
+        lyhyt: 'Kohtaus Mélièsin elokuvasta Matka kuuhun, 1902',
+        lahde: 'Georges Méliès, Wikimedia Commons (Public domain), rajattu',
+        tekija: 'Georges Méliès',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      scribe: {
+        osoite: 'https://media.matkakirja.app/kuvat/lumiere-1895-scribe.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Hôtel Scribe Capucines-bulevardilla nykyään',
+        lahde: 'ScareCriterion12, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'ScareCriterion12',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
     },
     /*
@@ -1213,49 +1212,50 @@ export const FOKUSKOHTEET_FRA = [
     // teksti lasketaan jaksoista tiedoston lopussa.
     lahde: 'Matkakirjan oma teksti · lähteinä Science History Institute, Encyclopedia.com, ACS, Britannica ja Google Arts & Culture '
       + '(tarkistettu 18.11.2026).',
-    otsikko: 'Lavoisier 1780 — kaikki punnittiin',
-    /*
-     * Äänitteitä ei ole vielä: `aanikansio` ja jaksojen `aanite` lisätään, kun Äänittäjä on
-     * äänittänyt (äänitysjonon rivit ovat data/aanitysjono.tsv:ssä). Siihen asti jaksot
-     * kuuluvat suoratoistona.
-     */
+    otsikko: 'Mies, joka punnitsi kaiken',
+    aanikansio: 'lavoisier-1780/v2',
     jaksot: [
-      { osa: 'nimi', teksti: 'Lavoisierin laboratorio.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-      {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Kävelin tänään Bastiljin lähellä kanavan vartta. '
-          + 'Rannassa oli niin paljon proomuja, että niiden välistä ei nähnyt vettä.',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
-      },
       {
         osa: 'tapahtuma',
-        teksti: 'Antoine Lavoisier johti Arsenaalissa ruudin valmistusta. '
-          + 'Hänen laboratorionsa oli asunnon vieressä, ja siellä hän punnitsi kaiken ennen koetta ja sen jälkeen. '
-          + 'Tuloksista hän päätteli, että ainetta on kokeen jälkeen yhtä paljon kuin ennen sitä.',
+        aanite: 'kertoja-1-jakso1',
         kuva: 'koe',
+        teksti: 'Lavoisierin laboratorio oli Arsenaalin asunnon yhteydessä Pariisissa. Antoine Lavoisier johti '
+          + 'Arsenaalissa ruudin valmistusta ja punnitsi laboratoriossaan kaiken ennen koetta ja sen jälkeen. '
+          + 'Tuloksista hän päätteli, että ainetta on kokeen jälkeen yhtä paljon kuin ennen sitä.',
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Kokeissaan hän huomasi, että palaessa aine yhtyy ilman osaan, jonka hän nimesi hapeksi. '
-          + 'Hänen vaimonsa Marie-Anne oli oppinut englantia ja käänsi ulkomaisia tutkimuksia ranskaksi. '
-          + 'Hän myös piirsi laitteet mittakaavaan, ja piirrokset ovat Lavoisierin oppikirjassa.',
-        kuva: 'laboratorio',
-        vuodet: [{ vuosi: '1789', selite: 'oppikirja', kohta: 'oppikirjassa' }],
+        aanite: 'kertoja-2-jakso2',
+        kuva: 'koe',
+        teksti: 'Vuonna 1771 Lavoisier meni naimisiin Marie-Annen kanssa. Marie-Anne oppi englantia ja käänsi '
+          + 'ulkomaisia tutkimuksia ranskaksi. Lavoisier huomasi kokeissaan, että palaessa aine yhtyy ilman '
+          + 'osaan, jonka hän nimesi hapeksi.',
+        vuodet: [
+          { vuosi: '1771', selite: 'naimisiin', kohta: 'Vuonna 1771' },
+        ],
       },
       {
-        osa: 'kaanne',
-        teksti: 'Lavoisier oli kuulunut vanhan hallinnon veronkantajiin. '
-          + 'Vallankumouksen tuomioistuin tuomitsi hänet kuolemaan, ja hänet mestattiin toukokuun 8. päivänä 1794.',
+        osa: 'tapahtuma',
+        aanite: 'kertoja-3-jakso3',
         kuva: 'david',
-        vuodet: [{ vuosi: '1794', selite: 'Lavoisier mestattiin', kohta: 'toukokuun 8. päivänä' }],
+        teksti: 'Vuonna 1788 Jacques-Louis David maalasi Lavoisierista ja Marie-Annesta muotokuvan. Marie-Annen '
+          + 'työ näkyi myös oppikirjassa: vuonna 1789 ilmestyneeseen Lavoisierin oppikirjaan hän piirsi '
+          + 'laitteiden kuvat.',
+        vuodet: [
+          { vuosi: '1788', selite: 'Davidin muotokuva', kohta: 'Vuonna 1788' },
+          { vuosi: '1789', selite: 'oppikirja', kohta: 'vuonna 1789' },
+        ],
       },
       {
         osa: 'tanaan',
-        teksti: 'Lavoisierin laboratorion välineitä on nykyään Arts et Métiers -museossa Pariisissa. '
-          + 'Ne ovat siellä esillä.',
-        kuva: 'kaasumittarit',
+        aanite: 'kertoja-4-jakso4',
+        kuva: 'valineet',
+        teksti: 'Lavoisier oli kuulunut vanhan hallinnon veronkantajiin. Vallankumouksen tuomioistuin tuomitsi '
+          + 'hänet kuolemaan, ja hänet mestattiin toukokuun 8. päivänä 1794. Lavoisierin laboratorion '
+          + 'välineitä on nykyään Arts et Métiers -museossa Pariisissa.',
+        vuodet: [
+          { vuosi: '1794', selite: 'Lavoisier mestattiin', kohta: 'päivänä 1794' },
+        ],
       },
     ],
     /*
@@ -1264,28 +1264,34 @@ export const FOKUSKOHTEET_FRA = [
      */
     jaksokuvat: {
       koe: {
-        tiedosto: 'Lavoisier experimenting on respiration Wellcome L0000145.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/lavoisier-1780-koe.jpg',
         laji: 'piirros',
-        lyhyt: 'Lavoisier mittaamassa hengitystä',
-        lahde: 'Wellcome Collection, Wikimedia Commons (CC BY 4.0)',
-      },
-      laboratorio: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/historian-hetket/hetki-lavoisier-laboratorio-1780-kauko-photo-v4.jpg',
-        laji: 'havainnekuva',
-        lyhyt: 'Lavoisierin laboratorio, havainnekuva',
-        lahde: 'Tekoälyllä tuotettu havainnekuva. Faktat: Science History Institute; laboratorion sisustus on dramatisoitu.',
+        lyhyt: 'Lavoisierin koe laboratoriossa, 1700-luvun piirros',
+        lahde: 'Wellcome Collection, Wikimedia Commons (CC BY 4.0), rajattu',
+        tekija: 'Tuntematon (Wellcome Collection)',
+        lisenssi: 'CC BY 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       david: {
-        tiedosto: 'Antoine-Laurent Lavoisier (1743–1794) and His Wife (Marie-Anne-Pierrette Paulze, 1758–1836) MET DT1992.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/lavoisier-1780-david.jpg',
         laji: 'maalaus',
-        lyhyt: 'Jacques-Louis Davidin maalaus Lavoisierista ja Marie-Annesta 1788',
-        lahde: 'Jacques-Louis David 1788, Metropolitan Museum of Art, Wikimedia Commons (CC0)',
+        lyhyt: 'Davidin maalaus Lavoisierista ja Marie-Annesta 1788',
+        lahde: 'Jacques-Louis David 1788, Wikimedia Commons (Public domain), rajattu',
+        tekija: 'Jacques-Louis David',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
       },
-      kaasumittarit: {
-        tiedosto: 'Laboratoire-de-Lavoisier.jpg',
+      valineet: {
+        osoite: 'https://media.matkakirja.app/kuvat/lavoisier-1780-valineet.jpg',
         laji: 'valokuva',
-        lyhyt: 'Lavoisierin laboratorion kaasumittareita Arts et Métiers -museossa',
-        lahde: 'Edal Anton Lefterov, Wikimedia Commons (CC BY-SA 3.0)',
+        lyhyt: 'Lavoisierin laboratorion välineitä Arts et Métiersissä',
+        lahde: 'Rama, Wikimedia Commons (CC BY-SA 2.0 fr), rajattu',
+        tekija: 'Rama',
+        lisenssi: 'CC BY-SA 2.0 fr',
+        leveys: 1200,
+        korkeus: 800,
       },
     },
     /*
@@ -1335,49 +1341,57 @@ export const FOKUSKOHTEET_FRA = [
     // teksti lasketaan jaksoista tiedoston lopussa.
     lahde: 'Matkakirjan oma teksti · lähteinä Institut Pasteur, École normale supérieure, Carl Zimmer (NYT) '
       + 'ja Encyclopædia Universalis (avatut sivut, tarkistettu 18.11.2026).',
-    otsikko: 'Pasteur — pullot pysyivät kirkkaina',
-    /*
-     * Äänitteitä ei ole vielä: `aanikansio` ja jaksojen `aanite` lisätään, kun Äänittäjä on
-     * äänittänyt (äänitysjonon rivit ovat data/aanitysjono.tsv:ssä). Siihen asti jaksot
-     * kuuluvat suoratoistona.
-     */
+    otsikko: 'Pullot, jotka pysyivät kirkkaina',
+    aanikansio: 'pasteur-1862/v2',
     jaksot: [
-      { osa: 'nimi', teksti: 'Pasteurin laboratorio.' },
-      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
       {
-        osa: 'koukku',
-        aani: 'isoisa',
-        teksti: 'Pariisi, 1873. Kävelin tänään rue d\'Ulmia pitkin. '
-          + 'Kadulla käveli muutama nuori mies, ja jokaisella oli kirja kainalossa.',
-        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
+        osa: 'tapahtuma',
+        aanite: 'kertoja-1-jakso1',
+        kuva: 'piha',
+        teksti: 'Pasteurin laboratorio oli École normale supérieuren tiloissa rue d\'Ulmilla Pariisissa. Louis '
+          + 'Pasteur tuli kouluun vuonna 1857 tieteellisten opintojen johtajaksi.',
+        vuodet: [
+          { vuosi: '1857', selite: 'tulee kouluun', kohta: 'vuonna 1857' },
+        ],
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Louis Pasteur työskenteli École normale supérieuren laboratoriossa rue d\'Ulmilla. '
-          + 'Hän keitti lientä lasipulloissa, joiden kaula oli taivutettu joutsenen kaulan muotoon. '
-          + 'Ilma pääsi pulloon, mutta pöly jäi mutkaan.',
-        kuva: 'pullot',
-      },
-      {
-        osa: 'tapahtuma',
+        aanite: 'kertoja-2-jakso2',
+        kuva: 'pullo',
         teksti: 'Pasteurin vastustaja Félix Pouchet uskoi, että elämä voi syntyä itsestään mätänevästä aineesta. '
-          + 'Tiedeakatemia oli luvannut palkinnon sille, joka ratkaisee kiistan kokeilla. '
-          + 'Pasteur avasi pulloja jopa Alppien jäätiköllä. 1860-luvun alussa hän julkaisi tuloksensa.',
-        kuva: 'pouchet',
+          + 'Tiedeakatemia oli luvannut palkinnon sille, joka ratkaisee kiistan kokeilla.',
+      },
+      {
+        osa: 'tapahtuma',
+        aanite: 'kertoja-3-jakso3',
+        kuva: 'pullo',
+        teksti: 'Pasteur keitti lientä lasipulloissa, joiden kaula oli taivutettu joutsenen kaulan muotoon. Ilma '
+          + 'pääsi pulloon, mutta pöly jäi mutkaan, ja liemi pysyi kirkkaana. Vuonna 1860 hän vei liemipulloja '
+          + 'jopa Alppien jäätikölle, jossa ilmassa oli vain vähän pölyä.',
+        vuodet: [
+          { vuosi: '1860', selite: 'pullot jäätiköllä', kohta: 'Vuonna 1860' },
+        ],
       },
       {
         osa: 'kaanne',
-        teksti: 'Pasteur voitti kiistan. Hän osoitti myös, että käyminen on elävien mikrobien työtä. '
-          + 'Viinin tauteja hän torjui kuumentamalla viiniä, ja keksinnölle haettiin patentti 1865. '
-          + 'Menetelmää kutsutaan pastöroinniksi.',
+        aanite: 'kertoja-4-jakso4',
         kuva: 'maalaus',
-        vuodet: [{ vuosi: '1865', selite: 'pastörointipatentti', kohta: 'patentti 1865' }],
+        teksti: 'Pasteur voitti kiistan ja julkaisi tuloksensa 1860-luvun alussa. Hän osoitti myös, että käyminen '
+          + 'on elävien mikrobien työtä. Viinin tauteja hän torjui kuumentamalla viiniä, ja keksinnölle '
+          + 'haettiin patentti vuonna 1865. Menetelmää kutsutaan pastöroinniksi.',
+        vuodet: [
+          { vuosi: '1865', selite: 'pastörointipatentti', kohta: 'vuonna 1865' },
+        ],
       },
       {
         osa: 'tanaan',
-        teksti: 'École normale supérieure toimii yhä rue d\'Ulmilla Latinalaiskorttelissa. '
-          + 'Pasteur oli koulun tieteellisten opintojen johtaja ja työskenteli siellä vuosikymmeniä.',
+        aanite: 'kertoja-5-jakso5',
         kuva: 'ens',
+        teksti: 'Vuonna 1888 avattiin Institut Pasteur, joka kantaa hänen nimeään. École normale supérieure '
+          + 'toimii yhä rue d\'Ulmilla Latinalaiskorttelissa.',
+        vuodet: [
+          { vuosi: '1888', selite: 'Institut Pasteur', kohta: 'Vuonna 1888' },
+        ],
       },
     ],
     /*
@@ -1385,29 +1399,45 @@ export const FOKUSKOHTEET_FRA = [
      * Edelfeltin maalaus (Commons, PD); jaksoille 3 ja 5 Commons-kuvat (SK 18.11.2026, KK 03.32).
      */
     jaksokuvat: {
-      pullot: {
-        osoite: 'https://media.matkakirja.app/kohtaamiset/historian-hetket/hetki-pasteur-pullot-1862-lahi-photo-v4.jpg',
-        laji: 'havainnekuva',
-        lyhyt: 'Pasteurin pullot, havainnekuva',
-        lahde: 'Tekoälyllä tuotettu havainnekuva. Faktat: Institut Pasteur; laboratorion sisustus on dramatisoitu.',
+      piha: {
+        osoite: 'https://media.matkakirja.app/kuvat/pasteur-1862-piha.jpg',
+        laji: 'valokuva',
+        lyhyt: 'École normale supérieuren sisäpiha rue d\'Ulmilla',
+        lahde: 'Jan Sokol, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+        tekija: 'Jan Sokol',
+        lisenssi: 'CC BY-SA 3.0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      pullo: {
+        osoite: 'https://media.matkakirja.app/kuvat/pasteur-1862-pullo.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Joutsenkaulapullo Pasteurin kokeista',
+        lahde: 'Wellcome Collection, Wikimedia Commons (CC BY 4.0), rajattu, taustaa jatkettu',
+        tekija: 'Tuntematon (Wellcome Collection)',
+        lisenssi: 'CC BY 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       maalaus: {
-        tiedosto: 'Albert Edelfelt - Louis Pasteur - 1885.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/pasteur-1862-maalaus.jpg',
         laji: 'maalaus',
-        lyhyt: 'Albert Edelfeltin maalaus Pasteurista 1885',
-        lahde: 'Albert Edelfelt 1885, Wikimedia Commons (public domain)',
-      },
-      pouchet: {
-        tiedosto: 'Portrait of Felix-Archimede Pouchet. Wellcome M0006271.jpg',
-        laji: 'piirros',
-        lyhyt: 'Félix-Archimède Pouchet, muotokuva',
-        lahde: 'Wellcome Collection, Wikimedia Commons (CC BY 4.0)',
+        lyhyt: 'Edelfeltin maalaus Pasteurista laboratoriossa 1885',
+        lahde: 'Albert Edelfelt 1885, Wikimedia Commons (Public domain), rajattu',
+        tekija: 'Albert Edelfelt',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
       },
       ens: {
-        tiedosto: 'CF6477 Paris 5e rue Ulm ENS rwk.jpg',
+        osoite: 'https://media.matkakirja.app/kuvat/pasteur-1862-ens.jpg',
         laji: 'valokuva',
         lyhyt: 'École normale supérieuren sisäänkäynti rue d\'Ulmilla',
-        lahde: 'Mbzt, Wikimedia Commons (CC BY 4.0)',
+        lahde: 'Mbzt, Wikimedia Commons (CC BY 4.0), rajattu',
+        tekija: 'Mbzt',
+        lisenssi: 'CC BY 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
     },
     /*
@@ -1426,11 +1456,136 @@ export const FOKUSKOHTEET_FRA = [
       fakta: 'Tiedeakatemia palkitsi Pasteurin kokeet. Viinin kuumennusta kutsutaan pastöroinniksi.',
     },
   },
+  {
+    /*
+     * PALAIS GARNIER (Pariisin nostot uudella tavalla, erä 12; PT 18.11.2026). 48,8719 N / 2,3317 E — sama
+     * piste kuin kartan Palais Garnier -nähtävyys. Yksi paikka = yksi nosto: entinen nähtävyysjuttu
+     * "Palais Garnier" (nahtavyysjutut.js) on tässä jaksoina. Piaf ja Django (`nosto-pariisi-soi`) on riippumaton
+     * tarina eikä kuulu tähän juoneen (suunnitelman 1.5 kohta 4): se pysyy omana tarinanaan saman pisteen alla.
+     * Lähdeaineisto: docs/raportit/palais-garnier-nosto-teksti-20261118.md (ei pelaajalle näkyvään tekstiin).
+     */
+    id: 'palais-garnier',
+    nimi: 'Palais Garnier',
+    tyyppi: 'historia',
+    symboli: 'historia',
+    // Pulun kysymykset kolme (vastauksia ei kirjoiteta).
+    kysymykset: [
+      'Miksi Napoleon III halusi uuden oopperan?',
+      'Miksi oopperan kellariin rakennettiin säiliö?',
+      'Mitä Palais Garnierissa esitetään nykyään?',
+    ],
+    korostukset: ['Charles Garnier', 'Marc Chagall'],
+    nappi: 'Ooppera, joka odotti',
+    laudat: {
+      maailmankartta: { x: 5911.1, y: 1438.9 },
+      europe: { x: 256.0, y: 608.3 },
+    },
+    // teksti lasketaan jaksoista tiedoston lopussa.
+    lahde: 'Matkakirjan oma teksti · lähteinä napoleon.org, Pariisin oopperan sivut (operadeparis.fr), Bonjour Paris, '
+      + 'evous.fr, Visiting Paris by Yourself, Hérodote.net, Art Visit Guide ja Europe for Visitors '
+      + '(avatut sivut, tarkistettu 18.11.2026).',
+    otsikko: 'Ooppera, joka odotti',
+    aanikansio: 'palais-garnier/v2',
+    jaksot: [
+      {
+        osa: 'tapahtuma',
+        aanite: 'kertoja-1-jakso1',
+        kuva: 'piirtosali',
+        teksti: 'Palais Garnier on Pariisin oopperatalo, jonka rakentamisen sai alkuun murhayritys. Vuonna 1858 '
+          + 'keisari Napoleon III välttyi murhayritykseltä vanhan oopperan edessä. Sen jälkeen hän päätti '
+          + 'rakennuttaa uuden. Kilpailuun tuli yli sata ehdotusta, ja voittajaksi valittiin nuori, '
+          + 'tuntematon arkkitehti Charles Garnier.',
+        vuodet: [
+          { vuosi: '1858', selite: 'murhayritys', kohta: 'Vuonna 1858' },
+        ],
+      },
+      {
+        osa: 'tapahtuma',
+        aanite: 'kertoja-2-jakso2',
+        kuva: 'tyomaa',
+        teksti: 'Kun työmaalla kaivettiin perustuksia, maasta nousi pohjavettä. Garnier rakennutti kellariin '
+          + 'vesitiiviin betonisäiliön. Vuonna 1870 alkanut sota ja Pariisin kommuuni pysäyttivät '
+          + 'rakentamisen.',
+        vuodet: [
+          { vuosi: '1870', selite: 'sota alkaa', kohta: 'Vuonna 1870' },
+        ],
+      },
+      {
+        osa: 'kaanne',
+        aanite: 'kertoja-3-jakso3',
+        kuva: 'palo',
+        teksti: 'Syksyllä 1873 vanha oopperatalo paloi. Palon jälkeen Garnierin työmaa sai jatkua, ja uusi talo '
+          + 'valmistui alle kahdessa vuodessa.',
+        vuodet: [
+          { vuosi: '1873', selite: 'vanha ooppera paloi', kohta: 'Syksyllä 1873' },
+        ],
+      },
+      {
+        osa: 'tanaan',
+        aanite: 'kertoja-4-jakso4',
+        kuva: 'portaikko',
+        teksti: 'Talo avattiin tammikuussa 1875, ja Garnier joutui maksamaan paikkansa avajaisissa itse. Nykyään '
+          + 'talossa esitetään yhä balettia, ja katsomon katon on maalannut Marc Chagall vuonna 1964.',
+        vuodet: [
+          { vuosi: '1875', selite: 'talo avattiin', kohta: 'tammikuussa 1875' },
+          { vuosi: '1964', selite: 'kattomaalaus', kohta: 'vuonna 1964' },
+        ],
+      },
+    ],
+    jaksokuvat: {
+      piirtosali: {
+        osoite: 'https://media.matkakirja.app/kuvat/palais-garnier-piirtosali.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Arkkitehdit Garnierin piirtosalissa',
+        lahde: 'Louis-Émile Durandelle, Metropolitan Museum of Art, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        tekija: 'Louis-Émile Durandelle',
+        lisenssi: 'CC0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      tyomaa: {
+        osoite: 'https://media.matkakirja.app/kuvat/palais-garnier-tyomaa.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Palais Garnierin työmaa 1866',
+        lahde: 'Delmaet & Durandelle 1866, Wikimedia Commons (CC0), rajattu',
+        tekija: 'Delmaet & Durandelle',
+        lisenssi: 'CC0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      palo: {
+        osoite: 'https://media.matkakirja.app/kuvat/palais-garnier-palo.jpg',
+        laji: 'piirros',
+        lyhyt: 'Vanhan oopperatalon palo rue Le Peletierillä',
+        lahde: 'Arthur Hauger (Le Monde illustré, 1873), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        tekija: 'Arthur Hauger',
+        lisenssi: 'CC0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      portaikko: {
+        osoite: 'https://media.matkakirja.app/kuvat/palais-garnier-portaikko.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Palais Garnierin pääportaikko',
+        lahde: 'Pierre André Leclercq, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'Pierre André Leclercq',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+    },
+    visa: {
+      kysymys: 'Kuka taiteilija maalasi Palais Garnierin katsomon katon 1960-luvulla?',
+      vaihtoehdot: ['Marc Chagall', 'Claude Monet', 'Pablo Picasso'],
+      oikea: 0,
+      fakta: 'Marc Chagall maalasi Palais Garnierin katsomon katon vuonna 1964.',
+    },
+  },
 ];
 
 /*
- * TUILERIES-KOE: kohteen `teksti` = jaksot kappaleina ilman nimiosaa (esittely ensin, isoisän lause
- * sen jälkeen, antaa "Kaksi vuotta aiemmin" -alulle ajan). Yksi lähde: vanha esitys, lehti
+ * TUILERIES-KOE: kohteen `teksti` = jaksot kappaleina ilman nimiosaa (vuodesta 20.11.2026 jaksoissa ei ole
+ * nimi-, esittely- eikä isoisäjaksoa). Yksi lähde: vanha esitys, lehti
  * (js/lehtinostot.js) ja Pulun konteksti lukevat saman tekstin kuin
  * jaksoesitys.
  */

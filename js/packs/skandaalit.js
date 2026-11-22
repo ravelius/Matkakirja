@@ -2186,50 +2186,89 @@ export const SKANDAALIT = {
       otsikko: 'Vrain-Lucas 1861–1870 — 27 000 väärennettyä kirjettä',
       nimio: 'Vrain-Lucas',
       vuosi: '1861–1870',
+      vuodet: [
+        { kohta: 'Vuonna 1861', vuosi: '1861', selite: 'kirjeet myyntiin' },
+        { kohta: 'Heinäkuussa 1867', vuosi: '1867', selite: 'akatemia epäilee' },
+        { kohta: 'helmikuussa 1870', vuosi: '1870', selite: 'tuomio' },
+      ],
       paikka: 'Institut de France (tiedeakatemia), Pariisi',
       lat: 48.8573, lon: 2.3372,
-      kortti: 'Kleopatra kirjoitti Julius Caesarille ranskaksi, vesileimatulle '
+      kortti: 'Vrain-Lucasin väärentämässä kirjeessä Kleopatra kirjoitti Julius Caesarille ranskaksi, vesileimatulle '
         + 'paperille — ja kuuluisa matemaatikko osti kirjeen ilomielin, ja perään kymmeniätuhansia muita. Kansallisylpeys teki ostajasta sokean: olihan '
         + 'kirjeissä todiste, että painovoima keksittiin Ranskassa. '
         + 'Tiedeakatemia ei ollut aivan yhtä ilahtunut.',
-      teksti: 'Denis Vrain-Lucas oli lakikirjuriksi kouluttautunut ranskalainen, '
-        + 'joka alkoi 1854 väärentää historiallisia asiakirjoja. Hän hankki '
-        + 'aikakauden mukaista paperia, valmisti musteensa itse ja keräsi '
-        + 'yksityiskohdat keisarillisesta kirjastosta.\n\n'
-        + 'Vuonna 1861 hän myi matemaatikko ja keräilijä Michel Chaslesille Robert '
-        + 'Boylen, Isaac Newtonin ja Blaise Pascalin kirjeitä. Yhdessä niistä '
-        + 'Pascal ilmoitti keksineensä painovoiman lait ennen Newtonia. '
-        + 'Ranskalaisen ensisijaisuus oli kaupan paras myyntipuhe, ja Chasles '
-        + 'halusi lisää.\n\n'
-        + 'Kuudentoista vuoden aikana Vrain-Lucas väärensi noin 27 000 kirjettä ja '
-        + 'asiakirjaa: Maria Magdaleenaa, Kleopatraa, Juudasta, Pontius Pilatusta, '
-        + 'Jeanne d\'Arcia, Ciceroa ja Dantea myöten — kaikki 1800-luvun ranskaksi '
-        + 'ja vesileimatulle paperille. Chasles maksoi niistä 140 000–150 000 '
-        + 'frangia.\n\n'
-        + 'Vuonna 1867 Chasles vei Pascal-kirjeet tiedeakatemialle todisteeksi. '
-        + 'Käsiala ei vastannut Pascalin varmoja kirjeitä. Kun akatemia huomautti '
-        + 'anakronismeista, Vrain-Lucas väärensi lisää kirjeitä selittämään '
-        + 'edelliset. Väittely jatkui 1868 asti, ja seuraavana vuonna hänet '
-        + 'pidätettiin. Helmikuussa 1870 Pariisin tuomioistuin antoi kaksi vuotta '
-        + 'vankeutta ja 500 frangin sakon. Chasles ei saanut rahojaan takaisin. '
-        + 'Jutulla on jälkinäytös: vuonna 2004 eräs tiedelehti julkaisi äskettäin '
-        + 'löytyneen kirjeen, jonka Vrain-Lucas oli muka kirjoittanut vankilasta '
-        + 'Chaslesille 1871 — sekin oli sepite.',
+      teksti: 'Denis Vrain-Lucas oli lakikirjurina työskennellyt ranskalainen, joka väärensi Pariisissa '
+        + 'noin 27 000 kirjettä, muun muassa Kleopatran kirjeen Caesarille. Kaikki kirjeet oli '
+        + 'kirjoitettu ranskaksi, myös Kleopatran, vaikka niiden piti olla paljon vanhempia. Hän alkoi '
+        + 'väärentää 1850-luvulla, hankki aikakauden paperia ja valmisti musteensa itse.'
+        + '\n\n'
+        + 'Vuonna 1861 hän myi kuuluisalle matemaatikolle ja keräilijälle Michel Chaslesille Boylen, '
+        + 'Newtonin ja Pascalin kirjeitä. Yhdessä niistä Pascal ilmoitti keksineensä painovoiman lait '
+        + 'ennen Newtonia, ja Chasles maksoi vuosien mittaan kaikkiaan noin 140 000 frangia.'
+        + '\n\n'
+        + 'Heinäkuussa 1867 Chasles vei Pascal-kirjeet tiedeakatemialle, mutta käsiala ei vastannut '
+        + 'Pascalin varmoja kirjeitä. Kun akatemia huomautti anakronismeista eli ajan virheistä, '
+        + 'Vrain-Lucas väärensi lisää kirjeitä selittämään edelliset.'
+        + '\n\n'
+        + 'Vrain-Lucas pidätettiin, ja helmikuussa 1870 tuomioistuin antoi hänelle kaksi vuotta '
+        + 'vankeutta. Kirjeet, joista Chasles oli maksanut omaisuuden, olivat arvottomia.',
       lahde: 'en-Wikipedia "Denis Vrain-Lucas". Tarkistettu 2.9.2026.',
-      kuva: {
-        tiedosto: 'Pascal à Galileo.jpg',
-        lyhyt: 'Vrain-Lucasin väärentämä kirje, jonka Blaise Pascal olisi muka kirjoittanut Galileille.',
-        selite: 'Vrain-Lucasin 1860-luvulla väärentämä kirje, jonka Blaise Pascal olisi muka '
-          + 'kirjoittanut Galileo Galileille Pariisissa tammikuussa 1633, yhdeksänvuotiaana — yksi Chaslesin ostamista kirjeistä.',
-        lahde: 'Denis Vrain-Lucas 1860-luku, Wikimedia Commons (PD)',
-      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/vrain-lucas-vaarennos.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Vrain-Lucasin väärentämä "muinainen" kirje',
+          selite: 'Vrain-Lucasin väärentämä "muinainen" kirje',
+          lahde: 'Denis Vrain-Lucas (väärennös, Bibliothèque nationale de France), Wikimedia Commons (Public domain), rajattu',
+          lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Vercingétorix_à_Pompée.jpg',
+          tekija: 'Denis Vrain-Lucas (väärentäjä, 1860-luku)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/tarina-vrain-lucas-2-kirjepino-1200.jpg',
+          laji: 'havainnekuva',
+          lyhyt: 'Chasles ja toinen mies tutkivat kirjepinoa työhuoneessa',
+          selite: 'Chasles ja toinen mies tutkivat kirjepinoa työhuoneessa',
+          lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Työhuoneen sisustus ja tapaamisen asettelu ovat rekonstruktio; viitteinä Bazillen ateljeemaalaus, Vrain-Lucasin väärennös ja Chaslesin muotokuva (Wikimedia Commons, public domain), BnF',
+          tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+          lisenssi: 'Matkakirjan oma',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/vrain-lucas-institut1867.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Institut de Francen sisäpiha 1860-luvun puolivälissä',
+          selite: 'Institut de Francen sisäpiha 1860-luvun puolivälissä',
+          lahde: 'Charles Marville, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Cour_de_l\'Institut,_6ème_arrondissement,_Paris,_PH809.jpg',
+          tekija: 'Charles Marville (kuvattu 1865-1868)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/vrain-lucas-institut-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Institut de France Seinen yli nykyään',
+          selite: 'Institut de France Seinen yli nykyään',
+          lahde: 'DiscoA340, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Institut_de_France_in_July_2022_2.jpg',
+          tekija: 'DiscoA340',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
       visa: {
         kysymys: 'Mikä paljasti järkevälle lukijalle Vrain-Lucasin ’Kleopatran '
           + 'kirjeet’ väärennöksiksi?',
         vaihtoehdot: [
           'Muste oli kemiallisesti uutta',
           'Kirjeet oli sinetöity väärin',
-          'Ne oli kirjoitettu 1800-luvun ranskaksi',
+          'Ne oli kirjoitettu ranskaksi',
         ],
         oikea: 2,
       },

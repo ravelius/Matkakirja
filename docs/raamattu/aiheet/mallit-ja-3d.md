@@ -5,7 +5,7 @@ TAVOITE: Pelin 3D-mallit näyttävät esikuviltaan ja kestävät katseen siltä 
 SÄÄNNÖT:
 1. Mallin esikuva on oikea kohde: muoto, osat ja mitat verrataan vapaisiin lähteisiin ennen työtä. Havainnekuvasta otetaan ulkoasu (materiaalit, värit, valo, kamera), ei paikkoja eikä mittoja. [R-7.20] [P-261020-1]
 2. Pelattava 3D-kohtaus tehdään tavoitekuvan näköiseksi. Tekijä sovittaa työn siihen omissa työkaluissaan pelin kameralla ja mittakaavahahmolla ja mittaa eron ennen tarkistusta. [R-7.20]
-3. Tripo-mallin hyväksyntä, hylkäys ja uusi otto päätetään KK:ssa ennen Tripolle kirjoittamista. [P-261105-3]
+3. Tripo-mallin hyväksyntä, hylkäys ja uusi otto päätetään KK:ssa ennen Tripolle kirjoittamista. [P-261105-3] Kun Tripo-malli ei istu kokonaisuuteen, koodilla samoista osista rakennettu malli korvaa sen ja Tripo-malli poistetaan paketista (esim. Tuileries'n palatsi Louvren osista). [P-261117-91] [P-261118-4]
 4. Hyväksytyt mallikuvat ja niiden tekotyökalu kopioidaan samassa vuorossa pysyvään talteen, ja polku kirjataan. [R-9.9]
 5. 3D-kohde on aito kappale: se näyttää ylhäältä katon ja kallistaessa sivun, seisoo maan pinnalla ilman leijuntaa ja kasvaa ja pienenee kartan mukana kuin oikea esine. [R-4.41]
 6. Lipputanko näkyy ruudun keskellä ylhäältä lähes näkymättömänä ja reunoja kohti yhä enemmän sivulta, aina radiaalisesti poispäin keskipisteestä, myös striimikartalla. [R-4.42] [R-2.216]
@@ -14,6 +14,7 @@ SÄÄNNÖT:
 9. Tarkin tarkkuustaso näytetään vain lähellä; kauempana malli on kevyempi. [R-2.196]
 10. Toistuvat osat (puut, rekvisiitta) viedään yhtenä meshinä tyyppiä kohden jaetulla materiaalilla, ja vienti tarkistetaan automaattisesti. Muistiongelma mitataan laitteella ennen korjausta. [R-6.16]
 11. Kuumailmapallokartan oma rakennus verrataan ennen luovutusta oikeaan maailmaan (kirkkaus, sävy, ulokkeet ortokuvaa vasten). Tavoite on oikea maailma, ei Googlen sävy. [R-2.94]
+12. Nykyinen Tripo-rakennus on kartalla aina, kun Wikipedia-kieliä on ≥ 25 tai se on kaupunkinsa tunnetuin ja kieliä ≥ 17; muut avattaessa. Kaikkien nykyisten pysyvyys ratkaistaan pilotin koontikuvasta. [P-261120-22]
 
 EI VIKA:
 - Pallokartalla ei ole 3D-nostoja eikä erikoismalleja; kartan merkit ovat 2D.

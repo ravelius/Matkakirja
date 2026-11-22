@@ -19,6 +19,10 @@
  * aihe kantaa sen. Hyvät lainaukset (Reagan, Reuter, Vrubel) säilyvät.
  */
 
+import { FOKUSVIRTA_PARIISI } from './fokusvirta-pariisi.js';
+
+const METRO_NOSTO = FOKUSVIRTA_PARIISI.takynostot.find((n) => n.id === 'guimardin-metro');
+
 export const NAHTAVYYSJUTUT = {
   firenze: {
     Duomo: {
@@ -3589,44 +3593,6 @@ export const NAHTAVYYSJUTUT = {
       ],
       lahde: 'Wikipedia',
     },
-    'Westminsterin palatsi': {
-      aika: '1840–1870',
-      teksti: 'Kuninkaat asuivat Westminsterissä jo ennen normannien valloitusta, ja '
-          + 'palatsin vanhin osa, Westminster Hall, valmistui 1099. Parlamentti kokoontui '
-          + 'vanhan palatsin saleissa ja kappeleissa: alahuone istui Pyhän Stefanuksen '
-          + 'kappelissa, jonka seinämaalaukset oli peitetty puupaneeleilla.'
-        + '\n\n'
-        + 'Lokakuussa 1834 palatsin uuneissa poltettiin vanhoja lovipuita eli puisia kuittikeppejä, '
-          + 'joihin oli vuosisatojen ajan veistetty lovia kirjanpidoksi. Uunit kuumenivat '
-          + 'liikaa, ja lähes koko palatsi paloi. Joen rannalla tulipaloa katselivat '
-          + 'tuhannet ihmiset, myös taidemaalari William Turner.'
-        + '\n\n'
-        + 'Palosta säilyi Westminster Hall. Uuden palatsin suunnitteli Charles Barry ja '
-          + 'sen goottilaiset yksityiskohdat Augustus Pugin, ja rakennustyöt kestivät '
-          + 'noin kolmekymmentä vuotta. Pyhän Stefanuksen kappelista on jäljellä enää '
-          + 'alakerran krypta.',
-      vuodet: [
-        { kohta: 'valmistui 1099', vuosi: '1099', selite: 'Hall valmistui' },
-        { kohta: 'Lokakuussa 1834', vuosi: '1834', selite: 'palatsi paloi' },
-      ],
-      kuvat: [
-        {
-          tiedosto: 'Palace of Westminster seen from the north bank of the Thames, London.jpg',
-          lyhyt: 'Westminsterin palatsi rakennettiin uudelleen vuoden 1834 palon jälkeen.',
-          selite: 'Westminsterin palatsi Thamesin pohjoisrannalta; nykyinen palatsi '
-            + 'rakennettiin vuoden 1834 palon jälkeen.',
-          lahde: 'Christian David, Wikimedia Commons (CC BY-SA 4.0)',
-        },
-        {
-          tiedosto: 'Print of Houses of Parliament before 1834 Fire.jpg',
-          lyhyt: 'Vanha parlamenttitalo ennen vuoden 1834 paloa.',
-          selite: 'Vanhan Westminsterin palatsin parlamenttirakennukset ennen lokakuun 1834 '
-            + 'tulipaloa.',
-          lahde: 'J. Shury & Son, Wikimedia Commons (Public domain)',
-        },
-      ],
-      lahde: 'Wikipedia',
-    },
     'Westminster Bridge': {
       aika: '1862',
       teksti: 'Vuosisatoja Lontoon keskustan ainoa silta oli London Bridge, ja '
@@ -4100,23 +4066,6 @@ export const NAHTAVYYSJUTUT = {
         { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
       ],
       lahde: 'Matkakirjan oma teksti · lähteinä Hearsum Collection ja London Museum',
-    },
-    'Old St Paul\'s': {
-      aika: '1087–1666',
-      teksti: 'Old St Paul\'s oli Lontoon keskiaikainen katedraali Ludgate Hillillä. Sen rakentaminen alkoi vuonna 1087 edellisen kirkon palon jälkeen, ja se valmistui vuonna 1314.'
-        + '\n\n'
-        + 'Katedraalin torni paloi vuonna 1561. Lontoon suuri palo tuhosi koko rakennuksen vuonna 1666. Sen tilalle rakennettiin Christopher Wrenin suunnittelema nykyinen St Paulin katedraali, joka valmistui vuonna 1710.'
-        + '\n\n'
-        + 'Isoisäsi vuonna 1873 vanhaa katedraalia ei ollut ollut enää yli kahteensataan vuoteen.',
-      vuodet: [
-        { kohta: 'vuonna 1087', vuosi: '1087', selite: 'rakentaminen alkoi' },
-        { kohta: 'vuonna 1314', vuosi: '1314', selite: 'kirkko valmistui' },
-        { kohta: 'vuonna 1561', vuosi: '1561', selite: 'torni paloi' },
-        { kohta: 'vuonna 1666', vuosi: '1666', selite: 'suurpalo' },
-        { kohta: 'vuonna 1710', vuosi: '1710', selite: 'nykyinen valmistui' },
-        { kohta: 'vuonna 1873', vuosi: '1873', selite: 'isoisän vuosi' },
-      ],
-      lahde: 'Matkakirjan oma teksti · lähteinä Wikipedia ja Museum of London',
     },
   },
   /*
@@ -5371,72 +5320,122 @@ export const NAHTAVYYSJUTUT = {
   pariisi: {
     Riemukaari: {
       aika: '1806–1836',
-      teksti: 'Keisari Napoleon käski rakentaa valtavan riemukaaren '
-          + 'vuonna 1806 juhlistamaan Austerlitzin taistelun voittoa. '
-          + 'Kaari on lähes 50 metriä korkea, ja sen pintoihin on '
-          + 'kaiverrettu 158 taistelun ja 660 sotapäällikön nimet. '
-          + 'Napoleon ei koskaan nähnyt valmista kaarta, sillä se '
-          + 'saatiin valmiiksi vasta vuonna 1836.'
+      teksti: 'Pariisin Riemukaari on lähes 50 metriä korkea voitonmerkki, jonka keisari Napoleon ei koskaan nähnyt valmiina. Hän käski rakentaa sen vuonna 1806 juhlistamaan Austerlitzin taistelun voittoa, mutta kaari saatiin valmiiksi vasta vuonna 1836. Sen pintoihin on kaiverrettu yli sadan taistelun ja satojen sotapäälliköiden nimet.'
         + '\n\n'
-        + 'Kaaren alla lepää Tuntemattoman sotilaan hauta, jonne '
-          + 'tuotiin 11. marraskuuta 1920 nimetön ranskalaissotilas muistoksi '
-          + 'kaikista sodissa kadonneista ja haudattiin 28. tammikuuta 1921. '
-          + 'Haudalla palaa ikuinen '
-          + 'liekki, joka sytytetään uudelleen joka ilta.'
+        + 'Vuonna 1919 lentäjä Charles Godefroy lensi kaksitasokoneellaan kaaren läpi. Temppu oli uskomaton, sillä aukko on vain reilut 14 metriä leveä. Reilua vuotta myöhemmin kaaren alle haudattiin nimetön ranskalaissotilas muistoksi sodassa kaatuneista: hänet tuotiin sinne 11. marraskuuta 1920 ja haudattiin 28. tammikuuta 1921.'
         + '\n\n'
-        + 'Vuonna 1919 lentäjä Charles Godefroy lensi '
-          + 'kaksitasokoneellaan kaaren läpi — uskomaton temppu, sillä '
-          + 'aukko on vain reilut 14 metriä leveä.',
+        + 'Tuntemattoman sotilaan haudalla palaa ikuinen liekki, joka sytytetään uudelleen joka ilta.',
       vuodet: [
         { kohta: 'vuonna 1806', vuosi: '1806', selite: 'Napoleonin käsky' },
         { kohta: 'vasta vuonna 1836', vuosi: '1836', selite: 'valmistui' },
+        { kohta: 'Vuonna 1919', vuosi: '1919', selite: 'lento kaaren läpi' },
         { kohta: 'marraskuuta 1920', vuosi: '1920', selite: 'sotilas tuotiin' },
         { kohta: 'tammikuuta 1921', vuosi: '1921', selite: 'haudattiin' },
-        { kohta: 'Vuonna 1919', vuosi: '1919', selite: 'lento kaaren läpi' },
       ],
       kuvat: [
         {
-          tiedosto: 'Arc de Triomphe, Paris 21 October 2010.jpg',
-          lyhyt: 'Napoleonin 1806 määräämä Riemukaari valmistui vasta 1836, kaiverrettuna 158 taistelun nimet.',
-          selite: 'Napoleonin vuonna 1806 määräämä kaari valmistui vasta 1836, ja '
-            + 'sen pintoihin on kaiverrettu 158 taistelun ja 660 sotapäällikön '
-            + 'nimet.',
-          lahde: 'Jiuguang Wang, Wikimedia Commons (CC BY-SA 2.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/riemukaari-1890.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Riemukaari noin 1890–1900',
+          selite: 'Riemukaari noin 1890–1900',
+          lahde: 'Detroit Publishing Co. (tuntematon tekijä), Library of Congress / Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Tuntematon tekijä (Commonsin kuvaus: Library of Congress, fotokromi)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/riemukaari-godefroy.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Godefroyn kaksitaso kaaren alla 1919',
+          selite: 'Godefroyn kaksitaso kaaren alla 1919',
+          lahde: 'Tuntematon tekijä (Spaarnestad Photo), Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Tuntematon tekijä (Spaarnestad Photo)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/riemukaari-hauta1921.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Tuntemattoman sotilaan hautaus 28. tammikuuta 1921',
+          selite: 'Tuntemattoman sotilaan hautaus 28. tammikuuta 1921',
+          lahde: 'Agence Rol / Gallica (BnF), Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Agence Rol (Gallica, Bibliothèque nationale de France)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/riemukaari-liekki.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Ikuinen liekki tuntemattoman sotilaan haudalla',
+          selite: 'Ikuinen liekki tuntemattoman sotilaan haudalla',
+          lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0), rajattu',
+          tekija: 'Guilhem Vellut',
+          lisenssi: 'CC BY 2.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia ja Le Figaro (28.1.2021)',
     },
     'Concorden aukio': {
       aika: '1757–1772',
-      teksti: 'Arkkitehti Ange-Jacques Gabriel suunnitteli Pariisin '
-          + 'suurimman aukion 1700-luvulla kuningas Ludvig XV:n '
-          + 'kunniaksi. Vallankumouksen aikana aukiolle pystytettiin '
-          + 'giljotiini, ja siellä mestattiin muun muassa kuningas '
-          + 'Ludvig XVI ja kuningatar Marie Antoinette. Kaikkiaan '
-          + 'aukiolla teloitettiin yli tuhat ihmistä reilun vuoden '
-          + 'aikana.'
+      teksti: 'Concorden aukio on Pariisin suurin aukio, ja siellä mestattiin kuningas. Arkkitehti Ange-Jacques Gabriel suunnitteli sen 1700-luvulla kuningas Ludvig XV:n kunniaksi.'
         + '\n\n'
-        + 'Aukion keskellä kohoaa 23-metrinen, yli 3 300 vuotta vanha '
-          + 'Luxorin obeliski, jonka Egyptin hallitsija lahjoitti '
-          + 'Ranskalle marraskuussa 1830. Kivijättiläinen tuotiin laivalla '
-          + 'Niililtä asti ja pystytettiin aukiolle vuonna 1836 '
-          + 'valtavan väkijoukon seuratessa.'
+        + 'Vallankumouksen aikana aukiolle pystytettiin giljotiini. Vuonna 1793 siellä mestattiin kuningas Ludvig XVI, ja samana vuonna myös kuningatar Marie Antoinette. Kaikkiaan aukiolla teloitettiin yli tuhat ihmistä.'
         + '\n\n'
-        + 'Nykyään aukiolla poreilevat komeat suihkulähteet ja sitä '
-          + 'reunustavat kahdeksan naispatsasta, jotka kuvaavat Ranskan '
-          + 'suurkaupunkeja.',
+        + 'Vuonna 1830 Egyptin hallitsija lahjoitti Ranskalle 3 300 vuotta vanhan Luxorin obeliskin. Kivijättiläinen tuotiin laivalla Niililtä asti ja pystytettiin aukiolle vuonna 1836 valtavan väkijoukon seuratessa. Nykyään 23-metrisen obeliskin ympärillä poreilevat suihkulähteet, ja aukiota reunustavat naispatsaat, jotka kuvaavat Ranskan suurkaupunkeja.',
       vuodet: [
-        { kohta: 'marraskuussa 1830', vuosi: '1830', selite: 'obeliski lahjaksi' },
+        { kohta: 'Vuonna 1793', vuosi: '1793', selite: 'kuninkaan mestaus' },
+        { kohta: 'Vuonna 1830', vuosi: '1830', selite: 'obeliski lahjaksi' },
         { kohta: 'vuonna 1836', vuosi: '1836', selite: 'obeliski pystyyn' },
       ],
       kuvat: [
         {
-          tiedosto: 'Obelisk and fountain in Place de la Concorde, Paris.JPG',
-          lyhyt: 'Yli 3 300 vuotta vanha Luxorin obeliski pystytettiin Place de la Concordelle 1836.',
-          selite: 'Yli 3 300 vuotta vanha Luxorin obeliski tuotiin laivalla '
-            + 'Niililtä ja pystytettiin aukiolle 1836; vallankumouksen aikana '
-            + 'samalla paikalla seisoi giljotiini.',
-          lahde: 'Rodrigo Menezes, Wikimedia Commons (CC BY-SA 3.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/concorden-aukio-aukio1700.jpg',
+          laji: 'piirros',
+          lyhyt: 'Ludvig XV:n aukio ja kuninkaan ratsastajapatsas',
+          selite: 'Ludvig XV:n aukio ja kuninkaan ratsastajapatsas',
+          lahde: 'Tuntematon etsaaja, Rijksmuseum / Wikimedia Commons (CC0), rajattu',
+          tekija: 'Tuntematon etsaaja (Rijksmuseum, sarja Vues de Paris)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/concorden-aukio-giljotiini.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Mestaus giljotiinilla Vallankumouksen aukiolla',
+          selite: 'Mestaus giljotiinilla Vallankumouksen aukiolla',
+          lahde: 'Pierre-Antoine Demachy, Musée Carnavalet / Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Pierre-Antoine Demachy',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/concorden-aukio-obeliski1836.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Luxorin obeliskin pystytys aukiolla 1836',
+          selite: 'Luxorin obeliskin pystytys aukiolla 1836',
+          lahde: 'François Dubois (maalaus), kuvannut Jean-Pierre Dalbéra, Wikimedia Commons (CC BY 2.0), rajattu',
+          tekija: 'François Dubois (maalaus 1836); valokuvaaja Jean-Pierre Dalbéra',
+          lisenssi: 'CC BY 2.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/concorden-aukio-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Suihkulähde ja obeliski Concorden aukiolla',
+          selite: 'Suihkulähde ja obeliski Concorden aukiolla',
+          lahde: 'Rodrigo Menezes, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+          tekija: 'Rodrigo Menezes',
+          lisenssi: 'CC BY-SA 3.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
@@ -5444,126 +5443,137 @@ export const NAHTAVYYSJUTUT = {
     // Louvre-nähtävyysjuttu poistettu 17.11.2026: merkistä avautuu yksi nosto (fokuskohde `louvre`, js/packs/fokuskohteet-fra.js).
     'Luxembourgin puisto': {
       aika: '1612',
-      teksti: 'Kun kuningas Henrik IV murhattiin 1610, hänen leskensä Maria '
-          + 'de’ Medici jäi hallitsemaan Ranskaa poikansa puolesta — eikä '
-          + 'viihtynyt Louvressa. Hän osti vuonna 1612 Luxembourgin '
-          + 'kartanon ja rakennutti sen viereen palatsin, joka jäljitteli '
-          + 'hänen kotikaupunkinsa Firenzen Palazzo Pittiä. Puistoon '
-          + 'istutettiin 2 000 jalavaa, ja firenzeläinen '
-          + 'suihkulähdemestari Tommaso Francini muotoili maisemasta '
-          + 'sellaisen, jollaisen kuningatar oli lapsena tuntenut.'
+      teksti: 'Luxembourgin puiston loi Pariisiin kuningatar, joka kaipasi omaa palatsia. Kun kuningas Henrik IV murhattiin vuonna 1610, hänen leskensä Maria de’ Medici jäi hallitsemaan Ranskaa poikansa puolesta. Hän osti vuonna 1612 Luxembourgin kartanon ja rakennutti sen viereen palatsin, jonka esikuvana oli hänen kotikaupunkinsa Firenzen Palazzo Pitti.'
         + '\n\n'
-        + 'Puisto on kasvanut ja kutistunut vallanpitäjien mukana. Alun '
-          + 'kahdeksasta hehtaarista se laajeni kolmeenkymmeneen 1630-'
-          + 'luvulla ja vallankumouksen jälkeen neljäänkymmeneen, kun '
-          + 'naapuriluostarin maat takavarikoitiin. Napoleon III:n '
-          + 'katutyöt veivät 1860-luvulla noin seitsemän hehtaaria, ja '
-          + 'Medici-suihkulähde jouduttiin purkamaan ja kokoamaan '
-          + 'uudelleen toiseen paikkaan. Nykyään puiston omistaa senaatti, '
-          + 'joka kokoontuu palatsissa.'
+        + 'Puistoon istutettiin jalavia, ja muotoilussa oli mukana firenzeläinen suihkulähdemestari Tommaso Francini. Puisto on kasvanut ja kutistunut vallanpitäjien mukana: Napoleon III:n katutyöt veivät 1860-luvulla osan siitä.'
         + '\n\n'
-        + 'Pariisilaiset sanovat puistoa lyhyesti Lucoksi. '
-          + 'Kahdeksankulmaisella altaalla lapset uittavat purjeveneitä, '
-          + 'nukketeatteri on toiminut puistossa vuodesta 1933, ja '
-          + 'patsaita on toista sataa — niiden joukossa kaksikymmentä '
-          + 'Ranskan kuningatarta ja jäljennös Bartholdin pienoismallista '
-          + 'Vapaudenpatsaasta (alkuperäinen siirrettiin Musée d\'Orsayhin '
-          + '2012). Victor Hugo pani Kurjissa Mariuksen ja '
-          + 'Cosetten kohtaamaan juuri täällä.',
+        + 'Nykyinen nukketeatteri on toiminut puistossa vuodesta 1933, ja kahdeksankulmaisella altaalla lapset uittavat purjeveneitä. Patsaita on toista sataa, muiden muassa kaksikymmentä kuningatarta ja merkkinaista. Palatsissa kokoontuu nykyään senaatti.',
       vuodet: [
-        { kohta: 'murhattiin 1610', vuosi: '1610', selite: 'Henrik IV murhattiin' },
+        { kohta: 'vuonna 1610', vuosi: '1610', selite: 'Henrik IV murhattiin' },
         { kohta: 'vuonna 1612', vuosi: '1612', selite: 'kartano ostettiin' },
         { kohta: 'vuodesta 1933', vuosi: '1933', selite: 'nukketeatteri alkoi' },
-        { kohta: '2012', vuosi: '2012', selite: 'patsas Orsayhin' },
       ],
       kuvat: [
         {
-          tiedosto: 'Sunday in the Luxembourg Gardens, Paris May 2014.jpg',
-          lyhyt: 'Maria de\' Medici osti Luxembourgin kartanon 1612 ja rakensi sen viereen palatsin Pittin malliin.',
-          selite: 'Maria de\' Medici osti Luxembourgin kartanon vuonna 1612 ja '
-            + 'rakennutti sen viereen palatsin Firenzen Palazzo Pittin malliin; '
-            + 'nykyään puiston omistaa palatsissa kokoontuva senaatti.',
-          lahde: 'missbossy, Wikimedia Commons (CC BY 2.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/luxembourgin-puisto-palatsi1600.jpg',
+          laji: 'piirros',
+          lyhyt: 'Luxembourgin palatsi puutarhan puolelta (vedos)',
+          selite: 'Luxembourgin palatsi puutarhan puolelta (vedos)',
+          lahde: 'Adam Pérelle, Musée Carnavalet / Wikimedia Commons (CC0), rajattu',
+          tekija: 'Adam Pérelle (piirtäjä ja kaivertaja)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
         },
         {
-          tiedosto: 'Albert Edelfelt - The Luxembourg Gardens, Paris.jpg',
-          lyhyt: 'Albert Edelfelt maalasi puiston 1887 sen jälkeen kun katutyöt olivat vieneet siltä osan alasta.',
-          selite: 'Albert Edelfelt maalasi puiston vuonna 1887, pian sen jälkeen '
-            + 'kun Napoleon III:n katutyöt olivat vieneet siltä noin seitsemän '
-            + 'hehtaaria.',
-          lahde: 'Albert Edelfelt, Wikimedia Commons (PD)',
+          osoite: 'https://media.matkakirja.app/kuvat/luxembourgin-puisto-menzel.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Väkeä Luxembourgin puistossa, maalaus 1876',
+          selite: 'Väkeä Luxembourgin puistossa, maalaus 1876',
+          lahde: 'Adolph von Menzel, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Adolph von Menzel',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/luxembourgin-puisto-nukketeatteri.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Nukketeatteri puistossa, 1933',
+          selite: 'Nukketeatteri puistossa, 1933',
+          lahde: 'Agence Rol / Gallica (BnF), Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Agence Rol (Gallica, Bibliothèque nationale de France)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/luxembourgin-puisto-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Luxembourgin palatsi ja allas, purjeveneitä',
+          selite: 'Luxembourgin palatsi ja allas, purjeveneitä',
+          lahde: 'Dinkum, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Dinkum',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Sacré-Cœur': {
       aika: '1875–1914',
-      teksti: 'Basilika Sacré-Cœur eli Pyhän sydämen kirkko rakennettiin '
-          + 'Montmartren kukkulan huipulle sen jälkeen, kun Ranska oli '
-          + 'hävinnyt sodan Preussille vuonna 1870. Arkkitehti Paul '
-          + 'Abadie valittiin suunnittelijaksi peräti 77 ehdotuksen '
-          + 'joukosta, ja kirkko valmistui vasta 40 vuotta myöhemmin.'
+      teksti: 'Sacré-Cœur eli Pyhän sydämen basilika kohoaa Montmartren kukkulan huipulla. Ranska hävisi sodan Preussille vuosina 1870–1871, ja häviön jälkeen annettiin kansallinen lupaus rakentaa Jeesuksen sydämelle omistettu kirkko sovitukseksi. Kansalliskokous hyväksyi hankkeen vuonna 1873, ja Paul Abadie valittiin kirkon suunnittelijaksi lähes 80 ehdotuksen joukosta. Rakennustyöt alkoivat vuonna 1875, ja kirkko valmistui pääosin vuonna 1914 ja vihittiin käyttöön 1919.'
         + '\n\n'
-        + 'Kirkon ulkoseinät on tehty erikoisesta '
-          + 'travertiini-kalkkikivestä, joka valkenee sateella eikä '
-          + 'koskaan tummu — siksi kirkko hohtaa yhä valkoisena, vaikka '
-          + 'se on jo yli sata vuotta vanha. Sisällä kattoa koristaa '
-          + 'yksi maailman suurimmista mosaiikeista, joka on koottu 25 '
-          + '000 pienestä keraamisesta palasesta.'
+        + 'Ulkoseinät on tehty erikoisesta kalkkikivestä, joka valkenee sateella ja pysyy siksi valkoisena. Kirkko hohtaa yhä, vaikka se on jo yli sata vuotta vanha. Sisällä kattoa koristaa yksi maailman suurimmista mosaiikeista, jonka ala on noin 470 neliömetriä.'
         + '\n\n'
-        + 'Tornissa riippuu ”Savoyarde”, Ranskan suurin kello, joka '
-          + 'painaa lähes 19 tonnia. Kirkon huipulta, 200 metrin '
-          + 'korkeudesta Seine-joen yläpuolelta, avautuu näkymä koko '
-          + 'Pariisiin.',
+        + 'Tornissa riippuu ”Savoyarde”, Ranskan suurin kello, joka painaa lähes 19 tonnia. Kirkon huipulta avautuu näkymä koko Pariisiin.',
       vuodet: [
-        { kohta: 'vuonna 1870', vuosi: '1870', selite: 'sodan häviö' },
+        { kohta: 'vuosina 1870–1871', vuosi: '1870–1871', selite: 'sodan häviö' },
+        { kohta: 'vuonna 1873', vuosi: '1873', selite: 'hanke hyväksyttiin' },
+        { kohta: 'vuonna 1875', vuosi: '1875', selite: 'työ alkoi' },
+        { kohta: 'vuonna 1914', vuosi: '1914', selite: 'valmistui' },
+        { kohta: 'käyttöön 1919', vuosi: '1919', selite: 'vihittiin' },
       ],
       kuvat: [
         {
-          tiedosto: 'Paris - Basilique du Sacré-Cœur de Montmartre - 2025-09-30 23-31-57 001.jpg',
-          lyhyt: 'Sacré-Cœur rakennettiin Montmartrelle hävityn sodan jälkeen, travertiini valkenee sateessa.',
-          selite: 'Kirkko rakennettiin Montmartren kukkulan huipulle Preussille '
-            + 'hävityn sodan jälkeen, ja sen travertiini valkenee sateella eikä '
-            + 'koskaan tummu.',
-          lahde: 'Giò Terra, Wikimedia Commons (CC BY-SA 4.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/sacre-coeur-rakennus.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Sacré-Cœurin rakennustyömaa Montmartrella 1882',
+          selite: 'Sacré-Cœurin rakennustyömaa Montmartrella 1882',
+          lahde: 'Louis-Émile Durandelle, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Louis-Émile Durandelle',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/sacre-coeur-mosaiikki.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Apsiksen Kristus-mosaiikki Sacré-Cœurin sisällä',
+          selite: 'Apsiksen Kristus-mosaiikki Sacré-Cœurin sisällä',
+          lahde: 'Jorge Láscar, Wikimedia Commons (CC BY 2.0), rajattu',
+          tekija: 'Jorge Láscar',
+          lisenssi: 'CC BY 2.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/sacre-coeur-nakyma.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Näkymä Pariisiin Sacré-Cœurin kupolilta',
+          selite: 'Näkymä Pariisiin Sacré-Cœurin kupolilta',
+          lahde: 'Pline, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+          tekija: 'Pline',
+          lisenssi: 'CC BY-SA 3.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/sacre-coeur-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Sacré-Cœur Montmartren kukkulan huipulla',
+          selite: 'Sacré-Cœur Montmartren kukkulan huipulla',
+          lahde: 'Giò Terra, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Giò Terra',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     Panthéon: {
       aika: '1758–1790',
-      teksti: 'Kuningas Ludvig XV sairastui vakavasti sotaretkellä 1744 ja '
-          + 'lupasi, että jos hän toipuu, Pariisin suojeluspyhimys '
-          + 'Geneviève saa rappeutuneen kirkkonsa tilalle uuden. Kuningas '
-          + 'toipui, ja Jacques-Germain Soufflot’n suunnitteleman kirkon '
-          + 'rakennustyöt alkoivat 1758. Rahapula venytti työtä '
-          + 'vuosikymmeniä: Soufflot kuoli 1780, ja hänen oppilaansa '
-          + 'Jean-Baptiste Rondelet sai rakennuksen valmiiksi vasta 1790. '
-          + 'Kumpikaan, ei kuningas eikä arkkitehti, ehtinyt nähdä sitä.'
+      teksti: 'Panthéon on Pariisin kirkko, josta tuli suurmiesten hautapaikka. Kuningas Ludvig XV sairastui vakavasti sotaretkellä ja lupasi, että jos hän toipuu, Pariisin suojeluspyhimys Geneviève saa uuden kirkon. Kuningas toipui, ja Soufflot’n suunnitteleman kirkon rakennustyöt alkoivat 1750-luvulla.'
         + '\n\n'
-        + 'Kirkko valmistui juuri kun vallankumous oli alkanut, ja 1791 '
-          + 'kansalliskokous määräsi sen suurmiesten hautapaikaksi. '
-          + 'Ensimmäisenä kryptaan kannettiin kreivi Mirabeau — ja '
-          + 'muutamaa kuukautta myöhemmin hänet kannettiin ulos, kun '
-          + 'hänen salaiset yhteytensä hoviin paljastuivat. Voltairen '
-          + 'tuhkat tuotiin heinäkuussa 1791. Jotta sisätila tuntuisi '
-          + 'hautaholvilta eikä kirkolta, arkkitehti Quatremère de Quincy '
-          + 'muurasi umpeen 38 rakennuksen 42 ikkunasta — valoisaksi '
-          + 'suunniteltu sali muuttui hämäräksi.'
+        + 'Työ kesti yli kolmekymmentä vuotta: Soufflot kuoli, ja hänen oppilaansa Jean-Baptiste Rondelet sai kirkon valmiiksi vasta 1790. Vuonna 1791 kansalliskokous määräsi kirkon suurmiesten hautapaikaksi. Ensimmäisenä kryptaan kannettiin kreivi Mirabeau, mutta vuonna 1794 hänet kannettiin ulos, kun hänen salaiset yhteytensä hoviin paljastuivat.'
         + '\n\n'
-        + 'Vuonna 1851 fyysikko Léon Foucault ripusti kupolista 67 metriä '
-          + 'pitkän heilurin ja näytti yleisölle, ettei heilahdustaso '
-          + 'käänny vaan maa kääntyy sen alla. Kirkon vaatimuksesta laite '
-          + 'purettiin jo saman vuoden joulukuussa, mutta kopio heiluu '
-          + 'holvin alla edelleen. Kryptassa lepäävät muiden muassa '
-          + 'Voltaire, Rousseau, Victor Hugo, Émile Zola ja pistekirjoituksen '
-          + 'keksijä Louis Braille; Marie Curie siirrettiin sinne 1995 '
-          + 'ensimmäisenä naisena omien ansioidensa perusteella.',
+        + 'Vuonna 1851 fyysikko Léon Foucault ripusti kupolista 67 metriä pitkän heilurin ja näytti, että maa kääntyy sen alla. Heiluri poistettiin jo samana vuonna, mutta kopio heiluu holvin alla yhä. Kryptassa lepäävät muiden muassa Voltaire ja Victor Hugo, ja Marie Curie siirrettiin sinne 1995 ensimmäisenä naisena omien ansioidensa perusteella.',
       vuodet: [
-        { kohta: 'sotaretkellä 1744', vuosi: '1744', selite: 'kuningas sairastui' },
-        { kohta: 'kuoli 1780', vuosi: '1780', selite: 'Soufflot kuoli' },
         { kohta: 'vasta 1790', vuosi: '1790', selite: 'valmistui' },
-        { kohta: '1791 kansalliskokous', vuosi: '1791', selite: 'suurmiesten hauta' },
+        { kohta: 'Vuonna 1791', vuosi: '1791', selite: 'suurmiesten hauta' },
+        { kohta: 'vuonna 1794', vuosi: '1794', selite: 'Mirabeau ulos' },
         { kohta: 'Vuonna 1851', vuosi: '1851', selite: 'Foucaultin heiluri' },
         { kohta: 'sinne 1995', vuosi: '1995', selite: 'Curie siirrettiin' },
       ],
@@ -5575,59 +5585,117 @@ export const NAHTAVYYSJUTUT = {
       },
       kuvat: [
         {
-          tiedosto: 'Panthéon, Paris 15 August 2011.jpg',
-          lyhyt: 'Panthéon valmistui 1790, ja hautapaikaksi muutettaessa 38 sen 42 ikkunasta muurattiin umpeen.',
-          selite: 'Jacques-Germain Soufflot\'n suunnittelema kirkko valmistui 1790, '
-            + 'ja kun siitä tehtiin suurmiesten hautapaikka, arkkitehti '
-            + 'Quatremère de Quincy muurasi umpeen 38 sen 42 ikkunasta.',
-          lahde: 'Michal Osmenda, Wikimedia Commons (CC BY-SA 2.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/pantheon-rakennus.jpg',
+          laji: 'piirros',
+          lyhyt: 'Sainte-Genevièven kirkon rakennustyömaa piirroksessa',
+          selite: 'Sainte-Genevièven kirkon rakennustyömaa piirroksessa',
+          lahde: 'Georges Michel, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Georges Michel',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
         },
         {
-          tiedosto: 'Foucault pendulum at Panthéon de Paris, August 2023.JPG',
-          lyhyt: 'Léon Foucault ripusti Panthéonin kupolista 1851 heilurin, joka todisti maan pyörimisen.',
-          selite: 'Vuonna 1851 fyysikko Léon Foucault ripusti kupolista 67 metriä '
-            + 'pitkän heilurin ja näytti yleisölle, ettei heilahdustaso käänny '
-            + 'vaan maa kääntyy sen alla.',
-          lahde: 'Benoît Prieur, Wikimedia Commons (CC0)',
+          osoite: 'https://media.matkakirja.app/kuvat/pantheon-hautapaikka.jpg',
+          laji: 'piirros',
+          lyhyt: 'Panthéon suurmiesten temppelinä 1790-luvun piirroksessa',
+          selite: 'Panthéon suurmiesten temppelinä 1790-luvun piirroksessa',
+          lahde: 'Jean-Baptiste Hilaire, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Jean-Baptiste Hilaire',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/pantheon-heiluri.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Foucaultin heiluri Panthéonin lattialla',
+          selite: 'Foucaultin heiluri Panthéonin lattialla',
+          lahde: 'Benoît Prieur, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Benoît Prieur',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/pantheon-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Panthéonin julkisivu ja kupoli nykyään',
+          selite: 'Panthéonin julkisivu ja kupoli nykyään',
+          lahde: 'Maksim Sokolov, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Maksim Sokolov',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Notre-Dame': {
       aika: '1163–1345',
-      teksti: 'Notre-Damen katedraalin rakentaminen kesti uskomattomat '
-          + '182 vuotta — työ alkoi vuonna 1163 ja valmistui vasta '
-          + '1345. Kirkko oli aikansa insinööritaidon huippu: sen '
-          + 'kivikattoa kannattelevat ulkopuoliset tukikaaret, niin '
-          + 'sanotut lentävät tukipilarit, jotka keksittiin juuri '
-          + 'tällaisia jättimäisiä kirkkoja varten.'
+      teksti: 'Notre-Damen katedraalin rakentaminen alkoi vuonna 1163, ja sen valmistuminen kesti yli sata vuotta. Kirkko oli aikansa insinööritaidon huippu, sillä sen kivikattoa kannattelevat ulkopuoliset tukikaaret, niin sanotut lentävät tukipilarit.'
         + '\n\n'
-        + 'Katedraalissa on tapahtunut historian suuria hetkiä: '
-          + 'vuonna 1804 Napoleon kruunasi itsensä keisariksi kirkon '
-          + 'alttarilla, ja vuonna 1944 kenraali de Gaulle kiitti '
-          + 'Jumalaa Pariisin vapautumisesta samassa kirkossa.'
+        + 'Katedraalissa on tapahtunut historian suuria hetkiä: vuonna 1804 Napoleon kruunasi itsensä keisariksi kirkon alttarilla, ja vuonna 1944 kenraali de Gaulle osallistui samassa kirkossa Pariisin vapautumisen kiitosjumalanpalvelukseen.'
         + '\n\n'
-        + 'Huhtikuussa 2019 katedraalin vintillä syttyi tulipalo, '
-          + 'joka tuhosi vanhan puukaton ja tornihuipun. Palomiehet '
-          + 'onnistuivat kuitenkin pelastamaan tornit, julkisivun ja '
-          + 'lasimaalaukset. Katedraali korjattiin ennätysajassa, ja se '
-          + 'avattiin yleisölle uudelleen joulukuussa 2024.',
+        + 'Huhtikuussa 2019 katedraalin vintillä syttyi tulipalo, joka tuhosi vanhan puukaton ja tornihuipun. Palomiehet onnistuivat kuitenkin pelastamaan tornit ja julkisivun, ja ruusuikkunatkin säilyivät. Katedraali avattiin yleisölle uudelleen joulukuussa 2024, alle kuusi vuotta palon jälkeen.',
       vuodet: [
         { kohta: 'vuonna 1163', vuosi: '1163', selite: 'rakennus alkoi' },
-        { kohta: 'vasta 1345', vuosi: '1345', selite: 'valmistui' },
         { kohta: 'vuonna 1804', vuosi: '1804', selite: 'Napoleonin kruunaus' },
         { kohta: 'vuonna 1944', vuosi: '1944', selite: 'de Gaulle kiitti' },
         { kohta: 'Huhtikuussa 2019', vuosi: '2019', selite: 'tulipalo' },
         { kohta: 'joulukuussa 2024', vuosi: '2024', selite: 'avattiin uudelleen' },
       ],
       kuvat: [
+        // K-4 erä 3 C (KK 20.11.2026 15.08): jutun omat kuvat kappaleiden mukaan (tukipilarit, kruunaus, palo); viimeisenä sama nykykuva kuin ennen.
         {
-          tiedosto: 'Notre-Dame de Paris, 4 October 2017.jpg',
-          lyhyt: 'Notre-Damen rakentaminen kesti 182 vuotta, ja 2019 tulipalon jälkeen se avattiin uudelleen 2024.',
-          selite: 'Katedraalin rakentaminen kesti 182 vuotta, ja huhtikuun 2019 '
-            + 'tulipalon jälkeen se korjattiin ennätysajassa ja avattiin '
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-tukipilarit.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Notre-Damen lentävät tukipilarit',
+          selite: 'Notre-Damen lentävät tukipilarit',
+          lahde: 'Eutouring, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Gothic_architecture_of_Notre_Dame_de_Paris.jpg',
+          tekija: 'Eutouring',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-kruunaus.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Napoleonin kruunajaiset Notre-Damessa Davidin maalauksessa',
+          selite: 'Napoleonin kruunajaiset Notre-Damessa Davidin maalauksessa',
+          lahde: 'Jacques-Louis David, Wikimedia Commons (Public domain), rajattu',
+          lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Le_Sacre_de_Napol%C3%A9on_-_Jacques-Louis_David_-_Mus%C3%A9e_du_Louvre_Peintures_INV_3699_;_MR_1437.jpg',
+          tekija: 'Jacques-Louis David',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-tornit.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Notre-Damen tornit ja ruusuikkuna palon savussa',
+          selite: 'Notre-Damen tornit ja ruusuikkuna palon savussa',
+          lahde: 'Emilio Luque, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Incendio_de_la_catedral_de_Notre_Dame_de_Par%C3%ADs_II.jpg',
+          tekija: 'Emilio Luque',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        // Sama nykykuva (Chabe01) kuin Notre-Dame 2019 -noston viimeinen; vientisääntö (NUI e5ff1cefb8) pitää noston kuvalistan omana, koska nostolla on 4 omaa kuvaa.
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-2019-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Notre-Damen länsijulkisivu maaliskuussa 2025',
+          selite: 'Katedraalin rakentaminen kesti yli sata vuotta, ja huhtikuun 2019 '
+            + 'tulipalon jälkeen se korjattiin alle kuudessa vuodessa ja avattiin '
             + 'uudelleen joulukuussa 2024.',
-          lahde: 'Ali Sabbagh, Wikimedia Commons (CC0)',
+          lahde: 'Chabe01, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Chabe01',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
@@ -5671,150 +5739,143 @@ export const NAHTAVYYSJUTUT = {
       ],
       kuvat: [
         {
-          tiedosto: 'Musee d\'Orsay and Pont Royal, North-West view 140402 1.jpg',
+          osoite: 'https://media.matkakirja.app/kuvat/palais-orsay-museo.jpg',
+          laji: 'valokuva',
+          tekija: 'Gordon Gartrell',
+          lisenssi: 'CC BY-SA 2.0',
+          leveys: 1200,
+          korkeus: 800,
           lyhyt: 'Gare d\'Orsay valmistui rautatieasemaksi 1900, kaukoliikenne loppui 1939 ja se avattiin museona 1986.',
           selite: 'Victor Laloux\'n Gare d\'Orsay valmistui rautatieasemaksi vuoden '
             + '1900 maailmannäyttelyyn, kaukoliikenne loppui jo 1939 ja se avattiin museona '
             + 'joulukuussa 1986.',
-          lahde: 'DXR, Wikimedia Commons (CC BY-SA 3.0)',
+          lahde: 'Gordon Gartrell, Wikimedia Commons (CC BY-SA 2.0), rajattu',
         },
       ],
       lahde: 'Wikipedia ja Ranskan kulttuuriministeriön muistomerkkirekisteri (POP)',
-    },
-    'Palais Garnier': {
-      aika: '1862–1875',
-      teksti: 'Uuden oopperatalon suunnittelukilpailu julkistettiin '
-          + 'joulukuussa 1860, ja siihen osallistui 171 kilpailijaa. '
-          + 'Voittajaksi julistettiin toukokuussa 1861 yksimielisesti '
-          + 'nuori Charles Garnier, joka ei ollut vielä vakiinnuttanut '
-          + 'asemaansa — viimeinen sana valinnassa oli keisari '
-          + 'Napoleon III:lla.'
-        + '\n\n'
-        + 'Paikka oli hankala: paroni Haussmannin osoittama tontti oli '
-          + 'vinoneliön muotoinen, ja sen ympärille oli tulossa korkeita '
-          + 'taloja. Garnier ratkaisi asian tekemällä talosta '
-          + 'näyttämön myös ulkopuolelta — portaikko ja lämpiö ovat '
-          + 'yhtä koreat kuin katsomo. Peruskivi muurattiin vuonna 1862, '
-          + 'ja talo avattiin vuonna 1875.'
-        + '\n\n'
-        + 'Taloa sanottiin pitkään yksinkertaisesti Pariisin oopperaksi. '
-          + 'Nimi vaihtui arkkitehdin mukaan vasta 1989, kun Opéra '
-          + 'Bastille valmistui; nykyään Palais Garnier on Pariisin '
-          + 'oopperan baletin koti.',
-      vuodet: [
-        { kohta: 'joulukuussa 1860', vuosi: '1860', selite: 'suunnittelukilpailu' },
-        { kohta: 'toukokuussa 1861', vuosi: '1861', selite: 'Garnier voitti' },
-        { kohta: 'muurattiin vuonna 1862', vuosi: '1862', selite: 'peruskivi' },
-        { kohta: 'avattiin vuonna 1875', vuosi: '1875', selite: 'talo avattiin' },
-        { kohta: 'vasta 1989', vuosi: '1989', selite: 'nimi vaihtui' },
-      ],
-      kuvat: [
-        {
-          tiedosto: 'Palais Garnier Paris June 2010 002.jpg',
-          lyhyt: 'Charles Garnier voitti oopperatalon suunnittelukilpailun 1861 ja teki ahtaasta tontista hyveen.',
-          selite: 'Charles Garnier voitti talon suunnittelukilpailun 1861 ja teki '
-            + 'ahtaasta vinoneliötontista hyveen: portaikko ja lämpiö ovat yhtä '
-            + 'koreat kuin katsomo.',
-          lahde: 'King of Hearts, Wikimedia Commons (CC BY-SA 4.0)',
-        },
-      ],
-      lahde: 'Wikipedia',
     },
     // Tour Saint-Jacques, Saint-Eustache ja Pompidou-keskus: Pariisin karttakohteet ja vaikeamman Yhdistä-näyttämön laput (KK 14.17).
     // Tekstit sanatarkasti SK:n korjatuista korteista (KK 13.53 ja 22.03, PR 6712/6728/6729; Pompidou ilman kuvaa, KK 21.59): docs/raportit/kohdekortit-pariisi-vaikeampi-20261113.md (lähteet siellä).
     'Tour Saint-Jacques': {
       aika: '1509–1523',
-      teksti: 'Tour Saint-Jacques rakennettiin 1509–1523, ja se on ainoa jäljelle '
-          + 'jäänyt osa keskiaikaisesta Saint-Jacques-de-la-Boucherien kirkosta. '
-          + 'Kirkko seisoi Grande Boucherien, Pariisin teurastajien kaupunginosan, '
-          + 'keskellä. '
-          + 'Tornin juurelta alkaa yhä Via Turonensis, yksi Santiago de '
-          + 'Compostelaan vievistä pyhiinvaellusreiteistä.'
+      teksti: 'Tour Saint-Jacques on Pariisin keskustassa seisova kellotorni, joka on ainoa jäljellä oleva osa kirkosta. Torni rakennettiin 1509–1523 keskiaikaisen Saint-Jacques-de-la-Boucherien kirkon kellotorniksi Grande Boucherien, Pariisin teurastajien kaupunginosan, keskelle.'
         + '\n\n'
-        + 'Vallankumouksen vuosina kirkko myytiin louhokseksi, ja sen kivet '
-          + 'kelpasivat rakennusaineeksi. Kellotorni säästyi: kaupan ehtona '
-          + 'kerrotaan olleen, ettei tornia saa purkaa. Vuonna 1836 Pariisin kaupunki osti '
-          + 'tornin, ja 1850-luvulla sen ympärille tehtiin '
-          + 'puisto, kun Haussmannin työt avasivat Rue de Rivolin ja Boulevard '
-          + 'de Sébastopolin juuri tornin eteen.'
+        + '1790-luvun vallankumouksessa kirkko myytiin louhokseksi, ja sen kivet kelpasivat rakennusaineeksi. Kellotorni säästyi: kaupan ehtona kerrotaan olleen, ettei tornia saa purkaa. Huipulla seisonut pyhä Jaakob tuhoutui, ja nykyinen patsas on tehty 1800-luvulla. Vuonna 1836 Pariisin kaupunki osti tornin, ja 1850-luvulla sen ympärille tehtiin puisto, kun Haussmannin työt avasivat Rue de Rivolin tornin eteen.'
         + '\n\n'
-        + 'Huipulla seisoo pyhä Jaakob pyhiinvaeltajana. Alkuperäinen patsas '
-          + 'syöstiin alas vallankumouksen aikana, ja nykyinen on 1800-luvun '
-          + 'jäljennös. Tornin juurella on Blaise Pascalin patsas, koska hänen '
-          + 'sanotaan tehneen tornissa ilmanpainekokeita — tosin historioitsijat '
-          + 'ovat tästä eri mieltä. Sääasema perustettiin torniin vasta 1891.',
+        + 'Torniin perustettiin sääasema vuonna 1891. Tornin juurella on Blaise Pascalin patsas, koska hänen kerrotaan tehneen tornissa ilmanpainekokeita, vaikka asiasta kiistellään. Tornin juurelta alkaa yhä Via Turonensis, yksi Santiago de Compostelaan vievistä pyhiinvaellusreiteistä.',
       vuodet: [
         { kohta: '1509–1523', vuosi: '1509–1523', selite: 'rakennettiin' },
         { kohta: 'Vuonna 1836', vuosi: '1836', selite: 'kaupunki osti' },
-        { kohta: 'vasta 1891', vuosi: '1891', selite: 'sääasema' },
+        { kohta: 'vuonna 1891', vuosi: '1891', selite: 'sääasema' },
       ],
       kuvat: [
         {
-          tiedosto: 'Tour Saint-Jacques and Fontaine du Palmier, South-East View 140207 1.jpg',
-          lyhyt: 'Tour Saint-Jacques (1509–1523) on ainoa jäljellä oleva osa keskiajan Saint-Jacques-kirkosta.',
-          selite: 'Tour Saint-Jacques rakennettiin 1509–1523, ja se on ainoa jäljelle jäänyt osa keskiaikaisesta Saint-Jacques-de-la-Boucherien kirkosta.',
-          lahde: 'DXR, Wikimedia Commons (CC BY-SA 3.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/tour-saint-jacques-j1-piirros.jpg',
+          laji: 'piirros',
+          lyhyt: 'Tornin piirros 1800-luvun Pariisin kattojen yllä',
+          selite: 'Tornin piirros 1800-luvun Pariisin kattojen yllä',
+          lahde: 'François Alexandre Pernot, Wikimedia Commons (CC0), rajattu',
+          tekija: 'François Alexandre Pernot',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/tour-saint-jacques-j2-purku.jpg',
+          laji: 'piirros',
+          lyhyt: 'Tornin ympäristön purkutyöt, Pernot\'n piirros',
+          selite: 'Tornin ympäristön purkutyöt, Pernot\'n piirros',
+          lahde: 'François Alexandre Pernot, Wikimedia Commons (CC0), rajattu',
+          tekija: 'François Alexandre Pernot',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/tour-saint-jacques-j3-saaasema.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Entisen sääaseman jäänteitä tornissa',
+          selite: 'Entisen sääaseman jäänteitä tornissa',
+          lahde: 'Yann Caradec, Wikimedia Commons (CC BY-SA 2.0), rajattu',
+          tekija: 'Yann Caradec',
+          lisenssi: 'CC BY-SA 2.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/tour-saint-jacques-j3-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Torni Théâtre de la Villen ja asuintalon välissä',
+          selite: 'Torni Théâtre de la Villen ja asuintalon välissä',
+          lahde: 'iMahesh, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'iMahesh',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Saint-Eustache': {
       aika: '1532–1637',
-      teksti: 'Saint-Eustachea alettiin rakentaa vuonna 1532, ja kirkko vihittiin '
-          + 'vuonna 1637. Länsijulkisivu on myöhempi: sitä alettiin rakentaa '
-          + 'uudelleen vuonna 1754.'
+      teksti: 'Saint-Eustache on Pariisin kirkko, jonka rakenne on goottilaista mutta koristeet renessanssia. Paikalla oli 1200-luvun alussa rakennettu vaatimaton kappeli. Uutta kirkkoa alettiin rakentaa vuonna 1532, ja se vihittiin vuonna 1637, yli sata vuotta myöhemmin.'
         + '\n\n'
-        + 'Kirkko seisoo Les Hallesin, Pariisin entisen ruokatorin, vieressä; '
-          + 'tori siirrettiin Rungisiin vuonna 1969. '
-          + 'Kirkon paikalla oli ennen vaatimaton kappeli vuodelta 1213, mutta '
-          + 'seurakunta kasvoi ja kappeli kävi pieneksi. Rakentaminen kesti yli '
-          + 'sata vuotta, ja tulos on sekoitus: rakenne on goottilaista, koristeet '
-          + 'renessanssia.'
+        + 'Kirkossa on kastettu Richelieu ja Molière, ja nuori Ludvig XIV kävi siellä ensimmäisellä ehtoollisellaan 1649. Länsijulkisivua alettiin rakentaa uudelleen vuonna 1754, mutta uusi julkisivu jäi kesken. 1790-luvun vallankumouksessa kirkko suljettiin ja siitä tehtiin Maanviljelyksen temppeli.'
         + '\n\n'
-        + 'Julkisivun uusimiseen johti Colbert, seurakuntalainen, joka hoiti '
-          + 'kirkon raha-asioita ja josta tuli myöhemmin Ludvig XIV:n ministeri: '
-          + 'hän rakennutti tornien alle kaksi kappelia, ja julkisivu '
-          + 'heikkeni niin, että se piti purkaa. Uusi julkisivu jäi kesken. '
-          + 'Täällä on kastettu Richelieu ja Molière, ja nuori Ludvig XIV kävi '
-          + 'täällä ensimmäisellä ehtoollisellaan 1649. '
-          + 'Vallankumouksessa kirkko suljettiin ja siitä tehtiin Maanviljelyksen '
-          + 'temppeli. Arkkitehti Victor Baltard johti sen korjausta 1800-luvun puolivälissä.',
+        + 'Arkkitehti Victor Baltard johti kirkon korjausta 1800-luvun puolivälissä. Kirkko seisoo Les Hallesin, Pariisin entisen ruokatorin, vieressä: tori siirrettiin Rungisiin vuonna 1969.',
       vuodet: [
         { kohta: 'vuonna 1532', vuosi: '1532', selite: 'rakennus alkoi' },
         { kohta: 'vuonna 1637', vuosi: '1637', selite: 'vihittiin' },
+        { kohta: 'ehtoollisellaan 1649', vuosi: '1649', selite: 'Ludvigin ehtoollinen' },
         { kohta: 'vuonna 1754', vuosi: '1754', selite: 'julkisivutyö alkoi' },
         { kohta: 'vuonna 1969', vuosi: '1969', selite: 'tori Rungisiin' },
-        { kohta: 'vuodelta 1213', vuosi: '1213', selite: 'kappeli' },
       ],
       kuvat: [
         {
-          tiedosto: 'Saint Eustache.jpg',
-          lyhyt: 'Saint-Eustachea alettiin rakentaa 1532 ja kirkko vihittiin 1637; goottilaista rakennetta, renessanssikoristeet.',
-          selite: 'Saint-Eustachea alettiin rakentaa vuonna 1532, ja kirkko vihittiin vuonna 1637; rakenne on goottilaista ja koristeet renessanssia.',
-          lahde: 'Benh LIEU SONG, Wikimedia Commons (CC BY 3.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/saint-eustache-j1-rakenne.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Saint-Eustachen kuoriosa Halles-puutarhasta',
+          selite: 'Saint-Eustachen kuoriosa Halles-puutarhasta',
+          lahde: 'Edhral, Wikimedia Commons (CC BY-SA 2.0), rajattu',
+          tekija: 'Edhral',
+          lisenssi: 'CC BY-SA 2.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/saint-eustache-j2-julkisivu.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Saint-Eustachen länsijulkisivu, vain yksi torni',
+          selite: 'Saint-Eustachen länsijulkisivu, vain yksi torni',
+          lahde: 'Szilas, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Szilas',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/saint-eustache-j3-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Saint-Eustache Halles-puiston vesialtaan takana',
+          selite: 'Saint-Eustache Halles-puiston vesialtaan takana',
+          lahde: 'besopha, Wikimedia Commons (CC BY 2.0), rajattu',
+          tekija: 'besopha',
+          lisenssi: 'CC BY 2.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Pompidou-keskus': {
       aika: '1972–1977',
-      teksti: 'Pompidou-keskuksen rakennustyöt alkoivat vuonna 1972, ja keskus '
-          + 'avattiin vuonna 1977. Keskus on nimetty Ranskan presidentin Georges '
-          + 'Pompidoun mukaan, ja sen suunnittelusta järjestettiin 1970–1971 '
-          + 'kansainvälinen arkkitehtikilpailu, jonka voittivat italialainen Renzo '
-          + 'Piano ja britti Richard Rogers työryhmineen.'
+      teksti: 'Pompidou-keskus on Pariisin nykytaiteen keskus, jonka putket, portaat ja hissit on viety rakennuksen ulkopuolelle. Se on nimetty Ranskan presidentin Georges Pompidoun mukaan. Vuosina 1970–1971 sen suunnittelusta järjestettiin kansainvälinen arkkitehtikilpailu, jonka voittivat italialainen Renzo Piano ja britti Richard Rogers työryhmineen.'
         + '\n\n'
-        + 'Voittajat veivät rakenteet, putket, portaat ja hissit ulkopuolelle, '
-          + 'jotta sisälle jäisi vapaita tasoja. Putket on maalattu käyttönsä '
-          + 'mukaan: ilma on sininen, vesi vihreä, sähkö keltainen ja kulku — '
-          + 'liukuportaat ja hissit — punainen. Rakennus vei vain puolet tontista, '
-          + 'ja toinen puoli jäi aukioksi, jota sanotaan piazzaksi.'
+        + 'Rakennustyöt alkoivat vuonna 1972. Voittajat veivät rakenteet ja kulkureitit ulkopuolelle, jotta sisälle jäisi vapaita tasoja. Putket on maalattu käyttönsä mukaan: ilma on sininen, vesi vihreä, sähkö keltainen ja kulku eli liukuportaat ja hissit punainen. Rakennus vei vain puolet tontista, ja toinen puoli jäi aukioksi, jota sanotaan piazzaksi.'
         + '\n\n'
-        + 'Talossa on nykytaiteen museo ja yleinen kirjasto; musiikin ja äänen '
-          + 'tutkimuskeskus IRCAM toimii viereisessä rakennuksessa. Ensimmäinen peruskorjaus päättyi vuonna 2000. '
-          + 'Nykyään talo on suljettu uuteen peruskorjaukseen, ja sen on määrä '
-          + 'avautua uudelleen vuonna 2030.',
+        + 'Keskus avattiin vuonna 1977. Talossa on nykytaiteen museo ja yleinen kirjasto, ja musiikin ja äänen tutkimuskeskus IRCAM toimii viereisessä rakennuksessa. Ensimmäinen peruskorjaus päättyi vuonna 2000. Nykyään talo on suljettu uuteen peruskorjaukseen, ja sen on määrä avautua uudelleen vuonna 2030.',
       vuodet: [
+        { kohta: 'Vuosina 1970–1971', vuosi: '1970–1971', selite: 'arkkitehtikilpailu' },
         { kohta: 'vuonna 1972', vuosi: '1972', selite: 'rakennus alkoi' },
         { kohta: 'vuonna 1977', vuosi: '1977', selite: 'avattiin' },
         { kohta: 'vuonna 2000', vuosi: '2000', selite: 'peruskorjaus valmis' },
@@ -5825,34 +5886,50 @@ export const NAHTAVYYSJUTUT = {
     },
     'Place des Vosges': {
       aika: '1612',
-      teksti: 'Place des Vosges on Pariisin vanhin aukio. Se rakennettiin '
-          + 'kuningas Henrik IV:n määräyksestä hovielämän julkiseksi '
-          + 'keskukseksi, mutta valmistui vasta kuninkaan kuoleman '
-          + 'jälkeen — vihkiäisiä vietettiin 1612 Ludvig XIII:n ja Anna '
-          + 'Itävaltalaisen häiden yhteydessä, eikä kuningaspari '
-          + 'koskaan asunut siellä.'
+      teksti: 'Place des Vosges on Pariisin vanhin suunniteltu aukio, jonka tilaaja ei elänyt nähdäkseen sitä valmiina. Kuningas Henrik IV määräsi sen rakennettavaksi hovin juhlien ja kävelyn paikaksi, mutta hänet murhattiin vuonna 1610. Aukio vihittiin vuonna 1612 Ludvig XIII:n ja Anna Itävaltalaisen kihlajaisten yhteydessä.'
         + '\n\n'
-        + 'Aukiota ympäröi 36 kolmikerroksista taloa, yhdeksän joka '
-          + 'sivulla, ja kaikilla on samanlainen punatiilinen julkisivu '
-          + 'ja aumakatto. Korkeampina erottuvat kuninkaan ja '
-          + 'kuningattaren paviljongit etelä- ja pohjoislaidalla. '
-          + '1600-luvulla aukiolla järjestettiin turnajaisia.'
+        + 'Aukiota ympäröi 36 samanmallista taloa, ja kaikilla on samanlainen punatiilinen julkisivu ja jyrkkä katto. Korkeampina erottuvat kuninkaan ja kuningattaren paviljongit etelä- ja pohjoislaidalla. 1600-luvulla aukiolla järjestettiin turnajaisia.'
         + '\n\n'
-        + 'Nimi oli Place Royale vuoteen 1800, jolloin se vaihdettiin '
-          + 'Vosgesin departementin mukaan. Aukion laidalla asui '
-          + 'kuusitoista vuotta kirjailija Victor Hugo.',
+        + 'Aukio sai nimen Place des Vosges vuonna 1800 Vosgesin departementin mukaan, ja sitä oli ennen kutsuttu nimellä Place Royale. Vuodesta 1832 aukion laidalla asui kuusitoista vuotta kirjailija Victor Hugo.',
       vuodet: [
-        { kohta: 'vietettiin 1612', vuosi: '1612', selite: 'vihkiäiset' },
-        { kohta: 'vuoteen 1800', vuosi: '1800', selite: 'nimi vaihtui' },
+        { kohta: 'vuonna 1610', vuosi: '1610', selite: 'Henrik IV murhattiin' },
+        { kohta: 'vuonna 1612', vuosi: '1612', selite: 'vihkiäiset' },
+        { kohta: 'vuonna 1800', vuosi: '1800', selite: 'nimi vaihtui' },
+        { kohta: 'Vuodesta 1832', vuosi: '1832', selite: 'Victor Hugo muutti' },
       ],
       kuvat: [
         {
-          tiedosto: 'Paris Place des Vosges Arkaden 1.jpg',
-          lyhyt: 'Pariisin vanhinta Place des Vosges -aukiota ympäröi 36 samanlaista taloa, vihitty 1612.',
-          selite: 'Pariisin vanhinta aukiota ympäröi 36 samanlaista '
-            + 'kolmikerroksista taloa, yhdeksän joka sivulla, ja vihkiäisiä '
-            + 'vietettiin vuonna 1612.',
-          lahde: 'Zairon, Wikimedia Commons (CC BY-SA 4.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/place-des-vosges-j1-aukio.jpg',
+          laji: 'piirros',
+          lyhyt: 'Place Royale taloineen karusellin aikaan 1612',
+          selite: 'Place Royale taloineen karusellin aikaan 1612',
+          lahde: 'Claude Chastillon ja Matthäus Merian, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Claude Chastillon ja Matthäus Merian',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/place-des-vosges-j2-talot.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Place des Vosges: punatiilitalot ja suihkulähde',
+          selite: 'Place des Vosges: punatiilitalot ja suihkulähde',
+          lahde: 'Zairon, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Zairon',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/place-des-vosges-j3-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Place des Vosges ja suihkulähde nykyään',
+          selite: 'Place des Vosges ja suihkulähde nykyään',
+          lahde: 'Zairon, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Zairon',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
@@ -5863,27 +5940,11 @@ export const NAHTAVYYSJUTUT = {
      */
     Invalidit: {
       aika: '1671–1706',
-      teksti: 'Ludvig XIV:n sodat jättivät jälkeensä tuhansia haavoittuneita '
-          + 'ja vanhentuneita sotilaita, jotka päätyivät kerjäämään Pariisin '
-          + 'kaduille. Vuonna 1670 kuningas määräsi rakennettavaksi heille '
-          + 'kodin, ja Libéral Bruantin suunnittelemaan taloon muuttivat '
-          + 'ensimmäiset asukkaat jo 1674. Parhaimmillaan siellä asui noin '
-          + '4 000 entistä sotilasta. Talo oli kuin pieni kaupunki: asukkaat '
-          + 'tekivät verstaissa kenkiä, univormuja ja kuvakudoksia, ja heillä '
-          + 'oli oma sairaala ja kirkko.'
+      teksti: 'Invalidit eli Les Invalides rakennettiin kodiksi sotilaille, jotka sodat olivat jättäneet haavoittuneina ja vanhentuneina kerjäämään Pariisin kaduille. Vuonna 1670 kuningas määräsi kodin rakennettavaksi, ja Libéral Bruantin suunnittelemaan taloon muuttivat ensimmäiset asukkaat jo 1674. Talo oli kuin pieni kaupunki: parhaimmillaan siellä asui useita tuhansia entisiä sotilaita, ja verstaissa tehtiin kenkiä, sukkia ja kuvakudoksia.'
         + '\n\n'
-        + 'Kuninkaalle rakennettiin vielä oma kirkko, Jules Hardouin-Mansartin '
-          + 'Dôme des Invalides, jonka kullattu kupoli nousee 107 metriin. '
-          + 'Heinäkuun 14. päivän aamuna 1789 kansanjoukko tunkeutui '
-          + 'Invalideihin ja vei asevarastosta lähes 30 000 kivääriä. Ruutia '
-          + 'ei löytynyt, ja sitä lähdettiin hakemaan Bastiljista.'
+        + 'Heinäkuun 14. päivän aamuna 1789 kansanjoukko tunkeutui Invalideihin ja vei asevarastosta noin 30 000 kivääriä. Ruutia ei juuri löytynyt, ja sitä lähdettiin hakemaan Bastiljista.'
         + '\n\n'
-        + 'Vuonna 1840 Napoleonin jäännökset tuotiin Saint Helenan saarelta, '
-          + 'ja kupolin alle kaivettiin avoin krypta. Sarkofagi veistettiin '
-          + 'punaisesta kvartsiitista, joka louhittiin Äänisjärven rannalta '
-          + 'Karjalasta; keisari siirrettiin siihen 1861. Tuhansien '
-          + 'veteraanien kodista on jäljellä enää pieni hoitolaitos, ja '
-          + 'käytävillä kulkevat nyt armeijamuseon kävijät.',
+        + 'Vuonna 1840 Napoleonin jäännökset tuotiin Saint Helenan saarelta, ja Hardouin-Mansartin kullatun kupolin alle rakennettiin avoin krypta. Sarkofagi veistettiin punaisesta kvartsiitista, joka louhittiin Äänisjärven rannalta Karjalasta, ja keisari siirrettiin siihen 1861. Veteraanien kodista on jäljellä yhä toimiva sairaala ja hoitokoti, ja käytävillä kulkevat nyt armeijamuseon kävijät.',
       vuodet: [
         { kohta: 'Vuonna 1670', vuosi: '1670', selite: 'kuningas määräsi' },
         { kohta: 'jo 1674', vuosi: '1674', selite: 'ensimmäiset asukkaat' },
@@ -5893,84 +5954,112 @@ export const NAHTAVYYSJUTUT = {
       ],
       kuvat: [
         {
-          tiedosto: 'Hôtel des Invalides, North View, Paris 7e 140402 1.jpg',
-          lyhyt: 'Les Invalides rakennettiin Ludvig XIV:n sotaveteraanien kodiksi; kupolin alla lepää Napoleon.',
-          selite: 'Les Invalides rakennettiin alun perin sotaveteraanien kodiksi, '
-            + 'ja nykyään siellä on sotamuseo.',
-          lahde: 'DXR, Wikimedia Commons (CC BY-SA 3.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/invalidit-perelle.jpg',
+          laji: 'piirros',
+          lyhyt: 'Les Invalides Pérellen 1600-luvun kaiverruksessa',
+          selite: 'Les Invalides Pérellen 1600-luvun kaiverruksessa',
+          lahde: 'Adam Pérelle, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Adam Pérelle',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
         },
         {
-          tiedosto: 'Tomb of Napoleon by Auguste Gérardin 1896.jpg',
-          lyhyt: 'Tsaari Nikolai II Napoleonin haudalla 1896.',
-          selite: 'Venäjän tsaari Nikolai II vieraili Napoleonin haudalla '
-            + 'Pariisin-matkallaan 1896. Auguste Gérardinin piirros julkaistiin '
-            + 'Le Monde illustré -lehdessä.',
-          lahde: 'Auguste Gérardin 1896, Wikimedia Commons (public domain)',
+          osoite: 'https://media.matkakirja.app/kuvat/invalidit-1789.jpg',
+          laji: 'piirros',
+          lyhyt: 'Kansa ottaa aseita Invalideista 14. heinäkuuta 1789',
+          selite: 'Kansa ottaa aseita Invalideista 14. heinäkuuta 1789',
+          lahde: 'Anonyymi, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Anonyymi kaivertaja (Musée Carnavalet)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/invalidit-hauta.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Napoleonin sarkofagi Invalidien kupolin alla',
+          selite: 'Napoleonin sarkofagi Invalidien kupolin alla',
+          lahde: 'Lililederf, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Lililederf',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/invalidit-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Invalidien sisäpiha ja kupoli nykyään',
+          selite: 'Invalidien sisäpiha ja kupoli nykyään',
+          lahde: 'Diego Delso, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Diego Delso',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Petit Palais': {
       aika: '1897–1900',
-      teksti: 'Petit Palais rakennettiin vuoden 1900 maailmannäyttelyyn '
-          + 'Champs-Élysées’n tuntumaan, Grand Palais’ta vastapäätä. '
-          + 'Arkkitehti Charles Girault aloitti työn 10. lokakuuta 1897, ja '
-          + 'rakennus valmistui huhtikuussa 1900. Toisin kuin monet '
-          + 'näyttelyn rakennukset, sen oli alusta asti tarkoitus jäädä '
-          + 'pysyväksi taidemuseoksi.'
+      teksti: 'Petit Palais eli pieni palatsi rakennettiin maailmannäyttelyyn, mutta toisin kuin monet näyttelyn rakennukset, sen oli tarkoitus jäädä pysyväksi taidemuseoksi. Arkkitehti Charles Girault aloitti työn Champs-Élysées’n tuntumassa, Grand Palais’ta vastapäätä, lokakuussa 1897, ja rakennus valmistui huhtikuussa 1900.'
         + '\n\n'
-        + 'Vuonna 1902 siitä tuli Pariisin kaupungin kuvataidemuseo. Samana '
-          + 'vuonna museolle tuli Dutuitin veljesten lahjoittama keskiajan ja '
-          + 'renessanssin teosten kokoelma. Julkisivun päätyä koristaa '
-          + 'Jean Antoine Injalbertin veistämä Pariisi muusien ympäröimänä.'
+        + 'Vuonna 1902 siitä tuli Pariisin kaupungin kuvataidemuseo, ja samana vuonna museo sai Dutuitin veljesten keräämän taidekokoelman. Julkisivun päätyä koristaa Jean Antoine Injalbertin veistämä Pariisi muusien ympäröimänä.'
         + '\n\n'
-        + 'Rakennuksen keskellä on puoliympyrän muotoinen pylväskäytävä, '
-          + 'joka avautuu puutarhaan. Sen pylväät ovat vaaleanpunaista '
-          + 'Vosgesien graniittia, ja koristeissa on kullattua pronssia. '
-          + 'Koristemaalaukset ja -veistokset valmistuivat vasta vuosina '
-          + '1903–1925, ja rakennus on ollut suojeltu historiallinen '
-          + 'monumentti vuodesta 1975.',
+        + 'Rakennuksen keskellä on puoliympyrän muotoinen pylväskäytävä, joka avautuu puutarhaan. Koristeissa on kullattua metallia. Rakennus on ollut suojeltu historiallinen monumentti vuodesta 1975.',
       vuodet: [
-        { kohta: 'lokakuuta 1897', vuosi: '1897', selite: 'työ alkoi' },
+        { kohta: 'lokakuussa 1897', vuosi: '1897', selite: 'työ alkoi' },
         { kohta: 'huhtikuussa 1900', vuosi: '1900', selite: 'valmistui' },
         { kohta: 'Vuonna 1902', vuosi: '1902', selite: 'kaupungin museo' },
-        { kohta: 'vuosina 1903–1925', vuosi: '1903–1925', selite: 'koristetyöt' },
         { kohta: 'vuodesta 1975', vuosi: '1975', selite: 'suojeltu' },
       ],
       kuvat: [
         {
-          tiedosto: 'Petit Palais, Paris 8th 003.JPG',
-          lyhyt: 'Petit Palais valmistui huhtikuussa 1900 maailmannäyttelyn rakennukseksi.',
-          selite: 'Petit Palais rakennettiin vuoden 1900 maailmannäyttelyyn ja '
-            + 'on sittemmin toiminut Pariisin kaupungin kuvataidemuseona.',
-          lahde: 'Moonik, Wikimedia Commons (CC BY-SA 3.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/petit-palais-1900.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Petit Palais vuoden 1900 maailmannäyttelyssä',
+          selite: 'Petit Palais vuoden 1900 maailmannäyttelyssä',
+          lahde: 'Tuntematon valokuvaaja (Library of Congress), Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Tuntematon (Library of Congress, Photochrom Print Collection)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/petit-palais-portti.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Pääoven päädyn veistosryhmä Petit Palais\'ssa',
+          selite: 'Pääoven päädyn veistosryhmä Petit Palais\'ssa',
+          lahde: 'Zairon, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Zairon',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/petit-palais-puutarha.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Petit Palais\'n pylväskäytävä ja puutarha',
+          selite: 'Petit Palais\'n pylväskäytävä ja puutarha',
+          lahde: 'Pierrette13, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Pierrette13',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Tour Montparnasse': {
       aika: '1969–1973',
-      teksti: 'Tornin paikalla seisoi vanha Montparnassen rautatieasema. '
-          + 'Lokakuussa 1895 Granvillestä tullut juna ei pysähtynyt ajoissa: '
-          + 'veturi syöksyi raiteiden päästä aseman seinän läpi ja jäi '
-          + 'roikkumaan nokka alaspäin kadulle. Valokuva onnettomuudesta '
-          + 'kiersi maailmaa. Vanha asema purettiin 1960-luvulla, ja uusi '
-          + 'rakennettiin hieman etelämmäs.'
+      teksti: 'Tour Montparnasse on Pariisin kantakaupungin korkein pilvenpiirtäjä, ja sen paikalla seisoi ennen rautatieasema, jonka seinästä veturi syöksyi kadulle. Lokakuussa 1895 Granvillestä tullut juna ei pysähtynyt ajoissa, ja veturi jäi seisomaan nokka alaspäin. Onnettomuudesta jäi kuuluisa valokuva.'
         + '\n\n'
-        + 'Tilalle nousi vuosina 1969–1973 Tour Montparnasse, 210 metriä ja '
-          + '59 kerrosta. Se oli Ranskan korkein rakennus vuoteen 2011 asti. '
-          + 'Tumma lasi- ja teräsjulkisivu edusti sodanjälkeistä kansainvälistä '
-          + 'tyyliä, jossa koristeet karsittiin pois.'
+        + 'Vanha asema purettiin 1960-luvulla, ja uusi rakennettiin hieman etelämmäs. Tilalle nousi vuosina 1969–1973 Tour Montparnasse, noin 210 metriä ja 59 kerrosta. Tumma lasijulkisivu oli koristeeton ja ankara.'
         + '\n\n'
-        + 'Pariisilaiset eivät pitäneet tornista. Muutama vuosi sen '
-          + 'valmistumisen jälkeen keskustan uusien rakennusten korkeus '
-          + 'rajattiin 25 metriin ja reuna-alueilla 31–37 metriin, eikä '
-          + 'vastaavaa nostettu enää vanhaan '
-          + 'Pariisiin. Usein toistetun sanonnan mukaan kaupungin kaunein '
-          + 'näköala avautuu tornin huipulta, koska sieltä ei näe itse tornia.',
+        + 'Pariisilaiset eivät pitäneet tornista. Muutama vuosi sen valmistumisen jälkeen keskustan uusien rakennusten korkeutta alettiin rajoittaa, eikä vastaavaa nostettu enää vanhaan Pariisiin. Usein toistetun sanonnan mukaan kaupungin kaunein näköala avautuu tornin huipulta, koska sieltä ei näe itse tornia. Torni oli Ranskan korkein pilvenpiirtäjä vuoteen 2011 asti.',
       vuodet: [
         { kohta: 'Lokakuussa 1895', vuosi: '1895', selite: 'veturi seinän läpi' },
-        { kohta: '1969–1973', vuosi: '1969–1973', selite: 'rakennettiin' },
+        { kohta: 'vuosina 1969–1973', vuosi: '1969–1973', selite: 'rakennettiin' },
         { kohta: 'vuoteen 2011', vuosi: '2011', selite: 'korkein vuoteen' },
       ],
       kuvat: [
@@ -5985,7 +6074,7 @@ export const NAHTAVYYSJUTUT = {
         {
           tiedosto: 'Paris 75006 Jardin du Luxembourg - Tour Montparnasse.jpg',
           lyhyt: 'Tour Montparnasse näkyy Luxembourgin puiston puiden yli.',
-          selite: 'Tour Montparnasse on vanhan Pariisin ainoa pilvenpiirtäjä; '
+          selite: 'Tour Montparnasse on Pariisin kantakaupungin korkein pilvenpiirtäjä; '
             + 'se näkyy kauas, kuten tässä Luxembourgin puistosta.',
           lahde: 'Russell Yarwood, Wikimedia Commons (CC BY-SA 2.0)',
         },
@@ -6004,110 +6093,189 @@ export const NAHTAVYYSJUTUT = {
      */
     'Bizet 1875': {
       nosto: 'nosto-carmenin-ensi-ilta',
-      teksti: 'Georges Bizet aloitti Carmenin säveltämisen tammikuun tienoilla 1873, '
-        + 'ja ensimmäinen näytös oli valmis siihen kesään mennessä, jona isoisäsi '
-        + 'oli matkalla. Sitten työ pysähtyi. Opéra-Comique oli valtion '
-        + 'rahoittama talo, johon vietiin perhe, ja sen kahdesta johtajasta '
-        + 'Adolphe de Leuven vastusti koko ajatusta: näin uskaliasta tarinaa ei '
-        + 'esitetä täällä, yleisö pelästyy pois. Hänelle luvattiin, että '
-        + 'nimihenkilön luonnetta pehmennetään, että romanihahmot esitetään '
-        + 'koomisina ja että lopun kuolema jää kulkueiden, balettien ja '
-        + 'riemufanfaarien varjoon. Lupaukset eivät riittäneet, ja de Leuven '
-        + 'erosi teatterista alkuvuodesta 1874. Nimiroolikin oli vaikea täyttää: '
-        + 'Marie Roze kieltäytyi roolista (Winton Deanin elämäkerran mukaan siksi, että hänen olisi kuoltava lavalla), ja rooli meni lopulta Célestine Galli-Mariélle.'
+      teksti: 'Georges Bizet sävelsi Carmenin Pariisin Opéra-Comiquelle, ja Pariisi torjui sen. Talo oli '
+        + 'perheteatteri, ja kun työ alkoi vuonna 1873, talon johtaja Adolphe de Leuven vastusti näin '
+        + 'uskaliasta tarinaa. Lupaukset pehmennyksestä eivät riittäneet, ja hän erosi vuonna 1874. '
+        + 'Nimiroolista kieltäytyi Marie Roze, ja rooli meni Célestine Galli-Mariélle.'
         + '\n\n'
-        + 'Ensi-ilta oli 3. maaliskuuta 1875, ja salissa istui puoli '
-        + 'musiikki-Pariisia — Massenet, Offenbach, Delibes, Gounod. Ensimmäinen '
-        + 'näytös meni hyvin. Toreadorin laulun jälkeen tuli kylmyys, ja '
-        + 'viimeinen näytös oli libretisti Halévyn sanoin jäinen ensimmäisestä '
-        + 'viimeiseen. Seuraavan päivän arviot vaihtelivat pettymyksestä raivoon: '
-        + 'nimihenkilö oli hyveellisen naisen sijaan moraaliton viettelijä, ja '
-        + 'yksi kriitikko kutsui pääosan tulkintaa paheen ruumiillistumaksi. '
-        + 'Taloa ei saatu täyteen edes jakamalla lippuja ilmaiseksi. Bizet kuoli '
-        + '3. kesäkuuta 1875, kolmannenkymmenennenkolmannen esityksen jälkeen, '
-        + '36-vuotiaana ja hääpäivänsä vuosipäivänä. Maine tuli muualta: ensin Wien 1875, Bryssel 1876, Lontoo ja New York 1878 — Pariisiin ooppera palasi '
-        + 'vasta 1883. Se sijoittuu Sevillaan, mutta kaikki tämä tapahtui täällä, '
-        + 'Place Boïeldieun varrella. Sekin sali paloi 1887; paikalla seisoo nyt '
+        + 'Ensi-ilta oli 3. maaliskuuta 1875, ja salissa istui useita aikakauden säveltäjiä. Alku meni '
+        + 'hyvin, mutta yleisö kylmeni näytös näytökseltä, ja yksi kriitikko moitti pääosan eleitä '
+        + 'paheellisiksi.'
+        + '\n\n'
+        + 'Bizet kuoli 3. kesäkuuta 1875, 36-vuotiaana. Maine alkoi nousta muualla, ensin Wienissä, ja '
+        + 'Pariisiin ooppera palasi vasta 1883. Ensi-illan sali paloi 1887, ja paikalla seisoo nyt '
         + 'kolmas samanniminen teatteri.',
       vuodet: [
-        { kohta: 'tienoilla 1873', vuosi: '1873', selite: 'säveltäminen alkoi' },
-        { kohta: 'alkuvuodesta 1874', vuosi: '1874', selite: 'johtaja erosi' },
+        { kohta: 'vuonna 1873', vuosi: '1873', selite: 'säveltäminen alkoi' },
+        { kohta: 'vuonna 1874', vuosi: '1874', selite: 'johtaja erosi' },
         { kohta: 'maaliskuuta 1875', vuosi: '1875', selite: 'ensi-ilta' },
-        { kohta: 'Bryssel 1876', vuosi: '1876', selite: 'Bryssel' },
-        { kohta: 'York 1878', vuosi: '1878', selite: 'Lontoo, New York' },
         { kohta: 'vasta 1883', vuosi: '1883', selite: 'ooppera palasi' },
         { kohta: 'paloi 1887', vuosi: '1887', selite: 'sali paloi' },
       ],
       kuvat: [
         {
-          tiedosto: 'Prudent-Louis Leray - Poster for the première of Georges Bizet\'s Carmen.jpg',
-          lyhyt: 'Prudent-Louis Lerayn litografia on Carmenin ensi-illan juliste vuodelta 1875.',
-          selite: 'Prudent-Louis Lerayn litografia on Carmenin ensi-illan juliste '
-            + 'vuodelta 1875 — samasta esityksestä, jonka säveltäjä uskoi '
-            + 'epäonnistuneen.',
-          lahde: 'Prudent-Louis Leray 1875, Wikimedia Commons (public domain)',
+          osoite: 'https://media.matkakirja.app/kuvat/bizet-1875-teatteri1840.jpg',
+          laji: 'piirros',
+          lyhyt: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
+          selite: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
+          lahde: 'Théodore Charpentier (litografia, kuvana Gourret 1983 -kirjassa), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          tekija: 'Théodore Charpentier',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/bizet-1875-galli-marie.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Célestine Galli-Marié Carmenin roolipuvussa',
+          selite: 'Célestine Galli-Marié Carmenin roolipuvussa',
+          lahde: 'Atelier Nadar (n. 1875), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          tekija: 'Atelier Nadar',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/bizet-1875-nykyinen.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Opéra-Comiquen nykyinen Salle Favart Place Boïeldieulla',
+          selite: 'Opéra-Comiquen nykyinen Salle Favart Place Boïeldieulla',
+          lahde: 'Chabe01, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Chabe01',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Kirahvi 1827': {
       nosto: 'nosto-kirahvin-kavelymatka',
-      teksti: 'Egyptin varakuningas lähetti kirahvin Ranskan kuninkaalle Kaarle '
-        + 'X:lle. Eläin saapui laivalla Marseilleen 31. lokakuuta 1826 — kannessa '
-        + 'oli sahattu reikä, josta kaula mahtui ulos. Merimatkaa Atlantin ympäri '
-        + 'pidettiin liian vaarallisena, joten päätettiin, että kirahvi kävelee '
-        + 'Pariisiin. Luonnontieteilijä Étienne Geoffroy Saint-Hilaire, 55, '
-        + 'käveli mukana ja teetti eläimelle kaksiosaisen keltaisen takin ja '
-        + 'kengät.'
+      teksti: 'Egyptin varakuningas lähetti kirahvin lahjaksi Ranskan kuninkaalle Kaarle X:lle, ja eläin '
+        + 'saapui laivalla Marseilleen lokakuussa 1826. Laivan kanteen oli sahattu reikä, josta kaula '
+        + 'mahtui ulos. Merimatkaa Espanjan ympäri Atlantin kautta pidettiin eläimelle liian vaarallisena, joten päätettiin, että '
+        + 'kirahvi kävelee Pariisiin.'
         + '\n\n'
-        + 'Kirahvi talvehti Marseillessa, ja matkaan lähdettiin toukokuussa '
-        + '1827. Matka kesti 41 päivää. Lyonissa vastassa oli 30 000 ihmistä, ja '
-        + 'Pariisissa kirahvia kävi katsomassa yli 100 000 — joka kahdeksas '
-        + 'kaupunkilainen. Hiukset kammattiin torneiksi, kankaisiin ilmestyi '
-        + 'täpliä ja väri nimeltä ”kirahvin vatsa” myi kaiken. Aikalaiset '
-        + 'kutsuivat eläintä nimellä la Belle Africaine, ja se eli Jardin des '
-        + 'Plantes\'ssa 18 vuotta.',
+        + 'Kirahvi talvehti Marseillessa, ja matkaan lähdettiin toukokuussa 1827. Eläimellä oli yllään '
+        + 'vahattu sadetakki, johon oli kirjailtu vaakunat, ja luonnontieteilijä Étienne Geoffroy '
+        + 'Saint-Hilaire käveli mukana. Lyonissa vastassa oli noin 30 000 ihmistä.'
+        + '\n\n'
+        + 'Matka kesti 41 päivää, ja kirahvi saapui Pariisin Jardin des Plantesiin 30. kesäkuuta 1827. '
+        + 'Kuningas tapasi sen Saint-Cloudin linnassa 9. heinäkuuta, ja kesän aikana kirahvia kävi '
+        + 'katsomassa noin 600 000 ihmistä. Kampauksiakin tehtiin kirahvin tapaan. Eläin kuoli Jardin '
+        + 'des Plantes\'ssa tammikuussa 1845.',
       vuodet: [
-        { kohta: 'lokakuuta 1826', vuosi: '1826', selite: 'kirahvi Marseilleen' },
+        { kohta: 'lokakuussa 1826', vuosi: '1826', selite: 'kirahvi Marseilleen' },
         { kohta: 'toukokuussa 1827', vuosi: '1827', selite: 'matka alkoi' },
+        { kohta: '30. kesäkuuta 1827', vuosi: '1827', selite: 'saapui Pariisiin' },
+        { kohta: 'tammikuussa 1845', vuosi: '1845', selite: 'kirahvi kuoli' },
       ],
       kuvat: [
         {
-          osoite: 'assets/kartat/nostot/nosto-kirahvin-kavelymatka-loistoaika.webp',
-          lyhyt: 'Kirahvi kävelee maantietä takki päällä, saattajat rinnalla ja kyläläiset katsomassa.',
-          selite: 'Kirahvi kävelemässä maantietä takki päällä, saattajat rinnalla ja '
-            + 'kyläläiset tien vierellä katsomassa.',
-          lahde: 'Matkakirjan havainnekuva: hetki kirahvin kävelymatkalta',
+          osoite: 'https://media.matkakirja.app/kuvat/kirahvi-1827-marseille.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Marseillen satama noin vuonna 1825',
+          selite: 'Marseillen satama noin vuonna 1825',
+          lahde: 'Ambroise Louis Garneray (Commons-tekijäkenttä: McLeod), n. 1825, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Ambroise Louis Garneray (kuvauksen mukaan; tiedoston tekijäkenttä McLeod)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
         },
         {
-          tiedosto: 'Nicolas Hüet, the Younger - Study of the Giraffe Given to Charles X by the Viceroy of Egypt - Google Art Project.jpg',
-          selite: 'Sama kirahvi Nicolas Hüet nuoremman tutkielmassa vuodelta 1827.',
-          lahde: 'Nicolas Hüet nuorempi 1827, Wikimedia Commons (public domain)',
+          osoite: 'https://media.matkakirja.app/kuvat/kirahvi-1827-viuhka.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Kirahvia esittävä viuhka vuodelta 1827',
+          selite: 'Kirahvia esittävä viuhka vuodelta 1827',
+          lahde: 'Tuntematon tekijä, 1827 (Musée Carnavalet / Paris Musées), Wikimedia Commons (CC0), rajattu',
+          tekija: 'Tuntematon tekijä (Musée Carnavalet)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/kirahvi-1827-nykyinen.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Jardin des Plantesin eläintarha nykyään',
+          selite: 'Jardin des Plantesin eläintarha nykyään',
+          lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0), rajattu',
+          tekija: 'Guilhem Vellut',
+          lisenssi: 'CC BY 2.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Bukinistit 1859': {
       nosto: 'nosto-pariisin-bukinistit',
-      teksti: 'Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, ja nimi '
-        + 'kertoo, mitä laatikoissa on: ranskan sana bouquin tarkoittaa '
-        + 'vanhaa kirjaa. Vihreistä peltilaatikoista myydään käytettyjä '
-        + 'kirjoja, vanhoja lehtiä ja julisteita, ja ammattikunta on ollut '
-        + 'joen varrella 1500-luvulta asti. Vuonna 1859 kauppiaat saivat '
-        + 'kaupungilta kiinteät myyntipaikat rantakaiteen varrelta, mutta '
-        + 'laatikot piti silti kantaa pois joka ilta. Kaiteeseen ne sai '
-        + 'jättää vasta vuonna 1891.',
+      teksti: 'Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, ja nimi kertoo, mitä laatikoissa '
+        + 'on: ranskan arkikielen sana bouquin tarkoittaa kirjaa. Kulkukauppiaat myivät kirjoja '
+        + 'Pariisin kaduilla jo 1500-luvulta, ja Pont Neufin valmistuttua vuonna 1606 he asettuivat '
+        + 'sillalle.'
+        + '\n\n'
+        + 'Vuonna 1649 annettiin määräys, joka kielsi kirjojen myynnin sillalla, ja ennen '
+        + 'vallankumousta myyjiä oli jo noin 300. Sana bouquiniste kirjattiin ensi kertaa vuoden 1752 '
+        + 'sanakirjaan.'
+        + '\n\n'
+        + 'Heitä koskeva erityismääräys annettiin 10. lokakuuta 1859: myyjät saivat jäädä rannoille, '
+        + 'mutta laatikot piti silti kantaa pois joka ilta. Laatikot sai jättää kaiteeseen vasta vuonna '
+        + '1891, ja vuoden 1900 tienoilla niille tuli nykyinen tummanvihreä väri, sama kuin junanvaunuissa.'
+        + '\n\n'
+        + 'Nyt yli 200 bukinistia myy vanhoja kirjoja kolmen kilometrin matkalla, ja vuonna 2019 heidän '
+        + 'perinteensä lisättiin Ranskan aineettoman kulttuuriperinnön luetteloon.',
       vuodet: [
-        { kohta: 'Vuonna 1859', vuosi: '1859', selite: 'kiinteät paikat' },
+        { kohta: 'vuonna 1606', vuosi: '1606', selite: 'Pont Neuf valmistui' },
+        { kohta: 'Vuonna 1649', vuosi: '1649', selite: 'kielto sillalla' },
+        { kohta: 'vuoden 1752', vuosi: '1752', selite: 'sana sanakirjaan' },
+        { kohta: 'lokakuuta 1859', vuosi: '1859', selite: 'erityismääräys' },
         { kohta: 'vasta vuonna 1891', vuosi: '1891', selite: 'laatikot kaiteeseen' },
+        { kohta: 'vuonna 2019', vuosi: '2019', selite: 'perinne luetteloon' },
       ],
       kuvat: [
         {
-          tiedosto: 'Quai Saint-Michel, Paris 5 May 2016.jpg',
-          lyhyt: 'Bukinistit ovat myyneet kirjoja Seinen rantamuurin vihreistä laatikoista 1500-luvulta asti.',
-          selite: 'Bukinistit ovat myyneet kirjoja Seinen rantamuurin '
-            + 'vihreistä laatikoista 1500-luvulta asti.',
-          lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/bukinistit-1859-pontneuf1665.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Pont Neuf Pariisissa 1600-luvun maalauksessa',
+          selite: 'Pont Neuf Pariisissa 1600-luvun maalauksessa',
+          lahde: 'Hendrick Mommers, n. 1665 (Musée Carnavalet / Paris Musées), Wikimedia Commons (CC0), rajattu',
+          tekija: 'Hendrick Mommers',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/bukinistit-1859-pontneuf1700.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Pont Neuf 1700-luvun maalauksessa',
+          selite: 'Pont Neuf 1700-luvun maalauksessa',
+          lahde: 'Nicolas-Jean-Baptiste Raguenet, 1700-luku (Musée Carnavalet), Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Nicolas-Jean-Baptiste Raguenet',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/bukinistit-1859-atget1898.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Bukinisteja Quai Voltairella 1898',
+          selite: 'Bukinisteja Quai Voltairella 1898',
+          lahde: 'Eugène Atget, 1898 (Musée Carnavalet / Paris Musées), Wikimedia Commons (CC0), rajattu',
+          tekija: 'Eugène Atget',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/bukinistit-1859-nykyinen.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Bukinistien laatikot Seinen rantamuurilla nykyään',
+          selite: 'Bukinistien laatikot Seinen rantamuurilla nykyään',
+          lahde: 'Chabe01, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Chabe01',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
@@ -6115,83 +6283,181 @@ export const NAHTAVYYSJUTUT = {
     'Vrain-Lucas': {
       aika: '1861–1870',
       nosto: 'skandaali-vrain-lucas-kirjevaarennokset',
-      teksti: 'Kleopatra kirjoitti Julius Caesarille ranskaksi, vesileimatulle '
+      teksti: 'Vrain-Lucasin väärentämässä kirjeessä Kleopatra kirjoitti Julius Caesarille ranskaksi, vesileimatulle '
         + 'paperille — ja kuuluisa matemaatikko osti kirjeen ilomielin, ja perään kymmeniätuhansia muita. Kansallisylpeys teki ostajasta sokean: olihan kirjeissä '
         + 'todiste, että painovoima keksittiin Ranskassa. Tiedeakatemia ei ollut '
         + 'aivan yhtä ilahtunut.',
       kuvat: [
         {
-          tiedosto: 'Pascal à Galileo.jpg',
-          selite: 'Vrain-Lucas väärensi tämän kirjeen, jossa yhdeksänvuotias Blaise '
-            + 'Pascal muka kirjoittaa Galileille vuonna 1633.',
-          lahde: 'Denis Vrain-Lucasin väärennös 1860-luvulta, Wikimedia Commons (PD)',
+          osoite: 'https://media.matkakirja.app/kuvat/vrain-lucas-vaarennos.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Vrain-Lucasin väärentämä "muinainen" kirje',
+          selite: 'Vrain-Lucasin väärentämä "muinainen" kirje',
+          lahde: 'Denis Vrain-Lucas (väärennös, Bibliothèque nationale de France), Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Denis Vrain-Lucas (väärentäjä, 1860-luku)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
         },
         {
-          tiedosto: 'Charlemagne à Alcuin (Vrain-Lucas).jpg',
-          selite: 'Tämä "Kaarle Suuren kirje" on väärennös; oikeus tuomitsi '
-            + 'Vrain-Lucasin petoksesta vuonna 1870.',
-          lahde: 'Denis Vrain-Lucasin väärennös 1860-luvulta, Wikimedia Commons (PD)',
+          osoite: 'https://media.matkakirja.app/kuvat/vrain-lucas-institut1867.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Institut de Francen sisäpiha 1860-luvun puolivälissä',
+          selite: 'Institut de Francen sisäpiha 1860-luvun puolivälissä',
+          lahde: 'Charles Marville, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          tekija: 'Charles Marville (kuvattu 1865-1868)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/vrain-lucas-institut-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Institut de France Seinen yli nykyään',
+          selite: 'Institut de France Seinen yli nykyään',
+          lahde: 'DiscoA340, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'DiscoA340',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Monet 1874': {
       nosto: 'syvennys-pariisi-impressionistit',
-      teksti: 'Kun isoisäsi käveli Pariisissa, ranskalaista taide-elämää hallitsi yhä '
-        + 'Salon: sen valitsematta jäänyt maalari jäi näkymättömäksi. Omaa '
-        + 'näyttelyä hylätyille oli anottu turhaan 1867. '
-        + 'Joulukuussa 1873 — kaksi kuukautta isoisäsi käynnin jälkeen — Monet, '
-        + 'Renoir, Pissarro, Sisley, Berthe Morisot, Degas ja joukko '
-        + 'muita perustivat oman yhdistyksen esittääkseen työnsä itse, ja '
-        + 'jäseniltä odotettiin Salonista luopumista. Ensimmäinen '
-        + 'näyttely pidettiin huhtikuussa 1874 valokuvaaja Nadarin ateljeessa, ja '
-        + 'mukana oli kolmekymmentä taiteilijaa. Kriitikko Louis Leroy ivasi '
-        + 'Monet’n maalausta Impression, soleil levant ja otsikoi juttunsa '
-        + '”Impressionistien näyttely”. Pilkkanimi jäi — ja taiteilijat ottivat '
-        + 'sen itse käyttöön.',
+      teksti: 'Claude Monet ja hänen ystävänsä olivat nuoria maalareita, joiden töitä Pariisin virallinen vuosinäyttely Salon ei huolinut, ja ilman Salonia maalari jäi näkymättömäksi. Vuonna 1867 Frédéric Bazille laati vetoomuksen hylättyjen uudesta '
+        + 'näyttelystä.'
+        + '\n\n'
+        + 'Joulukuussa 1873 Monet, Renoir, Pissarro, Sisley, Degas ja muut perustivat oman yhdistyksen '
+        + 'esittääkseen työnsä itse. Ensimmäinen näyttely pidettiin huhtikuussa 1874 valokuvaaja '
+        + 'Nadarin ateljeessa, ja mukana oli kolmekymmentä taiteilijaa.'
+        + '\n\n'
+        + 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impression, soleil levant ja otsikoi juttunsa '
+        + '”Impressionistien näyttely”. Pilkkanimi jäi ryhmän nimeksi. Heidän viimeinen yhteinen '
+        + 'näyttelynsä pidettiin vuonna 1886.'
+        + '\n\n'
+        + 'Maalaus esittää auringonnousua Le Havren satamassa, ja se kuuluu nykyään Pariisin Musée '
+        + 'Marmottan Monet’n kokoelmiin.',
       vuodet: [
-        { kohta: 'turhaan 1867', vuosi: '1867', selite: 'näyttelyanomus' },
+        { kohta: 'Vuonna 1867', vuosi: '1867', selite: 'näyttelyvetoomus' },
         { kohta: 'Joulukuussa 1873', vuosi: '1873', selite: 'yhdistys perustettu' },
         { kohta: 'huhtikuussa 1874', vuosi: '1874', selite: 'ensimmäinen näyttely' },
+        { kohta: 'vuonna 1886', vuosi: '1886', selite: 'viimeinen näyttely' },
       ],
       kuvat: [
         {
-          tiedosto: 'Monet - Impression, Sunrise.jpg',
-          lyhyt: 'Claude Monet\'n Impression, soleil levant 1872 antoi nimen impressionismille kriitikon pilkasta.',
-          selite: 'Claude Monet’n Impression, soleil levant vuodelta 1872. Kriitikko '
-            + 'teki sen nimestä pilkkanimen koko ryhmälle.',
-          lahde: 'Claude Monet 1872, Wikimedia Commons (public domain)',
+          osoite: 'https://media.matkakirja.app/kuvat/monet-1874-bazille.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Bazillen ateljee Pariisissa, maalaus vuodelta 1870',
+          selite: 'Bazillen ateljee Pariisissa, maalaus vuodelta 1870',
+          lahde: 'Frédéric Bazille (Musée d’Orsay), Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Frédéric Bazille',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/monet-1874-nadar.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Nadarin ateljeen julkisivu noin vuonna 1860',
+          selite: 'Nadarin ateljeen julkisivu noin vuonna 1860',
+          lahde: 'Nadar, Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          tekija: 'Nadar (Gaspard-Félix Tournachon)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/monet-1874-impression.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Claude Monet’n Impression, soleil levant, 1872',
+          selite: 'Claude Monet’n Impression, soleil levant, 1872',
+          lahde: 'Claude Monet, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Claude Monet',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/monet-1874-marmottan.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Musée Marmottan Monet Pariisissa nykyään',
+          selite: 'Musée Marmottan Monet Pariisissa nykyään',
+          lahde: 'Ardfern, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+          tekija: 'Ardfern',
+          lisenssi: 'CC BY-SA 3.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Piiritys 1870': {
       nosto: 'syvennys-pariisi-kyyhkyposti',
-      teksti: 'Sallitko, että kerron erään sukuni työsuorituksen. Kun preussilaiset '
-        + 'sulkivat Pariisin syyskuussa 1870, viimeiset lennätinlangat '
-        + 'katkaistiin 19. päivä ja Seinen pohjassa kulkenut salakaapeli '
-        + 'löydettiin ja katkaistiin 27. päivä. Kaupunkiin päin ainoa toimiva '
-        + 'reitti oli kirjekyyhky. Kyyhkyt vietiin ulos ilmapalloilla, ja '
-        + 'valokuvaaja René Dagron — mikrofilmin patentin haltija vuodesta 1859 — '
-        + 'tarjoutui pienentämään viestit. Sopimus allekirjoitettiin 11. '
-        + 'marraskuuta 1870: viisitoista frangia tuhatta merkkiä kohti. Dagron '
-        + 'sai kuvat pienenemään yli nelikymmenkertaisesti; yksi filmi painoi '
-        + 'noin viisi sadasosagrammaa, ja yksi kyyhky kantoi niitä jopa '
-        + 'kaksikymmentä pyrstösulkiin sidotussa putkessa. Perillä filmi '
-        + 'asetettiin kahden lasilevyn väliin ja heijastettiin taikalyhdyllä '
-        + 'seinälle, josta viestit kirjoitettiin puhtaaksi. Saksalaiset '
-        + 'kouluttivat haukkoja pysäyttämään kyyhkyjä. Minulla ei ole tähän '
-        + 'mitään lisättävää.',
+      teksti: 'Pariisin piirityksen viestit kulkivat kyyhkyillä, ja mahdollisuuden siihen oli antanut '
+        + 'valokuvaaja René Dagron, joka oli saanut vuonna 1859 patentin mikrovalokuvaukselle.'
+        + '\n\n'
+        + 'Kun preussilaiset sulkivat Pariisin syyskuussa 1870, lennätinlangat ja Seinen pohjassa '
+        + 'kulkenut salakaapeli katkaistiin. Lähes ainoa reitti kaupunkiin päin oli kirjekyyhky, ja '
+        + 'kyyhkyt vietiin ulos ilmapalloilla.'
+        + '\n\n'
+        + 'Sopimus Dagronin kanssa allekirjoitettiin marraskuun alussa. Hän pienensi viestit '
+        + 'mikrofilmeiksi, yksi filmi painoi noin viisi sadasosagrammaa, ja yksi kyyhky jaksoi kantaa '
+        + 'niitä jopa kahdeksantoista.'
+        + '\n\n'
+        + 'Perillä filmi asetettiin kahden lasilevyn väliin ja heijastettiin taikalyhdyllä seinälle, '
+        + 'josta viestit kirjoitettiin puhtaaksi. Lehtitietojen mukaan saksalaiset kouluttivat haukkoja '
+        + 'pysäyttämään kyyhkyjä. Piiritys päättyi tammikuussa 1871.',
       vuodet: [
+        { kohta: 'vuonna 1859', vuosi: '1859', selite: 'mikrokuvapatentti' },
         { kohta: 'syyskuussa 1870', vuosi: '1870', selite: 'Pariisi suljettiin' },
-        { kohta: 'vuodesta 1859', vuosi: '1859', selite: 'mikrofilmipatentti' },
+        { kohta: 'tammikuussa 1871', vuosi: '1871', selite: 'piiritys päättyi' },
       ],
       kuvat: [
         {
-          tiedosto: 'Pellicule du Journal Pigeons Voyageurs, Souvenir du Siège de Paris, 1870-1871. PH20110 (15 of 20).jpg',
-          selite: 'René Dagronin mikrofilmi piiritetystä Pariisista. Filmin koko on '
-            + 'noin viisi senttiä kolme senttiä.',
-          lahde: 'Dagron, Prudent René-Patrice, Wikimedia Commons (CC0)',
+          osoite: 'https://media.matkakirja.app/kuvat/piiritys-1870-kyyhkyset.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
+          selite: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
+          lahde: 'Jacques Guiaud ja Jules Didier (maalaus; vedoksen kuvaaja tuntematon), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          tekija: 'Jacques Guiaud ja Jules Didier (maalaus), valokuvavedos tuntematon',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piiritys-1870-ilmapallo.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Ilmapallot valmiina lähtöön Montmartrella, 1870',
+          selite: 'Ilmapallot valmiina lähtöön Montmartrella, 1870',
+          lahde: 'Jacques Guiaud ja Jules Didier (maalaus), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Jacques Guiaud ja Jules Didier',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piiritys-1870-viestilevy.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Dagronin valokuvaama viestilevy piirityksen ajalta',
+          selite: 'Dagronin valokuvaama viestilevy piirityksen ajalta',
+          lahde: 'René Dagron, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), rajattu',
+          tekija: 'René Dagron',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piiritys-1870-hotel-de-ville.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Pariisin Hôtel de Ville Seinen yli nykyään',
+          selite: 'Pariisin Hôtel de Ville Seinen yli nykyään',
+          lahde: 'Marcin Białek, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+          tekija: 'Marcin Białek',
+          lisenssi: 'CC BY-SA 3.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
@@ -6208,106 +6474,204 @@ export const NAHTAVYYSJUTUT = {
      */
     'Metro 1900': {
       nosto: 'nosto-guimardin-metro',
-      teksti: 'Pariisin metro avattiin 19. heinäkuuta 1900. Sisäänkäynneistä '
-        + 'oli järjestetty arkkitehtikilpailu, mutta yksikään 21 '
-        + 'ehdotuksesta ei kelvannut, ja työ annettiin Hector Guimardille, '
-        + 'joka ei ollut edes osallistunut kilpailuun. Hän piirsi '
-        + 'valurautaisia vakio-osia, jotka sopivat yhteen kuin '
-        + 'rakennussarja: samoista paloista sai kasattua sopivan '
-        + 'sisäänkäynnin mihin tahansa kadunkulmaan. Niitä tehtiin 167. '
-        + 'Sitten tyyli meni pois muodista ja puolet purettiin. Jäljellä on 88, ja valtaosa niistä suojeltiin vuonna 1978.',
+      // KK 20.11.2026 13.40 (B-linjaus 3, yksi paikka): teksti ja kuva luetaan noston omasta datasta
+      // (js/packs/fokusvirta-pariisi.js, takynosto 'guimardin-metro'); täällä vain vuosirivi ja lähde.
+      teksti: METRO_NOSTO.lunastus.join('\n\n'),
       vuodet: [
         { kohta: 'heinäkuuta 1900', vuosi: '1900', selite: 'metro avattiin' },
         { kohta: 'vuonna 1978', vuosi: '1978', selite: 'valtaosa suojeltiin' },
       ],
-      kuvat: [
-        {
-          tiedosto: "01 Guimard's Métropolitain.jpg",
-          selite: 'Guimardin metrosisäänkäyntejä tehtiin 167, ja jäljellä on 88.',
-          lahde: 'Terrazzo (Flickr), Wikimedia Commons (CC BY 2.0)',
-        },
-      ],
+      // K-4 erä 3 C: neljä kuvaa noston omasta datasta (kuva, kuvat, valokuva), sama järjestys kuin nostossa.
+      kuvat: [METRO_NOSTO.kuva, ...(METRO_NOSTO.kuvat ?? []), METRO_NOSTO.valokuva].map((k) => ({ ...k })),
       lahde: 'Wikipedia',
     },
     'Notre-Dame 2019': {
       nosto: 'nosto-notre-damen-kukko',
-      teksti: 'Notre-Damen ullakko syttyi 15. huhtikuuta 2019, ja keskitorni '
-        + 'romahti kello 19.50. Katon alla paloi yli tuhannesta tammirungosta tehty '
-        + 'kattotuolisto, joka oli 1200-luvulta. Tornin huipulla seisoi '
-        + 'kuparinen kukko, jonka sisään oli suljettu pyhäinjäännöksiä. '
-        + 'Ensin sitä luultiin tuhoutuneeksi, mutta se löytyi seuraavana '
-        + 'päivänä maasta lommoilla. Onnea oli muutenkin: kuusitoista '
-        + 'kuparipatsasta oli nostettu katolta korjattavaksi neljä päivää '
-        + 'ennen paloa. Uuden kullatun kukon sisään pantiin samat '
-        + 'pyhäinjäännökset ja 2 000 jälleenrakentajan nimet.',
+      teksti: 'Notre-Damen ullakko syttyi 15. huhtikuuta 2019, ja keskitorni romahti noin kello 19.50. '
+        + 'Katon alla paloi tammirungoista tehty kattotuolisto, joka oli pääosin 1200-luvulta.'
+        + '\n\n'
+        + 'Tornin huipulla seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala '
+        + 'orjantappurakruunua. Ensin sitä luultiin tuhoutuneeksi, mutta se löytyi seuraavana päivänä '
+        + 'raunioista lommoilla. Onnea oli muutenkin: kuusitoista patsasta oli nostettu katolta '
+        + 'korjattavaksi vain päiviä ennen paloa.'
+        + '\n\n'
+        + 'Ensimmäinen messu palon jälkeen pidettiin kesäkuussa 2019 kypärät päässä. Uusi kullattu '
+        + 'kukko asennettiin tornin huipulle 16. joulukuuta 2023, ja sen sisään pantiin samat '
+        + 'pyhäinjäännökset sekä lähes 2 000 jälleenrakentajan nimet. Katedraali avattiin uudelleen '
+        + 'joulukuussa 2024.',
+      vuodet: [
+        { kohta: 'huhtikuuta 2019', vuosi: '2019', selite: 'tulipalo' },
+        { kohta: 'joulukuuta 2023', vuosi: '2023', selite: 'uusi kukko' },
+        { kohta: 'joulukuussa 2024', vuosi: '2024', selite: 'avattiin uudelleen' },
+      ],
       kuvat: [
         {
-          tiedosto: 'Coq de Notre-Dame de Paris 2020.jpg',
-          lyhyt: 'Notre-Damen kuparinen kukko putosi tornin huipulta 2019 palossa ja löytyi lommoilla.',
-          selite: 'Notre-Damen tornin huipulla seisonut kuparinen kukko putosi '
-            + 'vuoden 2019 palossa ja löytyi seuraavana päivänä maasta '
-            + 'lommoilla.',
-          lahde: 'Siren-Com, Wikimedia Commons (CC BY-SA 4.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-2019-palo.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Notre-Dame palaa 15. huhtikuuta 2019',
+          selite: 'Notre-Dame palaa 15. huhtikuuta 2019',
+          lahde: 'Emilio Luque, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Emilio Luque',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-2019-kukko.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Tornin kukko ennen paloa, elokuu 2018',
+          selite: 'Tornin kukko ennen paloa, elokuu 2018',
+          lahde: 'Panageotean Graphics, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Panageotean Graphics',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-2019-uusi.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Notre-Damen kuoriosa uudelleenavauksen jälkeen 2024',
+          selite: 'Notre-Damen kuoriosa uudelleenavauksen jälkeen 2024',
+          lahde: 'Ibex73, Wikimedia Commons (CC BY 4.0), rajattu',
+          tekija: 'Ibex73',
+          lisenssi: 'CC BY 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-2019-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Notre-Damen länsijulkisivu maaliskuussa 2025',
+          selite: 'Notre-Damen länsijulkisivu maaliskuussa 2025',
+          lahde: 'Chabe01, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Chabe01',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Piaf ja Django': {
       nosto: 'nosto-pariisi-soi',
-      teksti: 'Édith Piaf syntyi Pariisissa joulukuussa 1915. Tarinan mukaan '
-        + 'hän syntyi Bellevillessä kadulla talon portaille, vaikka syntymätodistuksessa '
-        + 'lukee sairaala. Teininä hän lauloi kolikoista Pariisin kaduilla ja pihoissa ystävänsä Simone Berteautin kanssa. Yökerhon omistaja Louis Leplée '
-        + 'kuuli hänet kadulta vuonna 1935 ja antoi lempinimen la Môme Piaf '
-        + '— piaf on pariisilaista puhekieltä ja tarkoittaa varpusta. '
-        + 'Laulaja oli alle 150 senttiä pitkä. Piaf levytti tunnetuimman laulunsa La Vie en rosen 1946, ja sen sanat hän kirjoitti itse.'
+      teksti: 'Pariisin kaduilta nousi kaksi tähteä: Édith Piaf syntyi Pariisissa joulukuussa 1915, tarinan '
+        + 'mukaan Bellevillessä kadulla talon portaille. Django Reinhardt kasvoi romaniperheen '
+        + 'asuntovaunussa Pariisin porttien luona ja soitti banjoa jo lapsena.'
         + '\n\n'
-        + 'Django Reinhardt kasvoi romaniperheen asuntovaunussa Pariisin '
-          + 'porttien luona ja soitti banjoa pihoissa ja tanssipaikoissa jo '
-          + 'lapsena. Marraskuun 2. päivän yönä 1928 vaunussa syttyi tulipalo: kynttilä '
-          + 'kaatui selluloidikukkien päälle. Vasemman käden nimetön ja '
-          + 'pikkurilli jäivät liikkumattomiksi, ja lääkärit sanoivat, ettei '
-          + 'hän soita enää. Veli osti hänelle kitaran, ja Django opetteli '
-          + 'soittamaan soolot kahdella sormella. Vuonna 1934 hän perusti '
-          + 'Pariisissa yhtyeen Quintette du Hot Club de France.',
+        + 'Syksyllä 1928 vaunussa syttyi tulipalo, kun kynttilä kaatui selluloidikukkien päälle. Django '
+        + 'ei enää voinut käyttää vasemman käden nimetöntä ja pikkurilliä kunnolla, ja lääkärit '
+        + 'sanoivat, ettei hän soita enää. Veli toi hänelle kitaran, ja hän opetteli soolot kahdella '
+        + 'sormella. Vuonna 1934 hän perusti Pariisissa Quintette du Hot Club de Francen.'
+        + '\n\n'
+        + 'Piaf lauloi teininä kaduilla. Yökerhon omistaja Louis Leplée kuuli hänet kadulta vuonna 1935 '
+        + 'ja antoi hänelle lempinimen la Môme Piaf: piaf on pariisilaista puhekieltä ja tarkoittaa '
+        + 'varpusta. Laulaja oli alle 150 senttiä pitkä. Piaf levytti tunnetuimman laulunsa La Vie en '
+        + 'rosen, ja sen sanat hän kirjoitti itse.',
       vuodet: [
         { kohta: 'joulukuussa 1915', vuosi: '1915', selite: 'Piaf syntyi' },
-        { kohta: 'kadulta vuonna 1935', vuosi: '1935', selite: 'Piaf löydettiin' },
-        { kohta: 'yönä 1928', vuosi: '1928', selite: 'Djangon vaunu paloi' },
+        { kohta: 'Syksyllä 1928', vuosi: '1928', selite: 'Djangon vaunu paloi' },
         { kohta: 'Vuonna 1934', vuosi: '1934', selite: 'Hot Club syntyi' },
+        { kohta: 'kadulta vuonna 1935', vuosi: '1935', selite: 'Piaf löydettiin' },
       ],
       kuvat: [
         {
-          tiedosto: 'Édith Piaf 914-6440.jpg',
-          lyhyt: 'Édith Piaf esiintyi Rotterdamissa 1962, alle vuosi ennen kuolemaansa; lempinimi tarkoittaa varpusta.',
-          selite: 'Édith Piaf esiintyi Rotterdamissa 13. joulukuuta 1962, alle '
-            + 'vuosi ennen kuolemaansa; hänen lempinimensä la Môme Piaf '
-            + 'tarkoittaa pariisilaisessa puhekielessä varpusta.',
-          lahde: 'Eric Koch / Anefo, Wikimedia Commons (CC0)',
+          osoite: 'https://media.matkakirja.app/kuvat/piaf-django-belleville1910.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Rue de Belleville helmikuussa 1910',
+          selite: 'Rue de Belleville helmikuussa 1910',
+          lahde: 'Eugène Gossin, 1910, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          tekija: 'Eugène Gossin (Musée Carnavalet / Paris Musées)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piaf-django-vaunut1913.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Asuntovaunut Porte de Choisyn luona, 1913',
+          selite: 'Asuntovaunut Porte de Choisyn luona, 1913',
+          lahde: 'Eugène Atget, 1913, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          tekija: 'Eugène Atget (Musée Carnavalet / Paris Musées)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piaf-django-piaf1962.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Édith Piaf laulamassa Rotterdamissa 1962',
+          selite: 'Édith Piaf laulamassa Rotterdamissa 1962',
+          lahde: 'Eric Koch / Anefo, Nationaal Archief, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Eric Koch / Anefo (Nationaal Archief)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piaf-django-belleville-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Rue de Belleville 72 nykyään, Piafin muistolaatta',
+          selite: 'Rue de Belleville 72 nykyään, Piafin muistolaatta',
+          lahde: 'Polymagou, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Polymagou',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
     },
     'Patonki 1994': {
       nosto: 'nosto-pariisin-patonki',
-      teksti: 'Kaupunki on järjestänyt vuodesta 1994 kilpailun parhaasta '
-        + 'perinteisestä patongista, ja säännöt ovat tarkat: leivän pituudelle ja painolle on omat rajansa. Mitä '
-        + 'patongissa saa olla, on määrätty laissa — käytännössä vain '
-        + 'vehnäjauhoa, vettä, suolaa ja hiivaa, eikä taikinaa saa missään '
-        + 'vaiheessa pakastaa. Leivät ovat anonyymejä, jottei '
-        + 'raati tiedä kenen leipää se arvostelee, ja raadissa istuu '
-        + 'ammattilaisia, toimittajia ja arvottuja tavallisia pariisilaisia. Voittaja saa rahapalkinnon ja yhden velvollisuuden: '
-        + 'hän toimittaa presidentinpalatsin leivät seuraavan vuoden ajan.',
+      teksti: 'Patonki on Pariisin kuuluisin leipä, ja Ranskassa sitä koskevat tiukat säännöt: vuonna 1993 '
+        + 'annetun asetuksen mukaan perinteisessä patongissa saa olla käytännössä vain vehnäjauhoa, '
+        + 'vettä, suolaa sekä hiivaa tai juurta, eikä taikinaa saa missään vaiheessa pakastaa.'
+        + '\n\n'
+        + 'Kaupunki on järjestänyt vuodesta 1994 kilpailun parhaasta perinteisestä patongista. Leivät '
+        + 'arvostellaan sokkona, jottei raati tiedä, kenen leipää se maistaa, ja raadissa istuu '
+        + 'ammattilaisia, toimittajia ja arvottuja tavallisia pariisilaisia.'
+        + '\n\n'
+        + 'Voittaja saa 4 000 euron palkinnon ja yhden velvollisuuden: hän toimittaa '
+        + 'presidentinpalatsille leipiä seuraavan vuoden ajan. Vuonna 2022 UNESCO otti patongin '
+        + 'leipomotaidon ja -kulttuurin aineettoman kulttuuriperinnön luetteloonsa.',
       vuodet: [
+        { kohta: 'vuonna 1993', vuosi: '1993', selite: 'asetus' },
         { kohta: 'vuodesta 1994', vuosi: '1994', selite: 'kilpailun alku' },
+        { kohta: 'Vuonna 2022', vuosi: '2022', selite: 'UNESCO-luettelo' },
       ],
       kuvat: [
         {
-          tiedosto: '84 Boulevard de Port-Royal Bakery.jpg',
-          lyhyt: 'Pariisi on järjestänyt vuodesta 1994 kilpailun parhaasta patongista presidentin leipojaksi.',
-          selite: 'Pariisi on järjestänyt vuodesta 1994 kilpailun parhaasta '
-            + 'perinteisestä patongista, ja voittaja toimittaa '
-            + 'presidentinpalatsin leivät seuraavan vuoden ajan.',
-          lahde: 'Lionel Allorge, Wikimedia Commons (CC BY-SA 3.0)',
+          osoite: 'https://media.matkakirja.app/kuvat/patonki-1994-taikina.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Leipuri lisää vettä jauhoihin taikinakoneessa',
+          selite: 'Leipuri lisää vettä jauhoihin taikinakoneessa',
+          lahde: 'Pancrat, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+          tekija: 'Pancrat',
+          lisenssi: 'CC BY-SA 3.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/patonki-1994-tori.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Pino patonkeja markkinatorilla Pariisissa',
+          selite: 'Pino patonkeja markkinatorilla Pariisissa',
+          lahde: 'Paul Asman and Jill Lenoble, Wikimedia Commons (CC BY 2.0), rajattu',
+          tekija: 'Paul Asman and Jill Lenoble',
+          lisenssi: 'CC BY 2.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/patonki-1994-nykyinen.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
+          selite: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
+          lahde: 'Leurent.t, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Leurent.t',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
       lahde: 'Wikipedia',
@@ -6459,18 +6823,33 @@ export const NAHTAVYYSJUTUT = {
         { kohta: 'elokuussa 1888', vuosi: '1888', selite: 'torni nousee' },
         { kohta: 'maaliskuuta 1889', vuosi: '1889', selite: 'torni valmis' },
       ],
+      /*
+       * K-4 erä 3 (F 44, KK 20.11.2026 14.06): noston kuvat ovat hetken kaksi havainnekuvaa (historian-hetket.js, 1200 × 800) ja nämä kaksi aitoa;
+       * viimeinen on valokuva. Sama kuva kuin Eiffel-torni-noston rakenteilla- ja nykykuva (kohteen jaksokuvat). Durandellen pystykuva ja
+       * Feaun stereokuva (kaksi puoliskoa kehyksissä) eivät mahdu soikean reunan keskialueelle; ne jäävät palvelimelle.
+       */
       kuvat: [
         {
-          tiedosto: 'Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg',
-          selite: 'Marraskuussa 1888 Eiffel-torni oli vielä keskeneräinen '
-            + 'rautarunko, korkeampi kuin mikään Pariisissa ennen.',
-          lahde: 'Louis-Émile Durandelle 1888, Wikimedia Commons (PD)',
+          osoite: 'https://media.matkakirja.app/kuvat/eiffel-torni-rakenteilla.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Eiffel-torni rakenteilla 1888',
+          selite: 'Vuonna 1888 tornin rautaristikko nousee yhä ylemmäs Champ de Marsilla.',
+          lahde: 'Neurdein, 1888, Wikimedia Commons (public domain), rajattu',
+          tekija: 'Neurdein',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
         },
         {
-          tiedosto: 'Construction de la tour Eiffel, 7ème arrondissement, Paris. 14 septembre 1888, PH9114-12.jpg',
-          selite: 'Elokuun ja syyskuun 1888 kuvista näkee, paljonko torni kasvoi '
-            + 'kuukaudessa; se valmistui maailmannäyttelyyn 1889.',
-          lahde: 'Théophile Feau 1888, Musée Carnavalet, Wikimedia Commons (CC0)',
+          osoite: 'https://media.matkakirja.app/kuvat/eiffel-torni-nykyinen.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Eiffel-torni ja Champ de Mars ylhäältä katsottuna',
+          selite: 'Torni seisoo yhä Champ de Marsilla, koska sen huipulle sopi radioantenni.',
+          lahde: 'Carlos Delgado, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+          tekija: 'Carlos Delgado',
+          lisenssi: 'CC BY-SA 3.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
     },
@@ -6502,18 +6881,32 @@ export const NAHTAVYYSJUTUT = {
       vuodet: [
         { kohta: 'heinäkuuta 1789', vuosi: '1789', selite: 'valtaus' },
       ],
+      /*
+       * K-4 erä 3 (F 45, KK 20.11.2026 14.06): noston kuvat ovat hetken kaksi havainnekuvaa (historian-hetket.js, 1200 × 800), Lallemandin
+       * maalaus ja nykykuva (sama kuin Bastilji-noston valtaus- ja nyt-kuva). Anonyymin soikea maalaus (kulunut kangasreuna) jää palvelimelle.
+       */
       kuvat: [
         {
-          tiedosto: 'Anonyme - Prise de la Bastille, le 14 juillet 1789 (P707-1) - P707-1 - Musée Carnavalet.jpg',
-          selite: 'Heinäkuun 14. päivänä 1789 pariisilaiset ryntäsivät Bastiljiin; '
-            + 'siitä tuli Ranskan vallankumouksen tunnetuin hetki.',
-          lahde: 'Tuntematon tekijä 1784–1794, Musée Carnavalet, Wikimedia Commons (PD)',
+          osoite: 'https://media.matkakirja.app/kuvat/bastilji-valtaus.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Bastiljin valtaus 14. heinäkuuta 1789',
+          selite: 'Maalauksessa väkijoukko hyökkää Bastiljiin, joka oli ollut vuosisatoja kuninkaan vallan merkki.',
+          lahde: 'Jean-Baptiste Lallemand 1789, Musée Carnavalet, Wikimedia Commons (PD), rajattu',
+          tekija: 'Jean-Baptiste Lallemand',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
         },
         {
-          tiedosto: 'Jean-Baptiste Lallemand - La prise de la Bastille, le 14 juillet 1789 - P1718 - Musée Carnavalet.jpg',
-          selite: 'Maalauksessa väkijoukko hyökkää Bastiljiin, joka oli ollut '
-            + 'vuosisatoja kuninkaan vallan merkki.',
-          lahde: 'Jean-Baptiste Lallemand 1789, Musée Carnavalet, Wikimedia Commons (PD)',
+          osoite: 'https://media.matkakirja.app/kuvat/bastilji-nyt.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Place de la Bastille ja heinäkuun pylväs nykyään',
+          selite: 'Linnoitus purettiin pian valtauksen jälkeen; sen paikalla on nykyään Place de la Bastille.',
+          lahde: 'Guillaume Flament, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Guillaume Flament',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       ],
     },
@@ -6560,139 +6953,10 @@ export const NAHTAVYYSJUTUT = {
       ],
     },
     /*
-     * PARIISIN 7 KADONNUTTA NÄHTÄVYYTTÄ TARINAPAIKKOINA (KK 15.11.2026; SK:n data-LUONNOS, tarkistaja ja KK lukevat
-     * ennen junaa). Kohdekartan pisteet ovat jo olemassa (js/packs/maakartat.js, kadonnut ihme 31.10.2026, nimi =
-     * hahmotelman nimi), joten tämä lohko antaa niille vain oman jutun: juttu voittaa pisteen wiki-linkin
-     * (js/nahtavyydet.js), ja ihmekuva tulee jutun ensimmäiseksi kuvaksi nimellä (matkakirjanIhme). `nosto` on
-     * pisteen oma hahmotelmatunnus; testi ei vertaa sitä mihinkään tekstiin (hahmotelman teksti on eri juttu).
-     * Teksti: docs/raportit/pariisi-7-kadonneen-nahtavyysjutut-v3-20261115.md, korjattuna hakukierros 4:n ja PR 6781:n
-     * tarkistuksen mukaan (poikkeamat: docs/raportit/pariisi-7-data-pr-20261115.md). Kahden itsenäisen lähteen sääntö;
-     * Wikipedian kieliversiot ovat yksi lähde. Kuvat eivät vielä ole pelin mediassa (tools/vienti/kuvamitat.json):
-     * mediapyyntö docs/raportit/pariisi-7-mediapyynto-20261115.md. Äänityslupa vasta KK:n hyväksyttyä tekstin.
+     * Pariisin neljä kadonnutta (Grand Châtelet, Temple-torni, Trocadéron palatsi, Galerie des Machines): nähtävyysjutut
+     * POISTETTU (KK 20.11.2026 klo 10.44, L5-4 erä 2). Jaksoteksti elää vain hahmotelmassa
+     * (js/packs/monumentit-eurooppa.js); kartan piste avaa hahmotelman nosto-kentällä (js/packs/maakartat.js), kuten Orsay.
      */
-    'Grand Châtelet': {
-      aika: '1100-luku–1802',
-      nosto: 'hahmotelma-grand-chatelet',
-      teksti: 'Grand Châtelet oli Pariisin oikeus- ja vankilalinnake Seinen oikealla rannalla. Ludvig VI '
-        + 'rakennutti sen kiveksi 1100-luvulla. Kun kaupungille alettiin vuonna 1190 rakentaa uutta muuria, '
-        + 'linnake menetti puolustustehtävänsä: siitä tuli oikeuden ja poliisin pääpaikka, jota johti '
-        + 'kuninkaan virkamies, prévôt. Sen vankiloissa istuivat muiden muassa runoilija François '
-        + 'Villon, näytelmäkirjailija Molière velkojen takia vuonna 1645 ja rosvopäällikkö Cartouche '
-        + 'vuonna 1721. Linnakkeessa oli myös ruumishuone, ranskaksi morgue.'
-        + '\n\n'
-        + 'Linnakkeen purkaminen alkoi vuonna 1802. Paikalle tehtiin Place du Châtelet.'
-        + '\n\n'
-        + 'Isoisäsi vuonna 1873 aukion vieressä seisoi teatteri, Théâtre du Châtelet, jonka Gabriel '
-        + 'Davioud rakensi vuosina 1860–1862.',
-      kuvat: [
-        {
-          tiedosto: 'Le Grand Chastelet de Paris. G.283.jpg',
-          lyhyt: 'Grand Châtelet Israël Silvestren etsauksessa 1600-luvun puolivälistä.',
-          selite: 'Grand Châtelet\'n tornit ja porttirakennus Israël Silvestren etsauksessa vuosilta 1650–1660, '
-            + 'puolitoista vuosisataa ennen purkua.',
-          lahde: 'Israël Silvestre 1650–1660, Musée Carnavalet, Wikimedia Commons (CC0)',
-        },
-      ],
-      // Lähdemuistiinpano (SK 15.11.2026): v3 kohta 1 sanatarkasti. Ludvig VI 1100-luvulla = paris.fr "Ces lieux disparus
-      // 2/2" + fr-WP; muuri 1190 = paris.fr + POP PA00086112; Villon = Larousse + fr-WP; Molière 1645 = herodote.net +
-      // fr-WP; Cartouche 1721 ja morgue = Desmaze 1863 + fr-WP; purku alkoi 1802 = paris.fr (kaksi sivua) + fr-WP;
-      // Théâtre 1860–1862 = paris.fr + chatelet.com. Pois: "noin 1130", Villonin vuosi, purku "1802–1810", Rue Saint-Denis.
-      // Holvikäytävä ja tuomioistuimen lakkautus 1790 (kahden lähteen varassa, PR 6781) EIVÄT ole v3:n tekstissä, joten
-      // niitä ei lisätty.
-      lahde: 'Matkakirjan oma teksti · lähteinä Pariisin kaupungin ja Théâtre du Châtelet\'n sivut, Ranskan '
-        + 'kulttuuriministeriön muistomerkkirekisteri, Desmazen Le Châtelet de Paris (1863), Larousse, Hérodote.net ja '
-        + 'Wikipedia',
-    },
-    'Temple-torni': {
-      aika: 'keskiaika–1808',
-      nosto: 'hahmotelma-temple-torni',
-      teksti: 'Temppeliritarit rakennuttivat Pariisin päämajaansa keskiajalla mahtavan linnoitustornin, Grosse '
-        + 'Tourin. Ritarikunta lakkautettiin, mutta torni jäi. Elokuun 13. päivänä 1792 kuningasperhe vietiin '
-        + 'vangiksi Templeen. Ludvig XVI lähti sieltä giljotiinille tammikuussa 1793, ja hänen poikansa Ludvig '
-        + 'XVII kuoli tornissa vuonna 1795 kymmenvuotiaana.'
-        + '\n\n'
-        + 'Torni muuttui rojalistien pyhiinvaelluskohteeksi, ja siksi Napoleon alkoi purkaa sitä vuonna 1808.'
-        + '\n\n'
-        + 'Isoisäsi vuonna 1873 torni oli purettu jo yli kuusikymmentä vuotta aiemmin. Sen paikalla seisoi '
-        + 'kaupunginosan uusi kaupungintalo, ja vieressä oli puisto, Square du Temple, joka oli avattu 1857. '
-        + 'Kaupungintalo on yhä paikallaan Rue Eugène-Spullerilla.',
-      kuvat: [
-        {
-          tiedosto: 'La Tour du Temple. Paris Musées 20230619165202.jpg',
-          lyhyt: 'Temple-torni kulmatorneineen vanhassa akvatintassa.',
-          selite: 'Temppeliritarien Grosse Tour neljine kulmatorneineen tuntemattoman taiteilijan akvatintassa, '
-            + 'joka kuuluu Musée Carnavalet\'n kokoelmiin.',
-          lahde: 'Tuntematon taiteilija, Musée Carnavalet, Wikimedia Commons (CC0)',
-        },
-      ],
-      // Lähdemuistiinpano (SK 15.11.2026): v3 kohta 2 sanatarkasti; aika KK:n päätöksellä 'keskiaika–1808'. 13.8.1792 =
-      // Cléry 1798 + parcoursrevolution.paris.fr; Ludvig XVII 1795 = Larousse + fr-WP; purku 1808 ja pyhiinvaellukset =
-      // parcoursrevolution + fr-WP; Square du Temple 1857 = paris.fr + fr-WP; Rue Eugène-Spuller = parcoursrevolution +
-      // fr-WP. Pois: "1240", "1312"-vuosi, "kaksi vuotta", "pohjoiskulma", korkeus, vaatetori (ei v3:ssa).
-      lahde: 'Matkakirjan oma teksti · lähteinä Pariisin kaupungin vallankumousreitti ja puistosivut, Cléryn '
-        + 'päiväkirja Temple-tornista (1798), Larousse, Viollet-le-Ducin Dictionnaire raisonné ja Wikipedia',
-    },
-    'Trocadéron palatsi': {
-      aika: '1878–1935',
-      nosto: 'hahmotelma-trocadero',
-      teksti: 'Trocadéron nimi tulee Cádizin edustan Trocadero-linnakkeesta, jonka ranskalaiset valtasivat 1823. Chaillot\'n '
-        + 'kukkulalle suunniteltiin jo 1811 palatsia Napoleonin pojalle, "Rooman kuninkaalle", mutta siitä '
-        + 'tehtiin vain maanrakennustöitä. Todellinen palatsi valmistui vuoden 1878 maailmannäyttelyyn: '
-        + 'siinä oli kaksi korkeaa tornia, kaksi kaarevaa siipeä ja yli neljän tuhannen paikan sali. '
-        + 'Salin akustiikka oli huono, mutta siellä soivat Cavaillé-Collin urut, jotka vihittiin elokuussa 1878.'
-        + '\n\n'
-        + 'Palatsi seisoi vuoteen 1935, jolloin sali ja tornit purettiin vuoden 1937 näyttelyn tieltä. Vanhojen '
-        + 'siipien runko jäi paikalleen, ja sen eteen Seinen puolelle rakennettiin yhtä leveä uusi galleria: '
-        + 'siivet ovat nykyisen Chaillot\'n palatsin osia.'
-        + '\n\n'
-        + 'Isoisäsi vuonna 1873 palatsia ei ollut vielä lainkaan: kukkulalla oli tasoitettu aukio.',
-      kuvat: [
-        {
-          tiedosto: 'Le palais du Trocadéro, 1878.jpg',
-          lyhyt: 'Trocadéron palatsi tornineen vuoden 1878 maailmannäyttelyssä.',
-          selite: 'Trocadéron palatsin kaksi tornia ja keskisali Place du Trocadéron puolelta Trichonin '
-            + 'kaiverruksessa vuoden 1878 maailmannäyttelyn ajalta.',
-          lahde: 'Trichon 1878, Brown University Library, Wikimedia Commons (PD)',
-        },
-      ],
-      // Lähdemuistiinpano (SK 15.11.2026): v3 kohta 5; korjattu PR 6781:n tarkistuksen mukaan: "se oli
-      // mauri-bysanttilaistyylinen" pois (vain WP) ja "Palatsia ei ollut tarkoitettu kestämään näyttelyn jälkeen, mutta
-      // se seisoi" → "Palatsi seisoi" (aikalaislähde L'art et l'industrie… 1880 kumoaa: "Dès 1876, il avait été décidé
-      // que le palais du Trocadéro resterait à la ville de Paris"). Kaksi korkeaa tornia ja kaarevat siivet = 1880-teos +
-      // WP; yli 4 000 paikkaa = WP 4 600 + 1880-teos 6 000; valmistuminen 1878 = 1880-teos + WP (alkuvuotta 1876 ei käytetä tekstissä, KK 17.11.2026); siivet Chaillot'ssa = Livre d'or
-      // 1937 + Cité de l'architecture + POP; urut = Auditorium de Lyon + WP.
-      lahde: 'Matkakirjan oma teksti · lähteinä Ranskan kulttuuriministeriön muistomerkkirekisteri, vuoden 1937 '
-        + 'maailmannäyttelyn virallinen Livre d\'or, L\'art et l\'industrie de tous les peuples à l\'Exposition '
-        + 'universelle de 1878 (1880), Cité de l\'architecture et du patrimoine, Auditorium de Lyon ja Wikipedia',
-    },
-    'Galerie des Machines': {
-      aika: '1889–1900-luvun alku',
-      nosto: 'hahmotelma-galerie-des-machines',
-      teksti: 'Vuoden 1889 maailmannäyttelyn konehalli seisoi Champ-de-Marsilla, samalla kentällä kuin '
-        + 'Eiffel-torni. Halli oli 420 metriä pitkä, 115 metriä leveä ja yli 40 metriä korkea, eikä sen sisällä '
-        + 'ollut yhtään tukipilaria. Katon kantoi kaksikymmentä kolminivelistä kaarta: jokainen oli kaksi '
-        + 'puolikaarta, jotka nojasivat toisiinsa huipulta ja alhaalta tappeihin.'
-        + '\n\n'
-        + 'Vieraita kuljetettiin hallissa liikkuvilla silloilla.'
-        + '\n\n'
-        + 'Isoisäsi vuonna 1873 hallia ei ollut. Halli purettiin 1900-luvun alussa, jotta näkymä '
-        + 'Champ-de-Marsille aukeaisi.',
-      kuvat: [
-        {
-          tiedosto: 'Intérieur de la Galerie des machines, présentation des machines, 7e arrondissement, Paris. PH77410.jpg',
-          lyhyt: 'Konehallin sisäpuoli koneineen noin vuonna 1889.',
-          selite: 'Galerie des Machinesin koneosastot kaarevan lasikaton alla Hippolyte Blancardin valokuvassa '
-            + 'noin vuodelta 1889.',
-          lahde: 'Hippolyte Blancard noin 1889, Musée Carnavalet, Wikimedia Commons (CC0)',
-        },
-      ],
-      // Lähdemuistiinpano (SK 15.11.2026): v3 kohta 6 sanatarkasti; aika KK:n päätöksellä '1889–1900-luvun alku'
-      // (purku paris.fr 1909 / en-WP 1910). 420 × 115 m, kaksikymmentä kaarta, pilarittomuus ja liikkuvat sillat =
-      // Parville, L'Exposition universelle (1890) + en-WP; yli 40 m = Parville 45 m / en-WP 48 m; näkymän avaaminen =
-      // paris.fr "Ces lieux disparus 4/4" + en-WP. Pois: sähkökäyttöiset sillat, 15 000 hevosta, rauta teräksen sijaan.
-      lahde: 'Matkakirjan oma teksti · lähteinä Parvillen L\'Exposition universelle (1890), Pariisin kaupungin '
-        + 'Ces lieux disparus -sarja ja Wikipedia',
-    },
   },
   /*
    * TEKSTIREMONTTI 20.8.2026, ERÄ E4 (Raamattu "TEKSTIEN
@@ -11477,6 +11741,25 @@ export const NAHTAVYYSJUTUT = {
         },
       ],
       lahde: 'Wikipedia',
+    },
+  
+    // Tripo-mallien kohteet (KK 20.11.2026 20.48, P-261120-18).
+    'Suurmestarin palatsi': {
+      aika: '1570-luvulta',
+      teksti:
+        'Suurmestarin palatsi on Vallettan suurin palatsi. Se rakennettiin 1500–1700-luvuilla johanniittaritarikunnan suurmestarin asunnoksi; ritarikunta hallitsi Maltaa vuosina 1530–1798. Paikalla oli ritari Eustachio del Monten vuonna 1569 rakennettu talo ja ritarikunnan italialaisten majatalo (Auberge d’Italie). Suurmestari Pierre de Monte asui talossa vuodesta 1571, ja vuonna 1574 sitä alettiin laajentaa palatsiksi Girolamo Cassarin manieristisen suunnitelman mukaan.'
+        + '\n\n'
+        + 'Myöhemmät suurmestarit koristelivat palatsia barokkimaiseksi. Nicolau Nasoni maalasi käytävien kattoihin freskot vuonna 1724, ja suurmestari Manuel Pinto da Fonseca muutti rakennuksen nykyiseen muotoonsa 1740-luvulla: hän koristeli julkisivun, avasi toisen pääoven ja rakennutti kellotornin sisäpihalle.'
+        + '\n\n'
+        + 'Kun Napoleonin Ranska karkotti ritarit vuonna 1798, palatsista tuli kansallispalatsi, ja britit käyttivät sitä kuvernöörin palatsina vuodesta 1800. Vuosina 1921–2015 siinä kokoontui Maltan parlamentti. Nykyään siellä on presidentin kanslia, ja juhlahuoneet sekä asehuone ovat museona.',
+      vuodet: [
+        { kohta: 'vuonna 1569', vuosi: '1569', selite: 'del Monten talo' },
+        { kohta: 'vuonna 1574', vuosi: '1574', selite: 'laajennus alkoi' },
+        { kohta: 'vuonna 1724', vuosi: '1724', selite: 'Nasonin freskot' },
+        { kohta: 'vuonna 1798', vuosi: '1798', selite: 'ritarit karkotettiin' },
+      ],
+      kuvat: [],
+      lahde: 'Wikipedia (en: Grandmaster\'s Palace, Valletta)',
     },
   },
   // TEKSTIREMONTTI 20.8.2026, ERÄ E3, sama linja kuin Prahassa.
@@ -23984,6 +24267,11 @@ export const NAHTAVYYSJUTUT = {
           + 'korjattiin 1600-luvun alussa, vain Changdeokgung ja sen '
           + 'naapuri kunnostettiin. Niin sivupalatsista tuli '
           + 'käytännössä Joseonin pääpalatsi kolmeksi vuosisadaksi.'
+        + '\n\n'
+          + 'Palatsin pääportti Donhwamun valmistui jo vuonna 1412, ja se on '
+          + 'Joseon-ajan palatsien vanhin säilynyt portti. Imjin-sodassa '
+          + 'vuonna 1592 tuhoutunut portti rakennettiin uudelleen vuonna 1607 '
+          + 'tai 1608.'
         + '\n\n'
           + 'Valtaistuinsali Injeongjeon oli paikka, jossa uusi kuningas '
           + 'kruunattiin ja jossa vieraat lähettiläät otettiin vastaan. '
@@ -42448,6 +42736,43 @@ export const NAHTAVYYSJUTUT = {
         },
       ],
       lahde: 'Wikipedia',
+    },
+  
+    // Tripo-mallien kohteet (KK 20.11.2026 20.48, P-261120-18).
+    'Maestranzan areena': {
+      aika: '1700- ja 1800-luvut',
+      teksti:
+        'Maestranzan areena on Sevillan Arenalin kaupunginosassa, ja sen omistaa aatelinen Real Maestranza de Caballería -ritarikunta. Ritarikunnan perusti vuonna 1670 32 aatelismiestä, ja kuningas Filip V antoi sille vuonna 1730 luvan järjestää härkätaisteluja keväisin ja syksyisin. Se johti pysyvän areenan rakentamiseen.'
+        + '\n\n'
+        + 'Areena rakennettiin vaiheittain: puinen areena syntyi vuonna 1733, ja kivirakennus alkoi vuonna 1754. Työt seisoivat vuosina 1766–1784 ja pysähtyivät uudelleen vuonna 1799, kun rahat loppuivat ja kolmannes oli vielä tekemättä. Arkkitehti Juan Talavera de la Vega sai tehtäväkseen viimeistellä rakennuksen vuonna 1876. Areena on kolmikymmenkulmio, ja sen katsomossa on noin 11 500 paikkaa.'
+        + '\n\n'
+        + 'Pääsisäänkäynti on Prinssin portti, ja Prinssin aitio on sinivalkoisen laattakupolin alla. Tärkeimmät taistelut käydään huhtikuun Feria de Abril -juhlilla ja syyskuun San Miguel -juhlilla. Areenan sisällä on härkätaistelumuseo ja härkätaistelijoiden kappeli.',
+      vuodet: [
+        { kohta: 'vuonna 1670', vuosi: '1670', selite: 'ritarikunta perustettiin' },
+        { kohta: 'vuonna 1733', vuosi: '1733', selite: 'puinen areena' },
+        { kohta: 'vuonna 1754', vuosi: '1754', selite: 'kivirakennus alkoi' },
+        { kohta: 'vuonna 1876', vuosi: '1876', selite: 'viimeistelytyö' },
+      ],
+      kuvat: [],
+      lahde: 'Wikipedia (es: Plaza de toros de la Maestranza ja Real Maestranza de Caballería de Sevilla; en: Plaza de Toros de la Real Maestranza de Caballería de Sevilla, 1881)',
+    },
+    // Tripo-mallien kohteet (KK 20.11.2026 20.48, P-261120-18).
+    'Torre del Oro': {
+      aika: '1220–1221',
+      teksti:
+        'Torre del Oro, Kultatorni, on kaksitoistakulmainen vartiotorni Guadalquivir-joen rannalla. Almohad-kalifikunnan Sevillan käskynhaltija Abu l-Ula rakennutti sen vuosina 1220–1221 valvomaan jokiliikennettä. Torni oli toinen ankkuripiste ketjulle, jolla joki voitiin sulkea. Kastilialaisen laivaston johtaja Ramón de Bonifaz mursi ketjun Sevillan valtauksessa vuonna 1248.'
+        + '\n\n'
+        + 'Nimen kerrotaan tulleen kullanhohteesta, jonka torni loi jokeen: rakennusaineena oli laastin, kalkin ja puristetun heinän seos. Keskiajalla torni toimi vankilana. Toisen kerroksen lisäsi 1300-luvulla Pedro I, ja ylimmän, pyöreän kerroksen rakensi sotilasinsinööri Sebastian Van der Borcht vuonna 1760.'
+        + '\n\n'
+        + 'Lissabonin maanjäristys vuonna 1755 vaurioitti tornia. Monte Realin markiisi esitti sen purkamista, jotta kulku Trianan sillalle suoristuisi, mutta sevillalaiset vastustivat ja kuningas puuttui asiaan. Nykyään tornissa on merimuseo, jossa on vanhoja navigointivälineitä ja karttoja.',
+      vuodet: [
+        { kohta: 'vuosina 1220–1221', vuosi: '1220–1221', selite: 'rakennettiin' },
+        { kohta: 'vuonna 1248', vuosi: '1248', selite: 'ketju murtui' },
+        { kohta: 'vuonna 1755', vuosi: '1755', selite: 'maanjäristys' },
+        { kohta: 'vuonna 1760', vuosi: '1760', selite: 'ylin kerros' },
+      ],
+      kuvat: [],
+      lahde: 'Wikipedia (en: Torre del Oro)',
     },
   },
   /*

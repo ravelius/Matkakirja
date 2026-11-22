@@ -1,0 +1,62 @@
+{
+  "versio": 1,
+  "revision": "eu-hl-europe-20260914-r2-approved",
+  "kaupunki": "odessa",
+  "avain": "odessa-3",
+  "teksti": "Odessa elää sodan keskellä, ja ilmahälytykset kuuluvat täällä arkeen. Odessan Privozin torilla kaupankäyntiin kuuluu sanailu. Minä tuijotin kirsikoita. Myyjä kysyi, ostanko vai vartioinko. Pörhistin höyheniäni. Vartioin, tietenkin.",
+  "tekstiSha256": "ae3f71592572c71a4f8c5c2179365fbf91a13b51bdec36189491602f386adea9",
+  "aani": {
+    "nimi": "livia-odessa-3.mp3",
+    "tavut": 431376,
+    "sha256": "ab6d40541bb4f1df9e06901d121f5bc4364b1cb0fb9c1936ae68dffa7b400520"
+  },
+  "eleet": [
+    {
+      "esiintyma": 1,
+      "id": "odessa.livia.c1",
+      "ankkuri": "kaupankäyntiin kuuluu sanailu",
+      "tarkoitus": "selittaa",
+      "voimakkuus": 0.4,
+      "alku": 6700,
+      "loppu": 9300
+    },
+    {
+      "esiintyma": 1,
+      "id": "odessa.livia.c2",
+      "ankkuri": "tuijotin kirsikoita",
+      "tarkoitus": "miettiva",
+      "voimakkuus": 0.35,
+      "alku": 9300,
+      "loppu": 12220
+    },
+    {
+      "esiintyma": 1,
+      "id": "odessa.livia.c3",
+      "ankkuri": "ostanko vai vartioinko",
+      "tarkoitus": "hammentynyt",
+      "voimakkuus": 0.45,
+      "alku": 12220,
+      "loppu": 14340
+    },
+    {
+      "esiintyma": 1,
+      "id": "odessa.livia.c4",
+      "ankkuri": "Pörhistin höyheniäni",
+      "tarkoitus": "ilo",
+      "voimakkuus": 0.45,
+      "alku": 14340,
+      "loppu": 16180
+    },
+    {
+      "esiintyma": 1,
+      "id": "odessa.livia.c5",
+      "ankkuri": "Vartioin, tietenkin",
+      "tarkoitus": "ilo",
+      "voimakkuus": 0.45,
+      "alku": 16180,
+      "loppu": 17680
+    }
+  ],
+  "lahde": "elava-ilman-kuittia",
+  "luotu": "2026-11-21T20:20:19.239Z"
+}

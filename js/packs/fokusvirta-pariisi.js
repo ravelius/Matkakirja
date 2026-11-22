@@ -88,9 +88,9 @@ const GUIMARD_VISA = {
     'Hän oli kaupungin oma arkkitehti',
   ],
   oikea: 1,
-  fakta: 'Kilpailun 21 ehdotuksesta yksikään ei kelvannut. Guimard '
-    + 'piirsi vakio-osia, jotka sopivat yhteen kuin rakennussarja: '
-    + 'sisäänkäyntejä tehtiin 167, ja jäljellä on 88.',
+  fakta: 'Guimard piirsi vakio-osia, jotka sopivat yhteen kuin '
+    + 'rakennussarja: sisäänkäyntejä tehtiin yli 140, ja jäljellä on '
+    + 'noin 90.',
 };
 
 export const FOKUSVIRTA_PARIISI = {
@@ -159,7 +159,7 @@ export const FOKUSVIRTA_PARIISI = {
   pollo: {
     /*
      * PULUN SAAPUMISKUVA (KK 11.11.2026 klo 20.5x, omistaja 20.31): kiinnitetty pallo Pariisin yllä nykyään; vanha tuolikuva (p1) pois.
-     * Commonsin valokuva, tiedostosivulta tarkistettu 11.11.2026: tekijä Aero4 (oma työ), lisenssi CC BY-SA 4.0. KUVAUSPÄIVÄ: Commons ilmoittaa 21.8.2013 (EXIF 20.04), mutta kuvan puut ovat lehdettömät ja valo talvinen (KK 12.11. 00.16), joten päiväys on epäluotettava eikä sitä käytetä missään tekstissä; kirjataan vain 'Commonsin ilmoittama 21.8.2013'. Halkaisija lasketaan LEVEYDESTÄ (0.52 × leveys; korkeudesta laskettuna pallo leikkautuisi),
+     * KUVA VAIHDETTU 22.11.2026 (omistaja 01.13, P-261122-6 "Kyllä kelpaa"): Codexin havainnekuva (#2235) korvasi Commons-kuvan (Aero4); rajaus koko kuva. Vanha: Commonsin valokuva, tiedostosivulta tarkistettu 11.11.2026: tekijä Aero4 (oma työ), lisenssi CC BY-SA 4.0. KUVAUSPÄIVÄ: Commons ilmoittaa 21.8.2013 (EXIF 20.04), mutta kuvan puut ovat lehdettömät ja valo talvinen (KK 12.11. 00.16), joten päiväys on epäluotettava eikä sitä käytetä missään tekstissä; kirjataan vain 'Commonsin ilmoittama 21.8.2013'. Halkaisija lasketaan LEVEYDESTÄ (0.52 × leveys; korkeudesta laskettuna pallo leikkautuisi),
      * https://commons.wikimedia.org/wiki/File:Ballon_Generali_and_the_Eiffel_Tower.jpg. Kuvaa itseään ei muokata.
      * RAJAUS pyöreään kehykseen (natiivi): pallo ja joki, Eiffel jää pois. `rajaus`: kehyksen keskipiste kuvan leveyden ja korkeuden
      * suhteina [x, y] ja halkaisija kuvan leveyden suhteena (5760×3840 / 1280×853 -esikatselu: keskipiste noin (950, 430) px, halkaisija 660 px).
@@ -167,11 +167,11 @@ export const FOKUSVIRTA_PARIISI = {
      */
     kuvat: [
       {
-        tiedosto: 'Ballon Generali and the Eiffel Tower.jpg',
+        osoite: 'https://media.matkakirja.app/matkakirja/pulu-cam/pulu-pariisi-pallo-neli%C3%B6-1.jpg',
         lyhyt: 'Pariisi: pallo kohoaa yhä kaupungin ylle.',
         selite: 'Kiinnitetty ilmapallo kohoaa Seinen rannalta Pariisin ylle. Matkustajat näkevät sieltä koko kaupungin.',
-        lahde: 'Aero4, Wikimedia Commons (CC BY-SA 4.0)',
-        rajaus: { keskipiste: [0.742, 0.504], halkaisija: 0.52 },
+        lahde: 'Matkakirjan havainnekuva',
+        rajaus: { keskipiste: [0.5, 0.5], halkaisija: 1.0 },
       },
     ],
     /* KUPLA: KK:n lopullinen teksti 2 (omistaja 11.11.2026 klo 20.31 "Kyllä kelpaa"). Sanasta sanaan. 144 merkkiä. */
@@ -223,22 +223,20 @@ export const FOKUSVIRTA_PARIISI = {
       ],
       nappi: 'Kyyhkyt, jotka kantoivat kokonaisen kaupungin postin',
       otsikko: 'Piiritys 1870 — viestit kulkevat kyyhkyillä',
-      teksti: 'Sallitko, että kerron erään sukuni työsuorituksen. Kun '
-        + 'preussilaiset sulkivat Pariisin syyskuussa 1870, viimeiset '
-        + 'lennätinlangat katkaistiin 19. päivä ja Seinen pohjassa '
-        + 'kulkenut salakaapeli löydettiin ja katkaistiin 27. päivä. '
-        + 'Kaupunkiin päin ainoa toimiva reitti oli kirjekyyhky. Kyyhkyt vietiin ulos ilmapalloilla, ja valokuvaaja René Dagron '
-        + '— mikrofilmin patentin haltija vuodesta 1859 — tarjoutui '
-        + 'pienentämään viestit. Sopimus allekirjoitettiin 11. '
-        + 'marraskuuta 1870: viisitoista frangia tuhatta merkkiä kohti. '
-        + 'Dagron sai kuvat pienenemään yli nelikymmenkertaisesti; yksi '
-        + 'filmi painoi noin viisi sadasosagrammaa, ja yksi kyyhky '
-        + 'kantoi niitä jopa kaksikymmentä pyrstösulkiin sidotussa '
-        + 'putkessa. Perillä filmi asetettiin kahden lasilevyn väliin ja '
-        + 'heijastettiin taikalyhdyllä seinälle, josta viestit '
-        + 'kirjoitettiin puhtaaksi. Saksalaiset kouluttivat haukkoja '
-        + 'pysäyttämään kyyhkyjä. Minulla ei ole tähän mitään '
-        + 'lisättävää.',
+      teksti: 'Pariisin piirityksen viestit kulkivat kyyhkyillä, ja mahdollisuuden siihen oli antanut '
+        + 'valokuvaaja René Dagron, joka oli saanut vuonna 1859 patentin mikrovalokuvaukselle.'
+        + '\n\n'
+        + 'Kun preussilaiset sulkivat Pariisin syyskuussa 1870, lennätinlangat ja Seinen pohjassa '
+        + 'kulkenut salakaapeli katkaistiin. Lähes ainoa reitti kaupunkiin päin oli kirjekyyhky, ja '
+        + 'kyyhkyt vietiin ulos ilmapalloilla.'
+        + '\n\n'
+        + 'Sopimus Dagronin kanssa allekirjoitettiin marraskuun alussa. Hän pienensi viestit '
+        + 'mikrofilmeiksi, yksi filmi painoi noin viisi sadasosagrammaa, ja yksi kyyhky jaksoi kantaa '
+        + 'niitä jopa kahdeksantoista.'
+        + '\n\n'
+        + 'Perillä filmi asetettiin kahden lasilevyn väliin ja heijastettiin taikalyhdyllä seinälle, '
+        + 'josta viestit kirjoitettiin puhtaaksi. Lehtitietojen mukaan saksalaiset kouluttivat haukkoja '
+        + 'pysäyttämään kyyhkyjä. Piiritys päättyi tammikuussa 1871.',
       lahde: 'en-Wikipedia "René Dagron". Tarkistettu 1.9.2026.',
       /*
        * Commons 28.8.2026: 5047×8008, CC0, René Dagron, kuvattu
@@ -246,11 +244,50 @@ export const FOKUSVIRTA_PARIISI = {
        * mikrofilmi piiritysajalta. Restrictions tyhjä.
        */
       kuva: {
-        tiedosto: 'Pellicule du Journal Pigeons Voyageurs, Souvenir du Siège de Paris, 1870-1871. PH20110 (15 of 20).jpg',
-        selite: 'René Dagronin mikrofilmi piiritetystä Pariisista. '
-          + 'Filmin koko on noin viisi senttiä kolme senttiä.',
-        // Tekijän nimi Commonsin omassa muodossa (ks. yllä).
-        lahde: 'Dagron, Prudent René-Patrice, Wikimedia Commons (CC0)',
+        osoite: 'https://media.matkakirja.app/kuvat/piiritys-1870-kyyhkyset.jpg',
+        laji: 'maalaus',
+        lyhyt: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
+        selite: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
+        lahde: 'Jacques Guiaud ja Jules Didier (maalaus; vedoksen kuvaaja tuntematon), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        tekija: 'Jacques Guiaud ja Jules Didier (maalaus), valokuvavedos tuntematon',
+        lisenssi: 'CC0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piiritys-1870-ilmapallo.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Ilmapallot valmiina lähtöön Montmartrella, 1870',
+          selite: 'Ilmapallot valmiina lähtöön Montmartrella, 1870',
+          lahde: 'Jacques Guiaud ja Jules Didier (maalaus), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Jacques Guiaud ja Jules Didier',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piiritys-1870-viestilevy.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Dagronin valokuvaama viestilevy piirityksen ajalta',
+          selite: 'Dagronin valokuvaama viestilevy piirityksen ajalta',
+          lahde: 'René Dagron, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), rajattu',
+          tekija: 'René Dagron',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
+      valokuva: {
+        osoite: 'https://media.matkakirja.app/kuvat/piiritys-1870-hotel-de-ville.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Pariisin Hôtel de Ville Seinen yli nykyään',
+        selite: 'Pariisin Hôtel de Ville Seinen yli nykyään',
+        lahde: 'Marcin Białek, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+        tekija: 'Marcin Białek',
+        lisenssi: 'CC BY-SA 3.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       visa: {
         kysymys: 'Miten kokonaisten sanomalehtien verran viestejä '
@@ -280,23 +317,24 @@ export const FOKUSVIRTA_PARIISI = {
        */
       id: 'impressionistit',
       kysymykset: [
-        'Miksi Salonista hylätty maalari jäi isoisän aikaan näkymättömäksi?',
+        'Miksi Salonista hylätty maalari jäi näkymättömäksi?',
         'Miten pilkkanimestä tuli kokonaisen taidesuunnan nimi?',
       ],
       nappi: 'Kolmekymmentä taiteilijaa, jotka perustivat oman näyttelynsä',
       otsikko: 'Monet 1874 — impressionistien ensimmäinen näyttely',
-      teksti: 'Kun isoisäsi käveli Pariisissa, ranskalaista taide-elämää '
-        + 'hallitsi yhä Salon: sen valitsematta jäänyt maalari jäi '
-        + 'näkymättömäksi. Omaa näyttelyä hylätyille oli anottu turhaan '
-        + '1867. Joulukuussa 1873 — kaksi kuukautta '
-        + 'isoisäsi käynnin jälkeen — Monet, Renoir, Pissarro, Sisley, Berthe Morisot, Degas ja joukko muita perustivat '
-        + 'oman yhdistyksen esittääkseen työnsä itse, ja jäseniltä odotettiin Salonista luopumista. Ensimmäinen '
-        + 'näyttely pidettiin huhtikuussa 1874 valokuvaaja Nadarin '
-        + 'ateljeessa, ja mukana oli kolmekymmentä taiteilijaa. '
-        + 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impression, '
-        + 'soleil levant ja otsikoi juttunsa ”Impressionistien '
-        + 'näyttely”. Pilkkanimi jäi — ja taiteilijat ottivat sen itse '
-        + 'käyttöön.',
+      teksti: 'Claude Monet ja hänen ystävänsä olivat nuoria maalareita, joiden töitä Pariisin virallinen vuosinäyttely Salon ei huolinut, ja ilman Salonia maalari jäi näkymättömäksi. Vuonna 1867 Frédéric Bazille laati vetoomuksen hylättyjen uudesta '
+        + 'näyttelystä.'
+        + '\n\n'
+        + 'Joulukuussa 1873 Monet, Renoir, Pissarro, Sisley, Degas ja muut perustivat oman yhdistyksen '
+        + 'esittääkseen työnsä itse. Ensimmäinen näyttely pidettiin huhtikuussa 1874 valokuvaaja '
+        + 'Nadarin ateljeessa, ja mukana oli kolmekymmentä taiteilijaa.'
+        + '\n\n'
+        + 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impression, soleil levant ja otsikoi juttunsa '
+        + '”Impressionistien näyttely”. Pilkkanimi jäi ryhmän nimeksi. Heidän viimeinen yhteinen '
+        + 'näyttelynsä pidettiin vuonna 1886.'
+        + '\n\n'
+        + 'Maalaus esittää auringonnousua Le Havren satamassa, ja se kuuluu nykyään Pariisin Musée '
+        + 'Marmottan Monet’n kokoelmiin.',
       lahde: 'en-Wikipedia "Impressionism". Tarkistettu 1.9.2026.',
       /*
        * Commons 28.8.2026: 5773×4478, public domain, Claude Monet,
@@ -304,12 +342,50 @@ export const FOKUSVIRTA_PARIISI = {
        * isoisän matkaa ja asetettiin näytteille vasta sen jälkeen.
        */
       kuva: {
-        tiedosto: 'Monet - Impression, Sunrise.jpg',
-        lyhyt: 'Claude Monet\'n Impression, soleil levant vuodelta 1872 antoi pilkkanimen koko ryhmälle.',
-        selite: 'Claude Monet’n Impression, soleil levant vuodelta '
-          + '1872. Kriitikko teki sen nimestä pilkkanimen koko '
-          + 'ryhmälle.',
-        lahde: 'Claude Monet 1872, Wikimedia Commons (public domain)',
+        osoite: 'https://media.matkakirja.app/kuvat/monet-1874-bazille.jpg',
+        laji: 'maalaus',
+        lyhyt: 'Bazillen ateljee Pariisissa, maalaus vuodelta 1870',
+        selite: 'Bazillen ateljee Pariisissa, maalaus vuodelta 1870',
+        lahde: 'Frédéric Bazille (Musée d’Orsay), Wikimedia Commons (Public domain), rajattu',
+        tekija: 'Frédéric Bazille',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/monet-1874-nadar.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Nadarin ateljeen julkisivu noin vuonna 1860',
+          selite: 'Nadarin ateljeen julkisivu noin vuonna 1860',
+          lahde: 'Nadar, Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          tekija: 'Nadar (Gaspard-Félix Tournachon)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/monet-1874-impression.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Claude Monet’n Impression, soleil levant, 1872',
+          selite: 'Claude Monet’n Impression, soleil levant, 1872',
+          lahde: 'Claude Monet, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Claude Monet',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
+      valokuva: {
+        osoite: 'https://media.matkakirja.app/kuvat/monet-1874-marmottan.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Musée Marmottan Monet Pariisissa nykyään',
+        selite: 'Musée Marmottan Monet Pariisissa nykyään',
+        lahde: 'Ardfern, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+        tekija: 'Ardfern',
+        lisenssi: 'CC BY-SA 3.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       visa: {
         kysymys: 'Mistä impressionistit saivat nimensä?',
@@ -489,28 +565,25 @@ export const FOKUSVIRTA_PARIISI = {
       visa: {
         kysymys: 'Miksi kirahvi kulki Marseillesta Pariisiin jalkaisin?',
         vaihtoehdot: [
-          'Merimatkaa Atlantin ympäri pidettiin liian vaarallisena',
+          'Merimatkaa Espanjan ympäri pidettiin liian vaarallisena',
           'Laivassa ei ollut tilaa',
           'Kuningas halusi kansan katsovan eläintä matkan varrella',
         ],
         oikea: 0,
-        fakta: 'Matka kesti 41 päivää; Pariisissa kirahvia kävi katsomassa yli 100 000 ihmistä, ja se eli Jardin des Plantes\'ssa 18 vuotta.',
+        fakta: 'Matka kesti 41 päivää; kesän aikana kirahvia kävi katsomassa noin 600 000 ihmistä, ja se kuoli Jardin des Plantes\'ssa tammikuussa 1845.',
       },
       lunastus: [
-        'Egyptin varakuningas lähetti kirahvin Ranskan kuninkaalle '
-          + 'Kaarle X:lle. Eläin saapui laivalla Marseilleen 31. lokakuuta '
-          + '1826 — kannessa oli sahattu reikä, josta kaula mahtui ulos. '
-          + 'Merimatkaa Atlantin ympäri pidettiin liian vaarallisena, joten '
-          + 'päätettiin, että kirahvi kävelee Pariisiin. Luonnontieteilijä '
-          + 'Étienne Geoffroy Saint-Hilaire, 55, käveli mukana ja teetti '
-          + 'eläimelle kaksiosaisen keltaisen takin ja kengät.',
-        'Kirahvi talvehti Marseillessa, ja matkaan lähdettiin toukokuussa '
-          + '1827. Matka kesti 41 päivää. Lyonissa vastassa oli 30 000 ihmistä, ja '
-          + 'Pariisissa kirahvia kävi katsomassa yli 100 000 — joka '
-          + 'kahdeksas kaupunkilainen. Hiukset kammattiin torneiksi, '
-          + 'kankaisiin ilmestyi täpliä ja väri nimeltä ”kirahvin vatsa” myi '
-          + 'kaiken. Aikalaiset kutsuivat eläintä nimellä la Belle '
-          + 'Africaine, ja se eli Jardin des Plantes\'ssa 18 vuotta.',
+        'Egyptin varakuningas lähetti kirahvin lahjaksi Ranskan kuninkaalle Kaarle X:lle, ja eläin '
+          + 'saapui laivalla Marseilleen lokakuussa 1826. Laivan kanteen oli sahattu reikä, josta kaula '
+          + 'mahtui ulos. Merimatkaa Espanjan ympäri Atlantin kautta pidettiin eläimelle liian vaarallisena, joten päätettiin, että '
+          + 'kirahvi kävelee Pariisiin.',
+        'Kirahvi talvehti Marseillessa, ja matkaan lähdettiin toukokuussa 1827. Eläimellä oli yllään '
+          + 'vahattu sadetakki, johon oli kirjailtu vaakunat, ja luonnontieteilijä Étienne Geoffroy '
+          + 'Saint-Hilaire käveli mukana. Lyonissa vastassa oli noin 30 000 ihmistä.',
+        'Matka kesti 41 päivää, ja kirahvi saapui Pariisin Jardin des Plantesiin 30. kesäkuuta 1827. '
+          + 'Kuningas tapasi sen Saint-Cloudin linnassa 9. heinäkuuta, ja kesän aikana kirahvia kävi '
+          + 'katsomassa noin 600 000 ihmistä. Kampauksiakin tehtiin kirahvin tapaan. Eläin kuoli Jardin '
+          + 'des Plantes\'ssa tammikuussa 1845.',
       ],
       lahde: 'en-Wikipedia "Zarafa (giraffe)", osiot matkasta ja vastaanotosta '
         + '(tarkistettu 25.8.2026).',
@@ -524,11 +597,50 @@ export const FOKUSVIRTA_PARIISI = {
        * tien vierellä. Lähderivi sanoo sen itse.
        */
       kuva: {
-        osoite: 'assets/kartat/nostot/nosto-kirahvin-kavelymatka-loistoaika.webp',
-        lyhyt: 'Kirahvi kävelee maantietä takki päällä, saattajat rinnalla ja kyläläiset katsomassa.',
-        selite: 'Kirahvi kävelemässä maantietä takki päällä, saattajat '
-          + 'rinnalla ja kyläläiset tien vierellä katsomassa.',
-        lahde: 'Matkakirjan havainnekuva: hetki kirahvin kävelymatkalta',
+        osoite: 'https://media.matkakirja.app/kuvat/kirahvi-1827-marseille.jpg',
+        laji: 'maalaus',
+        lyhyt: 'Marseillen satama noin vuonna 1825',
+        selite: 'Marseillen satama noin vuonna 1825',
+        lahde: 'Ambroise Louis Garneray (Commons-tekijäkenttä: McLeod), n. 1825, Wikimedia Commons (Public domain), rajattu',
+        tekija: 'Ambroise Louis Garneray (kuvauksen mukaan; tiedoston tekijäkenttä McLeod)',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/tarina-kirahvi-1827-2-kavely-1200.jpg',
+          laji: 'havainnekuva',
+          lyhyt: 'Kirahvi vahatussa sadetakissa kävelee maantiellä saattueensa kanssa',
+          selite: 'Kirahvi vahatussa sadetakissa kävelee maantiellä saattueensa kanssa',
+          lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Maisema, sadetakin vaakunat ja ryhmän asettelu on havainnollistettu; viitteinä Hüetin tutkielma ja Brascassat\'n maalaus (Wikimedia Commons, public domain), MNHN',
+          tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+          lisenssi: 'Matkakirjan oma',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/kirahvi-1827-viuhka.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Kirahvia esittävä viuhka vuodelta 1827',
+          selite: 'Kirahvia esittävä viuhka vuodelta 1827',
+          lahde: 'Tuntematon tekijä, 1827 (Musée Carnavalet / Paris Musées), Wikimedia Commons (CC0), rajattu',
+          tekija: 'Tuntematon tekijä (Musée Carnavalet)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
+      valokuva: {
+        osoite: 'https://media.matkakirja.app/kuvat/kirahvi-1827-nykyinen.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Jardin des Plantesin eläintarha nykyään',
+        selite: 'Jardin des Plantesin eläintarha nykyään',
+        lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0), rajattu',
+        tekija: 'Guilhem Vellut',
+        lisenssi: 'CC BY 2.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       /*
        * KAKKOSKUVA tekstin alle on entinen ainoa kuva. Tiedosto, selite
@@ -536,12 +648,6 @@ export const FOKUSVIRTA_PARIISI = {
        *
        * Commons 25.8.2026: 4793×6392, public domain, Restrictions tyhjä.
        */
-      valokuva: {
-        tiedosto: 'Nicolas Hüet, the Younger - Study of the Giraffe Given to Charles X by the Viceroy of Egypt - Google Art Project.jpg',
-        selite: 'Sama kirahvi Nicolas Hüet nuoremman tutkielmassa vuodelta '
-          + '1827.',
-        lahde: 'Nicolas Hüet nuorempi 1827, Wikimedia Commons (public domain)',
-      },
       kysymykset: [
         'Miksi kirahvi käveli Marseillesta Pariisiin eikä matkustanut meritse?',
         'Miten eläin selvisi 900 kilometrin kävelystä?',
@@ -591,24 +697,67 @@ export const FOKUSVIRTA_PARIISI = {
         fakta: 'Laatikot sai jättää kaiteeseen vasta vuonna 1891.',
       },
       lunastus: [
-        'Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, ja nimi '
-          + 'kertoo, mitä laatikoissa on: ranskan sana bouquin tarkoittaa '
-          + 'vanhaa kirjaa. Vihreistä peltilaatikoista myydään käytettyjä '
-          + 'kirjoja, vanhoja lehtiä ja julisteita, ja ammattikunta on ollut '
-          + 'joen varrella 1500-luvulta asti. Vuonna 1859 kauppiaat saivat '
-          + 'kaupungilta kiinteät myyntipaikat rantakaiteen varrelta, mutta '
-          + 'laatikot piti silti kantaa pois joka ilta. Kaiteeseen ne sai '
-          + 'jättää vasta vuonna 1891.',
+        'Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, ja nimi kertoo, mitä laatikoissa '
+          + 'on: ranskan arkikielen sana bouquin tarkoittaa kirjaa. Kulkukauppiaat myivät kirjoja '
+          + 'Pariisin kaduilla jo 1500-luvulta, ja Pont Neufin valmistuttua vuonna 1606 he asettuivat '
+          + 'sillalle.',
+        'Vuonna 1649 annettiin määräys, joka kielsi kirjojen myynnin sillalla, ja ennen '
+          + 'vallankumousta myyjiä oli jo noin 300. Sana bouquiniste kirjattiin ensi kertaa vuoden 1752 '
+          + 'sanakirjaan.',
+        'Heitä koskeva erityismääräys annettiin 10. lokakuuta 1859: myyjät saivat jäädä rannoille, '
+          + 'mutta laatikot piti silti kantaa pois joka ilta. Laatikot sai jättää kaiteeseen vasta vuonna '
+          + '1891, ja vuoden 1900 tienoilla niille tuli nykyinen tummanvihreä väri, sama kuin junanvaunuissa.',
+        'Nyt yli 200 bukinistia myy vanhoja kirjoja kolmen kilometrin matkalla, ja vuonna 2019 heidän '
+          + 'perinteensä lisättiin Ranskan aineettoman kulttuuriperinnön luetteloon.',
       ],
       lahde: 'Pelin hyväksytty Pariisi-aineisto: oppitunti "Joki, joka virtaa '
         + 'kahden kirjahyllyn välissä" (tämä tiedosto) ja 1859/1891-fakta '
         + '(en-Wikipedia "Bouquinistes", tarkistettu 12.11.2026).',
       kuva: {
-        tiedosto: 'Quai Saint-Michel, Paris 5 May 2016.jpg',
-        lyhyt: 'Bukinistit ovat myyneet kirjoja Seinen rantamuurin vihreistä laatikoista 1500-luvulta asti.',
-        selite: 'Bukinistit ovat myyneet kirjoja Seinen rantamuurin '
-          + 'vihreistä laatikoista 1500-luvulta asti.',
-        lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0)',
+        osoite: 'https://media.matkakirja.app/kuvat/bukinistit-1859-pontneuf1665.jpg',
+        laji: 'maalaus',
+        lyhyt: 'Pont Neuf Pariisissa 1600-luvun maalauksessa',
+        selite: 'Pont Neuf Pariisissa 1600-luvun maalauksessa',
+        lahde: 'Hendrick Mommers, n. 1665 (Musée Carnavalet / Paris Musées), Wikimedia Commons (CC0), rajattu',
+        tekija: 'Hendrick Mommers',
+        lisenssi: 'CC0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/bukinistit-1859-pontneuf1700.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Pont Neuf 1700-luvun maalauksessa',
+          selite: 'Pont Neuf 1700-luvun maalauksessa',
+          lahde: 'Nicolas-Jean-Baptiste Raguenet, 1700-luku (Musée Carnavalet), Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Nicolas-Jean-Baptiste Raguenet',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/bukinistit-1859-atget1898.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Bukinisteja Quai Voltairella 1898',
+          selite: 'Bukinisteja Quai Voltairella 1898',
+          lahde: 'Eugène Atget, 1898 (Musée Carnavalet / Paris Musées), Wikimedia Commons (CC0), rajattu',
+          tekija: 'Eugène Atget',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
+      valokuva: {
+        osoite: 'https://media.matkakirja.app/kuvat/bukinistit-1859-nykyinen.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Bukinistien laatikot Seinen rantamuurilla nykyään',
+        selite: 'Bukinistien laatikot Seinen rantamuurilla nykyään',
+        lahde: 'Chabe01, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'Chabe01',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       kysymykset: [
         'Mitä bukinistien laatikoista myydään?',
@@ -689,34 +838,16 @@ export const FOKUSVIRTA_PARIISI = {
       // KK 13.11.2026 klo 09.57: tarinapaikan symboli seuraa kartan merkkiä (oletus huuto = Skandaalit vain skandaaleille).
       symboli: 'kulttuuri',
       lunastus: [
-        'Georges Bizet aloitti Carmenin säveltämisen tammikuun tienoilla '
-          + '1873, ja ensimmäinen näytös oli valmis siihen kesään '
-          + 'mennessä, jona isoisäsi oli matkalla. Sitten työ pysähtyi. '
-          + 'Opéra-Comique oli valtion rahoittama talo, johon vietiin '
-          + 'perhe, ja sen kahdesta johtajasta Adolphe de Leuven '
-          + 'vastusti koko ajatusta: näin uskaliasta tarinaa ei esitetä '
-          + 'täällä, yleisö pelästyy pois. Hänelle luvattiin, että '
-          + 'nimihenkilön luonnetta pehmennetään, että romanihahmot '
-          + 'esitetään koomisina ja että lopun kuolema jää kulkueiden, '
-          + 'balettien ja riemufanfaarien varjoon. Lupaukset eivät '
-          + 'riittäneet, ja de Leuven erosi teatterista alkuvuodesta '
-          + '1874. Nimiroolikin oli vaikea täyttää: Marie Roze kieltäytyi roolista (Winton Deanin elämäkerran mukaan siksi, että hänen olisi kuoltava lavalla), ja rooli meni lopulta Célestine Galli-Mariélle.',
-        'Ensi-ilta oli 3. maaliskuuta 1875, ja salissa istui puoli '
-          + 'musiikki-Pariisia — Massenet, Offenbach, Delibes, Gounod. '
-          + 'Ensimmäinen näytös meni hyvin. Toreadorin laulun jälkeen '
-          + 'tuli kylmyys, ja viimeinen näytös oli libretisti Halévyn '
-          + 'sanoin jäinen ensimmäisestä viimeiseen. Seuraavan päivän '
-          + 'arviot vaihtelivat pettymyksestä raivoon: nimihenkilö oli '
-          + 'hyveellisen naisen sijaan moraaliton viettelijä, ja yksi '
-          + 'kriitikko kutsui pääosan tulkintaa paheen '
-          + 'ruumiillistumaksi. Taloa ei saatu täyteen edes jakamalla '
-          + 'lippuja ilmaiseksi. Bizet kuoli 3. kesäkuuta 1875, '
-          + 'kolmannenkymmenennenkolmannen esityksen jälkeen, '
-          + '36-vuotiaana ja hääpäivänsä vuosipäivänä. Maine tuli muualta: ensin Wien 1875, Bryssel 1876, Lontoo ja New York 1878 '
-          + '— Pariisiin ooppera palasi vasta 1883. Se sijoittuu '
-          + 'Sevillaan, mutta kaikki tämä tapahtui täällä, Place '
-          + 'Boïeldieun varrella. Sekin sali paloi 1887; paikalla '
-          + 'seisoo nyt kolmas samanniminen teatteri.',
+        'Georges Bizet sävelsi Carmenin Pariisin Opéra-Comiquelle, ja Pariisi torjui sen. Talo oli '
+          + 'perheteatteri, ja kun työ alkoi vuonna 1873, talon johtaja Adolphe de Leuven vastusti näin '
+          + 'uskaliasta tarinaa. Lupaukset pehmennyksestä eivät riittäneet, ja hän erosi vuonna 1874. '
+          + 'Nimiroolista kieltäytyi Marie Roze, ja rooli meni Célestine Galli-Mariélle.',
+        'Ensi-ilta oli 3. maaliskuuta 1875, ja salissa istui useita aikakauden säveltäjiä. Alku meni '
+          + 'hyvin, mutta yleisö kylmeni näytös näytökseltä, ja yksi kriitikko moitti pääosan eleitä '
+          + 'paheellisiksi.',
+        'Bizet kuoli 3. kesäkuuta 1875, 36-vuotiaana. Maine alkoi nousta muualla, ensin Wienissä, ja '
+          + 'Pariisiin ooppera palasi vasta 1883. Ensi-illan sali paloi 1887, ja paikalla seisoo nyt '
+          + 'kolmas samanniminen teatteri.',
       ],
       lahde: 'en-Wikipedia "Carmen (opera)" (johdanto sekä osiot '
         + 'taustasta, nimiroolin etsimisestä, ensi-illasta ja '
@@ -733,12 +864,39 @@ export const FOKUSVIRTA_PARIISI = {
        * paketista sanasta sanaan.
        */
       kuva: {
-        tiedosto: "Prudent-Louis Leray - Poster for the première of Georges Bizet's Carmen.jpg",
-        lyhyt: 'Lerayn litografia on Carmenin ensi-illan juliste 1875, epäonnistuneeksi luullusta esityksestä.',
-        selite: 'Prudent-Louis Lerayn litografia on Carmenin ensi-illan '
-          + 'juliste vuodelta 1875 — samasta esityksestä, jonka '
-          + 'säveltäjä uskoi epäonnistuneen.',
-        lahde: 'Prudent-Louis Leray 1875, Wikimedia Commons (public domain)',
+        osoite: 'https://media.matkakirja.app/kuvat/bizet-1875-teatteri1840.jpg',
+        laji: 'piirros',
+        lyhyt: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
+        selite: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
+        lahde: 'Théodore Charpentier (litografia, kuvana Gourret 1983 -kirjassa), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+        tekija: 'Théodore Charpentier',
+        lisenssi: 'Public domain',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/bizet-1875-galli-marie.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Célestine Galli-Marié Carmenin roolipuvussa',
+          selite: 'Célestine Galli-Marié Carmenin roolipuvussa',
+          lahde: 'Atelier Nadar (n. 1875), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          tekija: 'Atelier Nadar',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
+      valokuva: {
+        osoite: 'https://media.matkakirja.app/kuvat/bizet-1875-nykyinen.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Opéra-Comiquen nykyinen Salle Favart Place Boïeldieulla',
+        selite: 'Opéra-Comiquen nykyinen Salle Favart Place Boïeldieulla',
+        lahde: 'Chabe01, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'Chabe01',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       /*
        * CARMENIN LINKKI TAKAISIN (Fablen päätös 14.9.2026). Erän 5 jako
@@ -854,43 +1012,79 @@ export const FOKUSVIRTA_PARIISI = {
       otsikko: 'Metro 1900 — Guimardin sisäänkäynnit',
       symboli: 'tekniikka',
       lunastus: [
-        'Pariisin metro avattiin 19. heinäkuuta 1900. Sisäänkäynneistä oli '
-          + 'järjestetty arkkitehtikilpailu, mutta yksikään 21 ehdotuksesta ei '
-          + 'kelvannut, ja työ annettiin Hector Guimardille, joka ei ollut edes '
-          + 'osallistunut kilpailuun. Hän piirsi valurautaisia vakio-osia, '
-          + 'jotka sopivat yhteen kuin rakennussarja: samoista paloista sai '
-          + 'kasattua sopivan sisäänkäynnin mihin tahansa kadunkulmaan. Niitä '
-          + 'tehtiin 167. Sitten tyyli meni pois muodista ja puolet purettiin. '
-          + 'Jäljellä on 88, ja valtaosa niistä suojeltiin vuonna 1978.',
+        'Pariisin metro avattiin yleisölle maailmannäyttelyn aikaan 19. heinäkuuta 1900, ja ensimmäinen linja kulki idästä länteen Pariisin halki yhdistäen Porte de Vincennes’in ja Porte Maillot’n. Metron kuuluisista sisäänkäynneistä järjestettiin arkkitehtikilpailu, mutta työ annettiin lopulta Hector Guimardille, joka ei ollut osallistunut siihen.',
+        'Guimard piirsi valurautaisia vakio-osia, jotka sopivat yhteen kuin rakennussarja: samoista paloista sai kasattua sopivan sisäänkäynnin mihin tahansa kadunkulmaan. Hänen tyylinsä oli jugendia, ja sisäänkäyntejä tehtiin yli 140.',
+        'Sitten tyyli meni pois muodista ja monet sisäänkäynnit purettiin. Jäljellä on noin 90, ja valtaosa niistä suojeltiin vuonna 1978 historiallisina monumentteina.',
       ],
       lahde: 'Pariisin kaupunkilehden sivu "Pariisi", nosto "Metron '
         + 'sisäänkäynti koottiin palasista" (js/packs/kulttuuri-kategoriat.js). '
         + 'Teksti siirretty sanatarkasti karttauudistuksen erässä 5, '
         + '13.9.2026.',
       kuva: {
-        tiedosto: '01 Guimard\'s Métropolitain.jpg',
-        selite: 'Guimardin metrosisäänkäyntejä tehtiin 167, ja jäljellä on 88.',
-        lahde: 'Terrazzo (Flickr), Wikimedia Commons (CC BY 2.0)',
+        osoite: 'https://media.matkakirja.app/kuvat/metro-1900-chantier.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Metron työmaa Rue de Rivolilla heinäkuussa 1899',
+        selite: 'Metron työmaa Rue de Rivolilla heinäkuussa 1899',
+        lahde: 'Charles Maindron, Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), rajattu',
+        tekija: 'Charles Maindron (Musée Carnavalet)',
+        lisenssi: 'CC0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/metro-1900-edicule.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Guimardin sisäänkäynti heinäkuussa 1900',
+          selite: 'Guimardin sisäänkäynti heinäkuussa 1900',
+          lahde: 'Charles Maindron, Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Charles Maindron (Musée Carnavalet)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/metro-1900-rome.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Guimardin sisäänkäynti Rome-asemalla 1903',
+          selite: 'Guimardin sisäänkäynti Rome-asemalla 1903',
+          lahde: 'Charles Maindron, Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Charles Maindron (Musée Carnavalet)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
+      valokuva: {
+        osoite: 'https://media.matkakirja.app/kuvat/metro-1900-nyt.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Abbesses\'n asemalla Guimardin sisäänkäynti nykyään',
+        selite: 'Abbesses\'n asemalla Guimardin sisäänkäynti nykyään',
+        lahde: 'Thomas Geoffray, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+        tekija: 'Thomas Geoffray',
+        lisenssi: 'CC BY-SA 3.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       kysymykset: [
-        'Miksi arkkitehtikilpailun 21 ehdotuksesta yksikään ei kelvannut?',
+        'Mitkä kaksi asemaa ensimmäinen metrolinja yhdisti?',
         'Mitä vakio-osista kasaaminen tarkoitti käytännössä?',
-        'Miksi puolet sisäänkäynneistä purettiin?',
+        'Miksi monet sisäänkäynnit purettiin?',
       ],
       /*
-       * MINITEHTÄVÄ (SK:n v2, KK 13.15; kysymys vaihdettu KK 14.15): vastaus on vain noston tekstissä ("Sitten
-       * tyyli meni pois muodista ja puolet purettiin"). Ei kysytä työn saamista eikä vakio-osia: lehden sivun 3
+       * MINITEHTÄVÄ (SK:n v2, KK 13.15; kysymys vaihdettu KK 14.15; "puolet" → "monet" KK 20.11. 13.40): vastaus on
+       * vain noston tekstissä ("Sitten tyyli meni pois muodista ja monet sisäänkäynnit purettiin"). Ei kysytä työn saamista eikä vakio-osia: lehden sivun 3
        * JULISTE-tehtävä (GUIMARD_VISA) kysyy ensimmäistä ja sen fakta paljastaa toisen.
        */
       visa: {
-        kysymys: 'Hector Guimardin metrosisäänkäyntejä tehtiin 167, mutta puolet niistä purettiin. Miksi?',
+        kysymys: 'Hector Guimardin metrosisäänkäyntejä tehtiin yli 140, mutta monet niistä purettiin. Miksi?',
         vaihtoehdot: [
           'Valurauta ruostui käyttökelvottomaksi',
           'Ne vaurioituivat sodissa',
           'Tyyli meni pois muodista',
         ],
         oikea: 2,
-        fakta: 'Jäljellä on 88, ja valtaosa niistä suojeltiin vuonna 1978.',
+        fakta: 'Jäljellä on noin 90, ja valtaosa niistä suojeltiin vuonna 1978.',
       },
       paikka: {
         nimi: 'Metro 1900',
@@ -919,44 +1113,83 @@ export const FOKUSVIRTA_PARIISI = {
       otsikko: 'Notre-Dame 2019 — palo, jonka kukko selvisi',
       symboli: 'historia',
       lunastus: [
-        'Notre-Damen ullakko syttyi 15. huhtikuuta 2019, ja keskitorni '
-          + 'romahti kello 19.50. Katon alla paloi yli tuhannesta tammirungosta tehty '
-          + 'kattotuolisto, joka oli 1200-luvulta. Tornin huipulla seisoi '
-          + 'kuparinen kukko, jonka sisään oli suljettu pyhäinjäännöksiä. Ensin '
-          + 'sitä luultiin tuhoutuneeksi, mutta se löytyi seuraavana päivänä '
-          + 'maasta lommoilla. Onnea oli muutenkin: kuusitoista kuparipatsasta '
-          + 'oli nostettu katolta korjattavaksi neljä päivää ennen paloa. Uuden '
-          + 'kullatun kukon sisään pantiin samat pyhäinjäännökset ja 2 000 '
-          + 'jälleenrakentajan nimet.',
+        'Notre-Damen ullakko syttyi 15. huhtikuuta 2019, ja keskitorni romahti noin kello 19.50. '
+          + 'Katon alla paloi tammirungoista tehty kattotuolisto, joka oli pääosin 1200-luvulta.',
+        'Tornin huipulla seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala '
+          + 'orjantappurakruunua. Ensin sitä luultiin tuhoutuneeksi, mutta se löytyi seuraavana päivänä '
+          + 'raunioista lommoilla. Onnea oli muutenkin: kuusitoista patsasta oli nostettu katolta '
+          + 'korjattavaksi vain päiviä ennen paloa.',
+        'Ensimmäinen messu palon jälkeen pidettiin kesäkuussa 2019 kypärät päässä. Uusi kullattu '
+          + 'kukko asennettiin tornin huipulle 16. joulukuuta 2023, ja sen sisään pantiin samat '
+          + 'pyhäinjäännökset sekä lähes 2 000 jälleenrakentajan nimet. Katedraali avattiin uudelleen '
+          + 'joulukuussa 2024.',
       ],
       lahde: 'Pariisin kaupunkilehden sivu "Pariisi", nosto "Kukko putosi ja '
         + 'löytyi seuraavana päivänä" (js/packs/kulttuuri-kategoriat.js). '
         + 'Teksti siirretty sanatarkasti karttauudistuksen erässä 5, '
         + '13.9.2026.',
       kuva: {
-        tiedosto: 'Coq de Notre-Dame de Paris 2020.jpg',
-        lyhyt: 'Notre-Damen kuparinen kukko putosi tornin huipulta 2019 palossa ja löytyi lommoilla.',
-        selite: 'Notre-Damen tornin huipulla seisonut kuparinen kukko putosi '
-          + 'vuoden 2019 palossa ja löytyi seuraavana päivänä maasta '
-          + 'lommoilla.',
-        lahde: 'Siren-Com, Wikimedia Commons (CC BY-SA 4.0)',
+        osoite: 'https://media.matkakirja.app/kuvat/notre-dame-2019-palo.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Notre-Dame palaa 15. huhtikuuta 2019',
+        selite: 'Notre-Dame palaa 15. huhtikuuta 2019',
+        lahde: 'Emilio Luque, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'Emilio Luque',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-2019-kukko.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Tornin kukko ennen paloa, elokuu 2018',
+          selite: 'Tornin kukko ennen paloa, elokuu 2018',
+          lahde: 'Panageotean Graphics, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Panageotean Graphics',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/notre-dame-2019-uusi.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Notre-Damen kuoriosa uudelleenavauksen jälkeen 2024',
+          selite: 'Notre-Damen kuoriosa uudelleenavauksen jälkeen 2024',
+          lahde: 'Ibex73, Wikimedia Commons (CC BY 4.0), rajattu',
+          tekija: 'Ibex73',
+          lisenssi: 'CC BY 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
+      valokuva: {
+        osoite: 'https://media.matkakirja.app/kuvat/notre-dame-2019-nyt.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Notre-Damen länsijulkisivu maaliskuussa 2025',
+        selite: 'Notre-Damen länsijulkisivu maaliskuussa 2025',
+        lahde: 'Chabe01, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'Chabe01',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       kysymykset: [
         'Mitä tornin huipun kukon sisään oli suljettu?',
-        'Miksi kuusitoista kuparipatsasta oli poissa katolta palon aikaan?',
+        'Miksi kuusitoista patsasta oli poissa katolta palon aikaan?',
         'Mitä uuden kukon sisään pantiin?',
       ],
       visa: {
-        kysymys: 'Tornin huipulla seisonut kuparinen kukko luultiin ensin '
+        kysymys: 'Tornin huipulla seisonut kukko luultiin ensin '
           + 'tuhoutuneeksi. Miten sille kävi?',
         vaihtoehdot: [
-          'Se löytyi seuraavana päivänä maasta lommoilla',
+          'Se löytyi seuraavana päivänä raunioista lommoilla',
           'Se sulaa löydettiin holvin raunioista',
           'Siitä jäi jäljelle vain pyhäinjäännökset',
         ],
         oikea: 0,
-        fakta: 'Onnea oli muutenkin: kuusitoista kuparipatsasta oli nostettu '
-          + 'katolta korjattavaksi neljä päivää ennen paloa.',
+        fakta: 'Onnea oli muutenkin: kuusitoista patsasta oli nostettu '
+          + 'katolta korjattavaksi vain päiviä ennen paloa.',
       },
       paikka: {
         nimi: 'Notre-Dame',
@@ -1001,29 +1234,57 @@ export const FOKUSVIRTA_PARIISI = {
         fakta: 'Kilpailu on järjestetty vuodesta 1994, leivät arvostellaan anonyymeinä, ja voittaja saa myös rahapalkinnon.',
       },
       lunastus: [
-        'Kaupunki on järjestänyt vuodesta 1994 kilpailun parhaasta '
-          + 'perinteisestä patongista, ja säännöt ovat tarkat: leivän pituudelle ja painolle on omat rajansa. Mitä '
-          + 'patongissa saa olla, on määrätty laissa — käytännössä vain '
-          + 'vehnäjauhoa, vettä, suolaa ja hiivaa, eikä taikinaa saa missään '
-          + 'vaiheessa pakastaa. Leivät ovat anonyymejä, jottei '
-          + 'raati tiedä kenen leipää se arvostelee, ja raadissa istuu '
-          + 'ammattilaisia, toimittajia ja arvottuja tavallisia pariisilaisia. Voittaja saa rahapalkinnon ja yhden velvollisuuden: '
-          + 'hän toimittaa presidentinpalatsin leivät seuraavan vuoden ajan.',
+        'Patonki on Pariisin kuuluisin leipä, ja Ranskassa sitä koskevat tiukat säännöt: vuonna 1993 '
+          + 'annetun asetuksen mukaan perinteisessä patongissa saa olla käytännössä vain vehnäjauhoa, '
+          + 'vettä, suolaa sekä hiivaa tai juurta, eikä taikinaa saa missään vaiheessa pakastaa.',
+        'Kaupunki on järjestänyt vuodesta 1994 kilpailun parhaasta perinteisestä patongista. Leivät '
+          + 'arvostellaan sokkona, jottei raati tiedä, kenen leipää se maistaa, ja raadissa istuu '
+          + 'ammattilaisia, toimittajia ja arvottuja tavallisia pariisilaisia.',
+        'Voittaja saa 4 000 euron palkinnon ja yhden velvollisuuden: hän toimittaa '
+          + 'presidentinpalatsille leipiä seuraavan vuoden ajan. Vuonna 2022 UNESCO otti patongin '
+          + 'leipomotaidon ja -kulttuurin aineettoman kulttuuriperinnön luetteloonsa.',
       ],
       lahde: 'Pariisin kaupunkilehden sivu "Pariisi", nosto "Paras patonki '
         + 'valitaan sokkona" (js/packs/kulttuuri-kategoriat.js). Teksti '
         + 'siirretty sanatarkasti karttauudistuksen erässä 5, 13.9.2026.',
       kuva: {
-        tiedosto: '84 Boulevard de Port-Royal Bakery.jpg',
-        lyhyt: 'Pariisi on järjestänyt vuodesta 1994 kilpailun parhaasta patongista presidentin leipojaksi.',
-        selite: 'Pariisi on järjestänyt vuodesta 1994 kilpailun parhaasta '
-          + 'perinteisestä patongista, ja voittaja toimittaa '
-          + 'presidentinpalatsin leivät seuraavan vuoden ajan.',
-        lahde: 'Lionel Allorge, Wikimedia Commons (CC BY-SA 3.0)',
+        osoite: 'https://media.matkakirja.app/kuvat/patonki-1994-taikina.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Leipuri lisää vettä jauhoihin taikinakoneessa',
+        selite: 'Leipuri lisää vettä jauhoihin taikinakoneessa',
+        lahde: 'Pancrat, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+        tekija: 'Pancrat',
+        lisenssi: 'CC BY-SA 3.0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/patonki-1994-tori.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Pino patonkeja markkinatorilla Pariisissa',
+          selite: 'Pino patonkeja markkinatorilla Pariisissa',
+          lahde: 'Paul Asman and Jill Lenoble, Wikimedia Commons (CC BY 2.0), rajattu',
+          tekija: 'Paul Asman and Jill Lenoble',
+          lisenssi: 'CC BY 2.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
+      valokuva: {
+        osoite: 'https://media.matkakirja.app/kuvat/patonki-1994-nykyinen.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
+        selite: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
+        lahde: 'Leurent.t, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'Leurent.t',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       kysymykset: [
         'Miksi leipien tekijöitä ei kerrota raadille?',
-        'Mitä patongissa saa lain mukaan olla?',
+        'Mitä patongissa saa asetuksen mukaan olla?',
         'Mikä velvollisuus voittajalle tulee?',
       ],
       paikka: {
@@ -1057,31 +1318,67 @@ export const FOKUSVIRTA_PARIISI = {
       symboli: 'kulttuuri',
       visa: PIAF_VISA,
       lunastus: [
-        'Édith Piaf syntyi Pariisissa joulukuussa 1915. Tarinan mukaan '
-          + 'hän syntyi Bellevillessä kadulla talon portaille, vaikka syntymätodistuksessa '
-          + 'lukee sairaala. Teininä hän lauloi kolikoista Pariisin kaduilla ja pihoissa ystävänsä Simone Berteautin kanssa. Yökerhon omistaja Louis Leplée '
-          + 'kuuli hänet kadulta vuonna 1935 ja antoi lempinimen la Môme Piaf — '
-          + 'piaf on pariisilaista puhekieltä ja tarkoittaa varpusta. Laulaja oli alle 150 senttiä pitkä. Piaf levytti tunnetuimman laulunsa La Vie en rosen 1946, ja sen sanat hän kirjoitti itse.',
-        'Django Reinhardt kasvoi romaniperheen asuntovaunussa Pariisin '
-          + 'porttien luona ja soitti banjoa pihoissa ja tanssipaikoissa jo '
-          + 'lapsena. Marraskuun 2. päivän yönä 1928 vaunussa syttyi tulipalo: kynttilä kaatui '
-          + 'selluloidikukkien päälle. Vasemman käden nimetön ja pikkurilli '
-          + 'jäivät liikkumattomiksi, ja lääkärit sanoivat, ettei hän soita '
-          + 'enää. Veli osti hänelle kitaran, ja Django opetteli soittamaan '
-          + 'soolot kahdella sormella. Vuonna 1934 hän perusti Pariisissa '
-          + 'yhtyeen Quintette du Hot Club de France.',
+        'Pariisin kaduilta nousi kaksi tähteä: Édith Piaf syntyi Pariisissa joulukuussa 1915, tarinan '
+          + 'mukaan Bellevillessä kadulla talon portaille. Django Reinhardt kasvoi romaniperheen '
+          + 'asuntovaunussa Pariisin porttien luona ja soitti banjoa jo lapsena.',
+        'Syksyllä 1928 vaunussa syttyi tulipalo, kun kynttilä kaatui selluloidikukkien päälle. Django '
+          + 'ei enää voinut käyttää vasemman käden nimetöntä ja pikkurilliä kunnolla, ja lääkärit '
+          + 'sanoivat, ettei hän soita enää. Veli toi hänelle kitaran, ja hän opetteli soolot kahdella '
+          + 'sormella. Vuonna 1934 hän perusti Pariisissa Quintette du Hot Club de Francen.',
+        'Piaf lauloi teininä kaduilla. Yökerhon omistaja Louis Leplée kuuli hänet kadulta vuonna 1935 '
+          + 'ja antoi hänelle lempinimen la Môme Piaf: piaf on pariisilaista puhekieltä ja tarkoittaa '
+          + 'varpusta. Laulaja oli alle 150 senttiä pitkä. Piaf levytti tunnetuimman laulunsa La Vie en '
+          + 'rosen, ja sen sanat hän kirjoitti itse.',
       ],
       lahde: 'Pariisin kaupunkilehden sivu "Musiikki", nostot "Édith Piaf '
         + 'lauloi ensin kadulla" ja "Kaksi sormea riitti" '
         + '(js/packs/kulttuuri-kategoriat.js). Tekstit siirretty sanatarkasti '
         + 'karttauudistuksen erässä 5, 13.9.2026.',
       kuva: {
-        tiedosto: 'Édith Piaf 914-6440.jpg',
-        lyhyt: 'Édith Piaf esiintyi Rotterdamissa 1962, alle vuosi ennen kuolemaansa; lempinimi tarkoittaa varpusta.',
-        selite: 'Édith Piaf esiintyi Rotterdamissa 13. joulukuuta 1962, alle '
-          + 'vuosi ennen kuolemaansa; hänen lempinimensä la Môme Piaf '
-          + 'tarkoittaa pariisilaisessa puhekielessä varpusta.',
-        lahde: 'Eric Koch / Anefo, Wikimedia Commons (CC0)',
+        osoite: 'https://media.matkakirja.app/kuvat/piaf-django-belleville1910.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Rue de Belleville helmikuussa 1910',
+        selite: 'Rue de Belleville helmikuussa 1910',
+        lahde: 'Eugène Gossin, 1910, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        tekija: 'Eugène Gossin (Musée Carnavalet / Paris Musées)',
+        lisenssi: 'CC0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piaf-django-vaunut1913.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Asuntovaunut Porte de Choisyn luona, 1913',
+          selite: 'Asuntovaunut Porte de Choisyn luona, 1913',
+          lahde: 'Eugène Atget, 1913, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          tekija: 'Eugène Atget (Musée Carnavalet / Paris Musées)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/piaf-django-piaf1962.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Édith Piaf laulamassa Rotterdamissa 1962',
+          selite: 'Édith Piaf laulamassa Rotterdamissa 1962',
+          lahde: 'Eric Koch / Anefo, Nationaal Archief, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Eric Koch / Anefo (Nationaal Archief)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      ],
+      valokuva: {
+        osoite: 'https://media.matkakirja.app/kuvat/piaf-django-belleville-nyt.jpg',
+        laji: 'valokuva',
+        lyhyt: 'Rue de Belleville 72 nykyään, Piafin muistolaatta',
+        selite: 'Rue de Belleville 72 nykyään, Piafin muistolaatta',
+        lahde: 'Polymagou, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'Polymagou',
+        lisenssi: 'CC BY-SA 4.0',
+        leveys: 1200,
+        korkeus: 800,
       },
       /*
        * KAKSI APPLE MUSIC -LINKKIÄ, YKSI NOSTO (Fablen päätös 14.9.2026).
