@@ -78,3 +78,10 @@ test('tärkeyslista: Dhow-satamalla ei ole alustyypin tunnistetta (Q171799 = dho
   assert.notEqual(sij.dubai.find((e) => e.id === 'dubai:Dhow-satama').qid, 'Q171799');
   assert.equal(T.dubai[0], 'Al Fahidin linnoitus');
 });
+
+test('tärkeyslista: oikean tunnisteen yliopistot eivät putoa listan loppuun (tyyppitarkistus ei hylkää korkeakouluja)', () => {
+  assert.equal(T.dublin[0], 'Trinity College');
+  assert.equal(T.vilna[0], 'Vilnan yliopisto');
+  assert.equal(T.nairobi[0], 'Nairobin yliopisto');
+  assert.equal(T.bogota[0], 'Andesin yliopisto');
+});

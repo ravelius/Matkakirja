@@ -282,14 +282,14 @@
   "Tulliaukio"
  ],
  "bogota": [
+  "Andesin yliopisto",
   "Casa de Nariño",
   "Museo Botero",
+  "Externadon yliopisto",
   "Hotel Tequendama",
   "Keskushautausmaa",
   "Nykytaiteen museo",
-  "Andesin yliopisto",
-  "Oikeuspalatsi",
-  "Externadon yliopisto"
+  "Oikeuspalatsi"
  ],
  "brasilia": [
   "Paranoá-järvi",
@@ -462,14 +462,14 @@
   "Kassan saari"
  ],
  "dakar": [
+  "Cheikh Anta Diop -yliopisto",
   "Théodore Monod -museo",
   "Dakarin katedraali",
   "Dakarin rautatieasema",
   "Soumbédiounen käsityökylä",
   "Pasteur-instituutti",
   "Riippumattomuuden aukio",
-  "Suuri moskeija",
-  "Cheikh Anta Diop -yliopisto"
+  "Suuri moskeija"
  ],
  "damaskos": [
   "Umaijadien moskeija",
@@ -549,14 +549,14 @@
   "Maustesuuk"
  ],
  "dublin": [
+  "Trinity College",
   "Dublinin linna",
   "Patrickin katedraali",
   "Spire",
   "Ha’penny-silta",
   "Nelsonin pylväs",
   "Guinness-panimo",
-  "St James’s Gate",
-  "Trinity College"
+  "St James’s Gate"
  ],
  "dubrovnik": [
   "Dubrovnikin katedraali",
@@ -831,10 +831,10 @@
   "Vanhakaupunki"
  ],
  "jekaterinburg": [
+  "Uralin valtionyliopisto",
   "Kharitonovin kartano",
   "Suuri Zlatoust",
   "Vanha rautatieasema",
-  "Uralin valtionyliopisto",
   "Historiallinen aukio",
   "Kuvataidemuseo",
   "Kolminaisuuden katedraali"
@@ -1453,11 +1453,11 @@
   "Town Hall"
  ],
  "nairobi": [
+  "Nairobin yliopisto",
   "Nairobin rautatiemuseo",
   "Kenian kansallismuseo",
   "Nairobin arboretum",
   "Nairobi Gallery",
-  "Nairobin yliopisto",
   "Jeevanjeen puutarha",
   "Kenian kansallisarkisto",
   "Kenyattan kongressikeskus"
@@ -1510,12 +1510,12 @@
   "Faneromenin kirkko"
  ],
  "nouakchott": [
+  "Nouakchottin yliopisto",
   "Mauritanian kansallismuseo",
   "Nouakchottin olympiastadion",
   "Saudien moskeija",
   "Marché Capitale",
-  "Marokkolaisten tori",
-  "Nouakchottin yliopisto"
+  "Marokkolaisten tori"
  ],
  "novosibirsk": [
   "Aleksanteri Nevskin katedraali",
@@ -1654,13 +1654,13 @@
   "Pyhän Marian katedraali"
  ],
  "portoalegre": [
+  "Rio Grande do Sulin liittovaltionyliopisto",
   "Rio Grande do Sulin taidemuseo",
   "Theatro São Pedro",
   "Nosso Senhor dos Passosin kappeli",
   "Otávio Rochan viadukti",
   "Joaquim Felizardon museo",
   "Vanha kaupungintalo",
-  "Rio Grande do Sulin liittovaltionyliopisto",
   "Dores-kirkko"
  ],
  "portofspain": [
@@ -1963,11 +1963,11 @@
  ],
  "sofia": [
   "Sofian katedraali",
+  "Sofian yliopisto",
   "Banja Bašin moskeija",
   "Pyhän Yrjön rotunda",
   "Serdican areena",
   "Mineraalikylpylä",
-  "Sofian yliopisto",
   "Borisovan puutarha",
   "Kansalliskulttuuripalatsi"
  ],
@@ -2256,12 +2256,12 @@
   "Wat Si Saket"
  ],
  "vilna": [
+  "Vilnan yliopisto",
   "Užupis",
   "Vilnan tuomiokirkko",
   "Gediminaksen torni",
   "Vilnan suuri synagoga",
   "Pyhän Annan kirkko",
-  "Vilnan yliopisto",
   "Aamuportti"
  ],
  "vladivostok": [

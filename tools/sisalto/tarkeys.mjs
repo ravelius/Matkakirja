@@ -71,6 +71,12 @@ const SALLITUT_JUURET = new Set([
   'Q132510',   // tori (market)
   'Q37654',    // tori (market, toinen kohde)
   'Q7075',     // kirjasto (kansalliskirjasto jne. alaluokkina)
+  'Q3918',     // korkeakoulu/yliopisto (oikean tunnisteen yliopisto on paikka; väärän tunnisteen hylkää vaara(): nimi ei ole yliopisto)
+  'Q875538',   // julkinen yliopisto
+  'Q902104',   // yksityinen yliopisto
+  'Q38723',    // korkeakoulu
+  'Q62079009', // yliopiston osakorkeakoulu (constituent college; Trinity College, University College)
+  'Q3354859',  // collegiate university
   'Q483110',   // stadion
 ]);
 const MAX = 8;
