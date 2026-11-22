@@ -1,18 +1,18 @@
 # St Paulin katedraali: uusi nostoteksti 1666 (L5, SK 22.11.2026)
 
-Tila: KK:N LUETTAVAKSI, koodia ei muutettu (nykyinen 1561-nosto, PR 7106, on pelissä ennallaan). KK:n päätös 22.11. klo 07.11: käänne "kirjakauppiaat kryptassa" hyväksytty rajauksin. Rajaukset noudatettu: tarina on vuosi 1666; 1561 vain yhtenä lauseena koukussa; "paloivat viikon" vain muodossa "silminnäkijä John Evelynin mukaan"; 150 000 punnan arvio pois; kirkon valmistumisvuosi pois ("yli 30 vuotta", alku 1675); "viides kirkko" pois; kokous 27.8.1666 ilmaistu "viikkoa ennen paloa".
+Tila: KK:n neljä korjausta (07.17) tehty ja koodimuutos tehty (fokuskohde `st-paulin-katedraali`: jaksot, visa, jaksokuvat, kysymykset, nappi 'Kirkko, jossa kirjat paloivat', äänitysjonoon 4 riviä). KK:n päätös 22.11. klo 07.11: käänne "kirjakauppiaat kryptassa" hyväksytty rajauksin. Rajaukset noudatettu: tarina on vuosi 1666; 1561 vain yhtenä lauseena koukussa; "paloivat viikon" vain muodossa "silminnäkijä John Evelynin mukaan"; 150 000 punnan arvio pois; kirkon valmistumisvuosi pois ("yli 30 vuotta", alku 1675); "viides kirkko" pois; kokous 27.8.1666 ilmaistu "viikkoa ennen paloa".
 
 ## 1. Teksti (nimi, esittely + 5 jaksoa; noin 760 merkkiä)
 
 | # | Osa | Teksti | Kuva |
 |---|---|---|---|
-| nimi | | St Paulin katedraali. | |
+| nimi | | Pyhän Paavalin katedraali. | |
 | esittely | | Isoisäsi kulki tästä matkallaan. | |
 | 1 | koukku / isoisä | Lontoo, 1873. Seisoin tänään Ludgate Hillillä, kupolikirkon edessä. Samalla kukkulalla seisoi ennen keskiaikainen kirkko, jonka torninhuippuun iski salama jo vuonna 1561. | huipulla (Hollar, piirros) |
-| 2 | tapahtuma | Syyskuussa 1666 Lontoo paloi. Viikkoa ennen paloa kirkossa hyväksyttiin arkkitehti Christopher Wrenin suunnitelma: vanhan kirkon keskelle tulisi kupoli. | suunnitelma (Wrenin piirros 1666) |
-| 3 | tapahtuma | Kun tuli lähestyi, kirjakauppiaat kantoivat kirjavarastonsa kirkon kryptaan. Kivikirkkoa pidettiin kaupungin turvallisimpana paikkana. | krypta (Hollar, kaiverrus) |
+| 2 | tapahtuma | Elokuussa 1666 kirkossa hyväksyttiin arkkitehti Christopher Wrenin suunnitelma: vanhan kirkon keskelle tulisi kupoli. Viikon kuluttua Lontoo paloi. | suunnitelma (Wrenin piirros 1666) |
+| 3 | tapahtuma | Kun tuli lähestyi, kirjakauppiaat kantoivat kirjavarastonsa kirkon kryptaan. Kivikirkon uskottiin kestävän. | krypta (Hollar, kaiverrus) |
 | 4 | käänne | Illalla tuli otti kirkon katon ja korjaustelineet. Lyijy suli ja valui kadulle, ja kryptan kirjat paloivat silminnäkijä John Evelynin mukaan viikon. | palo (Hollar, Lex ignea) |
-| 5 | tänään | Palosta jäi raunio. Wrenin kupolikirkko nousi sen paikalle yli kolmessakymmenessä vuodessa, ja työ alkoi vuonna 1675. Kupoli seisoo Ludgate Hillillä yhä. | kupoli (Herzog, valokuva) |
+| 5 | tänään | Palosta jäi raunio. Wren sai sittenkin rakentaa kupolinsa: työ alkoi vuonna 1675 ja kesti yli kolmekymmentä vuotta. Kupoli seisoo Ludgate Hillillä yhä. | kupoli (Herzog, valokuva) |
 
 Vuosirivit: 1666 (Lontoon suuri palo), 1675 (Wrenin kirkon rakennus alkaa). Visa: "Minne kirjakauppiaat veivät kirjansa suuren palon aikana 1666?" Vaihtoehdot: Kirkon kryptaan (oikea) | Thamesin proomuille | Leipomon kellariin. Fakta: "Kirjakauppiaat kantoivat varastonsa St Paulin kryptaan, koska kivikirkko tuntui turvalliselta, mutta kirjat paloivat." Pulun kysymykset kolme: "Miksi kirjakauppiaat veivät kirjansa kryptaan?" | "Mitä kirkon sisällä tehtiin muuta kuin rukoiltiin?" (säilyy) | "Miten Lontoon suuri palo levisi vanhaan St Pauliin?" (säilyy). Vastauksia ei kirjoiteta. Tarkempi koodimuutos (id `st-paulin-katedraali`: jaksot, visa, jaksokuvat) tehdään KK:n luvun jälkeen; vanha 1561-visa ja kaksi 1561-jaksoa korvautuvat.
 

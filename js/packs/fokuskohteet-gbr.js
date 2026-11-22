@@ -83,62 +83,68 @@ export const FOKUSKOHTEET_GBR = [
     tyyppi: 'historia',
     symboli: 'historia',
     kysymykset: [
-      'Miksi torninhuippua ei rakennettu takaisin?',
+      'Miksi kirjakauppiaat veivät kirjansa kryptaan?',
       'Mitä kirkon sisällä tehtiin muuta kuin rukoiltiin?',
       // Kolmas kysymys uusi (nostolla tasan kolme; SK 17.11.2026): syy lähteessä (Leicesterin erikoiskokoelmat: rakennustelineet levittivät tulen).
       'Miten Lontoon suuri palo levisi vanhaan St Pauliin?',
     ],
     korostukset: ['Ludgate Hill|Ludgate Hillillä',
-      'Lontoon suuri palo',
+      'John Evelyn|John Evelynin',
       'Christopher Wren|Christopher Wrenin'],
     // Nappi ei paljasta tehtävän vastausta (St Paulin nosto uudella tavalla, SK 17.11.2026).
-    nappi: 'Kirkko, johon salama iski',
+    nappi: 'Kirkko, jossa kirjat paloivat',
     laudat: {
       maailmankartta: { x: 5830.1, y: 1323.7 },
       europe: { x: 209.3, y: 538.8 },
     },
     // teksti lasketaan jaksoista tiedoston lopussa.
-    lahde: 'Matkakirjan oma teksti · lähteinä Tudor Society, The History of London, Leicesterin yliopiston erikoiskokoelmat, '
-      + 'The Freelance History Writer ja St Paulin katedraalin oma aikajana (tarkistettu 17.11.2026).',
+    lahde: 'Matkakirjan oma teksti · lähteinä St Paulin katedraalin oma aikajana, Leicesterin yliopiston ja Cambridgen yliopiston '
+      + 'erikoiskokoelmat, All Souls Collegen kirjasto (Oxford) ja Britannica (avatut sivut, tarkistettu 22.11.2026).',
     /*
      * ST PAUL, NOSTO UUDELLA TAVALLA (SK 17.11.2026; P-261117-96; malli Tuileries ja Eiffel-torni). Luonnos ja lähdetaulukko:
      * docs/raportit/trevi-stpauls-tarinaluonnos-20261117.md (luku 2; KK 15.36 korjaukset: torninhuippu, "vain raunion").
      * Koukku on kertojan (ei isoisän lausetta: kaanonissa ei ole St Paulin hetkeä). Vuosi 1710 ei ole vuosirivillä (KK 15.36).
      * Kohdekartan piste (maakartat.js, `nosto: 'st-paulin-katedraali'`) avaa tämän. Vanha St Paul (kadonnut ihme, L5) on erikseen.
      */
-    otsikko: 'St Paul 1561 — huippu, jonka salama sytytti',
+    // PYHÄN PAAVALIN KATEDRAALI 1666 (SK 22.11.2026; KK 07.11 ja 07.17: käänne "kirjakauppiaat kryptassa"; teksti ja lähteet
+    // docs/raportit/st-paul-nosto-teksti-20261122.md). Entinen 1561-nosto jäi koukun yhdeksi lauseeksi.
+    otsikko: 'Pyhän Paavalin katedraali 1666 — kirjat, jotka paloivat kryptassa',
     jaksot: [
-      // Noston alku: kertojan nimi ennen koukkua (omistaja 19.23 F). Isoisän lausetta ei ole, joten esittelyä ei tarvita.
-      { osa: 'nimi', teksti: 'St Paulin katedraali.' },
+      { osa: 'nimi', teksti: 'Pyhän Paavalin katedraali.' },
+      { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
       {
         osa: 'koukku',
-        teksti: 'Kesäkuussa 1561 Lontoon yllä jylisee ukkonen. Iltapäivällä salama iskee St Paulin kirkon tornin '
-          + 'huippuun. Huippu on puuta ja katettu lyijyllä, ja se syttyy palamaan.',
+        aani: 'isoisa',
+        teksti: 'Lontoo, 1873. Seisoin tänään Ludgate Hillillä, kupolikirkon edessä. '
+          + 'Samalla kukkulalla seisoi ennen keskiaikainen kirkko, jonka torninhuippuun iski salama jo vuonna 1561.',
         kuva: 'huipulla',
-        vuodet: [{ vuosi: '1561', selite: 'huipun tulipalo', kohta: 'Kesäkuussa 1561' }],
+        vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
       },
       {
-        // Ei kuvaa: havainnekuvaa (salama ja palava huippu) ei tilata (P-261117-96); edellinen kuva jää näkyviin.
         osa: 'tapahtuma',
-        teksti: 'Sulanut lyijy valuu kirkon katoille, ja kirkon kellot sulavat. Palava huippu romahtaa '
-          + 'kirkkosalin katon läpi.',
+        teksti: 'Elokuussa 1666 kirkossa hyväksyttiin arkkitehti Christopher Wrenin suunnitelma: '
+          + 'vanhan kirkon keskelle tulisi kupoli. Viikon kuluttua Lontoo paloi.',
+        kuva: 'suunnitelma',
+        vuodet: [{ vuosi: '1666', selite: 'Lontoon suuri palo', kohta: 'Elokuussa 1666' }],
+      },
+      {
+        osa: 'tapahtuma',
+        teksti: 'Kun tuli lähestyi, kirjakauppiaat kantoivat kirjavarastonsa kirkon kryptaan. Kivikirkon uskottiin kestävän.',
+        kuva: 'krypta',
       },
       {
         osa: 'kaanne',
-        teksti: 'Kuningatar Elisabet lahjoittaa korjaukseen rahaa ja puutavaraa, ja kirkon katot uusitaan. '
-          + 'Huippua ei rakenneta koskaan uudelleen. Tornin runko jää pystyyn ilman sitä.',
-        kuva: 'longview',
+        teksti: 'Illalla tuli otti kirkon katon ja korjaustelineet. Lyijy suli ja valui kadulle, '
+          + 'ja kryptan kirjat paloivat silminnäkijä John Evelynin mukaan viikon.',
+        kuva: 'palo',
       },
       {
-        // Hollarin palokuva (Yale, CC0) jäi pois: viimeisen jakson pääkuvan pitää olla valokuva (tests/noston-jaksot.test.mjs).
+        // Viimeisen jakson pääkuvan pitää olla valokuva (tests/noston-jaksot.test.mjs).
         osa: 'tanaan',
-        teksti: 'Vuonna 1666 Lontoon suuri palo jättää vanhasta kirkosta vain raunion. Tilalle nousee Christopher '
-          + 'Wrenin kupolikirkko, joka seisoo Ludgate Hillillä yhä. Sen yllä kohoaa kupoli, ei torninhuippua.',
+        teksti: 'Palosta jäi raunio. Wren sai sittenkin rakentaa kupolinsa: työ alkoi vuonna 1675 ja kesti '
+          + 'yli kolmekymmentä vuotta. Kupoli seisoo Ludgate Hillillä yhä.',
         kuva: 'kupoli',
-        vuodet: [
-          { vuosi: '1666', selite: 'Lontoon suuri palo', kohta: 'Vuonna 1666' },
-          { vuosi: '1675', selite: 'Wrenin kirkko alkaa', kohta: 'nousee' },
-        ],
+        vuodet: [{ vuosi: '1675', selite: 'Wrenin kirkko alkaa', kohta: 'vuonna 1675' }],
       },
     ],
     jaksokuvat: {
@@ -148,10 +154,22 @@ export const FOKUSKOHTEET_GBR = [
         lyhyt: 'Vanha St Paul torninhuippuineen',
         lahde: 'Wenceslaus Hollar (jälkikäsittely Bob Castle), Wikimedia Commons (PD); kaiverrus 1600-luvulta',
       },
-      longview: {
-        tiedosto: '1647 Long view of London From Bankside - Wenceslaus Hollar (cropped).jpg',
+      suunnitelma: {
+        tiedosto: 'Scale Drawing of pre-Fire St Paul’s Showing Proposed Dome.jpg',
         laji: 'piirros',
-        lyhyt: 'St Paul Hollarin kaiverruksessa 1647',
+        lyhyt: 'Wrenin piirros vanhasta St Paulista ja ehdotetusta kupolista, 1666',
+        lahde: 'Christopher Wren, Wikimedia Commons (PD)',
+      },
+      krypta: {
+        tiedosto: 'Wenceslas Hollar - Interior of the crypt of St Paul\'s (St. Faith) (State 1).jpg',
+        laji: 'piirros',
+        lyhyt: 'Pyhän Paavalin kirkon krypta ennen tuhoa',
+        lahde: 'Wenceslaus Hollar, Wikimedia Commons (PD)',
+      },
+      palo: {
+        tiedosto: 'Wenceslas Hollar - St Paul\'s burning (Lex ignea) (State 4).jpg',
+        laji: 'piirros',
+        lyhyt: 'Palava Old St Paul\'s Hollarin kaiverruksessa',
         lahde: 'Wenceslaus Hollar, Wikimedia Commons (PD)',
       },
       kupoli: {
@@ -161,17 +179,16 @@ export const FOKUSKOHTEET_GBR = [
         lahde: 'Julian Herzog, Wikimedia Commons (CC BY 4.0)',
       },
     },
-    // Yksi kysymys (uusi; kohteella ei ollut tehtävää): vastaus on jaksossa 3, eikä kuvateksti tai vuosirivi paljasta sitä.
+    // Yksi kysymys: vastaus on jaksossa 3, eikä kuvateksti tai vuosirivi paljasta sitä.
     visa: {
-      kysymys: 'Mitä St Paulin palaneelle torninhuipulle lopulta tehtiin?',
+      kysymys: 'Minne kirjakauppiaat veivät kirjansa suuren palon aikana 1666?',
       vaihtoehdot: [
-        'Sitä ei rakennettu uudelleen',
-        'Se rakennettiin heti uudelleen entistä korkeammaksi',
-        'Se rakennettiin uudelleen kivestä',
+        'Kirkon kryptaan',
+        'Thamesin proomuille',
+        'Leipomon kellariin',
       ],
       oikea: 0,
-      fakta: 'Salama sytytti St Paulin puisen torninhuipun vuonna 1561, eikä sitä koskaan rakennettu uudelleen; '
-        + 'tornin runko jäi pystyyn ilman huippua.',
+      fakta: 'Kirjakauppiaat kantoivat varastonsa St Paulin kryptaan, koska kivikirkon uskottiin kestävän, mutta kirjat paloivat.',
     },
     /*
      * NYKYTILAN VALOKUVA (omistajan täsmennys 27.8.2026 ilta):
@@ -183,9 +200,9 @@ export const FOKUSKOHTEET_GBR = [
      */
     kuva: {
       tiedosto: 'St Paul\'s Cathedral Dome 2020 Exterior Ground.jpg',
-      lyhyt: 'Christopher Wrenin kupolikirkko Ludgate Hillillä valmistui 1710 palaneen edeltäjänsä paikalle.',
+      lyhyt: 'Christopher Wrenin kupolikirkko Ludgate Hillillä nousi palaneen edeltäjänsä paikalle.',
       selite: 'Christopher Wrenin kupolikirkko Ludgate Hillillä. Se '
-        + 'valmistui 1710 palaneen keskiaikaisen edeltäjänsä paikalle.',
+        + 'nousi palaneen keskiaikaisen edeltäjänsä paikalle.',
       lahde: 'Julian Herzog, Wikimedia Commons (CC BY 4.0)',
       lahdeUrl: 'https://commons.wikimedia.org/wiki/File:St_Paul\'s_Cathedral_Dome_2020_Exterior_Ground.jpg',
       lisenssi: 'CC BY 4.0',
