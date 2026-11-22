@@ -12,9 +12,9 @@ Tehtävä: suunnitelman L1 (Lontoon yhdistettävät paikat) ja omistaja 17.11. k
 | esittely | | Isoisäsi kulki tästä matkallaan. | |
 | 1 | koukku / isoisä | Lontoo, 1873. Kävelin tänään Greenwichiin, Thamesin rannalle. Tällä paikalla oli ennen kuninkaiden palatsi. | ei kuvaa |
 | 2 | tapahtuma | Greenwichin palatsi oli Tudorien kuninkaallinen asunto joen rannalla. Siellä syntyivät Henrik VIII ja hänen tyttärensä Maria ja Elisabet. | loisto (havainnekuva) |
-| 3 | tapahtuma | Englannin sisällissodassa palatsi rapistui. Kuningas Kaarle II halusi rakentaa uuden palatsin, mutta siitä valmistui vain osa, eikä yksikään kuningas asunut siinä. | palatsi (maalaus 1600-luvun alku) |
-| 4 | käänne | Vanha palatsi purettiin, ja keskeneräinen uudisrakennus liitettiin merimiesten sairaalaan. Sairaala rakennettiin palatsin paikalle Thamesin rannalle. | sairaala (Canaletto); hologrammi sammuu kohdassa "Vanha palatsi purettiin" |
-| 5 | tänään | Sairaalasta tuli myöhemmin Old Royal Naval College. Palatsin kellareita on yhä sen rakennusten alla, ja palatsin ajalta on säilynyt Queen's House. | ornc (valokuva) |
+| 3 | tapahtuma | Englannin sisällissodassa palatsi rapistui. Kuningas Kaarle II halusi rakentaa uuden palatsin, mutta siitä valmistui vain osa, (poistettu: vain yksi lähde). | palatsi (maalaus 1600-luvun alku) |
+| 4 | käänne | Vanha palatsi purettiin, ja keskeneräinen uudisrakennus muutettiin merimiesten sairaalaksi Thamesin rannalla. | sairaala (Canaletto); hologrammi sammuu kohdassa "Vanha palatsi purettiin" |
+| 5 | tänään | Palatsin jäänteitä on yhä maan alla, ja palatsin ajalta on säilynyt Queen's House. | ornc (valokuva) |
 
 Vuosirivit: 1873 isoisän matka.
 Visa (vastaus jaksossa 5): Mikä Greenwichin palatsin aikainen rakennus on yhä pystyssä? **Queen's House** (oikea) · Westminster Hall · Kensingtonin palatsi.

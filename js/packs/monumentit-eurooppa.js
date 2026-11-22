@@ -2090,21 +2090,21 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'tapahtuma',
           teksti: 'Englannin sisällissodassa palatsi rapistui. Kuningas Kaarle II halusi rakentaa uuden palatsin, '
-            + 'mutta siitä valmistui vain osa, eikä yksikään kuningas asunut siinä.',
+            + 'mutta siitä valmistui vain osa.',
           kuva: 'palatsi',
         },
         {
           osa: 'kaanne',
-          teksti: 'Vanha palatsi purettiin, ja keskeneräinen uudisrakennus liitettiin merimiesten sairaalaan. '
-            + 'Sairaala rakennettiin palatsin paikalle Thamesin rannalle.',
+          teksti: 'Vanha palatsi purettiin, ja keskeneräinen uudisrakennus muutettiin merimiesten sairaalaksi '
+            + 'Thamesin rannalla.',
           kuva: 'sairaala',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Vanha palatsi purettiin',
         },
         {
           osa: 'tanaan',
-          teksti: 'Sairaalasta tuli myöhemmin Old Royal Naval College. Palatsin kellareita on yhä sen rakennusten alla, '
-            + 'ja palatsin ajalta on säilynyt Queen\'s House.',
+          teksti: 'Palatsin jäänteitä on yhä Greenwichin maan alla, '
+            + 'ja palatsin ajalta on säilynyt yksi rakennus: Queen\'s House.',
           kuva: 'ornc',
         },
       ],
@@ -2138,7 +2138,7 @@ export const EUROOPAN_KADONNEET = {
         kysymys: 'Mikä Greenwichin palatsin aikainen rakennus on yhä pystyssä?',
         vaihtoehdot: ['Queen\'s House', 'Westminster Hall', 'Kensingtonin palatsi'],
         oikea: 0,
-        fakta: 'Queen\'s House on säilynyt palatsin ajalta, ja Old Royal Naval Collegen alla on yhä palatsin kellareita.',
+        fakta: 'Queen\'s House on säilynyt palatsin ajalta, ja Greenwichin maan alla on yhä palatsin jäänteitä.',
       },
       lahde: 'Matkakirjan oma teksti · lähteinä Royal Museums Greenwich (rmg.co.uk), Historic UK, Royal Borough of Greenwich '
         + 'ja Tudor History (avatut sivut, tarkistettu 18.11.2026).',
