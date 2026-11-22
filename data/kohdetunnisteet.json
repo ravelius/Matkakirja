@@ -9372,5 +9372,13 @@
   "kartta": true,
   "huom": "Keskuskylpylä on oma rakennuksensa noin 100 m moskeijasta; pidetään kartan piste, ei yhdistetä Banja Bašin moskeijaan (SK 20.11.)",
   "pvm": "20.11.2026"
+ },
+ "tukholma:Kustaa III:n ooppera": {
+  "qid": "Q10511176",
+  "kartta": true,
+  "tapa": "käsin",
+  "wikidataNimi": "Gustavianska operan",
+  "huom": "Rakennus (purettu 1892), ei seurue: Q254283 (Royal Swedish Opera) on oopperaseura. Kartan piste pidetään (KK 22.11. 16.34).",
+  "pvm": "22.11.2026"
  }
 }
