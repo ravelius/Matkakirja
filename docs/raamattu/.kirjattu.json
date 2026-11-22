@@ -1,31 +1,31 @@
 {
  "aiheet.json": {
-  "sha": "3ce0b4941173c4fa",
-  "aika": "2026-11-12T07:29:49.694Z"
+  "sha": "23be03aacb5f560d",
+  "aika": "2026-11-18T13:16:08.659Z"
  },
  "AIHEET.md": {
-  "sha": "f5618a70f08a134c",
-  "aika": "2026-11-17T21:27:31.922Z"
+  "sha": "9cf160892355d6ac",
+  "aika": "2026-11-21T23:29:43.716Z"
  },
  "KIRJASTOT.md": {
-  "sha": "58b497d7ae0f85d5",
-  "aika": "2026-11-16T03:14:48.427Z"
+  "sha": "d2eeace0ebbc6850",
+  "aika": "2026-11-21T15:45:46.278Z"
  },
  "aiheet/kamera.md": {
-  "sha": "7ca67b5291a2f916",
-  "aika": "2026-11-17T20:54:38.024Z"
+  "sha": "b9d5cfd0a8aa9a0f",
+  "aika": "2026-11-21T23:25:13.932Z"
  },
  "aiheet/juna-ja-julkaisu.md": {
-  "sha": "96c4383539e19049",
-  "aika": "2026-11-17T20:54:47.211Z"
+  "sha": "77305de964231716",
+  "aika": "2026-11-21T22:58:10.308Z"
  },
  "aiheet/juoksupeli.md": {
   "sha": "c0d3719144597b8b",
   "aika": "2026-11-14T21:05:14.060Z"
  },
  "paatokset/2026-11.md": {
-  "sha": "410202cb18486e45",
-  "aika": "2026-11-17T21:55:51.086Z"
+  "sha": "3614780c385af137",
+  "aika": "2026-11-21T23:29:24.765Z"
  },
  "aiheet/nahtavyydet.md": {
   "sha": "c2f3f3ba50b70862",
@@ -40,16 +40,16 @@
   "aika": "2026-11-17T10:03:29.225Z"
  },
  "aiheet/kartan-merkit-ja-nimet.md": {
-  "sha": "17863ffa82bb2de9",
-  "aika": "2026-11-12T18:18:33.028Z"
+  "sha": "7fab75cd017a80e5",
+  "aika": "2026-11-21T23:13:26.186Z"
  },
  "aiheet/valmiin-maaritelma.md": {
-  "sha": "e68e3035c7777ced",
-  "aika": "2026-11-16T13:04:04.982Z"
+  "sha": "34446624be0f0626",
+  "aika": "2026-11-18T06:35:36.576Z"
  },
  "aiheet/lehti-ja-nostot.md": {
-  "sha": "a0e7a0f982587034",
-  "aika": "2026-11-17T21:27:31.922Z"
+  "sha": "28601758db655a5a",
+  "aika": "2026-11-21T11:30:26.356Z"
  },
  "aiheet/pulu-ja-kysymykset.md": {
   "sha": "2db3d9850e74b1cd",
@@ -60,12 +60,12 @@
   "aika": "2026-11-12T13:44:04.203Z"
  },
  "C-talo.md": {
-  "sha": "475e2549ee2ad9af",
-  "aika": "2026-11-16T13:04:00.642Z"
+  "sha": "c266518dffada689",
+  "aika": "2026-11-21T21:43:41.489Z"
  },
  "aiheet/isoisa-ja-tarina.md": {
-  "sha": "4674944fda635687",
-  "aika": "2026-11-16T22:18:27.601Z"
+  "sha": "2300e70e842ec694",
+  "aika": "2026-11-19T18:47:26.395Z"
  },
  "aiheet/tekstit-ja-kieli.md": {
   "sha": "9ffedfb464fdec06",
@@ -76,36 +76,36 @@
   "aika": "2026-11-17T06:54:37.558Z"
  },
  "aiheet/mallit-ja-3d.md": {
-  "sha": "98688d4ca47548e4",
-  "aika": "2026-11-12T08:33:31.727Z"
+  "sha": "f525c931c462234e",
+  "aika": "2026-11-20T19:17:26.482Z"
  },
  "aiheet/grafiikan-tuotanto.md": {
-  "sha": "b571bf3992ad5402",
-  "aika": "2026-11-17T20:56:52.553Z"
+  "sha": "0d37b47d1e00b46b",
+  "aika": "2026-11-20T19:17:18.551Z"
  },
  "aiheet/saapuminen-ja-intro.md": {
-  "sha": "78ec21d1686f329e",
-  "aika": "2026-11-17T20:54:43.212Z"
+  "sha": "5a7f77e965906982",
+  "aika": "2026-11-18T19:05:01.158Z"
  },
  "aiheet/ui-pohjat.md": {
   "sha": "18b6977fca0dc66c",
   "aika": "2026-11-12T15:03:17.426Z"
  },
  "aiheet/testit.md": {
-  "sha": "92fbc0a9874ad3ce",
-  "aika": "2026-11-17T16:02:00.344Z"
+  "sha": "bf6bdc4395fe9561",
+  "aika": "2026-11-20T18:40:33.184Z"
  },
  "aiheet/tyylikirja.md": {
   "sha": "eb39311b78e4ab2c",
   "aika": "2026-11-16T22:10:25.201Z"
  },
  "aiheet/lataus-ja-kaynnistys.md": {
-  "sha": "7048c55440a85065",
-  "aika": "2026-11-12T12:28:42.647Z"
+  "sha": "3126a1d365cb1e28",
+  "aika": "2026-11-20T07:14:52.517Z"
  },
  "aiheet/laitteet-ja-simulaattorit.md": {
-  "sha": "18d5360b7fa2f3a1",
-  "aika": "2026-11-17T13:00:01.128Z"
+  "sha": "e07273055f79dffc",
+  "aika": "2026-11-20T17:56:03.972Z"
  },
  "aiheet/matkustus-ja-reitit.md": {
   "sha": "0cbd3b3b57a424e6",
@@ -120,32 +120,32 @@
   "aika": "2026-11-17T06:38:32.683Z"
  },
  "aiheet/roolit-ja-viestit.md": {
-  "sha": "5b525938bb2f348e",
-  "aika": "2026-11-17T21:04:22.946Z"
+  "sha": "4faa499cb0c4d356",
+  "aika": "2026-11-21T21:43:37.391Z"
  },
  "aiheet/omistajan-kanssa.md": {
-  "sha": "4d8a74d2913ba9ec",
-  "aika": "2026-11-17T20:54:28.671Z"
+  "sha": "5fd968ebdf48065f",
+  "aika": "2026-11-18T08:37:27.119Z"
  },
  "aiheet/nollaus-ja-luovutus.md": {
-  "sha": "5e83ae564ee74b05",
-  "aika": "2026-11-17T07:04:04.684Z"
+  "sha": "5619c9c9e28def12",
+  "aika": "2026-11-20T20:41:47.060Z"
  },
  "aiheet/tyolista-ja-karjet.md": {
-  "sha": "73c31b95e7ae3960",
-  "aika": "2026-11-14T20:42:58.737Z"
+  "sha": "3b0831fd57a266c3",
+  "aika": "2026-11-21T22:12:28.883Z"
  },
  "aiheet/agentit-ja-komennot.md": {
   "sha": "f82300a1cdb79494",
   "aika": "2026-11-14T16:46:04.245Z"
  },
  "aiheet/tilit-ja-kiintio.md": {
-  "sha": "7ef8c40624350c3a",
-  "aika": "2026-11-17T12:29:59.882Z"
+  "sha": "2923fd5f74d6b2d0",
+  "aika": "2026-11-19T18:48:29.816Z"
  },
  "aiheet/kaupungit.md": {
-  "sha": "60185262cc62334e",
-  "aika": "2026-11-17T20:54:22.630Z"
+  "sha": "b7a8dafe9141f69b",
+  "aika": "2026-11-20T18:42:36.994Z"
  },
  "paatokset/2026-09.md": {
   "sha": "0a8d40bed8e23d51",
@@ -164,12 +164,12 @@
   "aika": "2026-11-12T13:21:22.417Z"
  },
  "aiheet/kone-ja-levy.md": {
-  "sha": "1308fdaef20a4e35",
-  "aika": "2026-11-16T01:09:02.230Z"
+  "sha": "2e559c9cbbe5c2a2",
+  "aika": "2026-11-20T06:21:49.423Z"
  },
  "aiheet/opas-ja-kuumailmapallo.md": {
-  "sha": "ae9faf0f9e9c4c4d",
-  "aika": "2026-11-12T10:43:51.768Z"
+  "sha": "589a7e6aac52d731",
+  "aika": "2026-11-18T19:06:24.775Z"
  },
  "aiheet/museot.md": {
   "sha": "3078aa365cc8b2ce",
@@ -200,28 +200,28 @@
   "aika": "2026-11-12T10:54:56.054Z"
  },
  "aiheet/valo-ja-materiaalit.md": {
-  "sha": "732e097378464652",
-  "aika": "2026-11-17T21:20:07.400Z"
+  "sha": "90116c6a2faacd46",
+  "aika": "2026-11-21T23:25:18.047Z"
  },
  "aiheet/musiikki-ja-tehosteet.md": {
-  "sha": "0f8b72957dccd91e",
-  "aika": "2026-11-17T06:54:41.377Z"
+  "sha": "9de67f7a18614942",
+  "aika": "2026-11-21T22:29:39.880Z"
  },
  "aiheet/aaniluvat-ja-aaniportti.md": {
-  "sha": "6121d3bf2c261ef3",
-  "aika": "2026-11-17T17:21:37.058Z"
+  "sha": "1640d0a2142f119a",
+  "aika": "2026-11-21T13:17:16.153Z"
  },
  "aiheet/media-ja-ampari.md": {
-  "sha": "3867fa4693ca3ffe",
-  "aika": "2026-11-12T13:44:27.176Z"
+  "sha": "16fd7754f59f47b6",
+  "aika": "2026-11-21T08:20:28.746Z"
  },
  "aiheet/arkkitehtuuri-ja-kirjastot.md": {
-  "sha": "466a8a52bb8fc4b7",
-  "aika": "2026-11-12T15:07:10.495Z"
+  "sha": "d25504bf6c37fbbb",
+  "aika": "2026-11-21T15:04:17.039Z"
  },
  "aiheet/maailma-ja-rajaukset.md": {
-  "sha": "af5d87ae4a31f83b",
-  "aika": "2026-11-12T15:03:06.384Z"
+  "sha": "6890c7db884d6ff5",
+  "aika": "2026-11-21T19:24:47.123Z"
  },
  "aiheet/aika-ja-ulkoasu.md": {
   "sha": "210997450d75d231",
@@ -236,7 +236,27 @@
   "aika": "2026-11-12T16:10:52.198Z"
  },
  "pysyvat.json": {
-  "sha": "9162fdf2874962b1",
-  "aika": "2026-11-17T21:17:29.744Z"
+  "sha": "d79f16fcecb7d365",
+  "aika": "2026-11-21T13:16:20.882Z"
+ },
+ "aihepyynnot.md": {
+  "sha": "2c581ffbece63667",
+  "aika": "2026-11-18T13:09:11.022Z"
+ },
+ "aiheet/latausruutu.md": {
+  "sha": "368e948a31209ee0",
+  "aika": "2026-11-21T23:29:43.716Z"
+ },
+ "aiheet/pallo-google-versio.md": {
+  "sha": "0c0a0ee8323a288b",
+  "aika": "2026-11-18T13:14:43.602Z"
+ },
+ "aiheet/kaupungin-pohja.md": {
+  "sha": "f13b389227c52da0",
+  "aika": "2026-11-21T08:51:56.068Z"
+ },
+ "aiheet/noston-kuvat.md": {
+  "sha": "52bd0bee77959c27",
+  "aika": "2026-11-21T23:16:28.508Z"
  }
 }

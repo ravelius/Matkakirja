@@ -377,6 +377,16 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-11-17T12:55:07.669Z"
+    },
+    {
+     "pvm": "20.11.2026",
+     "klo": "08.20",
+     "lahde": "P-261120-4",
+     "sanat": "sinun täytyy pitää huoli että koneajot suunnitellaan fiksusti niin että ajoja yhdistään ja pelkät tarkistusajot siirretään yölle. mutta jos koodin kehitys edellyttää ajoa niin se ajetaan päivällä. minulle ei tarvitse näyttää ennen kuvia, vain uudet versiot. uusia versioita julkaistaan vain minun pyynnöstäni. sessioille pitää antaa selkeät ohjeet ja tavoite, jotta ne eivät palauta sinulle keskeneräistä.",
+     "sha": "a3613a938f129250",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-11-20T06:20:41.783Z"
     }
    ],
    "muutokset": []
@@ -477,8 +487,126 @@
      "sanat": "Jos nostoihin tulee enemmän vuosilukuja niin ne voivat vierittyä ikkunassa niin että max 4 on aina kerralla näkyvissä",
      "sha": "c6c3e0e7abe5fda0",
      "toisto": false,
-     "korvattu": null,
+     "korvattu": "P-261119-5",
      "kirjattu": "2026-11-17T21:17:29.744Z"
+    },
+    {
+     "pvm": "18.11.2026",
+     "klo": "09.21",
+     "lahde": "P-261118-14",
+     "sanat": "IPhonen Vaakamuodossa ruudulla saisi näkyä max 3 vuosilukua kerralla ja muut olisivat skrollattavissa piilossa.",
+     "sha": "c5ae3e35455e7e1d",
+     "toisto": false,
+     "korvattu": "P-261119-5",
+     "kirjattu": "2026-11-18T07:26:34.693Z"
+    },
+    {
+     "pvm": "19.11.2026",
+     "klo": "06.27",
+     "lahde": "P-261119-5",
+     "sanat": "Vihreä tehtävänappi saa olla vähemmän voimakas väri. Se voisi alkaa sykkiä viimeisen leipätekstin kappaleen kohdalla mutta sen et tarvitse laajentua.",
+     "sha": "786ade1d3488bf37",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-19T04:29:21.721Z"
+    }
+   ],
+   "muutokset": [
+    {
+     "aika": "2026-11-19T04:29:21.721Z",
+     "mita": "pysyva-korvaa",
+     "omistajan_sana": "P-261119-5"
+    }
+   ]
+  },
+  {
+   "tunnus": "S-16",
+   "nimi": "AJOT NOPEIKSI ILMAN KYSYMISTÄ",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ajoportin nopeusvartija (JU)",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "20.11.2026",
+     "klo": "19.45",
+     "lahde": "P-261120-16",
+     "sanat": "Voit käyttää kahta hajoa, paitsi arkisin kello 9–17 välillä. Miten nämä ajojen nopeutukset saisi kirjoitettua ylös, koska näitä on mietitty monta kertaa aiemminkin, mutta jostain syystä ne aina unohtuvat. Ja sitten ajoihin meneekin todella paljon aikaa, jos en ole itse kysymässä niiden perään.",
+     "sha": "cb9db985118fcd4e",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-20T17:46:22.882Z"
+    }
+   ],
+   "muutokset": []
+  },
+  {
+   "tunnus": "S-17",
+   "nimi": "TYÖNKULUN KORJAUKSEN VARMISTUS KERROTAAN",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "21.11.2026",
+     "klo": "08.00",
+     "lahde": "P-261121-1",
+     "sanat": "Minulle pitää aina kertoa jos tulee työnkulkuun korjaus että miten varmistetaan että se toimii jatkossakin",
+     "sha": "65656598fb8d249d",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-21T06:00:57.404Z"
+    }
+   ],
+   "muutokset": []
+  },
+  {
+   "tunnus": "S-18",
+   "nimi": "KÄSITYÖSTÄ OSAT KIRJASTOON",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "21.11.2026",
+     "klo": "10.48",
+     "lahde": "P-261121-8",
+     "sanat": "Jos silta on kaupungin tärkeimpien nostojen joukossa niin se rakennetaan ensin paketin pohjalta ja sitten viimeistellään käsin loppuun. Muuten suosituksesi mukaan. Ja aina kun rakennetaan käsin parempia versioita niin niistä kannattaa miettiä kannattaako siitä työstä lisätä osia kirjastoon.",
+     "sha": "a6d4c2891a61fa6c",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-21T08:48:36.324Z"
+    }
+   ],
+   "muutokset": []
+  },
+  {
+   "tunnus": "S-19",
+   "nimi": "Äänitteitä ei kuunnella, suoraan peliin",
+   "roolit": [
+    "KK",
+    "ÄÄ",
+    "SK",
+    "JU",
+    "TARKASTAJA"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "21.11.2026",
+     "klo": "15.15",
+     "lahde": "P-261121-23",
+     "sanat": "Äänitiedostoja ei koskaan saa kuunnella, vaan ne lisätään aina suoraan peliin.",
+     "sha": "6ba27e13a4f3394c",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-21T13:16:20.882Z"
     }
    ],
    "muutokset": []

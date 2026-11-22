@@ -51,7 +51,7 @@ const kohde = ({ id, nimi, nimio, nappi, laudat, teksti, lahde, kuva, url }) => 
  */
 const ihmeKohde = ({
   id, nimi, nimio, kysymykset, korostukset, nappi, laudat, teksti, lahde, kuva, lyhyt, selite, ihmeLahde, url,
-  otsikko, aanikansio, jaksot, jaksokuvat, visa,
+  otsikko, aanikansio, jaksot, jaksokuvat, visa, ihmeJaksokuva,
 }) => ({
   id: `hahmotelma-${id}`,
   nimi,
@@ -71,14 +71,29 @@ const ihmeKohde = ({
   ...(jaksokuvat ? { jaksokuvat } : {}),
   ...(visa ? { visa } : {}),
   lahde,
-  ihme: {
-    osoite: `https://media.matkakirja.app/kohtaamiset/ihmeet/${kuva}`,
-    kadonnut: true,
-    lyhyt,
-    selite,
-    lahde: ihmeLahde,
-    url,
-  },
+  // ihmeJaksokuva = jaksokuvat-avain: ihmeen kuva on noston J1:n aito kuva (sama osoite, ei kaksoiskuvaa; K-4 erä 2, B).
+  ihme: ihmeJaksokuva
+    ? {
+      osoite: jaksokuvat[ihmeJaksokuva].osoite,
+      kadonnut: true,
+      lyhyt: jaksokuvat[ihmeJaksokuva].lyhyt,
+      selite,
+      lahde: jaksokuvat[ihmeJaksokuva].lahde,
+      laji: jaksokuvat[ihmeJaksokuva].laji,
+      tekija: jaksokuvat[ihmeJaksokuva].tekija,
+      lisenssi: jaksokuvat[ihmeJaksokuva].lisenssi,
+      leveys: jaksokuvat[ihmeJaksokuva].leveys,
+      korkeus: jaksokuvat[ihmeJaksokuva].korkeus,
+      url,
+    }
+    : {
+      osoite: `https://media.matkakirja.app/kohtaamiset/ihmeet/${kuva}`,
+      kadonnut: true,
+      lyhyt,
+      selite,
+      lahde: ihmeLahde,
+      url,
+    },
 });
 
 /*
@@ -152,30 +167,119 @@ export const EUROOPAN_KADONNEET = {
     ihmeKohde({
       id: 'grand-chatelet',
       nimi: 'Grand Châtelet',
-      kysymykset: ['Mitä Grand Châtelet\'n tuomioistuimelle tapahtui 1790?', 'Mitä Grand Châtelet\'n paikalla on?'],
-      korostukset: ['prévôt|prévôtin', 'holvikäytävä|holvikäytävä'],
+      kysymykset: [
+        'Mistä sana morgue sai alkunsa Grand Châtelet\'ssa?',
+        'Millainen oli Grand Châtelet\'n kuoppasolu la Fosse?',
+        'Mitä Grand Châtelet\'n paikalla on?',
+      ],
+      korostukset: ['prévôt|prévôtin', 'morgue|morgue'],
       nappi: 'Linnake, jonka läpi kulki tie kaupunkiin',
       laudat: { maailmankartta: { x: 5911.6, y: 1439.6 }, europe: { x: 256.3, y: 608.6 } },
-      teksti: 'Grand Châtelet oli Pariisin oikeus- ja vankilalinnake Seinen oikealla rannalla, jonka Ludvig VI '
-        + 'rakennutti kiveksi 1100-luvulla. Kun Philippe Auguste alkoi rakennuttaa kaupungin muuria 1190, '
-        + 'linnake menetti puolustustehtävänsä, ja siitä tuli Pariisin prévôtin oikeudenkäytön ja poliisin '
-        + 'pääpaikka. Rakennuksen läpi kulki holvikäytävä kaupunkiin, ja samoissa muureissa olivat vankila, '
-        + 'tuomareiden salit ja kaupungin ruumishuone. Vankeina olivat muun muassa François Villon, Molière '
-        + 'ja rosvo Cartouche. Grand Châtelet\'tä pidettiin Pariisin pahanhajuisimpana paikkana, ja aivan lähellä olivat '
-        + 'teurastamot. Châtelet\'n tuomioistuin lakkautettiin 1790, ja linnakkeen purku alkoi 1802. Paikalle '
-        + 'tuli Place du Châtelet. Aukion vierellä seisoo Théâtre du Châtelet, jonka Gabriel Davioud rakensi '
-        + '1860–1862.',
-      vuodet: [
-        { kohta: 'kaupungin muuria 1190', vuosi: '1190', selite: 'muurityö alkoi' },
-        { kohta: 'lakkautettiin 1790', vuosi: '1790', selite: 'tuomioistuin loppui' },
-        { kohta: 'purku alkoi 1802', vuosi: '1802', selite: 'purku alkoi' },
-        { kohta: '1860–1862', vuosi: '1860–1862', selite: 'teatterin rakennus' },
+      // teksti lasketaan jaksoista (ks. ihmeKohde). Erä 2 (L5-4, KK 20.11.2026): jaksollinen kuten Palais de l'Industrie; raportti docs/raportit/pariisi-nostot-era2-teksti-20261120.md.
+      otsikko: 'Linnake, josta tuli ruumishuone',
+      aanikansio: 'grand-chatelet/v2',
+      jaksot: [
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-1-jakso1',
+          kuva: 'linnake',
+          teksti: 'Grand Châtelet oli Pariisin vankila- ja oikeuslinnake Seinen oikealla rannalla. Ludvig VI '
+            + 'rakennutti sen kiveksi 1100-luvulla, ja kun kaupungin ympärille alettiin rakentaa muuria vuonna 1190, siitä '
+            + 'tuli prévôtin eli kuninkaan virkamiehen pääpaikka.',
+          vuodet: [
+            { vuosi: '1190', selite: 'kaupunki muurataan', kohta: 'vuonna 1190' },
+          ],
+        },
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-2-jakso2',
+          kuva: 'vankila',
+          teksti: 'Vankeina olivat François Villon, Molière velkojen takia vuonna 1645 ja rosvopäällikkö '
+            + 'Cartouche vuonna 1721. Linnakkeen kuoppasolu, la Fosse, kapeni alaspäin kuin kartio, eikä '
+            + 'vanki voinut seistä eikä maata kunnolla.',
+          vuodet: [
+            { vuosi: '1645', selite: 'Molière vangiksi', kohta: 'vuonna 1645' },
+            { vuosi: '1721', selite: 'Cartouche vangiksi', kohta: 'vuonna 1721' },
+          ],
+        },
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-3-jakso3',
+          kuva: 'vankila',
+          teksti: 'Linnakkeessa oli myös ruumishuone, ranskaksi morgue. Sanan sanotaan syntyneen täällä: '
+            + 'vartijat tuijottivat uutta vankia pitkään painaakseen hänen kasvonsa mieleen, jos hän pakenisi. '
+            + 'Myöhemmin tänne tuotiin tunnistettavaksi löydetyt vainajat.',
+        },
+        {
+          osa: 'kaanne',
+          aanite: 'kertoja-4-jakso4',
+          kuva: 'purku',
+          teksti: 'Syyskuun alussa 1792 joukko tunkeutui linnakkeeseen ja surmasi vankeja, ja vankila '
+            + 'hylättiin. Linnakkeen purku alkoi vuonna 1802.',
+          hologrammi: 'sammuu',
+          hologrammiKohta: 'Linnakkeen purku alkoi',
+          vuodet: [
+            { vuosi: '1792', selite: 'verilöyly', kohta: 'alussa 1792' },
+            { vuosi: '1802', selite: 'purku alkaa', kohta: 'vuonna 1802' },
+          ],
+        },
+        {
+          osa: 'tanaan',
+          aanite: 'kertoja-5-jakso5',
+          kuva: 'nykyinen',
+          teksti: 'Paikalle tehtiin uusi Place du Châtelet. Napoleon tilasi sinne vuonna 1806 '
+            + 'palmusuihkulähteen voitonmuistomerkiksi. Fontaine du Palmier seisoo aukiolla yhä.',
+          vuodet: [
+            { vuosi: '1806', selite: 'palmulähde tilataan', kohta: 'vuonna 1806' },
+          ],
+        },
       ],
-      lahde: 'paris.fr "Ces lieux disparus qui font aussi l\'histoire de Paris (2/2)" ja "Le Théâtre du Châtelet '
-        + 'rouvre ses portes"; POP PA00086112; Desmaze, Le Châtelet de Paris (1863); Larousse "Villon"; herodote.net '
-        + '"Molière"; paris.fr "Les prisons, gardiennes de l\'histoire parisienne"; Encyclopædia Britannica (1911) '
-        + '"Châtelet"; Fournier, Paris démoli (1855); fr-Wikipedia "Grand Châtelet" (tarkistettu 15.11.2026).',
-      kuva: 'ihme-grand-chatelet-loistoaika.jpg',
+      jaksokuvat: {
+        linnake: {
+          osoite: 'https://media.matkakirja.app/kuvat/grand-chatelet-linnake.jpg',
+          laji: 'piirros',
+          lyhyt: 'Grand Châtelet 1800-luvun litografiassa',
+          lahde: 'Edouard Auguste Nousveaux (Le Vieux Paris, litografia), Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Edouard Auguste Nousveaux (Pernotin piirroksen mukaan)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        vankila: {
+          osoite: 'https://media.matkakirja.app/kuvat/grand-chatelet-vankila.jpg',
+          laji: 'piirros',
+          lyhyt: 'Grand Châtelet ja sen portti arkielämän keskellä',
+          lahde: 'Auguste-Sébastien Bénard, Le Grand Châtelet du XVIIIe siècle (akvarelli), Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          tekija: 'Auguste-Sébastien Bénard',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        purku: {
+          osoite: 'https://media.matkakirja.app/kuvat/grand-chatelet-purku.jpg',
+          laji: 'piirros',
+          lyhyt: 'Linnakkeen purku 1802 jälkikäteisessä kuvassa',
+          lahde: 'Theodor Josef Hubert Hoffbauer, Démolition du Châtelet, an 10 (1802), Wikimedia Commons (public domain), esirajattu ja rajattu',
+          tekija: 'Theodor Josef Hubert Hoffbauer',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        nykyinen: {
+          osoite: 'https://media.matkakirja.app/kuvat/grand-chatelet-nykyinen.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Pylväs ja kaksi teatteria Pariisin keskustassa yöllä',
+          lahde: 'Dimitri Destugues, Wikimedia Commons (CC BY-SA 3.0), rajattu',
+          tekija: 'Dimitri Destugues',
+          lisenssi: 'CC BY-SA 3.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      },
+      lahde: 'Matkakirjan oma teksti · lähteinä Pariisin kaupungin sivut (paris.fr), Parcours Révolution, '
+        + 'France Pittoresque, Pariszigzag, Criminocorpus, Histoires de Paris ja Musée Carnavalet '
+        + '(avatut sivut, tarkistettu 20.11.2026).',
+      kuva: null, ihmeJaksokuva: 'linnake', // vanha ihmekuva ihme-grand-chatelet-loistoaika.jpg korvattu noston J1:llä
       lyhyt: 'Kärryt ja kulkijat tunkevat Grand Châtelet\'n holvikäytävän läpi, ja ilma haisee läheisistä '
         + 'teurastamoista; reilut viisikymmentä vuotta myöhemmin purku alkaa.',
       selite: 'Noin vuonna 1750 kuormat, kantajat ja kauppiaat tunkevat Grand Châtelet\'n holvikäytävän läpi, '
@@ -188,31 +292,110 @@ export const EUROOPAN_KADONNEET = {
     ihmeKohde({
       id: 'temple-torni',
       nimi: 'Temple-torni',
-      kysymykset: ['Miksi Napoleon määräsi Temple-tornin purettavaksi?', 'Mitä Temple-tornin paikalla on?'],
-      korostukset: ['temppeliritari|temppeliritarien', 'kuningasperhe|kuningasperheen'],
+      kysymykset: [
+        'Miksi Napoleon määräsi Temple-tornin purettavaksi?',
+        'Mitä Temple-tornin paikalla on?',
+        'Miten Sidney Smith pakeni Templen vankilasta?',
+      ],
+      korostukset: ['temppeliritari|temppeliritarien', 'kuningasperhe|kuningasperhe'],
       nappi: 'Torni, jonka Napoleon käski purkaa',
       laudat: { maailmankartta: { x: 5912.0, y: 1439.2 }, europe: { x: 256.5, y: 608.4 } },
-      teksti: 'Temple-torni eli Grosse Tour oli temppeliritarien Pariisin päämajan linnoitustorni, jonka '
-        + 'rakentaminen alkoi keskiajalla. Tornin muurit olivat '
-        + 'paksut, ja sen kulmissa oli neljä pienempää tornia. Temppeliritarikunta '
-        + 'lakkautettiin 1312. Elokuun 13. päivänä 1792 Pariisin kommuuni vei kuningasperheen Templeen; '
-        + 'Ludvig XVI lähti sieltä giljotiinille 21. tammikuuta 1793. Hänen poikansa Ludvig XVII kuoli '
-        + 'Templessä 8. kesäkuuta 1795 kymmenvuotiaana. Napoleon määräsi tornin purettavaksi 1808 '
-        + 'estääkseen rojalistien pyhiinvaellukset. Tornin paikan vieressä on '
-        + 'nykyisin Square du Temple -puisto.',
-      vuodet: [
-        { kohta: 'lakkautettiin 1312', vuosi: '1312', selite: 'ritarikunta loppui' },
-        { kohta: 'päivänä 1792', vuosi: '1792', selite: 'perhe Templeen' },
-        { kohta: 'tammikuuta 1793', vuosi: '1793', selite: 'matka giljotiinille' },
-        { kohta: 'kesäkuuta 1795', vuosi: '1795', selite: 'Ludvig XVII kuoli' },
-        { kohta: 'purettavaksi 1808', vuosi: '1808', selite: 'purkumääräys' },
+      // teksti lasketaan jaksoista (ks. ihmeKohde). Erä 2 (L5-4, KK 20.11.2026): jaksollinen kuten Palais de l'Industrie; raportti docs/raportit/pariisi-nostot-era2-teksti-20261120.md.
+      otsikko: 'Torni, jonne kuningasperhe vangittiin',
+      jaksot: [
+        {
+          osa: 'tapahtuma',
+          kuva: 'linnoitus',
+          teksti: 'Temple-torni kohosi temppeliritarien Pariisin päämajan linnoituksessa. Philippe Augusten '
+            + 'ajoista kuninkaan aarre talletettiin ritarien linnoitukseen, ja sen muurien suojaan hakeutui '
+            + 'myöhemmin Pariisin veroista vapaita käsityöläisiä.',
+        },
+        {
+          osa: 'tapahtuma',
+          kuva: 'vangiksi',
+          teksti: 'Elokuussa 1792 kuningasperhe vietiin Templeen vangiksi. Ludvig XVI vietiin sieltä '
+            + 'giljotiinille, ja hänen poikansa Ludvig XVII kuoli Templessä vuonna 1795.',
+          vuodet: [
+            { vuosi: '1792', selite: 'perhe Templeen', kohta: 'Elokuussa 1792' },
+            { vuosi: '1795', selite: 'Ludvig XVII kuoli', kohta: 'vuonna 1795' },
+          ],
+        },
+        {
+          osa: 'tapahtuma',
+          kuva: 'kadonnut',
+          teksti: 'Vuonna 1798 brittiamiraali Sidney Smith pakeni Templen vankilasta väärennetyillä '
+            + 'siirtomääräyksillä: häntä oltiin muka viemässä toiseen vankilaan. Huhtikuussa 1804 kenraali '
+            + 'Pichegru löydettiin kuolleena Templen vankilan sellistään.',
+          vuodet: [
+            { vuosi: '1798', selite: 'Smithin pako', kohta: 'Vuonna 1798' },
+            { vuosi: '1804', selite: 'Pichegru kuoli', kohta: 'Huhtikuussa 1804' },
+          ],
+        },
+        {
+          osa: 'kaanne',
+          teksti: 'Napoleon määräsi tornin purettavaksi vuonna 1808, koska halusi lopettaa rojalistien '
+            + 'pyhiinvaellukset paikalle, jossa kuningasperhe oli ollut vankina.',
+          hologrammi: 'sammuu',
+          hologrammiKohta: 'Napoleon määräsi tornin purettavaksi',
+          vuodet: [
+            { vuosi: '1808', selite: 'purkumääräys', kohta: 'vuonna 1808' },
+          ],
+        },
+        {
+          osa: 'tanaan',
+          kuva: 'nykyinen',
+          teksti: 'Tornista ei ole jäänyt mitään. Sen paikan vieressä on nykyisin Square du Temple -puisto, ja '
+            + 'Rue Eugène-Spullerilla seisoo kaupunginosan kaupungintalo.',
+        },
       ],
-      lahde: 'parcoursrevolution.paris.fr "Temple"; Viollet-le-Duc, Dictionnaire raisonné ("Temple"); Cléry, '
-        + 'Journal (1798); herodote.net; Larousse "Louis XVII"; fr-Wikipedia "Tour du Temple" (tarkistettu '
-        + '15.11.2026).',
+      jaksokuvat: {
+        kadonnut: {
+          osoite: 'https://media.matkakirja.app/kuvat/tarina-hahmotelma-temple-torni-3-kadonnut-1200.jpg',
+          laji: 'havainnekuva',
+          lyhyt: 'Temple-torni ja sen kehämuuri, portilla vartijat',
+          lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Portti, kadun näkymä ja vartijoiden paikka ovat kuviteltu sommittelu; viitteinä Auvrayn ja Pernot\'n piirrokset (CC0) ja Musée Carnavalet',
+          tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+          lisenssi: 'Matkakirjan oma',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        linnoitus: {
+          osoite: 'https://media.matkakirja.app/kuvat/temple-torni-linnoitus.jpg',
+          laji: 'piirros',
+          lyhyt: 'Temple-torni ja sen linnoitus 1800-luvun piirroksessa',
+          lahde: 'François Alexandre Pernot, Le Temple (lyijykynäpiirros, Le vieux Paris), Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          tekija: 'François Alexandre Pernot',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        vangiksi: {
+          osoite: 'https://media.matkakirja.app/kuvat/temple-torni-vangiksi.jpg',
+          laji: 'piirros',
+          lyhyt: 'Kuningasperheen saatto Templeen 13.8.1792',
+          lahde: 'Swebach-Desfontaines / Berthault, Translation de Louis XVI et de sa famille au Temple, 13 août 1792 (kaiverrus), Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          tekija: 'Jacques François Joseph Swebach-Desfontaines (piirros), Pierre-Gabriel Berthault (kaiverrus)',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        nykyinen: {
+          osoite: 'https://media.matkakirja.app/kuvat/temple-torni-nykyinen.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Lampi ja vesiputous kaupunkipuistossa Pariisissa',
+          lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0), rajattu',
+          tekija: 'Guilhem Vellut',
+          lisenssi: 'CC BY 2.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      },
+      lahde: 'Matkakirjan oma teksti · lähteinä Histoires de Paris, Paris Centre -kaupunginosan sivut, '
+        + 'Parcours Révolution, Paris révolutionnaire, templiers.org, More Than Nelson, James Gillray '
+        + '-sivusto, French Empire -sivusto ja Geri Walton (avatut sivut, tarkistettu 20.11.2026).',
       // Vaatetorikuva -v2 (omistaja 9.11. 19.06 "teksti kuvan mukaiseksi", PT B): vanhalla nimellä CDN tarjosi
       // 31.10. 14.02 torikuvaa ja alkuperä ritarikuvaa; uusi nimi ohittaa välimuistin, vanha nimi jää ämpäriin.
-      kuva: 'ihme-temple-torni-loistoaika-v2.jpg',
+      kuva: null, ihmeJaksokuva: 'linnoitus', // vanha ihmekuva ihme-temple-torni-loistoaika-v2.jpg korvattu noston J1:llä
       lyhyt: 'Vaatekauppiaat tinkivät kankaista Templen alueella, ja vanha ritaritorni kohoaa torin yllä; '
         + 'muutaman vuoden päästä Napoleon käskee purkaa sen.',
       selite: 'Noin vuonna 1805 vaatekauppiaat ovat levittäneet pöydilleen takkeja, liinavaatteita ja '
@@ -238,67 +421,92 @@ export const EUROOPAN_KADONNEET = {
       nappi: 'Palatsi, jonka raunioista tuli asema',
       laudat: { maailmankartta: { x: 5910.9, y: 1439.5 }, europe: { x: 255.9, y: 608.6 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/palais-orsay-nosto-teksti-20261118.md.
-      otsikko: 'Palais d\'Orsay 1873 — palatsi, jonka raunioiden paikalle tuli asema',
+      otsikko: 'Palatsi, jonka paikalle tuli asema',
+      aanikansio: 'palais-orsay/v2',
       jaksot: [
-        { osa: 'nimi', teksti: 'Palais d\'Orsay.' },
-        { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
-        {
-          osa: 'koukku',
-          aani: 'isoisa',
-          teksti: 'Pariisi, 1873. Kävelin tänään Seinen rantaa pitkin. '
-            + 'Rannalla seisoi keskellä kaupunkia palaneen palatsin rauniot.',
-          vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
-        },
         {
           osa: 'tapahtuma',
-          teksti: 'Napoleonin aikana Seinen rannalle alettiin rakentaa hallintopalatsia. '
-            + 'Se valmistui vasta noin kolmenkymmenen vuoden päästä. '
-            + 'Siellä toimivat valtioneuvosto ja tilintarkastustuomioistuin.',
+          aanite: 'kertoja-1-jakso1',
           kuva: 'loisto',
+          teksti: 'Palais d\'Orsay oli hallintopalatsi Seinen rannalla Pariisissa. Sitä alettiin rakentaa 1800-luvun '
+            + 'alussa Napoleonin aikana, ja se valmistui vasta noin kolmenkymmenen vuoden päästä. Siellä '
+            + 'toimivat valtioneuvosto ja tilintarkastustuomioistuin.',
         },
         {
           osa: 'tapahtuma',
-          teksti: 'Tilintarkastustuomioistuimen portaikon seinille Théodore Chassériau maalasi freskot. '
-            + 'Pariisin kommuunin aikana, toukokuussa 1871, palatsi paloi. '
-            + 'Émile Zola kuvasi tulipaloa romaanissaan La Débâcle.',
-          vuodet: [{ vuosi: '1871', selite: 'palatsi paloi', kohta: 'toukokuussa 1871' }],
+          aanite: 'kertoja-2-jakso2',
+          kuva: 'palo',
+          teksti: 'Tilintarkastustuomioistuimen portaikon seinille Théodore Chassériau maalasi freskot. Pariisin '
+            + 'kommuunin aikana, toukokuussa 1871, palatsi paloi. Émile Zola kuvasi tulipaloa romaanissaan La '
+            + 'Débâcle.',
+          vuodet: [
+            { vuosi: '1871', selite: 'palatsi paloi', kohta: 'toukokuussa 1871' },
+          ],
         },
         {
           osa: 'kaanne',
-          teksti: 'Tuli tuhosi freskoja. Rauniot jäivät keskelle Pariisia vuosikymmeniksi, ja ne seisoivat siinä vielä isoisäsi matkan aikaan.',
+          aanite: 'kertoja-3-jakso3',
           kuva: 'rauniot',
+          teksti: 'Tuli tuhosi freskoja. Rauniot jäivät keskelle Pariisia vuosikymmeniksi. Vuonna 1900 '
+            + 'maailmannäyttelyä varten niiden paikalle rakennettiin rautatieasema.',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Tuli tuhosi',
+          vuodet: [
+            { vuosi: '1900', selite: 'maailmannäyttely', kohta: 'Vuonna 1900' },
+          ],
         },
         {
           osa: 'tanaan',
-          teksti: 'Raunioiden paikalle rakennettiin rautatieasema vuoden 1900 maailmannäyttelyä varten. '
-            + 'Asemasta tuli Orsayn taidemuseo vuonna 1986.',
+          aanite: 'kertoja-4-jakso4',
           kuva: 'museo',
+          teksti: 'Asemasta tuli Orsayn taidemuseo. Rakennus päätettiin vuonna 1977 muuttaa museoksi, ja museo '
+            + 'avattiin yleisölle vuonna 1986. Se seisoo yhä Seinen rannalla, samalla paikalla kuin palatsi.',
           vuodet: [
-            { vuosi: '1900', selite: 'maailmannäyttely', kohta: 'vuoden 1900' },
+            { vuosi: '1977', selite: 'päätös museosta', kohta: 'vuonna 1977' },
             { vuosi: '1986', selite: 'museo avattiin', kohta: 'vuonna 1986' },
           ],
         },
       ],
       jaksokuvat: {
         loisto: {
-          osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-palais-orsay-loistoaika.jpg',
+          osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-palais-orsay-loistoaika-3x2.jpg',
           laji: 'havainnekuva',
           lyhyt: 'Palais d\'Orsay loistoaikanaan',
-          lahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan. Faktat: conseil-etat.fr.',
+          lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Faktat: conseil-etat.fr, rajattu',
+          tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+          lisenssi: 'Matkakirjan oma',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        palo: {
+          osoite: 'https://media.matkakirja.app/kuvat/palais-orsay-palo.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Palais d\'Orsayn rauniot toukokuussa 1871',
+          lahde: 'Alphonse Liébert 1871, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Alphonse Liébert',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
         },
         rauniot: {
-          tiedosto: 'Les ruines de la Cour des Comptes, Palais d\'Orsay, quai Anatole-France (actuel Musée d\'Orsay) 7ème arrondissement. D.455.jpg',
-          laji: 'piirros',
-          lyhyt: 'Palais d\'Orsayn rauniot Auguste Constantinin piirroksessa 1892',
-          lahde: 'Auguste Constantin 1892, Musée Carnavalet, Wikimedia Commons (CC0)',
+          osoite: 'https://media.matkakirja.app/kuvat/palais-orsay-rauniot.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Palais d\'Orsayn raunioitunut sisäpiha',
+          lahde: 'J. Barry, Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), rajattu',
+          tekija: 'J. Barry (Barry, André Paul Édouard Jean), Musée Carnavalet / Paris Musées',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
         },
         museo: {
-          tiedosto: 'Musee d\'Orsay and Pont Royal, North-West view 140402 1.jpg',
+          osoite: 'https://media.matkakirja.app/kuvat/palais-orsay-museo.jpg',
           laji: 'valokuva',
           lyhyt: 'Orsayn taidemuseo Seinen rannalla',
-          lahde: 'DXR, Wikimedia Commons (CC BY-SA 3.0)',
+          lahde: 'Gordon Gartrell, Wikimedia Commons (CC BY-SA 2.0), rajattu',
+          tekija: 'Gordon Gartrell',
+          lisenssi: 'CC BY-SA 2.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       },
       visa: {
@@ -309,7 +517,7 @@ export const EUROOPAN_KADONNEET = {
       },
       lahde: 'Matkakirjan oma teksti · lähteinä Ranskan valtioneuvosto (conseil-etat.fr), napoleon.org, Pariszigzag, '
         + 'Louvren kokoelmatietokanta, Encyclopædia Universalis ja Futura-sciences (avatut sivut, tarkistettu 18.11.2026).',
-      kuva: 'ihme-palais-orsay-loistoaika.jpg',
+      kuva: 'ihme-palais-orsay-loistoaika-3x2.jpg',
       lyhyt: 'Tilintarkastajat nousevat Chassériaun maalaamaa portaikkoa Seinen rannan palatsissa; reilut '
         + 'kymmenen vuotta myöhemmin kommunardit sytyttävät palatsin tuleen.',
       selite: 'Noin vuonna 1860 tilintarkastajat ja valtioneuvoston virkamiehet nousevat Théodore Chassériaun '
@@ -334,63 +542,101 @@ export const EUROOPAN_KADONNEET = {
       nappi: 'Lasihalli, jonka tilalle tuli Grand Palais',
       laudat: { maailmankartta: { x: 5910.4, y: 1439.2 }, europe: { x: 255.6, y: 608.4 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/palais-industrie-grand-palais-nosto-teksti-20261118.md.
-      otsikko: 'Palais de l\'Industrie 1873 — halli, jonka paikalle tuli Grand Palais',
+      otsikko: 'Halli, jonka paikalle tuli Grand Palais',
+      aanikansio: 'palais-industrie/v2',
       jaksot: [
-        { osa: 'nimi', teksti: 'Palais de l\'Industrie.' },
-        { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
         {
-          osa: 'koukku',
-          aani: 'isoisa',
-          teksti: 'Pariisi, 1873. Kävelin tänään Champs-Élysées\'n tuntumassa suuren näyttelyhallin ohi. '
-            + 'Se oli jäänyt paikalleen vuoden 1855 maailmannäyttelyn jälkeen.',
-          vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Pariisi, 1873' }],
+          osa: 'tapahtuma',
+          aanite: 'kertoja-1-jakso1',
+          kuva: 'portti',
+          teksti: 'Palais de l\'Industrie oli Pariisin vuoden 1855 maailmannäyttelyä varten rakennettu suurhalli '
+            + 'Champs-Élysées\'n tuntumassa. Sen suunnitteluun osallistui insinööri Barrault, ja hallin paikalla '
+            + 'seisoo nykyään Grand Palais.',
+          vuodet: [
+            { vuosi: '1855', selite: 'maailmannäyttely', kohta: 'vuoden 1855' },
+          ],
         },
         {
           osa: 'tapahtuma',
-          teksti: 'Hallin suunnittelussa olivat mukana insinööri Barrault ja arkkitehti Viel. '
-            + 'Se rakennettiin Pariisin vuoden 1855 maailmannäyttelyä varten, ja näyttely avattiin toukokuussa. '
-            + 'Näyttelyn jälkeenkin siellä pidettiin näyttelyitä ja tapahtumia.',
+          aanite: 'kertoja-2-jakso2',
           kuva: 'loisto',
-          vuodet: [{ vuosi: '1855', selite: 'maailmannäyttely', kohta: 'vuoden 1855' }],
+          teksti: 'Hallin lasikatto oli rautarakenteen varassa, mutta rauta oli kätketty kivimuurien '
+            + 'sisään. Päähalliin ei mahtunut kaikkia koneita, joten Seinen varteen rakennettiin niille '
+            + 'erillinen galleria.',
+        },
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-3-jakso3',
+          kuva: 'loisto',
+          teksti: 'Näyttelyn päätösjuhlassa hallissa soi noin tuhannen esittäjän musiikki, kun säveltäjä Berlioz '
+            + 'johti kantaattinsa.',
         },
         {
           osa: 'kaanne',
-          teksti: 'Halli ei saanut jäädä. Se purettiin 1890-luvulla, jotta paikalle voitiin rakentaa uusi '
-            + 'näyttelypalatsi vuoden 1900 maailmannäyttelyä varten.',
-          kuva: 'portti',
+          aanite: 'kertoja-4-jakso4',
+          kuva: 'purku',
+          teksti: 'Halli ei saanut jäädä. Se purettiin 1890-luvulla, jotta paikalle voitiin rakentaa uusi palatsi '
+            + 'vuoden 1900 maailmannäyttelyä varten.',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Halli ei saanut jäädä',
-          vuodet: [{ vuosi: '1900', selite: 'maailmannäyttely', kohta: 'vuoden 1900' }],
+          vuodet: [
+            { vuosi: '1900', selite: 'maailmannäyttely', kohta: 'vuoden 1900' },
+          ],
         },
         {
           osa: 'tanaan',
-          teksti: 'Paikalle rakennettiin Grand Palais. Kesällä 2024 sen lasikaton alla miekkailtiin Pariisin '
-            + 'olympialaisissa, ja kunnostuksen jälkeen koko rakennus avattiin yleisölle vuonna 2025.',
+          aanite: 'kertoja-5-jakso5',
           kuva: 'grandpalais',
+          teksti: 'Paikalle rakennettiin lasikattoinen Grand Palais. Rakennus suljettiin kunnostukseen vuonna 2021. '
+            + 'Kesällä 2024 sen lasikaton alla miekkailtiin Pariisin olympialaisissa, ja kunnostuksen jälkeen '
+            + 'rakennus avattiin yleisölle uudelleen vuonna 2025.',
           vuodet: [
+            { vuosi: '2021', selite: 'kunnostus alkaa', kohta: 'vuonna 2021' },
             { vuosi: '2024', selite: 'olympialaiset', kohta: 'Kesällä 2024' },
             { vuosi: '2025', selite: 'uudelleen avattu', kohta: 'vuonna 2025' },
           ],
         },
       ],
       jaksokuvat: {
+        portti: {
+          osoite: 'https://media.matkakirja.app/kuvat/palais-industrie-portti.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Palais de l\'Industrien pääsisäänkäynti',
+          lahde: 'Édouard Baldus, The Metropolitan Museum of Art, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Édouard Baldus, The Metropolitan Museum of Art',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
         loisto: {
-          osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-palais-industrie-loistoaika.jpg',
+          osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-palais-industrie-loistoaika-3x2.jpg',
           laji: 'havainnekuva',
           lyhyt: 'Palais de l\'Industrie loistoaikanaan',
-          lahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan. Faktat: napoleon.org, Arthur Chandlerin Paris 1855 -sivu.',
+          lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Faktat: napoleon.org, Arthur Chandlerin Paris 1855 -sivu, rajattu',
+          tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+          lisenssi: 'Matkakirjan oma',
+          leveys: 1200,
+          korkeus: 800,
         },
-        portti: {
-          tiedosto: 'Palais de l\'Industrie - Édouard Baldus.jpg',
+        purku: {
+          osoite: 'https://media.matkakirja.app/kuvat/palais-industrie-purku.jpg',
           laji: 'valokuva',
-          lyhyt: 'Palais de l\'Industrien pääsisäänkäynnin kaariportti Édouard Baldusin valokuvassa',
-          lahde: 'Édouard Baldus, The Metropolitan Museum of Art, Wikimedia Commons (PD)',
+          lyhyt: 'Palais de l\'Industrien purku 1897',
+          lahde: 'Anonyymi, Musée Carnavalet / Paris Musées 1897, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Anonyymi valokuvaaja, Musée Carnavalet / Paris Musées',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
         },
         grandpalais: {
-          tiedosto: 'Grand Palais @ Paris (34729073762).jpg',
+          osoite: 'https://media.matkakirja.app/kuvat/palais-industrie-grandpalais.jpg',
           laji: 'valokuva',
           lyhyt: 'Grand Palais Champs-Élysées\'n tuntumassa',
-          lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0)',
+          lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0), rajattu',
+          tekija: 'Guilhem Vellut',
+          lisenssi: 'CC BY 2.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       },
       visa: {
@@ -401,13 +647,13 @@ export const EUROOPAN_KADONNEET = {
       },
       lahde: 'Matkakirjan oma teksti · lähteinä napoleon.org, Arthur Chandlerin Paris 1855 -sivu, Pariszigzag, '
         + 'Batiweb, France.fr, The Art Newspaper, Time Out ja Bonjour Paris (avatut sivut, tarkistettu 18.11.2026).',
-      kuva: 'ihme-palais-industrie-loistoaika.jpg',
+      kuva: 'ihme-palais-industrie-loistoaika-3x2.jpg',
       lyhyt: 'Kävijät kulkevat Champs-Élysées\'n tuntumassa suuren näyttelyhallin ohi; reilut kaksikymmentä '
         + 'vuotta myöhemmin halli puretaan.',
       selite: 'Vuonna 1873 Palais de l\'Industrie seisoo yhä Champs-Élysées\'n tuntumassa, ja siellä pidetään '
         + 'näyttelyitä ja tapahtumia. Halli puretaan 1890-luvulla, ja paikalle rakennetaan Grand Palais '
         + 'vuoden 1900 maailmannäyttelyä varten.',
-      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän matkavuosi). '
+      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan. '
         + 'Faktat: napoleon.org ja Arthur Chandlerin Paris 1855 -sivu, tarkistettu 18.11.2026.',
       url: 'https://en.wikipedia.org/wiki/Palais_de_l%27Industrie',
     }),
@@ -415,25 +661,118 @@ export const EUROOPAN_KADONNEET = {
       id: 'trocadero',
       nimi: 'Trocadéron palatsi',
       nimio: 'Trocadéro',
-      kysymykset: ['Mitä Trocadéron palatsista jäi pystyyn?', 'Miksi palatsi purettiin 1935?'],
+      kysymykset: [
+        'Mitä Trocadéron palatsista jäi pystyyn?',
+        'Miksi palatsi purettiin 1935?',
+        'Minne Trocadéron urut päätyivät?',
+      ],
       korostukset: ['maailmannäyttely|maailmannäyttelyä', 'Chaillot\'n palatsi|Chaillot\'n palatsin'],
       nappi: 'Näyttelypalatsi, josta jäivät vain siivet',
       laudat: { maailmankartta: { x: 5909.6, y: 1439.4 }, europe: { x: 255.1, y: 608.5 } },
-      teksti: 'Trocadéron palatsi rakennettiin vuoden 1878 Pariisin maailmannäyttelyä varten Seinen '
-        + 'pohjoisrannalle, ja sen suunnittelivat Gabriel Davioud ja Jules Bourdais. '
-        + 'Palatsissa oli kaksi korkeaa tornia ja kaksi kaarevaa '
-        + 'siipeä. Keskellä oli yli neljän tuhannen paikan sali, johon vihittiin Cavaillé-Collin urut. '
-        + 'Vuonna 1935 keskisali ja tornit purettiin vuoden 1937 näyttelyn tieltä, ja siivet '
-        + 'jäivät uuden Chaillot\'n palatsin osiksi. Isoisä ei nähnyt Trocadéroa, sillä se '
-        + 'valmistui vasta 1878.',
-      vuodet: [
-        { kohta: 'vuoden 1878', vuosi: '1878', selite: 'maailmannäyttely' },
-        { kohta: 'Vuonna 1935', vuosi: '1935', selite: 'keskisali purettiin' },
-        { kohta: 'vuoden 1937', vuosi: '1937', selite: 'näyttely' },
+      // teksti lasketaan jaksoista (ks. ihmeKohde). Erä 2 (L5-4, KK 20.11.2026): jaksollinen kuten Palais de l'Industrie; raportti docs/raportit/pariisi-nostot-era2-teksti-20261120.md.
+      otsikko: 'Palatsi, jonka urut selvisivät',
+      aanikansio: 'trocadero/v2',
+      jaksot: [
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-1-jakso1',
+          kuva: 'kaiverrus1878',
+          teksti: 'Trocadéron palatsi rakennettiin vuoden 1878 maailmannäyttelyä varten Seinen pohjoisrannalle. '
+            + 'Siinä oli kaksi korkeaa tornia, kaksi suurta siipeä ja yli neljän tuhannen paikan sali.',
+          vuodet: [
+            { vuosi: '1878', selite: 'maailmannäyttely', kohta: 'vuoden 1878' },
+          ],
+        },
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-2-jakso2',
+          kuva: 'sali',
+          teksti: 'Salin Cavaillé-Collin urut vihittiin elokuussa 1878, ja César Franck sävelsi niille kolmen '
+            + 'kappaleen sarjan Trois Pièces.',
+        },
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-3-jakso3',
+          kuva: 'sali',
+          teksti: 'Palatsiin kuului myös etnografinen museo, joka syntyi vuoden 1878 näyttelystä ja avattiin '
+            + 'yleisölle vuonna 1882. 1920-luvulla museo oli päässyt rappiolle.',
+          vuodet: [
+            { vuosi: '1882', selite: 'museo avataan', kohta: 'vuonna 1882' },
+          ],
+        },
+        {
+          osa: 'kaanne',
+          aanite: 'kertoja-4-jakso4',
+          kuva: 'purku',
+          teksti: 'Vuonna 1935 alkoi palatsin purku vuoden 1937 näyttelyn tieltä, ja siivet jäivät uuden '
+            + 'Chaillot\'n palatsin osiksi.',
+          hologrammi: 'sammuu',
+          hologrammiKohta: 'alkoi palatsin purku',
+          vuodet: [
+            { vuosi: '1935', selite: 'purku alkoi', kohta: 'Vuonna 1935' },
+            { vuosi: '1937', selite: 'uusi näyttely', kohta: 'vuoden 1937' },
+          ],
+        },
+        {
+          osa: 'tanaan',
+          aanite: 'kertoja-5-jakso5',
+          kuva: 'nykyinen',
+          teksti: 'Chaillot\'n palatsissa YK:n yleiskokous hyväksyi vuonna 1948 ihmisoikeuksien '
+            + 'yleismaailmallisen julistuksen. Trocadéron urut soivat nykyisin Lyonissa, jonne ne '
+            + 'siirrettiin vuonna 1977.',
+          vuodet: [
+            { vuosi: '1948', selite: 'ihmisoikeusjulistus', kohta: 'vuonna 1948' },
+            { vuosi: '1977', selite: 'urut Lyoniin', kohta: 'vuonna 1977' },
+          ],
+        },
       ],
-      lahde: 'POP PA00086706; L\'art et l\'industrie de tous les peuples à l\'Exposition universelle de 1878 '
-        + '(1880); Auditorium de Lyon; fr-Wikipedia "Palais du Trocadéro" (tarkistettu 15.11.2026).',
-      kuva: 'ihme-trocadero-loistoaika.jpg',
+      jaksokuvat: {
+        kaiverrus1878: {
+          osoite: 'https://media.matkakirja.app/kuvat/trocadero-kaiverrus1878.jpg',
+          laji: 'piirros',
+          lyhyt: 'Trocadéron palatsi tornineen, kaiverros 1878',
+          lahde: 'Trichon, 1878, Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Trichon',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        sali: {
+          osoite: 'https://media.matkakirja.app/kuvat/trocadero-sali.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Trocadéron suuri sali ja urut',
+          lahde: 'Tuntematon valokuvaaja (Roger-Viollet), Wikimedia Commons (Public domain), rajattu',
+          tekija: 'Tuntematon valokuvaaja (Roger-Viollet)',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        purku: {
+          osoite: 'https://media.matkakirja.app/kuvat/trocadero-purku.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Yötyötä Trocadéron purkutyömaalla, helmikuu 1936',
+          lahde: 'Agence Meurisse, helmikuu 1936, Wikimedia Commons / Gallica (Public domain), esirajattu ja rajattu',
+          tekija: 'Agence de presse Meurisse',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        nykyinen: {
+          osoite: 'https://media.matkakirja.app/kuvat/trocadero-nykyinen.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Trocadéron urut nykyään Lyonin Auditoriumissa',
+          lahde: 'Erclairbair, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Erclairbair',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      },
+      lahde: 'Matkakirjan oma teksti · lähteinä POP PA00086706, L\'art et l\'industrie de tous les peuples à '
+        + 'l\'Exposition universelle de 1878 (1880), Auditorium de Lyon, Henle, Pariisin kaupungin '
+        + 'Chaillot-sivu, Hérodote, Encyclopædia Universalis, En attendant Nadeau ja INHA (avatut '
+        + 'sivut, tarkistettu 20.11.2026).',
+      kuva: null, ihmeJaksokuva: 'kaiverrus1878', // vanha ihmekuva ihme-trocadero-loistoaika.jpg korvattu noston J1:llä
       lyhyt: 'Kesäpukuiset pariisilaisperheet seisovat kaskadin reunalla ihailemassa palatsin kahta tornia, ja '
         + 'sisällä suuressa salissa soivat vastavihityt urut; viisikymmentäseitsemän vuotta myöhemmin '
         + 'keskiosa puretaan.',
@@ -451,22 +790,115 @@ export const EUROOPAN_KADONNEET = {
       id: 'galerie-des-machines',
       nimi: 'Galerie des Machines',
       nimio: 'Konehalli',
-      kysymykset: ['Kuinka suuri maailmannäyttelyn konehalli oli?', 'Miksi halli purettiin?'],
-      korostukset: ['Eiffel-torni|Eiffel-torni', 'Ferdinand Dutert|Ferdinand Dutertin'],
+      kysymykset: [
+        'Kuinka suuri maailmannäyttelyn konehalli oli?',
+        'Miksi halli purettiin?',
+        'Mikä sirkus esiintyi hallissa talvella 1901–1902?',
+      ],
+      korostukset: ['Eiffel-torni|Eiffel-torni', 'Edison|Edisonin'],
       nappi: 'Halli, jossa ei ollut yhtään pilaria',
       laudat: { maailmankartta: { x: 5910.0, y: 1439.8 }, europe: { x: 255.4, y: 608.8 } },
-      teksti: 'Galerie des Machines oli vuoden 1889 Pariisin maailmannäyttelyn konehalli Champ-de-Marsilla, '
-        + 'samalla kentällä kuin Eiffel-torni. Insinööri Victor Contaminin ja arkkitehti Ferdinand Dutertin '
-        + 'suunnittelema halli oli 420 metriä pitkä ja 115 metriä leveä, eikä sen sisällä ollut yhtään '
-        + 'tukipilaria. Kaarten kolminivelinen rakenne oli lainattu siltasuunnittelusta. Vieraita kuljettivat hallissa '
-        + 'liikkuvat sillat. Halli purettiin 1900-luvun alussa, jotta näkymä Champ-de-Marsille aukeaisi. Isoisä ei ehtinyt nähdä sitä: halli valmistui 16 vuotta hänen '
-        + 'matkansa jälkeen.',
-      vuodet: [
-        { kohta: 'vuoden 1889', vuosi: '1889', selite: 'maailmannäyttely' },
+      // teksti lasketaan jaksoista (ks. ihmeKohde). Erä 2 (L5-4, KK 20.11.2026): jaksollinen kuten Palais de l'Industrie; raportti docs/raportit/pariisi-nostot-era2-teksti-20261120.md.
+      otsikko: 'Halli, jossa ei ollut yhtään pilaria',
+      aanikansio: 'galerie-des-machines/v2',
+      jaksot: [
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-1-jakso1',
+          kuva: 'loisto',
+          teksti: 'Galerie des Machines oli vuoden 1889 Pariisin maailmannäyttelyn konehalli Champ-de-Marsilla, '
+            + 'kentän toisessa päässä kuin Eiffel-torni. Se oli noin 420 metriä pitkä ja 115 metriä leveä, '
+            + 'eikä sen sisällä ollut yhtään pilaria, sillä metallikaaret nojasivat toisiinsa kolmesta '
+            + 'nivelestä.',
+          vuodet: [
+            { vuosi: '1889', selite: 'maailmannäyttely', kohta: 'vuoden 1889' },
+          ],
+        },
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-2-jakso2',
+          kuva: 'loisto',
+          teksti: 'Vieraita kuljettivat hallissa liikkuvat sillat. Esillä oli myös Edisonin fonografi, jolla '
+            + 'kuultiin muun muassa Marseillaise.',
+        },
+        {
+          osa: 'tapahtuma',
+          aanite: 'kertoja-3-jakso3',
+          kuva: 'hevosnayttely',
+          teksti: 'Näyttelyn jälkeenkin halli jäi käyttöön: vuonna 1900 siellä pidettiin maatalouden ja '
+            + 'elintarvikkeiden näyttely, ja marraskuussa 1901 alkoi Barnum & Bailey -sirkuksen esityssarja '
+            + 'kolmessa areenassa. Sarja päättyi maaliskuussa 1902.',
+          vuodet: [
+            { vuosi: '1900', selite: 'maatalousnäyttely', kohta: 'vuonna 1900' },
+            { vuosi: '1901', selite: 'sirkus saapuu', kohta: 'marraskuussa 1901' },
+            { vuosi: '1902', selite: 'sirkus lähtee', kohta: 'maaliskuussa 1902' },
+          ],
+        },
+        {
+          osa: 'kaanne',
+          aanite: 'kertoja-4-jakso4',
+          kuva: 'halli1900',
+          teksti: 'Vuonna 1909 halli purettiin, jotta näkymä Champ-de-Marsille aukeaisi. Yli neljäkymmentä '
+            + 'metriä korkea halli oli seissyt paikallaan kaksikymmentä vuotta.',
+          hologrammi: 'sammuu',
+          hologrammiKohta: 'halli purettiin',
+          vuodet: [
+            { vuosi: '1909', selite: 'purku', kohta: 'Vuonna 1909' },
+          ],
+        },
+        {
+          osa: 'tanaan',
+          aanite: 'kertoja-5-jakso5',
+          kuva: 'nykyinen',
+          teksti: 'Hallia ei ole enää. Sen paikka oli Champ-de-Marsin eteläpäässä École Militairen edessä, ja kentän toisessa päässä seisoo yhä Eiffel-torni.',
+        },
       ],
-      lahde: 'Parville, L\'Exposition universelle (1890); paris.fr "Ces lieux disparus qui font aussi '
-        + 'l\'histoire de Paris (4/4)"; en-Wikipedia "Galerie des machines" (tarkistettu 15.11.2026).',
-      kuva: 'ihme-galerie-des-machines-loistoaika.jpg',
+      jaksokuvat: {
+        loisto: {
+          osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-galerie-des-machines-loistoaika-3x2.jpg',
+          laji: 'havainnekuva',
+          lyhyt: 'Galerie des Machines loistoaikanaan',
+          lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva, rajattu',
+          tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+          lisenssi: 'Matkakirjan oma',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        hevosnayttely: {
+          osoite: 'https://media.matkakirja.app/kuvat/galerie-des-machines-hevosnayttely.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Hevosnäyttely Galerie des Machinesissa, 1908',
+          lahde: 'Agence Rol, 1908, Wikimedia Commons / Gallica (Public domain), esirajattu ja rajattu',
+          tekija: 'Agence Rol',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        halli1900: {
+          osoite: 'https://media.matkakirja.app/kuvat/galerie-des-machines-halli1900.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Konehallin pääty ja valaisintorni ennen purkua',
+          lahde: 'Agence Rol, Wikimedia Commons / Gallica (Public domain), esirajattu ja rajattu',
+          tekija: 'Agence Rol',
+          lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        nykyinen: {
+          osoite: 'https://media.matkakirja.app/kuvat/galerie-des-machines-nykyinen.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Champ-de-Mars ja Eiffel-torni École Militairelta nähtynä',
+          lahde: 'cherisam, Wikimedia Commons (CC BY-SA 3.0), esirajattu ja rajattu',
+          tekija: 'cherisam',
+          lisenssi: 'CC BY-SA 3.0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+      },
+      lahde: 'Matkakirjan oma teksti · lähteinä Parville, L\'Exposition universelle (1890), Pariisin '
+        + 'kaupungin Ces lieux disparus -sarja, Structurae, Pariszigzag, Gilwro, BnF (CNAC), AHICF, '
+        + 'Cambridge University Press ja Phonographia (Findling s. 103; avatut sivut, tarkistettu 20.11.2026).',
+      kuva: 'ihme-galerie-des-machines-loistoaika-3x2.jpg',
       lyhyt: 'Näyttelyvieras seisoo liikkuvalla sillalla koneiden yläpuolella ja katsoo, kuinka kaari '
         + 'nousee yli hallin; parikymmentä vuotta myöhemmin halli puretaan.',
       selite: 'Vuonna 1889 näyttelyvieras seisoo liikkuvalla sillalla koneiden yläpuolella ja katsoo, kuinka '
@@ -490,28 +922,33 @@ export const EUROOPAN_KADONNEET = {
       nappi: 'Pariisin vatsa, jonka tilalle jäi kuoppa',
       laudat: { maailmankartta: { x: 5911.5, y: 1439.4 }, europe: { x: 256.2, y: 608.5 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/les-halles-nosto-teksti-20261117.md.
-      otsikko: 'Les Halles 1873 — Pariisin vatsa, jonka tilalle jäi reikä',
+      otsikko: 'Pariisin vatsa, jonka tilalle jäi reikä',
+      // Äänet (skeema 1.77; omistaja 21.11.2026 13.09 P-261121-16, KK 13.51): ämpärin äänikansio les-halles/v2 (<aanite>.mp3 + .sanat.json),
+      // paketti proto-3d/_valmiit/les-halles-v2-vienti-20261121 (viisi jaksoa, kertoja-N-jaksoN). v1 ei muutu.
+      aanikansio: 'les-halles/v2',
       jaksot: [
-        { osa: 'nimi', teksti: 'Les Halles.' },
-        { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
         {
-          osa: 'koukku',
-          aani: 'isoisa',
-          teksti: 'Pariisi, 1873. Kävelin Les Hallesin paviljonkien välissä. Yhdessä myytiin vihanneksia, '
-            + 'toisessa kalaa ja kolmannessa lihaa.',
+          osa: 'tapahtuma',
           kuva: 'marville',
+          aanite: 'kertoja-1-jakso1',
+          teksti: 'Les Hallesin hallit olivat Pariisin ruokatori, jonka historia ulottuu 1100-luvulle. Kuningas '
+            + 'Philippe Auguste rakennutti sinne 1183 ensimmäiset katetut hallit.',
+          vuodet: [
+            { vuosi: '1183', selite: 'ensimmäiset hallit', kohta: 'sinne 1183' },
+          ],
         },
         {
           osa: 'tapahtuma',
-          teksti: 'Les Halles oli Pariisin ruokatori, ja sen historia ulottuu 1100-luvulle. Kuningas Philippe '
-            + 'Auguste rakennutti sinne 1183 ensimmäiset katetut hallit. Arkkitehti Victor Baltard suunnitteli '
-            + 'ensin kivihallin, mutta Napoleon III halusi metallia. Siksi paikalle rakennettiin 1850-luvulta '
-            + 'alkaen kymmenen paviljonkia raudasta ja lasista.',
+          kuva: 'marville',
+          aanite: 'kertoja-2-jakso2',
+          teksti: 'Arkkitehti Victor Baltard suunnitteli ensin kivihallin, mutta Napoleon III halusi metallia. '
+            + 'Siksi paikalle rakennettiin 1850-luvulta alkaen kymmenen paviljonkia raudasta ja lasista. Niissä '
+            + 'myytiin vihanneksia, kalaa ja lihaa.',
+        },
+        {
+          osa: 'tapahtuma',
           kuva: 'loisto',
-          vuodet: [{ vuosi: '1183', selite: 'ensimmäiset hallit', kohta: 'sinne 1183' }],
-        },
-        {
-          osa: 'tapahtuma',
+          aanite: 'kertoja-3-jakso3',
           teksti: 'Émile Zola kutsui halleja Pariisin vatsaksi samannimisessä romaanissaan, joka ilmestyi 1873. '
             + 'Vuonna 1969 tukkukauppa muutti Rungisiin, ja hallit jäivät tyhjiksi.',
           vuodet: [
@@ -521,45 +958,64 @@ export const EUROOPAN_KADONNEET = {
         },
         {
           osa: 'kaanne',
-          teksti: 'Hallit purettiin 1970-luvun alussa, vaikka moni vastusti purkua. Jäljelle jäi niin suuri '
-            + 'kuoppa, että sitä kutsuttiin Les Hallesin reiäksi.',
           kuva: 'purku',
+          aanite: 'kertoja-4-jakso4',
+          teksti: 'Hallit purettiin 1970-luvun alussa, vaikka moni vastusti purkua. Jäljelle jäi niin suuri kuoppa, '
+            + 'että sitä kutsuttiin Les Hallesin reiäksi.',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Hallit purettiin',
         },
         {
           osa: 'tanaan',
-          teksti: 'Yksi paviljonki purettiin osiin ja pystytettiin uudelleen Nogent-sur-Marneen. Hallien '
-            + 'paikalle avattiin vuonna 1979 Forum des Halles -ostoskeskus.',
           kuva: 'nogent',
-          vuodet: [{ vuosi: '1979', selite: 'Forum avattiin', kohta: 'vuonna 1979' }],
+          aanite: 'kertoja-5-jakso5',
+          teksti: 'Yksi paviljonki purettiin osiin ja pystytettiin uudelleen Nogent-sur-Marneen. Hallien paikalle '
+            + 'avattiin vuonna 1979 Forum des Halles -ostoskeskus.',
+          vuodet: [
+            { vuosi: '1979', selite: 'Forum avattiin', kohta: 'vuonna 1979' },
+          ],
         },
       ],
       jaksokuvat: {
         marville: {
-          tiedosto: 'Les Halles Centrales, nouvelles Halles de Baltard, 1er arrondissement, Paris. PH10089.jpg',
+          osoite: 'https://media.matkakirja.app/kuvat/les-halles-marville.jpg',
           laji: 'valokuva',
-          lyhyt: 'Baltardin paviljongit Charles Marvillen valokuvassa 1865–1866',
-          lahde: 'Charles Marville 1865–1866, Musée Carnavalet, Wikimedia Commons (CC0)',
+          lyhyt: 'Baltardin paviljongit Marvillen valokuvassa 1865–1866',
+          lahde: 'Charles Marville 1865–1866, Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Charles Marville, Musée Carnavalet / Paris Musées',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
         },
         loisto: {
-          osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-les-halles-loistoaika.jpg',
+          osoite: 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-les-halles-loistoaika-3x2.jpg',
           laji: 'havainnekuva',
           lyhyt: 'Les Halles loistoaikanaan 1873',
-          lahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873). Faktat: paris.fr, '
-            + 'Baltard ja Callet (1862), pavillonbaltard.fr.',
+          lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva (1873). Faktat: paris.fr, Baltard ja Callet (1862), pavillonbaltard.fr, rajattu',
+          tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+          lisenssi: 'Matkakirjan oma',
+          leveys: 1200,
+          korkeus: 800,
         },
         purku: {
-          tiedosto: 'Destruction of Les Halles 1971.jpg',
+          osoite: 'https://media.matkakirja.app/kuvat/les-halles-purku.jpg',
           laji: 'valokuva',
           lyhyt: 'Hallien aluetta puretaan 1971',
-          lahde: 'Lukeroman, Wikimedia Commons (CC BY-SA 4.0)',
+          lahde: 'Lukeroman, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Lukeroman',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
         nogent: {
-          tiedosto: 'Pavillon Baltard Nogent Marne 1.jpg',
+          osoite: 'https://media.matkakirja.app/kuvat/les-halles-nogent.jpg',
           laji: 'valokuva',
           lyhyt: 'Baltardin paviljonki nykyään',
-          lahde: 'Chabe01, Wikimedia Commons (CC BY-SA 4.0)',
+          lahde: 'Chabe01, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+          tekija: 'Chabe01',
+          lisenssi: 'CC BY-SA 4.0',
+          leveys: 1200,
+          korkeus: 800,
         },
       },
       visa: {
@@ -570,7 +1026,7 @@ export const EUROOPAN_KADONNEET = {
       },
       lahde: 'Matkakirjan oma teksti · lähteinä pavillonbaltard.fr, paris.fr, Larousse, Pariszigzag ja Structurae '
         + '(tarkistettu 17.11.2026).',
-      kuva: 'ihme-les-halles-loistoaika.jpg',
+      kuva: 'ihme-les-halles-loistoaika-3x2.jpg',
       lyhyt: 'Aamuyöllä torimummot huutavat hintoja lasihallien katon alla vihannesvuorten keskellä; sata '
         + 'vuotta myöhemmin hallit puretaan.',
       selite: 'Vuonna 1873 aamuyöllä kärryt kolisevat täysinä kaalia, kalaa ja juustoa lasihallien väliselle '
@@ -578,7 +1034,7 @@ export const EUROOPAN_KADONNEET = {
         + 'jonka läpi aamuvalo hiipii hallin vihannesvuorten päälle. Ensimmäiset kaupat tehdään lyhtyjen '
         + 'valossa ennen auringonnousua. Sata vuotta myöhemmin hallit puretaan ja tilalle jää suuri kuoppa, '
         + 'josta kasvaa ostoskeskus.',
-      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän matkavuosi). '
+      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan. '
         + 'Faktat: paris.fr, Baltard ja Callet (1862), pavillonbaltard.fr ja fr-Wikipedia "Halles de Paris", tarkistettu 15.11.2026.',
       url: 'https://en.wikipedia.org/wiki/Les_Halles',
     }),kohde({
@@ -2233,25 +2689,88 @@ export const EUROOPAN_KADONNEET = {
       id: 'westminster-vanha',
       nimi: 'Vanha Westminsterin palatsi',
       nimio: 'Vanha Westminster',
-      kysymykset: ['Mikä sytytti vanhan parlamenttipalatsin palamaan 1834?', 'Mikä osa palatsista on yhä pystyssä?'],
-      korostukset: ['Westminster Hall|Westminster Hallin', 'lovipuu|lovipuiden'],
-      nappi: 'Parlamentti, joka paloi velkakeppien takia',
-      laudat: { maailmankartta: { x: 5829.2, y: 1324.4 }, europe: { x: 208.8, y: 539.2 } },
-      teksti: 'Vanha Westminsterin palatsi oli Englannin kuninkaiden pääasunto vuoteen 1512, ja parlamentti '
-        + 'kokoontui siellä jo 1200-luvulta. Edvard Tunnustaja rakennutti sen noin 1045–1050, ja vanhin '
-        + 'säilynyt osa, Westminster Hall, on Vilhelm II:n ajalta. Lokakuun 16. päivänä 1834 ylikuumentunut '
-        + 'uuni, jolla poltettiin valtiokonttorin lovipuiden eli kuittikeppien kasaa, sytytti Ylähuoneen '
-        + 'salin. Tuli tuhosi molemmat kamarit ja suurimman osan palatsista, mutta palomiehet ja tuulen '
-        + 'kääntyminen pelastivat Westminster Hallin. Maalari J. M. W. Turner katseli paloa ja maalasi '
-        + 'siitä useita tauluja. Tilalle nousi Charles Barryn suunnittelema uusi palatsi, jonka '
-        + 'rakennustyöt alkoivat 1840 ja kestivät noin 30 vuotta; sen kellotornia kutsutaan Big Beniksi.',
-      vuodet: [
-        { kohta: 'noin 1045–1050', vuosi: 'n. 1045–1050', selite: 'Edvard rakennutti' },
-        { kohta: 'päivänä 1834', vuosi: '1834', selite: 'palatsi paloi' },
-        { kohta: 'alkoivat 1840', vuosi: '1840', selite: 'uusi palatsi alkoi' },
+      kysymykset: [
+        'Mikä sytytti vanhan parlamenttipalatsin palamaan 1834?',
+        'Mikä osa palatsista pelastui?',
+        'Kuka suunnitteli uuden parlamenttitalon?',
       ],
-      lahde: 'en-Wikipedia "Old Palace of Westminster" (johdanto, "History") ja "Palace of Westminster", osio '
-        + '"History > Fire and reconstruction" (tarkistettu 31.10.2026).',
+      korostukset: ['Westminster Hall|Westminster Hallin', 'lovipuu|lovipuiden'],
+      nappi: 'Parlamentti, joka paloi lovipuiden takia',
+      laudat: { maailmankartta: { x: 5829.2, y: 1324.4 }, europe: { x: 208.8, y: 539.2 } },
+      // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/westminster-nosto-teksti-20261122.md.
+      otsikko: 'Vanha Westminsterin palatsi 1873 — parlamentti, joka paloi lovipuiden takia',
+      jaksot: [
+        { osa: 'nimi', teksti: 'Vanha Westminsterin palatsi.' },
+        { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
+        {
+          osa: 'koukku',
+          aani: 'isoisa',
+          teksti: 'Lontoo, 1873. Seisoin tänään Thamesin rannalla ja katsoin parlamenttitaloa. '
+            + 'Sen paikalla oli ennen vanha palatsi, joka paloi yhdessä illassa.',
+          vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
+        },
+        {
+          osa: 'tapahtuma',
+          teksti: 'Valtiokonttori oli vuosisatoja merkinnyt velat ja verot puisiin lovipuihin. '
+            + 'Kun kirjanpito uudistui, vanhat puikot haluttiin pois tieltä.',
+          kuva: 'lovipuut',
+        },
+        {
+          osa: 'tapahtuma',
+          teksti: 'Lokakuussa 1834 puikot poltettiin palatsin uuneissa. '
+            + 'Uunit ylikuumenivat, ja illalla rakennus oli tulessa.',
+          kuva: 'ennen',
+          vuodet: [{ vuosi: '1834', selite: 'palatsi paloi', kohta: 'Lokakuussa 1834' }],
+        },
+        {
+          osa: 'kaanne',
+          teksti: 'Tuli tuhosi parlamentin molemmat salit, mutta palomiehet pelastivat Westminster Hallin. '
+            + 'Joen rannalla tuhannet katsojat seurasivat paloa, ja taidemaalari William Turner maalasi sen.',
+          kuva: 'turner',
+          hologrammi: 'sammuu',
+          hologrammiKohta: 'Tuli tuhosi',
+        },
+        {
+          osa: 'tanaan',
+          teksti: 'Tilalle rakennettiin uusi parlamenttitalo, jonka suunnitteli arkkitehti Charles Barry. '
+            + 'Westminster Hall seisoo yhä.',
+          kuva: 'nykyinen',
+        },
+      ],
+      jaksokuvat: {
+        lovipuut: {
+          tiedosto: 'Medieval tally sticks.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Keskiaikaisia lovipuita',
+          lahde: 'Winchester City Council Museums, Wikimedia Commons (CC BY-SA 2.0)',
+        },
+        ennen: {
+          tiedosto: 'Print of Houses of Parliament before 1834 Fire.jpg',
+          laji: 'piirros',
+          lyhyt: 'Parlamenttirakennukset ennen vuoden 1834 paloa',
+          lahde: 'J. Shury & Son, Wikimedia Commons (Public domain)',
+        },
+        turner: {
+          tiedosto: 'Joseph Mallord William Turner - The Burning of the Houses of Lords and Commons, 16 October 1834 - 1942.647 - Cleveland Museum of Art.jpg',
+          laji: 'maalaus',
+          lyhyt: 'Turnerin maalaus parlamenttitalon palosta 1834',
+          lahde: 'J. M. W. Turner, Cleveland Museum of Art, Wikimedia Commons (Public domain)',
+        },
+        nykyinen: {
+          tiedosto: 'Palace of Westminster seen from the north bank of the Thames, London.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Westminsterin palatsi Thamesin pohjoisrannalta',
+          lahde: 'Christian David, Wikimedia Commons (CC BY-SA 4.0)',
+        },
+      },
+      visa: {
+        kysymys: 'Mikä sytytti vanhan Westminsterin palatsin palamaan 1834?',
+        vaihtoehdot: ['Salamanisku', 'Lovipuiden polttaminen uunissa', 'Kynttilä Alahuoneessa'],
+        oikea: 1,
+        fakta: 'Valtiokonttorin vanhoja lovipuita poltettiin palatsin uuneissa, ja uunit ylikuumenivat; Westminster Hall pelastui.',
+      },
+      lahde: 'Matkakirjan oma teksti · lähteinä Ison-Britannian hallinnon historiablogi (history.blog.gov.uk), Victorian Web, '
+        + 'Philadelphia Museum of Art, Cleveland Museum of Art, History Hit ja Londonist (avatut sivut, tarkistettu 22.11.2026).',
       kuva: 'ihme-westminster-vanha-loistoaika.jpg',
       lyhyt: 'Valtiokonttorin kirjuri leikkaa lovia kuittikeppiin Westminster Hallin varjossa; reilut '
         + 'kolmekymmentä vuotta myöhemmin sen kaltaisten keppien kasa sytyttää koko palatsin.',

@@ -1,0 +1,302 @@
+[
+ {
+  "id": "t01",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "cannon shot",
+  "min": 1,
+  "max": 15
+ },
+ {
+  "id": "t02",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "cannon fire",
+  "min": 1,
+  "max": 12
+ },
+ {
+  "id": "t03",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "single cannon",
+  "min": 1,
+  "max": 15
+ },
+ {
+  "id": "t04",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "cannon blast",
+  "min": 1,
+  "max": 15
+ },
+ {
+  "id": "t05",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "cannon boom",
+  "min": 1,
+  "max": 15
+ },
+ {
+  "id": "t06",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "cannon",
+  "min": 2,
+  "max": 6
+ },
+ {
+  "id": "t07",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "cannon",
+  "min": 6,
+  "max": 12
+ },
+ {
+  "id": "t08",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "old cannon",
+  "min": 1,
+  "max": 20
+ },
+ {
+  "id": "t09",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "historic cannon",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t10",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "castle cannon",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t11",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "fort cannon",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t12",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "cannon distant",
+  "min": 1,
+  "max": 20
+ },
+ {
+  "id": "t13",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "cannon echo",
+  "min": 1,
+  "max": 20
+ },
+ {
+  "id": "t14",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "signal cannon",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t15",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "time gun",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t16",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "noon cannon",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t17",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "artillery shot",
+  "min": 1,
+  "max": 12
+ },
+ {
+  "id": "t18",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "black powder cannon",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t19",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "muzzle loader",
+  "min": 1,
+  "max": 15
+ },
+ {
+  "id": "t20",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "salute gun",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t21",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "gun salute",
+  "min": 1,
+  "max": 15
+ },
+ {
+  "id": "t22",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "cannon salute single",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t23",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "battery gun",
+  "min": 1,
+  "max": 30
+ },
+ {
+  "id": "t24",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "mortar shot",
+  "min": 1,
+  "max": 12
+ },
+ {
+  "id": "t25",
+  "rivit": [
+   4,
+   6,
+   7,
+   11
+  ],
+  "haku": "one o'clock",
+  "min": 1,
+  "max": 10
+ }
+]

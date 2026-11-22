@@ -1,7 +1,7 @@
 {
  "lahde": "media.matkakirja.app .eleet.json + mp3, tarkistettu js/livia-puheeleet-lataus.js tarkistaLivianPilottiData",
  "yksikko": "ms äänen alusta",
- "haettu": "2026-11-15",
+ "haettu": "2026-11-21",
  "kaupungit": {
   "alpit": {
    "revision": "eu-hl-europe-20260913-r2-approved1",
@@ -541,32 +541,32 @@
   },
   "kiova": {
    "revision": "eu-hl-europe-20260914-r2-approved",
-   "tekstiSha256": "eb7113d19dad7c97283de63e76305bc2435d92661d88c8fb59e8382b4f01b15d",
+   "tekstiSha256": "ecd8bb7ab69084fd1d9817e801a11541803f82e05d9fe53fc3098cc592155558",
    "tila": "ok",
    "aani": {
-    "tavut": 270253,
-    "sha256": "276361845f65953e217ed5c6a97afaa5008da29050f99b5990e842da18fde919"
+    "tavut": 374325,
+    "sha256": "ba703f0d1b686e6521d6b71bf9699caecee1dea49c164a56862ed64b0c89907b"
    },
    "eleet": [
     {
      "id": "kiova.livia.c1",
-     "alku": 80,
-     "loppu": 3860
+     "alku": 5080,
+     "loppu": 8620
     },
     {
      "id": "kiova.livia.c2",
-     "alku": 3860,
-     "loppu": 7240
+     "alku": 8620,
+     "loppu": 11880
     },
     {
      "id": "kiova.livia.c3",
-     "alku": 7240,
-     "loppu": 9560
+     "alku": 11880,
+     "loppu": 14040
     },
     {
      "id": "kiova.livia.c4",
-     "alku": 9560,
-     "loppu": 10900
+     "alku": 14040,
+     "loppu": 15340
     }
    ]
   },
@@ -871,37 +871,37 @@
   },
   "odessa": {
    "revision": "eu-hl-europe-20260914-r2-approved",
-   "tekstiSha256": "3566a97eceb729b0c15949ddbb4559c71c79250aa44d4d1565f93f6a49630ba7",
+   "tekstiSha256": "ae3f71592572c71a4f8c5c2179365fbf91a13b51bdec36189491602f386adea9",
    "tila": "ok",
    "aani": {
-    "tavut": 320408,
-    "sha256": "75e2b66788b32834ea576cb4be303e7865631c41131fe026403948e0f311ee06"
+    "tavut": 431376,
+    "sha256": "ab6d40541bb4f1df9e06901d121f5bc4364b1cb0fb9c1936ae68dffa7b400520"
    },
    "eleet": [
     {
      "id": "odessa.livia.c1",
-     "alku": 1640,
-     "loppu": 4360
+     "alku": 6700,
+     "loppu": 9300
     },
     {
      "id": "odessa.livia.c2",
-     "alku": 4360,
-     "loppu": 7440
+     "alku": 9300,
+     "loppu": 12220
     },
     {
      "id": "odessa.livia.c3",
-     "alku": 7440,
-     "loppu": 9720
+     "alku": 12220,
+     "loppu": 14340
     },
     {
      "id": "odessa.livia.c4",
-     "alku": 9720,
-     "loppu": 11560
+     "alku": 14340,
+     "loppu": 16180
     },
     {
      "id": "odessa.livia.c5",
-     "alku": 11560,
-     "loppu": 13160
+     "alku": 16180,
+     "loppu": 17680
     }
    ]
   },

@@ -5403,7 +5403,8 @@ export const KAUPUNKIKARTAT = {
        */
       // Liitetty nostoon (KK 18.11.2026): museon pisteen napautus avaa Palais d'Orsay -noston (hahmotelma-palais-orsay).
       { nimi: 'Orsayn taidemuseo', tagi: 'kulttuuri', lat: 48.86, lon: 2.3266, wiki: 'Orsayn taidemuseo', nosto: 'hahmotelma-palais-orsay' },
-      { nimi: 'Palais Garnier', tagi: 'kulttuuri', lat: 48.8719, lon: 2.3317, wiki: 'Palais Garnier', nosto: 'nosto-pariisi-soi' },
+      // Yksi nosto (Pariisin nostot uudella tavalla 18.11.2026): fokuskohde `palais-garnier` (fokuskohteet-fra.js); Piaf ja Django pysyy omana tarinanaan saman pisteen alla.
+      { nimi: 'Palais Garnier', tagi: 'kulttuuri', lat: 48.8719, lon: 2.3317, wiki: 'Palais Garnier', nosto: ['palais-garnier', 'nosto-pariisi-soi'] },
       { nimi: 'Place des Vosges', tagi: 'historia', tyyppi: 'aukio', lat: 48.8556, lon: 2.3656, wiki: 'Place des Vosges' },
       /*
        * PIIRROSKARTAN 3D-MALLIT VALMIIKSI NOSTOIKSI (omistaja 9.11.2026 klo 16.17: "Kaikki tällaiset paikat
@@ -6081,7 +6082,8 @@ export const KAUPUNKIKARTAT = {
       // KADONNUT IHME (KK 17.11.2026, Kadonneet-data 8 uudelle; en-Wikipedia 51,51361 / −0,09833, sama kukkula kuin St Paulin katedraali).
       // Piste siirretty nimiön luettavuuden vuoksi nykyisen katedraalin koillispuolelle kirkkomaalle; rakennus seisoi nykyisen paikalla.
       // PALAUTETTU 17.11.2026 (KK 20.41, PR 7088 kohta 2): kadonnut + nykyinen -pari kuuluu vaiheeseen B (liittyy-kenttä); ilman pistettä kortti ei aukeaisi mistään.
-      { nimi: "Old St Paul's", tagi: 'kadonneet', lat: 51.5141, lon: -0.0975 },
+      // Liitetty nostoon (SK 22.11.2026): kadonneen pisteen napautus avaa saman noston kuin nykyisen katedraalin piste (st-paulin-katedraali, 1561 salama).
+      { nimi: "Old St Paul's", tagi: 'kadonneet', lat: 51.5141, lon: -0.0975, wiki: "Old St Paul's Cathedral", nosto: 'st-paulin-katedraali' },
       // KADONNUT IHME (PT 17.11.2026 NS 09.31; massa-25 osa 2): Crystal Palace 1851 Hyde Parkissa, ei Sydenhamissa (51,4226 / −0,0756 on kaupunkikartan ulkopuolella).
       // Piste en-Wikipedia "Great Exhibition" 51,50306 / −0,17000 (koko näyttelyn piste, ei rakennuksen); Hearsum: "southern edge of Hyde Park". TARKISTETTAVA kuvasta.
       { nimi: 'Crystal Palace 1851', tagi: 'kadonneet', lat: 51.50306, lon: -0.17 },
@@ -6097,7 +6099,8 @@ export const KAUPUNKIKARTAT = {
        * (Kensingtonin neljä; tests/karttareunus.test.mjs), koska verkon lehti ei piirrä niitä (ei miniatyyriä eikä numeroympyrää).
        */
       { nimi: 'Westminster Abbey', tagi: 'uskonnot', lat: 51.499406, lon: -0.127429, wiki: 'Westminster Abbey', kyltti3d: true },
-      { nimi: 'Westminsterin palatsi', tagi: 'historia', lat: 51.4995, lon: -0.1248, wiki: 'Westminsterin palatsi', kyltti3d: true },
+      // Liitetty nostoon (SK 22.11.2026, Pariisin malli): palatsin pisteen napautus avaa Vanha Westminsterin palatsi -noston (hahmotelma-westminster-vanha).
+      { nimi: 'Westminsterin palatsi', tagi: 'historia', lat: 51.4995, lon: -0.1248, wiki: 'Westminsterin palatsi', kyltti3d: true, nosto: 'hahmotelma-westminster-vanha' },
       { nimi: 'Westminster Bridge', tagi: 'historia', lat: 51.50076, lon: -0.1199, wiki: 'Westminsterin silta', kyltti3d: true },
       { nimi: 'Cutty Sark', tagi: 'tiede', lat: 51.482834, lon: -0.009572, wiki: 'Cutty Sark', kyltti3d: true },
       { nimi: 'Lontoon Tower', tagi: 'historia', lat: 51.5081, lon: -0.0762, wiki: 'Lontoon Tower', kyltti3d: true },
@@ -7214,7 +7217,8 @@ export const KAUPUNKIKARTAT = {
        * Kaupunkinostojen katto pudottaa pääkartalta Sofian viereltä
        * seitsemän merkkiä. Kaksi niistä on kaupungin sisällä ja saa
        * kartalla oman paikkansa: `moskeijat` eli jäljelle jäänyt Banja
-       * Bashi (23,3219 E / 42,6977 N —
+       * Bashi (23,32258 E / 42,69951 N, Wikidata Q790052; KK 20.11. siirsi
+       * pisteen 200 m moskeijan kohdalle; aiemmin 23,3219 / 42,6977 —
        * js/packs/fokuskohteet-bgr.js) ja syvennystarina
        * `syvennys-sofia-areena` (23,3283 E / 42,6972 N —
        * js/packs/syvennyspaikat.js).
@@ -7231,7 +7235,7 @@ export const KAUPUNKIKARTAT = {
       // moskeija" laskeutui Pyhän Yrjön rotundan piirroksen päälle,
       // joka on 33 px oikealla alaviistossa.
       {
-        nimi: 'Banja Bašin moskeija', lat: 42.6977, lon: 23.3219, nimiPuoli: 'vasen',
+        nimi: 'Banja Bašin moskeija', lat: 42.69951, lon: 23.32258, nimiPuoli: 'vasen',
         nosto: 'moskeijat',
       },
       /*
