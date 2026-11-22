@@ -13,7 +13,7 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - launchagent | app.matkakirja.natiivi-bundle | NS | natiivin paketti 04
 - launchagent | actions.runner.ravelius-Matkakirja.SamiMacStudio2 | JU | Actions-runner
 - launchagent | actions.runner.ravelius-Matkakirja.SamiMacStudio2-testit | JU | Actions-runner (testit)
-- launchagent | fi.matkakirja.tyo-osio | JU | asennussivun Työn alla 60 s
+- launchagent | fi.matkakirja.tyo-osio | JU | asennussivun Työn alla ja Menossa ajoihin (ajot-nyt.py, vain lukee) 60 s
 - launchagent | fi.matkakirja.kunto | PT | kuntotarkastus.py --pika 10 min: _kunto/kunto-nyt.json, viat.tsv, kooste.tsv (PT-3; tools/kunto/fi.matkakirja.kunto.plist)
 - launchagent | fi.matkakirja.kunto-paiva | PT | kuntotarkastus.py --kirjaa klo 06.30: päivän luvut historia.csv:hen (PT-3; tools/kunto/fi.matkakirja.kunto-paiva.plist)
 
