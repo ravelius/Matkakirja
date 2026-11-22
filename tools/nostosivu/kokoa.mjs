@@ -139,6 +139,10 @@ for (const n of nostot) {
     return { ...p, aani: ainaOma ? 'oma' : mani ? 'manifesti' : null, jakso: luettavat && luettavat.length === n.palat.length ? luettavat[i] : null };
   }));
   n.puuttuu = n.palat.filter((p) => !p.aani).length;
+  // nimi-, esittely- ja isoisäosa kuuluvat pelissä ennen jaksoja (NUI c029c535c, KK 22.11. klo 20.56); ääni = jakson oma äänite palvelimella
+  n.osaAani = new Map();
+  for (const j of jaksot || []) if (j && !tyhja(j.teksti) && UUSI_OSA(j))
+    n.osaAani.set(j, !!(n.tiedot.kansio && j.aanite && !/otsikko/.test(j.aanite) && await onTiedosto(`${AANIJUURI}${n.tiedot.kansio}/${j.aanite}.mp3`)));
 }
 
 // äänityskortin joukko (Pariisin 46): ÄÄ:n taulun nimet
@@ -179,7 +183,7 @@ const CSS = `:root{color-scheme:light dark;--t:#1d1d1f;--k:#fbfaf7;--h:#6b6b6b;-
 *{box-sizing:border-box}body{margin:0;background:var(--k);color:var(--t);font:18px/1.55 -apple-system,system-ui,"Helvetica Neue",sans-serif;-webkit-text-size-adjust:100%}
 main{max-width:34rem;margin:0 auto;padding:16px 16px 56px}h1{font-size:1.5rem;line-height:1.25;margin:.4em 0}h2{font-size:1.25rem;margin:1.8em 0 .3em;border-top:2px solid var(--r);padding-top:.8em}
 h3{font-size:1.05rem;margin:1.1em 0 .2em}a{color:var(--a)}.pieni{font-size:.82rem;color:var(--h)}ul.toc{list-style:none;padding:0;margin:.4em 0}ul.toc li{padding:.45em 0;border-bottom:1px solid var(--r)}
-.osa{display:inline-block;margin:1.1em 0 .3em;padding:.12em .6em;font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--a);border-radius:6px}\n.osa.ei-pala{background:var(--h)}
+.osa{display:inline-block;margin:1.1em 0 .3em;padding:.12em .6em;font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--a);border-radius:6px}\n.osa.ei-pala{background:var(--h)}.osa+.ok,.osa+.ei-aanta{margin-left:.5em}
 .pala{margin:.25em 0 .9em;padding:.1em 0 .1em .8em;border-left:4px solid var(--v)}.pala.ei{border-left-color:var(--p);background:var(--pb);padding-right:.5em}
 .pala .n{font-size:.78rem;color:var(--h)}.ei-aanta{color:var(--p);font-weight:700;font-size:.78rem}.ok{color:var(--v);font-size:.78rem}.tag{font-size:.7rem;border:1px solid var(--r);border-radius:6px;padding:0 .4em;margin-left:.3em;color:var(--h)}
 footer{margin-top:3em;font-size:.75rem;color:var(--h);border-top:1px solid var(--r);padding-top:.8em;word-break:break-word}.puuttuu{color:var(--p);font-weight:700}p{margin:.3em 0}`;
@@ -212,7 +216,8 @@ function nostoHtml(n, osioId) {
       if (!j || tyhja(j.teksti)) continue;
       const pelissa = !UUSI_OSA(j);
       if (pelissa) jn++;
-      s += `<div class="osa${pelissa ? '' : ' ei-pala'}">${esc(osaOtsikko(j, nro, jn))}${pelissa ? '' : ' · ei pala (peli ei lue)'}</div>`;
+      const osaAani = n.osaAani?.get(j);
+      s += `<div class="osa${pelissa ? '' : ' ei-pala'}">${esc(osaOtsikko(j, nro, jn))}${pelissa ? '' : ' · kuuluu pelissä ennen jaksoja'}</div>${pelissa ? '' : ` <span class="${osaAani ? 'ok' : 'ei-aanta'}">${osaAani ? 'ääni: oma tiedosto' : 'ei ääntä'}</span>`}`;
       if (pelissa) { const p = n.palat[pi++]; s += p && n.palat.length === jaksot.filter((x) => x && !tyhja(x.teksti) && !UUSI_OSA(x)).length ? palaHtml(p, pi, null) : `<p>${esc(j.teksti)}</p>`; }
       else s += `<p>${esc(j.teksti)}</p>`;
       nro++;
