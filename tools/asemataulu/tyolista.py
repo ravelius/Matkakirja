@@ -20,6 +20,14 @@ pienin ensin; omistajan vikahavainnot 0). Kullakin tekijällä enintään yksi "
   … tehty "OTSIKKO" "teksti"   (rooli: tila "tehty" = odottaa PT:n kuittausta; roolin seuraava jonossa-rivi työn alle)
   … este  "OTSIKKO" "syy"      (tila "odottaa", este = syy; roolin seuraava jonossa-rivi työn alle)
   … seuraava [TEKIJA]          (tulostaa roolittain: nyt, seuraavat 2; ei kirjoita)
+PAKETIT JA PALAT (suunnitelma 20261122-tyon-alla-nakyma luku 3 osa 3, PT-2): iso kokonaisuus = paketti, sen osa = pala.
+  … lisaa|jono "OTSIKKO" --paketti "Kirjasto: …" --pala "palan nimi" --pala-nro N   (lisaa myös --tila odottaa|jonossa|myöhemmin)
+  … paketti "NIMI" [--json]    (palat pala_nro-järjestyksessä tiloineen + "valmiina x / y, nyt: …, seuraavaksi: …"; ei kirjoita)
+- Pala voi koostua useasta rivistä. Rivi voi kuulua kahteen palaan: --pala ja --pala-nro toistetaan (kentät listoina).
+- Palan tila riveistä: kaikki tehty tai valmis = valmis; jokin työn alla = tekeillä (näkyy kohdassa nyt);
+  jokin tehty tai valmis = aloitettu; muuten ei aloitettu. Pelkkä pala-kenttien kirjaus (jono) ei muuta rivin ts:ää.
+  Seuraavaksi = pienin numero niistä, jotka eivät ole valmiita eivätkä tekeillä: ensin aloitettu tai jonossa-rivillinen.
+- Paketti ilman pala-kenttiä (vanhat B1–D) toimii kuten ennen; paketti-komento näyttää vain rivit, joilla on pala.
 - valmis vapauttaa myös roolin: jos rivi oli työn alla, seuraava jonossa-rivi nousee työn alle.
 - OTSIKKO löytyy tarkasti tai yksikäsitteisellä osamerkkijonolla (isoilla/pienillä ei väliä); muuten virhe ja ehdokkaat.
 AVOIMET ASIAT (suunnitelma 20261117-muisti-ilman-uudelleenkertomista, luku 5 ja pala 3): tyolista.json:n avain "asiat" on kirjanpito
@@ -178,6 +186,7 @@ def tarkista(tl):
             virheet.append("%s: tila pitää olla teksti" % r["otsikko"][:50])
         if r.get("jarj") is not None and (isinstance(r.get("jarj"), bool) or not isinstance(r.get("jarj"), (int, float))):
             virheet.append("%s: jarj pitää olla luku" % r["otsikko"][:50])
+        virheet += tarkista_pala(r)
     tyossa = {}
     for r in tl["rivit"]:
         if isinstance(r, dict) and r.get("tekija") and str(r.get("tila", "")) == "työn alla":
@@ -225,6 +234,129 @@ def tarkista_asiat(asiat):
         if s is not None and (not isinstance(s, dict) or not str(s.get("naytto", "")).strip()):
             virheet.append("%s: suljettu ilman näyttöä" % p)
     return virheet
+
+
+PALA_KENTAT = ("paketti", "pala", "pala_nro")
+
+
+def palat_listana(r):
+    """Rivin (pala, pala_nro)-parit: kentät ovat yksi arvo tai yhtä pitkät listat."""
+    p, n = r.get("pala"), r.get("pala_nro")
+    if p in (None, "", []):
+        return []
+    p = p if isinstance(p, list) else [p]
+    n = n if isinstance(n, list) else [n]
+    return list(zip(p, n))
+
+
+def tarkista_pala(r):
+    o = str(r.get("otsikko", ""))[:50]
+    p, n = r.get("pala"), r.get("pala_nro")
+    if p in (None, "", []) and n is None:
+        return []
+    pl = p if isinstance(p, list) else [p]
+    nl = n if isinstance(n, list) else [n]
+    if not all(isinstance(x, str) and x.strip() for x in pl):
+        return ["%s: pala pitää olla nimi" % o]
+    if len(pl) != len(nl) or not all(isinstance(x, int) and not isinstance(x, bool) and x >= 1 for x in nl):
+        return ["%s: jokaisella palalla pitää olla pala_nro (kokonaisluku ≥ 1)" % o]
+    if not str(r.get("paketti", "")).strip():
+        return ["%s: pala ilman pakettia" % o]
+    return []
+
+
+def aseta_pala(rivi, args):
+    """--paketti, --pala, --pala-nro rivin kenttiin. Palauttaa True, jos jokin muuttui. --paketti '' poistaa kaikki kolme."""
+    paketti, pala, nro = getattr(args, "paketti", None), getattr(args, "pala", None), getattr(args, "pala_nro", None)
+    if paketti is None and pala is None and nro is None:
+        return False
+    ennen = {k: rivi.get(k) for k in PALA_KENTAT}
+    if paketti is not None and not paketti.strip():
+        if pala or nro:
+            raise Virhe("--paketti '' poistaa paketin ja palat; älä anna samalla --pala tai --pala-nro")
+        for k in PALA_KENTAT:
+            rivi.pop(k, None)
+    else:
+        if paketti is not None:
+            rivi["paketti"] = " ".join(paketti.split())
+        if (pala is None) != (nro is None) or (pala and len(pala) != len(nro)):
+            raise Virhe("--pala ja --pala-nro annetaan pareittain (yhtä monta kumpaakin)")
+        if pala:
+            nimet = [" ".join(x.split()) for x in pala]
+            if not all(nimet):
+                raise Virhe("--pala: nimi puuttuu")
+            rivi["pala"] = nimet[0] if len(nimet) == 1 else nimet
+            rivi["pala_nro"] = nro[0] if len(nro) == 1 else list(nro)
+    return ennen != {k: rivi.get(k) for k in PALA_KENTAT}
+
+
+def pala_tila(rivit):
+    tilat = [str(r.get("tila", "")) for r in rivit]
+    if tilat and all(t in ("tehty", "valmis") for t in tilat):
+        return "valmis"
+    if "työn alla" in tilat:
+        return "tekeillä"
+    if any(t in ("tehty", "valmis") for t in tilat):
+        return "aloitettu"
+    return "ei aloitettu"
+
+
+def paketin_palat(tl, nimi):
+    """Paketin palat pala_nro-järjestyksessä: [{nro, pala, tila, rivit:[…]}]; Virhe, jos paketissa ei ole paloja."""
+    palat = {}
+    for r in tl["rivit"]:
+        if not isinstance(r, dict) or avain(r.get("paketti", "")) != avain(nimi):
+            continue
+        for p, n in palat_listana(r):
+            palat.setdefault((n, avain(p)), {"nro": n, "pala": p, "rivit": []})["rivit"].append(r)
+    if not palat:
+        nimet = sorted({str(r.get("paketti")) for r in tl["rivit"] if isinstance(r, dict) and r.get("paketti") and palat_listana(r)})
+        raise Virhe("paketissa '%s' ei ole paloja. Paketit, joissa on paloja:%s" % (nimi, "".join("\n  – " + n for n in nimet) or " ei yhtään"))
+    tulos = []
+    for k in sorted(palat):
+        p = palat[k]
+        p["tila"] = pala_tila(p["rivit"])
+        tulos.append(p)
+    return tulos
+
+
+def paketti_yhteenveto(nimi, palat):
+    nyt = []
+    for p in palat:
+        if p["tila"] == "tekeillä":
+            tekijat = sorted({str(r.get("tekija")) for r in p["rivit"] if str(r.get("tila", "")) == "työn alla" and r.get("tekija")})
+            nyt.append("%s%s" % (p["pala"], " (%s)" % ", ".join(tekijat) if tekijat else ""))
+    avoimet = [p for p in palat if p["tila"] in ("aloitettu", "ei aloitettu")]
+    liikkeella = [p for p in avoimet if p["tila"] == "aloitettu" or any(str(r.get("tila", "")) == "jonossa" for r in p["rivit"])]
+    seur = (liikkeella or avoimet or [{"pala": None}])[0]["pala"]
+    return {
+        "paketti": nimi,
+        "valmiina": sum(1 for p in palat if p["tila"] == "valmis"),
+        "yhteensa": len(palat),
+        "aloitettu": sum(1 for p in palat if p["tila"] in ("aloitettu", "tekeillä")),
+        "nyt": nyt,
+        "seuraavaksi": seur,
+        "palat": [{"nro": p["nro"], "pala": p["pala"], "tila": p["tila"],
+                   "rivit": [{"otsikko": r.get("otsikko"), "tila": r.get("tila"), "tekija": r.get("tekija")} for r in p["rivit"]]}
+                  for p in palat],
+    }
+
+
+def tulosta_paketti(tl, nimi, json_ulos=False):
+    palat = paketin_palat(tl, nimi)
+    nimi = str(palat[0]["rivit"][0].get("paketti"))
+    y = paketti_yhteenveto(nimi, palat)
+    if json_ulos:
+        print(json.dumps(y, ensure_ascii=False, indent=1))
+        return
+    print(nimi)
+    for p in y["palat"]:
+        laskut = {}
+        for r in p["rivit"]:
+            laskut[r["tila"]] = laskut.get(r["tila"], 0) + 1
+        print("  %2s. %s · %s  (%d %s: %s)" % (p["nro"], p["pala"], p["tila"], len(p["rivit"]), "rivi" if len(p["rivit"]) == 1 else "riviä",
+                                             ", ".join("%s %d" % kv for kv in sorted(laskut.items()))))
+    print("valmiina %d / %d, nyt: %s, seuraavaksi: %s" % (y["valmiina"], y["yhteensa"], "; ".join(y["nyt"]) or "–", y["seuraavaksi"] or "–"))
 
 
 def jarj_avain(r):
@@ -329,6 +461,9 @@ def toiminta(args):
     if args.komento == "seuraava":
         tulosta_jonot(tl, args.tekija)
         return 0
+    if args.komento == "paketti":
+        tulosta_paketti(tl, args.nimi, args.json)
+        return 0
     if args.komento in ASIA_KOMENNOT:
         return asiakomento(args, tl, polku, nyt_s, nyt)
     if args.komento == "lisaa":
@@ -337,6 +472,7 @@ def toiminta(args):
                for r in tl["rivit"] if isinstance(r, dict)):
             raise Virhe("rivi '%s' on jo työlistalla; käytä komentoa tilanne" % otsikko)
         rivi = {"otsikko": otsikko, "teksti": args.teksti.strip(), "lisa": args.lisa or "", "edistys": 1, "tila": "työn alla"}
+        aseta_pala(rivi, args)
         if args.tekija:
             rivi["tekija"] = args.tekija
             if args.karki:
@@ -356,6 +492,8 @@ def toiminta(args):
             rivi["omistaja_vaihe"] = "ei aloitettu"
         if args.tilanne:
             rivi["tilanne"] = "%s: %s" % (aikaleima(nyt_s), " ".join(args.tilanne.split()))
+        if args.tila:
+            rivi["tila"] = args.tila
         rivi["ts"] = nyt
         tl["rivit"].insert(0, rivi)
         nimi = otsikko
@@ -411,6 +549,17 @@ def toiminta(args):
                 print("HUOM: rivin '%s' versio %s säilyy (uusi: --versio 224.N, tyhjennys: --versio '')" % (nimi, rivi["omistaja_versio"]))
             print("%s: %s%s" % (nimi, args.vaihe, " (%s)" % args.versio if args.versio else ""))
         elif args.komento == "jono":
+            pala_muuttui = aseta_pala(rivi, args)
+            vain_pala = all(getattr(args, k) is None for k in ("tekija", "jarj", "karki", "este", "tila"))
+            if vain_pala:  # pelkkä palakirjaus: rivin ts ja vahti ennallaan (työ ei edennyt)
+                tl["ts"] = nyt
+                virheet = tarkista(tl)
+                if virheet:
+                    raise Virhe("tarkistin hylkäsi muutoksen, mitään ei tallennettu:\n" + "\n".join("  VIRHE: " + v for v in virheet))
+                if pala_muuttui:
+                    kirjoita(polku, tl)
+                print("%s: %s (jono, palat)" % (nimi[:60], "ok" if pala_muuttui else "ennallaan"))
+                return 0
             if args.tekija is not None:
                 rivi["tekija"] = args.tekija
             if args.jarj is not None:
@@ -592,6 +741,12 @@ def asiakomento(args, tl, polku, nyt_s, nyt):
     return 0
 
 
+def lisaa_pala_liput(s):
+    s.add_argument("--paketti", help="iso kokonaisuus, esim. 'Kirjasto: kaupunkien yhteiset osat' ('' poistaa paketin ja palat)")
+    s.add_argument("--pala", action="append", help="palan nimi omistajan kielellä (toista, jos rivi kuuluu kahteen palaan)")
+    s.add_argument("--pala-nro", dest="pala_nro", type=int, action="append", help="palan järjestysnumero paketissa (1, 2, …)")
+
+
 def main(argv):
     ap = argparse.ArgumentParser(prog="tyolista.py", description=__doc__.split("\n")[0])
     ap.add_argument("--kansio", help="data/talo-kansio (oletus scratchpad/asemataulu/data/talo)")
@@ -607,6 +762,8 @@ def main(argv):
     s.add_argument("--karki")
     s.add_argument("--nyt", action="store_true")
     s.add_argument("--omistajalle", help="≤ 12 sanaa omistajan kielellä: asennussivun rivi ja versiorivi")
+    s.add_argument("--tila", choices=("työn alla", "jonossa", "odottaa", "myöhemmin"), help="oletus työn alla (tai jonossa, jos tekijällä on jo työ)")
+    lisaa_pala_liput(s)
     s = sub.add_parser("jono")
     s.add_argument("otsikko")
     s.add_argument("--tekija")
@@ -614,6 +771,10 @@ def main(argv):
     s.add_argument("--karki")
     s.add_argument("--este")
     s.add_argument("--tila", choices=("työn alla", "jonossa", "odottaa", "tehty", "myöhemmin"))
+    lisaa_pala_liput(s)
+    s = sub.add_parser("paketti", help="paketin palat tiloineen ja yhteenveto (ei kirjoita)")
+    s.add_argument("nimi")
+    s.add_argument("--json", action="store_true", help="koneluettava tuloste (asennussivu)")
     s = sub.add_parser("tehty")
     s.add_argument("otsikko")
     s.add_argument("teksti")

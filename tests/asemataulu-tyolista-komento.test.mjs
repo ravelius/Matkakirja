@@ -234,3 +234,46 @@ test('tilanne --pidata-kesken asettaa ja tyhjä poistaa kentän (ESI-ISÄTARKIST
   assert.equal(aja(k, 'tilanne', 'Aarre', 'y', '--pidata-kesken', '').status, 0);
   assert.equal('pidata_kesken' in lue(k).rivit[0], false);
 });
+
+test('paketti: palat kenttiin (lisaa ja jono), palan tila riveistä, yhteenveto ja --json; vanha paketti ilman palaa ennallaan', () => {
+  const k = uusi([
+    { otsikko: 'Puurivi A', teksti: 't', edistys: 4, tila: 'tehty', ts: 5 },
+    { otsikko: 'Puurivi B', teksti: 't', edistys: 1, tila: 'odottaa', ts: 5 },
+    { otsikko: 'Siltarivi', teksti: 't', edistys: 1, tila: 'työn alla', tekija: 'KS', ts: 5, vahti: 'v' },
+    { otsikko: 'Kaksi tarkistusta', teksti: 't', edistys: 1, tila: 'jonossa', tekija: 'PK', ts: 5 },
+    { otsikko: 'Vanha B1', teksti: 't', edistys: 1, tila: 'odottaa', paketti: 'B1 Juna', ts: 5 },
+  ]);
+  const P = 'Kirjasto: testi';
+  for (const [o, nimi, nro] of [['Puurivi A', 'Puut', '1'], ['Puurivi B', 'Puut', '1'], ['Siltarivi', 'Sillat', '2']]) {
+    const r = aja(k, 'jono', o, '--paketti', P, '--pala', nimi, '--pala-nro', nro);
+    assert.equal(r.status, 0, r.stdout);
+  }
+  assert.equal(aja(k, 'jono', 'Kaksi tarkistusta', '--paketti', P, '--pala', 'T2', '--pala-nro', '4', '--pala', 'T3', '--pala-nro', '5').status, 0);
+  assert.equal(aja(k, 'jono', 'Kaksi tarkistusta', '--pala', 'T2').status, 1); // ilman numeroa hylätään
+  let r = aja(k, 'lisaa', 'Osien haku', '--teksti', 'Osien haku', '--tila', 'odottaa', '--paketti', P, '--pala', 'Osien haku', '--pala-nro', '3');
+  assert.equal(r.status, 0, r.stdout);
+  const d = lue(k);
+  const silta = d.rivit.find((x) => x.otsikko === 'Siltarivi');
+  assert.equal(silta.ts, 5); // pelkkä palakirjaus ei muuta rivin ts:ää eikä vahtia
+  assert.equal(silta.vahti, 'v');
+  assert.equal(silta.tila, 'työn alla');
+  assert.equal(d.rivit[0].tila, 'odottaa');
+  assert.deepEqual(d.rivit.find((x) => x.otsikko === 'Kaksi tarkistusta').pala_nro, [4, 5]);
+  assert.equal(d.rivit.find((x) => x.otsikko === 'Vanha B1').paketti, 'B1 Juna');
+  r = aja(k, 'paketti', 'kirjasto: TESTI');
+  assert.equal(r.status, 0, r.stdout);
+  const rivit = r.stdout.trim().split('\n');
+  assert.equal(rivit.length, 7);
+  assert.match(rivit[1], /1\. Puut · aloitettu/);
+  assert.match(rivit[2], /2\. Sillat · tekeillä/);
+  assert.match(rivit[3], /3\. Osien haku · ei aloitettu/);
+  assert.match(rivit[6], /^valmiina 0 \/ 5, nyt: Sillat \(KS\), seuraavaksi: Puut$/);
+  aja(k, 'tehty', 'Puurivi B', 'ok');
+  const j = JSON.parse(aja(k, 'paketti', P, '--json').stdout);
+  assert.equal(j.valmiina, 1);
+  assert.equal(j.yhteensa, 5);
+  assert.equal(j.palat[0].tila, 'valmis');
+  assert.equal(j.seuraavaksi, 'T2'); // aloitettu tai jonossa-rivillinen ennen odottavaa
+  assert.equal(j.palat[2].tila, 'ei aloitettu');
+  assert.equal(aja(k, 'paketti', 'B1 Juna').status, 1);
+});
