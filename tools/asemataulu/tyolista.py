@@ -380,8 +380,11 @@ def paketti_yhteenveto(nimi, palat):
             tekijat = sorted({str(r.get("tekija")) for r in p["rivit"] if str(r.get("tila", "")) == "työn alla" and r.get("tekija")})
             nyt.append("%s%s" % (p["pala"], " (%s)" % ", ".join(tekijat) if tekijat else ""))
     avoimet = [p for p in palat if p["tila"] in ("aloitettu", "ei aloitettu")]
-    liikkeella = [p for p in avoimet if p["tila"] == "aloitettu" or any(str(r.get("tila", "")) == "jonossa" for r in p["rivit"])]
-    seur = (liikkeella or avoimet or [{"pala": None}])[0]["pala"]
+    # KK 22.04 (aiempi: P-261122-46): "aloitettu" (yksikin tehty-rivi) ei tee palasta liikkeellä olevaa. Liikkeellä = jonossa- tai
+    # työn alla -rivi. Muuten avoimista ensimmäinen, jossa on muu kuin odottaa-, myöhemmin-, tehty- tai valmis-rivi (pysäköity ohitetaan).
+    liikkeella = [p for p in avoimet if any(str(r.get("tila", "")) in ("jonossa", "työn alla") for r in p["rivit"])]
+    ehdokkaat = [p for p in avoimet if any(str(r.get("tila", "")) not in ("odottaa", "myöhemmin", "tehty", "valmis") for r in p["rivit"])]
+    seur = (liikkeella or ehdokkaat or avoimet or [{"pala": None}])[0]["pala"]
     return {
         "paketti": nimi,
         "valmiina": sum(1 for p in palat if p["tila"] == "valmis"),
