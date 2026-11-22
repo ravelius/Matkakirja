@@ -8,7 +8,7 @@ Tila: KK:n neljä korjausta (07.17) tehty ja koodimuutos tehty (fokuskohde `st-p
 |---|---|---|---|
 | nimi | | Pyhän Paavalin katedraali. | |
 | esittely | | Isoisäsi kulki tästä matkallaan. | |
-| 1 | koukku / isoisä | Lontoo, 1873. Seisoin tänään Ludgate Hillillä, kupolikirkon edessä. Samalla kukkulalla seisoi ennen keskiaikainen kirkko, jonka torninhuippuun iski salama jo vuonna 1561. | huipulla (Hollar, piirros) |
+| 1 | koukku / isoisä | Lontoo, 1873. Seisoin tänään Ludgate Hillillä, kupolikirkon edessä. Samalla kukkulalla seisoi ennen keskiaikainen kirkko, jonka torninhuippu paloi jo vuonna 1561. | huipulla (Hollar, piirros) |
 | 2 | tapahtuma | Elokuussa 1666 kirkossa hyväksyttiin arkkitehti Christopher Wrenin suunnitelma: vanhan kirkon keskelle tulisi kupoli. Viikon kuluttua Lontoo paloi. | suunnitelma (Wrenin piirros 1666) |
 | 3 | tapahtuma | Kun tuli lähestyi, kirjakauppiaat kantoivat kirjavarastonsa kirkon kryptaan. Kivikirkon uskottiin kestävän. | krypta (Hollar, kaiverrus) |
 | 4 | käänne | Illalla tuli otti kirkon katon ja korjaustelineet. Lyijy suli ja valui kadulle, ja kryptan kirjat paloivat silminnäkijä John Evelynin mukaan viikon. | palo (Hollar, Lex ignea) |
@@ -28,7 +28,7 @@ Vuosirivit: 1666 (Lontoon suuri palo), 1675 (Wrenin kirkon rakennus alkaa). Visa
 | Kirjat paloivat viikon (t.4) | Cambridge (Evelynin päiväkirja) | 1 LÄHDE: siksi tekstissä "silminnäkijä John Evelynin mukaan" (KK:n rajaus) |
 | Kirkko jäi raunioksi (t.5) | stpauls.co.uk ("ruined shell") ; Cambridge | 2 lähdettä |
 | Rakennus alkoi 1675, kesti yli 30 vuotta (t.5) | Britannica https://www.britannica.com/biography/Christopher-Wren/Construction-of-St-Pauls (1675–1710) ; stpauls.co.uk (35 vuotta) | 2 lähdettä; valmistumisvuosi pois (1708 / 1710 / 1711 ristiriita) |
-| Salama iski torninhuippuun 1561 (t.1) | Leicester ("most probably caused by a lightning strike") ; stpauls.co.uk | 2 lähdettä; sana "iski" pehmeämpi kuin "sytytti" (syy lähteissä "todennäköisesti") |
+| Salama iski torninhuippuun 1561 (t.1) | Leicester ("most probably caused by a lightning strike") ; stpauls.co.uk | 2 lähdettä; tekstissä "paloi" (salama vain Leicesterin "most probably"; Tarkastaja 07.4x) |
 | Isoisä 1873: kupoli seisoo, keskiaikainen kirkko poissa | johdettu (palo 1666, kupoli 1675–; fiktiivinen koukku) | fiktiivinen koukku |
 
 Pois (KK:n päätös): 150 000 punnan arvio, viides kirkko, Resurgam-kertomus, kirjojen hintojen nousu, Wrenin palkkariita, tarkka valmistumisvuosi.

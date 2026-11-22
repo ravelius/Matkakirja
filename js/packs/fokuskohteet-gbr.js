@@ -116,7 +116,7 @@ export const FOKUSKOHTEET_GBR = [
         osa: 'koukku',
         aani: 'isoisa',
         teksti: 'Lontoo, 1873. Seisoin tänään Ludgate Hillillä, kupolikirkon edessä. '
-          + 'Samalla kukkulalla seisoi ennen keskiaikainen kirkko, jonka torninhuippuun iski salama jo vuonna 1561.',
+          + 'Samalla kukkulalla seisoi ennen keskiaikainen kirkko, jonka torninhuippu paloi jo vuonna 1561.',
         kuva: 'huipulla',
         vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
       },
