@@ -2070,7 +2070,7 @@ export const EUROOPAN_KADONNEET = {
       nappi: 'Palatsi, jossa syntyivät Henrik VIII ja Elisabet I',
       laudat: { maailmankartta: { x: 5833.1, y: 1325.1 }, europe: { x: 211.1, y: 539.6 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/greenwichin-palatsi-nosto-teksti-20261118.md.
-      otsikko: 'Greenwichin palatsi 1873 — palatsi, josta tuli merimiesten sairaala',
+      otsikko: 'Greenwichin palatsi 1873 — palatsi, josta tuli vanhojen merimiesten koti',
       jaksot: [
         { osa: 'nimi', teksti: 'Greenwichin palatsi.' },
         { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
@@ -2095,8 +2095,8 @@ export const EUROOPAN_KADONNEET = {
         },
         {
           osa: 'kaanne',
-          teksti: 'Vanha palatsi purettiin, ja keskeneräinen uudisrakennus muutettiin merimiesten sairaalaksi '
-            + 'Thamesin rannalla.',
+          teksti: 'Vanha palatsi purettiin, ja keskeneräinen uudisrakennus muutettiin vanhojen ja vammautuneiden '
+            + 'merimiesten kodiksi.',
           kuva: 'sairaala',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Vanha palatsi purettiin',
@@ -2124,7 +2124,7 @@ export const EUROOPAN_KADONNEET = {
         sairaala: {
           tiedosto: 'Greenwich Hospital from the North Bank of the Thames.jpg',
           laji: 'maalaus',
-          lyhyt: 'Greenwichin merimiessairaala Canaletton maalaamana',
+          lyhyt: 'Greenwichin merimiesten koti Canaletton maalaamana',
           lahde: 'Canaletto, Wikimedia Commons (Public domain)',
         },
         ornc: {
