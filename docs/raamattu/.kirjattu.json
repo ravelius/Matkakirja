@@ -4,8 +4,8 @@
   "aika": "2026-11-22T10:07:34.236Z"
  },
  "AIHEET.md": {
-  "sha": "341dd83863a7612c",
-  "aika": "2026-11-22T10:09:06.410Z"
+  "sha": "808f4926bc4cb6b4",
+  "aika": "2026-11-22T10:09:12.917Z"
  },
  "KIRJASTOT.md": {
   "sha": "5da79bb2514ffda7",
@@ -258,5 +258,9 @@
  "aiheet/noston-kuvat.md": {
   "sha": "52bd0bee77959c27",
   "aika": "2026-11-21T23:16:28.508Z"
+ },
+ "aiheet/ohjain.md": {
+  "sha": "1c5911b0a7b0f2e1",
+  "aika": "2026-11-22T10:09:12.917Z"
  }
 }
