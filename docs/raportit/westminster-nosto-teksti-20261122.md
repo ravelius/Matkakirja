@@ -13,13 +13,13 @@ Tehtävä: tehtavat/20261122-sk-6-lontoon-nostot-tarinoiksi-sk (omistaja 22.11. 
 | 1 | koukku / isoisä | Lontoo, 1873. Seisoin tänään Thamesin rannalla ja katsoin parlamenttitaloa. Sen paikalla oli ennen vanha palatsi, joka paloi yhdessä illassa. | ei kuvaa |
 | 2 | tapahtuma | Valtiokonttori oli vuosisatoja merkinnyt velat ja verot puisiin lovipuihin. Kun kirjanpito uudistui, vanhat puikot haluttiin pois tieltä. | lovipuut (valokuva) |
 | 3 | tapahtuma | Lokakuussa 1834 puikot poltettiin palatsin uuneissa. Uunit ylikuumenivat, ja illalla rakennus oli tulessa. | ennen (piirros) |
-| 4 | käänne | Tuli tuhosi parlamentin molemmat salit, mutta palomiehet pelastivat Westminster Hallin. Joen rannalla tuhannet katsojat seurasivat paloa, ja taidemaalari J. M. W. Turner maalasi sen. | Turner (maalaus); hologrammi sammuu kohdassa "Tuli tuhosi" |
-| 5 | tänään | Tilalle rakennettiin uusi parlamenttitalo, jonka suunnitteli arkkitehti Charles Barry. Westminster Hall seisoo yhä sen vieressä. | nykyinen (valokuva) |
+| 4 | käänne | Tuli tuhosi parlamentin molemmat salit, mutta palomiehet pelastivat Westminster Hallin. Joen rannalla tuhannet katsojat seurasivat paloa, ja taidemaalari William Turner maalasi sen. | Turner (maalaus); hologrammi sammuu kohdassa "Tuli tuhosi" |
+| 5 | tänään | Tilalle rakennettiin uusi parlamenttitalo, jonka suunnitteli arkkitehti Charles Barry. Westminster Hall on yhä osa sitä. | nykyinen (valokuva) |
 
 Vuosirivit: 1873 isoisän matka; 1834 palatsi paloi.
 Visa (vastaus jaksossa 3): Mikä sytytti vanhan Westminsterin palatsin palamaan 1834? Salamanisku · **Lovipuiden polttaminen uunissa** (oikea) · Kynttilä Alahuoneessa.
 Pulun kysymykset kolme: Mikä sytytti vanhan parlamenttipalatsin palamaan 1834? · Mikä osa palatsista pelastui? · Kuka suunnitteli uuden parlamenttitalon?
-Otsikko: "Vanha Westminsterin palatsi 1873 — parlamentti, joka paloi velkakeppien takia". Nappi ennallaan.
+Otsikko: "Vanha Westminsterin palatsi 1873 — parlamentti, joka paloi lovipuiden takia". Nappi ennallaan.
 
 ## 2. Lähdetaulukko (tekstin väitteet; lähdenumerot SK:n väitetaulussa osat/l3-westminster.md luku 5)
 
@@ -59,3 +59,9 @@ Jaksolla 1 ei kuvaa (ei estä). Ehdotus lisäkuvaksi Codexille (omistajan lupa 0
 ## 5. Avoin KK:lle
 
 Westminster Hallin vuosi ja Barry-Pugin-kysymys jäävät pois, kunnes parliament.uk ja Historic England aukeavat. Ääntämislista Äänittäjälle: Westminster Hall, Turner, Barry.
+
+
+## 6. KK:n korjaukset 22.11.2026 klo 07.11 (tehty)
+1. Jakso 4: "William Turner maalasi sen" (ei kirjaimia puheessa).
+2. Jakso 5: "Westminster Hall on yhä osa sitä." (Hall on nykyisen palatsin osa; Victorian Web ja History Hit).
+3. Otsikko ja nappi: "lovipuiden takia".

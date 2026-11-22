@@ -2635,10 +2635,10 @@ export const EUROOPAN_KADONNEET = {
         'Kuka suunnitteli uuden parlamenttitalon?',
       ],
       korostukset: ['Westminster Hall|Westminster Hallin', 'lovipuu|lovipuiden'],
-      nappi: 'Parlamentti, joka paloi velkakeppien takia',
+      nappi: 'Parlamentti, joka paloi lovipuiden takia',
       laudat: { maailmankartta: { x: 5829.2, y: 1324.4 }, europe: { x: 208.8, y: 539.2 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/westminster-nosto-teksti-20261122.md.
-      otsikko: 'Vanha Westminsterin palatsi 1873 — parlamentti, joka paloi velkakeppien takia',
+      otsikko: 'Vanha Westminsterin palatsi 1873 — parlamentti, joka paloi lovipuiden takia',
       jaksot: [
         { osa: 'nimi', teksti: 'Vanha Westminsterin palatsi.' },
         { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
@@ -2665,7 +2665,7 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'kaanne',
           teksti: 'Tuli tuhosi parlamentin molemmat salit, mutta palomiehet pelastivat Westminster Hallin. '
-            + 'Joen rannalla tuhannet katsojat seurasivat paloa, ja taidemaalari J. M. W. Turner maalasi sen.',
+            + 'Joen rannalla tuhannet katsojat seurasivat paloa, ja taidemaalari William Turner maalasi sen.',
           kuva: 'turner',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Tuli tuhosi',
@@ -2673,7 +2673,7 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'tanaan',
           teksti: 'Tilalle rakennettiin uusi parlamenttitalo, jonka suunnitteli arkkitehti Charles Barry. '
-            + 'Westminster Hall seisoo yhä sen vieressä.',
+            + 'Westminster Hall on yhä osa sitä.',
           kuva: 'nykyinen',
         },
       ],
