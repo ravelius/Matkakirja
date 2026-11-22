@@ -4,7 +4,7 @@ Uusi toteutus nimeää rivin, jota se jatkaa; valmis sisältää vanhan poiston.
 
 | Nimi | Polku | Mitä tekee | Vastuu |
 |---|---|---|---|
-| kamera | Linssit/Ydin/Kamera/ (Kameralaite, Seurantaohjaaja, Kamerajohtaja, Liikepohja, Kameratarkastus) + Kamerasauma (S2 sauma, S4 leikkaus) + Kartta/KameraKirjoittaja (Leikkaa + Leikkaussyy, Saumaa; SaumaS kasiala.json-portti) | Kameran runko ja ajurit, Kolmivaihe, saumat ja leikkaukset, radan tarkastus ja ainoa kirjoitus Unityn kameraan | PK |
+| kamera | Linssit/Ydin/Kamera/ (Kameralaite, Seurantaohjaaja, Kamerajohtaja, Liikepohja, Kameratarkastus) + Kamerasauma (S2 sauma, S4 leikkaus) + Kasiala.Siirtymat.VierailuLasku/VierailuNousu (vierailun siirtymä portille; KV1b 2f0d36891, ei vielä junassa) + Kartta/KameraKirjoittaja (Leikkaa + Leikkaussyy, Saumaa; SaumaS kasiala.json-portti) | Kameran runko ja ajurit, Kolmivaihe, saumat ja leikkaukset, radan tarkastus ja ainoa kirjoitus Unityn kameraan | PK |
 | lento-ohjaus | Linssit/Ydin/Kamera/LentoOhjaus, KulmaVipu, KeskivipuAsettelu; Linssit/Ydin/Kierros/VapaaNopeusVipu; UI/Keskivipu | Jatkaa kameraa: kulma kartan pystyvedolla, pallon vauhtivipu ja lentoydin kuin drone (RAJAPINTA.md) | NUI (kulmaveto, vauhtivipu), PK (ydin) |
 | kadonnut-ihme | Kartta/KadonnutPortti, HoloTayte, OhjelmaKohteet, KadonnutMalliMittari; Resources/OhjelmaKohdeHaamu.shader; tyokalut/kadonnut-malli.py | Kadonnut rakennus portista hologrammiksi ja malliksi, halkaistu malli ja "Katso sisään" (RAJAPINTA.md) | NS |
 | valohahmot | Kartta/ValoHahmot + Resources/ValoHahmo.shader + Resources/Kadonneet/valohahmot.png | Halkaistun kadonneen tarinan henkilöt hologrammin ääriviivahahmoina ja valitun tason kynttilänsävy | NS |
