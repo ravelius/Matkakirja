@@ -64,7 +64,7 @@ const ihmeKohde = ({
   laudat,
   // Jaksollinen nosto (Pariisin nostot uudella tavalla 17.11.2026, Les Halles): teksti lasketaan jaksoista
   // (ilman nimiosaa) kuten fokuskohteet-fra.js:n lopussa; muuten kohteen oma teksti.
-  teksti: Array.isArray(jaksot) ? jaksot.filter((j) => j.osa !== 'nimi').map((j) => j.teksti).join('\n\n') : teksti,
+  teksti: Array.isArray(jaksot) ? jaksot.filter((j) => j.osa !== 'nimi' && j.osa !== 'esittely' && j.aani !== 'isoisa').map((j) => j.teksti).join('\n\n') : teksti,
   ...(otsikko ? { otsikko } : {}),
   ...(aanikansio ? { aanikansio } : {}),
   ...(jaksot ? { jaksot } : {}),
@@ -424,6 +424,16 @@ export const EUROOPAN_KADONNEET = {
       otsikko: 'Palatsi, jonka paikalle tuli asema',
       aanikansio: 'palais-orsay/v2',
       jaksot: [
+        // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02, taulu SK 22.11.): nimi → esittely → isoisän lause → jaksot.
+        // Isoisän lause = äänitteen sanat sanatarkasti (äänikansion isoisa.sanat.json); isoisä vain havaintona paikan ulkonäöstä 1873.
+        { osa: 'nimi', aanite: 'nimi', teksti: 'Palais d\'Orsay.' },
+        { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
+        {
+          osa: 'koukku',
+          aanite: 'isoisa',
+          aani: 'isoisa',
+          teksti: 'Pariisi, 1873. Kävelin tänään Seinen rantaa pitkin. Rannalla seisoi keskellä kaupunkia palaneen palatsin rauniot.',
+        },
         {
           osa: 'tapahtuma',
           aanite: 'kertoja-1-jakso1',
@@ -927,6 +937,16 @@ export const EUROOPAN_KADONNEET = {
       // paketti proto-3d/_valmiit/les-halles-v2-vienti-20261121 (viisi jaksoa, kertoja-N-jaksoN). v1 ei muutu.
       aanikansio: 'les-halles/v2',
       jaksot: [
+        // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02, taulu SK 22.11.): nimi → esittely → isoisän lause → jaksot.
+        // Isoisän lause = äänitteen sanat sanatarkasti (äänikansion isoisa.sanat.json); isoisä vain havaintona paikan ulkonäöstä 1873.
+        { osa: 'nimi', aanite: 'nimi', teksti: 'Les Hallesin hallit.' },
+        { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
+        {
+          osa: 'koukku',
+          aanite: 'isoisa',
+          aani: 'isoisa',
+          teksti: 'Pariisi, 1873. Kävelin Les Hallesin paviljonkien välissä. Yhdessä myytiin vihanneksia, toisessa kalaa ja kolmannessa lihaa.',
+        },
         {
           osa: 'tapahtuma',
           kuva: 'marville',
