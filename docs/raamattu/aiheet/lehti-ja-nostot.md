@@ -20,7 +20,7 @@ SÄÄNNÖT:
 15. Tuhoutuneen kaupungin nykykuvat ja syy neutraalisti, ei taistelukuvia. [R-11.24]
 16. Kertojan vuodet oikeaan reunaan: näkyvissä ≤ 4 (iPhone 2); napautus avaa kaikki ja laatikko laajenee alas, ei vieritystä; piilossa kortti auki. [P-261117-70] [P-261118-14] [P-261119-5]
 17. Nostovalikko: vaalea luettelo, joka tasolla noin 80 % nostopalkin leveydestä; Lehti väistyy, tagit kerralla; kategorian symboli pienenä rivin edessä; maan nimen perässä lippu ja valittu isona suluissa. [P-261117-79] [P-261117-120] [P-261121-17]
-18. Nostopalkki on keskitetty; iPhonella vihreä palkkionappi on palkin sisällä. [P-261118-40]
+18. Nostopalkki keskellä (myös iPad, kortti auki), iPhonella palkkionappi palkissa; ei kohdenumeroa. [P-261118-40] [P-261122-42]
 19. Tarina kytketään äänitteisiin vasta kokonaisena. [P-261121-16]
 
 EI VIKA:
