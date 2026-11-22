@@ -417,7 +417,6 @@ export const FOKUSKOHTEET_GBR = [
         teksti: 'Neljäs jalusta rakennettiin 1840-luvulla kuningas Vilhelm IV:n patsaalle. '
           + 'Rahat loppuivat, eikä patsasta koskaan tehty. Jalusta pysyi tyhjänä yli 150 vuotta.',
         kuva: 'pylvas',
-        vuodet: [{ vuosi: '1840', selite: 'jalusta rakennettiin', kohta: '1840-luvulla' }],
       },
       {
         osa: 'tapahtuma',
