@@ -675,6 +675,16 @@ export const FOKUSKOHTEET_FRA = [
     otsikko: 'Torni, joka myytiin romuksi',
     aanikansio: 'eiffel/v2',
     jaksot: [
+      // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02 ja 20.20): nimi → esittely → isoisän lause → jaksot.
+      // Isoisän lause = uusinnan äänitteen (isoisa-2) sanat sanatarkasti; "Pariisi, 1873." pitää preesensin ajassa (KK 20.20).
+      { osa: 'nimi', aanite: 'nimi', teksti: 'Eiffel-torni.' },
+      { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
+      {
+        osa: 'koukku',
+        aanite: 'isoisa-2',
+        aani: 'isoisa',
+        teksti: 'Pariisi, 1873. Champ de Mars on sotilaiden harjoituskenttä, tasainen kuin pöytä.',
+      },
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-1-jakso1',
@@ -1502,6 +1512,16 @@ export const FOKUSKOHTEET_FRA = [
     otsikko: 'Ooppera, joka odotti',
     aanikansio: 'palais-garnier/v2',
     jaksot: [
+      // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02 ja 20.20): nimi → esittely → isoisän lause → jaksot.
+      // Isoisän lause = uusinnan äänitteen (isoisa-2) sanat sanatarkasti; "Pariisi, 1873." pitää preesensin ajassa (KK 20.20).
+      { osa: 'nimi', aanite: 'nimi', teksti: 'Palais Garnier.' },
+      { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
+      {
+        osa: 'koukku',
+        aanite: 'isoisa-2',
+        aani: 'isoisa',
+        teksti: 'Pariisi, 1873. Suuren oopperatalon julkisivu seisoo jo valmiina, mutta sisällä työ jatkuu vielä.',
+      },
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-1-jakso1',

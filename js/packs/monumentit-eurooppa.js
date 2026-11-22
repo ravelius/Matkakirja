@@ -555,6 +555,16 @@ export const EUROOPAN_KADONNEET = {
       otsikko: 'Halli, jonka paikalle tuli Grand Palais',
       aanikansio: 'palais-industrie/v2',
       jaksot: [
+        // Noston alku (omistaja 22.11.2026 19.23 F; KK 20.02 ja 20.20): nimi → esittely → isoisän lause → jaksot.
+        // Isoisän lause = uusinnan äänitteen (isoisa-2) sanat sanatarkasti; "Pariisi, 1873." pitää preesensin ajassa (KK 20.20).
+        { osa: 'nimi', aanite: 'nimi', teksti: 'Palais de l\'Industrie.' },
+        { osa: 'esittely', aanite: 'esittely', teksti: 'Isoisäsi kulki tästä.' },
+        {
+          osa: 'koukku',
+          aanite: 'isoisa-2',
+          aani: 'isoisa',
+          teksti: 'Pariisi, 1873. Suuri näyttelyhalli seisoo yhä paikallaan Champs-Élysées\'n tuntumassa.',
+        },
         {
           osa: 'tapahtuma',
           aanite: 'kertoja-1-jakso1',
