@@ -2063,14 +2063,14 @@ export const EUROOPAN_KADONNEET = {
       nimio: 'Placentia',
       kysymykset: [
         'Ketkä kolme hallitsijaa syntyivät Greenwichin palatsissa?',
-        'Mikä rakennus nousi palatsin paikalle?',
+        'Mitä keskeneräiselle palatsille tehtiin?',
         'Mikä palatsin aikainen rakennus on yhä pystyssä?',
       ],
       korostukset: ['Henrik VIII|Henrik VIII', 'Queen\'s House|Queen\'s House'],
       nappi: 'Palatsi, jossa syntyivät Henrik VIII ja Elisabet I',
       laudat: { maailmankartta: { x: 5833.1, y: 1325.1 }, europe: { x: 211.1, y: 539.6 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/greenwichin-palatsi-nosto-teksti-20261118.md.
-      otsikko: 'Greenwichin palatsi 1873 — palatsi, jonka paikalle tuli merimiesten sairaala',
+      otsikko: 'Greenwichin palatsi 1873 — palatsi, josta tuli merimiesten sairaala',
       jaksot: [
         { osa: 'nimi', teksti: 'Greenwichin palatsi.' },
         { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
@@ -2103,7 +2103,7 @@ export const EUROOPAN_KADONNEET = {
         },
         {
           osa: 'tanaan',
-          teksti: 'Palatsin jäänteitä on yhä Greenwichin maan alla, '
+          teksti: 'Palatsin perustuksia on yhä Greenwichin maan alla, '
             + 'ja palatsin ajalta on säilynyt yksi rakennus: Queen\'s House.',
           kuva: 'ornc',
         },
@@ -2138,7 +2138,7 @@ export const EUROOPAN_KADONNEET = {
         kysymys: 'Mikä Greenwichin palatsin aikainen rakennus on yhä pystyssä?',
         vaihtoehdot: ['Queen\'s House', 'Westminster Hall', 'Kensingtonin palatsi'],
         oikea: 0,
-        fakta: 'Queen\'s House on säilynyt palatsin ajalta, ja Greenwichin maan alla on yhä palatsin jäänteitä.',
+        fakta: 'Queen\'s House on säilynyt palatsin ajalta, ja Greenwichin maan alla on yhä palatsin perustuksia.',
       },
       lahde: 'Matkakirjan oma teksti · lähteinä Royal Museums Greenwich (rmg.co.uk), Historic UK, Royal Borough of Greenwich '
         + 'ja Tudor History (avatut sivut, tarkistettu 18.11.2026).',
