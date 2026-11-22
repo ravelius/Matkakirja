@@ -40,6 +40,9 @@ const ALKUOSAT = new Set(['nimi', 'esittely']); // noston alku: kertojan lyhyet 
 const ERA_1 = new Set(['tuileries', 'louvre', 'bastilji', 'eiffel-torni', 'sainte-chapelle', 'curie-1898', 'lumiere-1895', 'lavoisier-1780',
   'pasteur-1862', 'palais-garnier', 'hahmotelma-palais-orsay', 'hahmotelma-palais-industrie', 'hahmotelma-les-halles',
   'hahmotelma-grand-chatelet', 'hahmotelma-temple-torni', 'hahmotelma-trocadero', 'hahmotelma-galerie-des-machines']);
+// Noston alku (omistaja 22.11.2026 19.23 F; KK 19.52): nimi → esittely → isoisän lause → kertojan jaksot. Erän 1 noston alku tulee dataan
+// vain KK:n sanalla nosto kerrallaan; nyt vain Tuileries (isoisä vain ulkonäköhavaintona 1873, KK 19.42).
+const ERA_1_ALKU = new Set(['tuileries']);
 const LAJIT = new Set(['valokuva', 'havainnekuva', 'kartta', 'piirros', 'maalaus']);
 
 const { tiedostot } = await kokoaVienti();
@@ -72,12 +75,15 @@ test('vienti tuo Tuileries\'n jaksot natiivin raakamoduuliin (luku 8)', () => {
   const t = NOSTOT.find((x) => x.id === 'tuileries');
   assert.ok(t, 'tuileries ei ole jaksollisten joukossa');
   assert.equal(t.lahde, 'moduulit/js/packs/fokuskohteet-fra.json');
-  // Erä 1 (20.11.2026): ei nimi-, esittely- eikä isoisäjaksoa; viisi kertojan jaksoa aikajärjestyksessä.
+  // Erä 1 (20.11.2026) + noston alku (22.11.2026): nimi, esittely, isoisän lause, sitten viisi kertojan jaksoa aikajärjestyksessä.
   assert.deepEqual(t.n.jaksot.map((x) => `${x.osa}${x.aani ? `/${x.aani}` : ''}`),
-    ['tapahtuma', 'tapahtuma', 'tapahtuma', 'kaanne', 'tanaan']);
+    ['nimi', 'esittely', 'koukku/isoisa', 'tapahtuma', 'tapahtuma', 'tapahtuma', 'kaanne', 'tanaan']);
+  assert.deepEqual(t.n.jaksot.slice(0, 3).map((x) => x.aanite), ['nimi', 'esittely', 'isoisa']);
+  assert.deepEqual(t.n.jaksot.slice(0, 3).map((x) => x.teksti), ['Tuileries\'n palatsi.', 'Isoisäsi kulki tästä.',
+    'Pariisi, 1873. Kävelin tänään poltetun palatsin ohi. Katto on poissa, ja ikkuna-aukoista näkyy pelkkää taivasta.']);
   // K-4 (20.11.2026): 4 kuvaa (loisto, palo, purku 3–4, päätykolmio); purku jatkuu kahden jakson yli.
   assert.equal(new Set(t.n.jaksot.flatMap(jaksonKuvat)).size, 4);
-  assert.equal(t.n.jaksot[3].hologrammi, 'sammuu');
+  assert.equal(t.n.jaksot[6].hologrammi, 'sammuu', 'hologrammi sammuu kaanne-jaksossa (nimi, esittely ja isoisä edellä)');
   assert.equal(t.n.visa.kysymys, 'Mitä Tuileries\'n palatsista jäi pystyyn palon jälkeen?');
   assert.equal(t.n.kysymykset.length, 3);
   assert.equal(t.n.otsikko, 'Palatsi, joka myytiin kivinä', 'otsikko = tarinarivi (ei vuotta)');
@@ -110,9 +116,15 @@ test('jaksojen määrä, osat, ääni ja pituudet', () => {
   for (const { id, n } of NOSTOT) {
     const era1 = ERA_1.has(id);
     const alku = n.jaksot.filter((x) => ALKUOSAT.has(x.osa));
-    const j = n.jaksot.filter((x) => !ALKUOSAT.has(x.osa));
-    if (era1) {
+    const alkuSallittu = era1 && ERA_1_ALKU.has(id);
+    // Erä 1 + alku: isoisän lause ei ole kertojan leipäjakso (natiivi IlmanIsoisaa), joten se ei kuulu jaksojen määrään eikä 1 000 merkin kattoon.
+    const j = n.jaksot.filter((x) => !ALKUOSAT.has(x.osa) && !(alkuSallittu && x.aani === 'isoisa'));
+    if (era1 && !alkuSallittu) {
       if (alku.length) virheet.push(`${id}: nimi- tai esittelyjakso datassa`);
+    } else if (alkuSallittu) {
+      if (alku.length !== 2 || !alku.every((x, i) => n.jaksot[i] === x && x.osa === ['nimi', 'esittely'][i])) virheet.push(`${id}: alkuosat väärin`);
+      if (alku.reduce((s, x) => s + (x.teksti?.length ?? 0), 0) > 80) virheet.push(`${id}: alku yli 80 merkkiä`);
+      if (n.jaksot[2]?.aani !== 'isoisa' || n.jaksot[2]?.osa !== 'koukku') virheet.push(`${id}: isoisän lause ei ole kolmantena`);
     } else {
       // Noston alku (nimi, esittely) vain jaksojen kärjessä, tässä järjestyksessä; yhteensä enintään noin 80 merkkiä.
       if (alku.length && !alku.every((x, i) => n.jaksot[i] === x && x.osa === ['nimi', 'esittely'][i])) virheet.push(`${id}: alkuosat väärin`);
@@ -125,9 +137,9 @@ test('jaksojen määrä, osat, ääni ja pituudet', () => {
     n.jaksot.forEach((x, i) => {
       if (!OSAT.has(x.osa)) virheet.push(`${id}[${i}]: osa ${x.osa}`);
       const len = typeof x.teksti === 'string' ? x.teksti.length : 0;
-      yht += len;
+      if (!(alkuSallittu && (ALKUOSAT.has(x.osa) || x.aani === 'isoisa'))) yht += len;
       if (!ALKUOSAT.has(x.osa) && (len < JAKSO_MERKIT.min || len > (era1 ? 320 : JAKSO_MERKIT.max))) virheet.push(`${id}[${i}]: ${len} merkkiä`);
-      if (x.aani != null && (era1 || x.aani !== 'isoisa' || i !== alku.length)) virheet.push(`${id}[${i}]: aani ${x.aani} (isoisa vain koukussa; erä 1: ei isoisää datassa)`);
+      if (x.aani != null && ((era1 && !alkuSallittu) || x.aani !== 'isoisa' || i !== alku.length)) virheet.push(`${id}[${i}]: aani ${x.aani} (isoisa vain koukussa; erä 1: ei isoisää datassa ilman noston alkua)`);
     });
     if (yht > (era1 ? 1000 : MERKKIKATTO)) virheet.push(`${id}: ${yht} merkkiä > ${era1 ? 1000 : MERKKIKATTO}`);
   }
