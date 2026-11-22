@@ -1,0 +1,2365 @@
+{
+ "_selite": "NÄHTÄVYYKSIEN TÄRKEYSJÄRJESTYS (SK 22.11.2026; omistajan pyyntö 22.11. 01.28, KK 11.43 ja 12.43): kaupunki → enintään 8 kohdetta tärkeimmästä alkaen, nimi = kohdekartan kohteen nimi (maakartat.js, sama avain kuin <kaupunki>:<nimi> Kohdenostot/sijainnit.json:issa). Tärkeys = kohteen Wikidata-kohteen Wikipedian kielipainosten määrä (tools/sisalto/tarkeys.mjs, välimuisti data/nahtavyyksien-sivustolinkit.json); väärät tunnisteet (ihminen, asutus, yliopisto) hylätään; yksi kohde per tunniste; tasapisteissä ja tunnisteettomilla kartan järjestys; tarinapaikat, kadonneet ja tyypit henkilö/ilmiö/esine pois. KK:n käsin-ohitus (data/nahtavyyksien-tarkeys-ohitus.json) voittaa lasketun. Kierroksen kaupungit (pariisi, lontoo, amsterdam, wien, rooma) eivät ole tässä: niiden järjestys on Resources/Kaupunkikierrokset.json.",
+ "abudhabi": [
+  "Etihad Towers",
+  "Qasr Al Hosn",
+  "Qasr Al Watan",
+  "Emirates Palace"
+ ],
+ "abuja": [
+  "Abujan kansallismoskeija",
+  "State House (Aso Rock Villa)",
+  "Millennium-puisto",
+  "Kansallinen kristillinen keskus",
+  "Kansalliskokouksen rakennus",
+  "Eagle Square"
+ ],
+ "accra": [
+  "Ussherin linnoitus",
+  "Jamesin linnoitus",
+  "Holy Trinity -katedraali",
+  "Labadin ranta",
+  "Korlen laguuni",
+  "Osun linna"
+ ],
+ "addisabeba": [
+  "Etiopian kansallismuseo",
+  "Hager Fikir -teatteri",
+  "Abrehot-kirjasto",
+  "Taitu-hotelli",
+  "Menelik II:n koulu",
+  "Etnologinen museo",
+  "Pyhän Yrjön katedraali",
+  "Kolminaisuuden katedraali"
+ ],
+ "adelaide": [
+  "Etelä-Australian museo",
+  "St Peterin katedraali",
+  "Tandanya",
+  "Eläintarha",
+  "Festivaalikeskus",
+  "Kuvernöörintalo",
+  "Rautatieasema",
+  "Kaupungintalo"
+ ],
+ "aden": [
+  "Steamer Point",
+  "Kansallismuseo",
+  "Craterin tori",
+  "Tawilan altaat"
+ ],
+ "alger": [
+  "Ketchaoua-moskeija",
+  "Djamaa el Kebir",
+  "Casbahin linnoitus",
+  "Dar Mustapha Pacha",
+  "Sidi Abderrahmanen mausoleumi",
+  "Djamaa el Djedid",
+  "Raïsien palatsi"
+ ],
+ "alicesprings": [
+  "ANZAC Hill",
+  "Australian naisten museo",
+  "Olive Pinkin puutarha",
+  "Totem-teatteri",
+  "Stuart Town Gaol",
+  "Pioneer-teatteri",
+  "Rautatieasema",
+  "Kaupunginkirjasto"
+ ],
+ "amman": [
+  "Rooman teatteri",
+  "Odeon",
+  "Suuri Husseinin moskeija",
+  "Duke's Diwan",
+  "Suuri temppeli",
+  "Umaijadien palatsi",
+  "Nymfaion"
+ ],
+ "anchorage": [
+  "Anchoragen rautatieasema",
+  "Alaska Center for the Performing Arts",
+  "Anchorage Museum",
+  "Oscar Andersonin talo",
+  "A.E.C.:n mökki 23",
+  "Delaney Park Strip",
+  "Wendlerin talo",
+  "Anchoragen vanha hautausmaa"
+ ],
+ "andorralavella": [
+  "Casa de la Vall",
+  "Sant Esteven kirkko",
+  "Caldea",
+  "Santa Coloman kirkko"
+ ],
+ "ankara": [
+  "Anatolian sivilisaatioiden museo",
+  "Ankaran linna",
+  "Augustuksen temppeli",
+  "Julianuksen pylväs",
+  "Roomalainen kylpylä",
+  "Linnanportin kellotorni"
+ ],
+ "antananarivo": [
+  "Anosy-järvi"
+ ],
+ "antofagasta": [
+  "Antofagastan katedraali",
+  "Antofagastan museo",
+  "Colónin aukio",
+  "Gibbsin talo",
+  "Giménezin talo",
+  "Salpietarilaituri",
+  "Bolivian kauppapankin talo",
+  "Kaupunginteatteri"
+ ],
+ "apia": [
+  "Mount Vaea"
+ ],
+ "asgabat": [
+  "Nisa"
+ ],
+ "asmara": [
+  "Ruusukon Neitsyt Marian kirkko"
+ ],
+ "astana": [
+  "Akorda",
+  "Bajterek",
+  "Khan Shatyr",
+  "Astana Opera",
+  "Hazrat Sultanin moskeija",
+  "Nurjol-bulevardi",
+  "Rauhan ja sovinnon palatsi",
+  "Kansallismuseo"
+ ],
+ "asuncion": [
+  "Defensores del Chacon stadion",
+  "Asunciónin katedraali",
+  "Museo Memoria de la Ciudad",
+  "Ateneo Paraguayo",
+  "Chacaritan stadion",
+  "Kaupunginteatteri",
+  "Kansallinen taidemuseo"
+ ],
+ "ateena": [
+  "Akropolis",
+  "Kallimarmaro",
+  "Niken temppeli",
+  "Akropolis-museo",
+  "Zeuksen temppeli",
+  "Lykavittós",
+  "Antiikin agora",
+  "Sýntagman aukio"
+ ],
+ "auckland": [
+  "Eden Park",
+  "Maungawhau",
+  "Ferry Building",
+  "Albert Park",
+  "Karangahape Road",
+  "Victoria Park Market",
+  "Symonds Streetin hautausmaa",
+  "Highwic"
+ ],
+ "bagdad": [
+  "Mutanabbin katu",
+  "Mustansiriya-koulu",
+  "Bagdadin museo",
+  "Haydarkhanan moskeija",
+  "Abbasidipalatsi",
+  "Khan Mirjan",
+  "Qushlan kellotorni",
+  "al-Wazirin moskeija"
+ ],
+ "baku": [
+  "Širvanšahien palatsi",
+  "Neitotorni",
+  "Taza Pirin moskeija",
+  "Juma-moskeija",
+  "Bakun bulevardi",
+  "Vanhankaupungin muurit ja Shemakhan portti"
+ ],
+ "bamako": [
+  "Bamakon suurmoskeija",
+  "Malin kansallismuseo",
+  "Pyhän sydämen katedraali",
+  "Marttyyrien silta",
+  "Kuningas Fahdin silta",
+  "Koulouban palatsi"
+ ],
+ "bandarseribegawan": [
+  "Kampong Ayer",
+  "Tasek Lama"
+ ],
+ "bangkok": [
+  "Suurpalatsi",
+  "Wat Phra Kaew",
+  "Wat Arun",
+  "Wat Pho",
+  "Hua Lamphong",
+  "Sanam Luang",
+  "Wat Saket ja Kultainen vuori",
+  "Sao Ching Cha"
+ ],
+ "bangui": [
+  "Barthélemy Boganda -stadion",
+  "Notre-Damen katedraali",
+  "Boganda-kansallismuseo",
+  "Notre-Dame d'Afrique -kirkko"
+ ],
+ "banjul": [
+  "Albertin tori",
+  "Gambia-joen suu",
+  "Tanbin kosteikko"
+ ],
+ "barcelona": [
+  "Sagrada Família",
+  "Casa Batlló",
+  "Musiikkipalatsi",
+  "Arc de Triomf",
+  "Boquerian kauppahalli",
+  "Barcelonan Ciutadellan linnake",
+  "Roviran aukio"
+ ],
+ "basseterre": [
+  "Itsenäisyydenaukio"
+ ],
+ "beirut": [
+  "Beirutin kansallismuseo",
+  "Mohammad Al-Aminin moskeija",
+  "Sursock-museo",
+  "Suuri Serail",
+  "Nejmehin aukio",
+  "Marttyyrien aukio",
+  "Pyhän Yrjänän maroniittikatedraali"
+ ],
+ "belgrad": [
+  "Pyhän Savan temppeli",
+  "Kalemegdanin puisto",
+  "Pyhän arkkienkeli Mikaelin katedraali",
+  "Skadarlija",
+  "Nebojšan torni",
+  "Belgradin linnoitus",
+  "Tasavallan aukio",
+  "Suuri sotasaari"
+ ],
+ "belmopan": [
+  "Guanacasten kansallispuisto"
+ ],
+ "bergen": [
+  "Yliopistomuseo",
+  "Korskirken",
+  "Kaupunginkirjasto",
+  "Munkelivin luostari",
+  "Fredriksbergin linnake",
+  "Permanenten",
+  "Nykirken",
+  "Pyhän Yrjänän kirkko"
+ ],
+ "berliini": [
+  "Brandenburgin portti",
+  "Valtiopäivätalo",
+  "Museosaari",
+  "Tv-torni",
+  "Checkpoint Charlie",
+  "East Side Gallery",
+  "Anhalter Bahnhof",
+  "Maailmankello"
+ ],
+ "bern": [
+  "Zytglogge",
+  "Bernin tuomiokirkko",
+  "Einsteinhaus",
+  "Bärengraben ja BärenPark",
+  "Liittopalatsi"
+ ],
+ "biskek": [
+  "Osh-tori"
+ ],
+ "bissau": [
+  "Pidjiguitin laituri",
+  "Amuran linnoitus",
+  "Tulliaukio"
+ ],
+ "bogota": [
+  "Andesin yliopisto",
+  "Casa de Nariño",
+  "Museo Botero",
+  "Externadon yliopisto",
+  "Hotel Tequendama",
+  "Keskushautausmaa",
+  "Nykytaiteen museo",
+  "Oikeuspalatsi"
+ ],
+ "brasilia": [
+  "Paranoá-järvi",
+  "Brasílian kansallispuisto"
+ ],
+ "bratislava": [
+  "Bratislavan linna",
+  "Sininen kirkko",
+  "Mikaelin portti",
+  "Hviezdoslavin aukio",
+  "Pyhän Martinin tuomiokirkko",
+  "Vanha raatihuone",
+  "Grassalkovichin palatsi"
+ ],
+ "brazzaville": [
+  "Nabemba-torni",
+  "Alphonse Massemba-Débat -stadion",
+  "Sacré-Cœurin katedraali",
+  "Sainte-Anne-du-Congon basilika"
+ ],
+ "bridgetown": [
+  "Nidhe Israelin synagoga",
+  "Parlamenttirakennukset"
+ ],
+ "brisbane": [
+  "ANZAC-aukio",
+  "St Johnin katedraali",
+  "MacArthurin talo",
+  "The Mansions",
+  "Spring Hillin vesisäiliöt",
+  "Wheat Creekin holvi",
+  "Naldham House",
+  "Vanha kirjastotalo"
+ ],
+ "broome": [
+  "Sun Pictures",
+  "Broome Courthouse",
+  "Chinatown",
+  "Pearl Luggers"
+ ],
+ "bryssel": [
+  "Manneken Pis",
+  "Grand-Place",
+  "Kuninkaanpalatsi",
+  "Brysselin pörssi",
+  "Galeries Royales Saint-Hubert",
+  "Mont des Arts",
+  "Maison du Peuple",
+  "Oikeuspalatsi"
+ ],
+ "budapest": [
+  "Parlamenttitalo",
+  "Ketjusilta",
+  "Sankarien aukio",
+  "Pyhän Tapanin kirkko",
+  "Kalastajanlinnake",
+  "Gellértinvuori",
+  "Alkuperäinen Erzsébet-silta",
+  "Suuri kauppahalli"
+ ],
+ "buenosaires": [
+  "Palacio Barolo",
+  "Buenos Airesin katedraali",
+  "Kongressipalatsi",
+  "Café Tortoni",
+  "Plaza San Martín",
+  "Palacio de Aguas Corrientes",
+  "Santo Domingon luostari",
+  "Museo Mitre"
+ ],
+ "bukarest": [
+  "Parlamenttipalatsi",
+  "Romanian ateneum",
+  "Stavropoleoksen kirkko",
+  "Cișmigiun puutarha",
+  "Antipan museo",
+  "Văcărești-luostari",
+  "Yliopiston aukio",
+  "Vanha ruhtinaanhovi"
+ ],
+ "cairns": [
+  "St Monican katedraali",
+  "Cairnsin rautatieasema",
+  "Vapaamuurarien temppeli",
+  "Sotamuistomerkki",
+  "Kaupunginvaltuuston talo",
+  "Oikeustalojen kortteli",
+  "Tullitalo",
+  "Vanha satamalaituri"
+ ],
+ "canberra": [
+  "Mount Ainslie",
+  "Mount Majura",
+  "Galambary – Black Mountain"
+ ],
+ "caracas": [
+  "Parque Centralin tornit",
+  "Santa Teresan basilika",
+  "Quinta de Anauco",
+  "Las Mercedesin kirkko",
+  "Ensimmäisten kirjainten talo",
+  "Keltainen talo",
+  "Kaupunginteatteri",
+  "Kansallinen taidegalleria"
+ ],
+ "castries": [
+  "Derek Walcottin aukio",
+  "Morne Fortune",
+  "Castriesin tori"
+ ],
+ "cayenne": [
+  "Fort Cépérou",
+  "Place des Palmistes"
+ ],
+ "chennai": [
+  "San Thomen basilika",
+  "Fort St. George",
+  "Marina Beach",
+  "Chennai Centralin asema",
+  "Kapaleeshwararin temppeli",
+  "Chennai Egmoren asema",
+  "Government Museum",
+  "Ripon Building"
+ ],
+ "chicago": [
+  "Willis Tower",
+  "Haymarketin aukio",
+  "Taideinstituutti",
+  "Hull House",
+  "Chicago Theatre",
+  "Kulttuurikeskus",
+  "Merchandise Mart",
+  "Marquette Building"
+ ],
+ "chisinau": [
+  "Ciuflea-luostari",
+  "Kristuksen syntymän katedraali",
+  "Riemukaari",
+  "Tapani Suuren keskuspuisto",
+  "Kaupungintalo",
+  "Măzărache-kirkko",
+  "Kansallinen historiamuseo"
+ ],
+ "christchurch": [
+  "Canterburyn museo",
+  "Victorian kellotorni",
+  "New Regent Street",
+  "Barbadoes Streetin hautausmaa",
+  "Kaupungintalo",
+  "Provinssineuvoston talo",
+  "Taidegalleria",
+  "Muistosilta"
+ ],
+ "colombo": [
+  "Colombon kansallismuseo",
+  "Beira-järvi",
+  "Gangaramayan temppeli",
+  "Colombon satama",
+  "Wolvendaalin kirkko",
+  "Fortin rautatieasema",
+  "Galle Face Hotel",
+  "Punainen moskeija"
+ ],
+ "conakry": [
+  "Roumen saari",
+  "Tombon saari",
+  "Tamaran saari",
+  "Conakryn satama",
+  "Camayennen kasvitieteellinen puutarha",
+  "Kassan saari"
+ ],
+ "dakar": [
+  "Cheikh Anta Diop -yliopisto",
+  "Théodore Monod -museo",
+  "Dakarin katedraali",
+  "Dakarin rautatieasema",
+  "Soumbédiounen käsityökylä",
+  "Pasteur-instituutti",
+  "Riippumattomuuden aukio",
+  "Suuri moskeija"
+ ],
+ "damaskos": [
+  "Umaijadien moskeija",
+  "Damaskoksen linnoitus",
+  "Khan As'ad Pashan",
+  "Kisanin portti",
+  "Hamidiyyan suuki",
+  "Itäportti"
+ ],
+ "darwin": [
+  "Parlamenttitalo",
+  "Lameroon ranta",
+  "Hotel Darwin",
+  "Vic-hotelli",
+  "Meren tähden katedraali",
+  "Bicentennial-puisto",
+  "Star-teatteri",
+  "Mutamaja"
+ ],
+ "delhi": [
+  "Punainen linnoitus",
+  "Humayunin mausoleumi",
+  "Jama Masjid",
+  "Fatehpuri-moskeija",
+  "Gurdwara Sis Ganj Sahib",
+  "Delhi Junction",
+  "Chandni Chowk",
+  "Delhin kaupungintalo"
+ ],
+ "denver": [
+  "Denverin taidemuseo",
+  "Coors Field",
+  "Daniels & Fisherin torni",
+  "Molly Brownin talo",
+  "Brown Palace -hotelli",
+  "Esittävän taiteen keskus",
+  "Katedraalibasilika",
+  "Kasvitieteellinen puutarha"
+ ],
+ "dhaka": [
+  "Lalbaghin linnake",
+  "Armenialainen kirkko"
+ ],
+ "dili": [
+  "Motaelin kirkko",
+  "Dilin satama",
+  "Hallituspalatsi",
+  "BNU-pankkitalo",
+  "Kansallisstadion",
+  "Tuomiokirkko",
+  "Kansallisarkisto",
+  "Kaupungin torihalli"
+ ],
+ "djibouti": [
+  "Djiboutin satama",
+  "Hamoudin moskeija",
+  "Abdülhamid II:n moskeija",
+  "Kansanpalatsi",
+  "Notre-Dame du Bon-Pasteur -katedraali"
+ ],
+ "doha": [
+  "Islamilaisen taiteen museo",
+  "Souq Waqif",
+  "Msheireb",
+  "Al Koot -linnake",
+  "Corniche",
+  "Qatarin kansallismuseo"
+ ],
+ "dubai": [
+  "Dhow-satama",
+  "Al Fahidin linnoitus",
+  "Kultasuuk",
+  "Al Shindagha",
+  "Abra-laiturit",
+  "Bastakian kaupunginosa",
+  "Al Ahmadiyan koulu",
+  "Maustesuuk"
+ ],
+ "dublin": [
+  "Trinity College",
+  "Dublinin linna",
+  "Patrickin katedraali",
+  "Spire",
+  "Ha’penny-silta",
+  "Nelsonin pylväs",
+  "Guinness-panimo",
+  "St James’s Gate"
+ ],
+ "dubrovnik": [
+  "Dubrovnikin katedraali",
+  "Sponzan palatsi",
+  "Lovrijenacin linnake",
+  "Pilen portti",
+  "Minčetan torni",
+  "Vanhasatama"
+ ],
+ "dunedin": [
+  "Baldwin Street",
+  "Dunedinin rautatieasema",
+  "Otagon museo",
+  "Knoxin kirkko",
+  "Otago Boys High School",
+  "Queens Gardens",
+  "Kasvitieteellinen puutarha",
+  "Speightsin panimo"
+ ],
+ "edinburgh": [
+  "Edinburghin linna",
+  "Holyroodin palatsi",
+  "St Gilesin katedraali",
+  "Calton Hill",
+  "Scott-monumentti",
+  "Charlotte Square",
+  "Old Tolbooth"
+ ],
+ "fes": [
+  "Bou Inanian medresa",
+  "Al-Attarinen medresa",
+  "Bab Bou Jeloud",
+  "Saffarinin medresa",
+  "Dar Batha",
+  "Nejjarinen funduq",
+  "Moulay Idris II:n zawiya",
+  "Marinidien haudat"
+ ],
+ "firenze": [
+  "Uffizi",
+  "Duomo",
+  "Ponte Vecchio",
+  "Palazzo Vecchio",
+  "Santa Croce",
+  "Bargello",
+  "Santa Maria Novella",
+  "Galleria dell'Accademia"
+ ],
+ "freetown": [
+  "Kansallisstadion",
+  "Pyhän Yrjön katedraali",
+  "Freetownin keskusmoskeija",
+  "Sierra Leonen rautatiemuseo",
+  "Fourah Bay College"
+ ],
+ "gaborone": [
+  "Gaboronen pato",
+  "Kgale Hill",
+  "Kansallinen kasvitieteellinen puutarha"
+ ],
+ "gao": [
+  "Askian mausoleumi",
+  "Gaon suurmoskeija"
+ ],
+ "georgetown": [
+  "Georgetownin majakka",
+  "Guyana Botanical Gardens",
+  "Promenade Gardens"
+ ],
+ "geraldton": [
+  "Point Mooren majakka",
+  "Geraldtonin rautatieasema"
+ ],
+ "granada": [
+  "Alhambra",
+  "Generalife",
+  "Albaicínin näköalapaikka",
+  "Alcaicería",
+  "Sacromonten luolat",
+  "Granadan katedraali",
+  "Manuel de Fallan talo",
+  "Leijonain piha"
+ ],
+ "guatemala": [
+  "Kansalliskirjasto",
+  "Santo Domingon kirkko",
+  "Instituto Nacional Central",
+  "La Recolecciónin kirkko",
+  "Cerrito del Carmen",
+  "San Juan de Diosin sairaala",
+  "Kansallispalatsi",
+  "Postipalatsi"
+ ],
+ "halab": [
+  "Aleppon linnoitus",
+  "Qinnesrinin portti",
+  "Antiokian portti",
+  "Beit Ajiqbash",
+  "Saippuakhan",
+  "Arghunin sairaala"
+ ],
+ "halifax": [
+  "Atlantin merimuseo",
+  "Pier 21",
+  "Halifaxin linnoitus",
+  "Point Pleasant Park",
+  "Vanha kellotorni",
+  "Pyhän Paavalin kirkko",
+  "Julkinen puutarha",
+  "Vanha hautausmaa"
+ ],
+ "hanoi": [
+  "Kirjallisuuden temppeli",
+  "Yhden pilarin pagodi",
+  "Long Biênin silta",
+  "Pyhän Joosefin katedraali",
+  "Đồng Xuânin tori",
+  "Ngọc Sơnin temppeli",
+  "Thăng Longin keisarilinna",
+  "Hanoin lippulinna"
+ ],
+ "harare": [
+  "Zimbabwen kansallisgalleria",
+  "Harare Sports Club",
+  "Ihmistieteiden museo",
+  "Pyhän Sydämen katedraali",
+  "Kansallinen kasvitieteellinen puutarha",
+  "Pyhän Marian ja Kaikkien Pyhien katedraali"
+ ],
+ "havanna": [
+  "El Capitolio",
+  "San Franciscon basilika",
+  "Plaza Vieja",
+  "Bacardí-talo",
+  "Plaza de Armas",
+  "Katedraaliaukio",
+  "Intiaanittaren lähde",
+  "Pyhän Hengen kirkko"
+ ],
+ "helsinki": [
+  "Suomenlinna",
+  "Tuomiokirkko",
+  "Helsingin vanha rautatieasema",
+  "Temppeliaukion kirkko",
+  "Uspenskin katedraali",
+  "Linnanmäki",
+  "Kallion kirkko",
+  "Johanneksenkirkko"
+ ],
+ "hobart": [
+  "Hobartin synagoga",
+  "Tasmanian museo",
+  "St Maryn katedraali",
+  "Campbell Streetin vankila",
+  "St Davidin katedraali",
+  "Parlamenttitalo",
+  "Anglesean kasarmi",
+  "Sotamuistomerkki"
+ ],
+ "hongkong": [
+  "Victoria Peak",
+  "Tsim Sha Tsuin kellotorni",
+  "Western Market",
+  "Tai Kwun",
+  "Star Ferryn laituri",
+  "Man Mo -temppeli",
+  "Pyhän Johanneksen katedraali",
+  "Sininen talo"
+ ],
+ "honiara": [
+  "Holy Crossin katedraali",
+  "Point Cruz",
+  "Guadalcanalin muistomerkki",
+  "Salomonsaarten kansallismuseo",
+  "Parlamenttitalo"
+ ],
+ "houston": [
+  "Astrosin stadion",
+  "Menilin kokoelma",
+  "Market Squaren puisto",
+  "Buffalo Bayoun puisto",
+  "Sam Houstonin puisto",
+  "Julia Idesonin kirjastotalo",
+  "Kongressikeskus",
+  "Hermann Park"
+ ],
+ "iqaluit": [
+  "Apex eli Niaqunngut",
+  "Nunatta Sunakkutaangit -museo",
+  "Iqaluitin lentoasema",
+  "Sylvia Grinnellin puisto",
+  "Nunavutin parlamenttitalo",
+  "Inuksuk-lukio",
+  "Pyhän Juudaksen katedraali",
+  "Astro Hill"
+ ],
+ "iquitos": [
+  "Hotel Palace",
+  "Casa Morey",
+  "Malecón Tarapacá",
+  "Casa Strassberger",
+  "Plaza 28 de Julio",
+  "Kuvataidekoulu",
+  "Mercado Central",
+  "Iquitosin katedraali"
+ ],
+ "irkutsk": [
+  "Rautatieasema",
+  "Epifanian katedraali",
+  "Jäänmurtaja Angara",
+  "130. kortteli",
+  "Znamenskin luostari",
+  "Taivaaseenastumisen kirkko",
+  "Ristin ylentämisen kirkko"
+ ],
+ "isfahan": [
+  "Jameh-moskeija",
+  "Shaahin moskeija",
+  "Ali Qapu",
+  "Hasht Behesht",
+  "Chahar Baghin koulu",
+  "Isfahanin basaari"
+ ],
+ "islamabad": [
+  "Margallan kansallispuisto",
+  "Rawal-järvi"
+ ],
+ "islanti": [
+  "Hallgrímskirkja",
+  "Harpa",
+  "Höfði",
+  "Perlan",
+  "Austurvöllur",
+  "Tjörnin"
+ ],
+ "istanbul": [
+  "Hagia Sofia",
+  "Sininen moskeija",
+  "Topkapın palatsi",
+  "Süleymaniyen moskeija",
+  "Galatan torni",
+  "Üsküdar",
+  "Neitsyttorni",
+  "Galatan silta"
+ ],
+ "izmir": [
+  "İzmirin kellotorni",
+  "Kemeraltin basaari",
+  "Smyrnan agora",
+  "Salepçioğlun moskeija",
+  "Hisarin moskeija",
+  "Sulu Han"
+ ],
+ "jakarta": [
+  "Istiqlal-moskeija",
+  "Kansallismonumentti Monas",
+  "Jakarta Kotan asema",
+  "Jakartan katedraali",
+  "Sunda Kelapan satama",
+  "Kim Tek Ie -temppeli",
+  "Fatahillah-aukio",
+  "Toko Merah"
+ ],
+ "jakutsk": [
+  "Ooppera- ja balettiteatteri",
+  "Pushkinin draamateatteri",
+  "Jaroslavskin museo",
+  "Saha-teatteri",
+  "Spasskin luostari",
+  "Nikolskin kirkko",
+  "Kansallinen taidemuseo",
+  "Vanhakaupunki"
+ ],
+ "jekaterinburg": [
+  "Uralin valtionyliopisto",
+  "Kharitonovin kartano",
+  "Suuri Zlatoust",
+  "Vanha rautatieasema",
+  "Historiallinen aukio",
+  "Kuvataidemuseo",
+  "Kolminaisuuden katedraali"
+ ],
+ "jerevan": [
+  "Matenadaran",
+  "Sininen moskeija",
+  "Tasavallan aukio",
+  "Kaskadi",
+  "Pyhän Sargiksen katedraali",
+  "Zoravorin kirkko",
+  "Oopperatalo",
+  "Englantilainen puisto"
+ ],
+ "jerusalem": [
+  "Al-Aqsa-moskeija",
+  "Kalliomoskeija",
+  "Läntinen muuri",
+  "Pyhän haudan kirkko",
+  "Damaskoksen portti",
+  "Jaffan portti"
+ ],
+ "joaopessoa": [
+  "São Franciscon luostari",
+  "Teatro Santa Roza"
+ ],
+ "juba": [
+  "Juban stadion",
+  "Pyhän Teresan katedraali",
+  "Nyakuron kulttuurikeskus",
+  "Juban Niilin silta"
+ ],
+ "kabul": [
+  "Baburin puutarhat",
+  "Bala Hissar",
+  "Shah-Do Shamshiran moskeija",
+  "Timur Shahin mausoleumi",
+  "Ka Faroshin lintutori",
+  "Kabulin vanha kaupunginmuuri",
+  "Chihil Sutunin palatsi",
+  "Darul Amanin palatsi"
+ ],
+ "kairo": [
+  "Egyptin museo",
+  "Tahririn aukio",
+  "Ibn Tulunin moskeija",
+  "Saladinin linnoitus",
+  "Sulttaani Hassanin moskeija",
+  "Kairon torni",
+  "Khan el-Khalili",
+  "Abdeenin palatsi"
+ ],
+ "kalgoorlie": [
+  "Hannans North -kaivos"
+ ],
+ "kampala": [
+  "Lubagan kukkula",
+  "Namiremben kukkula",
+  "Nakasero-kukkula",
+  "Makereren kukkula",
+  "Kibulin kukkula",
+  "Nsambyan kukkula",
+  "Vanhan Kampalan kukkula"
+ ],
+ "kano": [
+  "Sani Abachan stadion",
+  "Kanon suurmoskeija",
+  "Gidan Rumfa",
+  "Gidan Makaman museo",
+  "Sabon Garin tori",
+  "Dala-kukkula",
+  "Kofar Matan värjäämöt",
+  "Kofar Nassarawan portti"
+ ],
+ "kanton": [
+  "Huaisheng-moskeija",
+  "Pyhän sydämen katedraali",
+  "Shamianin saari",
+  "Guangxiao-temppeli",
+  "Zhenhai-torni",
+  "Chenin suvun sali",
+  "Liurong-temppeli",
+  "Kolmentoista faktorian paikka"
+ ],
+ "kapkaupunki": [
+  "Hyväntoivonlinnoitus",
+  "V&A Waterfront",
+  "Iziko Etelä-Afrikan museo",
+  "Kaupungintalo",
+  "Iziko Slave Lodge",
+  "District Six -museo",
+  "Greenmarket Square",
+  "Rust en Vreugd"
+ ],
+ "karachi": [
+  "Wazir Mansion",
+  "Frere Hall",
+  "Karachi Cityn rautatieasema",
+  "Empress Market",
+  "Denso Hall",
+  "Merewetherin kellotorni",
+  "Karachin kaupungintalo",
+  "Pyhän Kolminaisuuden katedraali"
+ ],
+ "kashgar": [
+  "Id Kahin moskeija",
+  "Afaq Khojan mausoleumi",
+  "Chini-Bagh",
+  "Yusuf Khass Hajibin mausoleumi",
+  "Suuri basaari",
+  "Vanhakaupunki",
+  "Kansanpuisto"
+ ],
+ "kathmandu": [
+  "Pashupatinath",
+  "Boudhanath",
+  "Dharahara",
+  "Swayambhunath",
+  "Kathmandun Durbar-aukio",
+  "Patanin Durbar-aukio",
+  "Rani Pokhari",
+  "Unelmien puutarha"
+ ],
+ "khartum": [
+  "Tutin saari",
+  "Souq al Arabi",
+  "Kansallinen kasvitieteellinen puutarha"
+ ],
+ "kigali": [
+  "Nyabugogon jokisuu",
+  "Nyandungun kosteikko",
+  "Kigali-kukkula",
+  "Jali-kukkula"
+ ],
+ "kingstown": [
+  "Fort Charlotte",
+  "Kingstownin kasvitieteellinen puutarha"
+ ],
+ "kinshasa": [
+  "Kansakunnan palatsi",
+  "Kongon demokraattisen tasavallan kansallismuseo",
+  "Kansanpalatsi",
+  "Kongon Neitsyt Marian katedraali",
+  "Kinshasan keskustori",
+  "Sainte-Annen kirkko"
+ ],
+ "kioto": [
+  "Kiyomizu-dera",
+  "Kinkaku-ji",
+  "Fushimi Inari-taisha",
+  "Keisarillinen palatsi",
+  "Ginkaku-ji",
+  "Gion",
+  "Tō-ji",
+  "Nijō-linna"
+ ],
+ "kiova": [
+  "Pyhän Sofian katedraali",
+  "Itsenäisyyden aukio",
+  "Pyhän Mikaelin luostari",
+  "Andreaksen kirkko",
+  "Kiovan kultainen portti",
+  "Kontraktovan aukio"
+ ],
+ "kobenhavn": [
+  "Amalienborg",
+  "Christiansborgin linna",
+  "Tivoli",
+  "Rosenborgin linna",
+  "Nyhavn",
+  "Rundetårn",
+  "Vor Frue Kirke",
+  "Vapahtajan kirkko"
+ ],
+ "kolkata": [
+  "Victoria Memorial",
+  "Howrah-silta",
+  "Intian museo",
+  "Howrahin rautatieasema",
+  "Nakhodan moskeija",
+  "Marble Palace",
+  "St. John’sin kirkko",
+  "Shaheed Minar"
+ ],
+ "kosice": [
+  "Pyhän Elisabetin tuomiokirkko",
+  "Immaculata",
+  "Miklušin vankila",
+  "Urbanin torni",
+  "Hlavná-katu",
+  "Valtionteatteri",
+  "Pyövelin bastioni",
+  "Jakabin palatsi"
+ ],
+ "krakova": [
+  "Mariankirkko",
+  "Wawelin lohikäärme",
+  "Wawelin linna",
+  "Barbakaani",
+  "Kazimierz",
+  "Collegium Maius"
+ ],
+ "kualalumpur": [
+  "Kuala Lumpurin historiallinen rautatieasema",
+  "Bukit Nanas"
+ ],
+ "kumasi": [
+  "Kejetian tori",
+  "Prempeh II:n museo",
+  "Komfo Anokyen sairaala",
+  "Rattrayn puisto",
+  "Kumasin linnake",
+  "Kumasin eläintarha",
+  "Ramseyerin muistokirkko",
+  "Baba Yaran stadion"
+ ],
+ "kuwait": [
+  "Al Hamra -torni",
+  "Kuwait-tornit",
+  "Seifin palatsi",
+  "Sadu House",
+  "Kuwaitin suurmoskeija",
+  "Mubarakiyan tori"
+ ],
+ "lagos": [
+  "Nigerian kansallismuseo",
+  "Tinubun aukio",
+  "Tafawa Balewan aukio",
+  "King's College",
+  "Ajelen hautausmaa",
+  "Lagosin keskusmoskeija",
+  "Kristuksen katedraali",
+  "Vapauden puisto"
+ ],
+ "lalibela": [
+  "Biete Giyorgis",
+  "Biete Maryam",
+  "Biete Medhane Alem",
+  "Biete Abba Libanos",
+  "Biete Gabriel-Rufael",
+  "Biete Lehem",
+  "Biete Golgotha Mikael",
+  "Biete Amanuel"
+ ],
+ "lapaz": [
+  "Plaza Murillo",
+  "San Franciscon basilika"
+ ],
+ "lappi": [
+  "Arktikum",
+  "Jätkänkynttilä",
+  "Lordin aukio",
+  "Rovaniemen kaupungintalo",
+  "Lappia-talo",
+  "Rovaniemen kirkko"
+ ],
+ "lhasa": [
+  "Potala-palatsi",
+  "Jokhang-temppeli",
+  "Lhasan suuri moskeija",
+  "Ramoche-temppeli",
+  "Tiibetin museo",
+  "Chagpori",
+  "Norbulingka"
+ ],
+ "libreville": [
+  "Omar Bongon stadion",
+  "Mont-Bouët'n tori",
+  "Palais du bord de mer",
+  "Librevillen urheiluhalli"
+ ],
+ "lilongwe": [
+  "Lilongwe Wildlife Centren metsäalue"
+ ],
+ "lima": [
+  "San Franciscon luostari",
+  "Torre Taglen palatsi",
+  "Plaza San Martín",
+  "Las Nazarenasin pyhäkkö",
+  "Casa de Osambela",
+  "Casona de San Marcos",
+  "Santa Rosan pyhäkkö",
+  "Inkvisition museo"
+ ],
+ "lissabon": [
+  "Tuomiokirkko",
+  "Kauppatori",
+  "São Jorgen linna",
+  "Kansallispanteoni",
+  "Rossio",
+  "Tejon kuninkaallinen ooppera",
+  "Largo da Severa"
+ ],
+ "ljubljana": [
+  "Ljubljanan linna",
+  "Ljubljanan tuomiokirkko",
+  "Tromostovje",
+  "Prešernin aukio",
+  "Tivoli-puisto",
+  "Križanke",
+  "Keskustori",
+  "Lohikäärmesilta"
+ ],
+ "lome": [
+  "Togon kansallismuseo",
+  "Kuvernöörien palatsi",
+  "Lomén suuri tori",
+  "Itsenäisyysmonumentti"
+ ],
+ "losangeles": [
+  "Walt Disney -konserttitalo",
+  "Angels Flight",
+  "Pershing Square",
+  "Eastern Columbia",
+  "Fort Mooren muistomuuri",
+  "Kaupungintalo",
+  "Pääkirjasto",
+  "Japanilaisamerikkalainen museo"
+ ],
+ "luanda": [
+  "Ilha de Luandan hiekkaniemi",
+  "Nossa Senhora dos Remédiosin katedraali",
+  "Carmon kirkko ja luostari",
+  "Nazarén kirkko",
+  "Jesuiittojen Jesus-kirkon historiallinen paikka",
+  "Nossa Senhora do Cabon kirkko"
+ ],
+ "lusaka": [
+  "Lusakan kansallismuseo",
+  "Lapsi Jeesuksen katedraali",
+  "Pyhän Ristin katedraali",
+  "FINDECO House",
+  "Cairo Road",
+  "Embassy Parkin presidenttien hautausmaa",
+  "Sambian kansallisarkisto"
+ ],
+ "luxemburg": [
+  "Notre-Damen katedraali",
+  "Suurherttuallinen palatsi",
+  "Adolphe-silta",
+  "Luxemburgin linnoitus",
+  "Guillaume II:n aukio",
+  "Chemin de la Corniche",
+  "Bockin kasematit"
+ ],
+ "luxor": [
+  "Karnakin suuri pylvässali",
+  "Luxorin temppeli",
+  "Luxorin museo",
+  "Khonsun temppeli",
+  "Sfinksikuja",
+  "Mutin temppeli"
+ ],
+ "macapa": [
+  "Marco Zero -muistomerkki",
+  "Fortaleza de São José de Macapá"
+ ],
+ "madrid": [
+  "Prado-museo",
+  "Kuninkaanlinna",
+  "Puerta del Sol",
+  "Cibeleen aukio",
+  "Alcalán portti",
+  "Plaza Mayor",
+  "Casa de Fieras",
+  "Filipin patsas"
+ ],
+ "magadan": [
+  "Kaupungin sauna",
+  "Severovostokzoloton talo",
+  "Leninin valtakatu 18",
+  "Kinoteatteri Gornjak",
+  "Nagajevanlahti",
+  "Urheilupalatsi",
+  "Pushkinin kirjasto"
+ ],
+ "male": [
+  "Hukuru Miskiy, vanha perjantaimoskeija"
+ ],
+ "manama": [
+  "Al-Fatih-suurmoskeija",
+  "Beit Al Quran",
+  "Bahrain World Trade Center",
+  "Bahrain Financial Harbour",
+  "Bab Al Bahrain",
+  "Manaman souk",
+  "Bahrainin kansallismuseo"
+ ],
+ "manaus": [
+  "Amazonas-areena",
+  "Colinan stadion",
+  "Beit Yaacovin synagoga",
+  "Osavaltion parlamentti",
+  "Amazonin tutkimuslaitos",
+  "Maantieteen ja historian instituutti",
+  "Osavaltion kirjasto",
+  "Katedraali"
+ ],
+ "mandalay": [
+  "Mandalayn palatsi",
+  "Mahamuni-temppeli",
+  "Kuthodaw-pagodi",
+  "Mandalay-kukkula",
+  "Shwenandaw-luostari",
+  "Kyauktawgyi-pagodi",
+  "Sandamuni-pagodi",
+  "Zegyo-tori"
+ ],
+ "manila": [
+  "San Agustinin kirkko",
+  "Manilan katedraali",
+  "Rizal-puisto",
+  "Fort Santiago",
+  "Escolta-katu",
+  "Jones-silta",
+  "Baluarte de San Diego",
+  "Binondon kirkko"
+ ],
+ "maputo": [
+  "Maputo–Katemben silta",
+  "Maputon katedraali",
+  "Maputon rautatieasema",
+  "Ponta Vermelhan palatsi",
+  "Casa de Ferro",
+  "Maputon pääposti",
+  "Nossa Senhora da Conceição -linnake"
+ ],
+ "marrakech": [
+  "Ben Youssefin medresa",
+  "El Badin palatsi",
+  "Bab Agnaou",
+  "Bahian palatsi",
+  "Dar Si Said",
+  "Dar el Bacha",
+  "Mouassinen suihkulähde",
+  "Saadilaisten haudat"
+ ],
+ "marseille": [
+  "Notre-Dame de la Garde",
+  "Marseillen katedraali",
+  "MuCEM",
+  "Saint-Victorin kirkko",
+  "Vanhasatama",
+  "Marseillen siirtosilta",
+  "Saint-Charlesin asema"
+ ],
+ "maseru": [
+  "Lesothon parlamenttirakennus",
+  "Setsoton stadion",
+  "Our Lady of Victories -katedraali",
+  "Lesothon valtionkirjasto ja -arkisto",
+  "Basotho Hat Shop"
+ ],
+ "masqat": [
+  "Al Alamin palatsi",
+  "Al-Jalalin linnake",
+  "Al-Miranin linnake",
+  "Bait Al Zubair",
+  "Masqatin portti",
+  "Motishwar Mandir"
+ ],
+ "mbabane": [
+  "Sibeben kallio"
+ ],
+ "medina": [
+  "Profeetan moskeija",
+  "Quba-moskeija",
+  "Al-Baqin hautausmaa",
+  "Qiblatayn-moskeija",
+  "Al-Ghamama-moskeija",
+  "Seitsemän moskeijaa",
+  "Hidžaz-radan asema"
+ ],
+ "mekka": [
+  "Jabal al-Nour",
+  "Jannat al-Mu'alla",
+  "Jinnien moskeija",
+  "Mekan kirjasto",
+  "Suuri moskeija",
+  "Kellotorni"
+ ],
+ "melbourne": [
+  "Pyhän Paavalin katedraali",
+  "Princess-teatteri",
+  "Ammattiyhdistystalo",
+  "Vanha vankila",
+  "Coopin haulitorni",
+  "Rahapaja",
+  "Pääposti",
+  "Siirtolaisuusmuseo"
+ ],
+ "merida": [
+  "Peón Contrerasin teatteri",
+  "Santa Isabelin ermita",
+  "La Mejoradan puisto",
+  "Casa de los Montejo",
+  "Santa Anan kirkko",
+  "Méridan kaupunginmuseo",
+  "San Juanin puisto ja kaari",
+  "San Cristóbalin kirkko"
+ ],
+ "mexico": [
+  "Postipalatsi",
+  "Plaza Garibaldi",
+  "San Ildefonson kollegio",
+  "San Franciscon luostarikirkko",
+  "Santo Domingon aukio",
+  "Kaupunginteatteri",
+  "Kansojen museo",
+  "Vizcaínas-koulu"
+ ],
+ "miami": [
+  "Bayfront Park",
+  "Lyric-teatteri",
+  "Olympia-teatteri",
+  "Esittävän taiteen keskus",
+  "Pérezin taidemuseo",
+  "Vapaudentorni",
+  "Piirikunnan oikeustalo"
+ ],
+ "minsk": [
+  "Pyhän Hengen katedraali",
+  "Neitsyt Marian arkkikatedraali",
+  "Voitonaukio",
+  "Kyynelten saari",
+  "Kolminaisuuden esikaupunki",
+  "Punainen kirkko",
+  "Gorki-puisto"
+ ],
+ "mogadishu": [
+  "Mogadishun katedraalin rauniot",
+  "Arba'a Rukun -moskeija",
+  "Liidon ranta"
+ ],
+ "monaco": [
+  "Valtamerimuseo",
+  "Ruhtinaanlinna",
+  "Monte Carlon kasino",
+  "Monacon katedraali",
+  "Salle Garnier",
+  "Port Hercule",
+  "Jardin Exotique"
+ ],
+ "monrovia": [
+  "Bushrod Island",
+  "Kansallismuseon vanha oikeustalo",
+  "Providence Island",
+  "West Point",
+  "Providence Baptist Church, historiallinen pyhäkkö",
+  "Mesuradon kosteikkoalue"
+ ],
+ "monterrey": [
+  "Monterreyn katedraali",
+  "La Purísiman kirkko",
+  "Museo del Obispado",
+  "Meksikon historian museo",
+  "Barrio Antiguo",
+  "Colegio Civil",
+  "Dulces Nombresin kappeli",
+  "Nuevo Leónin hallintopalatsi"
+ ],
+ "montevideo": [
+  "Estévez-palatsi",
+  "Torres Garcían museo",
+  "Lapidon talo",
+  "Sodren auditorio",
+  "Keskusasema",
+  "Kaupungintalo",
+  "Montevideon pörssi",
+  "Alkuperäiskansojen taiteen museo"
+ ],
+ "montreal": [
+  "Habitat 67",
+  "Montrealin taidemuseo",
+  "Pyhän Patrickin basilika",
+  "Château Ramezay",
+  "Saint-Sulpicen seminaari",
+  "Pointe-à-Callièren museo",
+  "Saint-Louis’n aukio",
+  "Kiinalaiskaupunki"
+ ],
+ "moroni": [
+  "Karthala"
+ ],
+ "moskova": [
+  "Punainen tori",
+  "Moskovan Kreml",
+  "Pyhän Vasilin katedraali",
+  "Bolšoi-teatteri",
+  "Vapahtajan katedraali",
+  "Tretjakovin galleria",
+  "Tšudovin ja Taivaaseenastumisen luostarit",
+  "Sukharevin torni"
+ ],
+ "mosul": [
+  "Al-Nurin moskeija",
+  "Bash Tapian linna",
+  "Nabi Yunusin kumpu",
+  "Al-Nabi Jirjisin moskeija",
+  "Kuyunjikin kumpu",
+  "Qara Saray",
+  "Al-Masfin moskeija"
+ ],
+ "mountisa": [
+  "Mount Isa Mines",
+  "City Lookout"
+ ],
+ "mumbai": [
+  "Chhatrapati Shivaji Maharaj Terminus",
+  "Gateway of India",
+  "Prince of Walesin museo",
+  "Marine Drive",
+  "Crawford Market",
+  "David Sassoonin kirjasto",
+  "St. Thomasin katedraali",
+  "Town Hall"
+ ],
+ "nairobi": [
+  "Nairobin yliopisto",
+  "Nairobin rautatiemuseo",
+  "Kenian kansallismuseo",
+  "Nairobin arboretum",
+  "Nairobi Gallery",
+  "Jeevanjeen puutarha",
+  "Kenian kansallisarkisto",
+  "Kenyattan kongressikeskus"
+ ],
+ "nassau": [
+  "Fort Fincastle",
+  "Fort Charlotte",
+  "Kuningattaren portaat"
+ ],
+ "naypyidaw": [
+  "National Herbal Park"
+ ],
+ "ndjamena": [
+  "Logonen ja Charin yhtymäkohta"
+ ],
+ "neworleans": [
+  "St. Augustinen kirkko",
+  "Gallier House",
+  "Hermann-Griman talo",
+  "Gallier Hall",
+  "Saenger-teatteri",
+  "Vanha rahapaja",
+  "Puuvillapörssi",
+  "Tullitalo"
+ ],
+ "newyork": [
+  "Empire State Building",
+  "Metropolitan-museo",
+  "Times Square",
+  "Amerikan luonnonhistoriallinen museo",
+  "Flatiron Building",
+  "Pyhän Patrickin katedraali",
+  "Trinity Church",
+  "Washington Squaren riemukaari"
+ ],
+ "ngerulmud": [
+  "Ngardok-järvi"
+ ],
+ "niamey": [
+  "Trois Sœursin kukkulat",
+  "Gounti Yénan suu",
+  "Néini Goungoun saari"
+ ],
+ "nikosia": [
+  "Selimiyen moskeija",
+  "Kyproksen museo",
+  "Büyük Han",
+  "Leventis-museo",
+  "Omeryen hamam",
+  "Faneromenin kirkko"
+ ],
+ "nouakchott": [
+  "Nouakchottin yliopisto",
+  "Mauritanian kansallismuseo",
+  "Nouakchottin olympiastadion",
+  "Saudien moskeija",
+  "Marché Capitale",
+  "Marokkolaisten tori"
+ ],
+ "novosibirsk": [
+  "Aleksanteri Nevskin katedraali",
+  "Novosibirsk-Glavnyi",
+  "Kaupungin kauppatalo",
+  "Taidemuseo",
+  "Satohuoneiston talo"
+ ],
+ "nuuk": [
+  "Inatsisartut",
+  "Grönlannin kansallismuseo",
+  "Nuukin katedraali",
+  "Grönlannin kansalliskirjasto",
+  "Katuaq",
+  "Hans Egeden talo",
+  "Nuukin taidemuseo",
+  "Kalaaliaraq-tori"
+ ],
+ "odessa": [
+  "Potjomkinin portaat",
+  "Odessan oopperatalo",
+  "Vorontsovin majakka",
+  "Odessan satama",
+  "Kaupunginpuisto",
+  "Privozin tori"
+ ],
+ "oslo": [
+  "Oopperatalo",
+  "Akershusin linnoitus",
+  "Kuninkaanlinna",
+  "Oslon tuomiokirkko",
+  "Kaupungintalo",
+  "Karl Johans gate"
+ ],
+ "ottawa": [
+  "Rideau-putoukset",
+  "Dows Lake",
+  "Dominion Arboretum"
+ ],
+ "ouagadougou": [
+  "Ouagadougoun katedraali",
+  "Kunnallisstadion",
+  "Kansallinen musiikkimuseo",
+  "Maison du peuple",
+  "Ouagadougoun suurmoskeija"
+ ],
+ "panama": [
+  "Ancónin kukkula",
+  "Biomuseo",
+  "Afroantillilainen museo",
+  "Kansallisinstituutti",
+  "Fort Amador",
+  "Nykytaiteen museo",
+  "Presidentinlinna",
+  "Smithsonianin tutkimuslaitos"
+ ],
+ "paramaribo": [
+  "Fort Zeelandia",
+  "Palmupuisto"
+ ],
+ "peking": [
+  "Kielletty kaupunki",
+  "Taivaan temppeli",
+  "Kesäpalatsi",
+  "Tiananmen",
+  "Jingshanin puisto",
+  "Yonghe-temppeli",
+  "Zhengyangmen",
+  "Nanluoguxiang"
+ ],
+ "persepolis": [
+  "Apadana",
+  "Tachara",
+  "Hadishin palatsi",
+  "Kaikkien kansojen portti",
+  "Artakserkses III:n hauta",
+  "Sadan pylvään sali",
+  "Kolmen oven sali",
+  "Aarrekammio"
+ ],
+ "perth": [
+  "St Mary's -katedraali",
+  "Länsi-Australian museo",
+  "His Majesty's -teatteri",
+  "St George'n katedraali",
+  "Wesleyn kirkko",
+  "Swan Bells",
+  "London Court",
+  "Vanha oikeustalo"
+ ],
+ "petra": [
+  "Al-Khazneh",
+  "Ad Deir",
+  "Siq",
+  "Qasr al-Bint",
+  "Bysanttilainen kirkko",
+  "Kuninkaanhaudat",
+  "Suuri temppeli",
+  "Teatteri"
+ ],
+ "phnompenh": [
+  "Kambodžan kansallismuseo"
+ ],
+ "pietari": [
+  "Talvipalatsi",
+  "Mariinski-teatteri",
+  "Pietari-Paavalin linnoitus",
+  "Kazanin katedraali",
+  "Verikirkko",
+  "Vaskiratsastaja",
+  "Nyenskans",
+  "Fabergé-museo"
+ ],
+ "pjongjang": [
+  "Moran-kukkula"
+ ],
+ "podgorica": [
+  "Millennium-silta",
+  "Ribnican linnoitus",
+  "Sahat kula -kellotorni",
+  "Itsenäisyydenaukio",
+  "Kristuksen ylösnousemuksen katedraali"
+ ],
+ "portlouis": [
+  "Aapravasi Ghat",
+  "Champ de Marsin laukkarata"
+ ],
+ "portmoresby": [
+  "Sir Hubert Murrayn stadion",
+  "Sir John Guisen stadion",
+  "Hoholan moskeija",
+  "Amini Park",
+  "Parlamenttitalo",
+  "Kansalliskirjasto",
+  "St Josephin koulu",
+  "Pyhän Marian katedraali"
+ ],
+ "portoalegre": [
+  "Rio Grande do Sulin liittovaltionyliopisto",
+  "Rio Grande do Sulin taidemuseo",
+  "Theatro São Pedro",
+  "Nosso Senhor dos Passosin kappeli",
+  "Otávio Rochan viadukti",
+  "Joaquim Felizardon museo",
+  "Vanha kaupungintalo",
+  "Dores-kirkko"
+ ],
+ "portofspain": [
+  "Queen's Park Savannah",
+  "Royal Botanic Gardens"
+ ],
+ "portonovo": [
+  "Jardin des plantes et de la nature"
+ ],
+ "portovelho": [
+  "Madeira-Mamoré-rautatien vanha asema",
+  "Sagrado Coração de Jesus -katedraali"
+ ],
+ "portvila": [
+  "Vanuatun parlamenttitalo",
+  "Kormanin stadion",
+  "Vanuatun kulttuurikeskus",
+  "Independence Park",
+  "Pyhän sydämen katedraali"
+ ],
+ "praha": [
+  "Prahan linna",
+  "Kaarlensilta",
+  "Kansallismuseo",
+  "Vanhauusi synagoga",
+  "Petřínin näkötorni",
+  "Klementinum",
+  "Prahan vanhan raatihuoneen itäsiipi"
+ ],
+ "praia": [
+  "Praian etnografinen museo",
+  "Maria Pian majakka",
+  "Santa Marian luoto",
+  "Jaime Motan entinen kasarmi",
+  "Praça Alexandre Albuquerque -aukio"
+ ],
+ "puntaarenas": [
+  "Braun-Menéndezin palatsi",
+  "Sara Braunin hautausmaa",
+  "Salesiaanien museo",
+  "Cerro de la Cruz",
+  "Sagrado Corazónin katedraali",
+  "Merisotamuseo",
+  "Salmen rantabulevardi"
+ ],
+ "quito": [
+  "Voto Nacionalin basilika",
+  "El Panecillo",
+  "La Mercedin basilika",
+  "San Agustínin luostari",
+  "El Sagrarion kirkko",
+  "Casa del Alabado",
+  "Kaupunkimuseo",
+  "Vuoden 1909 näyttelypalatsi"
+ ],
+ "rabat": [
+  "Bou Regreg -joen suisto",
+  "Chellahin raunioalue",
+  "Udayan kasbah",
+  "Moulay Slimanen moskeija",
+  "Bab er-Rouah -portti",
+  "Andalusialainen muuri",
+  "Borj Sidi Makhlouf -linnake"
+ ],
+ "ramallah": [
+  "Tell en-Nasbeh",
+  "Al-Manaran aukio",
+  "Al-Kasaba-teatteri",
+  "Pyhän perheen kirkko",
+  "Ramallahin Friends-koulut",
+  "Kulttuuripalatsi ja Mahmoud Darwish -museo"
+ ],
+ "reykjavik": [
+  "Hallgrímskirkja",
+  "Harpa",
+  "Höfði",
+  "Perlan",
+  "Austurvöllur",
+  "Tjörnin"
+ ],
+ "riad": [
+  "Masmakin linnoitus",
+  "Murabban palatsi",
+  "Imam Turkin suurmoskeija",
+  "Punainen palatsi",
+  "Riadin vesitorni",
+  "Saudi-Arabian kansallismuseo"
+ ],
+ "riika": [
+  "Vapaudenpatsas",
+  "Riian tuomiokirkko",
+  "Pyhän Pietarin kirkko",
+  "Mustapäiden talo",
+  "Keskustori",
+  "Gogolin kadun synagoga",
+  "Kolme veljestä -talot"
+ ],
+ "rio": [
+  "Maracanãn stadion",
+  "Theatro Municipal",
+  "Real Gabinete -kirjasto",
+  "Quinta da Boa Vista",
+  "Central do Brasilin asema",
+  "São Benton luostari",
+  "Passeio Público",
+  "Vanha katedraali Antiga Sé"
+ ],
+ "roseau": [
+  "Old Market",
+  "Dominican kasvitieteellinen puutarha"
+ ],
+ "saintjohns": [
+  "Saint John’sin katedraali",
+  "Antiguan ja Barbudan museo",
+  "Fort James"
+ ],
+ "salalah": [
+  "Al-Husnin palatsi",
+  "Sultan Qaboosin moskeija",
+  "Al-Haffan basaari",
+  "Nabi Umranin hauta",
+  "Burj an-Nahda",
+  "Al-Baleedin puisto",
+  "Suitsukemuseo"
+ ],
+ "salta": [
+  "San Franciscon basilika",
+  "Saltan cabildo",
+  "Güemesin muistomerkki",
+  "La Merced -kirkko",
+  "San Bernardon luostari",
+  "Saltan kuvataidemuseo",
+  "Korkean vuoriston arkeologian museo",
+  "Saltan katedraali"
+ ],
+ "salvador": [
+  "Jorge Amadon talo",
+  "Sobrado Azulejado",
+  "São Miguelin kirkko",
+  "Mourarian Santo Antônio",
+  "Vila Velhan teatteri",
+  "Solar do Unhão",
+  "Kauppakamarin talo",
+  "Anglikaanisen kappelin paikka"
+ ],
+ "samarkand": [
+  "Registanin aukio",
+  "Gur-e-Amir",
+  "Bibi-Khanymin moskeija",
+  "Ulugbekin observatorio",
+  "Shah-i-Zindan hautakuja",
+  "Afrasiyabin rauniokumpu",
+  "Hazrat Khizrin moskeija",
+  "Khoja Doniyorin mausoleumi"
+ ],
+ "sana": [
+  "Al-Mahdin moskeija",
+  "Talhan moskeija",
+  "Al-Bakiriyyan moskeija",
+  "Suolatori",
+  "Suuri moskeija",
+  "Bab al-Yaman"
+ ],
+ "sanfrancisco": [
+  "Transamerica Pyramid",
+  "Coit Tower",
+  "San Franciscon kaupungintalo",
+  "Union Square",
+  "Ferry Building",
+  "Grace Cathedral",
+  "Palace Hotel",
+  "Old St. Mary's -katedraali"
+ ],
+ "sanmarino": [
+  "Guaitan torni",
+  "San Marinon basilika",
+  "Palazzo Pubblico",
+  "Cestan torni",
+  "Montalen torni",
+  "Piazza della Libertà",
+  "Monte Titano"
+ ],
+ "sansalvador": [
+  "San Salvadorin tulivuori"
+ ],
+ "sansibar": [
+  "Pyhän Joosefin katedraali",
+  "Sulttaanin palatsi",
+  "Darajanin tori",
+  "Hamamnin kylpylä",
+  "Tippu Tipin talo",
+  "Michenzanin korttelit",
+  "Vanha apteekki",
+  "Sansibarin valtionyliopisto"
+ ],
+ "santacruz": [
+  "Tahuichi Aguileran stadion",
+  "San Lorenzon katedraali",
+  "Avión Pirata",
+  "El Arenalin puisto",
+  "Plaza 24 de Septiembre",
+  "Noel Kempff Mercadon museo",
+  "Gabriel René Moreno -yliopisto",
+  "Yleinen hautausmaa"
+ ],
+ "santafe": [
+  "New Mexicon osavaltiotalo",
+  "Loreton kappeli",
+  "San Miguelin kirkko",
+  "Pyhän Franciscuksen katedraali",
+  "Georgia O'Keeffen museo",
+  "New Mexicon taidemuseo",
+  "Guadalupen pyhäkkö",
+  "Kansantaiteen museo"
+ ],
+ "santarem": [
+  "Nossa Senhora da Conceição -katedraali",
+  "Museu Dica Frazão",
+  "Vesien kohtaamisen näköalapaikka (Orla)",
+  "Praça Tiradentes"
+ ],
+ "santiagodechile": [
+  "La Moneda",
+  "Santa Lucían kukkula",
+  "Plaza de Armas",
+  "Mercado Central"
+ ],
+ "santodomingo": [
+  "Ozaman linnoitus",
+  "Santo Domingon katedraali"
+ ],
+ "saopaulo": [
+  "Edifício Copan",
+  "Pinacoteca",
+  "Sala São Paulo",
+  "São Benton luostari",
+  "Viaduto do Chá",
+  "Solar da Marquesa de Santos",
+  "Mustien veljeskunnan kirkko",
+  "Oikeustieteellinen tiedekunta"
+ ],
+ "saotome": [
+  "Ilhéu das Cabras",
+  "São Sebastiãon linnake",
+  "Ana Chavesin lahti"
+ ],
+ "sarajevo": [
+  "Gazi Husrev-begin moskeija",
+  "Latinalaissilta",
+  "Sarajevon katedraali",
+  "Vijećnica",
+  "Baščaršija",
+  "Inat kuća",
+  "Keltainen linnake"
+ ],
+ "sevilla": [
+  "Katedraali ja Giralda",
+  "Alcázar",
+  "Torre del Oro",
+  "Plaza de España",
+  "Maestranzan areena",
+  "Trianan silta",
+  "Victorian laituri"
+ ],
+ "shanghai": [
+  "Bund",
+  "Shanghain museo",
+  "Yu-puutarha",
+  "Nanjing-katu",
+  "Dajingin pavilonki",
+  "Waibaidun silta",
+  "Rauhanhotelli",
+  "Kaupunginjumalan temppeli"
+ ],
+ "singapore": [
+  "Gardens by the Bay",
+  "Merlion-puisto",
+  "Raffles Hotel",
+  "Sultan-moskeija",
+  "Sri Mariamman -temppeli",
+  "Thian Hock Keng -temppeli",
+  "Clarke Quay",
+  "Boat Quay"
+ ],
+ "sisilia": [
+  "Palermon katedraali",
+  "Teatro Massimo",
+  "Normannien palatsi",
+  "Quattro Canti",
+  "Piazza Marina"
+ ],
+ "skopje": [
+  "Vanha basaari",
+  "Mustafa-pasan moskeija",
+  "Kuršumli An",
+  "Makedonia-aukio",
+  "Daut-pasan hamam",
+  "Kivisilta",
+  "Skopjen linnoitus (Kale)"
+ ],
+ "sofia": [
+  "Sofian katedraali",
+  "Sofian yliopisto",
+  "Banja Bašin moskeija",
+  "Pyhän Yrjön rotunda",
+  "Serdican areena",
+  "Mineraalikylpylä",
+  "Borisovan puutarha",
+  "Kansalliskulttuuripalatsi"
+ ],
+ "soul": [
+  "Changdeokgung",
+  "Gyeongbokgung",
+  "Jongmyo",
+  "Gwanghwamun",
+  "Insadong",
+  "Bukchonin hanok-kylä",
+  "Jogyesa",
+  "Tapgol-puisto"
+ ],
+ "stgeorges": [
+  "Fort George",
+  "Grenadan kansallismuseo"
+ ],
+ "stjohns": [
+  "Pyhän Johannes Kastajan basilika",
+  "Cabot Tower",
+  "Fort William",
+  "Water Street",
+  "Colonial Building",
+  "The Battery",
+  "Kansallinen sotamuistomerkki",
+  "Anglikaaninen katedraali"
+ ],
+ "suva": [
+  "Thurston Gardens",
+  "Pyhän sydämen katedraali",
+  "Hallintorakennukset",
+  "Valtionpäämiehen talo"
+ ],
+ "sydney": [
+  "Sydneyn oopperatalo",
+  "Sydney Harbour Bridge",
+  "Australian museo",
+  "Pyhän Marian katedraali",
+  "Anzac-muistomerkki",
+  "Hyde Park Barracks",
+  "Sydneyn konservatorio",
+  "Mrs Macquarie's Chair"
+ ],
+ "tabriz": [
+  "Tabrizin basaari",
+  "Azerbaidžanin museo",
+  "Arg",
+  "Saat-torni",
+  "Perustuslakitalo",
+  "Sininen moskeija"
+ ],
+ "taipei": [
+  "Taipei 101",
+  "Chiang Kai-shek -muistosali",
+  "Presidentinlinna",
+  "Lungshan-temppeli",
+  "Kasvitieteellinen puutarha",
+  "Baoan-temppeli",
+  "Pohjoisportti",
+  "Punainen talo"
+ ],
+ "tallinna": [
+  "Nevskin katedraali",
+  "Olevisten kirkko",
+  "Raatihuoneentori",
+  "Paksu Margareeta",
+  "Matkustajasatama",
+  "Virun portti",
+  "Lyhyen jalan torni"
+ ],
+ "tampere": [
+  "Tampereen tuomiokirkko",
+  "Näsinneula",
+  "Museokeskus Vapriikki",
+  "Hämeensilta",
+  "Pyynikin näkötorni",
+  "Finlaysonin tehdasalue",
+  "Tallipiha",
+  "Finlayson"
+ ],
+ "tanger": [
+  "Gran Teatro Cervantes",
+  "Mendoubin residenssi",
+  "Hotelli Continental",
+  "Café Hafa",
+  "Kasbahin palatsi",
+  "Tangerin suurmoskeija",
+  "Pyhän Andreaksen kirkko",
+  "Amerikan lähetystö"
+ ],
+ "taskent": [
+  "Kukeldashin medresa"
+ ],
+ "tbilisi": [
+  "Narikalan linnoitus",
+  "Siionin katedraali",
+  "Anchiskhatin basilika",
+  "Kansallinen kasvitieteellinen puutarha",
+  "Abanotubanin rikkikylpylät",
+  "Metekhin kirkko",
+  "Vapaudenaukio"
+ ],
+ "teheran": [
+  "Golestanin palatsi",
+  "Iranin kansallismuseo",
+  "Sepahsalarin moskeija",
+  "Toopkhanen aukio",
+  "Bagh-e Mellin portti",
+  "Masoudiehin talo",
+  "Teheranin basaari",
+  "Dar al-Fonun"
+ ],
+ "thimphu": [
+  "Simtokhan dzong"
+ ],
+ "timbuktu": [
+  "Djinguereberin moskeija",
+  "Sidi Yahyan moskeija",
+  "Ahmed Baba -instituutti",
+  "Gordon Laingin talo",
+  "René Cailliéen talo",
+  "al-Wangarin kirjasto",
+  "Heinrich Barthin talo",
+  "Sankorén moskeija"
+ ],
+ "tirana": [
+  "Skanderbeg-aukio",
+  "Et'hem Beyn moskeija",
+  "Tiranan pyramidi",
+  "Kokonozin moskeija",
+  "Tiranan kellotorni",
+  "Tiranan linnoitus",
+  "Tabakkien silta",
+  "Rinian puisto"
+ ],
+ "tokio": [
+  "Tokion kansallismuseo",
+  "Uenon puisto",
+  "Sensō-ji",
+  "Uenon asema",
+  "Ueno Tōshō-gū",
+  "Kaminarimon",
+  "Kan'ei-ji",
+  "Hanayashiki"
+ ],
+ "toronto": [
+  "Ontarion kuninkaallinen museo",
+  "Kaupungintalo",
+  "Kensingtonin tori",
+  "University College",
+  "Ontarion taidegalleria",
+  "Elgin ja Winter Garden",
+  "Jääkiekkomuseo",
+  "Rautatieasema"
+ ],
+ "townsville": [
+  "Queens Gardens",
+  "Tobruk Memorial Baths",
+  "St James -katedraali",
+  "School of Arts",
+  "Great Northern Hotel",
+  "Vanha tullitalo",
+  "Tropiikin museo",
+  "Vanha postitalo"
+ ],
+ "tripoli": [
+  "Gurgin moskeija",
+  "Karamanlin moskeija",
+  "Darghutin moskeija",
+  "Marcus Aureliuksen riemukaari",
+  "an-Naqan moskeija",
+  "Vanhankaupungin kellotorni",
+  "Punainen linna"
+ ],
+ "tromssa": [
+  "Jäämerenkatedraali",
+  "Tromssan tuomiokirkko",
+  "Polaria",
+  "Polaarimuseo",
+  "Tromssan silta"
+ ],
+ "tukholma": [
+  "Kuninkaanlinna",
+  "Vasa-museo",
+  "Kaupungintalo",
+  "Skansen",
+  "Riddarholmenin kirkko",
+  "Kustaa III:n ooppera",
+  "Sergelin tori",
+  "Norrström"
+ ],
+ "tunis": [
+  "Zitouna-moskeija",
+  "Bab el Bhar – Merenportti",
+  "Kasbah-moskeija",
+  "Dar Hussein",
+  "Dar Othman",
+  "Dar Lasram"
+ ],
+ "ulanbator": [
+  "Gandantegchinlenin luostari",
+  "Sükhbaatarin aukio",
+  "Choijin Laman temppeli",
+  "Mongolian kansallismuseo",
+  "Rautatieasema",
+  "Bogd Khanin talvipalatsi",
+  "Zaisanin muistomerkki",
+  "Kansallisstadion"
+ ],
+ "vaduz": [
+  "Vaduzin linna",
+  "St. Florinin katedraali",
+  "Liechtensteinin kansallismuseo",
+  "Kunstmuseum Liechtenstein"
+ ],
+ "valletta": [
+  "Pyhän Johanneksen ko-katedraali",
+  "Suurmestarin palatsi",
+  "Auberge de Castille",
+  "Pyhän Elmon linnake",
+  "Yläbarrakan puutarhat",
+  "Piirityskello-muistomerkki"
+ ],
+ "valparaiso": [
+  "Katolinen yliopisto",
+  "Plaza Sotomayor",
+  "Baburizzan palatsi",
+  "Anglikaaninen katedraali",
+  "Valparaíson yliopisto",
+  "Toisinajattelijoiden hautausmaa",
+  "Valparaíson katedraali",
+  "Pyhien sydänten kirkko"
+ ],
+ "vancouver": [
+  "Vancouverin taidegalleria",
+  "Harbour Centre",
+  "Sun Tower",
+  "Orpheum-teatteri",
+  "Hotel Europe",
+  "Pyhän ruusukon katedraali",
+  "Keskuskirjasto",
+  "Sun Yat-senin puutarha"
+ ],
+ "varanasi": [
+  "Kashi Vishwanath -temppeli",
+  "Dhamek-stupa",
+  "Chaukhandi-stupa",
+  "Ramnagarin linnoitus",
+  "Manikarnika Ghat",
+  "Assi Ghat",
+  "Dashashwamedh Ghat",
+  "Durga Kund -temppeli"
+ ],
+ "varsova": [
+  "Kulttuuri- ja tiedepalatsi",
+  "Varsovan linna",
+  "Varsovan kansallismuseo",
+  "Saksin palatsi",
+  "Pyhän ristin kirkko",
+  "Varsovan suuri synagoga",
+  "Aleksanteri Nevskin katedraali",
+  "Kopernikuksen tiedekeskus"
+ ],
+ "vatikaanivaltio": [
+  "Pietarinkirkko",
+  "Sikstuksen kappeli",
+  "Vatikaanin museot",
+  "Pietarinaukio",
+  "Apostolinen palatsi",
+  "Vatikaanin puutarhat"
+ ],
+ "venetsia": [
+  "Dogen palatsi",
+  "Rialton silta",
+  "Canal Grande",
+  "Pyhän Markuksen tori",
+  "La Fenicen oopperatalo",
+  "San Giorgio Maggiore",
+  "Arsenaali",
+  "San Geminianon kirkko"
+ ],
+ "victoria": [
+  "Mont Fleurin kasvitieteellinen puutarha"
+ ],
+ "vientiane": [
+  "Wat Si Saket"
+ ],
+ "vilna": [
+  "Vilnan yliopisto",
+  "Užupis",
+  "Vilnan tuomiokirkko",
+  "Gediminaksen torni",
+  "Vilnan suuri synagoga",
+  "Pyhän Annan kirkko",
+  "Aamuportti"
+ ],
+ "vladivostok": [
+  "Sukellusvene S-56",
+  "Pokrovskin puisto",
+  "GUM-tavaratalo",
+  "Linnoitusmuseo",
+  "Kotkanpesän kukkula",
+  "Funikulaari",
+  "Arsenjevin museo",
+  "Rautatieasema"
+ ],
+ "washington": [
+  "Washington-monumentti",
+  "Thomas Jefferson -kirjastotalo",
+  "Smithsonianin linna",
+  "National Building Museum",
+  "Georgetownin vanha kivitalo",
+  "Kanavanvartijan talo"
+ ],
+ "wellington": [
+  "Basin Reserve",
+  "Wellingtonin museo",
+  "Oriental Bay",
+  "Embassy-teatteri",
+  "Nairn Streetin mökki",
+  "Bolton Streetin hautausmaa",
+  "Circa-teatteri",
+  "Rautatieasema"
+ ],
+ "whitehorse": [
+  "Whitehorsen lentoasema",
+  "SS Klondike",
+  "MacBride-museo",
+  "Riverdale",
+  "Kristuksen katedraali",
+  "Yukonin parlamenttitalo",
+  "Yukonin liikennemuseo",
+  "Beringia-keskus"
+ ],
+ "windhoek": [
+  "Christuskirche",
+  "Alte Feste"
+ ],
+ "winnipeg": [
+  "Saint-Bonifacen katedraali",
+  "Union Station",
+  "Manitoban museo",
+  "Manitoba Hydro Place",
+  "Burton Cummings -teatteri",
+  "Pörssikortteli",
+  "Kanadan ihmisoikeusmuseo",
+  "Manitoban parlamenttitalo"
+ ],
+ "xian": [
+  "Suuri villihanhipagoda",
+  "Shaanxin historiallinen museo",
+  "Anyuan-portti",
+  "Yongning-portti",
+  "Xi’anin rautatieasema",
+  "Suuri moskeija",
+  "Rumpitorni",
+  "Kellotorni"
+ ],
+ "yangon": [
+  "Shwedagon-pagodi",
+  "Sule-pagodi",
+  "Chaukhtatgyin temppeli",
+  "Yangonin keskusasema",
+  "Botataung-pagodi",
+  "Bogyoken markkinat",
+  "Strand-hotelli",
+  "Kandawgyi-järvi ja Karaweik"
+ ],
+ "yaounde": [
+  "Mvog-Betsin zoo-botaaninen puisto",
+  "Mont Fébé",
+  "Mont Eloundem",
+  "Yaoundén kunnallinen järvi"
+ ],
+ "yaren": [
+  "Moquan maanalainen järvi"
+ ],
+ "yellowknife": [
+  "Prince of Walesin pohjoinen perintökeskus",
+  "Wildcat Cafe",
+  "Bank of Toronton hirsimökki",
+  "Weaver & Devoren kauppa",
+  "Ragged Ass Road",
+  "Back Bayn hautausmaa",
+  "Luoteisterritorioiden parlamenttitalo",
+  "Hirsikoulu"
+ ],
+ "zagreb": [
+  "Zagrebin tuomiokirkko",
+  "Taidepaviljonki",
+  "Lotrščakin torni",
+  "Zrinjevac",
+  "Kivinen portti"
+ ]
+}
