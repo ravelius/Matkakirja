@@ -1213,46 +1213,41 @@ export const FOKUSKOHTEET_FRA = [
     lahde: 'Matkakirjan oma teksti · lähteinä Science History Institute, Encyclopedia.com, ACS, Britannica ja Google Arts & Culture '
       + '(tarkistettu 18.11.2026).',
     otsikko: 'Mies, joka punnitsi kaiken',
-    aanikansio: 'lavoisier-1780/v2',
+    // Teksti kirjoitettu uusiksi 22.11.2026 (omistaja 21.11 "ei selkeitä ilman otsikkoa", KK): vanhat äänet (lavoisier-1780/v2) eivät enää
+    // vastaa tekstiä, joten aanikansio ja aanite ovat poissa ja jaksot menevät äänitysjonoon; uutta ei äänitetä (äänitys SEIS).
+    // Lähteet: docs/raportit/lavoisier-pasteur-uusiksi-20261122.md.
     jaksot: [
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-1-jakso1',
         kuva: 'koe',
-        teksti: 'Lavoisierin laboratorio oli Arsenaalin asunnon yhteydessä Pariisissa. Antoine Lavoisier johti '
-          + 'Arsenaalissa ruudin valmistusta ja punnitsi laboratoriossaan kaiken ennen koetta ja sen jälkeen. '
-          + 'Tuloksista hän päätteli, että ainetta on kokeen jälkeen yhtä paljon kuin ennen sitä.',
+        teksti: 'Lavoisierin laboratorio oli Pariisin Arsenaalissa, jossa kemisti Antoine Lavoisier johti 1770-luvulla '
+          + 'ruudin valmistusta. Hänen asuntonsa oli sen vieressä.',
       },
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-2-jakso2',
         kuva: 'koe',
+        teksti: 'Lavoisier punnitsi kaiken ennen koetta ja sen jälkeen. Tuloksista hän päätteli, että ainetta on '
+          + 'kokeen jälkeen yhtä paljon kuin ennen sitä. Hän huomasi myös, että palaessa aine yhtyy yhteen ilman '
+          + 'kaasuista, jonka hän nimesi hapeksi.',
+      },
+      {
+        osa: 'tapahtuma',
+        kuva: 'david',
         teksti: 'Vuonna 1771 Lavoisier meni naimisiin Marie-Annen kanssa. Marie-Anne oppi englantia ja käänsi '
-          + 'ulkomaisia tutkimuksia ranskaksi. Lavoisier huomasi kokeissaan, että palaessa aine yhtyy ilman '
-          + 'osaan, jonka hän nimesi hapeksi.',
+          + 'ulkomaisia tutkimuksia ranskaksi. Vuonna 1788 Jacques-Louis David maalasi heistä muotokuvan, ja '
+          + 'vuonna 1789 ilmestyi Lavoisierin oppikirja, johon Marie-Anne piirsi laitteiden kuvat.',
         vuodet: [
           { vuosi: '1771', selite: 'naimisiin', kohta: 'Vuonna 1771' },
-        ],
-      },
-      {
-        osa: 'tapahtuma',
-        aanite: 'kertoja-3-jakso3',
-        kuva: 'david',
-        teksti: 'Vuonna 1788 Jacques-Louis David maalasi Lavoisierista ja Marie-Annesta muotokuvan. Marie-Annen '
-          + 'työ näkyi myös oppikirjassa: vuonna 1789 ilmestyneeseen Lavoisierin oppikirjaan hän piirsi '
-          + 'laitteiden kuvat.',
-        vuodet: [
           { vuosi: '1788', selite: 'Davidin muotokuva', kohta: 'Vuonna 1788' },
           { vuosi: '1789', selite: 'oppikirja', kohta: 'vuonna 1789' },
         ],
       },
       {
         osa: 'tanaan',
-        aanite: 'kertoja-4-jakso4',
         kuva: 'valineet',
-        teksti: 'Lavoisier oli kuulunut vanhan hallinnon veronkantajiin. Vallankumouksen tuomioistuin tuomitsi '
-          + 'hänet kuolemaan, ja hänet mestattiin toukokuun 8. päivänä 1794. Lavoisierin laboratorion '
-          + 'välineitä on nykyään Arts et Métiers -museossa Pariisissa.',
+        teksti: 'Lavoisier oli kuulunut ennen vallankumousta yhtiöön, joka kantoi veroja valtiolle. Vallankumouksen '
+          + 'tuomioistuin tuomitsi hänet kuolemaan entisenä veronkantajana, ja hänet mestattiin toukokuun 8. päivänä '
+          + '1794. Hänen laboratorionsa välineitä on nykyään Arts et Métiers -museossa Pariisissa.',
         vuodet: [
           { vuosi: '1794', selite: 'Lavoisier mestattiin', kohta: 'päivänä 1794' },
         ],
@@ -1342,54 +1337,48 @@ export const FOKUSKOHTEET_FRA = [
     lahde: 'Matkakirjan oma teksti · lähteinä Institut Pasteur, École normale supérieure, Carl Zimmer (NYT) '
       + 'ja Encyclopædia Universalis (avatut sivut, tarkistettu 18.11.2026).',
     otsikko: 'Pullot, jotka pysyivät kirkkaina',
-    aanikansio: 'pasteur-1862/v2',
+    // Teksti kirjoitettu uusiksi 22.11.2026 (omistaja 21.11, KK): vanhat äänet (pasteur-1862/v2) eivät enää vastaa tekstiä, joten
+    // aanikansio ja aanite ovat poissa ja jaksot menevät äänitysjonoon; uutta ei äänitetä (äänitys SEIS).
+    // Lähteet: docs/raportit/lavoisier-pasteur-uusiksi-20261122.md.
     jaksot: [
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-1-jakso1',
         kuva: 'piha',
-        teksti: 'Pasteurin laboratorio oli École normale supérieuren tiloissa rue d\'Ulmilla Pariisissa. Louis '
-          + 'Pasteur tuli kouluun vuonna 1857 tieteellisten opintojen johtajaksi.',
+        teksti: 'Pasteurin laboratorio oli École normale supérieure -korkeakoulun tiloissa rue d\'Ulmilla. '
+          + 'Kemisti Louis Pasteur tuli kouluun vuonna 1857 tieteellisten opintojen johtajaksi.',
         vuodet: [
           { vuosi: '1857', selite: 'tulee kouluun', kohta: 'vuonna 1857' },
         ],
       },
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-2-jakso2',
         kuva: 'pullo',
-        teksti: 'Pasteurin vastustaja Félix Pouchet uskoi, että elämä voi syntyä itsestään mätänevästä aineesta. '
-          + 'Tiedeakatemia oli luvannut palkinnon sille, joka ratkaisee kiistan kokeilla.',
+        teksti: 'Tuohon aikaan kiisteltiin siitä, voiko elämä syntyä itsestään mätänevästä aineesta. Pasteurin '
+          + 'vastustaja Félix Pouchet uskoi, että voi. Tiedeakatemia lupasi palkinnon kiistan kokeelliselle ratkaisijalle.',
       },
       {
         osa: 'tapahtuma',
-        aanite: 'kertoja-3-jakso3',
         kuva: 'pullo',
-        teksti: 'Pasteur keitti lientä lasipulloissa, joiden kaula oli taivutettu joutsenen kaulan muotoon. Ilma '
-          + 'pääsi pulloon, mutta pöly jäi mutkaan, ja liemi pysyi kirkkaana. Vuonna 1860 hän vei liemipulloja '
-          + 'jopa Alppien jäätikölle, jossa ilmassa oli vain vähän pölyä.',
+        teksti: 'Pasteur keitti lientä pulloissa, joiden kaula oli joutsenkaulan muotoinen. Ilma pääsi '
+          + 'pulloon, mutta pöly ja mikrobit jäivät mutkaan, ja liemi pysyi kirkkaana. Vuonna 1860 hän avasi pulloja '
+          + 'Alppien jäätiköllä, jossa pölyä oli vähän: lähes kaikki pysyivät kirkkaina.',
         vuodet: [
           { vuosi: '1860', selite: 'pullot jäätiköllä', kohta: 'Vuonna 1860' },
         ],
       },
       {
         osa: 'kaanne',
-        aanite: 'kertoja-4-jakso4',
         kuva: 'maalaus',
-        teksti: 'Pasteur voitti kiistan ja julkaisi tuloksensa 1860-luvun alussa. Hän osoitti myös, että käyminen '
-          + 'on elävien mikrobien työtä. Viinin tauteja hän torjui kuumentamalla viiniä, ja keksinnölle '
-          + 'haettiin patentti vuonna 1865. Menetelmää kutsutaan pastöroinniksi.',
-        vuodet: [
-          { vuosi: '1865', selite: 'pastörointipatentti', kohta: 'vuonna 1865' },
-        ],
+        teksti: 'Pasteur voitti kiistan ja julkaisi tuloksensa 1860-luvun alussa: mikrobit tulevat ilman mukana '
+          + 'eivätkä synny itsestään. Hän osoitti myös käymisen elävien mikrobien työksi.',
       },
       {
         osa: 'tanaan',
-        aanite: 'kertoja-5-jakso5',
         kuva: 'ens',
-        teksti: 'Vuonna 1888 avattiin Institut Pasteur, joka kantaa hänen nimeään. École normale supérieure '
-          + 'toimii yhä rue d\'Ulmilla Latinalaiskorttelissa.',
+        teksti: 'Hän torjui viinin tauteja kuumentamalla viiniä, ja siitä haettiin patentti vuonna 1865. '
+          + 'Menetelmää kutsutaan pastöroinniksi. Vuonna 1888 avattiin Institut Pasteur, joka kantaa hänen nimeään.',
         vuodet: [
+          { vuosi: '1865', selite: 'pastörointipatentti', kohta: 'vuonna 1865' },
           { vuosi: '1888', selite: 'Institut Pasteur', kohta: 'Vuonna 1888' },
         ],
       },
