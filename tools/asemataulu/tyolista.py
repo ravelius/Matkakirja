@@ -241,8 +241,9 @@ def tarkista(tl):
     tyossa = {}
     for r in tl["rivit"]:
         if isinstance(r, dict) and r.get("tekija") and str(r.get("tila", "")) == "työn alla":
-            tyossa.setdefault(str(r["tekija"]), []).append(str(r.get("otsikko", ""))[:40])
+            tyossa.setdefault(str(r["tekija"]), []).append((r.get("ts") or 0, str(r.get("otsikko", ""))[:40]))
     for t, o in sorted(tyossa.items()):
+        o = [x[1] for x in sorted(o, key=lambda x: x[0])]  # vanhin ts ensin = nykyinen työ (Tarkastaja 19.4x)
         if len(o) > 1:
             virheet.append("tekijällä %s on jo työn alla %s (%d riviä, enintään 1: %s): käytä --nyt tai valmis/tehty/este ensin"
                            % (t, o[0], len(o), " | ".join(o)))

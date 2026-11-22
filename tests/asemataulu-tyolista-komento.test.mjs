@@ -328,7 +328,7 @@ test('portti (c): jono --tila "työn alla" tekijälle, jolla on jo työ, hylät�
   const e = sha(k);
   const r = aja(k, 'jono', 'Jonossa tekstillä', '--tila', 'työn alla');
   assert.equal(r.status, 1);
-  assert.match(r.stdout, /tekijällä PK on jo työn alla[\s\S]*käytä --nyt tai valmis\/tehty\/este ensin/);
+  assert.match(r.stdout, /tekijällä PK on jo työn alla K3 Sauma[\s\S]*käytä --nyt tai valmis\/tehty\/este ensin/);
   assert.equal(sha(k), e);
 });
 
