@@ -3593,44 +3593,6 @@ export const NAHTAVYYSJUTUT = {
       ],
       lahde: 'Wikipedia',
     },
-    'Westminsterin palatsi': {
-      aika: '1840–1870',
-      teksti: 'Kuninkaat asuivat Westminsterissä jo ennen normannien valloitusta, ja '
-          + 'palatsin vanhin osa, Westminster Hall, valmistui 1099. Parlamentti kokoontui '
-          + 'vanhan palatsin saleissa ja kappeleissa: alahuone istui Pyhän Stefanuksen '
-          + 'kappelissa, jonka seinämaalaukset oli peitetty puupaneeleilla.'
-        + '\n\n'
-        + 'Lokakuussa 1834 palatsin uuneissa poltettiin vanhoja lovipuita eli puisia kuittikeppejä, '
-          + 'joihin oli vuosisatojen ajan veistetty lovia kirjanpidoksi. Uunit kuumenivat '
-          + 'liikaa, ja lähes koko palatsi paloi. Joen rannalla tulipaloa katselivat '
-          + 'tuhannet ihmiset, myös taidemaalari William Turner.'
-        + '\n\n'
-        + 'Palosta säilyi Westminster Hall. Uuden palatsin suunnitteli Charles Barry ja '
-          + 'sen goottilaiset yksityiskohdat Augustus Pugin, ja rakennustyöt kestivät '
-          + 'noin kolmekymmentä vuotta. Pyhän Stefanuksen kappelista on jäljellä enää '
-          + 'alakerran krypta.',
-      vuodet: [
-        { kohta: 'valmistui 1099', vuosi: '1099', selite: 'Hall valmistui' },
-        { kohta: 'Lokakuussa 1834', vuosi: '1834', selite: 'palatsi paloi' },
-      ],
-      kuvat: [
-        {
-          tiedosto: 'Palace of Westminster seen from the north bank of the Thames, London.jpg',
-          lyhyt: 'Westminsterin palatsi rakennettiin uudelleen vuoden 1834 palon jälkeen.',
-          selite: 'Westminsterin palatsi Thamesin pohjoisrannalta; nykyinen palatsi '
-            + 'rakennettiin vuoden 1834 palon jälkeen.',
-          lahde: 'Christian David, Wikimedia Commons (CC BY-SA 4.0)',
-        },
-        {
-          tiedosto: 'Print of Houses of Parliament before 1834 Fire.jpg',
-          lyhyt: 'Vanha parlamenttitalo ennen vuoden 1834 paloa.',
-          selite: 'Vanhan Westminsterin palatsin parlamenttirakennukset ennen lokakuun 1834 '
-            + 'tulipaloa.',
-          lahde: 'J. Shury & Son, Wikimedia Commons (Public domain)',
-        },
-      ],
-      lahde: 'Wikipedia',
-    },
     'Westminster Bridge': {
       aika: '1862',
       teksti: 'Vuosisatoja Lontoon keskustan ainoa silta oli London Bridge, ja '
