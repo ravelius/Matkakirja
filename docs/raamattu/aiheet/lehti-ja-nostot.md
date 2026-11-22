@@ -9,7 +9,7 @@ SÄÄNNÖT:
 4. Teksti 3–5 virkettä; laajassa ingressi ja 160–240 sanaa. [R-2.146] [R-2.11]
 5. Jokaisella nostolla on Pulun kysymykset; testi vaatii ne. Kolmasosassa maan nostoista on visa, jonka vastaus on noston tekstissä; vihreä Visa-nappi avaa sen. [R-2.218] [P-261113-10] [P-261117-118]
 6. Noston kuvien säännöt (kuvat, eläinkuva, kuvat kartalla): → kortti noston-kuvat. [P-261117-119]
-7. Nosto alkaa kertojan äänellä paikan nimellä; isoisä vain, jos hänen havaintonsa ulkonäöstä 1873 tuo lisää, ei pohdintoja. [P-261117-90] [P-261122-32]
+7. Nosto on vain kertojan jaksot: ei nimiriviä, esittelyä eikä isoisää; paikan nimi jakson 1 lauseessa. [P-261119-32] [P-261122-39]
 8. Historian hetki: katsoja paikalla, lähi- ja kaukokuva, teksti alkaa ihmisen kokemuksesta; keksitty minitarina merkitään. [R-2.13]
 9. Maassa 2–3 todellista skandaalia, ei verta eikä nykyihmisten yksityisasioita. [R-2.11] [R-2.12]
 10. Nostoja: EU-maa 40–50, pieni ≥15, muu Eurooppa 30; luontoa, historiaa, kulttuuria, ruokaa ja tekniikkaa. [R-11.15]
