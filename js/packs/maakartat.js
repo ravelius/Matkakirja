@@ -6098,7 +6098,8 @@ export const KAUPUNKIKARTAT = {
        * (Kensingtonin neljä; tests/karttareunus.test.mjs), koska verkon lehti ei piirrä niitä (ei miniatyyriä eikä numeroympyrää).
        */
       { nimi: 'Westminster Abbey', tagi: 'uskonnot', lat: 51.499406, lon: -0.127429, wiki: 'Westminster Abbey', kyltti3d: true },
-      { nimi: 'Westminsterin palatsi', tagi: 'historia', lat: 51.4995, lon: -0.1248, wiki: 'Westminsterin palatsi', kyltti3d: true },
+      // Liitetty nostoon (SK 22.11.2026, Pariisin malli): palatsin pisteen napautus avaa Vanha Westminsterin palatsi -noston (hahmotelma-westminster-vanha).
+      { nimi: 'Westminsterin palatsi', tagi: 'historia', lat: 51.4995, lon: -0.1248, wiki: 'Westminsterin palatsi', kyltti3d: true, nosto: 'hahmotelma-westminster-vanha' },
       { nimi: 'Westminster Bridge', tagi: 'historia', lat: 51.50076, lon: -0.1199, wiki: 'Westminsterin silta', kyltti3d: true },
       { nimi: 'Cutty Sark', tagi: 'tiede', lat: 51.482834, lon: -0.009572, wiki: 'Cutty Sark', kyltti3d: true },
       { nimi: 'Lontoon Tower', tagi: 'historia', lat: 51.5081, lon: -0.0762, wiki: 'Lontoon Tower', kyltti3d: true },
