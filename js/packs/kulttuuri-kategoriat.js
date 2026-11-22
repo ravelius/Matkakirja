@@ -120,8 +120,8 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           ampari: 'herokoe/hero-lontoo-st-pauls.jpg',
-          lyhyt: 'Christopher Wrenin St Paulin katedraali valmistui 1710 Lontoon suurpalon raunioille.',
-          selite: 'Christopher Wrenin St Paulin katedraali valmistui '
+          lyhyt: 'Christopher Wrenin Pyhän Paavalin katedraali valmistui 1710 Lontoon suurpalon raunioille.',
+          selite: 'Christopher Wrenin Pyhän Paavalin katedraali valmistui '
             + '1710 Lontoon suurpalon raunioille ja hallitsi kaupungin '
             + 'siluettia yli kaksisataa vuotta.',
           lahde: 'Matkakirjan havainnekuva',
