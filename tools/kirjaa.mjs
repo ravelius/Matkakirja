@@ -367,6 +367,10 @@ if (komento === 'hae') {
   const vvkkpp = `${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
   const n = Math.max(0, ...paatokset().filter((x) => x.tunnus.startsWith(`P-${vvkkpp}-`)).map((x) => +x.tunnus.split('-')[2] || 0)) + 1; // suurin + 1: poistettu tupla ei toista numeroa (PT 22.11.)
   const tunnus = `P-${vvkkpp}-${n}`;
+  // Tuplaesto (KK 22.11.2026 klo 23.40): numero ei saa olla missään lokitiedostossa, ei edes muotoa rikkovalla rivillä.
+  const pk = join(R, 'paatokset');
+  const varattu = existsSync(pk) && readdirSync(pk).find((x) => readFileSync(join(pk, x), 'utf8').includes(`[${tunnus}]`));
+  if (varattu) kuolema(`HYLÄTTY: ${tunnus} on jo tiedostossa paatokset/${varattu}; PT selvittää ennen uutta kirjausta`);
   const teksti = sanat.join(' ');
   let j = null, y = null;
   if (nimi && toisto) kuolema('anna joko --pysyva (uusi ydin) tai --toisto S-nn, ei molempia');
