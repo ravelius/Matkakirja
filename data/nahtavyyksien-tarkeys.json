@@ -2,8 +2,8 @@
  "_selite": "NÄHTÄVYYKSIEN TÄRKEYSJÄRJESTYS (SK 22.11.2026; omistajan pyyntö 22.11. 01.28, KK 11.43 ja 12.43): kaupunki → enintään 8 kohdetta tärkeimmästä alkaen, nimi = kohdekartan kohteen nimi (maakartat.js, sama avain kuin <kaupunki>:<nimi> Kohdenostot/sijainnit.json:issa). Tärkeys = kohteen Wikidata-kohteen Wikipedian kielipainosten määrä (tools/sisalto/tarkeys.mjs, välimuisti data/nahtavyyksien-sivustolinkit.json); väärät tunnisteet (ihminen, asutus, yliopisto) hylätään; yksi kohde per tunniste; tasapisteissä ja tunnisteettomilla kartan järjestys; tarinapaikat, kadonneet ja tyypit henkilö/ilmiö/esine pois. KK:n käsin-ohitus (data/nahtavyyksien-tarkeys-ohitus.json) voittaa lasketun. Kierroksen kaupungit (pariisi, lontoo, amsterdam, wien, rooma) eivät ole tässä: niiden järjestys on Resources/Kaupunkikierrokset.json.",
  "abudhabi": [
   "Etihad Towers",
-  "Qasr Al Hosn",
   "Qasr Al Watan",
+  "Qasr Al Hosn",
   "Emirates Palace"
  ],
  "abuja": [
@@ -136,9 +136,9 @@
   "Defensores del Chacon stadion",
   "Asunciónin katedraali",
   "Museo Memoria de la Ciudad",
-  "Ateneo Paraguayo",
   "Chacaritan stadion",
   "Kaupunginteatteri",
+  "Ateneo Paraguayo",
   "Kansallinen taidemuseo"
  ],
  "ateena": [
@@ -416,13 +416,13 @@
  ],
  "chicago": [
   "Willis Tower",
-  "Haymarketin aukio",
   "Taideinstituutti",
   "Hull House",
   "Chicago Theatre",
   "Kulttuurikeskus",
   "Merchandise Mart",
-  "Marquette Building"
+  "Marquette Building",
+  "Haymarketin aukio"
  ],
  "chisinau": [
   "Ciuflea-luostari",
@@ -539,9 +539,9 @@
   "Qatarin kansallismuseo"
  ],
  "dubai": [
-  "Dhow-satama",
   "Al Fahidin linnoitus",
   "Kultasuuk",
+  "Dhow-satama",
   "Al Shindagha",
   "Abra-laiturit",
   "Bastakian kaupunginosa",
@@ -864,8 +864,8 @@
  "juba": [
   "Juban stadion",
   "Pyhän Teresan katedraali",
-  "Nyakuron kulttuurikeskus",
-  "Juban Niilin silta"
+  "Juban Niilin silta",
+  "Nyakuron kulttuurikeskus"
  ],
  "kabul": [
   "Baburin puutarhat",
@@ -1282,11 +1282,11 @@
   "Saint-Charlesin asema"
  ],
  "maseru": [
-  "Lesothon parlamenttirakennus",
   "Setsoton stadion",
   "Our Lady of Victories -katedraali",
   "Lesothon valtionkirjasto ja -arkisto",
-  "Basotho Hat Shop"
+  "Basotho Hat Shop",
+  "Lesothon parlamenttirakennus"
  ],
  "masqat": [
   "Al Alamin palatsi",
@@ -1525,14 +1525,14 @@
   "Satohuoneiston talo"
  ],
  "nuuk": [
-  "Inatsisartut",
   "Grönlannin kansallismuseo",
   "Nuukin katedraali",
   "Grönlannin kansalliskirjasto",
   "Katuaq",
   "Hans Egeden talo",
   "Nuukin taidemuseo",
-  "Kalaaliaraq-tori"
+  "Kalaaliaraq-tori",
+  "Inatsisartut"
  ],
  "odessa": [
   "Potjomkinin portaat",
@@ -1675,11 +1675,11 @@
   "Sagrado Coração de Jesus -katedraali"
  ],
  "portvila": [
-  "Vanuatun parlamenttitalo",
   "Kormanin stadion",
   "Vanuatun kulttuurikeskus",
   "Independence Park",
-  "Pyhän sydämen katedraali"
+  "Pyhän sydämen katedraali",
+  "Vanuatun parlamenttitalo"
  ],
  "praha": [
   "Prahan linna",
@@ -2155,9 +2155,9 @@
   "Kaupungintalo",
   "Skansen",
   "Riddarholmenin kirkko",
-  "Kustaa III:n ooppera",
   "Sergelin tori",
-  "Norrström"
+  "Norrström",
+  "Kustaa III:n ooppera"
  ],
  "tunis": [
   "Zitouna-moskeija",

@@ -5960,7 +5960,7 @@
   {
    "id": "dubai:Dhow-satama",
    "nimi": "Dhow-satama",
-   "qid": "Q171799",
+   "qid": null,
    "lat": 25.2671,
    "lon": 55.3056,
    "lahde": "kartan piste (Wikidatassa ei koordinaattia / artikkelia ei löytynyt)",

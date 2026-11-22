@@ -5,6 +5,7 @@
  *
  * Käyttö:  node tools/sisalto/tarkeys.mjs [--hae] [--raportti <polku.md>]
  *   --hae        hakee Wikidatan tiedot (sivustolinkit ja luokittelu) välimuistiin data/nahtavyyksien-sivustolinkit.json
+ *   --luokat     hakee vain luokkien P279-ketjut olemassa olevalle välimuistille (tyyppitarkistus)
  *   --raportti   kirjoittaa kaupunkitaulukon ja tarkistuslistat markdowniksi
  *
  * Menetelmä (kirjattu myös tulostiedoston _selite-kenttään):
@@ -14,7 +15,8 @@
  *      data/kohdekartat-sijainnit.json tai data/kohdetunnisteet.json. TUNNISTEEN TARKISTUS (Tarkastaja 22.11.): tunniste
  *      hylätään (kohde kuin tunnisteeton), jos Wikidatan kohde on ihminen (P31 = Q5 tai syntymäaika P569), asutus tai
  *      muu paikka, jolla on väkiluku (P1082) tai yliopisto/korkeakoulu; hylätyistä lasketaan luku ja ne luetellaan
- *      raportissa (virhe on kohdetunnisteissa, KS korjaa). Kohde, jonka luku on yli 2 × kaupungin seuraavan,
+ *      raportissa (virhe on kohdetunnisteissa, KS korjaa). TYYPPITARKISTUS (KK 22.11.): lisäksi hylätään tunniste, jonka P31-luokan
+ *      P279-ylä-ketju ei osu paikka-/rakennelma-/laitosjuuriin (SALLITUT_JUURET; esim. Q171799 dhow = alustyyppi). Kohde, jonka luku on yli 2 × kaupungin seuraavan,
  *      luetellaan raportissa epäiltynä.
  *   3. Yksi kohde per tunniste per kaupunki (kaksoiskohteet, esim. Tivoli ja Tivolin portti): ylempi järjestyksessä jää;
  *      tunnisteettomilla sama nimi normalisoituna. Kartan kaksoiskappaleet raportissa KS:lle.
@@ -40,6 +42,44 @@ const UA = 'Matkakirja-sisaltokirjuri/1.0 (https://matkakirja.app; nahtavyyksien
 const KIERROS = ['pariisi', 'lontoo', 'amsterdam', 'wien', 'rooma'];
 const POIS_TYYPIT = new Set(['henkilo', 'ilmio', 'esine']);
 const YLIOPISTOT = new Set(['Q3918', 'Q875538', 'Q902104', 'Q38723']); // yliopisto, julkinen, yksityinen, korkeakoulu
+// Sallitut tyyppijuuret (TYYPPITARKISTUS, KK 22.11. 15.xx): kohteen P31-luokan P279-ketjun (alaluokka-ylöspäin) täytyy osua
+// johonkin näistä, muuten tunniste hylätään (esim. Q171799 'dhow' = alustyyppi, ei paikka). Lista on tarkoituksella laaja
+// (paikka, rakennelma, alue, laitos, luonto), mutta ei sisällä alus-, esine-, ilmiö-, teos-, tapahtuma- tai henkilötyyppejä.
+const SALLITUT_JUURET = new Set([
+  'Q618123',   // maantieteellinen kohde
+  'Q2221906',  // maantieteellinen sijainti
+  'Q811979',   // rakennelma (architectural structure)
+  'Q41176',    // rakennus
+  'Q8205328',  // keinotekoinen fyysinen rakenne
+  'Q839954',   // arkeologinen kohde
+  'Q570116',   // matkailunähtävyys
+  'Q2065736',  // kulttuuriperintökohde
+  'Q4989906',  // muistomerkki
+  'Q15642541', // ihmisen muokkaama alue
+  'Q56061',    // hallinnollinen aluejaotus
+  'Q33506',    // museo
+  'Q24354',    // teatteri
+  'Q22698',    // puisto
+  'Q174782',   // aukio
+  'Q2977',     // katedraali
+  'Q16560',    // palatsi
+  'Q16970',    // kirkkorakennus
+  'Q32815',    // moskeija
+  'Q5393308',  // buddhalainen temppeli
+  'Q44539',    // temppeli
+  'Q39614',    // hautausmaa
+  'Q132510',   // tori (market)
+  'Q37654',    // tori (market, toinen kohde)
+  'Q7075',     // kirjasto (kansalliskirjasto jne. alaluokkina)
+  'Q3918',     // korkeakoulu/yliopisto (oikean tunnisteen yliopisto on paikka; väärän tunnisteen hylkää vaara(): nimi ei ole yliopisto)
+  'Q875538',   // julkinen yliopisto
+  'Q902104',   // yksityinen yliopisto
+  'Q38723',    // korkeakoulu
+  'Q62079009', // yliopiston osakorkeakoulu (constituent college; Trinity College, University College)
+  'Q3354859',  // collegiate university
+  'Q2434238',  // perintökohde (heritage; kohteen nimi on rakennus: Saltan cabildo, Santarémin kirkko ja museo; KK 22.11. 16.27 a)
+  'Q483110',   // stadion
+]);
 const MAX = 8;
 const tauko = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -88,9 +128,47 @@ async function hae(qidit) {
   return out;
 }
 
+/** Hakee luokkien P279-ylä-ketjut (BFS, enintään 12 tasoa); palauttaa {luokka: [esivanhemmat…]}. */
+async function haeLuokat(luokat) {
+  const vanhemmat = {}; // luokka → suorat P279-vanhemmat
+  let jono = [...new Set(luokat)];
+  for (let taso = 0; taso < 12 && jono.length; taso++) {
+    const seuraava = new Set();
+    for (let i = 0; i < jono.length; i += 50) {
+      const osa = jono.slice(i, i + 50);
+      const url = `https://www.wikidata.org/w/api.php?format=json&maxlag=5&action=wbgetentities&props=claims&ids=${osa.join('|')}`;
+      let vastaus;
+      for (let yritys = 0; yritys < 8; yritys++) {
+        const r = await fetch(url, { headers: { 'User-Agent': UA } });
+        const j = r.ok ? await r.json() : null;
+        if (j && j.error && j.error.code === 'maxlag') { await tauko(5000); continue; }
+        if (j && j.entities) { vastaus = j; break; }
+        await tauko(2000 * (yritys + 1));
+      }
+      if (!vastaus) throw new Error(`luokkahaku epäonnistui ${osa[0]}…`);
+      for (const [q, e] of Object.entries(vastaus.entities)) {
+        vanhemmat[q] = ((e.claims || {}).P279 || []).map((x) => x.mainsnak?.datavalue?.value?.id).filter(Boolean);
+        for (const v of vanhemmat[q]) if (!(v in vanhemmat)) seuraava.add(v);
+      }
+      await tauko(300);
+    }
+    jono = [...seuraava].filter((q) => !(q in vanhemmat));
+  }
+  const ulos = {};
+  for (const q of Object.keys(vanhemmat)) {
+    const nahty = new Set([q]); const pino = [q];
+    while (pino.length) for (const v of vanhemmat[pino.pop()] || []) if (!nahty.has(v)) { nahty.add(v); pino.push(v); }
+    ulos[q] = [...nahty];
+  }
+  return ulos;
+}
+
 /** Väärä tunniste: Wikidatan kohde on ihminen, asutus (väkiluku) tai yliopisto (paitsi kun kohde itse on yliopisto). */
 function vaara(t, nimi) {
   if (!t) return null;
+  if (LUOKAT && t.p31.length && !t.p31.some((c) => (LUOKAT[c] || [c]).some((a) => SALLITUT_JUURET.has(a)))) {
+    return `väärä tyyppi (${t.p31.join(',')}: ei paikka eikä rakennelma)`;
+  }
   if (t.p31.includes('Q5') || t.synt) return 'henkilö';
   if (t.asuk) return 'asutus tai alue (väkiluku)';
   if (t.p31.some((x) => YLIOPISTOT.has(x)) && !/yliopisto|korkeakoulu/i.test(nimi)) return 'yliopisto (kohde ei ole yliopisto nimeltään)';
@@ -100,15 +178,26 @@ function vaara(t, nimi) {
 const qid = qidTaulu();
 const kaupungit = Object.keys(KAUPUNKIKARTAT).filter((k) => !KIERROS.includes(k)).sort();
 
-if (process.argv.includes('--hae')) {
-  const kaikki = new Set();
-  for (const kaup of kaupungit) for (const { k } of ehdokkaat(kaup)) { const q = qid.get(`${kaup}:${k.nimi}`); if (q) kaikki.add(q); }
-  const tiedot = await hae([...kaikki]);
-  fs.writeFileSync(VALIMUISTI, JSON.stringify({ _selite: 'Wikidata-kohteen tiedot: n = Wikipedian kielipainosten (sitelinks) määrä, p31 = luokat, p576 = purettu/lakkautettu (vuosi), asuk = väkiluku (P1082), synt = syntymäaika (P569); haettu tools/sisalto/tarkeys.mjs --hae', pvm: '22.11.2026', tiedot }, null, 1) + '\n');
-  console.log(`haettu ${Object.keys(tiedot).length} tunnistetta`);
+let LUOKAT = null; // luokka → P279-esivanhemmat (välimuistissa)
+if (process.argv.includes('--hae') || process.argv.includes('--luokat')) {
+  let tiedot0;
+  if (process.argv.includes('--hae')) {
+    const kaikki = new Set();
+    for (const kaup of kaupungit) for (const { k } of ehdokkaat(kaup)) { const q = qid.get(`${kaup}:${k.nimi}`); if (q) kaikki.add(q); }
+    tiedot0 = await hae([...kaikki]);
+    console.log(`haettu ${Object.keys(tiedot0).length} tunnistetta`);
+  } else tiedot0 = JSON.parse(fs.readFileSync(VALIMUISTI, 'utf8')).tiedot;
+  const p31t = [...new Set(Object.values(tiedot0).flatMap((t) => t.p31))];
+  const kaikkiLuokat = await haeLuokat(p31t);
+  const luokat = Object.fromEntries(p31t.map((c) => [c, kaikkiLuokat[c]])); // vain kohteiden omat P31-luokat
+  console.log(`haettu ${p31t.length} luokan yläketjut`);
+  const rivi = (o) => '{\n' + Object.entries(o).map(([k, v]) => `${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n') + '\n}';
+  fs.writeFileSync(VALIMUISTI, JSON.stringify({ _selite: 'Wikidata-kohteen tiedot: n = Wikipedian kielipainosten (sitelinks) määrä, p31 = luokat, p576 = purettu/lakkautettu (vuosi), asuk = väkiluku (P1082), synt = syntymäaika (P569); luokat = P31-luokan P279-esivanhemmat (tyyppitarkistus); haettu tools/sisalto/tarkeys.mjs --hae | --luokat', pvm: '22.11.2026', tiedot: tiedot0, luokat: '@@L@@' }, null, 1).replace('"@@L@@"', rivi(luokat)) + '\n');
 }
 
-const tiedot = JSON.parse(fs.readFileSync(VALIMUISTI, 'utf8')).tiedot;
+const valimuisti = JSON.parse(fs.readFileSync(VALIMUISTI, 'utf8'));
+const tiedot = valimuisti.tiedot;
+LUOKAT = valimuisti.luokat || null;
 const ohitus = fs.existsSync(OHITUS) ? JSON.parse(fs.readFileSync(OHITUS, 'utf8')) : {};
 const norm = (s) => String(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 const tulos = {
