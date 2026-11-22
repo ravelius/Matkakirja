@@ -1,6 +1,6 @@
 # kaupungit · vastuu KS · tarkistettu 22.11.2026
 
-TAVOITE: Kaupungin tunnistaa tavallisista taloista; kirkko, asema ja palatsi näyttävät siltä mitä ovat. Kaukaa rauhallinen lämmin kuvakartta. Uusi kaupunki samalla koneella.
+TAVOITE: Kaupungin tunnistaa tavallisista taloista; kirkko, asema ja palatsi näyttävät siltä mitä ovat. Kaukaa rauhallinen lämmin kuvakartta.
 
 SÄÄNNÖT:
 1. Kaupungit koodilla: talokone taloille, tyyppimallit merkkirakennuksille, tunnetuimmat yksitellen. Uusia Tripo-/Codex-malleja vain omistajan sanalla; tehdyt jäävät. [P-261109-2] [P-261111-13]
@@ -15,7 +15,7 @@ SÄÄNNÖT:
 10. Jokaisen maan pääkaupunki on oma kokoelma, ei pysäkki eikä reitti; napautus avaa maakortin. Maa ilman pelikaupunkia näyttää pääkaupunkinsa aina. [R-1.13]
 11. Minivaltiot: lippu, perustiedot ja lyhyt esittely, ei maalehteä. Pääkaupunkien kuvat Commonsista. [R-1.13]
 12. Jerusalemilla ei pääkaupunkipistettä; Israelin kortti mainitsee hallinnon paikan kuten Ramallahin Palestiinalle, ilman kannanottoa. [R-1.13]
-13. Nyt vain Pariisi, mahdollisimman hieno, fotorealistisempi, kävely (nappi kohtaan ja takaisin), Seine alas; muut myöhemmin. 3D-talot elävästä kartasta, tarkkuus etäisyyden mukaan. [P-261114-5] [P-261117-54] [P-261117-108] [P-261122-46] [P-261122-48] [P-261122-49]
+13. Nyt vain Pariisi, mahdollisimman hieno, fotorealistisempi, kävely (nappi kohtaan ja takaisin), Seine alas, ihmiset kaduille; muut myöhemmin. 3D-talot elävästä kartasta, tarkkuus etäisyyden mukaan. [P-261114-5] [P-261117-54] [P-261117-108] [P-261122-46] [P-261122-48] [P-261122-49] [P-261122-51]
 14. Kaupungin isoisän (n. 250 merkkiä, kuva) ja pulun (n. 150) tekstit mallilla suunnitelmat/20261111-pariisin-tekstit-lopulliset.md: SK luonnostelee, KK lukee, omistajalle lista. [P-261115-1]
 
 EI VIKA:
