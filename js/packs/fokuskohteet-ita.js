@@ -1029,11 +1029,12 @@ export const FOKUSKOHTEET_ITA = [
     otsikko: 'Trevi 1762 — lähde, jonka kolikot ruokkivat',
     jaksot: [
       {
-        // Ei kuvaa: havainnekuvaa (kolikoiden keruu) ei tilata (P-261117-96); edellinen kuva jää näkyviin.
+        // Noston ensimmäinen kuva (koukun poiston jälkeen); havainnekuvaa (kolikoiden keruu) ei tilata (P-261117-96).
         osa: 'tapahtuma',
         teksti: 'Joka viikko kaupungin työntekijät keräävät Trevin altaasta kolikot. He imevät ne pohjalta letkulla, '
           + 'koska niitä kertyy kasoittain. Turistit heittävät ne olan yli, sillä perinteen mukaan se takaa '
           + 'paluun Roomaan.',
+        kuva: 'photochrom',
       },
       {
         osa: 'tapahtuma',
