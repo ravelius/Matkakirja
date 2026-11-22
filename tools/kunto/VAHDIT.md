@@ -8,8 +8,6 @@ Sessiokohtaiset ajastukset (CronCreate, ScheduleWakeup) eivät näy ulospäin, e
 Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 
 ## LaunchAgentit (~/Library/LaunchAgents)
-- launchagent | fi.matkakirja.juna | JU | juna 08–22 joka toinen tunti
-- launchagent | fi.matkakirja.juna-vahti | JU | junan vahti 10 min
 - launchagent | fi.matkakirja.naytto-auki | omistaja | näyttö auki etäyhteyttä varten (ei poisteta eikä pysäytetä)
 - launchagent | fi.matkakirja.siivous | PT | yösiivous 03
 - launchagent | app.matkakirja.natiivi-bundle | NS | natiivin paketti 04
