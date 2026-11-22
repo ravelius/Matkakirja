@@ -2152,7 +2152,7 @@ export const EUROOPAN_KADONNEET = {
           osa: 'koukku',
           aani: 'isoisa',
           teksti: 'Lontoo, 1873. Kävelin tänään Euston-asemalle. '
-            + 'Aseman edessä kohosi neljän valtavan pylvään portti, joka oli koko aseman sisäänkäynti.',
+            + 'Aseman edessä kohosi valtava doorilainen pylväsportti.',
           vuodet: [{ vuosi: '1873', selite: 'isoisän matka', kohta: 'Lontoo, 1873' }],
         },
         {
@@ -2176,8 +2176,8 @@ export const EUROOPAN_KADONNEET = {
         },
         {
           osa: 'tanaan',
-          teksti: 'Vuonna 1994 historioitsija Dan Cruickshank löysi suuren osan kivistä. '
-            + 'Portin viereiset vartiotalot seisovat yhä paikoillaan, ja portin rakentamisesta uudelleen on tehty suunnitelmia.',
+          teksti: 'Vuonna 1994 historioitsija Dan Cruickshank löysi suuren osan kivistä, '
+            + 'ja portin rakentamisesta uudelleen on tehty suunnitelmia.',
           kuva: 'vartiotalot',
           vuodet: [{ vuosi: '1994', selite: 'kivet löytyivät', kohta: 'Vuonna 1994' }],
         },

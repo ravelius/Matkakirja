@@ -10,11 +10,11 @@ Tehtävä: suunnitelman L2 (Lontoon yhdistettävät paikat) ja omistaja 17.11. k
 |---|---|---|---|
 | nimi | | Euston Arch. | |
 | esittely | | Isoisäsi kulki tästä matkallaan. | |
-| 1 | koukku / isoisä | Lontoo, 1873. Kävelin tänään Euston-asemalle. Aseman edessä kohosi neljän valtavan pylvään portti, joka oli koko aseman sisäänkäynti. | ei kuvaa |
+| 1 | koukku / isoisä | Lontoo, 1873. Kävelin tänään Euston-asemalle. Aseman edessä kohosi valtava doorilainen pylväsportti. | ei kuvaa |
 | 2 | tapahtuma | Portin suunnitteli arkkitehti Philip Hardwick Lontoon ja Birminghamin rautatielle 1830-luvun lopulla. Pylväät olivat doorilaista tyyliä, ja portti oli yli kaksikymmentä metriä korkea. | loisto (havainnekuva) |
 | 3 | tapahtuma | Aseman uudistuksen tieltä portti päätettiin purkaa 1960-luvun alussa. John Betjeman ja moni muu vastusti päätöstä, mutta vetoomukset eivät auttaneet. | ei kuvaa |
 | 4 | käänne | Portti purettiin, ja sen kivet heitettiin Lea-joen pohjaan täytteeksi. Joen pohjassa ne makasivat monta vuosikymmentä. | purku (valokuva 1962); hologrammi sammuu kohdassa "Portti purettiin" |
-| 5 | tänään | Vuonna 1994 historioitsija Dan Cruickshank löysi suuren osan kivistä. Portin viereiset vartiotalot seisovat yhä paikoillaan, ja portin rakentamisesta uudelleen on tehty suunnitelmia. | vartiotalot (valokuva) |
+| 5 | tänään | Vuonna 1994 historioitsija Dan Cruickshank löysi suuren osan kivistä. ja portin rakentamisesta uudelleen on tehty suunnitelmia. (Vartiotalojen nykytila pois tekstistä: vain yksi lähde.) | vartiotalot (valokuva) |
 
 Vuosirivit: 1873 isoisän matka; 1994 kivet löytyivät.
 Visa (vastaus jaksossa 4): Minkä joen pohjaan Euston Archin kivet heitettiin? Thames · **Lea** (oikea) · Severn.
