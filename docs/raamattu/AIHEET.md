@@ -1,6 +1,6 @@
 # AIHEET (generoitu: node tools/kirjaa.mjs; älä muokkaa käsin)
 
-Aiheita 54 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
+Aiheita 55 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
@@ -58,3 +58,4 @@ Aiheita 54 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kaupungin-pohja | Kaupungin pohja | KS | 1.9 kt | 21.11.2026 |
 | pallo-google-versio | Pallon Google-versio | KS | 0.7 kt | 18.11.2026 |
 | noston-kuvat | Noston kuvat | NUI | 1.8 kt | 20.11.2026 |
+| ohjain | Ohjain | PK | – | – |
