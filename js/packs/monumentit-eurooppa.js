@@ -2673,7 +2673,7 @@ export const EUROOPAN_KADONNEET = {
         {
           osa: 'tanaan',
           teksti: 'Tilalle rakennettiin uusi parlamenttitalo, jonka suunnitteli arkkitehti Charles Barry. '
-            + 'Westminster Hall on yhä osa sitä.',
+            + 'Westminster Hall seisoo yhä.',
           kuva: 'nykyinen',
         },
       ],

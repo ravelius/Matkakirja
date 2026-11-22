@@ -14,7 +14,7 @@ Tehtävä: tehtavat/20261122-sk-6-lontoon-nostot-tarinoiksi-sk (omistaja 22.11. 
 | 2 | tapahtuma | Valtiokonttori oli vuosisatoja merkinnyt velat ja verot puisiin lovipuihin. Kun kirjanpito uudistui, vanhat puikot haluttiin pois tieltä. | lovipuut (valokuva) |
 | 3 | tapahtuma | Lokakuussa 1834 puikot poltettiin palatsin uuneissa. Uunit ylikuumenivat, ja illalla rakennus oli tulessa. | ennen (piirros) |
 | 4 | käänne | Tuli tuhosi parlamentin molemmat salit, mutta palomiehet pelastivat Westminster Hallin. Joen rannalla tuhannet katsojat seurasivat paloa, ja taidemaalari William Turner maalasi sen. | Turner (maalaus); hologrammi sammuu kohdassa "Tuli tuhosi" |
-| 5 | tänään | Tilalle rakennettiin uusi parlamenttitalo, jonka suunnitteli arkkitehti Charles Barry. Westminster Hall on yhä osa sitä. | nykyinen (valokuva) |
+| 5 | tänään | Tilalle rakennettiin uusi parlamenttitalo, jonka suunnitteli arkkitehti Charles Barry. Westminster Hall seisoo yhä. | nykyinen (valokuva) |
 
 Vuosirivit: 1873 isoisän matka; 1834 palatsi paloi.
 Visa (vastaus jaksossa 3): Mikä sytytti vanhan Westminsterin palatsin palamaan 1834? Salamanisku · **Lovipuiden polttaminen uunissa** (oikea) · Kynttilä Alahuoneessa.
@@ -63,5 +63,5 @@ Westminster Hallin vuosi ja Barry-Pugin-kysymys jäävät pois, kunnes parliamen
 
 ## 6. KK:n korjaukset 22.11.2026 klo 07.11 (tehty)
 1. Jakso 4: "William Turner maalasi sen" (ei kirjaimia puheessa).
-2. Jakso 5: "Westminster Hall on yhä osa sitä." (Hall on nykyisen palatsin osa; Victorian Web ja History Hit).
+2. Jakso 5: "Westminster Hall seisoo yhä." (KK 07.25: "on yhä osa sitä" pois, lähdetuki heikko).
 3. Otsikko ja nappi: "lovipuiden takia".
