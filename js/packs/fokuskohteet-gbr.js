@@ -76,17 +76,17 @@ export const FOKUSKOHTEET_GBR = [
      * tarkkuudella, joten kartalle riittää yksi merkki.
      */
     id: 'st-paulin-katedraali',
-    nimi: 'St Paulin katedraali',
+    nimi: 'Pyhän Paavalin katedraali',
     // Kartalle lyhyt asu (js/fokuskohteet.js kohteenKarttanimi):
     // koko nimi ei mahdu nimiöön, ja lyhennys jättäisi siitä määritteen.
-    nimio: 'St Paulin kirkko',
+    nimio: 'Paavalin kirkko',
     tyyppi: 'historia',
     symboli: 'historia',
     kysymykset: [
       'Miksi kirjakauppiaat veivät kirjansa kryptaan?',
       'Mitä kirkon sisällä tehtiin muuta kuin rukoiltiin?',
       // Kolmas kysymys uusi (nostolla tasan kolme; SK 17.11.2026): syy lähteessä (Leicesterin erikoiskokoelmat: rakennustelineet levittivät tulen).
-      'Miten Lontoon suuri palo levisi vanhaan St Pauliin?',
+      'Miten Lontoon suuri palo levisi vanhaan Pyhän Paavalin katedraaliin?',
     ],
     korostukset: ['Ludgate Hill|Ludgate Hillillä',
       'John Evelyn|John Evelynin',
@@ -108,7 +108,7 @@ export const FOKUSKOHTEET_GBR = [
      */
     // PYHÄN PAAVALIN KATEDRAALI 1666 (SK 22.11.2026; KK 07.11 ja 07.17: käänne "kirjakauppiaat kryptassa"; teksti ja lähteet
     // docs/raportit/st-paul-nosto-teksti-20261122.md). Entinen 1561-nosto jäi koukun yhdeksi lauseeksi.
-    otsikko: 'Pyhän Paavalin katedraali 1666 — kirjat, jotka paloivat kryptassa',
+    otsikko: 'Pyhän Paavalin katedraali 1873 — kirjat, jotka paloivat kryptassa',
     jaksot: [
       { osa: 'nimi', teksti: 'Pyhän Paavalin katedraali.' },
       { osa: 'esittely', teksti: 'Isoisäsi kulki tästä matkallaan.' },
@@ -151,13 +151,13 @@ export const FOKUSKOHTEET_GBR = [
       huipulla: {
         tiedosto: 'Wenceslas Hollar Old St Paul\'s Cathedral with spire.jpg',
         laji: 'piirros',
-        lyhyt: 'Vanha St Paul torninhuippuineen',
+        lyhyt: 'Vanha Pyhän Paavalin katedraali torninhuippuineen',
         lahde: 'Wenceslaus Hollar (jälkikäsittely Bob Castle), Wikimedia Commons (PD); kaiverrus 1600-luvulta',
       },
       suunnitelma: {
         tiedosto: 'Scale Drawing of pre-Fire St Paul’s Showing Proposed Dome.jpg',
         laji: 'piirros',
-        lyhyt: 'Wrenin piirros vanhasta St Paulista ja ehdotetusta kupolista, 1666',
+        lyhyt: 'Wrenin piirros vanhasta Pyhän Paavalin katedraalista ja ehdotetusta kupolista, 1666',
         lahde: 'Christopher Wren, Wikimedia Commons (PD)',
       },
       krypta: {
@@ -169,7 +169,7 @@ export const FOKUSKOHTEET_GBR = [
       palo: {
         tiedosto: 'Wenceslas Hollar - St Paul\'s burning (Lex ignea) (State 4).jpg',
         laji: 'piirros',
-        lyhyt: 'Palava Old St Paul\'s Hollarin kaiverruksessa',
+        lyhyt: 'Palava vanha Pyhän Paavalin katedraali Hollarin kaiverruksessa',
         lahde: 'Wenceslaus Hollar, Wikimedia Commons (PD)',
       },
       kupoli: {
@@ -188,7 +188,7 @@ export const FOKUSKOHTEET_GBR = [
         'Leipomon kellariin',
       ],
       oikea: 0,
-      fakta: 'Kirjakauppiaat kantoivat varastonsa St Paulin kryptaan, koska kivikirkon uskottiin kestävän, mutta kirjat paloivat.',
+      fakta: 'Kirjakauppiaat kantoivat varastonsa Pyhän Paavalin katedraalin kryptaan, koska kivikirkon uskottiin kestävän, mutta kirjat paloivat.',
     },
     /*
      * NYKYTILAN VALOKUVA (omistajan täsmennys 27.8.2026 ilta):

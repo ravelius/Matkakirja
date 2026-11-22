@@ -5174,11 +5174,9 @@ export function piirraIhmenauha(isanta, teksti) {
  */
 
 /** Kaupunkikartan nimi → fokuskohteen nimi, kun ne eroavat. */
-const KOHDE_IHMEEN_NIMET = {
+export const KOHDE_IHMEEN_NIMET = {
   // Ateena: kaupunkikartalla suomeksi, fokuskartalla antiikin nimellä.
   'Zeuksen temppeli': 'Olympieion',
-  // Lontoo: sama katedraali, suomennettu vs. englantilainen asu.
-  'Pyhän Paavalin katedraali': 'St Paulin katedraali',
   // Peking: Yuanmingyuan = Vanha kesäpalatsi (poltettu 1860).
   'Vanha kesäpalatsi': 'Yuanmingyuan',
   // Luxor: sama Karnakin pylvässali, kaupunkikartalla "suuri".
