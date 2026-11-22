@@ -102,13 +102,16 @@ test('erät 1 ja 2 (17 jaksollista): neljä tai viisi jaksoa, pituus 700–1 000
   const virheet = [];
   for (const id of ERA_12) {
     const k = kaikki.find((x) => x.id === id);
-    const j = k.jaksot;
+    // Noston alku (22.11.2026, KK 19.52): Tuileries'lla nimi, esittely ja isoisän lause datassa; muilla ei vielä.
+    const alkuId = id === 'tuileries';
+    const j = k.jaksot.filter((x) => !(alkuId && (x.osa === 'nimi' || x.osa === 'esittely' || x.aani === 'isoisa')));
     const rivit = j.flatMap((x) => x.vuodet ?? []).length;
     const pituus = merkkeja(j.map((x) => x.teksti).join('\n\n'));
     if (j.length < 4 || j.length > 5) virheet.push(`${id}: ${j.length} jaksoa`);
     if (pituus < 700 || pituus > 1000) virheet.push(`${id}: ${pituus} merkkiä`);
     if ((rivit < 4 || rivit > 6) && id !== 'bastilji' && id !== 'eiffel-torni') virheet.push(`${id}: ${rivit} vuosiriviä`);
-    if (j.some((x) => x.osa === 'nimi' || x.osa === 'esittely' || x.aani === 'isoisa')) virheet.push(`${id}: nimi-, esittely- tai isoisäjakso datassa`);
+    if (!alkuId && j.some((x) => x.osa === 'nimi' || x.osa === 'esittely' || x.aani === 'isoisa')) virheet.push(`${id}: nimi-, esittely- tai isoisäjakso datassa`);
+    if (alkuId && k.jaksot.slice(0, 3).map((x) => x.osa).join() !== 'nimi,esittely,koukku') virheet.push(`${id}: alku ei ole nimi, esittely, isoisä`);
     if (!/^[^.]{3,40}$/.test(k.otsikko) || /\d{4}/.test(k.otsikko) || k.otsikko.length > 40) virheet.push(`${id}: tarinarivi "${k.otsikko}"`);
   }
   assert.deepEqual(virheet, []);
