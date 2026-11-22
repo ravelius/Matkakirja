@@ -414,10 +414,10 @@ export const FOKUSKOHTEET_GBR = [
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Neljäs jalusta rakennettiin vuonna 1841 kuningas Vilhelm IV:n ratsastajapatsaalle. '
+        teksti: 'Neljäs jalusta rakennettiin 1840-luvulla kuningas Vilhelm IV:n patsaalle. '
           + 'Rahat loppuivat, eikä patsasta koskaan tehty. Jalusta pysyi tyhjänä yli 150 vuotta.',
         kuva: 'pylvas',
-        vuodet: [{ vuosi: '1841', selite: 'jalusta rakennettiin', kohta: 'vuonna 1841' }],
+        vuodet: [{ vuosi: '1840', selite: 'jalusta rakennettiin', kohta: '1840-luvulla' }],
       },
       {
         osa: 'tapahtuma',
@@ -428,7 +428,7 @@ export const FOKUSKOHTEET_GBR = [
       },
       {
         osa: 'kaanne',
-        teksti: 'Noin 35 000 hakijan joukosta arvottiin 2 400 tavallista ihmistä. '
+        teksti: 'Noin 35 000 hakijan joukosta valittiin 2 400 tavallista ihmistä. '
           + 'Sadan päivän ajan jalustalla oli yötä päivää joku: yksi tanssi, toinen osoitti mieltä, kolmas ei tehnyt mitään.',
         kuva: 'osallistuja',
       },
@@ -466,14 +466,14 @@ export const FOKUSKOHTEET_GBR = [
       },
     },
     visa: {
-      kysymys: 'Miksi Trafalgar Squaren luoteiskulman jalusta jäi vuonna 1841 tyhjäksi?',
+      kysymys: 'Miksi Trafalgar Squaren luoteiskulman jalusta jäi tyhjäksi?',
       vaihtoehdot: [
         'Rahat loppuivat kesken',
         'Patsas putosi rakennusvaiheessa',
         'Kuningatar kielsi patsaan',
       ],
       oikea: 0,
-      fakta: 'Jalusta rakennettiin kuningas Vilhelm IV:n ratsastajapatsaalle, mutta rahat loppuivat, ja jalusta pysyi tyhjänä yli 150 vuotta.',
+      fakta: 'Jalusta rakennettiin kuningas Vilhelm IV:n patsaalle, mutta rahat loppuivat, ja jalusta pysyi tyhjänä yli 150 vuotta.',
     },
   },
 ];

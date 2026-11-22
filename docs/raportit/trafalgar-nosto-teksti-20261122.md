@@ -11,9 +11,9 @@ Tehtävä: tehtavat/20261122-sk-6-lontoon-nostot-tarinoiksi-sk (omistaja 22.11. 
 | nimi | | Trafalgar Square. | |
 | esittely | | Isoisäsi kulki tästä matkallaan. | |
 | 1 | koukku / isoisä | Lontoo, 1873. Seisoin tänään Trafalgar Squarella, Nelsonin pylvään juurella. Aukion nurkissa on neljä jalustaa, mutta vain kolmella seisoo patsas. | ei kuvaa |
-| 2 | tapahtuma | Neljäs jalusta rakennettiin vuonna 1841 kuningas Vilhelm IV:n ratsastajapatsaalle. Rahat loppuivat, eikä patsasta koskaan tehty. Jalusta pysyi tyhjänä yli 150 vuotta. | pylvas (Talbot, valokuva) |
+| 2 | tapahtuma | Neljäs jalusta rakennettiin 1840-luvulla kuningas Vilhelm IV:n patsaalle. Rahat loppuivat, eikä patsasta koskaan tehty. Jalusta pysyi tyhjänä yli 150 vuotta. | pylvas (Talbot, valokuva) |
 | 3 | tapahtuma | Jalustalle on sittemmin valittu nykytaideteoksia. Taiteilija Antony Gormley täytti sen kesällä 2009 ihmisillä: jokainen sai seistä jalustalla tunnin. | gormley (valokuva) |
-| 4 | käänne | Noin 35 000 hakijan joukosta arvottiin 2 400 tavallista ihmistä. Sadan päivän ajan jalustalla oli yötä päivää joku: yksi tanssi, toinen osoitti mieltä, kolmas ei tehnyt mitään. | osallistuja (valokuva) |
+| 4 | käänne | Noin 35 000 hakijan joukosta valittiin 2 400 tavallista ihmistä. Sadan päivän ajan jalustalla oli yötä päivää joku: yksi tanssi, toinen osoitti mieltä, kolmas ei tehnyt mitään. | osallistuja (valokuva) |
 | 5 | tänään | Nykyään Lontoon pormestarin toimikunta valitsee jalustalle uuden teoksen parin vuoden välein. Pysyvää patsasta sille ei ole tullut vieläkään. | tyhja (valokuva) |
 
 Vuosirivit: 1873 isoisän matka; 1841 jalusta rakennettiin; 2009 One & Other. Visa (vastaus jaksossa 2): Miksi luoteiskulman jalusta jäi 1841 tyhjäksi? **Rahat loppuivat kesken** · Patsas putosi · Kuningatar kielsi. Pulun kysymykset: Miksi neljäs jalusta jäi tyhjäksi? · Mitä ihmiset tekivät jalustalla vuonna 2009? · Kuka valitsee jalustan teokset? Otsikko: "Trafalgar Square 1873 — jalusta, jonka rahat loppuivat". Nappi: "Jalusta, jolle nousi 2 400 tavallista ihmistä".
