@@ -1,19 +1,19 @@
 {
  "aiheet.json": {
-  "sha": "23be03aacb5f560d",
-  "aika": "2026-11-18T13:16:08.659Z"
+  "sha": "d657d7354d7aadcd",
+  "aika": "2026-11-22T10:07:34.236Z"
  },
  "AIHEET.md": {
-  "sha": "d80a0d5138fb93dc",
-  "aika": "2026-11-22T09:52:53.468Z"
+  "sha": "808f4926bc4cb6b4",
+  "aika": "2026-11-22T10:09:12.917Z"
  },
  "KIRJASTOT.md": {
   "sha": "5da79bb2514ffda7",
   "aika": "2026-11-22T06:12:03.578Z"
  },
  "aiheet/kamera.md": {
-  "sha": "c3d175b7a5c34008",
-  "aika": "2026-11-22T09:52:53.468Z"
+  "sha": "a0d0c983d317c2c6",
+  "aika": "2026-11-22T10:09:06.410Z"
  },
  "aiheet/juna-ja-julkaisu.md": {
   "sha": "3d054879bd265fe9",
@@ -240,8 +240,8 @@
   "aika": "2026-11-22T09:42:25.358Z"
  },
  "aihepyynnot.md": {
-  "sha": "2c581ffbece63667",
-  "aika": "2026-11-18T13:09:11.022Z"
+  "sha": "cb6ae66432a85e9d",
+  "aika": "2026-11-22T10:06:36.648Z"
  },
  "aiheet/latausruutu.md": {
   "sha": "368e948a31209ee0",
@@ -258,5 +258,9 @@
  "aiheet/noston-kuvat.md": {
   "sha": "52bd0bee77959c27",
   "aika": "2026-11-21T23:16:28.508Z"
+ },
+ "aiheet/ohjain.md": {
+  "sha": "1c5911b0a7b0f2e1",
+  "aika": "2026-11-22T10:09:12.917Z"
  }
 }
