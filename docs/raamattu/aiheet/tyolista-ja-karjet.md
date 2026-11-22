@@ -13,8 +13,8 @@ SÄÄNNÖT:
 8. Rooli ottaa seuraavan itse: `tyolista.py tehty|este` tulostaa SEURAAVA <rooli>: <otsikko>, ja rooli aloittaa samassa vuorossa ilman kuittausta; ajon odotus ei ole lepo. Tekijänä yksi lyhenne. Alle kaksi aloitettavaa: rivi JONO VAJAA <rooli> n/2, KK:n päätösasia. [R-7.40] [P-261121-41]
 9. Iltaisin PT laatii työlistasta yösuunnitelman: jokaisen roolin jono täyteen ja raskaat ajot yöhön. Tehdyt rivit suljetaan, päätöstä vaativat KK:lle; aamulla KK kertoo omistajalle, mitä valmistui. [R-7.46]
 10. Omistajan myöhemmäksi ajoittamaa työtä ei aikaisteta, vaikka konetta tai kiintiötä vapautuisi. [R-7.46]
-11. Asemataulu on jäädytetty omistajan sanaan asti: ei avata, päivitetä eikä kehitetä. Työlista ja junatiedot säilyvät; tilannekuvan omistaja saa KK:lta. [R-7.39]
-12. Kuntotarkastus mittaa talon tilan päivittäin ja lähettää luvut KK:lle; KK korjaa punaiset samalla vuorolla ja kertoo omistajalle yhden rivin. [P-261112-11]
+11. Asemataulu on jäädytetty omistajan sanaan asti. Työlista ja junatiedot säilyvät; tilannekuvan antaa KK. [R-7.39]
+12. Kone mittaa talon kunnon ja lähettää luvut KK:lle; KK tarkistaa kokonaisuuden 3 h välein (pullonkaulat, roolien työt, turha työ, pitkät ajot, parannukset) ja korjaa punaiset samalla vuorolla. [P-261112-11] [P-261122-12]
 13. Käytössä olevat vahdit ja ajastukset ovat kuntotarkastuksen vahtiluettelossa; lopetettu vahti poistetaan heti ajosta ja luettelosta. [R-7.41]
 
 EI VIKA:
