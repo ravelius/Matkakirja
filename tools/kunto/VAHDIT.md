@@ -11,6 +11,8 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - launchagent | fi.matkakirja.naytto-auki | omistaja | näyttö auki etäyhteyttä varten (ei poisteta eikä pysäytetä)
 - launchagent | fi.matkakirja.siivous | PT | yösiivous 03
 - launchagent | app.matkakirja.natiivi-bundle | NS | natiivin paketti 04
+- launchagent | fi.matkakirja.jako-palvelin | JU | jako-palvelin.py (julkaisija-tyokalut)
+- launchagent | fi.matkakirja.jumi-vahti | JU | jumi-vahti.zsh (julkaisija-tyokalut)
 - launchagent | actions.runner.ravelius-Matkakirja.SamiMacStudio2 | JU | Actions-runner
 - launchagent | actions.runner.ravelius-Matkakirja.SamiMacStudio2-testit | JU | Actions-runner (testit)
 - launchagent | fi.matkakirja.tyo-osio | JU | asennussivun Työn alla ja Menossa ajoihin (ajot-nyt.py, vain lukee) 60 s
@@ -22,6 +24,7 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - prosessi | unity-cpu-vahti.zsh | JU | jumittunut Unity-käännös → rivi PT:lle
 - prosessi | ajoportti-vahti.zsh | JU | ajoportti; jono odottanut > 60 min → rivi PT:lle (korvasi jono-ika-vahdin 16.11.)
 - prosessi | valoseppa-vahti.zsh | JU | Valosepän ajot
+- prosessi | jumi-vahti.zsh | JU | jumittuneet ajot (launchagent fi.matkakirja.jumi-vahti)
 
 ## PT:n Monitorit (/Users/Shared/Claude/hooks/)
 - prosessi | odottajat-vahti.py | PT | odottajavahti 30 min
@@ -29,6 +32,7 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 
 ## Hookit
 - tiedosto | /Users/Shared/Claude/hooks/pt-taulu-muistutus.py | PT | kontekstivahti ja työlistamuistutus (asennettu kopio tools/hooks/:sta)
+- tiedosto | /Users/Shared/Claude/hooks/kontekstivahti.py | PT | roolien kontekstivahti (asennettu kopio tools/hooks/:sta)
 - tiedosto | /Users/Shared/Claude/hooks/viestiraja-muistutus.sh | PT | viestirajan varakanava (Raamattu 12.20)
 
 ## Ohjeet

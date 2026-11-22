@@ -33,8 +33,12 @@ ROOLIAVAIMET = (
     ("matkakirja-linnanrakentaja", "LAV"), ("lav-", "LAV"),
     ("matkakirja-sisaltokirjuri", "SK"),
     ("matkakirja-julkaisija", "JU"),
+    ("matkakirja-valoseppa", "VS"), ("valoseppa-", "VS"),
     ("proto-kk-nayttamo", "Näyttämöseppä"),
+    ("matkakirja-asemataulu", "Näyttämöseppä"),  # NSe:n ikkuna on Asemataulun kansiossa (osoitekirja 13.11.; KK 15.11. 11.14)
 )
+
+PITKAT = {"NS": "Natiiviseppä", "KS": "Karttaseppä", "VS": "Valoseppä", "ÄÄ": "Äänittäjä"}
 
 
 def aloituslukema(cwd):
@@ -45,8 +49,11 @@ def aloituslukema(cwd):
         return None
     try:
         with open(ALOITUSLUKEMAT, encoding="utf-8") as f:
-            luku = (json.load(f).get(avain) or {}).get("luku")
-        return int(luku) if luku is not None else None
+            data = json.load(f)
+        # Postivahti kirjoittaa osin pitkillä nimillä (Natiiviseppä, Karttaseppä): pitkä nimi ensin, sitten lyhenne
+        luku = next((data[k].get("luku") for k in (PITKAT.get(avain), avain) if k and isinstance(data.get(k), dict)
+                     and data[k].get("luku") is not None), None)
+        return int(luku) if luku is not None else None  # merkkijono ("ei luettu") → ValueError → None
     except (OSError, ValueError, TypeError, AttributeError):
         return None
 
