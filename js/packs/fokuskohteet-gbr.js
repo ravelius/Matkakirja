@@ -500,6 +500,6 @@ export const FOKUSKOHTEET_GBR = [
  */
 for (const kohde of FOKUSKOHTEET_GBR) {
   if (Array.isArray(kohde.jaksot) && kohde.teksti == null) {
-    kohde.teksti = kohde.jaksot.filter((j) => j.osa !== 'nimi').map((j) => j.teksti).join('\n\n');
+    kohde.teksti = kohde.jaksot.filter((j) => j.osa !== 'nimi' && j.osa !== 'esittely' && j.aani !== 'isoisa').map((j) => j.teksti).join('\n\n');
   }
 }

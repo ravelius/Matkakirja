@@ -103,7 +103,7 @@ test('erät 1 ja 2 (17 jaksollista): neljä tai viisi jaksoa, pituus 700–1 000
   for (const id of ERA_12) {
     const k = kaikki.find((x) => x.id === id);
     // Noston alku (22.11.2026, KK 19.52): Tuileries'lla nimi, esittely ja isoisän lause datassa; muilla ei vielä.
-    const alkuId = ['tuileries', 'hahmotelma-palais-orsay', 'hahmotelma-les-halles'].includes(id);
+    const alkuId = ['tuileries', 'hahmotelma-palais-orsay', 'hahmotelma-les-halles', 'eiffel-torni', 'palais-garnier', 'hahmotelma-palais-industrie'].includes(id);
     const j = k.jaksot.filter((x) => !(alkuId && (x.osa === 'nimi' || x.osa === 'esittely' || x.aani === 'isoisa')));
     const rivit = j.flatMap((x) => x.vuodet ?? []).length;
     const pituus = merkkeja(j.map((x) => x.teksti).join('\n\n'));

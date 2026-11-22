@@ -86,9 +86,11 @@ function kohde(id) {
 test('jokainen kuva on sen jakson kohdalla, jossa kertoja sanoo kuvan asian', () => {
   for (const [id, jakso, avain, teksti] of JAKSOT) {
     const k = kohde(id);
-    const kuvaJaksot = k.jaksot.map((j, i) => (j.kuva === avain ? i + 1 : null)).filter(Boolean);
+    // Jakson numero lasketaan kertojan leipäjaksoista: noston alku (nimi, esittely, isoisän lause) ei kuulu mukaan.
+    const luettu = k.jaksot.filter((j) => j.osa !== 'nimi' && j.osa !== 'esittely' && j.aani !== 'isoisa');
+    const kuvaJaksot = luettu.map((j, i) => (j.kuva === avain ? i + 1 : null)).filter(Boolean);
     assert.deepEqual(kuvaJaksot, [jakso], `${id}/${avain}: jaksot ${kuvaJaksot}, odotettu ${jakso}`);
-    assert.match(k.jaksot[jakso - 1].teksti, teksti, `${id}/${avain}: jakson ${jakso} teksti ei sano kuvan asiaa`);
+    assert.match(luettu[jakso - 1].teksti, teksti, `${id}/${avain}: jakson ${jakso} teksti ei sano kuvan asiaa`);
     assert.ok(k.jaksokuvat[avain]?.osoite?.includes('/tarina-'), `${id}/${avain}: jaksokuva puuttuu`);
   }
 });

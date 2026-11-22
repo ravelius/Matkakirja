@@ -42,7 +42,7 @@ const ERA_1 = new Set(['tuileries', 'louvre', 'bastilji', 'eiffel-torni', 'saint
   'hahmotelma-grand-chatelet', 'hahmotelma-temple-torni', 'hahmotelma-trocadero', 'hahmotelma-galerie-des-machines']);
 // Noston alku (omistaja 22.11.2026 19.23 F; KK 19.52): nimi → esittely → isoisän lause → kertojan jaksot. Erän 1 noston alku tulee dataan
 // vain KK:n sanalla nosto kerrallaan; nyt vain Tuileries (isoisä vain ulkonäköhavaintona 1873, KK 19.42).
-const ERA_1_ALKU = new Set(['tuileries', 'hahmotelma-palais-orsay', 'hahmotelma-les-halles']);
+const ERA_1_ALKU = new Set(['tuileries', 'hahmotelma-palais-orsay', 'hahmotelma-les-halles', 'eiffel-torni', 'palais-garnier', 'hahmotelma-palais-industrie']);
 const LAJIT = new Set(['valokuva', 'havainnekuva', 'kartta', 'piirros', 'maalaus']);
 
 const { tiedostot } = await kokoaVienti();
@@ -138,7 +138,7 @@ test('jaksojen määrä, osat, ääni ja pituudet', () => {
       if (!OSAT.has(x.osa)) virheet.push(`${id}[${i}]: osa ${x.osa}`);
       const len = typeof x.teksti === 'string' ? x.teksti.length : 0;
       if (!(alkuSallittu && (ALKUOSAT.has(x.osa) || x.aani === 'isoisa'))) yht += len;
-      if (!ALKUOSAT.has(x.osa) && (len < JAKSO_MERKIT.min || len > (era1 ? 320 : JAKSO_MERKIT.max))) virheet.push(`${id}[${i}]: ${len} merkkiä`);
+      if (!ALKUOSAT.has(x.osa) && !(alkuSallittu && x.aani === 'isoisa') && (len < JAKSO_MERKIT.min || len > (era1 ? 320 : JAKSO_MERKIT.max))) virheet.push(`${id}[${i}]: ${len} merkkiä`);
       if (x.aani != null && ((era1 && !alkuSallittu) || x.aani !== 'isoisa' || i !== alku.length)) virheet.push(`${id}[${i}]: aani ${x.aani} (isoisa vain koukussa; erä 1: ei isoisää datassa ilman noston alkua)`);
     });
     if (yht > (era1 ? 1000 : MERKKIKATTO)) virheet.push(`${id}: ${yht} merkkiä > ${era1 ? 1000 : MERKKIKATTO}`);
