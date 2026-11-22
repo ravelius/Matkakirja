@@ -9,7 +9,7 @@ Tila: KK:n neljä korjausta (07.17) tehty ja koodimuutos tehty (fokuskohde `st-p
 | nimi | | Pyhän Paavalin katedraali. | |
 | esittely | | Isoisäsi kulki tästä matkallaan. | |
 | 1 | koukku / isoisä | Lontoo, 1873. Seisoin tänään Ludgate Hillillä, kupolikirkon edessä. Samalla kukkulalla seisoi ennen keskiaikainen kirkko, jonka torninhuippu paloi jo vuonna 1561. | huipulla (Hollar, piirros) |
-| 2 | tapahtuma | Elokuussa 1666 kirkossa hyväksyttiin arkkitehti Christopher Wrenin suunnitelma: vanhan kirkon keskelle tulisi kupoli. Viikon kuluttua Lontoo paloi. | suunnitelma (Wrenin piirros 1666) |
+| 2 | tapahtuma | Elokuussa 1666 kirkossa pidettiin kokous arkkitehti Christopher Wrenin suunnitelmasta: vanhan kirkon keskelle tulisi kupoli. Viikon kuluttua Lontoo paloi. | suunnitelma (Wrenin piirros 1666) |
 | 3 | tapahtuma | Kun tuli lähestyi, kirjakauppiaat kantoivat kirjavarastonsa kirkon kryptaan. Kivikirkon uskottiin kestävän. | krypta (Hollar, kaiverrus) |
 | 4 | käänne | Illalla tuli otti kirkon katon ja korjaustelineet. Lyijy suli ja valui kadulle, ja kryptan kirjat paloivat silminnäkijä John Evelynin mukaan viikon. | palo (Hollar, Lex ignea) |
 | 5 | tänään | Palosta jäi raunio. Wren sai sittenkin rakentaa kupolinsa: työ alkoi vuonna 1675 ja kesti yli kolmekymmentä vuotta. Kupoli seisoo Ludgate Hillillä yhä. | kupoli (Herzog, valokuva) |

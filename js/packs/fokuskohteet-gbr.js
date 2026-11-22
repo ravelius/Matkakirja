@@ -122,7 +122,7 @@ export const FOKUSKOHTEET_GBR = [
       },
       {
         osa: 'tapahtuma',
-        teksti: 'Elokuussa 1666 kirkossa hyväksyttiin arkkitehti Christopher Wrenin suunnitelma: '
+        teksti: 'Elokuussa 1666 kirkossa pidettiin kokous arkkitehti Christopher Wrenin suunnitelmasta: '
           + 'vanhan kirkon keskelle tulisi kupoli. Viikon kuluttua Lontoo paloi.',
         kuva: 'suunnitelma',
         vuodet: [{ vuosi: '1666', selite: 'Lontoon suuri palo', kohta: 'Elokuussa 1666' }],
