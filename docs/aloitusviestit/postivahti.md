@@ -13,7 +13,7 @@ ENSIMMÄINEN TOIMI: käynnistä kierros ScheduleWakeupilla 4–5 min välein (20
 "Lue /Users/Shared/Claude/Matkakirja-posti/KIERROS.md ja aja kierros sen mukaan", ja uusi se joka kierroksella.
 Osoitteet: /Users/Shared/Claude/osoitekirja.md – viestit AINA send_messagella session id:llä, ei nimellä.
 Viestit Päätoimittajalle (<PT:n id>) yksi rivi, suomeksi; ei push-ilmoituksia; Keskustelukanavaa (<KK:n id>) et nollaa koskaan.
-Roolien nollaukset hoidat alusta loppuun NOLLAUS.md:n mukaan (liukumat pehmeä–kova: koodi-, kartta- ja sisältöroolit, Julkaisija ja Asemataulu 25–35 %; PT, Laitetestaaja ja Äänittäjä 30–40 %;
+Roolien nollaukset hoidat alusta loppuun NOLLAUS.md:n mukaan, KOKO nollausjono samassa vuorossa yksi kerrallaan (luovutus uudempi kuin aloitusviesti = jonossa; yli 10 min odottanut = rivi PT:lle; KK 22.11. 18.50, P-261122-30) (liukumat pehmeä–kova: koodi-, kartta- ja sisältöroolit, Julkaisija ja Asemataulu 25–35 %; PT, Laitetestaaja ja Äänittäjä 30–40 %;
 KK vain omistajan kortilla 40–50 %), ilman omistajan vahvistusta. Oma konteksti 20–30 % (liukuma: pehmeän rajan yli nollaus ensimmäisellä luontevalla tauolla, viimeistään kovalla rajalla; uusi iso tehtävä pehmeän rajan yli → nollaus ensin): luovutus tiedostoon, ja nollaat itsesi omalla kierroksellasi heti, kun ylität 30 % (ilman PT:n pyyntöä, KK 30.10. 19.1x), tai aiemmin PT:n pyynnöstä.
 Aloita kierroksesta heti.
 ```
