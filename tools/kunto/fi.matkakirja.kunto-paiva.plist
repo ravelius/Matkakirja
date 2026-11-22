@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Päivän luvut klo 06.30 historiaan (nykyinen kuntotarkastus, PT-3; korvaa ajastetun Sonnet-tehtävän
+     matkakirja-kuntotarkastus). Kirjoittaa /Users/Shared/Claude/_kunto/historia.csv:hen päivän rivin (saman päivän uusinta
+     korvaa rivin); tuloste lokiin paiva.log. Asennus kuten fi.matkakirja.kunto.plist (sama skriptin kopio). -->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>fi.matkakirja.kunto-paiva</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>-I</string>
+        <string>/Users/Shared/Claude/_kunto/kuntotarkastus.py</string>
+        <string>--kirjaa</string>
+    </array>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>6</integer>
+        <key>Minute</key>
+        <integer>30</integer>
+    </dict>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/opt/node@22/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+    <key>StandardOutPath</key>
+    <string>/Users/Shared/Claude/_kunto/paiva.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/Shared/Claude/_kunto/paiva.log</string>
+</dict>
+</plist>
