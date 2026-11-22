@@ -68,7 +68,10 @@ const kohdeKaupunki = new Map(); const kohdekarttaNimet = new Map();   // paketi
 for (const kk of J('kokoelmat/kohdekartat.json').alkiot) {
   const c = kk.kaupunki || kk.id; if (!kohdekarttaNimet.has(c)) kohdekarttaNimet.set(c, new Set());
   for (const o of kk.kohteet || []) {
-    for (const id of String(o.nosto || '').split(',').map((x) => x.trim()).filter(Boolean)) { if (!kohdeKaupunki.has(id)) kohdeKaupunki.set(id, c); kohdekarttaNimet.get(c).add(id); }
+    for (const id of String(o.nosto || '').split(',').map((x) => x.trim()).filter(Boolean)) {
+      if (!kohdeKaupunki.has(id)) kohdeKaupunki.set(id, c);
+      kohdekarttaNimet.get(c).add(id); kohdekarttaNimet.get(c).add(id.replace(/^(nosto|hetki|syvennys|skandaali)-/, ''));
+    }
     if (o.nimi) kohdekarttaNimet.get(c).add(o.nimi);
   }
 }
@@ -97,7 +100,8 @@ async function onTiedosto(url) {
 const rivit = kappaleet(vienti);
 const ryhmat = new Map();
 for (const r of rivit) {
-  const kaup = r.kaupunki && kaupNimi.has(r.kaupunki) ? r.kaupunki : (['hahmotelma', 'fokuskohteet', 'maastokohteet'].includes(r.paketti) ? (kohdeKaupunki.get(r.kohde) ?? r.kaupunki) : r.kaupunki);
+  const kaup = r.kaupunki && kaupNimi.has(r.kaupunki) ? r.kaupunki : (['hahmotelma', 'fokuskohteet', 'maastokohteet'].includes(r.paketti) ? (kohdeKaupunki.get(r.kohde) ?? r.kaupunki)
+    : r.paketti === 'historianHetket' ? (kohdeKaupunki.get(`hetki-${r.kohde}`) ?? r.kaupunki) : r.kaupunki);
   const k = `${r.paketti}|${r.kohde}|${kaup}`;
   if (!ryhmat.has(k)) ryhmat.set(k, { paketti: r.paketti, kohde: r.kohde, kaupunki: kaup, maa: r.maa, palat: [] });
   ryhmat.get(k).palat.push(r);
@@ -108,7 +112,11 @@ const UUSI_OSA = (j) => j.osa === 'nimi' || j.osa === 'esittely' || j.aani === '
 
 // tuplat: sama maa ja sama koko teksti → yksi nosto (ensimmäinen säilyy)
 const nostot = []; const nahty = new Map(); let tuplia = 0;
+// kohdekartan "hetki-…"-kohteella on nähtävyysjutun peilikopio (sama koko teksti kuin historian hetkellä; hetki on pelin nosto, M2 22.11.)
+const tiivis = (t) => t.replace(/\s+/g, '');
+const hetkiTekstit = new Set([...ryhmat.values()].filter((g) => g.paketti === 'historianHetket').map((g) => tiivis(g.palat.map((p) => p.teksti).join(''))));
 for (const g of ryhmat.values()) {
+  if (g.paketti === 'nahtavyysjutut' && hetkiTekstit.has(tiivis(g.palat.map((p) => p.teksti).join('')))) { tuplia++; continue; }
   const tiedot = nimet.get(`${g.paketti}|${g.kohde}`) ?? { nimi: g.kohde };
   const nimi = g.paketti === 'nahtavyysjutut' ? g.kohde : tiedot.nimi;
   const teksti = g.palat.map((p) => p.teksti).join('\n');
