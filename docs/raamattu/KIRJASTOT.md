@@ -4,7 +4,7 @@ Uusi toteutus nimeää rivin, jota se jatkaa; valmis sisältää vanhan poiston.
 
 | Nimi | Polku | Mitä tekee | Vastuu |
 |---|---|---|---|
-| kamera | Linssit/Ydin/Kamera/ (Kameralaite, Seurantaohjaaja, Kamerajohtaja, Liikepohja, Kameratarkastus) + Kamerasauma (S2 sauma, S4 leikkaus) + Kartta/KameraKirjoittaja (Leikkaa + Leikkaussyy, Saumaa; SaumaS kasiala.json-portti) | Kameran runko ja ajurit, Kolmivaihe, saumat ja leikkaukset, radan tarkastus ja ainoa kirjoitus Unityn kameraan | PK |
+| kamera | Linssit/Ydin/Kamera/ (Kameralaite, Seurantaohjaaja, Kamerajohtaja, Liikepohja, Kameratarkastus) + Kamerasauma (S2 sauma, S4 leikkaus) + Kasiala.Siirtymat.VierailuLasku/VierailuNousu (vierailun siirtymä portille; KV1b 2f0d36891, ei vielä junassa) + Kartta/KameraKirjoittaja (Leikkaa + Leikkaussyy, Saumaa; SaumaS kasiala.json-portti) | Kameran runko ja ajurit, Kolmivaihe, saumat ja leikkaukset, radan tarkastus ja ainoa kirjoitus Unityn kameraan | PK |
 | lento-ohjaus | Linssit/Ydin/Kamera/LentoOhjaus, KulmaVipu, KeskivipuAsettelu; Linssit/Ydin/Kierros/VapaaNopeusVipu; UI/Keskivipu | Jatkaa kameraa: kulma kartan pystyvedolla, pallon vauhtivipu ja lentoydin kuin drone (RAJAPINTA.md) | NUI (kulmaveto, vauhtivipu), PK (ydin) |
 | kadonnut-ihme | Kartta/KadonnutPortti, HoloTayte, OhjelmaKohteet, KadonnutMalliMittari; Resources/OhjelmaKohdeHaamu.shader; tyokalut/kadonnut-malli.py | Kadonnut rakennus portista hologrammiksi ja malliksi, halkaistu malli ja "Katso sisään" (RAJAPINTA.md) | NS |
 | valohahmot | Kartta/ValoHahmot + Resources/ValoHahmo.shader + Resources/Kadonneet/valohahmot.png | Halkaistun kadonneen tarinan henkilöt hologrammin ääriviivahahmoina ja valitun tason kynttilänsävy | NS |
@@ -28,3 +28,4 @@ Uusi toteutus nimeää rivin, jota se jatkaa; valmis sisältää vanhan poiston.
 | korttilukija | Kartta/KorttiLukija, KorttiLukijaLataus + tyyliperheet/puu.json | Yhteinen korttien lukija: ketju juureen, lähin solmu voittaa; tarkistus KorttiLukijaTestit | KS |
 | aineet | Kartta/OhjelmaKohdeAineet + Resources/OhjelmaKohde.shader (AinePinta, AINEKIILTO) + AINEET.md | Koodimallien yksi ainetaulu, 21 ainetta; ainenimien vartija OhjelmaKohdeAineetTestit.KorttienAinenimetTaulussa (lähtölista 0) | VS (aineet), KS (kytkentä malleihin) |
 | maan-korkeus | Kartta/MaanPintaRuudukko, KorkeusRuudukko, MaastoKysely | HaeRaaka | KS, NS |
+| ihmiset | tyokalut-ihmiset (ihmiset_blender.py, ihmiset-asetukset.json, arkki_blender.py, tarkista_kortit.py, kortit/) | MakeHumanin CC0-pohjasta perushahmot yhdellä Mixamo-luurangolla, vaihdettavat vaate- ja hiusosat glb:nä (tarkka ja kevyt), värialueet ja piilotusmaskit TEXCOORD_1:ssä, osakortit ja korttitarkistus; ei vielä pelissä (IH4/IH3 runko, dccb89c86 junassa) | LAV |
