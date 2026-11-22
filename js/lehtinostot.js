@@ -50,6 +50,7 @@
 import { FOKUSVIRRAT } from './packs/fokusvirrat.js';
 import { FOKUSKOHTEET_DEU } from './packs/fokuskohteet-deu.js';
 import { FOKUSKOHTEET_FRA } from './packs/fokuskohteet-fra.js';
+import { FOKUSKOHTEET_GBR } from './packs/fokuskohteet-gbr.js';
 
 /*
  * Sivut, joiden nostot siirtyivät kartalle, ja jutut, jotka sivulle
@@ -83,10 +84,9 @@ export const KAUPUNKILEHDEN_SIIRTYNEET = [
     vanhaVirke: 'Lontoossa nykytaide ei pysy museon seinällä: sitä maalataan '
       + 'junatunnelin kattoon, nostetaan tyhjälle patsasjalustalle ja '
       + 'kiedotaan liukumäeksi olympiapuiston veistoksen ympärille.',
-    kohdekartta: ['nosto-leake-streetin-tunneli', 'nosto-neljas-jalusta',
+    kohdekartta: ['nosto-leake-streetin-tunneli', 'trafalgar-square',
       'nosto-tate-modernin-turbiinihalli'],
-    pooli: ['nosto-leake-streetin-tunneli', 'nosto-neljas-jalusta',
-      'nosto-tate-modernin-turbiinihalli'],
+    pooli: ['nosto-leake-streetin-tunneli', 'nosto-tate-modernin-turbiinihalli'],
     // Orbit on Stratfordissa kohdekartan ulkopuolella (KK 13.11.2026): pääkartalla kattoVapaa-lipulla.
     paakartta: ['orbitin-liukumaki'],
   },
@@ -210,7 +210,7 @@ export const KAUPUNKILEHDEN_SIIRTYNEET = [
 ];
 
 /* Fokuskohteet, joista tunnus ilman etuliitettä haetaan (Berliinin portti; Tuileries'n palatsi 17.11.2026, Tuileries-koe). */
-const KAUPUNKILEHDEN_FOKUSKOHTEET = [FOKUSKOHTEET_DEU, FOKUSKOHTEET_FRA];
+const KAUPUNKILEHDEN_FOKUSKOHTEET = [FOKUSKOHTEET_DEU, FOKUSKOHTEET_FRA, FOKUSKOHTEET_GBR];
 
 /*
  * Jaksollisen kohteen (Tuileries-koe) lehtikuva: ensimmäinen valokuva
