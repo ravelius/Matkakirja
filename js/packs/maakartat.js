@@ -6082,7 +6082,8 @@ export const KAUPUNKIKARTAT = {
       // KADONNUT IHME (KK 17.11.2026, Kadonneet-data 8 uudelle; en-Wikipedia 51,51361 / −0,09833, sama kukkula kuin St Paulin katedraali).
       // Piste siirretty nimiön luettavuuden vuoksi nykyisen katedraalin koillispuolelle kirkkomaalle; rakennus seisoi nykyisen paikalla.
       // PALAUTETTU 17.11.2026 (KK 20.41, PR 7088 kohta 2): kadonnut + nykyinen -pari kuuluu vaiheeseen B (liittyy-kenttä); ilman pistettä kortti ei aukeaisi mistään.
-      { nimi: "Old St Paul's", tagi: 'kadonneet', lat: 51.5141, lon: -0.0975 },
+      // Liitetty nostoon (SK 22.11.2026): kadonneen pisteen napautus avaa saman noston kuin nykyisen katedraalin piste (st-paulin-katedraali, 1561 salama).
+      { nimi: "Old St Paul's", tagi: 'kadonneet', lat: 51.5141, lon: -0.0975, wiki: "Old St Paul's Cathedral", nosto: 'st-paulin-katedraali' },
       // KADONNUT IHME (PT 17.11.2026 NS 09.31; massa-25 osa 2): Crystal Palace 1851 Hyde Parkissa, ei Sydenhamissa (51,4226 / −0,0756 on kaupunkikartan ulkopuolella).
       // Piste en-Wikipedia "Great Exhibition" 51,50306 / −0,17000 (koko näyttelyn piste, ei rakennuksen); Hearsum: "southern edge of Hyde Park". TARKISTETTAVA kuvasta.
       { nimi: 'Crystal Palace 1851', tagi: 'kadonneet', lat: 51.50306, lon: -0.17 },
