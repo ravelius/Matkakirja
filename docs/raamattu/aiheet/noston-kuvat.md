@@ -1,4 +1,4 @@
-# noston-kuvat · vastuu NUI · tarkistettu 20.11.2026
+# noston-kuvat · vastuu NUI · tarkistettu 22.11.2026
 
 TAVOITE: Noston kuvat ovat oikeita, kerronnan mukana tulevia ja oikeassa paikassa; kartalla kuvan päällä näkyy vain kohde.
 
@@ -13,6 +13,7 @@ SÄÄNNÖT:
 8. Havainnekuvan aikana nostopalkissa syttyy pienieleinen havainnekuvan symboli (pelaaja oppii sen toistosta). [P-261120-8]
 9. Kuva näyttää vain sen, minkä kertoja samassa jaksossa sanoo: ei ennen, ei kuvatekstissä. [P-261120-10]
 10. Aito kuva ensin: pääaihe 75 % × 75 % -keskialueella riittää, esirajaus sallittu. [P-261120-10]
+11. Kuvan napautus kasvattaa sen pehmeästi koko näytön kokoiseksi pehmein reunoin; uusi napautus palauttaa. [P-261122-43]
 
 EI VIKA:
 - Ei vielä merkittyjä.
