@@ -74,7 +74,7 @@
         "w": 1600,
         "h": 1200
       },
-      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés; Commonsin GPS 48.853683 2.333861 (kuvaajan merkitsemä piste, suuntaa ei ole)",
       "suunta": null,
       "leveys": 1600,
       "korkeus": 1200
@@ -96,7 +96,7 @@
         "w": 1600,
         "h": 1200
       },
-      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés; Commonsin GPS 48.853681 2.333847 (kuvaajan merkitsemä piste, suuntaa ei ole)",
       "suunta": null,
       "leveys": 1600,
       "korkeus": 1200
@@ -113,7 +113,7 @@
       "sha256": "f9ca9ea7c4c6ed0cdef000c88eadf025941938f2c8d5c911241ee588a9d305c2",
       "kuvausetaisyys_m": null,
       "kohteen_ruutu": null,
-      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés; Commonsin GPS 48.854078 2.332663 (kuvaajan merkitsemä piste, suuntaa ei ole)",
       "suunta": null,
       "leveys": 1600,
       "korkeus": 1067
@@ -130,7 +130,7 @@
       "sha256": "07eafb1410693397e429c574e6a021e9243ad8821fc9303e5c631c90ce715c90",
       "kuvausetaisyys_m": null,
       "kohteen_ruutu": null,
-      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés; Commonsin GPS 48.853999 2.332599 (kuvaajan merkitsemä piste, suuntaa ei ole)",
       "suunta": null,
       "leveys": 1373,
       "korkeus": 966
@@ -147,7 +147,7 @@
       "sha256": "d7bb6ba5baa0e5efdc4d14f5c6978960c3ba9da9256db10a58b5386d6b35aaa1",
       "kuvausetaisyys_m": null,
       "kohteen_ruutu": null,
-      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés; Commonsin GPS 48.854035 2.332320 (kuvaajan merkitsemä piste, suuntaa ei ole)",
       "suunta": null,
       "leveys": 1600,
       "korkeus": 1067
@@ -166,8 +166,8 @@
     "vari": {}
   },
   "ei_tiedeta": [
-    "valokuvien tarkka sijainti ja suunta (Commonsin geohaku 120 m ympäriltä, ei yksittäistä koordinaattia)",
-    "pelipaikan suunta 100° vai 280° vastaa k1:tä ja k2:ta (verrataan rinnakkaiskuvista)",
+    "valokuvien kuvaussuunta (Commonsissa vain piste, ei suuntaa); k1 ja k2 ovat lähes samasta pisteestä, kumpi katsoo itään ja kumpi länteen ratkeaa vasta kuvista",
+    "pelipaikan suunta 100° vai 280° vastaa k1:tä ja k2:ta (verrataan rinnakkaiskuvista); pelipaikka (48.8538 2.3330) on n. 65 m länteen k1/k2:n pisteestä (48.85368 2.33386), siirto vaatii uuden pelikuvan (Tarkastaja H1)",
     "Panoramaxin kuvia ei haettu"
   ],
   "hyvaksytty": null

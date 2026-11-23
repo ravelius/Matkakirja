@@ -30,8 +30,8 @@ Suoja: vapaa (katukuva; kuvissa ihmisiä ja ajoneuvoja, pelissä ei) · hyväksy
 - k6 (kadulla-30): Alessio Bragadini from Milan, Italy · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Armani_Caff%C3%A8_and_Brasserie_Lipp,_Paris_9_August_2007.jpg
 
 ## Ei tiedetä
-- valokuvien tarkka sijainti ja suunta (Commonsin geohaku 120 m ympäriltä, ei yksittäistä koordinaattia)
-- pelipaikan suunta 100° vai 280° vastaa k1:tä ja k2:ta (verrataan rinnakkaiskuvista)
+- valokuvien kuvaussuunta (Commonsissa vain piste, ei suuntaa); k1 ja k2 ovat lähes samasta pisteestä, kumpi katsoo itään ja kumpi länteen ratkeaa vasta kuvista
+- pelipaikan suunta 100° vai 280° vastaa k1:tä ja k2:ta (verrataan rinnakkaiskuvista); pelipaikka (48.8538 2.3330) on n. 65 m länteen k1/k2:n pisteestä (48.85368 2.33386), siirto vaatii uuden pelikuvan (Tarkastaja H1)
 - Panoramaxin kuvia ei haettu
 
 ## Pelipaikka
