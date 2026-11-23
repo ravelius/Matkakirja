@@ -14,7 +14,7 @@ SÄÄNNÖT:
 9. Muistimäärät luetaan pelin omasta muistilokista, koska profilointikuva voi jättää osan pois. Simulaattori ei näe vapaata muistia, joten muistikorjaus todennetaan iPadilla. [P-261107-3] [R-12.18]
 10. Nopeutta verrataan laitteella vuorottelevin jaksoin viileästä alkaen; laite hidastuu lämmetessään ennen lämpöarvon muutosta. [P-260930-1]
 11. Kevennys, joka voi muuttaa kuvaa, tehdään vain, jos vertailupari ei näytä eroa. Ruudunpäivityksen tai kuvaskaalan muutos kelpaa vasta uuden laitemittauksen jälkeen, eikä liikkeen sulavuus saa heiketä. [R-6.14]
-12. Rakennetaan etukäteen: osa valmiina pakettiin aina kun mahdollista (akku, lämpö, odotus); paketin kasvu omistajalle lukuna, ei yksin estä. Kävelytarkkuus ei kuulu alkulataukseen. [P-261123-54] [P-261123-53]
+12. Rakennetaan etukäteen: osa valmiina pakettiin aina kun mahdollista (akku, lämpö, odotus). Ämpäristä ladattavan paketin koko ei ole este (ei rajaa); luku omistajalle, asennustiedoston kasvu erikseen. Kävelytarkkuus ei kuulu alkulataukseen. [P-261123-55] [P-261123-54] [P-261123-53]
 
 EI VIKA:
 - Kuumailmapallo pyörii 40 fps:llä viileälläkin laitteella.
