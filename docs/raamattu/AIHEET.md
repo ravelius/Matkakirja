@@ -57,5 +57,5 @@ Aiheita 55 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | latausruutu | Latausruutu | NUI | 1.3 kt | 18.11.2026 |
 | kaupungin-pohja | Kaupungin pohja | KS | 1.9 kt | 21.11.2026 |
 | pallo-google-versio | Pallon Google-versio | KS | 0.7 kt | 18.11.2026 |
-| noston-kuvat | Noston kuvat | NUI | 1.3 kt | 18.11.2026 |
+| noston-kuvat | Noston kuvat | NUI | 1.5 kt | 18.11.2026 |
 | ohjain | Ohjain | PK | 1.8 kt | 22.11.2026 |

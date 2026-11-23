@@ -9,7 +9,8 @@ SÄÄNNÖT:
 4. Kuvan päällä näkyy ainoastaan kohderakennus, ei muita rakennuksia eikä muuta. [P-261118-24]
 5. Kuva mitoitetaan kohteen mukaan: se mahtuu kohteen yläpuolelle, ei peitä kohdetta eikä jää muiden rakennusten taakse. [P-261118-25]
 6. Kuvan ja palkin väliin jää pieni rako (noin 5 % ruudun korkeudesta): kuva ylhäällä, mutta ei kiinni palkissa. [P-261118-26]
-7. Avatussa kortissa ylhäällä vain pääkuva; muut kuvat tekstissä oman jaksonsa kohdalla kuvateksteineen (aiemmin yläkehys vaihtoi kuvaa ristihäivytyksellä). Kartan päällä kerronnan aikana ristihäivytys ennallaan. [P-261123-9] [P-261120-5] [P-261120-10] [P-261122-43]
+7. Avatussa kortissa ylhäällä vain pääkuva; muut kuvat tekstissä oman jaksonsa kohdalla (aiemmin yläkehys vaihtoi kuvaa ristihäivytyksellä). Kartan päällä kerronnan aikana ristihäivytys ennallaan. [P-261123-9] [P-261120-5] [P-261120-10] [P-261122-43]
+8. Kuvateksti ja lähderivi näkyvät vain koko näytölle napautetussa kuvassa (avattu nosto, tarinanostot, nähtävyysarkki); Lehden jutut ennallaan. [P-261123-13]
 
 EI VIKA:
 - Ei vielä merkittyjä.
