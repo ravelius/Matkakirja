@@ -102,7 +102,8 @@ def nykyinen(taulu, puutteet, osoitekirja=OSOITEKIRJA):
         solut = [x.strip() for x in r.split("|")]
         if len(solut) > 2 and ID_RE.search(solut[2]):
             for avain, nimi in ROOLIT_NYKYINEN.items():
-                if solut[1].split(" (")[0] == nimi:
+                # KK:n rivi on osoitekirjassa nimellä CHAT (omistaja 17.11. 23.03, P-261117-115).
+                if solut[1].split(" (")[0] in (nimi, "CHAT" if avain == "keskustelukanava" else nimi):
                     idt[avain] = ID_RE.search(solut[2]).group(0)
         # Jäädytetty Asemataulu (omistaja 9.11.2026 klo 22.59, loki ASEMATAULU JÄÄDYTETTY): ei sessiota, ei puutetta.
         if len(solut) > 2 and solut[1].split(" (")[0] == "Asemataulu" and "jäädytetty" in solut[2]:
