@@ -319,7 +319,6 @@ const PARIISIN_NOSTOT = [
   'nosto-pariisin-patonki', 'nosto-pariisi-soi', 'nosto-pariisin-vuosisadat',
   'nosto-maalehti-braille', 'nosto-maalehti-pasteur-meister',
   'nosto-maalehti-tour-de-france-1903', 'nosto-maalehti-roland-garros',
-  'nosto-maalehti-bouquinistit',
 ];
 /*
  * AIHEMERKKEJA_VAHINTAAN POISTETTU 18.9.2026 (PAATOKSET 34 kohta 3 ja

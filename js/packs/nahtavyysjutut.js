@@ -5618,47 +5618,6 @@ export const NAHTAVYYSJUTUT = {
      * 16.8.2026), kuvien lisenssit Commonsin API:sta ja jokainen kuva
      * katsottu silmin.
      */
-    'Orsayn taidemuseo': {
-      aika: '1900',
-      teksti: 'Orsayn museo oli ensin rautatieasema. Victor Laloux\'n '
-          + 'suunnittelema Gare d\'Orsay valmistui vuonna 1900 '
-          + 'maailmannäyttelyyn, ja sinne johtava rata kulki useita '
-          + 'kilometrejä tunnelissa Seinen eteläpuolisten rantakatujen '
-          + 'alla.'
-        + '\n\n'
-        + 'Kaukojunat lakkasivat kulkemasta asemalle jo 1939, ja rakennus '
-          + 'jäi vuosikymmeniksi vähälle käytölle. Museoksi se avattiin joulukuussa 1986 '
-          + 'italialaisen Gae Aulentin suunnitelmien mukaan, ja muut '
-          + 'Pariisin museot — Louvre ja Pompidou-keskus muiden '
-          + 'muassa — siirsivät sinne kokoelmiaan.'
-        + '\n\n'
-        + 'Talossa on maailman merkittävin ranskalaisen impressionismin '
-          + 'kokoelma: Manet, Monet, Cézanne, Degas, Renoir ja van '
-          + 'Gogh. Postikorttimyynnin perusteella suosituin teos on '
-          + 'Renoirin Bal du moulin de la Galette vuodelta 1876.',
-      vuodet: [
-        { kohta: 'valmistui vuonna 1900', vuosi: '1900', selite: 'asema valmistui' },
-        { kohta: 'jo 1939', vuosi: '1939', selite: 'kaukojunat loppuivat' },
-        { kohta: 'joulukuussa 1986', vuosi: '1986', selite: 'museo avattiin' },
-        { kohta: 'vuodelta 1876', vuosi: '1876', selite: 'Renoirin maalaus' },
-      ],
-      kuvat: [
-        {
-          osoite: 'https://media.matkakirja.app/kuvat/palais-orsay-museo.jpg',
-          laji: 'valokuva',
-          tekija: 'Gordon Gartrell',
-          lisenssi: 'CC BY-SA 2.0',
-          leveys: 1200,
-          korkeus: 800,
-          lyhyt: 'Gare d\'Orsay valmistui rautatieasemaksi 1900, kaukoliikenne loppui 1939 ja se avattiin museona 1986.',
-          selite: 'Victor Laloux\'n Gare d\'Orsay valmistui rautatieasemaksi vuoden '
-            + '1900 maailmannäyttelyyn, kaukoliikenne loppui jo 1939 ja se avattiin museona '
-            + 'joulukuussa 1986.',
-          lahde: 'Gordon Gartrell, Wikimedia Commons (CC BY-SA 2.0), rajattu',
-        },
-      ],
-      lahde: 'Wikipedia ja Ranskan kulttuuriministeriön muistomerkkirekisteri (POP)',
-    },
     // Tour Saint-Jacques, Saint-Eustache ja Pompidou-keskus: Pariisin karttakohteet ja vaikeamman Yhdistä-näyttämön laput (KK 14.17).
     // Tekstit sanatarkasti SK:n korjatuista korteista (KK 13.53 ja 22.03, PR 6712/6728/6729; Pompidou ilman kuvaa, KK 21.59): docs/raportit/kohdekortit-pariisi-vaikeampi-20261113.md (lähteet siellä).
     'Tour Saint-Jacques': {

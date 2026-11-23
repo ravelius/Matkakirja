@@ -101,6 +101,8 @@
 import { MAA_KATEGORIAT } from './maa-kategoriat.js';
 
 /*
+ * HUOM 23.11.2026 (aiheparit, KK 17.19/17.30): elokuva- ja kirjalaatikkonosto
+ * poistettu lehdestä ja tästä taulusta (toisto Grand Cafén ja Bukinistit 1859:n kanssa).
  * JAKOSUUNNITELMA. `sivu` + `nosto` osoittaa lehden nostoon,
  * loput ovat kartan omaa aineistoa: tunnus, nimiö, symboli, ankkuri ja
  * mahdollinen minikysymys.
@@ -388,44 +390,6 @@ const JAKO = [
       oikea: 0,
       fakta: 'Kaksi lääkäriä totesi, että poika kuolisi ilman hoitoa. Meister ei sairastunut, ja '
         + 'aikuisena hänestä tuli Pasteur-instituutin vahtimestari.',
-    },
-  },
-  {
-    sivu: 'keksinnot',
-    nosto: 3,
-    id: 'maalehti-cinematographe',
-    tyyppi: 'tekniikka',
-    nimio: 'Cinématographe',
-    symboli: 'tekniikka',
-    lahi: true,
-    teksti: 'Ennen Lumièren veljeksiä liikkuvia kuvia saattoi katsoa '
-      + 'vain yksi ihminen kerrallaan: Thomas Edisonin kinetoskooppi '
-      + 'oli laatikko, johon kurkistettiin ylhäältä. '
-      + 'Valokuvaustarvikkeita Lyonissa valmistaneet Auguste ja Louis '
-      + 'Lumière patentoivat helmikuussa 1895 cinématographen, joka '
-      + 'toimi kamerana, kopiokoneena ja projektorina — kuvan saattoi '
-      + 'heijastaa valkokankaalle koko huoneelliselle katsojia yhtä '
-      + 'aikaa. Ensimmäinen maksullinen näytös pidettiin 28. '
-      + 'joulukuuta 1895 noin neljällekymmenelle katsojalle. '
-      + 'Ohjelmassa oli kymmenen elokuvaa, joista jokainen kesti alle '
-      + 'minuutin, ja joukossa oli ensimmäinen elokuvakomedia.',
-    // 4,835 E / 45,7675 N — en-Wikipedia "Lyon", prop=coordinates
-    // (haettu 14.9.2026). Kaupunki on tekstissä: veljekset tekivät
-    // siellä valokuvaustarvikkeita.
-    paikka: {
-      nimi: 'Lyon',
-      laudat: {
-        maailmankartta: { x: 5994.5, y: 1570 },
-        europe: { x: 304, y: 689.9 },
-      },
-    },
-    visa: {
-      kysymys: 'Kuinka monta elokuvaa ensimmäisessä maksullisessa '
-        + 'näytöksessä esitettiin?',
-      vaihtoehdot: ['Kymmenen', 'Yksi', 'Sata'],
-      oikea: 0,
-      fakta: 'Jokainen niistä kesti alle minuutin, ja yleisöä oli noin '
-        + 'neljäkymmentä.',
     },
   },
   {
@@ -729,41 +693,6 @@ const JAKO = [
       },
     },
   },
-  {
-    sivu: 'tavat',
-    nosto: 1,
-    id: 'maalehti-bouquinistit',
-    tyyppi: 'kulttuuri',
-    nimio: 'Bouquinistes',
-    symboli: 'kulttuuri',
-    lahi: true,
-    teksti: 'Seinen kirjakauppiaat olivat vuosisatoja '
-      + 'kulkukauppiaita, joita poliisi ajoi pois silloilta: he '
-      + 'tukkivat liikennettä, ja varkaat piilottivat tavaraa heidän '
-      + 'laatikoihinsa. Lopulta kaupunki laillisti kaupan ja antoi '
-      + 'myyjille kiinteät paikat kaiteilla. Nykyään myyjiä on '
-      + 'runsaat kaksisataa ja vihreitä peltilaatikoita lähes '
-      + 'yhdeksänsataa kolmen kilometrin matkalla. Säännöt ovat '
-      + 'tiukat: yksi myyjä saa kahdeksan metriä kaidetta ja '
-      + 'enintään neljä laatikkoa, ja maali on aina sama vaunuvihreä, jota käytettiin jo ensimmäisessä metrossa. Kesällä 2024 laatikot '
-      + 'piti purkaa olympialaisten tieltä, mutta päätös peruttiin.',
-    // 2,34728 E / 48,85296 N — en-Wikipedia "Bouquinistes",
-    // prop=coordinates (haettu 14.9.2026). Paikka on tekstissä:
-    // Seinen kaiteet kolmen kilometrin matkalla.
-    paikka: {
-      nimi: 'Seinen rantakaiteet',
-      laudat: {
-        maailmankartta: { x: 5911.6, y: 1439.8 },
-        europe: { x: 256.3, y: 608.8 },
-      },
-    },
-    visa: {
-      kysymys: 'Kuinka monta laatikkoa yksi kirjamyyjä saa enintään?',
-      vaihtoehdot: ['Neljä', 'Kaksikymmentä', 'Kolmesataa'],
-      oikea: 0,
-      fakta: 'Maali on aina sama vaunuvihreä, jota käytettiin jo ensimmäisessä metrossa.',
-    },
-  },
 ];
 
 /*
@@ -877,16 +806,6 @@ const KUVAT = {
     lisenssi: 'CC BY 4.0',
     lisenssiUrl: 'https://creativecommons.org/licenses/by/4.0/',
   }],
-  'maalehti-cinematographe': [{
-    osoite: `${OSOITE}fra-maalehti-cinematographe-e35af7e5.jpg`,
-    lyhyt: 'Lumièren cinématographe, puinen laatikko kammella.',
-    selite: 'Cinématographe Institut Lumièren kokoelmassa: sama puulaatikko oli vuoroin kamera, kopiokone ja projektori.',
-    lahde: 'Valokuva: Victor Grigas, Wikimedia Commons (CC BY-SA 4.0).',
-    tekija: 'Victor Grigas',
-    lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Institut_Lumi%C3%A8re_-_CINEMATOGRAPHE_Camera.jpg',
-    lisenssi: 'CC BY-SA 4.0',
-    lisenssiUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
-  }],
   'maalehti-dune-du-pilat': [{
     osoite: `${OSOITE}fra-maalehti-dune-du-pilat-cb0307f3.jpg`,
     lyhyt: 'Dyynin itärinne ja La Teste-de-Buchin mäntymetsä.',
@@ -976,16 +895,6 @@ const KUVAT = {
     lahdeUrl: "https://commons.wikimedia.org/wiki/File:Les_merveilles_de_l'industrie,_1873_%22Coupage_du_savon_de_Marseille_en_pains,_au_moyen_du_couteau%22._(4618578904).jpg",
     lisenssi: 'CC BY 2.0',
     lisenssiUrl: 'https://creativecommons.org/licenses/by/2.0/',
-  }],
-  'maalehti-bouquinistit': [{
-    osoite: `${OSOITE}fra-maalehti-bouquinistit-11d8e477.jpg`,
-    lyhyt: 'Kirjalaatikot Quai Saint-Michelillä Notre-Damen edessä vuonna 1967.',
-    selite: 'Quai Saint-Michel vuonna 1967: kirjamyyjän laatikot ja painokuvat levällään rantakaiteella, Notre-Dame taustalla.',
-    lahde: 'Valokuva: Daniel Villafruela, Wikimedia Commons (CC BY-SA 4.0).',
-    tekija: 'Daniel Villafruela',
-    lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Paris_75005_Quai_Saint-Michel_towards_Notre-Dame_Bouquinistes_1967.jpg',
-    lisenssi: 'CC BY-SA 4.0',
-    lisenssiUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
   }],
 };
 

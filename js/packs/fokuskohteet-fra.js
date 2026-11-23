@@ -837,7 +837,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tanaan',
         aanite: 'kertoja-5-jakso5',
         kuva: 'ikkunat',
-        teksti: 'Nykyään Sainte-Chapellen ikkunoissa on yli tuhat kohtausta, ja '
+        teksti: 'Sainte-Chapellen ikkunoissa on yhä yli tuhat kohtausta, ja '
           + 'kappeliin mennään turvatarkastuksen kautta.',
       },
     ],

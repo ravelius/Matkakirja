@@ -9649,30 +9649,6 @@ export const MAA_KATEGORIAT = {
           lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Louis_Pasteur_-_1885.jpg',
           wiki: 'Louis Pasteur',
         },
-        {
-          otsikko: 'Ensimmäinen elokuvayleisö mahtui yhteen huoneeseen',
-          aika: '1895',
-          tiedosto: 'Poster Cinematographe Lumiere.jpg',
-          teksti: 'Veljekset Auguste ja Louis Lumière tekivät '
-            + 'valokuvaustarvikkeita Lyonissa. Helmikuussa 1895 he '
-            + 'patentoivat cinématographen, laatikon, joka toimi yhtä aikaa '
-            + 'kameran, kopiokoneen ja projektorin virkaa. Ensimmäinen '
-            + 'maksullinen näytös pidettiin 28. joulukuuta 1895, ja yleisöä '
-            + 'oli kolmisenkymmentä. Elokuvia esitettiin kymmenen, ja '
-            + 'jokainen kesti alle minuutin: työläiset kävelevät ulos tehtaan '
-            + 'portista, vauva syö lusikasta, meri lyö rantaan. Joukossa oli '
-            + 'ensimmäinen elokuvakomedia, jossa poika astuu puutarhurin '
-            + 'letkun päälle.',
-          lyhyt: 'Auguste ja Louis Lumière tunnetaan Cinématographe-järjestelmästään ja lyhytelokuvistaan.',
-          selite: 'Auguste ja Louis Lumière valmistivat valokuvauslaitteita '
-            + 'ja tunnetaan Cinématographe-järjestelmästään sekä '
-            + 'lyhytelokuvistaan vuosilta 1895–1905.',
-          lahde: 'Marcellin Auzolle (1862-1942), Wikimedia Commons (CC BY-SA 3.0)',
-          lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Poster_Cinematographe_Lumiere.jpg',
-          lisenssi: 'CC BY-SA 3.0',
-          lisenssiUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
-          wiki: 'Lumièren veljekset',
-        },
       ],
       tehtava: {
         kysymys: 'Mitkä kolme eläintä lensivät ensimmäisinä kuumailmapallossa?',
@@ -9971,8 +9947,8 @@ export const MAA_KATEGORIAT = {
     {
       id: 'tavat',
       nimi: 'Tavat',
-      johdanto: 'Leipä, josta kilpaillaan sokkona, ja kirjakauppa, joka mahtuu '
-        + 'kokonaan yhteen peltilaatikkoon joen kaiteella.',
+      johdanto: 'Leipä, josta kilpaillaan sokkona, ja raati, jossa istuvat '
+        + 'arvotut tavalliset pariisilaiset.',
       nostot: [
         {
           otsikko: 'Patongista kilpaillaan joka vuosi',
@@ -9992,40 +9968,18 @@ export const MAA_KATEGORIAT = {
           lahde: 'N i c o l a, Wikimedia Commons (CC BY 2.0)',
           wiki: 'Patonki',
         },
-        {
-          otsikko: 'Seinen vihreät kirjalaatikot',
-          aika: '2024',
-          tiedosto: 'Paris 75005 Quai de Montebello Bouquinistes 20071014.jpg',
-          teksti: 'Seinen kaiteisiin on pultattu vihreitä peltilaatikoita, joissa '
-            + 'myydään käytettyjä kirjoja. Kauppiaita on runsaat kaksisataa '
-            + 'ja laatikoita lähes yhdeksänsataa kolmen kilometrin matkalla. '
-            + 'Kaupunki päättää säännöt: yksi myyjä saa kahdeksan metriä '
-            + 'kaidetta ja enintään neljä laatikkoa, ne on avattava vähintään '
-            + 'neljänä päivänä viikossa, ja maali on aina sama vaunuvihreä, jota käytettiin jo ensimmäisessä metrossa. Kesällä 2024 laatikot piti '
-            + 'purkaa olympialaisten avajaisten tieltä, mutta päätös '
-            + 'peruttiin ja ne saivat jäädä.',
-          lyhyt: 'Bouquinistit myyvät vanhoja kirjoja Seinen rantamuurien varrella.',
-          selite: 'Bouquinistit myyvät käytettyjä ja vanhoja kirjoja Seinen '
-            + 'rantamuurien varrella, minkä vuoksi jokea sanotaan ainoaksi, '
-            + 'joka virtaa kahden kirjahyllyn välissä.',
-          lahde: 'Benh LIEU SONG, Wikimedia Commons (CC BY-SA 3.0)',
-          lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Paris_75005_Quai_de_Montebello_Bouquinistes_20071014.jpg',
-          lisenssi: 'CC BY-SA 3.0',
-          lisenssiUrl: 'https://creativecommons.org/licenses/by-sa/3.0',
-        },
       ],
       tehtava: {
-        kysymys: 'Kuinka monta metriä joen kaidetta yksi kirjamyyjä saa?',
+        kysymys: 'Mitä perinteisen patongin taikinalle ei saa tehdä missään vaiheessa?',
         vaihtoehdot: [
-          'viisi metriä',
-          'kahdeksan metriä',
-          'kaksitoista metriä',
-          'kaksikymmentä metriä',
+          'pakastaa sitä',
+          'vaivata sitä käsin',
+          'nostattaa sitä yön yli',
+          'kaulita sitä',
         ],
-        oikea: 1,
-        fakta: 'Kaupunki jakaa Seinen kaiteet tarkoilla mitoilla: yhdelle '
-          + 'kirjamyyjälle kuuluu kahdeksan metriä kaidetta, ja laatikot on '
-          + 'avattava vähintään neljänä päivänä viikossa.',
+        oikea: 0,
+        fakta: 'Ranskan laki määrää, ettei perinteisen patongin taikinaa saa '
+          + 'missään vaiheessa pakastaa.',
       },
     },
     {

@@ -443,7 +443,7 @@ export const EUROOPAN_KADONNEET = {
           aanite: 'kertoja-3-jakso3',
           kuva: 'rauniot',
           teksti: 'Tuli tuhosi freskoja. Rauniot jäivät keskelle Pariisia vuosikymmeniksi. Vuonna 1900 '
-            + 'maailmannäyttelyä varten niiden paikalle rakennettiin rautatieasema.',
+            + 'maailmannäyttelyä varten niiden paikalle rakennettiin Victor Laloux\'n suunnittelema rautatieasema.',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Tuli tuhosi',
           vuodet: [
@@ -455,7 +455,8 @@ export const EUROOPAN_KADONNEET = {
           aanite: 'kertoja-4-jakso4',
           kuva: 'museo',
           teksti: 'Asemasta tuli Orsayn taidemuseo. Rakennus päätettiin vuonna 1977 muuttaa museoksi, ja museo '
-            + 'avattiin yleisölle vuonna 1986. Se seisoo yhä Seinen rannalla, samalla paikalla kuin palatsi.',
+            + 'avattiin yleisölle vuonna 1986. Sisätilat suunnitteli Gae Aulenti, ja kokoelmiin kuuluu muun muassa '
+            + 'Renoirin Bal du moulin de la Galette. Rakennus seisoo yhä Seinen rannalla, samalla paikalla kuin palatsi.',
           vuodet: [
             { vuosi: '1977', selite: 'päätös museosta', kohta: 'vuonna 1977' },
             { vuosi: '1986', selite: 'museo avattiin', kohta: 'vuonna 1986' },
@@ -511,7 +512,9 @@ export const EUROOPAN_KADONNEET = {
         fakta: 'Zola kuvasi tulipaloa romaanissaan La Débâcle.',
       },
       lahde: 'Matkakirjan oma teksti · lähteinä Ranskan valtioneuvosto (conseil-etat.fr), napoleon.org, Pariszigzag, '
-        + 'Louvren kokoelmatietokanta, Encyclopædia Universalis ja Futura-sciences (avatut sivut, tarkistettu 18.11.2026).',
+        + 'Louvren kokoelmatietokanta, Encyclopædia Universalis ja Futura-sciences (avatut sivut, tarkistettu 18.11.2026). '
+        + 'Laloux, Aulenti ja Renoirin maalaus (jaksot 3 ja 4): Wonderful Museums, Cultural Heritage Online, Discover France '
+        + 'ja Museedorsaytickets (avatut sivut, tarkistettu 23.11.2026).',
       kuva: 'ihme-palais-orsay-loistoaika-3x2.jpg',
       lyhyt: 'Tilintarkastajat nousevat Chassériaun maalaamaa portaikkoa Seinen rannan palatsissa; reilut '
         + 'kymmenen vuotta myöhemmin kommunardit sytyttävät palatsin tuleen.',
