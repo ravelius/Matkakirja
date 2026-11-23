@@ -11,6 +11,7 @@ SÄÄNNÖT:
 6. Kuvan ja palkin väliin jää pieni rako (noin 5 % ruudun korkeudesta): kuva ylhäällä, mutta ei kiinni palkissa. [P-261118-26]
 7. Avatussa kortissa ylhäällä vain pääkuva; muut kuvat tekstissä oman jaksonsa kohdalla (aiemmin yläkehys vaihtoi kuvaa ristihäivytyksellä). Kartan päällä kerronnan aikana ristihäivytys ennallaan. [P-261123-9] [P-261120-5] [P-261120-10] [P-261122-43]
 8. Kuvateksti ja lähderivi näkyvät vain koko näytölle napautetussa kuvassa (avattu nosto, tarinanostot, nähtävyysarkki); Lehden jutut ennallaan. [P-261123-13]
+9. KIP:n reunakuva on oikeassa reunassa: se saa olla köyden päällä, mutta ei keskellä. [P-261123-63]
 
 EI VIKA:
 - Ei vielä merkittyjä.
