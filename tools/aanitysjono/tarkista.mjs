@@ -17,7 +17,7 @@
  * skandaalit, historian hetket, eläintäyt, täkynostot, fokusvirtojen täkyt ja täkynostot sekä
  * hahmotelma-, maastokohde- ja fokuskohdepaketit. Kappalejako ja avain = natiivin Puhe.cs /
  * Nahtavyysarkki / Valmisluennat.cs (avaimen testivektorit tools/natiivi-kultaiset/tee-valmisluennat-avaimet.mjs).
- * Jaksollinen nosto (`jaksot`): luettavat = jaksot ilman nimi-, esittely- ja isoisäjaksoa, ei otsikkoa (peli lukee vain leipätekstin; L5-7);
+ * Jaksollinen nosto (`jaksot`): luettavat = kaikki jaksot sellaisinaan; nimi-, esittely- ja isoisäjaksoja ei ole datassa (KK 22.11.2026 21.00, P-261122-39), ei otsikkoa;
  * jakso, jolla on oma äänite (aanikansio + aanite), ei kuulu jonoon.
  * Oletuksena vain Eurooppa (ja maanosattomat: Arktis, Antarktis), koska vain Eurooppa äänitetään.
  *
@@ -120,12 +120,12 @@ const ilmanB = (x) => x.replace(/<\/?b>/g, '').trim();
 // Pelin sääntö (L5-1, KK 22.11.2026 20.04): ingressi + leipätekstin kappaleet, EI otsikkoa (NostoJaksot.LeipaTeksti).
 const nostoLuettavat = (_otsikko, ingressi, teksti) => [ingressi, ...jaa(teksti)].filter((x) => !tyhja(x)).map(ilmanB);
 /**
- * Jaksollisen noston luettavat (L5-7, KK 20.11.2026; lukija lukee vain leipätekstin, NUI L5-1): jaksot ilman nimi- ja esittelyjaksoa
- * ja ilman isoisän jaksoa (aani "isoisa"; kuten NostoJaksot.IlmanIsoisaa + nimijakso pois), ei erillistä otsikkoa. Jakso = yksi pala.
+ * Jaksollisen noston luettavat (KK 22.11.2026 21.00, P-261122-39): nosto on pelkät kertojan jaksot; nimi-, esittely- ja isoisärivejä ei ole datassa,
+ * joten luettavat = kaikki ei-tyhjät jaksot, ei erillistä otsikkoa. Jakso = yksi pala. (Testi aanitysjono.test.mjs vartioi, ettei vanhoja rivejä tule takaisin.)
  * Palauttaa [luettavat, omat]: omat[i] = jaksolla on oma äänite (aanikansio + aanite), jolloin peli kiinnittää sen eikä jonoa tarvita.
  */
 export function jaksoLuettavat(x) {
-  const jaksot = (x.jaksot || []).filter((j) => j && !tyhja(j.teksti) && j.osa !== 'nimi' && j.osa !== 'esittely' && j.aani !== 'isoisa');
+  const jaksot = (x.jaksot || []).filter((j) => j && !tyhja(j.teksti));
   return [jaksot.map((j) => ilmanB(String(j.teksti).trim())), jaksot.map((j) => !tyhja(x.aanikansio) && !tyhja(j.aanite))];
 }
 function takyTeksti(d) {
