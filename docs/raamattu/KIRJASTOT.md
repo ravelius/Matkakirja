@@ -22,7 +22,7 @@ Uusi toteutus nimeää rivin, jota se jatkaa; valmis sisältää vanhan poiston.
 | rannat | tyyliperheet/osat/ranta-*.json | Rannan osat (muurit, laiturit, luiskat, portaat) osa-arkkeina | LAV (arkit), KS (rakentaja) |
 | kirkot | tyyliperheet/osat/kirkko-*.json | Kirkkojen huiput osa-arkkeina | LAV (arkit), KS (rakentaja) |
 | kalusteet | tyyliperheet/kalusteet/<solmu>.json + Kartta/OhjelmaKohdeKalustekortit, OhjelmaKohdeKalusteKoodit, OhjelmaKohdeKalusteet + Linssit/Unity/KartanElama.Kalusteet | Katukalusteet kaupungin kortista yhdellä valintasäännöllä | LAV |
-| talojen-tyyliperheet | tyyliperheet/<perhe>.json, tyylikartta.json + Kartta/TyyliPerheet, TyyliKartta, Talo* | Talojen ja kattojen tyyli seuduittain perhekortista ja tyylikartasta | KS, LAV (kortit) |
+| talojen-tyyliperheet | tyyliperheet/<perhe>.json, tyylikartta.json, osat/talo-*.json + Kartta/TyyliPerheet, TyyliKartta, Talo* | Talojen ja kattojen tyyli seuduittain perhekortista ja tyylikartasta; lähiosat (ikkunat, ovet, ajoportti, näyteikkuna, parvekekaide) talo-arkeista, jotka talotyypin lahiosat-kenttä valitsee | KS, LAV (kortit, talo-arkit) |
 | luukut | TaloKerros.shader | Ikkunaluukut, osa kiinni (LuukkuAuki 0,55, kiinni-arpa kanava 2) | VS |
 | kohdekortit | tyyliperheet/kohteet/<solmu>.json | Pääkohteiden (K1) tyyli korttina: pinnat, piha, sokkeli ja portaat; tarkistus KohdekortitTestit | LAV (kortit), KS (Kohdetyyli) |
 | korttilukija | Kartta/KorttiLukija, KorttiLukijaLataus + tyyliperheet/puu.json | Yhteinen korttien lukija: ketju juureen, lähin solmu voittaa; tarkistus KorttiLukijaTestit | KS |
