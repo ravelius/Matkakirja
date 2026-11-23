@@ -16,3 +16,9 @@ Ensimmäisenä: tarkista luovutuksen osion 2 jono ja osion 3 savukeuusinnat (tau
 katketa nollauksessa) ja aja puuttuvat; #3081 pidossa kunnes Siirtoseppä vapauttaa (build 10 on nyt TF:ssä).
 Levy: yksi PR-worktree kerrallaan, Unity-vienti vain ≥ 30 Gt. Julkiseen TestFlight-ryhmään EI mitään ilman
 omistajan korttia (Raamattu 7.34, 10.8). Nollaus ja viestit PT:lle: Raamattu 7.37 ja 7.24.
+
+AJOJONO (omistaja 17.04, 17.06, 17.11 ja 17.21 23.11.2026; KK:N PÄÄTÖKSET 17.05, 17.07, 17.13, 17.21; P-261123-57, -58, -60, -62; kortti testit 4):
+ryhmä 0 KEHITYS (pyynnössä sana KEHITYS + mitä tulos ohjaa) aina ensin; ryhmä 1 omistajan pyytämän työn kuvat päivällä; ryhmät 2–3
+tarkistusajot vain yöllä NIPPUINA junan kärjestä (yksi ajo laitetta ja kaupunkia kohden, ei shakohtaisia). Erä-ajo ja lämmin editori
+(peräkkäiset ajot samassa avatussa editorissa). Nopeusvartija kirjoittaa ajojen s/kuva-luvut yhteenvetotiedostoon, jonka
+ajastus matkakirja-asennussivun-kunto lukee (hälytys KK:lle). Portti ja itsetarkistukset ovat JU:n koodissa; tämä teksti on niiden muistilista.
