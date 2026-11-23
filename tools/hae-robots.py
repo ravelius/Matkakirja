@@ -1,0 +1,148 @@
+#!/usr/bin/env python3
+# hae-robots.py: YKSI haku-ovi verkkoon (PT 23.11.2026, KK:N PÄÄTÖS 12.12; kortti lahteet-ja-tarkistus). Lukee robots.txt:n ENNEN ensimmäistä
+# pyyntöä ja kieltäytyy itse kielletystä polusta; kaikki verkkohaut (sivut, kuvat, tiedostot) kulkevat tämän kautta.
+# Käyttö: python3 -I tools/hae-robots.py <url> <tulostiedosto> [--loki <tiedosto>] [--wikimedia-rajapinta]
+#         python3 -I tools/hae-robots.py --kuiva <url>          (vain robots-tarkistus, ei haeta sivua)
+# Tulostus: OK <tavut> | KIELLETTY <syy> | VIRHE <syy>; paluukoodi 0 OK, 1 kielletty tai virhe, 2 käyttövirhe.
+# Säännöt: robots.txt haetaan ja tulkitaan (Allow/Disallow, * ja $) KOLMELLE agenttinimelle: oma, ClaudeBot ja *;
+# jos yksikin kieltää polun, kieltäydytään. robots.txt 404 = ei rajoituksia; muu virhe (403, yhteys) = kieltäydytään.
+# Väli samalle palvelimelle vähintään 8 s (tai Crawl-delay, jos suurempi). Enintään 200 Mt. Ei kiertoa: ei muuta UA:ta.
+# Ainoa nimetty poikkeus: Wikimedian rajapinta /w/api.php vain lipulla --wikimedia-rajapinta (kortti lisenssit-ja-lataukset: EI VIKA,
+# säännöt 5–6); lippu kirjataan tulokseen ja lokiin. Mikään muu kielletty polku ei avaudu millään lipulla.
+import sys, os, re, time, json, urllib.request, urllib.error, urllib.parse
+UA = "Matkakirja-haku/1.0 (Claude Code; avoimen datan lisenssi- ja lahdetarkistus)"
+NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
+import tempfile
+TILA = os.environ.get("HAE_TILA") or os.path.join(tempfile.gettempdir(), "hae-robots-tila.json")
+MAX = 200 * 1024 * 1024
+
+def lue_tila():
+    try: return json.load(open(TILA))
+    except Exception: return {}
+
+def talleta(t):
+    json.dump(t, open(TILA, "w"))
+
+def odota(host, viive):
+    t = lue_tila(); viim = t.get(host, 0)
+    vaite = 0 if host.split(':')[0] in ('127.0.0.1', 'localhost') and os.environ.get('HAE_VALI_S') == '0' else max(8, viive)  # väli 0 vain paikallisessa testissä
+    d = viim + vaite - time.time()
+    if d > 0: time.sleep(d)
+    t[host] = time.time(); talleta(t)
+
+class _EiOhjausta(urllib.request.HTTPRedirectHandler):
+    # uudelleenohjausta ei seurata: kohde on toinen palvelin ja polku, jonka robots.txt pitää lukea erikseen (uusi kutsu tämän oven kautta)
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise urllib.error.HTTPError(req.full_url, code, f"uudelleenohjaus -> {newurl}; hae kohde erikseen", headers, fp)
+
+_AVAA = urllib.request.build_opener(_EiOhjausta)
+
+def pyyda(url, host, viive=8):
+    odota(host, viive)
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    return _AVAA.open(req, timeout=60)
+
+def ryhmat(teksti):
+    ryh, nyk, viive = {}, [], {}
+    uusi = True
+    for rivi in teksti.splitlines():
+        rivi = rivi.split('#')[0].strip()
+        if ':' not in rivi: continue
+        k, v = [x.strip() for x in rivi.split(':', 1)]
+        kl = k.lower()
+        if kl == 'user-agent':
+            if not uusi: nyk = []
+            nyk.append(v.lower()); uusi = True
+            for n in nyk: ryh.setdefault(n, [])
+        else:
+            uusi = False
+            if kl in ('allow', 'disallow'):
+                for n in nyk: ryh.setdefault(n, []).append((kl, v))
+            elif kl == 'crawl-delay':
+                try:
+                    for n in nyk: viive[n] = float(v)
+                except ValueError: pass
+    return ryh, viive
+
+def sovita(kuvio, polku):
+    if kuvio == '': return -1
+    re_ = re.escape(kuvio).replace(r'\*', '.*')
+    if re_.endswith(r'\$'): re_ = re_[:-2] + '$'
+    return len(kuvio) if re.match(re_, polku) else -1
+
+def sallittu(ryh, nimi, polku):
+    saannot = ryh.get(nimi.lower())
+    if saannot is None: return None
+    paras, tulos = -1, True
+    for tyyppi, kuvio in saannot:
+        p = sovita(kuvio, polku)
+        if p > paras or (p == paras and tyyppi == 'allow'):
+            if p >= 0: paras, tulos = p, (tyyppi == 'allow')
+    return tulos
+
+def loki(rivi, polku):
+    if polku:
+        with open(polku, 'a', encoding='utf-8') as f: f.write(time.strftime('%H.%M') + ' ' + rivi + '\n')
+
+def main():
+    arg = sys.argv[1:]
+    wmf = '--wikimedia-rajapinta' in arg
+    if wmf: arg.remove('--wikimedia-rajapinta')
+    lokip = None
+    if '--loki' in arg:
+        i = arg.index('--loki')
+        if i + 1 >= len(arg): print("VIRHE käyttö: --loki <tiedosto>"); return 2
+        lokip = arg[i + 1]; del arg[i:i + 2]
+    kuiva = '--kuiva' in arg
+    if kuiva: arg.remove('--kuiva')
+    if (kuiva and len(arg) != 1) or (not kuiva and len(arg) != 2):
+        print("VIRHE käyttö: hae-robots.py <url> <tulostiedosto> [--loki f] [--wikimedia-rajapinta] | --kuiva <url>"); return 2
+    url = arg[0]; ulos = None if kuiva else arg[1]
+    r = _aja(url, ulos, kuiva, wmf)
+    loki(f"{url} :: {r[1]}", lokip)
+    print(r[1]); return r[0]
+
+def _aja(url, ulos, kuiva, wmf):
+    u = urllib.parse.urlsplit(url)
+    host = u.netloc
+    polku = u.path or '/'
+    if u.query: polku += '?' + u.query
+    robots = f"{u.scheme}://{host}/robots.txt"
+    try:
+        with pyyda(robots, host) as r:
+            teksti = r.read(2_000_000).decode('utf-8', 'replace')
+    except urllib.error.HTTPError as e:
+        if e.code == 404: teksti = ''
+        else: return 1, f"KIELLETTY robots.txt antoi HTTP {e.code}; ei kierretä"
+    except Exception as e:
+        return 1, f"KIELLETTY robots.txt ei auennut ({type(e).__name__}); ei kierretä"
+    poikkeus = ''
+    ryh, viive = ryhmat(teksti)
+    for nimi in NIMET:
+        # erityisnimi voittaa *:n vain jos se on listattu; muuten tarkistetaan *
+        s = sallittu(ryh, nimi, polku)
+        if s is False:
+            if wmf and re.search(r'(^|\.)(wikimedia|wikipedia)\.org$', host.split(':')[0]) and polku.startswith('/w/api.php'):
+                poikkeus = ' POIKKEUS: Wikimedian rajapinta (kortti lisenssit-ja-lataukset, EI VIKA)'; continue
+            return 1, f"KIELLETTY robots.txt estää polun nimelle {nimi}: {polku}"
+    if kuiva: return 0, f"OK kuiva: robots sallii {polku}{poikkeus}"
+    d = max([viive.get(n.lower(), 0) for n in NIMET] + [8])  # pyyda() pienentää välin 0:ksi vain paikallisessa testissä
+    try:
+        with pyyda(url, host, d) as r:
+            os.makedirs(os.path.dirname(os.path.abspath(ulos)), exist_ok=True)
+            koko = 0
+            with open(ulos, 'wb') as f:
+                while True:
+                    osa = r.read(1 << 20)
+                    if not osa: break
+                    koko += len(osa)
+                    if koko > MAX:
+                        f.close(); os.remove(ulos); return 1, "VIRHE yli 200 Mt, keskeytetty"
+                    f.write(osa)
+        return 0, f"OK {koko} tavua; robots={'ei robots.txt' if not teksti else 'sallii'}{poikkeus}"
+    except urllib.error.HTTPError as e:
+        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}; ei kierretä"
+    except Exception as e:
+        return 1, f"VIRHE {type(e).__name__}: {e}"
+
+sys.exit(main())
