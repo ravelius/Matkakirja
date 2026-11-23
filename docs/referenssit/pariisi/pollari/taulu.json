@@ -1,0 +1,84 @@
+{
+  "laji": "pollari",
+  "taso": "pariisi",
+  "nimi": "Pollari (potelet à boule)",
+  "suoja": "vapaa (valurautainen vakiomalli); tarkistettava, ettei kyse ole Wilmotten Urbino-mallista (raitiotien nykymalli)",
+  "tuntomerkit": [
+    {
+      "teksti": "pallopää omalla kauluksellaan",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "varsi kapenee ylöspäin",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kaksi sorvattua kaulusta varressa",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "tumma, lähes musta siluetti, pallo erottuu",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "korkeus",
+      "arvo": 1000,
+      "yksikko": "mm",
+      "lahde": "H: valmistajan tyyppimalli (ei Pariisin oma); suunnitelma 20261123-referenssit-ja-tyonkulku liite A",
+      "kortti_avain": "korkeus"
+    },
+    {
+      "nimi": "halkaisija",
+      "arvo": 114,
+      "yksikko": "mm",
+      "lahde": "H: valmistajan tyyppimalli (76 tai 114 mm)",
+      "kortti_avain": "leveys"
+    },
+    {
+      "nimi": "uusi normi: korkeus",
+      "arvo": 1200,
+      "yksikko": "mm",
+      "lahde": "L: Manifeste, Livre 2 s. 210 (raitiotien malli, valkoinen pää)"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "runko",
+      "srgb": "#4a3a2c",
+      "lahde": "A: LAV poimi Commons-kuvasta; kortissa oli vihreä 2c3a2f"
+    }
+  ],
+  "kuluma": [
+    "maali kulunut pallosta",
+    "lika ja ruoste juuressa (A, vahvistetaan kuvista)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "samassa linjassa valaisinten kanssa, vapaa kulkuväylä vähintään 1,40 m",
+      "lahde": "L: Pariisin opas S2"
+    },
+    {
+      "saanto": "0,5 m reunakivestä",
+      "lahde": "A"
+    }
+  ],
+  "kuvat": [],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "potelet",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "Pariisin oman mallin tarkat mitat",
+    "virallinen väri (RAL)",
+    "tiedossa oleva ero peliin: pelin pollari on suora putki ja pieni nuppi"
+  ],
+  "hyvaksytty": null
+}
