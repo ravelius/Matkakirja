@@ -49,7 +49,7 @@ const rivit = kappaleet(vienti);
 rmSync(vienti, { recursive: true, force: true });
 const MALLI = ['eleven_v4_turbo', W];
 const pelinPalat = (x) => {
-  const luettavat = x.jaksot.filter((j) => j.osa !== 'nimi' && j.osa !== 'esittely' && j.aani !== 'isoisa').map((j) => j.teksti.trim());
+  const luettavat = x.jaksot.map((j) => j.teksti.trim());
   const [palat, tagit] = luenta(luettavat);
   assert.equal(palat.length, luettavat.length, `${x.id}: jakso ei saa pilkkoutua eikä yhdistyä (pala = jakso)`);
   return palat.map((teksti, i) => ({ pala: i + 1, teksti, tagi: tagit[i] }));
@@ -66,8 +66,7 @@ test('jono: Pariisin 13 jaksollisen noston palat = pelin pyytämät (eroja 0), e
       .sort((a, b) => a.pala - b.pala).map((r) => avain(r.teksti, MALLI[0], MALLI[1], NOPEUS, r.tagi));
     assert.deepEqual(nyt, odotus, `${id}: jonon palat eroavat pelin pyytämistä`);
     yht += odotus.length;
-    const kielletyt = x.jaksot.filter((j) => j.osa === 'nimi' || j.osa === 'esittely' || j.aani === 'isoisa').map((j) => j.teksti.trim());
-    for (const r of rivit.filter((r) => r.kohde === id)) for (const k of kielletyt) assert.ok(!r.teksti.includes(k), `${id}: pala ${r.pala} sisältää nimi/esittely/isoisä-jakson "${k.slice(0, 30)}"`);
+    assert.equal(x.jaksot.filter((j) => j.osa === 'nimi' || j.osa === 'esittely' || j.aani === 'isoisa').length, 0, `${id}: datassa on vanha nimi/esittely/isoisä-jakso (KK 22.11. 21.00: pois)`);
   }
   assert.ok(yht >= 13 * 3);
 });
