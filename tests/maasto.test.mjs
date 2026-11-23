@@ -17,7 +17,7 @@ import { avaaGeotiff } from '../tools/maasto/geotiff.mjs';
 import { rtinVerkko } from '../tools/maasto/rtin.mjs';
 import { koodaaLaatta, puraLaatta } from '../tools/maasto/quantized-mesh.mjs';
 import {
-  aja, demHakemisto, demNimi, janteenPainuma, kaksiLahdetta, kerroksenKuvaus, kerrosTekstiksi, laatanAlue,
+  aja, demHakemisto, demNimi, janteenPainuma, kaksiLahdetta, kerroksenKuvaus, kerrosTekstiksi, laatanAlue, lueAsetukset,
   laattaOnMaalla, lahdeJarjestys, sarakeRyhma, tasonLaatat, tasonLaatatJarjestyksessa, tasonSaatavuus,
   tasonSuunnitelma, teeLaatta, CESIUM_TASO0_VIRHE, GLO30_KYNNYS, LAHDEMAININTA, LAHDEMAININTA_90,
 } from '../tools/maasto/tee-maasto.mjs';
@@ -185,6 +185,17 @@ test('kaarevuus: tasainen laatta ei ole kaksi jännettä maan alla (mustat kiila
   }
   // Tarkalla tasolla painuma on millimetrejä: laatta pysyy kahtena kolmiona.
   assert.equal(teeLaatta(tasainen, 12, 4252, 3090).kolmioita, 2);
+});
+
+test('--tasainen-alkaen: tasainen maa on täysi ruudukko (PH5 Seine z16, KS 23.11.2026)', () => {
+  const tasainen = { korkeus: () => 90 };
+  // Harvennettuna tasainen z16-laatta on kaksi kolmiota; tasaisena 2·(n − 1)² kolmiota ja n² kärkeä.
+  assert.equal(teeLaatta(tasainen, 16, 66960, 51208).kolmioita, 2);
+  const t = teeLaatta(tasainen, 16, 66960, 51208, 65, 0.5, { tasainen: true });
+  assert.equal(t.kolmioita, 2 * 64 * 64);
+  assert.equal(t.pisteita, 65 * 65);
+  assert.equal(lueAsetukset(['--tasainen-alkaen', '16']).tasainenAlkaen, 16);
+  assert.equal(lueAsetukset([]).tasainenAlkaen, Infinity);
 });
 
 test('--maailma: matalat tasot koko maailmalle, syvät vain alueelle', () => {
