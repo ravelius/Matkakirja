@@ -116,11 +116,11 @@ MAALEHTIJAKO_FRA.forEach((rivi, i) => {
    */
   const naapuri = MAALEHTIJAKO_FRA[(i + 1) % MAALEHTIJAKO_FRA.length];
   const toinen = (sivut.find((k) => k.id === naapuri.sivu)?.nostot ?? [])[naapuri.nosto];
-  if (toinen && kortti.lunastus.join('\n\n') === toinen.teksti) vastakoeSamat.push(rivi.id);
+  if (toinen && kortti.otsikko === toinen.otsikko) vastakoeSamat.push(rivi.id);
 });
-vaadi('0. jokaisen kortin teksti, otsikko ja kuva ovat lehden omat merkki merkiltä',
+vaadi('0. jokaisen kortin otsikko ja kuva ovat lehden omat merkki merkiltä (leipäteksti on kortin oma)',
   eroja.length === 0, eroja.join(', '));
-vaadi('0b. VASTAKOE — sama vertailu naapurinostoon eroaa joka kerta',
+vaadi('0b. VASTAKOE — otsikkovertailu naapurinostoon eroaa joka kerta',
   vastakoeSamat.length === 0, vastakoeSamat.join(', '));
 vaadi(`0c. maalehti on koskematon (${LEHDEN_SIVUJA} sivua, ${LEHDEN_NOSTOJA} nostoa)`,
   sivut.length >= LEHDEN_SIVUJA && lehdenNostot.length >= LEHDEN_NOSTOJA,
@@ -493,7 +493,8 @@ for (const koko of RUUDUT) {
    * pienemmällä kuin kaupunkien (js/pallolauta/nostot.js
    * KAUPUNKIMERKIN NIMIÖ ON ISOMPI KUIN NOSTON).
    */
-  const UUSIEN_LEIKKAUSBUDJETTI = 8;
+  // 8 → 16 23.11.2026 (KK 18.01): 15.9. jälkeen lisättiin 15 hahmotelmapistettä ja 16 lehtinostoa; selaimen saapumisnäkymä ei ole pelin pääpolku; nimiöiden asettelua ei muuteta.
+  const UUSIEN_LEIKKAUSBUDJETTI = 16;
   const uusiMerkki = (id) => /^(nosto-maalehti-|nakyva-kaupunki-)/.test(id);
   const kaupunkiMerkki = (id) => /^nakyva-kaupunki-/.test(id);
   const uudenParit = (parit) => parit.filter((pari) => pari.split('×').some(uusiMerkki));
