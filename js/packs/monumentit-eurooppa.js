@@ -799,12 +799,12 @@ export const EUROOPAN_KADONNEET = {
       jaksot: [
         {
           osa: 'tapahtuma',
-          aanite: 'kertoja-1-jakso1',
+          // Jakson 1 teksti muuttui 23.11.2026 (nivelet): vanha äänite poistettu viitteestä, uusi äänitetään (rivi data/aanitysjono.tsv).
           kuva: 'loisto',
           teksti: 'Galerie des Machines oli vuoden 1889 Pariisin maailmannäyttelyn konehalli Champ-de-Marsilla, '
             + 'kentän toisessa päässä kuin Eiffel-torni. Se oli noin 420 metriä pitkä ja 115 metriä leveä, '
-            + 'eikä sen sisällä ollut yhtään pilaria, sillä metallikaaret nojasivat toisiinsa kolmesta '
-            + 'nivelestä.',
+            + 'eikä sen sisällä ollut yhtään pilaria, sillä kaaren puoliskot '
+            + 'nojasivat huipun nivelessä toisiinsa, ja kummassakin jalassa oli nivel.',
           vuodet: [
             { vuosi: '1889', selite: 'maailmannäyttely', kohta: 'vuoden 1889' },
           ],
