@@ -119,12 +119,13 @@ export const OPAS_AINEISTOT = Object.freeze({
   // Historia- ja arkiosiot lentojen ajaksi (omistaja 9.10.: vähemmän taukoja ja pelkkiä siirtymiä; kehityskaupungit):
   // { kaupunki, versio, osiot: [{ tunnus, otsikko, teksti, sha, kesto_s, lahteet }] }, ääni R2 opas/<sha>.mp3|pcm|ajat.json.
   historia_polut: {
-    tukholma: 'opas/historia-v1/tukholma.json', pariisi: 'opas/historia-v1/pariisi.json',
+    // Pariisi historia-v2: Lutetia-osio lyhyemmäksi, ääni leikattu entisestä otosta (SK 23.11., omistaja 15.07, KK 15.18; ämpäriä ei ylikirjoiteta)
+    tukholma: 'opas/historia-v1/tukholma.json', pariisi: 'opas/historia-v2/pariisi.json',
   },
   // Historiaosioiden yksityiskohtakuvat (Sisältökirjuri 9.10.): kohde_id = osion tunnus, ankkuri osion tekstissä.
   historia_yksityiskohdat_polut: {
     tukholma: 'esittely/tukholma-historia-v1/tukholma-historia-yksityiskohdat.json',
-    pariisi: 'esittely/pariisi-historia-v1/pariisi-historia-yksityiskohdat.json',
+    pariisi: 'esittely/pariisi-historia-v2/pariisi-historia-yksityiskohdat.json',   // v2: Lutetian nimikuvat (areena, Cluny) pois (SK 23.11.)
     // Sisältökirjuri 15.10. (#4635, juna 195): kehityskaupungit Praha, Ateena, Kööpenhamina
     praha: 'esittely/praha-historia-v1/praha-historia-yksityiskohdat.json',
     ateena: 'esittely/ateena-historia-v1/ateena-historia-yksityiskohdat.json',

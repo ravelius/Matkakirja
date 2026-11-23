@@ -314,10 +314,10 @@ test('näyttönimi ≠ tunnus: Reykjavík löytää islanti-esittelyn', async ()
 
 test('historia_polut: kehityskaupunkien historiaosiot (Tukholma, Pariisi) omasta polustaan', async () => {
   const { OPAS_AINEISTOT } = await import('../tools/pollo/aineistot.js');
-  assert.deepEqual(OPAS_AINEISTOT.historia_polut, { tukholma: 'opas/historia-v1/tukholma.json', pariisi: 'opas/historia-v1/pariisi.json' });
+  assert.deepEqual(OPAS_AINEISTOT.historia_polut, { tukholma: 'opas/historia-v1/tukholma.json', pariisi: 'opas/historia-v2/pariisi.json' });   // Pariisi v2: lyhyempi Lutetia (SK 23.11.)
   // Yksityiskohtakuvat myös Prahalle, Ateenalle, Kööpenhaminalle (#4635) ja Lontoolle (#4638), juna 195; historiaosiot niille pallokierroksen kautta.
   assert.deepEqual(Object.keys(OPAS_AINEISTOT.historia_yksityiskohdat_polut).sort(), ['ateena', 'koopenhamina', 'lontoo', 'pariisi', 'praha', 'tukholma']);
-  const kuvaVersio = { lontoo: 'v2', koopenhamina: 'v2' };   // CC BY-SA -kuvat (SK 19.10.), muut v1
+  const kuvaVersio = { lontoo: 'v2', koopenhamina: 'v2', pariisi: 'v2' };   // CC BY-SA -kuvat (SK 19.10.), muut v1
   for (const [k, p] of Object.entries(OPAS_AINEISTOT.historia_yksityiskohdat_polut)) assert.equal(p, `esittely/${k}-historia-${kuvaVersio[k] || 'v1'}/${k}-historia-yksityiskohdat.json`);
 });
 
