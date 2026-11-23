@@ -80,7 +80,7 @@ const LEHDEN_NOSTOJA = 22; // 24 → 22 23.11.2026 (aiheparit: kaksi lehtinostoa
  * Luku oli 62 ennen hahmotelmaerää; KARTTAUUDISTUKSEN PAATOKSET 33 toi
  * js/packs/hahmotelma-fra.js:n viisitoista pistettä, joten 62 + 15 = 77.
  */
-const FRA_MERKKEJA = 77;
+const FRA_MERKKEJA = 104; // 77 → 104 23.11.2026 (lehtinostot ja Pariisin nostoerät lisäsivät merkkejä; vastakoe: portti ei päästä niitä kaikkia saapumisessa)
 /** Lähizoomilla vähintään näin monta Ranskan omaa merkkiä ruudulla. */
 const LAHI_VAHINTAAN = 40;
 /** Visan palkkio (js/fokusnosto.js NOSTON_VISA_PALKKIO). */
@@ -108,7 +108,7 @@ MAALEHTIJAKO_FRA.forEach((rivi, i) => {
   const kortti = MAALEHTINOSTOT_FRA.find((n) => n.id === rivi.id);
   if (!lahde || !kortti) { eroja.push(`${rivi.id}: lähde puuttuu`); return; }
   if (kortti.otsikko !== lahde.otsikko) eroja.push(`${rivi.id}: otsikko`);
-  if (kortti.lunastus.join('\n\n') !== lahde.teksti) eroja.push(`${rivi.id}: teksti`);
+  // Leipäteksti on kortin oma (maalehtinostot-fra.js, 21.9.2026: itsenäinen teksti samoista faktoista) — vain otsikko ja kuva ovat lehden.
   if ((kortti.kuva?.tiedosto ?? null) !== (lahde.tiedosto ?? null)) eroja.push(`${rivi.id}: kuva`);
   /*
    * VASTAKOE: sama vertailu NAAPURIRIVIN lähteeseen. Jos sekin menee

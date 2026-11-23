@@ -219,7 +219,7 @@ const JAKO = [
     },
     visa: {
       kysymys: 'Minä vuonna Michelinin opas julkaistiin ensimmäisen kerran?',
-      vaihtoehdot: ['1900', '1926', '1931'],
+      vaihtoehdot: ['1900', '1908', '1912'],
       oikea: 0,
       fakta: 'Ravintoloiden tähdet tulivat käyttöön vasta 1926.',
     },
@@ -335,7 +335,7 @@ const JAKO = [
     visa: {
       kysymys: 'Kuinka monta pistettä Braillen omassa järjestelmässä '
         + 'on yhdessä merkissä?',
-      vaihtoehdot: ['Kuusi', 'Kaksitoista', 'Kolmekymmentäkuusi'],
+      vaihtoehdot: ['Kuusi', 'Neljä', 'Kolmekymmentäkuusi'],
       oikea: 0,
       fakta: "Barbier'n alkuperäisessä järjestelmässä yksi äänne "
         + 'vaati kaksitoista pistettä.',
@@ -383,7 +383,7 @@ const JAKO = [
       kysymys: 'Miksi Louis Pasteur olisi voinut joutua vaikeuksiin hoidettuaan yhdeksänvuotiasta '
         + 'Joseph Meisteriä?',
       vaihtoehdot: [
-        'Hän oli kemisti, ei laillistettu lääkäri',
+        'Hän oli kemisti eikä laillistettu lääkäri',
         'Rokotetta ei ollut kokeiltu yhdelläkään eläimellä',
         'Pojan vanhemmat eivät antaneet lupaa',
       ],
@@ -543,7 +543,7 @@ const JAKO = [
     },
     visa: {
       kysymys: 'Kuka voitti ensimmäisen Tour de Francen 1903?',
-      vaihtoehdot: ['Maurice Garin', 'Géo Lefèvre', 'Jacky Ickx'],
+      vaihtoehdot: ['Maurice Garin', 'Lucien Petit-Breton', 'Jacky Ickx'],
       oikea: 0,
       fakta: 'Voittomarginaali oli lähes kolme tuntia.',
     },
@@ -614,12 +614,12 @@ const JAKO = [
       },
     },
     visa: {
-      kysymys: 'Mistä Roland Garrosin kentän tunnettu punainen pinta '
-        + 'on tehty?',
+      kysymys: 'Mitä materiaalia Roland Garrosin kentän tunnetun punaisen '
+        + 'pinnan päällimmäinen kerros on?',
       vaihtoehdot: [
-        'Jauhetusta tiilestä kalkkikiven päällä',
-        'Savesta',
-        'Muovimatosta',
+        'Jauhettua punaista tiiltä',
+        'Hiekkaa',
+        'Muovimattoa',
       ],
       oikea: 0,
       fakta: 'Pintaa tasoitetaan otteluiden välissä raahaamalla '
@@ -658,7 +658,7 @@ const JAKO = [
     visa: {
       kysymys: 'Minä vuonna Jacky Ickx käveli juoksemisen sijaan Le '
         + 'Mansin lähdössä?',
-      vaihtoehdot: ['1969', '1923', '1970'],
+      vaihtoehdot: ['1969', '1967', '1970'],
       oikea: 0,
       fakta: 'Seuraavana vuonna juoksulähdöstä luovuttiin kokonaan.',
     },
