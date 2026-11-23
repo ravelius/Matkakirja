@@ -1,10 +1,10 @@
 # latausruutu · vastuu NUI · tarkistettu 18.11.2026
 
-TAVOITE: Kaupunkiin lennettäessä pelaaja näkee valmistuvan kaupungin latausruudun: nimi ja iskulause, palkki ja kuvat sumean kartan päällä, ja lento alkaa vasta kun kaikki on valmista.
+TAVOITE: Kaupunkiin lennettäessä pelaaja näkee valmistuvan kaupungin latausruudun: nimi, iskulause ja isot kuvat lukitun sumean kuvan päällä, ja lento alkaa vasta kun kaikki on valmista.
 
 SÄÄNNÖT:
-1. Keskeneräistä karttaa ei näy: kamera pysyy ylhäällä eikä laskeudu, kaupunki valmistuu taustalla; nimi, iskulause ja palkki sumean kartan päällä; kuvat syttyvät ja sammuvat eri aikaan, kohdissa ja koossa; lento ylhäältä vasta kaiken valmistuttua, sumennus pois, nimen läpi kohti päänähtävyyttä. [P-261117-77] [P-261118-12] [P-261118-15]
-2. Kuvat alkavat heti nimen ilmestyessä: kukin noin neljäsosa ruudusta, epäsäännöllinen rytmi ja paikka, välillä kaksi yhtä aikaa, kullakin oma häivytystahti. Ne ovat tekstin takana sumean kartan päällä, eivät nimen, iskulauseen eivätkä palkin alla; valmistuessa pois noin 0,5 s; vain laitteella olevat kuvat. Kuvat vain nähtävyyksistä tärkeysjärjestyksessä, enintään 8, yksi pääkuva kustakin, päänähtävyys ensin. [P-261117-78] [P-261122-10]
+1. Ennen latausta näkymä jäädytetään ja sumennetaan; nimi ja iskulause häivytetään esiin, vasta sitten kaupunki rakennetaan ja ladataan lukitun sumean kuvan takana (ei päivity taustalla). Lataus jatkuu, kunnes KAIKKI on ladattu: lennon aikana kartta ei lataudu eikä taloja nouse. [P-261117-77] [P-261118-12] [P-261118-15] [P-261123-47]
+2. Kuvat ovat isoja ja tulevat ruudulle vasemmalta oikealle; vain laitteella olevat kuvat. Viimeinen kuva häipyy, kun lataus on valmis; ruudulle jäävät teksti ja valmis kaupunki, ja lento alkaa tekstin välistä. Jos lataus ei ole valmis, viimeinen kuva jää ja sivulle tulee latauspalkki, kunnes kaikki on valmista. [P-261117-78] [P-261123-47]
 3. Kaupungin nimen ja sloganin kirjaimet lentävät ruudulle. [P-261118-19]
 4. Kaupungin nimi on keskellä ruutua kaikilla laitteilla. [P-261118-20]
 
