@@ -1,0 +1,126 @@
+{
+  "taso": "pariisi",
+  "laji": "sahkokaappi",
+  "nimi": "sahkokaappi",
+  "suoja": "vapaa (jakokaappi, tavallinen katukaluste)",
+  "tuntomerkit": [
+    {
+      "teksti": "matala suorakaiteinen metallikaappi, korkeus suunnilleen vyötärön ja rinnan väliltä, harmaa",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "yksi tai kaksi sileää ovea etupuolella, ovessa tumma kahva",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "matalampi tumma jalusta pohjassa, kaappi ei lepää suoraan asfaltilla",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "pieni keltainen varoituskolmio tai tarra ovessa",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "seisoo jalkakäytävän reunassa pensasaidan tai seinän edessä",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "runko",
+      "srgb": "#8994a8",
+      "lahde": "A: otos k1:stä, aurinkoinen sivu; sävy vaihtelee valon mukaan"
+    },
+    {
+      "nimi": "jalusta",
+      "srgb": "#6f7a8e",
+      "lahde": "A: otos k1:stä"
+    }
+  ],
+  "kuluma": [
+    "pieniä naarmuja ja reunamaalin kulumia",
+    "tarroja ovessa",
+    "lehtiä ja roskia jalustan juurella"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "jalkakäytävän reunalle talon seinän tai pensasaidan eteen, 0,3-1 m reunakivestä",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-rue-ernest-fabr-gue-lyon-infrastructure.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Rue Ernest Fabrègue (Lyon) - infrastructure.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Rue_Ernest_Fabr%C3%A8gue_(Lyon)_-_infrastructure.jpg",
+      "tekija": "Benoît Prieur",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-23",
+      "sha256": "e529083e46a0ff1340518835d9b1fc884cdba8a521b3448bb47357fa81376cd2",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 135,
+        "y": 660,
+        "w": 280,
+        "h": 330
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-rue-vauban-lyon-mars-2019-mobilier-urbain-et-vue.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Rue Vauban (Lyon) - Mars 2019 - mobilier urbain et vue sur la rue de la Tête d'Or.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Rue_Vauban_(Lyon)_-_Mars_2019_-_mobilier_urbain_et_vue_sur_la_rue_de_la_T%C3%AAte_d%27Or.jpg",
+      "tekija": "Benoît Prieur",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-23",
+      "sha256": "ade3b84450f24dd17812e48094969d4fdad6e730fd30f72305f9b820158714dd",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-square-j-r-me-b-rerd-armoire-de-rue-tcl.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Square Jérôme Bérerd - armoire de rue TCL.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Square_J%C3%A9r%C3%B4me_B%C3%A9rerd_-_armoire_de_rue_TCL.jpg",
+      "tekija": "Benoît Prieur",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-23",
+      "sha256": "c80a7f9bb4b782f187b9fc685b1586f8b23ae25be0cf33924d02110dd3655817",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1200,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "sahkokaappi",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "Pariisin omaa kuvaa ei löytynyt Commonsista: kaikki kuvat ovat Lyonista (CC0), ranskalaiset jakokaapit ovat samaa tyyppiä mutta Pariisin värit voivat poiketa",
+    "kaapin korkeus ja leveys (virallista lukua ei haettu)"
+  ],
+  "hyvaksytty": null
+}
