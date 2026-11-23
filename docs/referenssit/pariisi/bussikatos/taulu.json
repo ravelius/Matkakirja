@@ -1,0 +1,113 @@
+{
+  "taso": "pariisi",
+  "laji": "bussikatos",
+  "nimi": "bussikatos",
+  "suoja": "vapaa (RATP/JCDecaux-tyyppinen katos; pelimallissa ei logoja eikä mainoksia)",
+  "tuntomerkit": [
+    {
+      "teksti": "ohut, matala kaltevakattoinen katos, jota kannattaa kaksi ohutta pylvästä takana ja kaksi edessä",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "katossa lasi- tai läpikuultava kate, ei umpikattoa",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "lasinen takaseinä ja päätyseinä, läpinäkyvä",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "tumma pronssinharmaa runko",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "katoksen alla kallistettu istuinhylly ja aikataulu-/karttakehys",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "katoksen päällä pysäkkilippu (linjanumerot)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "runko",
+      "srgb": "#433c34",
+      "lahde": "A: otos k1:n oikeasta pylväästä"
+    }
+  ],
+  "kuluma": [
+    "lasissa heijastuksia, ei naarmuja näkyvissä (k1 uusi asennus 2013)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "jalkakäytävän reunalla, avoin puoli ajoradalle päin tai kadun suuntaisesti",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-place-de-la-r-publique-paris-r-am-nagement-2013-.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Place de la République (Paris), réaménagement, 2013-06-14 14.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Place_de_la_R%C3%A9publique_(Paris),_r%C3%A9am%C3%A9nagement,_2013-06-14_14.jpg",
+      "tekija": "Coyau",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-23",
+      "sha256": "418852ec30f8ddc306a6ff2a42f6bbc54f5da607bd0361d6e90dcd90c1e6bf86",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 270,
+        "y": 70,
+        "w": 980,
+        "h": 900
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1066
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-abribus-ratp-paris-2010.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Abribus RATP Paris 2010.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Abribus_RATP_Paris_2010.jpg",
+      "tekija": "jean-louis Zimmermann from Moulins, FRANCE",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "5e922eee7933934df13dd0ab4cfe65b064f784036bdd9dd044cb018fb66df92b",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 0,
+        "w": 2232,
+        "h": 2211
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1585
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "bussikatos",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "katoksen mitat (ei virallista lukua haettu)",
+    "tarkka RAL-väri",
+    "k2:n mainospaneelimalli ei ole mukana peliosassa"
+  ],
+  "hyvaksytty": null
+}
