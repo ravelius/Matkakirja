@@ -248,7 +248,7 @@ export async function ehdota(ctx, taulu, haku, { n = 8 } = {}) {
   });
   for (let i = 0; i < valitut.length; i += 1) {
     const k = valitut[i];
-    const kuva = await kuvaHaku(ctx, k.lataus, join(ctx.kuvat, '_ehdokkaat', `${sha1(k.nimi)}.jpg`));
+    const kuva = await kuvaHaku(ctx, k.alkuperainen ?? k.lataus, join(ctx.kuvat, '_ehdokkaat', `${sha1(k.nimi)}.jpg`));
     laatat.push({ kuva, rivit: [`${i + 1}. ${k.nimi.replace(/^File:/, '')}`, `${k.tekija} · ${k.lisenssi}`, `${k.leveys}x${k.korkeus} · ${k.vuosi ?? '?'}`] });
   }
   let polku = null;
@@ -290,7 +290,7 @@ export async function lisaa(ctx, tunnus, otsikko, { rooli, ruutu } = {}) {
   const id = `k${taulu.kuvat.length + 1}`;
   const tiedosto = `${id}-${slug(nimi)}.jpg`;
   const polku = join(kuvaKansio(ctx, tunnus), tiedosto);
-  const raaka = await kuvaHaku(ctx, tietue.lataus, join(ctx.kuvat, '_valimuisti', `${sha1(tietue.lataus)}.bin`));
+  const raaka = await kuvaHaku(ctx, tietue.alkuperainen ?? tietue.lataus, join(ctx.kuvat, '_valimuisti', `${sha1(tietue.alkuperainen ?? tietue.lataus)}.bin`));
   const kuva = await sharp(raaka).rotate().resize({ width: KUVAN_PITKA_SIVU, height: KUVAN_PITKA_SIVU, fit: 'inside', withoutEnlargement: true })
     .jpeg({ quality: 90 }).toBuffer();
   mkdirSync(dirname(polku), { recursive: true });

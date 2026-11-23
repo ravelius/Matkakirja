@@ -305,6 +305,7 @@ export function arvioiTiedosto(s) {
       korkeus: ii.height ?? 0,
       sivu: ii.descriptionurl ?? `https://commons.wikimedia.org/wiki/${encodeURIComponent(s.title)}`,
       lataus: ii.thumburl ?? ii.url,
+      alkuperainen: ii.url ?? null,
     },
     syy: null,
   };
