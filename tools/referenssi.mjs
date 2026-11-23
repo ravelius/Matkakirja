@@ -65,7 +65,7 @@ export function luoKonteksti(o = {}) {
     tekstit: o.tekstijuuri ?? process.env.REFERENSSIT_TEKSTIT ?? join(REPO, 'docs', 'referenssit'),
     ovi: o.ovi ?? robotsOvi,
     odota: o.odota ?? ((ms) => new Promise((r) => { setTimeout(r, ms); })),
-    odotukset: o.odotukset ?? ODOTUKSET_S,
+    odotukset: o.odotukset ?? (process.env.REFERENSSIT_UUSINNAT === '0' ? [] : ODOTUKSET_S),   // 0 = ei uusintoja (KK 20.44)
     tama: o.tama ?? (() => new Date()),
     log: o.log ?? ((rivi) => console.log(rivi)),
     pyyntoja: 0,

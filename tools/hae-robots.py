@@ -142,7 +142,7 @@ def _aja(url, ulos, kuiva, wmf):
         return 0, f"OK {koko} tavua; robots={'ei robots.txt' if not teksti else 'sallii'}{poikkeus}"
     except urllib.error.HTTPError as e:
         ra = e.headers.get('Retry-After') if e.headers else None
-        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{'; Retry-After ' + str(ra).strip() if ra else ''}; ei kierretä"
+        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{'; Retry-After ' + str(ra).strip() if ra else ''}{'; otsakkeet: ' + ' | '.join(k + '=' + str(v)[:80] for k, v in e.headers.items()) if e.code == 429 and e.headers else ''}; ei kierretä"
     except Exception as e:
         return 1, f"VIRHE {type(e).__name__}: {e}"
 
