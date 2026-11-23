@@ -658,7 +658,7 @@ export const FOKUSKOHTEET_FRA = [
       + 'Science News Explores, Architizer ja Mental Floss (torni) sekä introducingparis.com ja en-Wikipedia "Champ de Mars" '
       + '(tarkistettu 17.11.2026).',
     otsikko: 'Torni, joka myytiin romuksi',
-    aanikansio: 'eiffel/v2',
+    aanikansio: 'eiffel/v3',
     jaksot: [
       {
         osa: 'tapahtuma',
@@ -681,6 +681,7 @@ export const FOKUSKOHTEET_FRA = [
       },
       {
         osa: 'tapahtuma',
+        aanite: 'kertoja-3-jakso3',
         kuva: 'nayttely1889',
         teksti: 'Tornin lupa oli kaksikymmentä vuotta. Vuonna 1898 sen huipulta lähetettiin ensimmäinen '
           + 'radioyhteys Panthéoniin, ja tornista tuli radioasema, joten sitä ei purettu.',
@@ -1069,12 +1070,8 @@ export const FOKUSKOHTEET_FRA = [
     lahde: 'Matkakirjan oma teksti · lähteinä Hérodote, Paris ZigZag, Guinness World Records, '
       + 'Science and Media Museum, Google Arts & Culture ja Un jour de plus à Paris (tarkistettu 18.11.2026).',
     otsikko: 'Ilta, jona kuvat alkoivat liikkua',
-    /*
-     * Jakso 5 (teksti muuttui 23.11.2026) ei ole vielä äänitetty: sillä ei ole `aanite`-kenttää ja
-     * sen rivi on data/aanitysjono.tsv:ssä; siihen asti se kuuluu suoratoistona. Muut jaksot
-     * käyttävät valmiita äänitteitä (`aanikansio` + `aanite`).
-     */
-    aanikansio: 'lumiere-1895/v2',
+    // Äänet lumiere-1895/v3 (23.11.2026): jaksot 1–4 v2:n kopiot, jakso 5 uusi (teksti muuttui).
+    aanikansio: 'lumiere-1895/v3',
     jaksot: [
       {
         osa: 'tapahtuma',
@@ -1118,6 +1115,7 @@ export const FOKUSKOHTEET_FRA = [
       },
       {
         osa: 'tanaan',
+        aanite: 'kertoja-5-jakso5',
         kuva: 'scribe',
         teksti: 'Grand Cafén paikalla on nykyään Hôtel Scribe. Kellarisali, jossa näytös pidettiin, oli ennen biljardisali.',
       },
@@ -1212,18 +1210,19 @@ export const FOKUSKOHTEET_FRA = [
     lahde: 'Matkakirjan oma teksti · lähteinä Science History Institute, Encyclopedia.com, ACS, Britannica ja Google Arts & Culture '
       + '(tarkistettu 18.11.2026).',
     otsikko: 'Mies, joka punnitsi kaiken',
-    // Teksti kirjoitettu uusiksi 22.11.2026 (omistaja 21.11 "ei selkeitä ilman otsikkoa", KK): vanhat äänet (lavoisier-1780/v2) eivät enää
-    // vastaa tekstiä, joten aanikansio ja aanite ovat poissa ja jaksot menevät äänitysjonoon; uutta ei äänitetä (äänitys SEIS).
-    // Lähteet: docs/raportit/lavoisier-pasteur-uusiksi-20261122.md.
+    // Teksti kirjoitettu uusiksi 22.11.2026 (omistaja 21.11, KK); uudet äänet lavoisier-1780/v3 (23.11.2026). Lähteet: docs/raportit/lavoisier-pasteur-uusiksi-20261122.md.
+    aanikansio: 'lavoisier-1780/v3',
     jaksot: [
       {
         osa: 'tapahtuma',
+        aanite: 'kertoja-1-jakso1',
         kuva: 'koe',
         teksti: 'Lavoisierin laboratorio oli Pariisin Arsenaalissa, jossa kemisti Antoine Lavoisier johti 1770-luvulla '
           + 'ruudin valmistusta. Hänen asuntonsa oli sen vieressä.',
       },
       {
         osa: 'tapahtuma',
+        aanite: 'kertoja-2-jakso2',
         kuva: 'koe',
         teksti: 'Lavoisier punnitsi kaiken ennen koetta ja sen jälkeen. Tuloksista hän päätteli, että ainetta on '
           + 'kokeen jälkeen yhtä paljon kuin ennen sitä. Hän huomasi myös, että palaessa aine yhtyy yhteen ilman '
@@ -1231,6 +1230,7 @@ export const FOKUSKOHTEET_FRA = [
       },
       {
         osa: 'tapahtuma',
+        aanite: 'kertoja-3-jakso3',
         kuva: 'david',
         teksti: 'Vuonna 1771 Lavoisier meni naimisiin Marie-Annen kanssa. Marie-Anne oppi englantia ja käänsi '
           + 'ulkomaisia tutkimuksia ranskaksi. Vuonna 1788 Jacques-Louis David maalasi heistä muotokuvan, ja '
@@ -1243,6 +1243,7 @@ export const FOKUSKOHTEET_FRA = [
       },
       {
         osa: 'tanaan',
+        aanite: 'kertoja-4-jakso4',
         kuva: 'valineet',
         teksti: 'Lavoisier oli kuulunut ennen vallankumousta yhtiöön, joka kantoi veroja valtiolle. Vallankumouksen '
           + 'tuomioistuin tuomitsi hänet kuolemaan entisenä veronkantajana, ja hänet mestattiin toukokuun 8. päivänä '
@@ -1336,12 +1337,12 @@ export const FOKUSKOHTEET_FRA = [
     lahde: 'Matkakirjan oma teksti · lähteinä Institut Pasteur, École normale supérieure, Carl Zimmer (NYT) '
       + 'ja Encyclopædia Universalis (avatut sivut, tarkistettu 18.11.2026).',
     otsikko: 'Pullot, jotka pysyivät kirkkaina',
-    // Teksti kirjoitettu uusiksi 22.11.2026 (omistaja 21.11, KK): vanhat äänet (pasteur-1862/v2) eivät enää vastaa tekstiä, joten
-    // aanikansio ja aanite ovat poissa ja jaksot menevät äänitysjonoon; uutta ei äänitetä (äänitys SEIS).
-    // Lähteet: docs/raportit/lavoisier-pasteur-uusiksi-20261122.md.
+    // Teksti kirjoitettu uusiksi 22.11.2026 (omistaja 21.11, KK); uudet äänet pasteur-1862/v3 (23.11.2026). Lähteet: docs/raportit/lavoisier-pasteur-uusiksi-20261122.md.
+    aanikansio: 'pasteur-1862/v3',
     jaksot: [
       {
         osa: 'tapahtuma',
+        aanite: 'kertoja-1-jakso1',
         kuva: 'piha',
         teksti: 'Pasteurin laboratorio oli École normale supérieure -korkeakoulun tiloissa rue d\'Ulmilla. '
           + 'Kemisti Louis Pasteur tuli kouluun vuonna 1857 tieteellisten opintojen johtajaksi.',
@@ -1351,12 +1352,14 @@ export const FOKUSKOHTEET_FRA = [
       },
       {
         osa: 'tapahtuma',
+        aanite: 'kertoja-2-jakso2',
         kuva: 'pullo',
         teksti: 'Tuohon aikaan kiisteltiin siitä, voiko elämä syntyä itsestään mätänevästä aineesta. Pasteurin '
           + 'vastustaja Félix Pouchet uskoi, että voi. Tiedeakatemia lupasi palkinnon kiistan kokeelliselle ratkaisijalle.',
       },
       {
         osa: 'tapahtuma',
+        aanite: 'kertoja-3-jakso3',
         kuva: 'pullo',
         teksti: 'Pasteur keitti lientä pulloissa, joiden kaula oli joutsenkaulan muotoinen. Ilma pääsi '
           + 'pulloon, mutta pöly ja mikrobit jäivät mutkaan, ja liemi pysyi kirkkaana. Vuonna 1860 hän avasi pulloja '
@@ -1367,12 +1370,14 @@ export const FOKUSKOHTEET_FRA = [
       },
       {
         osa: 'kaanne',
+        aanite: 'kertoja-4-jakso4',
         kuva: 'maalaus',
         teksti: 'Pasteur voitti kiistan ja julkaisi tuloksensa 1860-luvun alussa: mikrobit tulevat ilman mukana '
           + 'eivätkä synny itsestään. Hän osoitti myös käymisen elävien mikrobien työksi.',
       },
       {
         osa: 'tanaan',
+        aanite: 'kertoja-5-jakso5',
         kuva: 'ens',
         teksti: 'Hän torjui viinin tauteja kuumentamalla viiniä, ja siitä haettiin patentti vuonna 1865. '
           + 'Menetelmää kutsutaan pastöroinniksi. Vuonna 1888 avattiin Institut Pasteur, joka kantaa hänen nimeään.',

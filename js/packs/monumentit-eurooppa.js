@@ -795,11 +795,12 @@ export const EUROOPAN_KADONNEET = {
       laudat: { maailmankartta: { x: 5910.0, y: 1439.8 }, europe: { x: 255.4, y: 608.8 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Erä 2 (L5-4, KK 20.11.2026): jaksollinen kuten Palais de l'Industrie; raportti docs/raportit/pariisi-nostot-era2-teksti-20261120.md.
       otsikko: 'Halli, jossa ei ollut yhtään pilaria',
-      aanikansio: 'galerie-des-machines/v2',
+      aanikansio: 'galerie-des-machines/v3',
       jaksot: [
         {
           osa: 'tapahtuma',
-          // Jakson 1 teksti muuttui 23.11.2026 (nivelet): vanha äänite poistettu viitteestä, uusi äänitetään (rivi data/aanitysjono.tsv).
+          // Jakson 1 teksti muuttui 23.11.2026 (nivelet): uusi äänite galerie-des-machines/v3 (muut jaksot v2:n kopioita).
+          aanite: 'kertoja-1-jakso1',
           kuva: 'loisto',
           teksti: 'Galerie des Machines oli vuoden 1889 Pariisin maailmannäyttelyn konehalli Champ-de-Marsilla, '
             + 'kentän toisessa päässä kuin Eiffel-torni. Se oli noin 420 metriä pitkä ja 115 metriä leveä, '
