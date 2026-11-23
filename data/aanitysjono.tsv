@@ -18,7 +18,6 @@ b98c9c38630e1e855844efc50a86709c	amsterdam	nahtavyysjutut	Portugalilainen synago
 50533ece677ec1a3f2b70ff0a9badad9	ITA	fokuskohteet	trevi	2	2026-11-17
 a72468514e2d0a62638ec982a298d140	ITA	fokuskohteet	trevi	3	2026-11-17
 dd6f2e4d617953c334e92d15c76f3e85	ITA	fokuskohteet	trevi	4	2026-11-17
-e3fe07ac93a94bf175d453b81e6f836e	FRA	historianHetket	pasteur-pullot-1862	2	2026-11-18
 cf4e332f5b077e2e9cfcb3c5f5090578	GBR	fokuskohteet	vanha-london-bridge	2	2026-11-18
 90962463eafb71ddb5f5181f64ccd23a	pariisi	nahtavyysjutut	Temple-torni	4	2026-11-20
 a9f636711f1a1ba95c5919ad007e8c4e	pariisi	nahtavyysjutut	Temple-torni	5	2026-11-20
@@ -723,16 +722,12 @@ bdb3eb607c7069081446f613f8f5eaf2	ESP	historianHetket	trafalgar-victory-1805	1	20
 b38fc7c7102bcd5ec28830fdf1f66db5	DEU	historianHetket	rontgen-kasi-1895	1	2026-11-22
 59a37c0c297f1e22bdfba5be917db9a7	CHE	historianHetket	einstein-patenttitoimisto-1905	1	2026-11-22
 6c8cdcbca3025c020273bf1aea145e48	ITA	historianHetket	galilei-kaukoputki-1610	1	2026-11-22
-aed7add4bccac7cfc148d75fb21adae6	FRA	historianHetket	marie-curie-hangaari-1898	1	2026-11-22
 f8f4ee926de2ef9e60020c6cbfc6ba71	GBR	historianHetket	newton-prisma-1666	1	2026-11-22
-6ed80518c7e95ed04daeefea2d402d39	FRA	historianHetket	lavoisier-laboratorio-1780	1	2026-11-22
 af06e81f73180e34be4f61cb297ec565	GBR	historianHetket	jenner-rokotus-1796	1	2026-11-22
 6877a1ca5d7fe755992097bfa62c155e	GBR	historianHetket	faraday-luento-1831	1	2026-11-22
-c19608b46e53d675e2b311487c1c41d6	FRA	historianHetket	pasteur-pullot-1862	1	2026-11-22
 b9283ba8d3a05ec4487401c1a64abbbf	RUS	historianHetket	mendelejev-kortit-1869	1	2026-11-22
 27ed813f4877b8c3658137fc86b9f5b4	GBR	historianHetket	fleming-malja-1928	1	2026-11-22
 bcf5e0e4f1f8909ee963b101153fe0e5	DEU	historianHetket	gutenberg-paino-1454	1	2026-11-22
-63dcdc83777db95174643338695dcdb9	FRA	historianHetket	eiffel-torni-1888	1	2026-11-22
 e2d3a99ea1f815eb90f449f106124eea	GBR	historianHetket	brunel-thames-tunnel-1827	1	2026-11-22
 64d767c4f0305e83225a06ba292cba9c	RUS	historianHetket	pietari-perustus-1703	1	2026-11-22
 c427ad159480832a8e44f05f4251af52	ITA	historianHetket	vesuvius-pompeji-79	1	2026-11-22
@@ -742,10 +737,8 @@ f8cc34d763d4ded6a9fd2c78d21e0ecd	DEU	historianHetket	berliinin-muuri-1961	1	2026
 b43e847065238de649b3f7acb2fb00ef	AUT	historianHetket	beethoven-yhdeksas-1824	1	2026-11-22
 fe49b496a841a0a91aec4e1ef59d3816	GBR	historianHetket	shakespeare-globe-1599	1	2026-11-22
 babed3e07ec9431bc72f10cfe46f33a3	AUT	historianHetket	mozart-wien-1786	1	2026-11-22
-561aa10a85ee2f0dea7093ef2f649e3c	FRA	historianHetket	ranskan-vallankumous-bastilji-1789	1	2026-11-22
 cc33874baf466a33f86f125ec331204b	GRC	historianHetket	olympia-ateena-1896	1	2026-11-22
 426f02d175eb98754a1a5e7710f69fc1	FIN	historianHetket	sibelius-finlandia-1899	1	2026-11-22
-a23e8a7c6f8bff513db40c64070d2a83	FRA	historianHetket	lumiere-elokuva-1895	1	2026-11-22
 7d3e876ecb0a5c7998906e64650e0d8e	MLT	historianHetket	suuri-piiritys-paattyy-1565	1	2026-11-22
 0250c640f4bf6992f695c44783cae31e	LUX	historianHetket	siegfried-ostaa-bockin-963	1	2026-11-22
 57296b13eb9bf2b37ea0bdd6d0df78a4	ITA	historianHetket	roger-ii-cefalu-lupaus-1131	1	2026-11-22
@@ -2528,11 +2521,6 @@ e1a877a205867a11bf597672a312a70a	GBR	hahmotelma	hahmotelma-newgate	4	2026-11-22
 49f4beee6824442566329fe637479ba6	GBR	hahmotelma	hahmotelma-whitehall	2	2026-11-22
 67d5c2bdeab2d363d18a105c61e4a9d1	GBR	hahmotelma	hahmotelma-whitehall	3	2026-11-22
 57cf0fd3c73d2c350d2274faa9e5c280	GBR	hahmotelma	hahmotelma-whitehall	4	2026-11-22
-19f764cee9382faef7affdd1a1f114f0	FRA	historianHetket	lavoisier-laboratorio-1780	1	2026-11-22
-70b14a6af3a40a48686fd11855d509f4	FRA	historianHetket	lavoisier-laboratorio-1780	2	2026-11-22
-a92325e5d32eda1c5e3087daf562fc86	FRA	historianHetket	pasteur-pullot-1862	1	2026-11-22
-369a83fa4b74574bcacebee965e4f256	FRA	historianHetket	pasteur-pullot-1862	2	2026-11-22
-9185c8b1721de30f5817c3f1573b96d1	FRA	historianHetket	pasteur-pullot-1862	1	2026-11-22
 f98d8699fb98a9ce6e1294eb5a7368f3	pariisi	nahtavyysjutut	Petit Palais	1	2026-11-22
 94be47252c65d7aaed2824bfbf0c9690	pariisi	nahtavyysjutut	Petit Palais	2	2026-11-22
 b1fb5d261338f435cd6d1efebd6e095f	pariisi	nahtavyysjutut	Petit Palais	3	2026-11-22
@@ -2551,14 +2539,3 @@ b061bf20acaa6256b533dcb7a8f2aa72	FRA	hahmotelma	hahmotelma-temple-torni	3	2026-1
 4c0d1c9e8b4abdb1dbc1a140eeee69fe	FRA	hahmotelma	hahmotelma-temple-torni	4	2026-11-22
 10b4116e6ddd7e3764d01208822ce4a0	FRA	hahmotelma	hahmotelma-temple-torni	5	2026-11-22
 7889beb62ee992a2142a32f70c7a9f2a	FRA	fokuskohteet	curie-1898	1	2026-11-23
-418edbae644f4ca4acf6556867b3c6a3	FRA	historianHetket	marie-curie-hangaari-1898	1	2026-11-23
-7c89b6a2368fc48831821b8b580c54f9	FRA	historianHetket	marie-curie-hangaari-1898	2	2026-11-23
-a330f6e6259461c41791e7bacc370314	FRA	historianHetket	lavoisier-laboratorio-1780	1	2026-11-23
-ab5cfdc5edcddd89ddbe2acd9d28fcab	FRA	historianHetket	pasteur-pullot-1862	1	2026-11-23
-a04944ab3a0c60f5e6204526e5b89c8f	FRA	historianHetket	pasteur-pullot-1862	2	2026-11-23
-b987f1f12d7df7ad3106d6508985b75c	FRA	historianHetket	eiffel-torni-1888	1	2026-11-23
-475dbd3dbec463da844334d5ed92d38b	FRA	historianHetket	eiffel-torni-1888	2	2026-11-23
-043e5d880ae0a75087eb8ffc90a9e0b5	FRA	historianHetket	ranskan-vallankumous-bastilji-1789	1	2026-11-23
-e21a7d6c43c9457ee49773a6a0533ef1	FRA	historianHetket	ranskan-vallankumous-bastilji-1789	2	2026-11-23
-6d2fedd344e56423f7babe08088fc1ad	FRA	historianHetket	lumiere-elokuva-1895	1	2026-11-23
-8f3c6740dfa68cb630c50456e00eefe5	FRA	historianHetket	lumiere-elokuva-1895	2	2026-11-23

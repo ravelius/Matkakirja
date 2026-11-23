@@ -253,7 +253,9 @@ async function main(argv) {
   // ALKUPERÄISESTÄ tekstistä kuten Äänittäjän vienti (KK 09.05); peli löytää sen raakatekstin haulla.
   const uusiAvain = (r) => avain(r.teksti, man.malli, man.aani, NOPEUS, r.tagi);
   const osuu = (r) => [norm(r.teksti), r.teksti].some((t) => avain(t, man.malli, man.aani, NOPEUS, r.tagi) in man.palat);
-  const alue = kaikki.filter((r) => !r.oma && (a.kaikki || r.manner === 'europe' || r.manner === '?'));
+  // Vanhat hetket, jotka näkyvät pelissä kunnes uusi jaksollinen nosto korvaa ne (KK 23.11.2026 04.05): ei jonoon, ei äänitetä.
+  const EI_AANITETA = new Set(['marie-curie-hangaari-1898', 'lavoisier-laboratorio-1780', 'pasteur-pullot-1862', 'eiffel-torni-1888', 'ranskan-vallankumous-bastilji-1789', 'lumiere-elokuva-1895']);
+  const alue = kaikki.filter((r) => !r.oma && !(r.paketti === 'historianHetket' && EI_AANITETA.has(r.kohde)) && (a.kaikki || r.manner === 'europe' || r.manner === '?'));
   const puuttuvat = new Map(); // avain → rivi (sama teksti voi olla kahdessa paketissa)
   for (const r of alue) if (!osuu(r)) { const k = uusiAvain(r); if (!puuttuvat.has(k)) puuttuvat.set(k, { ...r, avain: k }); }
 
