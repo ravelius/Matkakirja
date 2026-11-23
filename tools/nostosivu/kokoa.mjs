@@ -66,11 +66,11 @@ for (const fv of J('kokoelmat/fokusvirrat.json').alkiot) for (const pool of ['ta
 
 // kaupunki paketin kohteelle ja Pariisin kohdelista kohdekartoista (kohteet[].nosto = paketin kohteen id; juttu = nimi)
 const kohdeKaupunki = new Map(); const kohdekarttaNimet = new Map();   // paketin id → kaupunki; kaupunki → Set(id|nimi)
-const tarinaLinkit = [];   // tarinapaikka + nostolinkki: peli avaa linkitetyn noston, ei nähtävyysjuttua (KaupunkiNostot.cs Avaa/AvaaPalkkina)
+const tarinaLinkit = [];   // kartalla:false + nostolinkki (tarinakohde): peli avaa linkitetyn noston, ei nähtävyysjuttua (KaupunkiNostot.cs Nostot r.204, Avaa r.55)
 for (const kk of J('kokoelmat/kohdekartat.json').alkiot) {
   const c = kk.kaupunki || kk.id; if (!kohdekarttaNimet.has(c)) kohdekarttaNimet.set(c, new Set());
   for (const o of kk.kohteet || []) {
-    if (o.tarinapaikka && o.nosto) tarinaLinkit.push({ kaupunki: c, nimi: o.nimi, nosto: String(o.nosto).split(',')[0].trim() });
+    if (o.kartalla === false && o.nosto) tarinaLinkit.push({ kaupunki: c, nimi: o.nimi, nosto: String(o.nosto).split(',')[0].trim(), tarinapaikka: !!o.tarinapaikka, wiki: !!o.wiki });
     for (const id of String(o.nosto || '').split(',').map((x) => x.trim()).filter(Boolean)) {
       if (!kohdeKaupunki.has(id)) kohdeKaupunki.set(id, c);
       kohdekarttaNimet.get(c).add(id); kohdekarttaNimet.get(c).add(id.replace(/^(nosto|hetki|syvennys|skandaali)-/, ''));
@@ -112,7 +112,11 @@ function tarinaNosto(t) {
   return loput.startsWith(`${t.kaupunki}-`) ? hae(['fokusvirta-takyt'], loput.slice(t.kaupunki.length + 1), t.kaupunki) : null;   // syvennys-<kaupunki>-<täky>
 }
 const tarinaJuttuPois = new Set(); const tarinaKaupunki = new Map(); const tarinaPuuttuu = [];   // `${kaupunki}\0${nimi}`; `${paketti}|${kohde}` → kaupunki
+const juttuRivi = new Set(rivit.filter((r) => r.paketti === 'nahtavyysjutut').map((r) => `${r.kaupunki}\u0000${r.kohde}`));
+const tarinaEiAvattava = [];
 for (const t of tarinaLinkit) {
+  // peli listaa tarinakohteen vain jos se on avattava (juttu tai wiki; Kohdekartat.cs Avattava), tarinapaikka-merkitty aina
+  if (!t.tarinapaikka && !t.wiki && !juttuRivi.has(`${t.kaupunki}\u0000${t.nimi}`)) { tarinaEiAvattava.push(`${t.kaupunki}:${t.nimi} → ${t.nosto}`); continue; }
   const l = tarinaNosto(t);
   if (!l) { tarinaPuuttuu.push(`${t.kaupunki}:${t.nimi} → ${t.nosto}`); continue; }
   tarinaJuttuPois.add(`${t.kaupunki}\u0000${t.nimi}`); tarinaKaupunki.set(`${l.paketti}|${l.kohde}`, t.kaupunki);
@@ -252,7 +256,7 @@ writeFileSync(join(ULOS, 'index.html'), sivu('Nostojen tekstit', `<h1>Nostojen t
 // tarkistusluvut
 const raportti = { koottu: pvm, sha, manifesti: man ? manLahde : null, nostoja: nostot.length, tuplia, paloja: yht.paloja, puuttuu: yht.puuttuu,
   osiot: kaikkiOsiot.map((o) => ({ id: o.id, nimi: o.nimi, laji: o.laji, ...lukuOsio(o) })),
-  tarinapaikat: { linkitettyja: tarinaJuttuPois.size, linkkiPuuttuu: tarinaPuuttuu },
+  tarinapaikat: { linkitettyja: tarinaJuttuPois.size, linkkiPuuttuu: tarinaPuuttuu, eiAvattava: tarinaEiAvattava },
   pariisinKortinJoukko: nostot.filter((n) => (n.kaupunki === 'pariisi') && kortinNosto(n)).map((n) => ({ nimi: n.nimi, paloja: n.palat.length, puuttuu: n.puuttuu })) };
 if (opt('--tarkistus')) writeFileSync(opt('--tarkistus'), JSON.stringify(raportti, null, 1));
 console.log(`nostosivu: ${nostot.length} nostoa (tuplia pois ${tuplia}), ${yht.paloja} palaa, ääntä puuttuu ${yht.puuttuu}; osioita ${kaikkiOsiot.length} (kaupunkeja ${kaupOsiot.length}, maita ${maaOsiot.length}) → ${ULOS}`);
