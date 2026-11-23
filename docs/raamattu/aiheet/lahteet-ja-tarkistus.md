@@ -21,6 +21,7 @@ EI VIKA:
 - Pompidou-keskuksen kortin tieto sulkemisesta ja avautumisesta 2030 jää korttiin; se päivitetään vuonna 2030.
 
 TEKOTAPA:
+- Verkkohaku: vain tools/hae-robots.py (robots.txt ensin; kielto pysäyttää haun).
 - Luettavan tekstin muutos: tools/aanitysjono/tarkista.mjs (jonorivi samaan committiin).
 - Tarkistusraportit: docs/raportit/ (faktat, seulonnat).
 - Kieli: tekstit-ja-kieli. Havainnekuvan tyyli ja merkintä: tyylikirja. Luvat: lisenssit-ja-lataukset. Ääni: kertojaaanet.
