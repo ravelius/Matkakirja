@@ -10,11 +10,15 @@ import { mkdtempSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import sharp from 'sharp';
-import {
+
+// CI ajaa testit ilman npm installia: sharpia vaativat testit ohitetaan, jos sharp puuttuu (sama kuin nostokuva-tyokalu.test.mjs).
+// tools/referenssi.mjs tuo sharpin, joten sekin ladataan vasta, kun sharp löytyy.
+const sharp = await import('sharp').then((m) => m.default).catch(() => null);
+const {
   luoKonteksti, lisaa, ehdota, tauluKomento, rinnakkain, asetaRuutu, lueTaulu, laskeK2K3, deltaE, kattavuus,
   KUVAN_PITKA_SIVU, ARKIN_LEVEYS, ODOTUKSET_S,
-} from '../tools/referenssi.mjs';
+} = sharp ? await import('../tools/referenssi.mjs') : {};
+const testiSharpilla = (nimi, f) => test(nimi, { skip: sharp ? false : 'sharp puuttuu' }, f);
 
 const TUNNUS = 'pariisi/pollari';
 
@@ -65,7 +69,7 @@ function tyo(tiedostot, valinnat) {
 
 const KUVA = { title: 'File:Potelet Paris 1.jpg', w: 3000, h: 2000, lisenssi: 'CC BY-SA 4.0', lisenssiTunnus: 'cc-by-sa-4.0', tekija: 'Maija Meikäläinen' };
 
-test('M3: NC, ND ja tuntematon lisenssi hylätään eikä kuvaa ladata', async () => {
+testiSharpilla('M3: NC, ND ja tuntematon lisenssi hylätään eikä kuvaa ladata', async () => {
   for (const [lisenssi, tunnus] of [['CC BY-NC 4.0', 'cc-by-nc-4.0'], ['CC BY-ND 2.0', 'cc-by-nd-2.0'], ['Tuntematon outo teksti', '']]) {
     const t = tyo({ 'File:Huono.jpg': { ...KUVA, title: 'File:Huono.jpg', lisenssi, lisenssiTunnus: tunnus } });
     await assert.rejects(() => lisaa(t.ctx, TUNNUS, 'File:Huono.jpg', { rooli: 'edestä' }), /HYLÄTTY.*lisenssi ei kelpaa/);
@@ -74,7 +78,7 @@ test('M3: NC, ND ja tuntematon lisenssi hylätään eikä kuvaa ladata', async (
   }
 });
 
-test('hyväksytty kuva: tekijä ja lisenssi kirjataan, pidempi sivu ≤ 1600 px, sha256 täsmää', async () => {
+testiSharpilla('hyväksytty kuva: tekijä ja lisenssi kirjataan, pidempi sivu ≤ 1600 px, sha256 täsmää', async () => {
   const t = tyo({ [KUVA.title]: KUVA });
   const k = await lisaa(t.ctx, TUNNUS, KUVA.title, { rooli: 'edesta' });
   assert.equal(k.rooli, 'edestä');
@@ -89,7 +93,7 @@ test('hyväksytty kuva: tekijä ja lisenssi kirjataan, pidempi sivu ≤ 1600 px,
   assert.ok(t.v.kutsut.find((c) => c.wmf), 'rajapintakutsu kulkee lipulla --wikimedia-rajapinta');
 });
 
-test('M3: 429 → odotus (30 s) ja uusi yritys', async () => {
+testiSharpilla('M3: 429 → odotus (30 s) ja uusi yritys', async () => {
   const t = tyo({ [KUVA.title]: KUVA }, { ensin429: 2 });
   const k = await lisaa(t.ctx, TUNNUS, KUVA.title, { rooli: 'sivulta' });
   assert.equal(k.id, 'k1');
@@ -97,14 +101,14 @@ test('M3: 429 → odotus (30 s) ja uusi yritys', async () => {
   assert.match(t.lokit.join('\n'), /HTTP 429.*odotetaan 30 s/);
 });
 
-test('M3: kielto (robots) ei johda uusintaan', async () => {
+testiSharpilla('M3: kielto (robots) ei johda uusintaan', async () => {
   const t = tyo({});
   t.ctx.ovi = async () => ({ ok: false, viesti: 'KIELLETTY robots.txt estää polun' });
   await assert.rejects(() => lisaa(t.ctx, TUNNUS, 'File:X.jpg', { rooli: 'edestä' }), /KIELLETTY/);
   assert.deepEqual(t.odotukset, []);
 });
 
-test('M3: toinen ajo ei tee verkkopyyntöjä (välimuisti ja pyyntöloki)', async () => {
+testiSharpilla('M3: toinen ajo ei tee verkkopyyntöjä (välimuisti ja pyyntöloki)', async () => {
   const t = tyo({ [KUVA.title]: KUVA, 'File:Toinen.jpg': { ...KUVA, title: 'File:Toinen.jpg', tekija: 'Pekka P' } });
   await ehdota(t.ctx, TUNNUS, 'Category:Traffic bollards in Paris', { n: 2 });
   await lisaa(t.ctx, TUNNUS, KUVA.title, { rooli: 'edestä' });
@@ -123,7 +127,7 @@ test('M3: toinen ajo ei tee verkkopyyntöjä (välimuisti ja pyyntöloki)', asyn
   assert.equal(ctx3.pyyntoja, 0);
 });
 
-test('M4: yleinen tunniste ilman sähköpostia ja kaikki verkko oven kautta', () => {
+testiSharpilla('M4: yleinen tunniste ilman sähköpostia ja kaikki verkko oven kautta', () => {
   const robots = readFileSync(new URL('../tools/hae-robots.py', import.meta.url), 'utf8');
   const ua = robots.split('\n').find((r) => r.startsWith('UA ='));
   const lahde = readFileSync(new URL('../tools/referenssi.mjs', import.meta.url), 'utf8');
@@ -135,7 +139,7 @@ test('M4: yleinen tunniste ilman sähköpostia ja kaikki verkko oven kautta', ()
   assert.match(lahde, /--wikimedia-rajapinta/);
 });
 
-test('M1: taulu tuottaa arkin (≥3 valokuvaa, tekijä ja lisenssi alla) ja TAULU.md:n', async () => {
+testiSharpilla('M1: taulu tuottaa arkin (≥3 valokuvaa, tekijä ja lisenssi alla) ja TAULU.md:n', async () => {
   const kuvat = {};
   for (let i = 1; i <= 3; i += 1) kuvat[`File:P${i}.jpg`] = { ...KUVA, title: `File:P${i}.jpg`, tekija: `Kuvaaja ${i}`, lisenssi: i === 2 ? 'CC0' : 'CC BY 4.0', lisenssiTunnus: i === 2 ? 'cc0' : 'cc-by-4.0' };
   const t = tyo(kuvat);
@@ -149,7 +153,7 @@ test('M1: taulu tuottaa arkin (≥3 valokuvaa, tekijä ja lisenssi alla) ja TAUL
   assert.match(t.lokit.join('\n'), /K1 Näkyykö/);
 });
 
-test('M2: rinnakkaiskuvan osa on molemmissa puoliskoissa samankorkuinen ±10 %', async () => {
+testiSharpilla('M2: rinnakkaiskuvan osa on molemmissa puoliskoissa samankorkuinen ±10 %', async () => {
   const t = tyo({ [KUVA.title]: KUVA });
   await lisaa(t.ctx, TUNNUS, KUVA.title, { rooli: 'edestä', ruutu: '500,280,160,480' });
   const peli = join(t.kansio, 'peli.png');
@@ -173,7 +177,7 @@ test('M2: rinnakkaiskuvan osa on molemmissa puoliskoissa samankorkuinen ±10 %',
   assert.deepEqual(lueTaulu(t2.ctx, TUNNUS).kuvat[0].kohteen_ruutu, { x: 10, y: 10, w: 100, h: 200 });
 });
 
-test('K2 ja K3 lasketaan kortista ja taulusta', () => {
+testiSharpilla('K2 ja K3 lasketaan kortista ja taulusta', () => {
   const taulu = {
     mitat: [{ nimi: 'korkeus', arvo: 1000, yksikko: 'mm', kortti_avain: 'korkeus' }, { nimi: 'halkaisija', arvo: 114, yksikko: 'mm', kortti_avain: 'leveys' }],
     varit: [{ nimi: 'runko', srgb: '#4a3a2c' }], kortti: { laji: 'potelet', yksikko: 'm', vari: { runko: '#4a3a2e' } },
@@ -187,7 +191,7 @@ test('K2 ja K3 lasketaan kortista ja taulusta', () => {
   assert.equal(Math.round(deltaE([10, 20, 30], [10, 20, 30])), 0);
 });
 
-test('kattavuus laskee hyväksytyt taulut kortin lajeja vasten', () => {
+testiSharpilla('kattavuus laskee hyväksytyt taulut kortin lajeja vasten', () => {
   const kansio = mkdtempSync(join(tmpdir(), 'referenssi-kat-'));
   const kortti = join(kansio, 'pariisi.json');
   writeFileSync(kortti, JSON.stringify({ kalusteet: { rivit: [{ laji: 'potelet' }, { laji: 'penkki' }, { laji: 'potelet' }] } }));
