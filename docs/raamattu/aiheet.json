@@ -275,6 +275,11 @@
       "ohjain",
       "Ohjain",
       "PK"
+    ],
+    [
+      "referenssit",
+      "Referenssit",
+      "SK"
     ]
   ]
 }
