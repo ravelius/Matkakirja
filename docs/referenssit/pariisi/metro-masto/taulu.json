@@ -1,0 +1,108 @@
+{
+  "taso": "pariisi",
+  "laji": "metro-masto",
+  "nimi": "metro-masto",
+  "suoja": "vapaa (RATP:n katukyltti); pelimallissa vain keltainen M ilman RATP-logon muita osia",
+  "tuntomerkit": [
+    {
+      "teksti": "tumma, lähes musta pystypylväs, ei koristeita",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pylvään päässä keltainen valaistu M, ei täyttä kiekkoa (k2: M kahden mustan renkaan sisällä)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "M:n sävy lämmin keltaoranssi, kirkkaampi kuin ympäristö",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "vanhempi Dervaux-tyyppi (k1): vihreä pylväs, valopallo ja punainen 'METRO'-kyltti",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "pylväs",
+      "srgb": "#020202",
+      "lahde": "A: otos k2:sta"
+    },
+    {
+      "nimi": "M",
+      "srgb": "#eeaa08",
+      "lahde": "A: otos k2:sta"
+    }
+  ],
+  "kuluma": [
+    "ei näkyvää kulumaa (k2 uusi kyltti)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "metron sisäänkäynnin vieressä jalkakäytävällä",
+      "lahde": "A: k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-metro-5.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Metro 5.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Metro_5.jpg",
+      "tekija": "AlfvanBeem",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-23",
+      "sha256": "654e48edc9d67f1ecd568c1ef5ac7606eee5e3342f61761f3d528bf4474e23d0",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 480,
+        "y": 100,
+        "w": 700,
+        "h": 900
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-paris-m-tro-sign.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Paris Métro sign.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_M%C3%A9tro_sign.jpg",
+      "tekija": "https://www.flickr.com/people/moonsoleil/",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "9f1dab2d25ad60c9617e89276da1fca1d76719b306c5c43102f4372d23bd960e",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 600,
+        "y": 100,
+        "w": 420,
+        "h": 1200
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1191,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "metro-masto",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "pylvään ja M:n mitat (ei virallista lukua haettu)",
+    "pelin mallin kiekko (keltainen levy tummalla M:llä) ei vastaa valokuvaa: M on irtokirjain renkaissa",
+    "k1 on vanhempi Dervaux-masto, ei nykymalli"
+  ],
+  "hyvaksytty": null
+}
