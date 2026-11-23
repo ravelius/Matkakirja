@@ -5,7 +5,7 @@
  },
  "AIHEET.md": {
   "sha": "d0bb1ecaa99d7957",
-  "aika": "2026-11-23T17:31:25.936Z"
+  "aika": "2026-11-23T17:42:38.613Z"
  },
  "KIRJASTOT.md": {
   "sha": "efba5d5ddfb89a43",
@@ -266,5 +266,9 @@
  "aiheet/referenssit.md": {
   "sha": "828bf772f27770e1",
   "aika": "2026-11-23T16:33:43.140Z"
+ },
+ "KIRJASTOT-peli.md": {
+  "sha": "7371cb9ac345b208",
+  "aika": "2026-11-23T17:42:38.613Z"
  }
 }
