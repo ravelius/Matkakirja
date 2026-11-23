@@ -1,0 +1,108 @@
+{
+  "taso": "pariisi",
+  "laji": "kaupunkipyoraasema",
+  "nimi": "kaupunkipyoraasema",
+  "suoja": "vapaa (kaupunkipyöräasema); pelimallissa ei logoja eikä värikoodausta tilaajan tunnuksin",
+  "tuntomerkit": [
+    {
+      "teksti": "rivi lukittuja pyöriä tummissa telinepollareissa katureunassa",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pyörässä etukori ja matala runko (k2: vihreä/sininen runko, k1 vanhempi harmaa)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "telineet matalia, pyöreitä tai suorakulmaisia pollareita, kiinni maassa",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "erillinen korkea tumma päätepylväs karttanäytöllä ja maksupäätteellä (vanhempi malli, k1)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "pyörät rivissä sivuttain jalkakäytävän vierellä, eivät kohtisuoraan",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "päätepylväs",
+      "srgb": "#4a4a46",
+      "lahde": "A: arvio k1:n väristä (ei mitattu)"
+    }
+  ],
+  "kuluma": [
+    "kivetys ja huoltoluukku pylvään juuressa (k1)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "ajoradan ja jalkakäytävän rajalla, rivissä kadun suuntaisesti",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-v-lib-paris.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Vélib Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:V%C3%A9lib_Paris.jpg",
+      "tekija": "Jebulon",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-23",
+      "sha256": "4494c21b772abe761f08bdd2058e96c62ef8afa8e36c2e86f897e255683252db",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 250,
+        "y": 250,
+        "w": 1250,
+        "h": 1000
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1309
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-station-rocher-laborde-v-lib-m-tropole-rue-roche.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Station Rocher Laborde Vélib' Métropole Rue Rocher - Paris VIII (FR75) - 2026-04-06 - 5.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Station_Rocher_Laborde_V%C3%A9lib%27_M%C3%A9tropole_Rue_Rocher_-_Paris_VIII_(FR75)_-_2026-04-06_-_5.jpg",
+      "tekija": "Chabe01",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "24dd0e23ff0e6fc52f2fdc1656adfaeb3bfe56a5685bdad78ff584878b290c34",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 260,
+        "y": 400,
+        "w": 800,
+        "h": 600
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "kaupunkipyoraasema",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "telineen mitat (ei virallista lukua haettu)",
+    "rivin pituus",
+    "pelin telinemalli vs. nykymalli (k2: kapeat pollarit; k1: vanhempi)"
+  ],
+  "hyvaksytty": null
+}

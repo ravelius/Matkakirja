@@ -1,0 +1,118 @@
+{
+  "taso": "pariisi",
+  "laji": "kaymala",
+  "nimi": "kaymala",
+  "suoja": "vapaa (kaupungin automaattikäymälä); pelimallissa ei kyltin tekstiä eikä näytön karttaa",
+  "tuntomerkit": [
+    {
+      "teksti": "pyöristetty, lieriömäinen runko (ei laatikko)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "ulkoneva, kupera katto, joka ylittää seinät",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "vaaleanharmaa metallipinta pyöreässä osassa ja tummempi suora paneeli vieressä",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kyltti TOILETTES ja kuvapiktogrammit (pyörätuoli, mies/nainen) pyöreässä osassa",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "tummassa paneelissa kapea kosketusnäyttö",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "pieni alakehys ja kynnys maassa, kiviladonta ympärillä",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "pyöreä osa",
+      "srgb": "#8a8c82",
+      "lahde": "A: otos k1:stä"
+    },
+    {
+      "nimi": "tumma paneeli",
+      "srgb": "#534e44",
+      "lahde": "A: otos k1:stä"
+    }
+  ],
+  "kuluma": [
+    "pinta tahriintunut ja himmeä, pisteet reikälevyssä",
+    "pahvi- ja tarrajätteet kynnyksellä (k2)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "jalkakäytävän tai aukion reunalla, kiveyksellä",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-toilettes-publiques-rue-d-part-paris-xiv-fr75-20.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Toilettes Publiques Rue Départ - Paris XIV (FR75) - 2022-07-07 - 2.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Toilettes_Publiques_Rue_D%C3%A9part_-_Paris_XIV_(FR75)_-_2022-07-07_-_2.jpg",
+      "tekija": "Chabe01",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "c97e4b22c0a23990db3583924510ccfb2e456d7b0d295a51ae9881921ae636c4",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 280,
+        "y": 0,
+        "w": 1100,
+        "h": 1150
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-paris-boulevard-de-clichy-toilettes-publiques-et.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Paris Boulevard de Clichy toilettes publiques et urinoirs.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_Boulevard_de_Clichy_toilettes_publiques_et_urinoirs.jpg",
+      "tekija": "Guallendra",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "a13e01db565182a7efd934eac5bb02533e625933d70a3ec68f5e0312fbb5f887",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 250,
+        "y": 780,
+        "w": 650,
+        "h": 720
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 954,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "kaymala",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "mitat (ei virallista lukua haettu)",
+    "pelin 'toisen sukupolven' (Jouin) tarkka ulkomuoto: k1 on pyöristetty uudempi tyyppi"
+  ],
+  "hyvaksytty": null
+}
