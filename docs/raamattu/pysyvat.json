@@ -642,6 +642,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-21",
+   "nimi": "Roolisessiot erillisinä",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "23.11.2026",
+     "klo": "16.18",
+     "lahde": "P-261123-49",
+     "sanat": "siirrä vain eriliseksi siinä tapauksessa.",
+     "sha": "2e4f790461109b4a",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-23T14:19:57.138Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
