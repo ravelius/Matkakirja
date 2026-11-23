@@ -29,8 +29,8 @@ import { MAALEHTINOSTOT_FRA } from './maalehtinostot-fra.js';
  * jonka jokainen väite on tarkistettu Wikipedian rajapinnasta
  * artikkeli ja osio kerrallaan (täyt 4, 8 ja 17). Oppitunti käyttää
  * pelin omaa, jo hyväksyttyä Pariisi-aineistoa (js/packs/
- * kulttuuri-kategoriat.js Seine-jakso ja js/packs/maa-kategoriat.js
- * FRA-nosto "Seinen vihreät kirjalaatikot") sekä tarinakaaren omaa
+ * kulttuuri-kategoriat.js Seine-jakso ja entinen js/packs/maa-kategoriat.js
+ * FRA-nosto "Seinen vihreät kirjalaatikot", poistettu 23.11.2026) sekä tarinakaaren omaa
  * faktariviä sanan bouquin merkityksestä (js/tyohuone-kehitys-data.js
  * KAARI_PAKETIT, pariisi) — se on tarkoitus, koska oppitunnin tehtävä
  * on pohjustaa laattakysymys lehden omalla aineistolla.
@@ -417,7 +417,7 @@ export const FOKUSVIRTA_PARIISI = {
    * määrä (js/packs/kulttuuri-kategoriat.js, pariisin Seine-jakso),
    * kahdeksan metrin kaidepätkä, neljän laatikon katto, neljä päivää
    * viikossa, vaunuvihreä maali ja vuoden 2024 peruttu purkupäätös
-   * (js/packs/maa-kategoriat.js, FRA "Seinen vihreät kirjalaatikot").
+   * (entinen js/packs/maa-kategoriat.js, FRA "Seinen vihreät kirjalaatikot", poistettu 23.11.2026; teksti PR:n kuvauksessa).
    * Sanan bouquin merkitys on tarinakaaren oma faktarivi.
    */
   oppitunti: {
