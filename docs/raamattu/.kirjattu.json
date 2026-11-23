@@ -1,15 +1,15 @@
 {
  "aiheet.json": {
-  "sha": "d657d7354d7aadcd",
-  "aika": "2026-11-22T10:07:34.236Z"
+  "sha": "e053d45ff5a52565",
+  "aika": "2026-11-23T16:32:54.872Z"
  },
  "AIHEET.md": {
-  "sha": "871ac08bc16bf6d6",
-  "aika": "2026-11-23T16:08:36.837Z"
+  "sha": "d0bb1ecaa99d7957",
+  "aika": "2026-11-23T17:42:45.132Z"
  },
  "KIRJASTOT.md": {
-  "sha": "069a91f27c20fa20",
-  "aika": "2026-11-23T13:56:43.290Z"
+  "sha": "4c2b0fa680664a3c",
+  "aika": "2026-11-23T17:42:45.132Z"
  },
  "aiheet/kamera.md": {
   "sha": "a50138c6d9fb597f",
@@ -24,8 +24,8 @@
   "aika": "2026-11-14T21:05:14.060Z"
  },
  "paatokset/2026-11.md": {
-  "sha": "22d00c0a241344e3",
-  "aika": "2026-11-23T16:11:08.416Z"
+  "sha": "556aea9fb9dd3745",
+  "aika": "2026-11-23T18:49:38.393Z"
  },
  "aiheet/nahtavyydet.md": {
   "sha": "f0b779e1eb3f6825",
@@ -116,8 +116,8 @@
   "aika": "2026-11-12T09:33:02.820Z"
  },
  "aiheet/lisenssit-ja-lataukset.md": {
-  "sha": "767e245018948ffd",
-  "aika": "2026-11-17T06:38:32.683Z"
+  "sha": "e07b27a2620894d9",
+  "aika": "2026-11-23T16:30:56.541Z"
  },
  "aiheet/roolit-ja-viestit.md": {
   "sha": "f9af6b7eabf7b961",
@@ -240,16 +240,16 @@
   "aika": "2026-11-23T15:05:55.134Z"
  },
  "aihepyynnot.md": {
-  "sha": "cb6ae66432a85e9d",
-  "aika": "2026-11-22T10:06:36.648Z"
+  "sha": "9ff6fb4509b4747e",
+  "aika": "2026-11-23T16:31:19.987Z"
  },
  "aiheet/latausruutu.md": {
   "sha": "6e75de7ee6912aad",
   "aika": "2026-11-23T14:57:42.677Z"
  },
  "aiheet/pallo-google-versio.md": {
-  "sha": "0c0a0ee8323a288b",
-  "aika": "2026-11-18T13:14:43.602Z"
+  "sha": "3def472fa26a6a83",
+  "aika": "2026-11-23T16:30:47.711Z"
  },
  "aiheet/kaupungin-pohja.md": {
   "sha": "1b0a875ee74f2492",
@@ -262,5 +262,13 @@
  "aiheet/ohjain.md": {
   "sha": "1c5911b0a7b0f2e1",
   "aika": "2026-11-22T10:09:12.917Z"
+ },
+ "aiheet/referenssit.md": {
+  "sha": "828bf772f27770e1",
+  "aika": "2026-11-23T16:33:43.140Z"
+ },
+ "KIRJASTOT-peli.md": {
+  "sha": "7371cb9ac345b208",
+  "aika": "2026-11-23T17:42:38.613Z"
  }
 }

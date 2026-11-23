@@ -762,7 +762,7 @@ export const FOKUSVIRTA_PARIISI = {
       kysymykset: [
         'Mitä bukinistien laatikoista myydään?',
         'Kuinka kauan bukinistit ovat olleet Seinen rannoilla?',
-        'Milloin laatikot saivat jäädä kaiteelle yöksi?',
+        'Mihin bukinistit asettuivat, kun Pont Neuf valmistui?',
       ],
       // Quai Voltaire, 48,859 N / 2,33075 E (esittelypaikoista, vaihtoehto A).
       paikka: {
