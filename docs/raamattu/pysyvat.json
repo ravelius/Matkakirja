@@ -664,6 +664,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-22",
+   "nimi": "Uusi työ harkittuun paikkaan",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "23.11.2026",
+     "klo": "16.29",
+     "lahde": "P-261123-50",
+     "sanat": "tuohon pitäisi tehdä jollekin sessiolle ajastus joka pitäisi asenna sivun kunnossa. lisäksi uusia töitä ei saa aloittaa heti vaan pitää harkita mihin kohtaan työ siirretään jonossa. se olisi sinun työ. jos ideoin ja pyydän asioita niin älä laita niitä automaattisesti ensimmäiseksi jonossa, ellen pyydä kiireellisenä.",
+     "sha": "3dc911b61a0bba9b",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-23T14:32:34.767Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
