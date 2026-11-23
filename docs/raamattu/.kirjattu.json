@@ -4,8 +4,8 @@
   "aika": "2026-11-23T16:32:54.872Z"
  },
  "AIHEET.md": {
-  "sha": "09d5ee0ce8e74d0d",
-  "aika": "2026-11-23T16:32:54.872Z"
+  "sha": "d0bb1ecaa99d7957",
+  "aika": "2026-11-23T16:33:43.140Z"
  },
  "KIRJASTOT.md": {
   "sha": "069a91f27c20fa20",
@@ -262,5 +262,9 @@
  "aiheet/ohjain.md": {
   "sha": "1c5911b0a7b0f2e1",
   "aika": "2026-11-22T10:09:12.917Z"
+ },
+ "aiheet/referenssit.md": {
+  "sha": "828bf772f27770e1",
+  "aika": "2026-11-23T16:33:43.140Z"
  }
 }
