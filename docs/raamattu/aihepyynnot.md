@@ -4,3 +4,4 @@
 - 18.11.2026 kaupungin-pohja "Kaupungin pohja": KK 18.11. 15.02: kaupungit täynnä 3043/3072; pohjakartan värit (P-261118-21, -22) omaan korttiin.
 - 18.11.2026 pallo-google-versio "Pallon Google-versio": KK 18.11. 15.02: opas-ja-kuumailmapallo täynnä 3065/3072; Google- ja Cesium-säännöt 13 ja 14 omaan korttiin.
 - 22.11.2026 ohjain "Ohjain": KK:N PÄÄTÖS 22.11. 12.06 (6): kortti kamera täynnä; sauvat ja ohjaimen käytös omaan korttiin (suunnitelma 20261122-kamera-aina-pehmeasti.md luku 5)
+- 23.11.2026 referenssit "Referenssit": KK:N PÄÄTÖS 23.11. 18.29 referenssityönkulku (suunnitelmat/20261123-referenssit-ja-tyonkulku.md liite D); nykyiset kortit täynnä; luonnos liitekansiossa kortti-referenssit.md, vastuu-ehdotus SK
