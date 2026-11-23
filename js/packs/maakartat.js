@@ -5520,38 +5520,38 @@ export const KAUPUNKIKARTAT = {
       // ESPCI:n piha, rue Lhomond 42 — Curieiden vaja.
       // Hetki marie-curie-hangaari-1898 jää (KK-sääntö, kuten Eiffel-torni 1888): piilopiste, ei omaa kylttiä; näkyvä merkki on nähtävyys "Curien vaja".
       {
-        nimi: 'Curie 1898', tarinapaikka: false, tyyppi: 'henkilo', lat: 48.842, lon: 2.3476,
+        nimi: 'Curie 1898', tarinapaikka: false, korvattuNostolla: 'curie-1898', tyyppi: 'henkilo', lat: 48.842, lon: 2.3476,
         nosto: 'hetki-marie-curie-hangaari-1898', nimiPuoli: 'oikea',
       },
       // Arsenaali: Lavoisierin koti ja laboratorio 1775–1792.
       // Hetki lavoisier-laboratorio-1780 jää (KK-sääntö, kuten Eiffel-torni 1888): piilopiste, ei omaa kylttiä; näkyvä merkki on nähtävyys "Lavoisierin laboratorio".
       {
-        nimi: 'Lavoisier 1780', tarinapaikka: false, tyyppi: 'henkilo', lat: 48.8503, lon: 2.3635,
+        nimi: 'Lavoisier 1780', tarinapaikka: false, korvattuNostolla: 'lavoisier-1780', tyyppi: 'henkilo', lat: 48.8503, lon: 2.3635,
         nosto: 'hetki-lavoisier-laboratorio-1780',
       },
       // École normale supérieure, rue d'Ulm.
       // Hetki pasteur-pullot-1862 jää (KK-sääntö, kuten Eiffel-torni 1888): piilopiste, ei omaa kylttiä; näkyvä merkki on nähtävyys "Pasteurin laboratorio".
       {
-        nimi: 'Pasteur 1862', tarinapaikka: false, tyyppi: 'henkilo', lat: 48.8419, lon: 2.3444,
+        nimi: 'Pasteur 1862', tarinapaikka: false, korvattuNostolla: 'pasteur-1862', tyyppi: 'henkilo', lat: 48.8419, lon: 2.3444,
         nosto: 'hetki-pasteur-pullot-1862', nimiPuoli: 'vasen',
       },
       // sama piste kuin kohde Bastilji: nimiö oikealle.
       // KK 12.11.2026 20.09: oma kyltti POIS (tarinapaikka: false); juttu avautuu Bastiljin tähden kortista.
       {
-        nimi: 'Bastilji 1789', tarinapaikka: false, tyyppi: 'henkilo', lat: 48.85333, lon: 2.36917,
+        nimi: 'Bastilji 1789', tarinapaikka: false, korvattuNostolla: 'bastilji', tyyppi: 'henkilo', lat: 48.85333, lon: 2.36917,
         nosto: 'hetki-ranskan-vallankumous-bastilji-1789',
         nimiPuoli: 'oikea', siirto: { x: 26, y: 0 },
       },
       // Hetki eiffel-torni-1888 jää (KK 17.11.2026 21.57, kuten Bastilji 1789): piilopiste samassa pisteessä, ei omaa kylttiä.
       {
-        nimi: 'Eiffel-torni 1888', tarinapaikka: false, tyyppi: 'henkilo', lat: 48.8583, lon: 2.2945,
+        nimi: 'Eiffel-torni 1888', tarinapaikka: false, korvattuNostolla: 'eiffel-torni', tyyppi: 'henkilo', lat: 48.8583, lon: 2.2945,
         nosto: 'hetki-eiffel-torni-1888', nimiPuoli: 'oikea', siirto: { x: 26, y: 0 },
       },
       // Grand Café, 14 boulevard des Capucines; Impressionistit on 100 m päässä,
       // nimiö oikealle.
       // Hetki lumiere-elokuva-1895 jää (KK-sääntö, kuten Eiffel-torni 1888): piilopiste samassa pisteessä, ei omaa kylttiä.
       {
-        nimi: 'Lumière 1895', tarinapaikka: false, tyyppi: 'henkilo', lat: 48.8703, lon: 2.3294,
+        nimi: 'Lumière 1895', tarinapaikka: false, korvattuNostolla: 'lumiere-1895', tyyppi: 'henkilo', lat: 48.8703, lon: 2.3294,
         nosto: 'hetki-lumiere-elokuva-1895', nimiPuoli: 'oikea', siirto: { x: 24, y: 10 },
       },
       /*
@@ -21956,7 +21956,9 @@ export function kaupunkikartanKohteet(kartta) {
  * Nähtävyydet, Kadonneet ihmeet ja Tarinapaikat; muut tarinakohteet ovat vain lehdessä.
  */
 export function kaupunginTarinakohteet(kartta) {
-  return (kartta?.kohteet ?? []).filter((k) => !kohdeKartalla(k) && k.nosto);
+  // KK 23.11.2026 02.58: yksi aihe = yksi nosto liuskassa. Vanha hetki, jonka aiheesta on uusi jaksollinen nosto
+  // (`korvattuNostolla` = uuden noston id), pysyy datassa (lehtisivu, visa, kuvat, äänet) mutta ei ole liuskassa.
+  return (kartta?.kohteet ?? []).filter((k) => !kohdeKartalla(k) && k.nosto && !k.korvattuNostolla);
 }
 
 export function karttapiste(kartta, lat, lon) {
