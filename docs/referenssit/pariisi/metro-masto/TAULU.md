@@ -11,7 +11,7 @@ Suoja: vapaa (RATP:n katukyltti); pelimallissa vain keltainen M ilman RATP-logon
 ## Mitat
 
 ## Värit
-- pylväs: #2c3a2f — KK 23.35: katukalusteiden pylväiden rauta = KaVihreaRauta (K3); valokuvan otos k2:sta oli #020202 (ylivalottunut musta), ei käytetä
+- pylväs: #2c3a2f — KK 23.35: katukalusteiden pylväiden rauta = KaVihreaRauta (K3); valokuvan otos k2:sta oli #020202 (alivalottunut musta), ei käytetä
 - M: #eeaa08 — A: otos k2:sta
 
 ## Kuluma
