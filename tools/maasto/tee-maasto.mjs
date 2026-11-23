@@ -8,7 +8,12 @@
  *        [--alue -6,41,10,52] [--tasot 0-11] [--ruudukko 65] [--osa i/n]
  *        [--maailma 6] [--vain-maa-alkaen 7] [--glo30-kynnys 0.001]
  *        [--luettelo] [--lista] [--mapterhorn <raakakansio>] [--vanhempi <url>] [--laatat <lista>]
- *        [--naytetaso 15] [--dem-normaalit] [--jatka]
+ *        [--naytetaso 15] [--dem-normaalit] [--jatka] [--tasainen-alkaen 16]
+ *
+ * TASAINEN RUUDUKKO (Karttaseppä 23.11.2026, PH5 Seine alas, KK:N PÄÄTÖS 02.28 vaihtoehto A): `--tasainen-alkaen Z` jättää
+ * tasoilla z ≥ Z RTIN-harvennuksen pois, jolloin laatta on täysi (ruudukko)²-verkko. Pariisin keskustan maa tasataan
+ * varjostimessa 90 m:iin ja joen uoma lasketaan kärjittäin (JokiAlas.hlsl), joten harvennettu tasainen maa (kaksi kolmiota)
+ * levittäisi muurin reunan koko laatan yli; z16:n 65-ruudukolla kärkiväli on noin 3–5 m.
  *
  * TASAN NÄYTTEET (Karttaseppä 12.10.2026, LS2:n vuoristopilotti 3): `--naytetaso Z` näytteistää
  * jokaisen tason z < Z samalla välillä kuin taso Z (ruudukko (n−1)·2^(Z−z)+1, esim. z13 257, z14 129,
@@ -294,7 +299,7 @@ export function ruudukonNormaalit(dem, a, n, vali, h, pisteet = null) {
   return out;
 }
 
-export function teeLaatta(dem, z, x, y, n = 65, virhekerroin = 0.5, { demNormaalit = false } = {}) {
+export function teeLaatta(dem, z, x, y, n = 65, virhekerroin = 0.5, { demNormaalit = false, tasainen = false } = {}) {
   const a = laatanAlue(z, x, y);
   const vali = (a.east - a.west) / (n - 1);
   const h = new Float32Array(n * n);
@@ -303,7 +308,8 @@ export function teeLaatta(dem, z, x, y, n = 65, virhekerroin = 0.5, { demNormaal
     for (let i = 0; i < n; i += 1) h[j * n + i] = dem.korkeus(a.west + i * vali, lat, vali);
   }
   // Virheraja: oletuksena puolet Cesiumin tasovirheestä; --virhekerroin harventaa (vuoristokerros 12.10.2026).
-  const kynnys = Math.max(0.5, (CESIUM_TASO0_VIRHE / 2 ** z) * virhekerroin);
+  // Tasainen ruudukko: kynnys alle nollan pitää jokaisen kärjen (virhe ≥ 0).
+  const kynnys = tasainen ? -1 : Math.max(0.5, (CESIUM_TASO0_VIRHE / 2 ** z) * virhekerroin);
   // Ruutupiste (i, j) → (lon, lat); kaarevuus virheeseen (ks. rtin.mjs).
   const kaarevuus = (ax, ay, bx, by) => janteenPainuma(a.west + ax * vali, a.north - ay * vali, a.west + bx * vali, a.north - by * vali);
   const { pisteet, kolmiot } = rtinVerkko(h, n, kynnys, rtinVirheet(h, n, kaarevuus));
@@ -516,6 +522,7 @@ export function lueAsetukset(argv) {
     virhekerroin: Number(arvo('virhekerroin', 0.5)),
     naytetaso: arvo('naytetaso') === undefined ? null : Number(arvo('naytetaso')),
     demNormaalit: argv.includes('--dem-normaalit'),
+    tasainenAlkaen: Number(arvo('tasainen-alkaen', Infinity)),
     vanhempi: arvo('vanhempi', null),
     luettelo: argv.includes('--luettelo'),
     lista: argv.includes('--lista'),
@@ -558,7 +565,7 @@ export async function aja(argv, loki = console.log) {
   const a = lueAsetukset(argv);
   const { tasot, alue, n, osa, osia, versio, maailma, vainMaaAlkaen, kynnys } = a;
   if ((!a.demKansio && !a.dem90Kansio) || (!a.ulos && !a.lista)) {
-    throw new Error('käyttö: [--dem <glo30>] [--dem90 <glo90>] [--mapterhorn <raakakansio>] --ulos <kansio> [--alue] [--tasot 0-11] [--osa i/n] [--maailma Z] [--vain-maa-alkaen Z] [--vanhempi <url>] [--laatat <lista>] [--virhekerroin 0.5] [--naytetaso 15] [--dem-normaalit] [--luettelo | --lista]');
+    throw new Error('käyttö: [--dem <glo30>] [--dem90 <glo90>] [--mapterhorn <raakakansio>] --ulos <kansio> [--alue] [--tasot 0-11] [--osa i/n] [--maailma Z] [--vain-maa-alkaen Z] [--vanhempi <url>] [--laatat <lista>] [--virhekerroin 0.5] [--naytetaso 15] [--dem-normaalit] [--tasainen-alkaen 16] [--luettelo | --lista]');
   }
   const { dem, maininta } = avaaLahteet(a);
   const lista = a.laatat ? lueLaattalista(readFileSync(a.laatat, 'utf8')) : null;
@@ -610,7 +617,7 @@ export async function aja(argv, loki = console.log) {
       const polku = join(a.ulos, String(s.z), String(x), `${y}.terrain`);
       // --jatka: keskeytyneen ajon ehjät laatat (gzip purkautuu) jätetään; vajaa tai puuttuva lasketaan uudelleen.
       if (a.jatka && existsSync(polku)) { try { gunzipSync(readFileSync(polku)); laattoja += 1; tasolla += 1; continue; } catch { /* lasketaan uudelleen */ } }
-      const l = teeLaatta(dem, s.z, x, y, ruudukkoTasolle(n, s.z, a.naytetaso), a.virhekerroin, { demNormaalit: a.demNormaalit });
+      const l = teeLaatta(dem, s.z, x, y, ruudukkoTasolle(n, s.z, a.naytetaso), a.virhekerroin, { demNormaalit: a.demNormaalit, tasainen: s.z >= a.tasainenAlkaen });
       writeFileSync(polku, l.tavut);
       laattoja += 1; tasolla += 1; tavuja += l.tavut.length; kolmioita += l.kolmioita;
     }
