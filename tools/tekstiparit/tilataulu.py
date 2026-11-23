@@ -62,7 +62,10 @@ def main():
         if os.path.exists(polku):  # säilytä tiedoston alku (otsikko ja selite) taulun edeltä
             vanha = open(polku, encoding="utf-8").read()
             i = vanha.find("| kaupunki |")
-            otsikko = vanha[:i] if i > 0 else ""
+            if i < 0:  # ei taulua vielä: säilytä koko tiedosto otsikkona
+                otsikko = vanha.rstrip("\n") + "\n\n" if vanha.strip() else ""
+            else:
+                otsikko = vanha[:i]
         with open(polku, "w", encoding="utf-8") as f: f.write(otsikko + teksti + "\n\n" + yh + "\n")
     else:
         print(teksti)
