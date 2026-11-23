@@ -27,7 +27,7 @@ const KUVAT = [
   ['louvre', 'tarina-louvre-2-varkaus-1200.jpg', 1],
   ['nosto-kirahvin-kavelymatka', 'tarina-kirahvi-1827-2-kavely-1200.jpg', 1],
   ['hahmotelma-temple-torni', 'tarina-hahmotelma-temple-torni-3-kadonnut-1200.jpg', 2],
-  ['skandaali-vrain-lucas-kirjevaarennokset', 'tarina-vrain-lucas-2-kirjepino-1200.jpg', 1],
+  ['skandaali-vrain-lucas-kirjevaarennokset', 'tarina-vrain-lucas-2-kirjepino-1200.jpg', 0],   // aloituskuva (SK 23.11., KK 16.40)
 ];
 
 test('11 K-5-kuvaa on oikean noston listassa oikealla jaksopaikalla havainnekuvina', () => {

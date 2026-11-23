@@ -134,8 +134,9 @@ test('erä 2 (9 tarinapaikkaa): kappalemuoto, 3–4 kappaletta, 700–1 000 merk
     const nimi = id.slice(2);
     const kappaleet = nj[nimi].teksti.split('\n\n');
     const pituus = merkkeja(nj[nimi].teksti);
-    // Vrain-Lucas: kartan kortti on lyhyt (306 merkkiä); noston oma pitkä teksti on skandaalin `teksti`.
-    const oma = nimi === 'Vrain-Lucas' ? SKANDAALIT.FRA.find((x) => x.id === 'vrain-lucas-kirjevaarennokset').teksti : nj[nimi].teksti;
+    // Vrain-Lucas: kertomus kerran = skandaalin kortti (ensimmäinen virke) + `teksti` (SK 23.11., KK 16.40; ennen vanha pitkä teksti toisti kortin).
+    const sk = SKANDAALIT.FRA.find((x) => x.id === 'vrain-lucas-kirjevaarennokset');
+    const oma = nimi === 'Vrain-Lucas' ? `${sk.kortti}\n\n${sk.teksti}` : nj[nimi].teksti;
     const k = oma.split('\n\n');
     if (k.length < 3 || k.length > 4) virheet.push(`${nimi}: ${k.length} kappaletta`);
     if (merkkeja(oma) < (nimi === 'Vrain-Lucas' ? 700 : 700) || merkkeja(oma) > PITUUS_MAX) virheet.push(`${nimi}: ${merkkeja(oma)} merkkiä`);
@@ -154,10 +155,10 @@ test('erä 2 (9 tarinapaikkaa): kappalemuoto, 3–4 kappaletta, 700–1 000 merk
   assert.ok(!/isoisä/i.test(eurKadonneet), 'isoisä jäi erän 2 kadonneen kenttiin');
   assert.ok(!/isoisä/i.test(JSON.stringify(ERA_2_D.map((id) => nj[id.slice(2)]))), 'isoisä jäi tarinapaikan nähtävyysjuttuun');
   // M6: visan vastaus kuuluu yhä tekstiin.
-  const teksti = (x) => x.teksti ?? x.lunastus.join('\n\n');
+  const teksti = (x) => (x.id === 'vrain-lucas-kirjevaarennokset' ? `${x.kortti} ${x.teksti}` : (x.teksti ?? x.lunastus.join('\n\n')));
   const vastaus = { kyyhkyposti: 'mikrofilm', impressionistit: 'otsikoi', 'kirahvin-kavelymatka': 'liian vaarallisena',
     'pariisin-bukinistit': 'kantaa pois joka ilta', 'carmenin-ensi-ilta': 'Wienissä', 'notre-damen-kukko': 'raunioista lommoilla',
-    'pariisin-patonki': 'presidentinpalatsille', 'vrain-lucas-kirjevaarennokset': 'kirjoitettu ranskaksi' };
+    'pariisin-patonki': 'presidentinpalatsille', 'vrain-lucas-kirjevaarennokset': 'ranskaksi' };
   for (const x of kentat) {
     if (!vastaus[x.id]) continue;
     assert.ok(teksti(x).toLowerCase().includes(vastaus[x.id].toLowerCase()), `${x.id}: visan vastaus ei ole tekstissä`);

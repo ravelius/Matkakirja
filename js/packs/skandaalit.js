@@ -2187,34 +2187,33 @@ export const SKANDAALIT = {
       nimio: 'Vrain-Lucas',
       vuosi: '1861–1870',
       vuodet: [
-        { kohta: 'Vuonna 1861', vuosi: '1861', selite: 'kirjeet myyntiin' },
         { kohta: 'Heinäkuussa 1867', vuosi: '1867', selite: 'akatemia epäilee' },
-        { kohta: 'helmikuussa 1870', vuosi: '1870', selite: 'tuomio' },
+        { kohta: 'Vuonna 1869', vuosi: '1869', selite: 'pidätys' },
+        { kohta: 'Helmikuussa 1870', vuosi: '1870', selite: 'tuomio' },
       ],
       paikka: 'Institut de France (tiedeakatemia), Pariisi',
       lat: 48.8573, lon: 2.3372,
-      kortti: 'Denis Vrain-Lucas, entinen lakikirjuri, alkoi vuonna 1861 myydä Pariisissa väärennettyjä kirjeitä keräilijä Michel Chaslesille, joka oli Sorbonnen geometrian professori ja Tiedeakatemian jäsen. Hän kirjoitti kirjeet itse vanhalle paperille, myös Kleopatran kirjeen Julius Caesarille, ja kaikki ne olivat ranskaksi. Chasles maksoi kirjeistä vuosien mittaan noin 140 000 frangia.'
+      kortti: 'Denis Vrain-Lucas, entinen lakikirjuri, alkoi vuonna 1861 myydä Pariisissa väärennettyjä kirjeitä keräilijä Michel Chaslesille, joka oli Sorbonnen geometrian professori ja Tiedeakatemian jäsen.',
+      // SK 23.11.2026 (omistaja 16.26, KK 16.40): 22.11. hyväksytty kertomus (894 merkkiä, sanatarkka) kerran: kortti = sen ensimmäinen virke,
+      // teksti = loput kolme kappaletta; vanha pitkä teksti pois (toisto). Nahtavyysjutut.js 'Vrain-Lucas' = kortti + ' ' + teksti.
+      teksti: 'Hän kirjoitti kirjeet itse vanhalle paperille, myös Kleopatran kirjeen Julius Caesarille, ja kaikki ne olivat ranskaksi. Chasles maksoi kirjeistä vuosien mittaan noin 140 000 frangia.'
         + '\n\n'
         + 'Heinäkuussa 1867 Chasles vei Tiedeakatemialle kirjeet, joiden mukaan Pascal oli keksinyt painovoiman lait ennen Newtonia, vaikka Newton oli kirjeiden päiväyksen aikaan vielä lapsi. Kun tutkijat osoittivat virheitä, Vrain-Lucas kirjoitti jokaiseen uuden kirjeen, joka selitti virheen pois.'
         + '\n\n'
         + 'Vuonna 1869 Chasles pelkäsi myyjän vievän uudet kirjeet ulkomaille, ja poliisi alkoi vahtia Vrain-Lucasia, joka pidätettiin. Helmikuussa 1870 tuomioistuin antoi hänelle kaksi vuotta vankeutta, ja valtaosa kirjeistä tuhottiin.',
-      teksti: 'Denis Vrain-Lucas oli lakikirjurina työskennellyt ranskalainen, joka väärensi Pariisissa '
-        + 'yli 27 000 kirjettä, muun muassa Kleopatran kirjeen Caesarille. Kaikki kirjeet oli '
-        + 'kirjoitettu ranskaksi, myös Kleopatran, vaikka niiden piti olla paljon vanhempia. Hän alkoi '
-        + 'väärentää kirjeitä 1850-luvulla, hankki aikakauden paperia ja valmisti musteensa itse.'
-        + '\n\n'
-        + 'Vuonna 1861 hän myi matemaatikko Michel Chaslesille '
-        + 'väärennettyjä kirjeitä, joiden väitettiin olevan Boylen, Newtonin ja Pascalin. Yhdessä niistä Pascal ilmoitti keksineensä painovoiman lait '
-        + 'ennen Newtonia, ja Chasles maksoi vuosien mittaan kaikkiaan noin 140 000 frangia.'
-        + '\n\n'
-        + 'Heinäkuussa 1867 Chasles vei Pascal-kirjeet tiedeakatemialle, mutta käsiala ei vastannut '
-        + 'Pascalin varmoja kirjeitä. Kun akatemia huomautti ajan virheistä, '
-        + 'Vrain-Lucas väärensi lisää kirjeitä selittämään edelliset.'
-        + '\n\n'
-        + 'Vrain-Lucas pidätettiin, ja helmikuussa 1870 tuomioistuin antoi hänelle kaksi vuotta '
-        + 'vankeutta. Kirjeet, joista Chasles oli maksanut omaisuuden, olivat arvottomia.',
-      lahde: 'en-Wikipedia "Denis Vrain-Lucas". Tarkistettu 2.9.2026.',
+      lahde: 'en-Wikipedia "Denis Vrain-Lucas"; MacTutor (St Andrews) "Forgery 1" ja Bibliophilie "L\'affaire Vrain Lucas" (myynti alkoi 1861, yli 27 000 kirjettä, 15.7.1867 Tiedeakatemia, pidätys 9.9.1869, tuomio 16.2.1870, kaksi vuotta). Tarkistettu 23.11.2026.',
       kuvat: [
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/tarina-vrain-lucas-2-kirjepino-1200.jpg',
+          laji: 'havainnekuva',
+          lyhyt: 'Chasles ja toinen mies tutkivat kirjepinoa työhuoneessa',
+          selite: 'Chasles ja toinen mies tutkivat kirjepinoa työhuoneessa',
+          lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Työhuoneen sisustus ja tapaamisen asettelu ovat rekonstruktio; viitteinä Bazillen ateljeemaalaus, Vrain-Lucasin väärennös ja Chaslesin muotokuva (Wikimedia Commons, public domain), BnF',
+          tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+          lisenssi: 'Matkakirjan oma',
+          leveys: 1200,
+          korkeus: 800,
+        },
         {
           osoite: 'https://media.matkakirja.app/kuvat/vrain-lucas-vaarennos.jpg',
           laji: 'valokuva',
@@ -2224,17 +2223,6 @@ export const SKANDAALIT = {
           lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Vercingétorix_à_Pompée.jpg',
           tekija: 'Denis Vrain-Lucas (väärentäjä, 1860-luku)',
           lisenssi: 'Public domain',
-          leveys: 1200,
-          korkeus: 800,
-        },
-        {
-          osoite: 'https://media.matkakirja.app/kuvat/tarina-vrain-lucas-2-kirjepino-1200.jpg',
-          laji: 'havainnekuva',
-          lyhyt: 'Chasles ja toinen mies tutkivat kirjepinoa työhuoneessa',
-          selite: 'Chasles ja toinen mies tutkivat kirjepinoa työhuoneessa',
-          lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Työhuoneen sisustus ja tapaamisen asettelu ovat rekonstruktio; viitteinä Bazillen ateljeemaalaus, Vrain-Lucasin väärennös ja Chaslesin muotokuva (Wikimedia Commons, public domain), BnF',
-          tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
-          lisenssi: 'Matkakirjan oma',
           leveys: 1200,
           korkeus: 800,
         },
