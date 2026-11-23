@@ -1,0 +1,86 @@
+{
+  "taso": "pariisi",
+  "laji": "roska-astia",
+  "nimi": "roska-astia",
+  "suoja": "vapaa (kaupungin kertakäyttöpussiteline, Vigipirate-malli)",
+  "tuntomerkit": [
+    {
+      "teksti": "läpikuultava vaaleanvihreä muovipussi",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "vihreä metallirengas pussin suulla, kiinni tolpassa",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pussin kyljessä teksti (Vigilance, Propreté)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "pussi riippuu vapaasti, ei jalkaa tai kantta",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "rengas",
+      "srgb": "#84a093",
+      "lahde": "A: otos k1:stä (rengas ja pussi samaa vihreää)"
+    },
+    {
+      "nimi": "pussi",
+      "srgb": "#b8dacb",
+      "lahde": "A: otos k1:stä, läpikuultava"
+    }
+  ],
+  "kuluma": [
+    "pussin sisältö näkyy läpi (roskat)",
+    "pussi rypistynyt alaosasta"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "kiinni katulyhdyn tai muun tolpan kyljessä jalkakäytävän reunalla",
+      "lahde": "A: k1"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-boulevard-haussmann-109.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Boulevard Haussmann, 109.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Boulevard_Haussmann,_109.jpg",
+      "tekija": "Tangopaso",
+      "lisenssi": "Public domain",
+      "haettu": "2026-11-23",
+      "sha256": "ab701e8c6e627430be24aba507b85b20caff1a56138539f12a68368035545c82",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 860,
+        "y": 830,
+        "w": 170,
+        "h": 270
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "roska-astia",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "pussin tilavuus ja korkeus (ei virallista lukua haettu)",
+    "tarkka sävy vaihtelee valon mukaan"
+  ],
+  "hyvaksytty": null
+}

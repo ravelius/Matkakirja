@@ -1,0 +1,81 @@
+{
+  "taso": "pariisi",
+  "laji": "liikennevalo",
+  "nimi": "liikennevalo",
+  "suoja": "vapaa (katukaluste)",
+  "tuntomerkit": [
+    {
+      "teksti": "tumma, lähes musta kotelo pystyssä, valot päällekkäin (punainen ylhäällä, vihreä alhaalla)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pyöreät, syvään koteloon painetut linssit, joissa lippakehä",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kotelo kiinni ohuessa pylväässä jalkakäytävän reunalla",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "lisävalo jalankulkijalle tai pyöräilijälle silmän korkeudella (répétiteur)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "kotelo",
+      "srgb": "#1a1614",
+      "lahde": "A: arvio k1:stä (yökuva, ei luotettava väri)"
+    }
+  ],
+  "kuluma": [
+    "maali kulunut ja himmeä (k1)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "suojatien päässä jalkakäytävän reunalla",
+      "lahde": "A: k1"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-paris-81-boulevard-vincent-auriol-11346329625.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Paris - 81 Boulevard Vincent Auriol (11346329625).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_-_81_Boulevard_Vincent_Auriol_(11346329625).jpg",
+      "tekija": "Anicius Olybrius",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "cebc3a1855a52e8fa3b2869514f7a8038fce861d38843dc35646c0e85945f2aa",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 100,
+        "w": 400,
+        "h": 1330
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1200,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "liikennevalo",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "päivävalokuva puuttuu (yksi yökuva; Commons-haku antoi lähes vain ei-valokuvia)",
+    "korkeus ja koteloiden mitat",
+    "pylvään väri (tummanvihreä vai musta)"
+  ],
+  "hyvaksytty": null
+}
