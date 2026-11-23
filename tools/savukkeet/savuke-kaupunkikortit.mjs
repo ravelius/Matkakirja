@@ -39,7 +39,8 @@
  *      paikkamerkin (.kaupunkipopup-heropaikka) eikä hae yhtään
  *      ulkoista kuvaa — paikkamerkki jää tyhjän kentän varaksi.
  *   3. NOSTOLOHKO ON DATAN OMA TEKSTI MERKILLEEN: otsikko ja leipä
- *      ovat js/packs/maalehtinostot-fra.js:n `maalehti-cinematographe`
+ *      ovat kortin `korttiNosto`n (js/packs/maalehtinostot-fra.js; Lyonin
+ *      elokuvanosto poistettu 23.11.2026, nyt ei yhdelläkään kaupungilla)
  *      sanasta sanaan, nostokortin omilla luokilla.
  *   4. ESITTELY ON KORTISSA SANASTA SANAAN DATAN OMA (Fable hyväksyi
  *      seitsemän esittelyä 14.9.2026 klo 21.25 UTC).
@@ -47,7 +48,8 @@
  *      esittelylohko katoaa kortista — tyhjää kehystä ei jätetä.
  *   5. LILLE — KAUPUNKI ILMAN ANKKUROITUA NOSTOA — avaa saman kortin
  *      ILMAN nostolohkoa. Tämä on vartion 3 luonnollinen vastapari.
- *   6. VASTAKOE: kun Lyonin `korttiNosto` nollataan ajon ajaksi,
+ *   6. VASTAKOE (triviaali 23.11.2026 alkaen, kun Lyonilla ei ole nostoa):
+ *      kun Lyonin `korttiNosto` nollataan ajon ajaksi,
  *      nostolohko katoaa Lyoninkin kortista — vartio 3 mittaa siis
  *      dataa eikä kortin rakennetta.
  *   7. LISÄKAUPUNGIT EIVÄT OLE MATKAKOHTEITA: kumpikaan ei ole laudan

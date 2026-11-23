@@ -76,15 +76,17 @@
  *
  * Jokaisen lisäkaupungin laudan piste mitattiin jokaista kahdeksaatoista
  * maalehtinoston ankkuria vastaan (js/packs/maalehtinostot-fra.js,
- * lauta `maailmankartta`). Vain YKSI osuu kaupunkiin:
+ * lauta `maailmankartta`). Mittaushetkellä YKSI osui kaupunkiin (Lyon,
+ * elokuvanosto 0,3 yksikköä); se nosto poistettiin 23.11.2026 (aiheparit,
+ * KK 17.30: toisto Grand Cafén kanssa), joten Lyonin kortti on nyt kuva +
+ * esittely ilman nostolohkoa, kuten muillakin:
  *
- *   Lyon        maalehti-cinematographe   0,3 yksikköä  → KORTILLE
  *   Bordeaux    maalehti-dune-du-pilat   23,1
  *   Nantes      maalehti-chandeleur      37,5
  *   Toulouse    maalehti-roquefort       53,5
  *   Nizza       maalehti-petanque        59,3
  *   Lille       maalehti-braille         81,6
- *   Strasbourg  maalehti-cinematographe 153,3
+ *   Strasbourg  (elokuvanosto poistettu) 153,3
  *
  * Kuuden lähin nosto on eri paikan nosto (Dune du Pilat, Bretagne,
  * Roquefort-sur-Soulzon, La Ciotat, Pariisi), jolla on kartalla oma
@@ -183,10 +185,10 @@ export const NAKYVAT_KAUPUNGIT_FRA = [
         + 'Lyon, the Fourvière hill, the Presqu\'île ... inscribed on '
         + 'the UNESCO World Heritage List"). Vuosilukua ei väitetä, '
         + 'koska lähde ei sitä anna.',
-      'Elokuvaa ei mainita tarkoituksella: kortin nosto '
-        + '`maalehti-cinematographe` kertoo sen.',
+      'Elokuvaa ei mainita tarkoituksella: Lyonin oma elokuvanosto '
+        + '(Lumièren tehdas) on suunnitelmassa, ei vielä tehty.',
     ],
-    korttiNosto: nosto('maalehti-cinematographe'),
+    korttiNosto: null,
     // 4,8281 E / 45,772 N — js/packs/fokus-grc.js FOKUS_LISANIMET.FRA
     laudat: { maailmankartta: { x: 5994.3, y: 1569.8 } },
     lahde: 'js/packs/fokus-grc.js FOKUS_LISANIMET.FRA (pelin omaa '

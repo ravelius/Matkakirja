@@ -30,10 +30,11 @@
  * 390 px) ja polta laatat samasta taulusta — kaksi lukua, yksi lähde.
  * Käsin ei muokata.
  *
- * MIKSI `nosto-maalehti-cinematographe` EI OLE TAULUSSA (tarkistettu
+ * MIKSI LYONIN ELOKUVANOSTOLLA EI OLLUT ANKKURIA TAULUSSA (tarkistettu
  * 18.9.2026, docs/raportit/viesti-fable-poltto-kohdemaa-20260918.md
- * avoin 1). Se on Ranskan ainoa nosto, jolta lukittu ankkuri puuttuu, ja
- * SE ON OIKEIN: noston oma paikka on **Lyon** (js/packs/maalehtinostot-
+ * avoin 1; nosto poistettu 23.11.2026, aiheparit KK 17.19, joten tämä on
+ * historiaa). Se oli Ranskan ainoa nosto, jolta lukittu ankkuri puuttui, ja
+ * SE OLI OIKEIN: noston oma paikka oli **Lyon** (js/packs/maalehtinostot-
  * fra.js `paikka.nimi: 'Lyon'`, 45,7675 N / 4,835 E), ja Lyon on kartan
  * kaupunkipiste `nakyva-kaupunki-lyon` (45,773 N / 4,829 E, 0,6 km
  * päässä). `onKaupunginSisainen` sanoo sen sisäiseksi KAHTA tietä —
