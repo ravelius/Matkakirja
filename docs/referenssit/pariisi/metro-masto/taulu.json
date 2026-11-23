@@ -5,7 +5,7 @@
   "suoja": "vapaa (RATP:n katukyltti); pelimallissa vain keltainen M ilman RATP-logon muita osia",
   "tuntomerkit": [
     {
-      "teksti": "tumma, lähes musta pystypylväs, ei koristeita",
+      "teksti": "tumma vihreänharmaa (KaVihreaRauta) pystypylväs, ei koristeita",
       "etaisyys_m": 30,
       "pakollinen": true
     },
@@ -29,8 +29,8 @@
   "varit": [
     {
       "nimi": "pylväs",
-      "srgb": "#020202",
-      "lahde": "A: otos k2:sta"
+      "srgb": "#2c3a2f",
+      "lahde": "KK 23.35: katukalusteiden pylväiden rauta = KaVihreaRauta (K3); valokuvan otos k2:sta oli #020202 (ylivalottunut musta), ei käytetä"
     },
     {
       "nimi": "M",
