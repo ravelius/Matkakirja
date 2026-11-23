@@ -74,7 +74,7 @@ if (KUVAKANSIO && !existsSync(KUVAKANSIO)) mkdirSync(KUVAKANSIO, { recursive: tr
 
 /** Lehden sivuja ja nostoja ennen erää — luvut eivät saa laskea. */
 const LEHDEN_SIVUJA = 8;
-const LEHDEN_NOSTOJA = 24;
+const LEHDEN_NOSTOJA = 22; // 24 → 22 23.11.2026 (aiheparit: kaksi lehtinostoa pois, KK 17.19)
 /**
  * Ranskan merkit pääkartalla ilman porttia (ks. savuke-merkkirajat).
  * Luku oli 62 ennen hahmotelmaerää; KARTTAUUDISTUKSEN PAATOKSET 33 toi

@@ -383,7 +383,7 @@ for (const ruutu of RUUDUT) {
     lisatSiirroissa.length === 0, lisatSiirroissa.join(', '));
 
   /* --- 1–4. Lyon: kortti, paikkamerkki, nosto, ei esittelyä --- */
-  for (const [kohde, onNosto] of [[LYON, true], [LILLE, false]]) {
+  for (const [kohde, onNosto] of [[LYON, false], [LILLE, false]]) {
     await sulje(sivu);
     const p = await piste(sivu, kohde.id);
     vaadi(`${ruutu.nimi} ${kohde.nimi}: merkki on osumalistalla ja ruudulla`,
