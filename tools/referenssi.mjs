@@ -89,8 +89,10 @@ async function hae(ctx, url, ulos) {
     rmSync(osa, { force: true });
     const uudelleen = /HTTP (429|5\d\d)/.test(r.viesti);
     if (!uudelleen || y >= ctx.odotukset.length) throw new Error(`haku epäonnistui: ${r.viesti} (${url})`);
-    ctx.log(`# ${r.viesti}: odotetaan ${ctx.odotukset[y]} s ja yritetään uudelleen (${y + 1}/${ctx.odotukset.length})`);
-    await ctx.odota(ctx.odotukset[y] * 1000);
+    const ra = Number(/Retry-After (\d+)/.exec(r.viesti)?.[1] ?? 0);   // palvelimen oma odotus ensin, jos se on pidempi
+    const odotus = Math.max(ctx.odotukset[y], Math.min(ra, 3600));
+    ctx.log(`# ${r.viesti}: odotetaan ${odotus} s ja yritetään uudelleen (${y + 1}/${ctx.odotukset.length})`);
+    await ctx.odota(odotus * 1000);
   }
 }
 
@@ -230,7 +232,7 @@ function jarjesta(ehdokkaat, n) {
   return valitut.slice(0, n);
 }
 
-export async function ehdota(ctx, taulu, haku, { n = 8 } = {}) {
+export async function ehdota(ctx, taulu, haku, { n = 8, vainLista = false } = {}) {
   const d = await jsonHaku(ctx, hakuUrl(haku, 50, 330));
   const sivut = Object.values(d?.query?.pages ?? {});
   const kelvolliset = [];
@@ -246,6 +248,7 @@ export async function ehdota(ctx, taulu, haku, { n = 8 } = {}) {
   valitut.forEach((k, i) => {
     ctx.log(`${i + 1}. ${k.nimi} | ${k.leveys}x${k.korkeus} | ${k.vuosi ?? 'vuosi ?'} | ${k.lisenssi} | ${k.tekija}`);
   });
+  if (vainLista) return { kelvollisia: kelvolliset.length, valitut, polku: null };   // ei kuvien latausta
   for (let i = 0; i < valitut.length; i += 1) {
     const k = valitut[i];
     const kuva = await kuvaHaku(ctx, k.alkuperainen ?? k.lataus, join(ctx.kuvat, '_ehdokkaat', `${sha1(k.nimi)}.jpg`));
@@ -576,7 +579,7 @@ function jasennaArgv(argv) {
 }
 
 const KAYTTO = `käyttö:
-  referenssi ehdota <taso>/<laji> "<hakusanat tai Category:…>" [--n 8]
+  referenssi ehdota <taso>/<laji> "<hakusanat tai Category:…>" [--n 8] [--lista kyllä (vain luettelo, ei kuvien latausta)]
   referenssi lisaa <taso>/<laji> "File:…" --rooli <${ROOLIT.join('|')}> [--ruutu x,y,w,h]
   referenssi ruutu <taso>/<laji> k<n> x,y,w,h
   referenssi taulu <taso>/<laji>
@@ -588,7 +591,7 @@ export async function suorita(argv, ctx = luoKonteksti()) {
   const { vapaat: [kmd, ...a], lipuilla: l } = jasennaArgv(argv);
   kytkeSiirto(ctx);
   switch (kmd) {
-    case 'ehdota': return ehdota(ctx, a[0], a[1], { n: Number(l.n ?? 8) });
+    case 'ehdota': return ehdota(ctx, a[0], a[1], { n: Number(l.n ?? 8), vainLista: l.lista === 'kyllä' });
     case 'lisaa': return lisaa(ctx, a[0], a[1], { rooli: l.rooli, ruutu: l.ruutu });
     case 'ruutu': return asetaRuutu(ctx, a[0], a[1], a[2]);
     case 'taulu': return tauluKomento(ctx, a[0]);
