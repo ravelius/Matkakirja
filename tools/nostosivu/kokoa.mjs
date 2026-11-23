@@ -224,7 +224,7 @@ for (const o of kaikkiOsiot) {
   const ylos = VAIN ? '' : '<p><a href="index.html">← Sisällysluettelo</a></p>';
   writeFileSync(join(ULOS, VAIN ? 'index.html' : tunnus(o.id)), sivu(VAIN ? `${o.nimi}: nostojen tekstit` : `${o.nimi}: nostot`, `${ylos}<h1>${esc(o.nimi)}${VAIN ? ': nostojen tekstit' : ''}</h1><p class="pieni">${lukuSana(l)}</p>${VAIN ? '<p class="pieni">Kappaleet ovat täsmälleen niin kuin peli lukee ne ääneen. Punainen pala = ääntä ei vielä ole.</p>' : ''}${ryhmaToc}<ul class="toc">${toc}</ul>${o.nostot.map((n) => nostoHtml(n, o.id)).join('')}`));
 }
-if (VAIN) { console.log(`nostosivu (vain ${VAIN}): ${kaikkiOsiot[0].nostot.length} nostoa, ${lukuOsio(kaikkiOsiot[0]).paloja} palaa, ääntä puuttuu ${lukuOsio(kaikkiOsiot[0]).puuttuu}  → ${ULOS}`); if (tmp) rmSync(tmp, { recursive: true, force: true }); process.exit(0); }
+if (VAIN) { console.log(`nostosivu (vain ${VAIN}): ${kaikkiOsiot[0].nostot.length} nostoa, ${lukuOsio(kaikkiOsiot[0]).paloja} palaa, ääntä puuttuu ${lukuOsio(kaikkiOsiot[0]).puuttuu} → ${ULOS}`); if (tmp) rmSync(tmp, { recursive: true, force: true }); process.exit(0); }
 const kokonais = (osList) => osList.reduce((a, o) => { const l = lukuOsio(o); return { nostoja: a.nostoja + l.nostoja, paloja: a.paloja + l.paloja, puuttuu: a.puuttuu + l.puuttuu }; }, { nostoja: 0, paloja: 0, puuttuu: 0 });
 const yht = kokonais(kaikkiOsiot);
 const rivi = (o) => `<li><a href="${tunnus(o.id)}">${esc(o.nimi)}</a><br><span class="pieni">${lukuSana(lukuOsio(o))}</span></li>`;
