@@ -1,0 +1,81 @@
+{
+  "taso": "pariisi",
+  "laji": "penkki",
+  "nimi": "penkki",
+  "suoja": "vapaa (kaupungin vakiopenkki; k1 on tavallinen vihreä lautapenkki, ei Davioud-malli varmistettu)",
+  "tuntomerkit": [
+    {
+      "teksti": "tummanvihreät vaakalaudat istuimessa ja selkänojassa",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "harmaat valurautajalat, joissa kiemuraiset käyrät",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "selkänoja nojaa taaksepäin, selkälaudat ylhäällä",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "penkki seisoo jalkakäytävällä seinän vieressä, istuin ~0,45 m maasta (silmämääräinen)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "laudat",
+      "srgb": "#464c47",
+      "lahde": "A: otos k1:n selkälaudasta"
+    }
+  ],
+  "kuluma": [
+    "maali kulunut laudan reunoista (A, vahvistetaan toisesta kuvasta)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "rakennuksen seinää vasten jalkakäytävällä",
+      "lahde": "A: k1"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-boulevard-haussmann-109.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Boulevard Haussmann, 109.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Boulevard_Haussmann,_109.jpg",
+      "tekija": "Tangopaso",
+      "lisenssi": "Public domain",
+      "haettu": "2026-11-23",
+      "sha256": "ab701e8c6e627430be24aba507b85b20caff1a56138539f12a68368035545c82",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 860,
+        "w": 530,
+        "h": 240
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "penkki",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "mitat (ei virallista lukua haettu)",
+    "onko k1 Davioud-malli vai pelkkä vakiopenkki",
+    "toinen valokuva puuttuu (Commons-haku antoi vain taidepenkin)"
+  ],
+  "hyvaksytty": null
+}

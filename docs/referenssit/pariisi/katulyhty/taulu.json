@@ -1,0 +1,113 @@
+{
+  "taso": "pariisi",
+  "laji": "katulyhty",
+  "nimi": "katulyhty",
+  "suoja": "vapaa (valurautainen vakiomalli, Pariisin kaupunki); pelimallissa ei vaakunaa eikä valmistajan tekstiä",
+  "tuntomerkit": [
+    {
+      "teksti": "tumma, lähes musta valurautavarsi, ohut ja pitkä",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pylvään päässä kupera lasilyhty ja kruunumainen tai hattumainen yläosa",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "leveä, koristeellinen jalka (monikulmainen, reliefillä), selvästi varsea paksumpi",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "varressa rengaskauluksia ja nuppeja",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "yhdessä varressa voi olla kaksi lyhtyä (Vendôme) — yleisin on yksi",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "varsi",
+      "srgb": "#443d36",
+      "lahde": "A: otos k2:n keskilyhdyn varresta"
+    },
+    {
+      "nimi": "lyhty",
+      "srgb": "#33302c",
+      "lahde": "A: otos k2:n lyhdystä"
+    }
+  ],
+  "kuluma": [
+    "maali himmeää, hieman ruskehtavaa (k1)",
+    "jalan reliefeissä lika"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "jalkakäytävän reunassa, tasavälein",
+      "lahde": "A: k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-paris-4e-rue-brisemiche-lampadaire-360.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Paris 4e Rue Brisemiche Lampadaire 360.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_4e_Rue_Brisemiche_Lampadaire_360.jpg",
+      "tekija": "GFreihalter",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "bb2f8acfd94016706bfe5f2104cdebd942ef763a09d92c96751ce6cccd0dee67",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 340,
+        "y": 300,
+        "w": 560,
+        "h": 1000
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1067,
+      "korkeus": 1600
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-lampadaires-place-vend-me-paris-1.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Lampadaires place Vendôme Paris 1.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Lampadaires_place_Vend%C3%B4me_Paris_1.jpg",
+      "tekija": "Chabe01",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "8dd8c90066c4aaa958bdae01666197d5b05988483ded1353d023cb87c94a634d",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 260,
+        "y": 470,
+        "w": 240,
+        "h": 780
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1067,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "katulyhty",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "lyhdyn ja varren mitat (ei virallista lukua haettu)",
+    "mallin nimi ja kuuluuko kuvan lyhty bulevardien vakiomalliin"
+  ],
+  "hyvaksytty": null
+}
