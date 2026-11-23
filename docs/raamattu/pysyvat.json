@@ -48,6 +48,16 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-11-17T16:01:35.268Z"
+    },
+    {
+     "pvm": "23.11.2026",
+     "klo": "17.04",
+     "lahde": "P-261123-57",
+     "sanat": "Onko ajoissa edelleen se logiikka, että edelle menevät aina ajot, jotka ovat tarpeellisia koodin kehittämisen kannalta, ja sellaiset ajot, jotka ovat vain testejä, niin niitä ajetaan lähinnä yöllä tarkastusmielessä",
+     "sha": "e114aec8b8b27ec7",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-11-23T15:05:55.134Z"
     }
    ],
    "muutokset": []
