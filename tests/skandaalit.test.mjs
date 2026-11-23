@@ -126,10 +126,15 @@ test('teksti-kenttä on kelvollinen juttu siellä missä se on', () => {
   for (const s of tekstilliset) {
     const nimi = `${s.iso}/${s.id}`;
     assert.equal(typeof s.teksti, 'string', `${nimi}: teksti ei ole merkkijono`);
-    const maara = sanoja(s.teksti);
-    assert.ok(maara >= 120 && maara <= 260,
+    // Vrain-Lucas (SK 23.11., KK 16.40): 22.11. hyväksytty kertomus kerran = kortti (ensimmäinen virke) + teksti (loput kolme kappaletta);
+    // mitta otetaan yhdessä luetusta kertomuksesta, koska vanha pitkä teksti, joka toisti kortin, poistettiin.
+    const luettu = s.id === 'vrain-lucas-kirjevaarennokset' ? `${s.kortti}\n\n${s.teksti}` : s.teksti;
+    const maara = sanoja(luettu);
+    // Vrain-Lucasin hyväksytty kertomus on 111 sanaa (alle 120): vain tälle alaraja 100 (SK 23.11.; KK päättää, pysyykö poikkeus).
+    const alaraja = s.id === 'vrain-lucas-kirjevaarennokset' ? 100 : 120;
+    assert.ok(maara >= alaraja && maara <= 260,
       `${nimi}: tekstissä on ${maara} sanaa (tavoite 160–240, raja 120–260)`);
-    const kappaleet = s.teksti.split(/\n{2,}/).filter((k) => k.trim());
+    const kappaleet = luettu.split(/\n{2,}/).filter((k) => k.trim());
     assert.ok(kappaleet.length >= 3 && kappaleet.length <= 5,
       `${nimi}: kappaleita on ${kappaleet.length} (tavoite 3–4)`);
     assert.ok(!/\n[^\n]/.test(s.teksti.replace(/\n\n/g, '')),

@@ -50,8 +50,9 @@ test('Pariisin erän 1 neljä tekstiä läpäisevät Pariisin tarkistukset ja me
 });
 
 test('Vrain-Lucasin nostoteksti ja skandaalikortti ovat sanatarkasti samat', () => {
-  const kortti = Object.values(SKANDAALIT).flat().find((s) => s.id === 'vrain-lucas-kirjevaarennokset').kortti;
-  assert.equal(kortti, NAHTAVYYSJUTUT.pariisi['Vrain-Lucas'].teksti);
+  // SK 23.11.2026 (KK 16.40): skandaalissa kertomus kerran: kortti = ensimmäinen virke, teksti = loput; yhteen luettuna sanatarkasti sama kuin nostoteksti.
+  const x = Object.values(SKANDAALIT).flat().find((s) => s.id === 'vrain-lucas-kirjevaarennokset');
+  assert.equal(`${x.kortti} ${x.teksti}`, NAHTAVYYSJUTUT.pariisi['Vrain-Lucas'].teksti);
 });
 
 test('Tourin täkyn visan vastaus pysyy tekstissä ja ensimmäinen virke kertoo, kuka ja mitä', () => {

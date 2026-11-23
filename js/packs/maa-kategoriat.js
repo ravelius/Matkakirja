@@ -9658,7 +9658,7 @@ export const MAA_KATEGORIAT = {
             + 'patentoivat cinématographen, laatikon, joka toimi yhtä aikaa '
             + 'kameran, kopiokoneen ja projektorin virkaa. Ensimmäinen '
             + 'maksullinen näytös pidettiin 28. joulukuuta 1895, ja yleisöä '
-            + 'oli noin neljäkymmentä. Elokuvia esitettiin kymmenen, ja '
+            + 'oli kolmisenkymmentä. Elokuvia esitettiin kymmenen, ja '
             + 'jokainen kesti alle minuutin: työläiset kävelevät ulos tehtaan '
             + 'portista, vauva syö lusikasta, meri lyö rantaan. Joukossa oli '
             + 'ensimmäinen elokuvakomedia, jossa poika astuu puutarhurin '

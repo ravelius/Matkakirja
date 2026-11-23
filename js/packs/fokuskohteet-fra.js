@@ -837,7 +837,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tanaan',
         aanite: 'kertoja-5-jakso5',
         kuva: 'ikkunat',
-        teksti: 'Sainte-Chapelle on yhä saman palatsin pihalla. Sen ikkunoissa on yli tuhat kohtausta, ja '
+        teksti: 'Nykyään Sainte-Chapellen ikkunoissa on yli tuhat kohtausta, ja '
           + 'kappeliin mennään turvatarkastuksen kautta.',
       },
     ],
@@ -1117,7 +1117,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tanaan',
         aanite: 'kertoja-5-jakso5',
         kuva: 'scribe',
-        teksti: 'Grand Cafén paikalla on nykyään Hôtel Scribe. Kellarisali, jossa näytös pidettiin, oli ennen biljardisali.',
+        teksti: 'Grand Cafén paikalla on nykyään Hôtel Scribe. Siellä, missä näytös pidettiin, oli ennen biljardisali.',
       },
     ],
     /*

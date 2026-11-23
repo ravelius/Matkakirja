@@ -310,6 +310,8 @@ function nostonLahdeteksti(tunnus, kaupunki, cc) {
     const id = tunnus.slice('skandaali-'.length);
     for (const lista of Object.values(SKANDAALIT)) {
       const s = lista.find((x) => x.id === id);
+      // Vrain-Lucas (SK 23.11., KK 16.40): kertomus kerran = kortti (ensimmäinen virke) + teksti (loput).
+      if (s && id === 'vrain-lucas-kirjevaarennokset') return `${s.kortti} ${s.teksti}`;
       if (s) return s.kortti;
     }
     return null;
