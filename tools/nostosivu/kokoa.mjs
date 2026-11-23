@@ -66,9 +66,11 @@ for (const fv of J('kokoelmat/fokusvirrat.json').alkiot) for (const pool of ['ta
 
 // kaupunki paketin kohteelle ja Pariisin kohdelista kohdekartoista (kohteet[].nosto = paketin kohteen id; juttu = nimi)
 const kohdeKaupunki = new Map(); const kohdekarttaNimet = new Map();   // paketin id → kaupunki; kaupunki → Set(id|nimi)
+const tarinaLinkit = [];   // tarinapaikka + nostolinkki: peli avaa linkitetyn noston, ei nähtävyysjuttua (KaupunkiNostot.cs Avaa/AvaaPalkkina)
 for (const kk of J('kokoelmat/kohdekartat.json').alkiot) {
   const c = kk.kaupunki || kk.id; if (!kohdekarttaNimet.has(c)) kohdekarttaNimet.set(c, new Set());
   for (const o of kk.kohteet || []) {
+    if (o.tarinapaikka && o.nosto) tarinaLinkit.push({ kaupunki: c, nimi: o.nimi, nosto: String(o.nosto).split(',')[0].trim() });
     for (const id of String(o.nosto || '').split(',').map((x) => x.trim()).filter(Boolean)) {
       if (!kohdeKaupunki.has(id)) kohdeKaupunki.set(id, c);
       kohdekarttaNimet.get(c).add(id); kohdekarttaNimet.get(c).add(id.replace(/^(nosto|hetki|syvennys|skandaali)-/, ''));
@@ -99,10 +101,27 @@ async function onTiedosto(url) {
 
 // --- nostot --------------------------------------------------------------------------------------------------------------
 const rivit = kappaleet(vienti);
+// Tarinapaikan linkitetty nosto → paketti + kohde (KK 23.11. 16.41: sivu näyttää sen tekstin, jonka peli oikeasti lukee)
+function tarinaNosto(t) {
+  const m = /^(nosto|hetki|syvennys|skandaali)-(.+)$/.exec(t.nosto); if (!m) return null;
+  const [, pre, loput] = m;
+  const hae = (paketit, kohde, kaup) => { const p = paketit.find((q) => rivit.some((r) => r.paketti === q && r.kohde === kohde && (kaup == null || r.kaupunki === kaup))); return p ? { paketti: p, kohde } : null; };
+  if (pre === 'skandaali') return hae(['skandaalit'], loput);
+  if (pre === 'hetki') return hae(['historianHetket'], loput);
+  if (pre === 'nosto') return hae(['takynostot', 'fokusvirta-takynostot'], loput);
+  return loput.startsWith(`${t.kaupunki}-`) ? hae(['fokusvirta-takyt'], loput.slice(t.kaupunki.length + 1), t.kaupunki) : null;   // syvennys-<kaupunki>-<täky>
+}
+const tarinaJuttuPois = new Set(); const tarinaKaupunki = new Map(); const tarinaPuuttuu = [];   // `${kaupunki}\0${nimi}`; `${paketti}|${kohde}` → kaupunki
+for (const t of tarinaLinkit) {
+  const l = tarinaNosto(t);
+  if (!l) { tarinaPuuttuu.push(`${t.kaupunki}:${t.nimi} → ${t.nosto}`); continue; }
+  tarinaJuttuPois.add(`${t.kaupunki}\u0000${t.nimi}`); tarinaKaupunki.set(`${l.paketti}|${l.kohde}`, t.kaupunki);
+}
 const ryhmat = new Map();
 for (const r of rivit) {
-  const kaup = r.kaupunki && kaupNimi.has(r.kaupunki) ? r.kaupunki : (['hahmotelma', 'fokuskohteet', 'maastokohteet'].includes(r.paketti) ? (kohdeKaupunki.get(r.kohde) ?? r.kaupunki)
-    : r.paketti === 'historianHetket' ? (kohdeKaupunki.get(`hetki-${r.kohde}`) ?? r.kaupunki) : r.kaupunki);
+  if (r.paketti === 'nahtavyysjutut' && tarinaJuttuPois.has(`${r.kaupunki}\u0000${r.kohde}`)) continue;   // peli lukee tarinapaikasta linkitetyn noston, ei tätä juttua
+  const kaup = r.kaupunki && kaupNimi.has(r.kaupunki) ? r.kaupunki : (tarinaKaupunki.get(`${r.paketti}|${r.kohde}`) ?? (['hahmotelma', 'fokuskohteet', 'maastokohteet'].includes(r.paketti) ? (kohdeKaupunki.get(r.kohde) ?? r.kaupunki)
+    : r.paketti === 'historianHetket' ? (kohdeKaupunki.get(`hetki-${r.kohde}`) ?? r.kaupunki) : r.kaupunki));
   const k = `${r.paketti}|${r.kohde}|${kaup}`;
   if (!ryhmat.has(k)) ryhmat.set(k, { paketti: r.paketti, kohde: r.kohde, kaupunki: kaup, maa: r.maa, palat: [] });
   ryhmat.get(k).palat.push(r);
@@ -224,7 +243,7 @@ for (const o of kaikkiOsiot) {
   const ylos = VAIN ? '' : '<p><a href="index.html">← Sisällysluettelo</a></p>';
   writeFileSync(join(ULOS, VAIN ? 'index.html' : tunnus(o.id)), sivu(VAIN ? `${o.nimi}: nostojen tekstit` : `${o.nimi}: nostot`, `${ylos}<h1>${esc(o.nimi)}${VAIN ? ': nostojen tekstit' : ''}</h1><p class="pieni">${lukuSana(l)}</p>${VAIN ? '<p class="pieni">Kappaleet ovat täsmälleen niin kuin peli lukee ne ääneen. Punainen pala = ääntä ei vielä ole.</p>' : ''}${ryhmaToc}<ul class="toc">${toc}</ul>${o.nostot.map((n) => nostoHtml(n, o.id)).join('')}`));
 }
-if (VAIN) { console.log(`nostosivu (vain ${VAIN}): ${kaikkiOsiot[0].nostot.length} nostoa, ${lukuOsio(kaikkiOsiot[0]).paloja} palaa, ääntä puuttuu ${lukuOsio(kaikkiOsiot[0]).puuttuu}  → ${ULOS}`); if (tmp) rmSync(tmp, { recursive: true, force: true }); process.exit(0); }
+if (VAIN) { console.log(`nostosivu (vain ${VAIN}): ${kaikkiOsiot[0].nostot.length} nostoa, ${lukuOsio(kaikkiOsiot[0]).paloja} palaa, ääntä puuttuu ${lukuOsio(kaikkiOsiot[0]).puuttuu} → ${ULOS}`); if (tmp) rmSync(tmp, { recursive: true, force: true }); process.exit(0); }
 const kokonais = (osList) => osList.reduce((a, o) => { const l = lukuOsio(o); return { nostoja: a.nostoja + l.nostoja, paloja: a.paloja + l.paloja, puuttuu: a.puuttuu + l.puuttuu }; }, { nostoja: 0, paloja: 0, puuttuu: 0 });
 const yht = kokonais(kaikkiOsiot);
 const rivi = (o) => `<li><a href="${tunnus(o.id)}">${esc(o.nimi)}</a><br><span class="pieni">${lukuSana(lukuOsio(o))}</span></li>`;
@@ -233,6 +252,7 @@ writeFileSync(join(ULOS, 'index.html'), sivu('Nostojen tekstit', `<h1>Nostojen t
 // tarkistusluvut
 const raportti = { koottu: pvm, sha, manifesti: man ? manLahde : null, nostoja: nostot.length, tuplia, paloja: yht.paloja, puuttuu: yht.puuttuu,
   osiot: kaikkiOsiot.map((o) => ({ id: o.id, nimi: o.nimi, laji: o.laji, ...lukuOsio(o) })),
+  tarinapaikat: { linkitettyja: tarinaJuttuPois.size, linkkiPuuttuu: tarinaPuuttuu },
   pariisinKortinJoukko: nostot.filter((n) => (n.kaupunki === 'pariisi') && kortinNosto(n)).map((n) => ({ nimi: n.nimi, paloja: n.palat.length, puuttuu: n.puuttuu })) };
 if (opt('--tarkistus')) writeFileSync(opt('--tarkistus'), JSON.stringify(raportti, null, 1));
 console.log(`nostosivu: ${nostot.length} nostoa (tuplia pois ${tuplia}), ${yht.paloja} palaa, ääntä puuttuu ${yht.puuttuu}; osioita ${kaikkiOsiot.length} (kaupunkeja ${kaupOsiot.length}, maita ${maaOsiot.length}) → ${ULOS}`);
