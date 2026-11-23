@@ -1,0 +1,174 @@
+{
+  "taso": "pariisi",
+  "laji": "paikka-saint-germain",
+  "nimi": "paikka-saint-germain",
+  "suoja": "vapaa (katukuva; kuvissa ihmisiä ja ajoneuvoja, pelissä ei)",
+  "tuntomerkit": [
+    {
+      "teksti": "kaupunkibulevardi: leveä asfalttikatu, kaistamerkinnät, auton kokoiset pysäköintipaikat reunoilla (k1, k2)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "haussmannilainen julkisivu: kerrosten kaiteet, parvekkeet, yhtenäinen kattolinja (k1, k2, k6)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "plataanirivi jalkakäytävällä (k1, k2, k6)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kahvilan terassi: bistro-pöydät ja -tuolit jalkakäytävällä markiisin alla (k3, k6)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "markiisit kahvila- ja ravintolajulkisivuilla, eri värejä (k3 kerma-vihreä, k6 oranssi) (k3, k6)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "liikennemerkit ja valo-ohjaus kadun varressa (k1, k2)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "sininen emalinen talonnumerokyltti julkisivun kulmassa (k5)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "linja-auto kaistalla, skootterit ja polkupyörät reunassa (k1, k2)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [],
+  "kuluma": [
+    "asfaltin korjaussaumat ja kaistamaalin kuluma (k1, k2)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "terassit ja markiisit kahvilajulkisivun edessä, pysäköinti kadun reunalla, plataanit jalkakäytävän reunassa",
+      "lahde": "A: k1, k2, k3, k6"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-boulevard-saint-germain-paris-vi-fr75-2022-01-15.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Boulevard Saint Germain - Paris VI (FR75) - 2022-01-15 - 1.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Boulevard_Saint_Germain_-_Paris_VI_(FR75)_-_2022-01-15_-_1.jpg",
+      "tekija": "Chabe01",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "2b4a467ce84483b8ac809524c377d4b0019831c765331c64875368a66847c83d",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 0,
+        "w": 1600,
+        "h": 1200
+      },
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-boulevard-saint-germain-paris-vi-fr75-2022-01-15.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Boulevard Saint Germain - Paris VI (FR75) - 2022-01-15 - 2.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Boulevard_Saint_Germain_-_Paris_VI_(FR75)_-_2022-01-15_-_2.jpg",
+      "tekija": "Chabe01",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "79390d39081121dee7d5132134905b0e220abf1a018b305a57cfedd9b07550b5",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 0,
+        "w": 1600,
+        "h": 1200
+      },
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-caf-de-flore-paris-25-september-2019-02.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Café de Flore, Paris 25 September 2019 02.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore,_Paris_25_September_2019_02.jpg",
+      "tekija": "Cheng-en Cheng from Taichung City, Taiwan",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "f9ca9ea7c4c6ed0cdef000c88eadf025941938f2c8d5c911241ee588a9d305c2",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k5",
+      "tiedosto": "k5-num-ro-155-bolevard-saint-germain-paris.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Numéro 155, Bolevard Saint Germain (Paris).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Num%C3%A9ro_155,_Bolevard_Saint_Germain_(Paris).jpg",
+      "tekija": "Jean-François Gornet from Paris, France",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "07eafb1410693397e429c574e6a021e9243ad8821fc9303e5c631c90ce715c90",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "suunta": null,
+      "leveys": 1373,
+      "korkeus": 966
+    },
+    {
+      "id": "k6",
+      "tiedosto": "k6-armani-caff-and-brasserie-lipp-paris-9-august-20.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Armani Caffè and Brasserie Lipp, Paris 9 August 2007.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Armani_Caff%C3%A8_and_Brasserie_Lipp,_Paris_9_August_2007.jpg",
+      "tekija": "Alessio Bragadini from Milan, Italy",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "d7bb6ba5baa0e5efdc4d14f5c6978960c3ba9da9256db10a58b5386d6b35aaa1",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": "boulevard Saint-Germain, Saint-Germain-des-Prés (geohaku 120 m, tarkka piste ei tiedossa)",
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    }
+  ],
+  "pelipaikka": {
+    "lat": 48.8538,
+    "lon": 2.333,
+    "suunta": 100,
+    "nousu": 0,
+    "silma": 1.6
+  },
+  "kortti": {
+    "laji": "paikka-saint-germain",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "valokuvien tarkka sijainti ja suunta (Commonsin geohaku 120 m ympäriltä, ei yksittäistä koordinaattia)",
+    "pelipaikan suunta 100° vai 280° vastaa k1:tä ja k2:ta (verrataan rinnakkaiskuvista)",
+    "Panoramaxin kuvia ei haettu"
+  ],
+  "hyvaksytty": null
+}
