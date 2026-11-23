@@ -16,14 +16,16 @@
  *        aiempi kerta ilman uutta P-riviä (siirto); sanat tarkistetaan lähteestä sanatarkasti, muuten HYLÄTTY
  *   node tools/kirjaa.mjs pysyva-pois S-nn --omistajan-sana P-…      ydin pois (vain omistajan sanalla)
  *   node tools/kirjaa.mjs pysyva-korvaa S-nn --omistajan-sana P-…    uusin sana voittaa: P-rivin sanat uusimmaksi, vanhat korvatuiksi
- *   node tools/kirjaa.mjs kortti <aihe|A|B|C|KIRJASTOT> <tiedosto> [--ei-commit]   korvaa koko kortin (portti)
+ *   node tools/kirjaa.mjs kortti <aihe|A|B|C|KIRJASTOT|KIRJASTOT-PELI> <tiedosto> [--ei-commit] [--poisto P-…]   korvaa koko kortin (portti)
+ *        KIRJASTOT = kartta ja kaupunki, KIRJASTOT-PELI = peli, käyttöliittymä ja sisältö (KK 23.11.2026 klo 19.32). Kirjastorivien
+ *        yhteismäärä ei pienene ilman --poisto <poistopäätöksen tunnus>; siirrä rivi ensin uuteen tiedostoon, sitten pois vanhasta.
  *   node tools/kirjaa.mjs uusi-aihe <tunnus> "<nimi>" --perustelu "…"          pyyntö KK:lle
  *   node tools/kirjaa.mjs hyvaksy-aihe <tunnus> "<nimi>" <vastuu>               vain KK
  *   Kirjaukset kulkevat työpuun /Users/Shared/Claude/wt/raamattu haarasta kirjaus PR:nä mainiin (PT yhdistää vihreänä).
  *   node tools/kirjaa.mjs alusta                             kerran: rakenteen rekisteröinti (vain ilman rekisteriä)
  *   node tools/kirjaa.mjs tila [--json]                       mittarit (myös kuntotarkastus, luku 13)
  *
- * Kodit: docs/raamattu/{A-peli.md, B-linjaukset.md, C-talo.md, KIRJASTOT.md, aiheet/<tunnus>.md, AIHEET.md (generoitu),
+ * Kodit: docs/raamattu/{A-peli.md, B-linjaukset.md, C-talo.md, KIRJASTOT.md, KIRJASTOT-peli.md, aiheet/<tunnus>.md, AIHEET.md (generoitu),
  * aiheet.json (luettelo), paatokset/<VVVV-KK>.md (loki), pysyvat.json (omistajan pysyvät sanat, vain lisätään), .kirjattu.json
  * (oven tarkiste)}. Lukuloki ei ole gitissä. PYSYVÄT SANAT (KK 17.11.2026, suunnitelma 20261117-muisti-ilman-uudelleenkertomista.md
  * luvut 4 ja 9 pala 1): ydin S-nn = nimi (hakusana, ei sääntö), roolit, vartija, tila (voimassa | pois: P-…) ja kerrat (pvm, klo,
@@ -51,7 +53,8 @@ const R = join(JUURI, 'docs/raamattu');
 const LUKULOKI = process.env.KIRJAA_LUKULOKI || '/Users/Shared/Claude/Matkakirja-fable/scratchpad/raamattu/lukuloki.tsv';
 const MUISTI = process.env.KIRJAA_MUISTI ||
   '/Users/koodaus/.claude/projects/-Users-Shared-Claude-Matkakirja-fable/memory/MEMORY.md';
-const PERUSTA = { A: ['A-peli.md', 2048], B: ['B-linjaukset.md', 4096], C: ['C-talo.md', 4096], KIRJASTOT: ['KIRJASTOT.md', 8192] };
+const PERUSTA = { A: ['A-peli.md', 2048], B: ['B-linjaukset.md', 4096], C: ['C-talo.md', 4096], KIRJASTOT: ['KIRJASTOT.md', 8192],
+  'KIRJASTOT-PELI': ['KIRJASTOT-peli.md', 8192] };
 const KORTTI_RAJA = 3072, AIHEITA_RAJA = 60, KOKO_RAJA = 180 * 1024, SAMA = 0.8, PAIVAA = 30;
 const POHJA = ['TAVOITE:', 'SÄÄNNÖT:', 'EI VIKA:', 'TEKOTAPA:'];
 const TUNNUS = /\[(P-\d{6}-[a-zäö0-9]+|R-\d+\.\d+)\]/g;  // P-VVKKPP-<sana> = paikanpitäjä, kunnes kirjaa paatos antaa numeron
@@ -458,10 +461,23 @@ if (komento === 'hae') {
 } else if (komento === 'kortti') {
   valmistelePuu();
   const eiCommit = kytkin('--ei-commit');
+  const poisto = lippu('--poisto');
   const [a, tiedosto] = argv.slice(1); vaadiAihe(a);
   if (!tiedosto || !existsSync(tiedosto)) kuolema('anna kortin tiedosto');
   const teksti = readFileSync(tiedosto, 'utf8');
   const viat = tarkistaKortti(a, teksti);
+  // Rivivahti (KK:N PÄÄTÖS 23.11.2026 klo 19.32): karsittu kirjastorivi = rooli rakentaa saman osan uudelleen (C-talo 8).
+  let poistoviesti = '';
+  if (a.startsWith('KIRJASTOT')) {
+    const rivit = (t) => (t || '').split('\n').filter((l) => l.startsWith('| ') && !l.startsWith('| Nimi |')).length;
+    const avaimet = Object.keys(PERUSTA).filter((x) => x.startsWith('KIRJASTOT'));
+    const ennen = avaimet.reduce((n, x) => n + rivit(lue(korttiPolku(x))), 0);
+    const jalkeen = ennen - rivit(lue(korttiPolku(a))) + rivit(teksti);
+    if (jalkeen < ennen) {
+      if (!poisto || !/^[PR]-\d{6}-\d+$/.test(poisto)) viat.push(`RIVIVAHTI: kirjastorivejä ${ennen} → ${jalkeen}; poisto vaatii --poisto <P-…|R-…> (poistopäätöksen tunnus). Siirrossa lisää rivi ensin toiseen tiedostoon.`);
+      else poistoviesti = ` (rivejä ${ennen} → ${jalkeen}, poisto ${poisto})`;
+    }
+  }
   if (viat.length) { console.log(`HYLÄTTY ${a}:`); viat.forEach((v) => console.log(`  - ${v}`)); process.exit(1); }
   const p = korttiPolku(a);
   mkdirSync(join(p, '..'), { recursive: true });
@@ -471,7 +487,7 @@ if (komento === 'hae') {
   const polut = [p, join(R, 'AIHEET.md'), join(R, '.kirjattu.json'), ...(existsSync(k) ? readdirSync(k).map((x) => join(k, x)) : [])];
   kirjaaRekisteriin([p, join(R, 'AIHEET.md')]);
   console.log(`HYVÄKSYTTY ${a} (${(Buffer.byteLength(teksti) / 1024).toFixed(1)} / ${korttiRaja(a) / 1024} kt)`);
-  if (!eiCommit) console.log(`commit ${commit(`Kirjaus: ${a}`, polut)}`);
+  if (!eiCommit) console.log(`commit ${commit(`Kirjaus: ${a}${poistoviesti}`, polut)}`);
 } else if (komento === 'uusi-aihe') {
   valmistelePuu();
   const perustelu = lippu('--perustelu');
