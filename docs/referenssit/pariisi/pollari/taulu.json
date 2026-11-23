@@ -68,7 +68,59 @@
       "lahde": "A"
     }
   ],
-  "kuvat": [],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-paris-75018-rue-du-mont-cenis-no-010-traffic-bol.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Paris 75018 Rue du Mont-Cenis no 010 traffic bollards 20161030.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_75018_Rue_du_Mont-Cenis_no_010_traffic_bollards_20161030.jpg",
+      "tekija": "Maria Eklind",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "b26237944ffaf37bdc5dd6d6987928a64c8c9d8a5acd5a9141844526f5d5dea4",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-cit-aubry-paris-potelets.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Cité Aubry (Paris), potelets.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_Aubry_(Paris),_potelets.jpg",
+      "tekija": "Coyau",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-23",
+      "sha256": "b592c9966e49ebe98fc94d906735242500f28267557dbd92721109c7a8d589e4",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1067,
+      "korkeus": 1600
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-place-emile-goudeau.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Place emile goudeau.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Place_emile_goudeau.jpg",
+      "tekija": "Alex",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-23",
+      "sha256": "e06f048e08d43ef050506994465499b6e9565f9db304465e9b5e82bcd1faf3b8",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 928
+    }
+  ],
   "pelipaikka": null,
   "kortti": {
     "laji": "potelet",
