@@ -10,7 +10,7 @@ SÄÄNNÖT:
 5. Lähikartat ajetaan kaikille pelin kohdekaupungeille koko maailmassa (ei vain kaupunkitaulun) ja viedään ämpäriin; koneelle ne eivät jää. [P-261120-19] [P-261120-21]
 6. Sillat tehdään yhteisestä siltapaketista, jota voi käyttää eri kaupungeissa; sillat näyttävät todellisilta ja keskenään erilaisilta. Ensimmäinen koe Lontoon Thamesilla, sitten Amsterdam, ennen laajennusta muualle. Kaupungin tärkeimpiin nostoihin kuuluva silta rakennetaan paketin pohjalta ja viimeistellään käsin; muut paketista lähteestä tarkistetuin tiedoin. [P-261121-5] [P-261121-7] [P-261121-8]
 7. Siltojen jälkeen kaupunkien yhteiset kirjastot tehdään tässä järjestyksessä: rannat ja muurit, kirkot ja tornit, kaupungin omat katukalusteet ja aukiot. Kirjastoja suunniteltaessa selvitetään verkosta valmiit osat ja toteutustekniikat lukemalla, ilman latauksia ja ostoja. [P-261121-6] [P-261121-9] [P-261121-10]
-8. Joen vesi elää omalla aaltokentällä (raketin meren kone) kävelytilassa ja alle 40 m:n lennossa; ilmakuvien vesi ennallaan, ei ostoja. Toteutus vasta ihmisten jälkeen. [P-261123-14] [P-261123-10]
+8. Joen vesi elää kävelytilassa ja alle 40 m:n lennossa; ilmakuvien vesi ennallaan, ei ostoja. Kokeessa kolme tilaa (nykyinen, oma aaltokenttä raketin meren koneella, Stylized Water 3.3.4 ilmaisena päivityksenä), omistaja valitsee videosta. Toteutus vasta ihmisten jälkeen. [P-261123-15] [P-261123-14] [P-261123-10]
 
 EI VIKA:
 - Ei vielä merkittyjä.
