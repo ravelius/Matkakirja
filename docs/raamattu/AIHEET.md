@@ -54,7 +54,7 @@ Aiheita 55 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | nollaus-ja-luovutus | Nollaus ja luovutus | PT | 3.0 kt | 22.11.2026 |
 | tyolista-ja-karjet | Työlista ja kärjet | KK | 3.0 kt | 22.11.2026 |
 | agentit-ja-komennot | Agentit ja komennot | PT | 3.0 kt | 12.11.2026 |
-| latausruutu | Latausruutu | NUI | 1.4 kt | 18.11.2026 |
+| latausruutu | Latausruutu | NUI | 1.5 kt | 18.11.2026 |
 | kaupungin-pohja | Kaupungin pohja | KS | 2.2 kt | 21.11.2026 |
 | pallo-google-versio | Pallon Google-versio | KS | 0.7 kt | 18.11.2026 |
 | noston-kuvat | Noston kuvat | NUI | 1.5 kt | 18.11.2026 |

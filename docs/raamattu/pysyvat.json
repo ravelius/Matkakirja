@@ -686,6 +686,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-23",
+   "nimi": "Rakennetaan mahdollisimman paljon etukäteen",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "23.11.2026",
+     "klo": "16.43",
+     "lahde": "P-261123-54",
+     "sanat": "minun mielestä kannattaa rakennetaan mahdollisimman paljon etukäteen, koska lataaminen on helpompaa kuin rakentaminen ios laitteille ja niiden akun kestolle ja turhalle lämpenemiselle",
+     "sha": "55618a5f81a39b15",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-23T14:44:31.146Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
