@@ -131,8 +131,11 @@ const tarkastaHero = (tunnus, kohde, hero) => {
   if (!hero) return;
   vaadi(`${tunnus}: 2a. kuvateksti ja lähderivi ovat datan omat merkilleen`,
     hero.kuvateksti === `${odote.lyhyt}${odote.lahde}`
-    && hero.lahdeTeksti === odote.lahde && hero.lahdeNakyy,
+    && hero.lahdeTeksti === odote.lahde && !hero.lahdeNakyy,
     `kortissa "${hero.kuvateksti}"`);
+  // Lähderivi on täytetty mutta piilossa kortilla: näkyy vain suurennoksessa
+  // (omistaja 19.9.2026 klo 19.04, js/tekijakortti.js KUVALAHDE_VAIN_SUURENNOKSESSA).
+  // Vanha odotus (lähde näkyy kortilla) oli kumoutunut; ks. vartio 2a.
   vaadi(`${tunnus}: 2a2. kuvateksti ei väitä vuotta 1873`,
     !`${hero.kuvateksti}`.includes('1873'), hero.kuvateksti);
   const suhde = hero.luonnollinen > 0 ? hero.piirretty / hero.luonnollinen : 0;
