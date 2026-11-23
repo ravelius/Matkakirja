@@ -8,8 +8,8 @@ KUKA PÄÄTTÄÄ
 5. Tulos tai kysymys lähtee KK:lle yhtenä koottuna viestinä. Jumissa lähtee yksi viesti PT:lle, ja työ jatkuu muualla. Kortti: roolit-ja-viestit.
 
 MITÄ TEHDÄÄN
-6. Työ alkaa vain kolmessa kärjessä (Kaupungit, Tekninen kunto, Juoksupeli) ja työlistan järjestyksessä; uusi pyyntö menee työlistaan. Kortti: tyolista-ja-karjet.
-7. Muutostyö ajatellaan ensin läpi, ja tehtävä rajataan: tiedostot, mitä ei tehdä ja miltä valmis näyttää.
+6. Työ alkaa vain kolmessa kärjessä (Kaupungit, Tekninen kunto, Juoksupeli) ja työlistan järjestyksessä; uusi pyyntö työlistaan KK:n antamaan paikkaan, kärkeen vain kiireellisenä [P-261123-50]. Kortti: tyolista-ja-karjet.
+7. Muutostyö ajatellaan ensin läpi ja rajataan: tiedostot, mitä ei tehdä, miltä valmis näyttää.
 8. Ennen uutta toteutusta katsotaan KIRJASTOT. Uusi jatkaa olemassa olevaa osaa, ja valmis sisältää vanhan poiston. Kortti: arkkitehtuuri-ja-kirjastot.
 9. Valmis tarkoittaa todennettua: kuva, loki tai testi tästä ajosta. Näkyvän työn katsoo KK ennen junaa. Kortti: valmiin-maaritelma.
 10. Kaikki muutokset kulkevat yhteen avoimeen junaan; lukitus ja TestFlight vain omistajan pyynnöstä. Kortti: juna-ja-julkaisu.
@@ -22,15 +22,15 @@ MITEN KIRJATAAN
 
 VIESTIT JA NOLLAUS
 15. Viestit lähetetään session tunnuksella osoitekirjasta (/Users/Shared/Claude/osoitekirja.md). Jos viesti ei mene perille, käytetään heti varakanavaa.
-16. Kellonajat ovat Suomen aikaa ja tarkistetaan date-komennolla ennen jokaista aikaleimaa. Commitin tunnus otetaan vain git logista.
+16. Kellonajat Suomen aikaa, date-komennolla ennen jokaista aikaleimaa. Commitin tunnus otetaan vain git logista.
 17. Rooli nollaa itsensä rajallaan; luovutus kertoo vain kesken olevan työn ja osoittimet. Kortti: nollaus-ja-luovutus.
-18. Omistajalle kirjoitetaan suomeksi ilman ammattikieltä: vain häntä koskeva, yksi suositus, ei aika-arvioita.
+18. Omistajalle suomeksi ilman ammattikieltä: vain häntä koskeva, yksi suositus, ei aika-arvioita.
 
 KONE JA TURVA
 19. Apulaiset ajetaan vain Opuksella tai Sonnetilla, ei koskaan Fablella. Kortti: agentit-ja-komennot.
 20. Komennot ajetaan tiedostosta absoluuttisin poluin: ei shell -c:tä, ei evalia, ei jäljitystilaa. Poistot ja prosessien lopetus vain omassa työtilassa ja omilla prosesseilla.
 21. Avaimia ei tulosteta, kirjoiteta eikä kysytä omistajalta. Lupa-asetuksia ja CLAUDE.md:tä muuttaa vain omistaja omalla viestillään. Kortti: avaimet-ja-luvat.
-22. Kun omistaja käyttää Macia, ei raskaita ajoja eikä ikkunoita hänen näytölleen. Käynnistyslevyllä pidetään vähintään 110 Gi vapaana (P-261115-2; KK 19.11. 19.41). Kortti: kone-ja-levy.
+22. Kun omistaja käyttää Macia, ei raskaita ajoja eikä ikkunoita hänen näytölleen. Käynnistyslevyllä pidetään vähintään 110 Gi vapaana (P-261115-2). Kortti: kone-ja-levy.
 23. Tilien käyttö ja vaihto: kortti tilit-ja-kiintio. Laitteet ja simulaattorit: kortti laitteet-ja-simulaattorit.
 
 KK:N JUNASANA JA TARKISTUS
