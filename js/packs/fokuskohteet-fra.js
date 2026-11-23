@@ -791,7 +791,7 @@ export const FOKUSKOHTEET_FRA = [
     lahde: 'Matkakirjan oma teksti · lähteinä Château de Versailles, Hérodote, History Is Now, HistorySkills ja '
       + 'Sortiraparis (tarkistettu 17.11.2026).',
     otsikko: 'Kappeli ja kuningattaren kaulanauha',
-    aanikansio: 'sainte-chapelle/v2',
+    aanikansio: 'sainte-chapelle/v3',
     jaksot: [
       {
         osa: 'tapahtuma',
@@ -1071,7 +1071,7 @@ export const FOKUSKOHTEET_FRA = [
       + 'Science and Media Museum, Google Arts & Culture ja Un jour de plus à Paris (tarkistettu 18.11.2026).',
     otsikko: 'Ilta, jona kuvat alkoivat liikkua',
     // Äänet lumiere-1895/v3 (23.11.2026): jaksot 1–4 v2:n kopiot, jakso 5 uusi (teksti muuttui).
-    aanikansio: 'lumiere-1895/v3',
+    aanikansio: 'lumiere-1895/v4',
     jaksot: [
       {
         osa: 'tapahtuma',
