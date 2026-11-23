@@ -1,0 +1,124 @@
+{
+  "taso": "pariisi",
+  "laji": "apteekin-risti",
+  "nimi": "apteekin-risti",
+  "suoja": "vapaa (apteekin tunnuskyltti, ei rekisteröityä merkkiä; pelissä vain vihreä risti ilman apteekin nimeä)",
+  "tuntomerkit": [
+    {
+      "teksti": "vihreä tasavartinen risti, ulkonee talon seinästä kohtisuoraan kadun päälle",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "risti hohtaa kirkkaan vihreänä (LED), kirkkaampi kuin seinä ympärillä",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "ristin keskellä tumma kenttä ja siinä lämpötila tai kuvio (k1 39 °C, kaksi pientä ristiä)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "risti ripustettu seinään kiinnitetystä kotelosta (tummanvihreä kiinnityskotelo)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "toinen, pienempi risti usein myös kaupan julkisivulla (k1, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "LED-pisteet",
+      "srgb": "#2ad59c",
+      "lahde": "A: kirkkaimpien pisteiden keskiarvo k1:stä"
+    },
+    {
+      "nimi": "ristin runko",
+      "srgb": "#415749",
+      "lahde": "A: otos k1:stä, tumma vihreänharmaa"
+    }
+  ],
+  "kuluma": [
+    "ei näkyvää kulumaa; pienet roskat ja tomu kotelossa"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "talon julkisivun seinään apteekin oven yläpuolelle, noin 3-4 m maasta, kohtisuoraan kadulle",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-enseigne-de-pharmacie-le-26-juin-2026-paris-02.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Enseigne de pharmacie le 26 juin 2026 à Paris 02.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Enseigne_de_pharmacie_le_26_juin_2026_%C3%A0_Paris_02.jpg",
+      "tekija": "FreCha",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "fe60e050692727f8fd31b9d05c17b09c2eca1cb96ccb41f2908032965c5a3268",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 635,
+        "y": 300,
+        "w": 655,
+        "h": 470
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-enseigne-de-pharmacie-le-26-juin-2026-paris-03.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Enseigne de pharmacie le 26 juin 2026 à Paris 03.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Enseigne_de_pharmacie_le_26_juin_2026_%C3%A0_Paris_03.jpg",
+      "tekija": "FreCha",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "2a603f38e5db4934cb918d256a4455d0874f7a180c687e5dfcd6669ecd845c48",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-enseigne-de-pharmacie-le-26-juin-2026-paris-01.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Enseigne de pharmacie le 26 juin 2026 à Paris 01.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Enseigne_de_pharmacie_le_26_juin_2026_%C3%A0_Paris_01.jpg",
+      "tekija": "FreCha",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "9b60d203ff6bdbeb385b9223b6cab3539278c79ab06e6a1a695e3fc6c73e7180",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "apteekin-risti",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "ristin koko (virallista lukua ei haettu; Pariisissa vaihtelee 0,5-1,2 m)",
+    "valaistu vain öisin vai jatkuvasti (kuvat päivällä, valaistu)"
+  ],
+  "hyvaksytty": null
+}
