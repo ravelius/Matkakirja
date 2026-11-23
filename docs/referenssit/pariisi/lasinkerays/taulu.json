@@ -1,0 +1,136 @@
+{
+  "taso": "pariisi",
+  "laji": "lasinkerays",
+  "nimi": "lasinkerays",
+  "suoja": "vapaa (kunnan lasinkeräysastia, tavallinen katukaluste)",
+  "tuntomerkit": [
+    {
+      "teksti": "matala pyöreä vihreä säiliö, pystysuora lieriö pyöristetyllä yläreunalla ja litteällä katolla",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "yksi tai kaksi pyöreää heitto-aukkoa kyljessä, valkoinen rengas reunassa ja musta aukko",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "tumma rengasmainen jalusta pohjassa (kumirengas), säiliö ei ulotu maahan asti",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "pienet tarrat ja keltainen kilpi kyljessä, pieni savupiippumainen tuuletin katolla",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "asetettuna jalkakäytävän reunaan tai pysäköintikaistan päähän, pulloja usein maassa edessä",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "runko (auringossa)",
+      "srgb": "#128752",
+      "lahde": "A: otos k1:stä, keskimääräinen kyljestä"
+    },
+    {
+      "nimi": "runko (varjossa)",
+      "srgb": "#033617",
+      "lahde": "A: otos k2:sta, tummempi sävy"
+    },
+    {
+      "nimi": "jalusta",
+      "srgb": "#0a0909",
+      "lahde": "A: otos k1:stä, musta kumirengas"
+    }
+  ],
+  "kuluma": [
+    "pieniä naarmuja ja tahroja maalipinnassa",
+    "tarroja ja kiinteitä kilpiä",
+    "pullonsirpaleita ja roskia maassa edessä (k2)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "jalkakäytävän reunalle tai pysäköintipaikan päähän, 0,3-1 m reunakivestä",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-colonne-verre-paris.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Colonne à verre à Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Colonne_%C3%A0_verre_%C3%A0_Paris.jpg",
+      "tekija": "Lionel Allorge",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-23",
+      "sha256": "ff5c218b93a4d5de44fd395a8f379e91a0f5747b6b5a41e051d414a29ed1400c",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 595,
+        "y": 330,
+        "w": 380,
+        "h": 500
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-glass-salvage-container-in-paris-april-2011.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Glass salvage container in Paris, April 2011.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Glass_salvage_container_in_Paris,_April_2011.jpg",
+      "tekija": "Chris Waits",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "73e82a28939254aa6b29229812a491c839c708ad0dc2f280f72feb9a40ef7370",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 315,
+        "y": 95,
+        "w": 535,
+        "h": 690
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1059
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-recycling-in-the-14th-arrondissement-paris-april.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Recycling In The 14th Arrondissement, Paris April 2014.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Recycling_In_The_14th_Arrondissement,_Paris_April_2014.jpg",
+      "tekija": "Jim Linwood from London",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "19bc4f674870ae503ea5d2fbf5830ad124c6bd742c4e860977119872a26abf1f",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1294,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "lasinkerays",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "säiliön tarkka korkeus ja halkaisija (virallista lukua ei haettu)",
+    "Pariisin uudemmat tummanharmaat mallit (k3) ovat yleistymässä; pelissä vanha vihreä"
+  ],
+  "hyvaksytty": null
+}

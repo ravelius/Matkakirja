@@ -1,0 +1,135 @@
+{
+  "taso": "pariisi",
+  "laji": "pysakointiautomaatti",
+  "nimi": "pysakointiautomaatti",
+  "suoja": "vapaa (kaupungin maksuautomaatti, tavallinen katukaluste)",
+  "tuntomerkit": [
+    {
+      "teksti": "korkea kapea pystylaatikko, tummanvihreä (lähes musta varjossa), poikkileikkaus suorakaide",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "yläpäässä sininen kansi tai sininen 'P'-kilpi (Pariisin pysäköintitunnus)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "keskellä musta käyttöpaneeli: näyttö, värilliset painikkeet, näppäimistö, kortinlukija",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kyljessä tarroja ja keltainen kuitti-/lippuaukon kyltti",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "seisoo yksin jalkakäytävällä, usein seinän tai liikennemerkkitolpan vieressä",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "runko",
+      "srgb": "#002b26",
+      "lahde": "A: otos k1:stä, tummanvihreä"
+    },
+    {
+      "nimi": "sininen kansi",
+      "srgb": "#1081c8",
+      "lahde": "A: otos k1:stä"
+    },
+    {
+      "nimi": "runko (30 m)",
+      "srgb": "#08322b",
+      "lahde": "A: otos k3:sta, kaukaa"
+    }
+  ],
+  "kuluma": [
+    "graffiti ja tarran jäänteet yläosassa (k1)",
+    "tarroja ja naarmuja kyljessä"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "jalkakäytävällä reunakiven ja talon seinän välissä, usein pysäköintipaikkojen päässä",
+      "lahde": "A: k1, k3"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-parking-meter-paris-12-june-2015.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Parking meter, Paris 12 June 2015.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Parking_meter,_Paris_12_June_2015.jpg",
+      "tekija": "Douglas O'Brien from Canada",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "6a6224bc70a5cb4ec047a01059124f561f5dc72aa770ae63aab57c21e906058d",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 265,
+        "y": 60,
+        "w": 495,
+        "h": 1540
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1052,
+      "korkeus": 1600
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-parking-montmartre-paris-2006.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Parking, Montmartre, Paris 2006.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Parking,_Montmartre,_Paris_2006.jpg",
+      "tekija": "Daniel Lobo",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "96e4eec98022dbb90c0fe25484ea97f2f9773d09396a377d046a8e16172fb8bb",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1200,
+      "korkeus": 1600
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-dscf2006-paris-xv-rue-antoine-hajje-rwk.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:DSCF2006 Paris XV rue Antoine-Hajje rwk.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:DSCF2006_Paris_XV_rue_Antoine-Hajje_rwk.jpg",
+      "tekija": "Mbzt",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "f2dc9e2444043f39803eff8e01430ee070401e8170e7e345626c115bae603509",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 1160,
+        "y": 565,
+        "w": 100,
+        "h": 425
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1112
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "pysakointiautomaatti",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "automaatin korkeus ja leveys (virallista lukua ei haettu)",
+    "vanhemmissa malleissa ei sinistä kantta (k2)"
+  ],
+  "hyvaksytty": null
+}
