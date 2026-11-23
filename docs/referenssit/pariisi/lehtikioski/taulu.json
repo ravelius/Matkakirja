@@ -1,0 +1,120 @@
+{
+  "taso": "pariisi",
+  "laji": "lehtikioski",
+  "nimi": "lehtikioski",
+  "suoja": "vapaa (katukaluste; ei logoja pelimallissa, valokuvan 'Le Kiosque de Paris' -teksti jätetään pois); k1 nykymalli (vihreä, taittuvat sivuseinät), k2 vanha teräsmalli",
+  "tuntomerkit": [
+    {
+      "teksti": "tumma, lähes musta metsänvihreä runko ja katto",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "ulottuva kupera katto, reuna ylittää seinät",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "avoin myyntipuoli: valaistu sisus ja lehtihyllyt, ei umpiseinää",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "sivuilla tummat lasiset taittuvat paneelit pystyraamein",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "lehtitelineet ja värikkäät lehdet kojun edessä ja sisällä",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "matala jalka tai kynnys, koju seisoo suoraan jalkakäytävällä",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "runko",
+      "srgb": "#272f2c",
+      "lahde": "A: otos k1:stä (vasen paneeli); pelin KaVihreaRauta 2C3A2F"
+    },
+    {
+      "nimi": "ovi ja katto",
+      "srgb": "#14201e",
+      "lahde": "A: otos k1:stä (oikea paneeli, katto varjossa)"
+    }
+  ],
+  "kuluma": [
+    "graffitit ja tarrat alaosassa (k1:n ympäristö; kojussa itsessään vähän)",
+    "lehtitelineiden kirjavat värit rikkovat tumman rungon"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "jalkakäytävällä tai aukiolla, usein metron suun, bulevardin kulman tai puiden vieressä",
+      "lahde": "A: k1 (Bonsergent) ja Commons-haun kuvat"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-kiosque-journaux-place-bonsergent-juin-2022.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Kiosque à journaux place Bonsergent (juin 2022).JPG",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Kiosque_%C3%A0_journaux_place_Bonsergent_(juin_2022).JPG",
+      "tekija": "Benoît Prieur",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-23",
+      "sha256": "59d66e49efedecd9d9d3e739b9449c48858cb8b110b9fee540c5ea38577f9481",
+      "kuvausetaisyys_m": 10,
+      "kohteen_ruutu": {
+        "x": 300,
+        "y": 230,
+        "w": 880,
+        "h": 660
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-kiosque-journaux-rue-raymond-losserand-pr-s-de-l.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Kiosque à journaux rue Raymond Losserand près de la porte de Vanves - Charlie est affichéP1340363.JPG",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Kiosque_%C3%A0_journaux_rue_Raymond_Losserand_pr%C3%A8s_de_la_porte_de_Vanves_-_Charlie_est_affich%C3%A9P1340363.JPG",
+      "tekija": "Basili",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-23",
+      "sha256": "2fd6686ae951d17b2aba1625ae6dfc71a55b8ebee1f8a532b3a5620fce8e42c6",
+      "kuvausetaisyys_m": 8,
+      "kohteen_ruutu": {
+        "x": 500,
+        "y": 300,
+        "w": 680,
+        "h": 510
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "lehtikioski",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [],
+  "hyvaksytty": null,
+  "ei_tiedetä": [
+    "kojun mitat (ei virallista lukua haettu)",
+    "tarkka valmistajan RAL-väri",
+    "vanhan teräsmallin (k2) osuus nykyisessä katukuvassa"
+  ]
+}
