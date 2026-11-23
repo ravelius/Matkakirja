@@ -23,7 +23,6 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - prosessi | lukkovahti.zsh | JU | Macin ajolukko
 - prosessi | unity-cpu-vahti.zsh | JU | jumittunut Unity-käännös → rivi PT:lle
 - prosessi | ajoportti-vahti.zsh | JU | ajoportti; jono odottanut > 60 min → rivi PT:lle (korvasi jono-ika-vahdin 16.11.)
-- prosessi | valoseppa-vahti.zsh | JU | Valosepän ajot
 - prosessi | jumi-vahti.zsh | JU | jumittuneet ajot (launchagent fi.matkakirja.jumi-vahti)
 
 ## PT:n Monitorit (/Users/Shared/Claude/hooks/)
