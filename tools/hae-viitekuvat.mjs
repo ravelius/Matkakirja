@@ -118,6 +118,15 @@ const puhdista = (html) => String(html ?? '')
 const odota = (ms) => new Promise((s) => { setTimeout(s, ms); });
 
 /*
+ * VAIHDETTAVA SIIRTO (RT1, 23.11.2026): oletus on suora fetch, kuten ennen.
+ * tools/referenssi.mjs asettaa tilalle siirron, joka kulkee robots-oven
+ * (tools/hae-robots.py), välimuistin ja pyyntölokin kautta. Siirto tarjoaa
+ * { json(url) → olio, tavut(url) → { puskuri, tyyppi } }.
+ */
+let siirto = null;
+export function asetaSiirto(uusi) { siirto = uusi ?? null; }
+
+/*
  * Rajapintakutsu, joka kunnioittaa palvelimen omaa Retry-Afteria.
  * Commons rajoittaa jaettua ulosmenevää osoitetta herkästi, ja
  * eräajossa se osuu — luovuttaminen ensimmäiseen 429:ään näyttäisi
@@ -125,6 +134,7 @@ const odota = (ms) => new Promise((s) => { setTimeout(s, ms); });
  * tämä työkalu on tekemässä mahdottomaksi.
  */
 async function haeJson(url) {
+  if (siirto?.json) return siirto.json(url);
   let v;
   for (let y = 0; y < 5; y += 1) {
     v = await fetch(url, { headers: { 'user-agent': AGENTTI, accept: 'application/json' } });
@@ -144,6 +154,7 @@ async function haeJson(url) {
  * viisi yritystä riittää neljän viitteen noutamiseen.
  */
 async function haeTavut(url) {
+  if (siirto?.tavut) return siirto.tavut(url);
   let v;
   for (let y = 0; y < 5; y += 1) {
     v = await fetch(url, { headers: { 'user-agent': AGENTTI } });
@@ -264,29 +275,45 @@ const tekijaAvain = (t) => String(t ?? '').toLowerCase().replace(/[^a-z0-9]+/g, 
 const IIPROP = '&prop=imageinfo&iiprop=url|size|extmetadata'
   + `&iiurlwidth=${VIITTEEN_LEVEYS}`;
 
-/** Yksi imageinfo-sivu → viitetietue, tai null jos se ei kelpaa. */
-function tietue(s) {
+/**
+ * Yksi imageinfo-sivu → { tietue, syy }. Tietue on null, jos kuva ei kelpaa;
+ * syy kertoo miksi (referenssi ehdota ja lisaa näyttävät sen).
+ */
+export function arvioiTiedosto(s) {
   const ii = s.imageinfo?.[0];
-  if (!ii) return null;
+  if (!ii) return { tietue: null, syy: 'ei kuvatietoja' };
   const em = ii.extmetadata ?? {};
   const tunnus = em.License?.value ?? '';
   const nimi = puhdista(em.LicenseShortName?.value);
-  if (!lisenssiKelpaa(tunnus, nimi)) return null;
-  if (Math.max(ii.width ?? 0, ii.height ?? 0) < VAHIMMAISLEVEYS) return null;
+  if (!lisenssiKelpaa(tunnus, nimi)) {
+    return { tietue: null, syy: `lisenssi ei kelpaa: ${nimi || tunnus || 'tuntematon'}` };
+  }
+  if (Math.max(ii.width ?? 0, ii.height ?? 0) < VAHIMMAISLEVEYS) {
+    return { tietue: null, syy: `liian pieni (${ii.width}x${ii.height}, vähintään ${VAHIMMAISLEVEYS} px)` };
+  }
   // Vain valokuvamuodot: SVG-vaakunat ja piirrokset eivät ankkuroi mitään.
-  if (!/\.(jpe?g|png|webp)$/i.test(s.title)) return null;
+  if (!/\.(jpe?g|png|webp)$/i.test(s.title)) return { tietue: null, syy: 'ei valokuvamuoto' };
   return {
-    lahde: 'commons',
-    nimi: s.title,
-    tekija: puhdista(em.Artist?.value) || 'tuntematon',
-    lisenssi: nimi || tunnus || 'tuntematon',
-    kuvaus: puhdista(em.ImageDescription?.value).slice(0, 200),
-    vuosi: vuosi(em.DateTimeOriginal?.value) ?? vuosi(em.DateTime?.value),
-    leveys: ii.width ?? 0,
-    korkeus: ii.height ?? 0,
-    sivu: ii.descriptionurl ?? `https://commons.wikimedia.org/wiki/${encodeURIComponent(s.title)}`,
-    lataus: ii.thumburl ?? ii.url,
+    tietue: {
+      lahde: 'commons',
+      nimi: s.title,
+      tekija: puhdista(em.Artist?.value) || 'tuntematon',
+      lisenssi: nimi || tunnus || 'tuntematon',
+      kuvaus: puhdista(em.ImageDescription?.value).slice(0, 200),
+      vuosi: vuosi(em.DateTimeOriginal?.value) ?? vuosi(em.DateTime?.value),
+      leveys: ii.width ?? 0,
+      korkeus: ii.height ?? 0,
+      sivu: ii.descriptionurl ?? `https://commons.wikimedia.org/wiki/${encodeURIComponent(s.title)}`,
+      lataus: ii.thumburl ?? ii.url,
+      alkuperainen: ii.url ?? null,
+    },
+    syy: null,
   };
+}
+
+/** Yksi imageinfo-sivu → viitetietue, tai null jos se ei kelpaa. */
+function tietue(s) {
+  return arvioiTiedosto(s).tietue;
 }
 
 /*

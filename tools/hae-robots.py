@@ -12,6 +12,15 @@
 import sys, os, re, time, json, urllib.request, urllib.error, urllib.parse
 UA = "Matkakirja-haku/1.0 (Claude Code; avoimen datan lisenssi- ja lahdetarkistus)"
 NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
+# OMISTAJAN PÄÄTÖS 23.11.2026 klo 20.48 (KK 20.49): yhteysosoite VAIN Wikimedian palvelimille menevissä pyynnöissä (Wikimedian UA-ohje);
+# ei lokiin, ei muualle. Tuote- ja robots-nimi ei muutu ("Matkakirja-haku").
+UA_WIKIMEDIA = UA[:-1] + "; vvi@vvi.fi)"
+def ua_hostille(url):
+    # Yhteysosoite vain https-pyynnölle, jonka hostname (ei netloc) on wikimedia.org tai sen alidomain; käyttäjätieto-osa (@) hylätään.
+    u = urllib.parse.urlsplit(url)
+    if u.scheme != 'https' or '@' in u.netloc: return UA
+    h = (u.hostname or '').lower()
+    return UA_WIKIMEDIA if h == 'wikimedia.org' or h.endswith('.wikimedia.org') else UA
 import tempfile
 TILA = os.environ.get("HAE_TILA") or os.path.join(tempfile.gettempdir(), "hae-robots-tila.json")
 MAX = 200 * 1024 * 1024
@@ -39,7 +48,7 @@ _AVAA = urllib.request.build_opener(_EiOhjausta)
 
 def pyyda(url, host, viive=8):
     odota(host, viive)
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    req = urllib.request.Request(url, headers={"User-Agent": ua_hostille(url), "Accept": "*/*"})
     return _AVAA.open(req, timeout=60)
 
 def ryhmat(teksti):
@@ -141,7 +150,8 @@ def _aja(url, ulos, kuiva, wmf):
                     f.write(osa)
         return 0, f"OK {koko} tavua; robots={'ei robots.txt' if not teksti else 'sallii'}{poikkeus}"
     except urllib.error.HTTPError as e:
-        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}; ei kierretä"
+        ra = e.headers.get('Retry-After') if e.headers else None
+        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{'; Retry-After ' + str(ra).strip() if ra else ''}{'; otsakkeet: ' + ' | '.join(k + '=' + str(v)[:80] for k, v in e.headers.items()) if e.code == 429 and e.headers else ''}; ei kierretä"
     except Exception as e:
         return 1, f"VIRHE {type(e).__name__}: {e}"
 
