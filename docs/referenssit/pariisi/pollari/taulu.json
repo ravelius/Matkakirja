@@ -87,23 +87,6 @@
       "korkeus": 1067
     },
     {
-      "id": "k2",
-      "tiedosto": "k2-cit-aubry-paris-potelets.jpg",
-      "rooli": "yksityiskohta",
-      "tiedosto_commons": "File:Cité Aubry (Paris), potelets.jpg",
-      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_Aubry_(Paris),_potelets.jpg",
-      "tekija": "Coyau",
-      "lisenssi": "CC BY-SA 3.0",
-      "haettu": "2026-11-23",
-      "sha256": "b592c9966e49ebe98fc94d906735242500f28267557dbd92721109c7a8d589e4",
-      "kuvausetaisyys_m": null,
-      "kohteen_ruutu": null,
-      "paikka": null,
-      "suunta": null,
-      "leveys": 1067,
-      "korkeus": 1600
-    },
-    {
       "id": "k3",
       "tiedosto": "k3-place-emile-goudeau.jpg",
       "rooli": "kadulla-10",
@@ -119,6 +102,23 @@
       "suunta": null,
       "leveys": 1600,
       "korkeus": 928
+    },
+    {
+      "id": "k4",
+      "tiedosto": "k4-gaumont-champs-elys-es-ambassade-31-july-2016.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Gaumont Champs-Elysées Ambassade, 31 July 2016.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Gaumont_Champs-Elys%C3%A9es_Ambassade,_31_July_2016.jpg",
+      "tekija": "Guilhem Vellut from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "da4714e1f39ca9ac9a3df1e95751f6a4c62ef38ceb8ccb650d8f4eed84168b7a",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
     }
   ],
   "pelipaikka": null,

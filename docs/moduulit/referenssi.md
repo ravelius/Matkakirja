@@ -14,6 +14,6 @@ Työkalu: `node tools/referenssi.mjs <komento>`; jatkaa `tools/hae-viitekuvat.mj
 
 Roolit: edestä, sivulta, yksityiskohta, kadulla-10, kadulla-30, yleiskuva. Tekstit `docs/referenssit/<taso>/<laji>/` (gittiin); kuvat, välimuisti ja `pyynnot.log` `/Users/Shared/Claude/referenssit/` (ei gittiin).
 
-Verkko: KAIKKI pyynnöt kulkevat `tools/hae-robots.py`:n kautta (robots ennen jokaista osoitetta, ≥ 8 s väli, tunniste ilman sähköpostia, peräkkäin). 429 ja 5xx: odotus 30/60/120/240/480 s ja uusi yritys. Toinen ajo ei tee pyyntöjä, koska rajapinnan vastaukset ja kuvat ovat välimuistissa; jokainen oikea pyyntö kirjataan `pyynnot.log`:iin. Välimuisti tyhjennetään poistamalla `_valimuisti/`.
+Verkko: KAIKKI pyynnöt kulkevat `tools/hae-robots.py`:n kautta (robots ennen jokaista osoitetta, ≥ 8 s väli, yleinen tunniste ilman sähköpostia; Wikimedian pyynnöissä yhteysosoite (omistaja 20.48), peräkkäin). 429 ja 5xx: odotus 30/60/120/240/480 s ja uusi yritys. Toinen ajo ei tee pyyntöjä, koska rajapinnan vastaukset ja kuvat ovat välimuistissa; jokainen oikea pyyntö kirjataan `pyynnot.log`:iin. Välimuisti tyhjennetään poistamalla `_valimuisti/`.
 
 Taulun kentät: `laji, taso, nimi, suoja, tuntomerkit[], mitat[] (kortti_avain), varit[] (srgb), kuluma[], sijoitus[], kuvat[], pelipaikka, kortti {laji, yksikko, vari{}}, ei_tiedeta[], hyvaksytty`. Muoto ja esimerkki: suunnitelma `20261123-referenssit-ja-tyonkulku-liite/palat-ja-mallit.md` luku A.

@@ -10,7 +10,7 @@
  *   node tools/referenssi.mjs lisaa <taso>/<laji> "File:…" --rooli <rooli> [--ruutu x,y,w,h]
  *   node tools/referenssi.mjs ruutu <taso>/<laji> k<n> x,y,w,h
  *   node tools/referenssi.mjs taulu <taso>/<laji>
- *   node tools/referenssi.mjs rinnakkain <taso>/<laji> <pelikuva> --peliruutu x,y,w,h [--kuva k<n>] [--ulos polku]
+ *   node tools/referenssi.mjs rinnakkain <taso>/<laji> <pelikuva> --peliruutu x,y,w,h [--kuva k<n>] [--ulos polku] [--kohde-valo px --kohde-peli px]
  *   node tools/referenssi.mjs vastaa <taso>/<laji> <tehtäväkansio>
  *   node tools/referenssi.mjs kattavuus <kaupunki> [--kortti <pariisi.json>]
  *
@@ -21,7 +21,7 @@
  *
  * VERKKO (kortti lisenssit-ja-lataukset 5–6): KAIKKI pyynnöt kulkevat yhden oven, tools/hae-robots.py, kautta:
  * robots.txt luetaan ennen jokaista uutta osoitetta, väli samalle palvelimelle ≥ 8 s, peräkkäin, tunniste
- * ilman sähköpostia (oven oma). Wikimedian rajapinta /w/api.php kulkee ovesta lipulla --wikimedia-rajapinta.
+ * ilman sähköpostia (oven oma; Wikimedian https-pyynnöissä yhteysosoite, omistaja 20.48). Wikimedian rajapinta /w/api.php kulkee ovesta lipulla --wikimedia-rajapinta.
  * 429 ja 5xx: odotus (30, 60, 120, 240, 480 s) ja uusi yritys. Jokainen vastaus ja jokainen kuva tallennetaan
  * välimuistiin, joten toinen ajo ei tee verkkopyyntöjä; jokainen oikea pyyntö kirjataan tiedostoon
  * <kuvajuuri>/pyynnot.log (toisen ajon jälkeen rivejä ei ole lisää).
@@ -393,7 +393,7 @@ const PANEELI_K = 800;
 const OSAN_OSUUS = 0.62;
 
 /** Paneeli, jossa osa on aina korkeudeltaan OSAN_OSUUS × paneelin korkeus ja keskellä. */
-async function paneeli(kuvaPuskuri, ruutu) {
+async function paneeli(kuvaPuskuri, ruutu, kohdeH = null) {
   const meta = await sharp(kuvaPuskuri).metadata();
   const s = (OSAN_OSUUS * PANEELI_K) / ruutu.h;
   if (s > 6) throw new Error(`osa on liian pieni kuvassa (${ruutu.h} px): suurennus ${s.toFixed(1)}×`);
@@ -413,19 +413,22 @@ async function paneeli(kuvaPuskuri, ruutu) {
   const leike = await sharp(kuvaPuskuri).extract(lahde).resize(sr - sl, sb - st, { fit: 'fill' }).toBuffer();
   const kuva = await sharp({ create: { width: PANEELI_L, height: PANEELI_K, channels: 3, background: '#e6e3dc' } })
     .composite([{ input: leike, left: sl - vasen, top: st - ylos }]).png().toBuffer();
-  return { kuva, osanKorkeus: ruutu.h * s, suurennus: s };
+  return { kuva, osanKorkeus: kohdeH === null ? null : kohdeH * s, suurennus: s };
 }
 
-export async function rinnakkain(ctx, tunnus, pelikuva, { peliruutu, kuvaId, ulos } = {}) {
+export async function rinnakkain(ctx, tunnus, pelikuva, { peliruutu, kuvaId, ulos, kohdeValo, kohdePeli } = {}) {
   const taulu = lueTaulu(ctx, tunnus);
   const k = kuvaId ? taulu.kuvat.find((x) => x.id === kuvaId) : taulu.kuvat.find((x) => x.kohteen_ruutu);
   if (!k) throw new Error(kuvaId ? `kuvaa ${kuvaId} ei ole taulussa` : 'taulussa ei ole kuvaa, jonka kohteen_ruutu on asetettu (referenssi ruutu <taulu> k<n> x,y,w,h)');
   if (!k.kohteen_ruutu) throw new Error(`kuvalla ${k.id} ei ole kohteen_ruutua (referenssi ruutu ${tunnus} ${k.id} x,y,w,h)`);
   if (!peliruutu) throw new Error('--peliruutu x,y,w,h puuttuu: osan rajaus pelikuvassa (pikseleinä alkuperäisessä kuvassa)');
   const pr = jasennaRuutu(peliruutu);
-  const valo = await paneeli(readFileSync(join(kuvaKansio(ctx, tunnus), k.tiedosto)), k.kohteen_ruutu);
-  const peli = await paneeli(readFileSync(pelikuva), pr);
-  const ero = Math.abs(valo.osanKorkeus - peli.osanKorkeus) / valo.osanKorkeus * 100;
+  const kv = kohdeValo === undefined ? null : Number(kohdeValo);
+  const kp = kohdePeli === undefined ? null : Number(kohdePeli);
+  const valo = await paneeli(readFileSync(join(kuvaKansio(ctx, tunnus), k.tiedosto)), k.kohteen_ruutu, kv);
+  const peli = await paneeli(readFileSync(pelikuva), pr, kp);
+  // Ruudut skaalataan samaan paneelin korkeuteen, joten ruudun korkeus ei mittaa kohdetta. Ero lasketaan vain, kun kohteen oma korkeus (px alkuperäisessä kuvassa) on annettu.
+  const ero = valo.osanKorkeus !== null && peli.osanKorkeus !== null ? Math.abs(valo.osanKorkeus - peli.osanKorkeus) / valo.osanKorkeus * 100 : null;
   const ala = 150;
   const vali = 8;
   const W = 2 * PANEELI_L + vali;
@@ -450,7 +453,9 @@ export async function rinnakkain(ctx, tunnus, pelikuva, { peliruutu, kuvaId, ulo
   const katselu = polku.replace(/\.png$/, '-1000.png');
   writeFileSync(katselu, await sharp(taysi).resize({ width: ARKIN_LEVEYS }).png().toBuffer());
   ctx.log(`# rinnakkaiskuva: ${polku} (${W}x${H}); katselukopio ${katselu}`);
-  ctx.log(`# osan korkeus: valokuva ${valo.osanKorkeus.toFixed(0)} px, peli ${peli.osanKorkeus.toFixed(0)} px, ero ${ero.toFixed(1)} % (raja 10 %)`);
+  ctx.log(ero === null
+    ? '# osan korkeus: EI MITATTU (anna --kohde-valo <px> ja --kohde-peli <px>: kohteen korkeus alkuperäisissä kuvissa; ruutu rajattava tiukasti kohteen ympärille)'
+    : `# osan korkeus paneelissa: valokuva ${valo.osanKorkeus.toFixed(0)} px, peli ${peli.osanKorkeus.toFixed(0)} px, ero ${ero.toFixed(1)} % (raja 10 %)${ero > 10 ? ' YLI RAJAN' : ''}`);
   return { polku, katselu, valo: valo.osanKorkeus, peli: peli.osanKorkeus, eroProsenttia: ero };
 }
 
@@ -583,7 +588,7 @@ const KAYTTO = `käyttö:
   referenssi lisaa <taso>/<laji> "File:…" --rooli <${ROOLIT.join('|')}> [--ruutu x,y,w,h]
   referenssi ruutu <taso>/<laji> k<n> x,y,w,h
   referenssi taulu <taso>/<laji>
-  referenssi rinnakkain <taso>/<laji> <pelikuva> --peliruutu x,y,w,h [--kuva k<n>] [--ulos polku]
+  referenssi rinnakkain <taso>/<laji> <pelikuva> --peliruutu x,y,w,h [--kuva k<n>] [--ulos polku] [--kohde-valo px --kohde-peli px]
   referenssi vastaa <taso>/<laji> <tehtäväkansio> [--kortti pariisi.json]
   referenssi kattavuus <kaupunki> [--kortti pariisi.json]`;
 
@@ -595,7 +600,7 @@ export async function suorita(argv, ctx = luoKonteksti()) {
     case 'lisaa': return lisaa(ctx, a[0], a[1], { rooli: l.rooli, ruutu: l.ruutu });
     case 'ruutu': return asetaRuutu(ctx, a[0], a[1], a[2]);
     case 'taulu': return tauluKomento(ctx, a[0]);
-    case 'rinnakkain': return rinnakkain(ctx, a[0], a[1], { peliruutu: l.peliruutu, kuvaId: l.kuva, ulos: l.ulos });
+    case 'rinnakkain': return rinnakkain(ctx, a[0], a[1], { peliruutu: l.peliruutu, kuvaId: l.kuva, ulos: l.ulos, kohdeValo: l['kohde-valo'], kohdePeli: l['kohde-peli'] });
     case 'vastaa': return vastaa(ctx, a[0], a[1], { kortti: l.kortti });
     case 'kattavuus': return kattavuus(ctx, a[0], { kortti: l.kortti });
     default: throw Object.assign(new Error(KAYTTO), { kaytto: true });

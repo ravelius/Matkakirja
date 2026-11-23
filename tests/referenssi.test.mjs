@@ -7,6 +7,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import sharp from 'sharp';
@@ -122,7 +123,7 @@ test('M3: toinen ajo ei tee verkkopyyntöjä (välimuisti ja pyyntöloki)', asyn
   assert.equal(ctx3.pyyntoja, 0);
 });
 
-test('M4: tunniste ilman sähköpostia ja kaikki verkko oven kautta', () => {
+test('M4: yleinen tunniste ilman sähköpostia ja kaikki verkko oven kautta', () => {
   const robots = readFileSync(new URL('../tools/hae-robots.py', import.meta.url), 'utf8');
   const ua = robots.split('\n').find((r) => r.startsWith('UA ='));
   const lahde = readFileSync(new URL('../tools/referenssi.mjs', import.meta.url), 'utf8');
@@ -153,8 +154,12 @@ test('M2: rinnakkaiskuvan osa on molemmissa puoliskoissa samankorkuinen ±10 %',
   await lisaa(t.ctx, TUNNUS, KUVA.title, { rooli: 'edestä', ruutu: '500,280,160,480' });
   const peli = join(t.kansio, 'peli.png');
   writeFileSync(peli, await sharp({ create: { width: 2752, height: 2064, channels: 3, background: '#99aa88' } }).png().toBuffer());
-  const r = await rinnakkain(t.ctx, TUNNUS, peli, { peliruutu: '1200,900,60,300' });
+  const ilman = await rinnakkain(t.ctx, TUNNUS, peli, { peliruutu: '1200,900,60,300' });
+  assert.equal(ilman.eroProsenttia, null, 'ilman kohteen korkeutta eroa ei väitetä mitatuksi');
+  const r = await rinnakkain(t.ctx, TUNNUS, peli, { peliruutu: '1200,900,60,300', kohdeValo: 470, kohdePeli: 295 });
   assert.ok(r.eroProsenttia <= 10, `ero ${r.eroProsenttia}`);
+  const yli = await rinnakkain(t.ctx, TUNNUS, peli, { peliruutu: '1200,900,60,300', kohdeValo: 470, kohdePeli: 200 });
+  assert.ok(yli.eroProsenttia > 10, `ero ${yli.eroProsenttia}`);
   assert.ok(Math.abs(r.valo - r.peli) / r.valo <= 0.1);
   const meta = await sharp(r.polku).metadata();
   assert.equal(meta.width, 2 * 640 + 8);
@@ -190,4 +195,32 @@ test('kattavuus laskee hyväksytyt taulut kortin lajeja vasten', () => {
   writeFileSync(join(kansio, 'tekstit', 'pariisi', 'pollari', 'taulu.json'), JSON.stringify({ hyvaksytty: { kuka: 'KK' }, kortti: { laji: 'potelet' } }));
   const ctx = luoKonteksti({ kuvajuuri: join(kansio, 'k'), tekstijuuri: join(kansio, 'tekstit'), log: () => {} });
   assert.deepEqual(kattavuus(ctx, 'pariisi', { kortti }), { kaikki: 2, katettu: 1, puuttuu: ['penkki'] });
+});
+
+test('M4: yhteysosoite menee vain https-pyynnöille Wikimedian hosteihin (hostname, ei netloc)', () => {
+  const koodi = `
+import sys
+src = open(sys.argv[1]).read().split('def main')[0].replace('sys.exit(main())', '')
+ns = {'__name__': 'x'}
+exec(compile(src, 'h', 'exec'), ns)
+for u in sys.argv[2:]:
+    print(u, '@' in ns['ua_hostille'](u))
+`;
+  const osoitteet = {
+    'https://upload.wikimedia.org/a.jpg': true,
+    'https://commons.wikimedia.org/w/api.php?x=1': true,
+    'https://wikimedia.org/robots.txt': true,
+    'http://upload.wikimedia.org/a.jpg': false,
+    'https://upload.wikimedia.org:80@evil.example/': false,
+    'https://upload.wikimedia.org@evil.example/': false,
+    'https://evilwikimedia.org/': false,
+    'https://wikimedia.org.evil.example/': false,
+    'https://fi.wikipedia.org/': false,
+    'http://127.0.0.1:8080/x': false,
+  };
+  const ulos = execFileSync('python3', ['-I', '-c', koodi, new URL('../tools/hae-robots.py', import.meta.url).pathname, ...Object.keys(osoitteet)], { encoding: 'utf8' });
+  for (const rivi of ulos.trim().split('\n')) {
+    const i = rivi.lastIndexOf(' ');
+    assert.equal(rivi.slice(i + 1) === 'True', osoitteet[rivi.slice(0, i)], rivi);
+  }
 });

@@ -26,8 +26,8 @@ Suoja: vapaa (valurautainen vakiomalli); tarkistettava, ettei kyse ole Wilmotten
 
 ## Valokuvat
 - k1 (edestä): Maria Eklind · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Paris_75018_Rue_du_Mont-Cenis_no_010_traffic_bollards_20161030.jpg
-- k2 (yksityiskohta): Coyau · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Cit%C3%A9_Aubry_(Paris),_potelets.jpg
 - k3 (kadulla-10): Alex · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Place_emile_goudeau.jpg
+- k4 (sivulta): Guilhem Vellut from Paris, France · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Gaumont_Champs-Elys%C3%A9es_Ambassade,_31_July_2016.jpg
 
 ## Ei tiedetä
 - Pariisin oman mallin tarkat mitat

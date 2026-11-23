@@ -15,8 +15,11 @@ NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
 # OMISTAJAN PÄÄTÖS 23.11.2026 klo 20.48 (KK 20.49): yhteysosoite VAIN Wikimedian palvelimille menevissä pyynnöissä (Wikimedian UA-ohje);
 # ei lokiin, ei muualle. Tuote- ja robots-nimi ei muutu ("Matkakirja-haku").
 UA_WIKIMEDIA = UA[:-1] + "; vvi@vvi.fi)"
-def ua_hostille(host):
-    h = host.split(':')[0].lower()
+def ua_hostille(url):
+    # Yhteysosoite vain https-pyynnölle, jonka hostname (ei netloc) on wikimedia.org tai sen alidomain; käyttäjätieto-osa (@) hylätään.
+    u = urllib.parse.urlsplit(url)
+    if u.scheme != 'https' or '@' in u.netloc: return UA
+    h = (u.hostname or '').lower()
     return UA_WIKIMEDIA if h == 'wikimedia.org' or h.endswith('.wikimedia.org') else UA
 import tempfile
 TILA = os.environ.get("HAE_TILA") or os.path.join(tempfile.gettempdir(), "hae-robots-tila.json")
@@ -45,7 +48,7 @@ _AVAA = urllib.request.build_opener(_EiOhjausta)
 
 def pyyda(url, host, viive=8):
     odota(host, viive)
-    req = urllib.request.Request(url, headers={"User-Agent": ua_hostille(host), "Accept": "*/*"})
+    req = urllib.request.Request(url, headers={"User-Agent": ua_hostille(url), "Accept": "*/*"})
     return _AVAA.open(req, timeout=60)
 
 def ryhmat(teksti):
