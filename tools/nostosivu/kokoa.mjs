@@ -109,7 +109,6 @@ for (const r of rivit) {
 }
 const TYYPPI = { nahtavyysjutut: 'nähtävyysjuttu', historianHetket: 'historian hetki', skandaalit: 'skandaali', elaintayt: 'eläintäky', takynostot: 'täky',
   'fokusvirta-takyt': 'täky', 'fokusvirta-takynostot': 'täky', maastokohteet: 'maastokohde', hahmotelma: 'hahmotelma', fokuskohteet: 'fokuskohde' };
-const UUSI_OSA = (j) => j.osa === 'nimi' || j.osa === 'esittely' || j.aani === 'isoisa';
 
 // tuplat: sama maa ja sama koko teksti → yksi nosto (ensimmäinen säilyy)
 const nostot = []; const nahty = new Map(); let tuplia = 0;
@@ -124,13 +123,13 @@ for (const g of ryhmat.values()) {
   const tuplaAvain = `${g.maa}|${g.kaupunki}|${teksti}`;
   if (nahty.has(tuplaAvain)) { tuplia++; continue; }
   nahty.set(tuplaAvain, true);
-  nostot.push({ ...g, nimi, tiedot, jaksollinen: !!tiedot.jaksot, uusiMalli: !!tiedot.jaksot?.some(UUSI_OSA) });
+  nostot.push({ ...g, nimi, tiedot, jaksollinen: !!tiedot.jaksot });
 }
 
 // ääni palalle
 for (const n of nostot) {
   const jaksot = n.tiedot.jaksot;
-  const luettavat = jaksot ? jaksot.filter((j) => j && !tyhja(j.teksti) && !UUSI_OSA(j)) : null;
+  const luettavat = jaksot ? jaksot.filter((j) => j && !tyhja(j.teksti)) : null;
   n.palat = await Promise.all(n.palat.map(async (p, i) => {
     let ainaOma = false;
     if (luettavat && luettavat.length === n.palat.length && n.tiedot.kansio && luettavat[i].aanite && !/otsikko/.test(luettavat[i].aanite))
@@ -139,10 +138,6 @@ for (const n of nostot) {
     return { ...p, aani: ainaOma ? 'oma' : mani ? 'manifesti' : null, jakso: luettavat && luettavat.length === n.palat.length ? luettavat[i] : null };
   }));
   n.puuttuu = n.palat.filter((p) => !p.aani).length;
-  // nimi-, esittely- ja isoisäosa kuuluvat pelissä ennen jaksoja (NUI c029c535c, KK 22.11. klo 20.56); ääni = jakson oma äänite palvelimella
-  n.osaAani = new Map();
-  for (const j of jaksot || []) if (j && !tyhja(j.teksti) && UUSI_OSA(j))
-    n.osaAani.set(j, !!(n.tiedot.kansio && j.aanite && !/otsikko/.test(j.aanite) && await onTiedosto(`${AANIJUURI}${n.tiedot.kansio}/${j.aanite}.mp3`)));
 }
 
 // äänityskortin joukko (Pariisin 46): ÄÄ:n taulun nimet
@@ -167,7 +162,6 @@ const kaupOsiot = [...osiot.values()].filter((o) => o.laji === 'kaupunki').sort(
 const maaOsiot = [...osiot.values()].filter((o) => o.laji === 'maa').sort(jarj);
 const kaikkiOsiot = VAIN ? kaupOsiot.filter((o) => o.id === VAIN) : [...kaupOsiot, ...maaOsiot];
 if (VAIN && !kaikkiOsiot.length) { console.error(`osiota ei löydy: ${VAIN}`); process.exit(1); }
-for (const o of kaikkiOsiot) o.nostot.sort((a, b) => (b.uusiMalli - a.uusiMalli) || 0);   // uusi malli ensin, muuten datan järjestys
 const lukuOsio = (o) => ({ nostoja: o.nostot.length, paloja: o.nostot.reduce((s, n) => s + n.palat.length, 0), puuttuu: o.nostot.reduce((s, n) => s + n.puuttuu, 0) });
 
 // --- HTML ----------------------------------------------------------------------------------------------------------------
@@ -183,16 +177,13 @@ const CSS = `:root{color-scheme:light dark;--t:#1d1d1f;--k:#fbfaf7;--h:#6b6b6b;-
 *{box-sizing:border-box}body{margin:0;background:var(--k);color:var(--t);font:18px/1.55 -apple-system,system-ui,"Helvetica Neue",sans-serif;-webkit-text-size-adjust:100%}
 main{max-width:34rem;margin:0 auto;padding:16px 16px 56px}h1{font-size:1.5rem;line-height:1.25;margin:.4em 0}h2{font-size:1.25rem;margin:1.8em 0 .3em;border-top:2px solid var(--r);padding-top:.8em}
 h3{font-size:1.05rem;margin:1.1em 0 .2em}a{color:var(--a)}.pieni{font-size:.82rem;color:var(--h)}ul.toc{list-style:none;padding:0;margin:.4em 0}ul.toc li{padding:.45em 0;border-bottom:1px solid var(--r)}
-.osa{display:inline-block;margin:1.1em 0 .3em;padding:.12em .6em;font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--a);border-radius:6px}\n.osa.ei-pala{background:var(--h)}.osa+.ok,.osa+.ei-aanta{margin-left:.5em}
+.osa{display:inline-block;margin:1.1em 0 .3em;padding:.12em .6em;font-size:.82rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--a);border-radius:6px}\n
 .pala{margin:.25em 0 .9em;padding:.1em 0 .1em .8em;border-left:4px solid var(--v)}.pala.ei{border-left-color:var(--p);background:var(--pb);padding-right:.5em}
 .pala .n{font-size:.78rem;color:var(--h)}.ei-aanta{color:var(--p);font-weight:700;font-size:.78rem}.ok{color:var(--v);font-size:.78rem}.tag{font-size:.7rem;border:1px solid var(--r);border-radius:6px;padding:0 .4em;margin-left:.3em;color:var(--h)}
 footer{margin-top:3em;font-size:.75rem;color:var(--h);border-top:1px solid var(--r);padding-top:.8em;word-break:break-word}.puuttuu{color:var(--p);font-weight:700}p{margin:.3em 0}`;
 
 function lukuSana(l) { return `${l.nostoja} nostoa · ${l.paloja} palaa · <span class="${l.puuttuu ? 'puuttuu' : 'ok'}">ääntä puuttuu ${l.puuttuu}</span>`; }
-function osaOtsikko(j, i, jaksoNro) {
-  if (j.osa === 'nimi') return 'Nimi (kertoja)';
-  if (j.osa === 'esittely') return 'Esittely (kertoja)';
-  if (j.aani === 'isoisa') return 'Isoisä';
+function osaOtsikko(j, jaksoNro) {
   const laji = { tapahtuma: 'tapahtuma', kaanne: 'käänne', tanaan: 'tänään', koukku: 'koukku' }[j.osa] ?? j.osa ?? '';
   return `Jakso ${jaksoNro}${laji ? ' · ' + laji : ''}`;
 }
@@ -209,18 +200,14 @@ function nostoHtml(n, osioId) {
   let s = `<h2 id="${esc(sivuId(n.paketti + '-' + n.kohde))}">${esc(n.nimi)}</h2><div class="pieni">${merkit.map((m) => `<span class="tag">${esc(m)}</span>`).join('')} · ${l} palaa · <span class="${n.puuttuu ? 'puuttuu' : 'ok'}">ääntä puuttuu ${n.puuttuu}/${l}</span>${n.tiedot.otsikko ? '<br>' + esc(n.tiedot.otsikko) : ''}</div>`;
   const jaksot = n.tiedot.jaksot;
   if (jaksot) {
-    // jaksollinen: osat järjestyksessä (nimi, esittely, isoisä, jaksot); pelin palat = jaksot ilman nimi/esittely/isoisä
-    let nro = 0, jn = 0, pi = 0;
+    // jaksollinen: jaksot järjestyksessä; pelin palat = datan jaksot (nimi-, esittely- ja isoisäosia ei datassa enää ole)
+    let jn = 0, pi = 0;
     for (const j of jaksot) {
       if (!j || tyhja(j.teksti)) continue;
-      const pelissa = !UUSI_OSA(j);
-      if (!pelissa) continue;   // nimi-, esittely- ja isoisäosa pois sivulta (omistaja 22.11. klo 21.00: "Ei otsikkoa eikä isoisää")
       jn++;
-      const osaAani = n.osaAani?.get(j);
-      s += `<div class="osa${pelissa ? '' : ' ei-pala'}">${esc(osaOtsikko(j, nro, jn))}${pelissa ? '' : ' · kuuluu pelissä ennen jaksoja'}</div>${pelissa ? '' : ` <span class="${osaAani ? 'ok' : 'ei-aanta'}">${osaAani ? 'ääni: oma tiedosto' : 'ei ääntä'}</span>`}`;
-      if (pelissa) { const p = n.palat[pi++]; s += p && n.palat.length === jaksot.filter((x) => x && !tyhja(x.teksti) && !UUSI_OSA(x)).length ? palaHtml(p, pi, null) : `<p>${esc(j.teksti)}</p>`; }
-      else s += `<p>${esc(j.teksti)}</p>`;
-      nro++;
+      s += `<div class="osa">${esc(osaOtsikko(j, jn))}</div>`;
+      const p = n.palat[pi++];
+      s += p && n.palat.length === jaksot.filter((x) => x && !tyhja(x.teksti)).length ? palaHtml(p, pi, null) : `<p>${esc(j.teksti)}</p>`;
     }
     if (pi < n.palat.length) for (; pi < n.palat.length; pi++) s += palaHtml(n.palat[pi], pi + 1, null);
   } else n.palat.forEach((p, i) => { s += palaHtml(p, i + 1, null); });
@@ -237,18 +224,16 @@ for (const o of kaikkiOsiot) {
   const ylos = VAIN ? '' : '<p><a href="index.html">← Sisällysluettelo</a></p>';
   writeFileSync(join(ULOS, VAIN ? 'index.html' : tunnus(o.id)), sivu(VAIN ? `${o.nimi}: nostojen tekstit` : `${o.nimi}: nostot`, `${ylos}<h1>${esc(o.nimi)}${VAIN ? ': nostojen tekstit' : ''}</h1><p class="pieni">${lukuSana(l)}</p>${VAIN ? '<p class="pieni">Kappaleet ovat täsmälleen niin kuin peli lukee ne ääneen. Punainen pala = ääntä ei vielä ole.</p>' : ''}${ryhmaToc}<ul class="toc">${toc}</ul>${o.nostot.map((n) => nostoHtml(n, o.id)).join('')}`));
 }
-if (VAIN) { console.log(`nostosivu (vain ${VAIN}): ${kaikkiOsiot[0].nostot.length} nostoa, ${lukuOsio(kaikkiOsiot[0]).paloja} palaa, ääntä puuttuu ${lukuOsio(kaikkiOsiot[0]).puuttuu}; uuden mallin nostoja ${kaikkiOsiot[0].nostot.filter((n) => n.uusiMalli).length} → ${ULOS}`); if (tmp) rmSync(tmp, { recursive: true, force: true }); process.exit(0); }
-const uudet = nostot.filter((n) => n.uusiMalli);
+if (VAIN) { console.log(`nostosivu (vain ${VAIN}): ${kaikkiOsiot[0].nostot.length} nostoa, ${lukuOsio(kaikkiOsiot[0]).paloja} palaa, ääntä puuttuu ${lukuOsio(kaikkiOsiot[0]).puuttuu}  → ${ULOS}`); if (tmp) rmSync(tmp, { recursive: true, force: true }); process.exit(0); }
 const kokonais = (osList) => osList.reduce((a, o) => { const l = lukuOsio(o); return { nostoja: a.nostoja + l.nostoja, paloja: a.paloja + l.paloja, puuttuu: a.puuttuu + l.puuttuu }; }, { nostoja: 0, paloja: 0, puuttuu: 0 });
 const yht = kokonais(kaikkiOsiot);
 const rivi = (o) => `<li><a href="${tunnus(o.id)}">${esc(o.nimi)}</a><br><span class="pieni">${lukuSana(lukuOsio(o))}</span></li>`;
-const uusiHtml = uudet.length ? `<h2>Uuden mallin nostot (${uudet.length})</h2><p class="pieni">Nimi → esittely → isoisän lause → jaksot.</p><ul class="toc">${uudet.map((n) => { const o = kaikkiOsiot.find((x) => x.nostot.includes(n)); return `<li><a href="${tunnus(o.id)}#${esc(sivuId(n.paketti + '-' + n.kohde))}">${esc(n.nimi)}</a> <span class="pieni">· ${esc(o.nimi)} · ${n.palat.length} palaa${n.puuttuu ? ` · <span class="puuttuu">ei ääntä ${n.puuttuu}</span>` : ''}</span></li>`; }).join('')}</ul>` : '';
-writeFileSync(join(ULOS, 'index.html'), sivu('Nostojen tekstit', `<h1>Nostojen tekstit</h1><p>${lukuSana(yht)}. Kappaleet ovat täsmälleen niin kuin peli lukee ne ääneen. Punainen pala = ääntä ei vielä ole.</p>${uusiHtml}<h2>Kaupungit (${kaupOsiot.length})</h2><ul class="toc">${kaupOsiot.map(rivi).join('')}</ul><h2>Maat (${maaOsiot.length})</h2><ul class="toc">${maaOsiot.map(rivi).join('')}</ul>`));
+writeFileSync(join(ULOS, 'index.html'), sivu('Nostojen tekstit', `<h1>Nostojen tekstit</h1><p>${lukuSana(yht)}. Kappaleet ovat täsmälleen niin kuin peli lukee ne ääneen. Punainen pala = ääntä ei vielä ole.</p><h2>Kaupungit (${kaupOsiot.length})</h2><ul class="toc">${kaupOsiot.map(rivi).join('')}</ul><h2>Maat (${maaOsiot.length})</h2><ul class="toc">${maaOsiot.map(rivi).join('')}</ul>`));
 
 // tarkistusluvut
-const raportti = { koottu: pvm, sha, manifesti: man ? manLahde : null, nostoja: nostot.length, tuplia, paloja: yht.paloja, puuttuu: yht.puuttuu, uusiMalli: uudet.map((n) => `${n.maa || n.kaupunki}:${n.nimi}`),
+const raportti = { koottu: pvm, sha, manifesti: man ? manLahde : null, nostoja: nostot.length, tuplia, paloja: yht.paloja, puuttuu: yht.puuttuu,
   osiot: kaikkiOsiot.map((o) => ({ id: o.id, nimi: o.nimi, laji: o.laji, ...lukuOsio(o) })),
   pariisinKortinJoukko: nostot.filter((n) => (n.kaupunki === 'pariisi') && kortinNosto(n)).map((n) => ({ nimi: n.nimi, paloja: n.palat.length, puuttuu: n.puuttuu })) };
 if (opt('--tarkistus')) writeFileSync(opt('--tarkistus'), JSON.stringify(raportti, null, 1));
-console.log(`nostosivu: ${nostot.length} nostoa (tuplia pois ${tuplia}), ${yht.paloja} palaa, ääntä puuttuu ${yht.puuttuu}; osioita ${kaikkiOsiot.length} (kaupunkeja ${kaupOsiot.length}, maita ${maaOsiot.length}); uuden mallin nostoja ${uudet.length} → ${ULOS}`);
+console.log(`nostosivu: ${nostot.length} nostoa (tuplia pois ${tuplia}), ${yht.paloja} palaa, ääntä puuttuu ${yht.puuttuu}; osioita ${kaikkiOsiot.length} (kaupunkeja ${kaupOsiot.length}, maita ${maaOsiot.length}) → ${ULOS}`);
 if (tmp) rmSync(tmp, { recursive: true, force: true });
