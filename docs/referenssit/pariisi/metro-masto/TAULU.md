@@ -3,7 +3,7 @@
 Suoja: vapaa (RATP:n katukyltti); pelimallissa vain keltainen M ilman RATP-logon muita osia · hyväksytty: EI VIELÄ
 
 ## Tuntomerkit
-- tumma vihreänharmaa (KaVihreaRauta) pystypylväs, ei koristeita (30 m, pakollinen)
+- tumma, lähes musta pystypylväs, ei koristeita (30 m, pakollinen)
 - pylvään päässä keltainen valaistu M, ei täyttä kiekkoa (k2: M kahden mustan renkaan sisällä) (30 m, pakollinen)
 - M:n sävy lämmin keltaoranssi, kirkkaampi kuin ympäristö (30 m, pakollinen)
 - vanhempi Dervaux-tyyppi (k1): vihreä pylväs, valopallo ja punainen 'METRO'-kyltti (10 m)
@@ -11,7 +11,7 @@ Suoja: vapaa (RATP:n katukyltti); pelimallissa vain keltainen M ilman RATP-logon
 ## Mitat
 
 ## Värit
-- pylväs: #2c3a2f — KK 23.35: katukalusteiden pylväiden rauta = KaVihreaRauta (K3); valokuvan otos k2:sta oli #020202 (alivalottunut musta), ei käytetä
+- pylväs: #020202 — A: otos k2:sta
 - M: #eeaa08 — A: otos k2:sta
 
 ## Kuluma
@@ -28,6 +28,7 @@ Suoja: vapaa (RATP:n katukyltti); pelimallissa vain keltainen M ilman RATP-logon
 - pylvään ja M:n mitat (ei virallista lukua haettu)
 - pelin mallin kiekko (keltainen levy tummalla M:llä) ei vastaa valokuvaa: M on irtokirjain renkaissa
 - k1 on vanhempi Dervaux-masto, ei nykymalli
+- pelissä pylvään rauta on KaVihreaRauta; taulun väri on valokuvaotos (KK 24.11.: taulun väri aina valokuvasta)
 
 ## Pelipaikka
 pelipaikka puuttuu (taulu.json: pelipaikka {lat, lon, suunta, nousu, silma})
