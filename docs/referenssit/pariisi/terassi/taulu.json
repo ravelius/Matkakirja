@@ -1,0 +1,137 @@
+{
+  "taso": "pariisi",
+  "laji": "terassi",
+  "nimi": "terassi",
+  "suoja": "vapaa (kahvilan terassikalusteet, ei yksittäisen valmistajan suojaamaa mallia)",
+  "tuntomerkit": [
+    {
+      "teksti": "pieni pyöreä pöytä, ohut keskijalka ja ristijalusta, pöytälevy halkaisijaltaan noin puolen metrin luokkaa",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kaksi tai kolme bistro-tuolia pöydän ympärillä, tuolit yleensä samaan suuntaan kadulle päin",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "tuolin selkänoja kaareva, puu- tai ruokokehys, istuin ja selkä punaviherkuvioista punosta (k3)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pöydän levy vihreä kullanvärisellä reunalla (k3, Café de Flore)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "ryhmä pöytiä jalkakäytävällä kahvilan edessä, yleensä markiisin alla",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "tuolin istuin (varjo)",
+      "srgb": "#6f3939",
+      "lahde": "A: otos k3:sta"
+    },
+    {
+      "nimi": "tuolin selkä",
+      "srgb": "#a26875",
+      "lahde": "A: otos k3:sta, sekoittuu punosvihreään"
+    },
+    {
+      "nimi": "pöytälevy",
+      "srgb": "#789288",
+      "lahde": "A: otos k3:sta, vihreä levy"
+    }
+  ],
+  "kuluma": [
+    "tuolinpunoksen kulumia",
+    "pöydän levyn naarmuja",
+    "pieniä tahroja"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "kahvilan edessä jalkakäytävällä, tuolit katuun päin, pöytäryhmä rivissä julkisivua pitkin",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-caf-de-flore-boulevard-saint-germain.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Café de Flore - Boulevard Saint-Germain.JPG",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore_-_Boulevard_Saint-Germain.JPG",
+      "tekija": "Dinkum",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-23",
+      "sha256": "ab4210039a8ca1a2fe01b9d8772d15451f9b65391ac64b1c79a627ef34f23cdc",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 380,
+        "y": 900,
+        "w": 280,
+        "h": 230
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1143
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-cafe-de-flore-paris-france.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Cafe de Flore Paris France.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Cafe_de_Flore_Paris_France.jpg",
+      "tekija": "ayustety",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "ede083ba004d97844cf5618bd0ad718a7ec395e784c04f32d023dd009a6b76c4",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-le-caf-de-flore-img-4409.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Le café de Flore IMG 4409.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Le_caf%C3%A9_de_Flore_IMG_4409.jpg",
+      "tekija": "William Jexpire",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-23",
+      "sha256": "de2cf76be28594f91c3c58db469c91e2f4b36118fe80d12e45ada44d35b96134",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 1230,
+        "w": 400,
+        "h": 370
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1200,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "terassi",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "tuolin ja pöydän tarkat mitat (virallista lukua ei haettu)",
+    "kaikkien kahviloiden tuolit eivät ole punoksisia (rottinki, metalli, muovi)",
+    "kuvat ovat Café de Florelta: kuuluisa mutta tyypillinen ratkaisu"
+  ],
+  "hyvaksytty": null
+}

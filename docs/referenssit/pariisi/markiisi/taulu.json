@@ -1,0 +1,135 @@
+{
+  "taso": "pariisi",
+  "laji": "markiisi",
+  "nimi": "markiisi",
+  "suoja": "vapaa (kaupan kangasmarkiisi, yleinen julkisivun varuste)",
+  "tuntomerkit": [
+    {
+      "teksti": "kallistettu kangaskatos kaupan oven tai ikkunan yläpuolella, ulkonee seinästä noin 1,5-2,5 m",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kangas yksivärinen (turkoosi k1, punainen/oranssi k2) tai raidallinen, kirkas väri verrattuna harmaaseen julkisivuun",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "etureunassa suora lieve (volangi) ja usein kauppanimi tai kirjaimia kankaassa",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "metallinen kehikko ja tukivarret kiinnittävät markiisin seinään; yläreunassa seinää vasten teräspalkki",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "markiisi ulottuu usein koko julkisivun leveydelle, vierekkäisissä kaupoissa eri värit",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [],
+  "varit": [
+    {
+      "nimi": "turkoosi (k1)",
+      "srgb": "#3cd5db",
+      "lahde": "A: otos k1:stä (kirkas aurinko; todellinen sävy tummempi)"
+    },
+    {
+      "nimi": "punainen (k2)",
+      "srgb": "#d9656f",
+      "lahde": "A: otos k2:sta"
+    },
+    {
+      "nimi": "oranssi (k2)",
+      "srgb": "#dc785d",
+      "lahde": "A: otos k2:sta"
+    }
+  ],
+  "kuluma": [
+    "kangas haalistunut ja likaantunut yläreunasta",
+    "reunan voldit väsyneet"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "kaupan tai kahvilan oven ja ikkunan yläpuolelle ensimmäiseen kerrokseen, alareuna noin 2,2-2,8 m maasta, yli jalkakäytävän",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-cremerie-du-panth-on-paris-23-july-2015.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Cremerie du Panthéon, Paris 23 July 2015.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Cremerie_du_Panth%C3%A9on,_Paris_23_July_2015.jpg",
+      "tekija": "Daniel X. O'Neil from USA",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "5bf69b2000c3a366b7be95e57eadf9b63b1846af7b17ea9b14fe41ce00c73349",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 440,
+        "y": 405,
+        "w": 680,
+        "h": 235
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1098
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-rue-de-lyon-1-paris-23-august-2013.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Rue de Lyon 1, Paris 23 August 2013.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Rue_de_Lyon_1,_Paris_23_August_2013.jpg",
+      "tekija": "flightlog",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "8c80dc4f990f5e02a33ff22a5715daa8fca80b5011e151508525036ceace2963",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 205,
+        "y": 415,
+        "w": 810,
+        "h": 190
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1071
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-caf-de-flore-boulevard-saint-germain.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Café de Flore - Boulevard Saint-Germain.JPG",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore_-_Boulevard_Saint-Germain.JPG",
+      "tekija": "Dinkum",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-23",
+      "sha256": "ab4210039a8ca1a2fe01b9d8772d15451f9b65391ac64b1c79a627ef34f23cdc",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1143
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "markiisi",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "markiisin ulottuma ja korkeus (virallista lukua ei haettu)",
+    "kuvissa värit voivat poiketa auringon takia"
+  ],
+  "hyvaksytty": null
+}
