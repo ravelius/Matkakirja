@@ -1483,7 +1483,7 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-1-jakso1',
-        kuva: 'piirtosali',
+        kuva: 'julkisivu',
         teksti: 'Palais Garnier on Pariisin oopperatalo, jonka rakentamisen sai alkuun murhayritys. Vuonna 1858 '
           + 'keisari Napoleon III välttyi murhayritykseltä vanhan oopperan edessä. Sen jälkeen hän päätti '
           + 'rakennuttaa uuden. Kilpailuun tuli yli sata ehdotusta, ja voittajaksi valittiin nuori, '
@@ -1526,13 +1526,13 @@ export const FOKUSKOHTEET_FRA = [
       },
     ],
     jaksokuvat: {
-      piirtosali: {
-        osoite: 'https://media.matkakirja.app/kuvat/palais-garnier-piirtosali.jpg',
+      julkisivu: {
+        osoite: 'https://media.matkakirja.app/kuvat/palais-garnier-julkisivu.jpg',
         laji: 'valokuva',
-        lyhyt: 'Arkkitehdit Garnierin piirtosalissa',
-        lahde: 'Louis-Émile Durandelle, Metropolitan Museum of Art, Wikimedia Commons (CC0), esirajattu ja rajattu',
-        tekija: 'Louis-Émile Durandelle',
-        lisenssi: 'CC0',
+        lyhyt: 'Palais Garnierin pääjulkisivu',
+        lahde: 'Thomas Oboe Lee, Wikimedia Commons (CC BY-SA 4.0), rajattu',
+        tekija: 'Thomas Oboe Lee',
+        lisenssi: 'CC BY-SA 4.0',
         leveys: 1200,
         korkeus: 800,
       },
