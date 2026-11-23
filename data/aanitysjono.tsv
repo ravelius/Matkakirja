@@ -457,12 +457,6 @@ acc5dbbcd7d382d94f7bc2c557b57a8d	pariisi	nahtavyysjutut	Bizet 1875	1	2026-11-22
 00c41cb9222661b5da00319b0870e408	pariisi	nahtavyysjutut	Vrain-Lucas	1	2026-11-22
 d3e0a4eca7d745d56c182a5a263a7ac5	pariisi	nahtavyysjutut	Monet 1874	1	2026-11-22
 2d974130e226fe56285a839be746caa1	pariisi	nahtavyysjutut	Piiritys 1870	1	2026-11-22
-140a6fc70b028c9ac5c2d26732a9e248	pariisi	nahtavyysjutut	Curie 1898	1	2026-11-22
-87c83b3dbf35bdff1341cd1ef0f5c940	pariisi	nahtavyysjutut	Lavoisier 1780	1	2026-11-22
-11404039641918646fb4d28d5d8e3418	pariisi	nahtavyysjutut	Pasteur 1862	1	2026-11-22
-cc9feadd963896616d196097c17c70df	pariisi	nahtavyysjutut	Bastilji 1789	1	2026-11-22
-77c3bfe6086b64d4b73ab096c9cd357e	pariisi	nahtavyysjutut	Eiffel-torni 1888	1	2026-11-22
-cb284147d40ecf520f3b7ef6088d64f3	pariisi	nahtavyysjutut	Lumière 1895	1	2026-11-22
 32669a2fea7ced4f6328073b7059fd6e	pariisi	nahtavyysjutut	Patonki 1994	1	2026-11-22
 45ebbaebbb8e206f08c1197d8baa67a7	pietari	nahtavyysjutut	Pietari-Paavalin linnoitus	1	2026-11-22
 d44212e9dadbfedfc9bdd9ffcfab2582	pietari	nahtavyysjutut	Talvipalatsi	1	2026-11-22
@@ -2538,13 +2532,7 @@ e1a877a205867a11bf597672a312a70a	GBR	hahmotelma	hahmotelma-newgate	4	2026-11-22
 70b14a6af3a40a48686fd11855d509f4	FRA	historianHetket	lavoisier-laboratorio-1780	2	2026-11-22
 a92325e5d32eda1c5e3087daf562fc86	FRA	historianHetket	pasteur-pullot-1862	1	2026-11-22
 369a83fa4b74574bcacebee965e4f256	FRA	historianHetket	pasteur-pullot-1862	2	2026-11-22
-8a820235f23470be4cf435f3f42aa658	pariisi	nahtavyysjutut	Lavoisier 1780	1	2026-11-22
-f925b95bf2767ad176d7738517ab8cf8	pariisi	nahtavyysjutut	Pasteur 1862	1	2026-11-22
-27bf92fe8120a5a07e4298cb284f3697	pariisi	nahtavyysjutut	Pasteur 1862	1	2026-11-22
-a04944ab3a0c60f5e6204526e5b89c8f	pariisi	nahtavyysjutut	Pasteur 1862	2	2026-11-22
 9185c8b1721de30f5817c3f1573b96d1	FRA	historianHetket	pasteur-pullot-1862	1	2026-11-22
-a330f6e6259461c41791e7bacc370314	pariisi	nahtavyysjutut	Lavoisier 1780	1	2026-11-22
-ab5cfdc5edcddd89ddbe2acd9d28fcab	pariisi	nahtavyysjutut	Pasteur 1862	1	2026-11-22
 f98d8699fb98a9ce6e1294eb5a7368f3	pariisi	nahtavyysjutut	Petit Palais	1	2026-11-22
 94be47252c65d7aaed2824bfbf0c9690	pariisi	nahtavyysjutut	Petit Palais	2	2026-11-22
 b1fb5d261338f435cd6d1efebd6e095f	pariisi	nahtavyysjutut	Petit Palais	3	2026-11-22
@@ -2562,12 +2550,15 @@ a74e86874e0c39ad3f147214624c84dc	FRA	skandaalit	vrain-lucas-kirjevaarennokset	4	
 b061bf20acaa6256b533dcb7a8f2aa72	FRA	hahmotelma	hahmotelma-temple-torni	3	2026-11-22
 4c0d1c9e8b4abdb1dbc1a140eeee69fe	FRA	hahmotelma	hahmotelma-temple-torni	4	2026-11-22
 10b4116e6ddd7e3764d01208822ce4a0	FRA	hahmotelma	hahmotelma-temple-torni	5	2026-11-22
-418edbae644f4ca4acf6556867b3c6a3	pariisi	nahtavyysjutut	Curie 1898	1	2026-11-23
-7c89b6a2368fc48831821b8b580c54f9	pariisi	nahtavyysjutut	Curie 1898	2	2026-11-23
-043e5d880ae0a75087eb8ffc90a9e0b5	pariisi	nahtavyysjutut	Bastilji 1789	1	2026-11-23
-e21a7d6c43c9457ee49773a6a0533ef1	pariisi	nahtavyysjutut	Bastilji 1789	2	2026-11-23
-b987f1f12d7df7ad3106d6508985b75c	pariisi	nahtavyysjutut	Eiffel-torni 1888	1	2026-11-23
-475dbd3dbec463da844334d5ed92d38b	pariisi	nahtavyysjutut	Eiffel-torni 1888	2	2026-11-23
-6d2fedd344e56423f7babe08088fc1ad	pariisi	nahtavyysjutut	Lumière 1895	1	2026-11-23
-8f3c6740dfa68cb630c50456e00eefe5	pariisi	nahtavyysjutut	Lumière 1895	2	2026-11-23
 7889beb62ee992a2142a32f70c7a9f2a	FRA	fokuskohteet	curie-1898	1	2026-11-23
+418edbae644f4ca4acf6556867b3c6a3	FRA	historianHetket	marie-curie-hangaari-1898	1	2026-11-23
+7c89b6a2368fc48831821b8b580c54f9	FRA	historianHetket	marie-curie-hangaari-1898	2	2026-11-23
+a330f6e6259461c41791e7bacc370314	FRA	historianHetket	lavoisier-laboratorio-1780	1	2026-11-23
+ab5cfdc5edcddd89ddbe2acd9d28fcab	FRA	historianHetket	pasteur-pullot-1862	1	2026-11-23
+a04944ab3a0c60f5e6204526e5b89c8f	FRA	historianHetket	pasteur-pullot-1862	2	2026-11-23
+b987f1f12d7df7ad3106d6508985b75c	FRA	historianHetket	eiffel-torni-1888	1	2026-11-23
+475dbd3dbec463da844334d5ed92d38b	FRA	historianHetket	eiffel-torni-1888	2	2026-11-23
+043e5d880ae0a75087eb8ffc90a9e0b5	FRA	historianHetket	ranskan-vallankumous-bastilji-1789	1	2026-11-23
+e21a7d6c43c9457ee49773a6a0533ef1	FRA	historianHetket	ranskan-vallankumous-bastilji-1789	2	2026-11-23
+6d2fedd344e56423f7babe08088fc1ad	FRA	historianHetket	lumiere-elokuva-1895	1	2026-11-23
+8f3c6740dfa68cb630c50456e00eefe5	FRA	historianHetket	lumiere-elokuva-1895	2	2026-11-23
