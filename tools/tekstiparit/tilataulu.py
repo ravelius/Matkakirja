@@ -43,7 +43,8 @@ def rivi(x):
 
 def main():
     a = sys.argv[1:]
-    rivit = sorted((rivi(x) for x in lataa() if not x.get("virhe")), key=lambda r: r["id"])
+    lataa_kaikki = lataa()  # kaikki löydetyt fokusvirrat (yhteenvedon nimittäjä)
+    rivit = sorted((rivi(x) for x in lataa_kaikki if not x.get("virhe")), key=lambda r: r["id"])
     k = sum(r["tyyli"] for r in rivit)
     if "--json" in a:
         print(json.dumps(rivit, ensure_ascii=False, indent=1)); return
@@ -52,12 +53,17 @@ def main():
     for r in rivit:
         out.append("| %s | %d | %d | %d | %s | %d | %s | %s | %s |" % (r["id"], r["isoisa"], r["pulu"], r["kommentteja"], jx(r["isoisaKuva"]), r["puluKuvia"], jx(r["aanite"]), "kyllä" if r["tyyli"] else "ei", "; ".join(r["syyt"])))
     yh = "TEKSTIPARIT: %d/%d paria taulussa; Pariisin tyyli kyllä %d, ei %d; isoisä yli %d: %d, pulu yli %d: %d, isoisän kuva puuttuu: %d" % (
-        len(rivit), 61, k, len(rivit) - k, ISOISA_RAJA, sum(r["isoisa"] > ISOISA_RAJA for r in rivit), PULU_RAJA,
+        len(rivit), len(lataa_kaikki), k, len(rivit) - k, ISOISA_RAJA, sum(r["isoisa"] > ISOISA_RAJA for r in rivit), PULU_RAJA,
         sum(r["pulu"] > PULU_RAJA for r in rivit), sum(not r["isoisaKuva"] for r in rivit))
     teksti = "\n".join(out)
     if "--md" in a:
         polku = a[a.index("--md") + 1]
-        with open(polku, "w", encoding="utf-8") as f: f.write(teksti + "\n\n" + yh + "\n")
+        otsikko = ""
+        if os.path.exists(polku):  # säilytä tiedoston alku (otsikko ja selite) taulun edeltä
+            vanha = open(polku, encoding="utf-8").read()
+            i = vanha.find("| kaupunki |")
+            otsikko = vanha[:i] if i > 0 else ""
+        with open(polku, "w", encoding="utf-8") as f: f.write(otsikko + teksti + "\n\n" + yh + "\n")
     else:
         print(teksti)
     print(yh)
