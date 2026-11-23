@@ -1,0 +1,39 @@
+{
+  "taso": "pariisi",
+  "laji": "morris-pylvas",
+  "nimi": "morris-pylvas",
+  "suoja": "",
+  "tuntomerkit": [],
+  "mitat": [],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-colonne-morris-devant-le-m-tro-caf-60-boulevard-.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Colonne Morris devant Le Métro Café, 60 boulevard Saint-Germain, Paris 2017.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Colonne_Morris_devant_Le_M%C3%A9tro_Caf%C3%A9,_60_boulevard_Saint-Germain,_Paris_2017.jpg",
+      "tekija": "xiquinhosilva from Cacau",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-23",
+      "sha256": "ac7ef081d01e0336630767668991a769ea0b3bb891d686cde035db6aab5af9c9",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 190,
+        "y": 0,
+        "w": 470,
+        "h": 1600
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 849,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [],
+  "hyvaksytty": null
+}
