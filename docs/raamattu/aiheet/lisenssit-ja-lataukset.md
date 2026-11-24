@@ -3,7 +3,7 @@
 TAVOITE: Pelin aineistot ovat luvallisia ja tekijä näkyy; mikään ei poistu oikeuksien takia.
 
 SÄÄNNÖT:
-1. Pysyvä latauslupa: CC0, CC BY, PD, Commonsin CC BY-SA -kuvat, peliin hyväksytyt Tripo-mallit, OFL-kirjasimet ja Licence Ouverte 2.0 (lähde ja päiväys näkyviin). NC-, ND- ja muuta SA-aineistoa tai maksullista ei ladata. [R-11.5] [R-11.1] [P-261116-6] [P-261123-64]
+1. Pysyvä latauslupa: CC0, CC BY, PD, Commonsin CC BY-SA -kuvat, peliin hyväksytyt Tripo-mallit, OFL-kirjasimet ja Licence Ouverte 2.0 (lähde ja päiväys näkyviin). NC-, ND- ja muuta SA-aineistoa tai maksullista ei ladata. Yksittäinen muu lataus vain omistajan kortilla, ei peliin. [R-11.5] [R-11.1] [P-261116-6] [P-261123-64] [P-261124-26]
 2. Data (kartat, datalinssit) saa olla ODbL tai CC BY-SA, johdettu samalla lisenssillä; NC ei koskaan. ODbL-johdettu taulukko omana tiedostonaan lähteen ja lisenssin osoitteen kanssa; ennen jakelua omien laitteiden ulkopuolelle se tai tekotapa maksutta julkisesti, myös pelkkinä malleina. [R-2.120]
 3. Lisenssi luetaan lähteen rajapinnasta tai kuvauksesta, ei tunnisteesta; kuva katsotaan silmin. Uudelleenpakatusta alkuperäinen lähde. [R-11.1] [P-261107-1]
 4. Tekijä ja lisenssi näkyvät teoskortissa tai lähdeluettelossa, ei tehtävänäkymissä. BY- ja BY-SA-aineistosta kirjataan tekijä, teos, lisenssi ja linkki; muokattu BY-SA-kuva jaetaan samalla lisenssillä. [R-11.1] [R-11.5] [P-261113-13]
@@ -21,6 +21,5 @@ EI VIKA:
 - Wikimedian rajapintahaku, vaikka robots.txt kieltää /w/.
 
 TEKOTAPA:
-- Lähdeluettelo: paketin LAHTEET.md; tarkistus vie-paketti.sh --kuiva.
-- OSM: planeettaote peilistä ftp.fau.de.
-- Muut kortit: omistajan-kanssa (ostot), aaniluvat-ja-aaniportti, oikeudet-ja-ansainta.
+- Lähteet: LAHTEET.md, vie-paketti.sh --kuiva.
+- Muut kortit: omistajan-kanssa, aaniluvat-ja-aaniportti, oikeudet-ja-ansainta.
