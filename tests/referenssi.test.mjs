@@ -15,7 +15,7 @@ import { join } from 'node:path';
 // tools/referenssi.mjs tuo sharpin, joten sekin ladataan vasta, kun sharp löytyy.
 const sharp = await import('sharp').then((m) => m.default).catch(() => null);
 const {
-  luoKonteksti, lisaa, ehdota, tauluKomento, rinnakkain, asetaRuutu, lueTaulu, laskeK2K3, deltaE, kattavuus,
+  luoKonteksti, lisaa, ehdota, tauluKomento, rinnakkain, asetaRuutu, lueTaulu, laskeK2K3, deltaE, kattavuus, tauluMd,
   KUVAN_PITKA_SIVU, ARKIN_LEVEYS, ODOTUKSET_S,
 } = sharp ? await import('../tools/referenssi.mjs') : {};
 const testiSharpilla = (nimi, f) => test(nimi, { skip: sharp ? false : 'sharp puuttuu' }, f);
@@ -189,6 +189,13 @@ testiSharpilla('K2 ja K3 lasketaan kortista ja taulusta', () => {
   assert.match(laskeK2K3({ mitat: [], varit: [] }, null).k2, /EI VOITU LASKEA/);
   assert.ok(deltaE([0, 0, 0], [255, 255, 255]) > 90);
   assert.equal(Math.round(deltaE([10, 20, 30], [10, 20, 30])), 0);
+});
+
+testiSharpilla('TAULU.md näyttää hyväksynnän sekä merkkijonona (palautus.zsh) että oliona', () => {
+  const pohja = { taso: 'pariisi', laji: 'x', nimi: 'x', tuntomerkit: [], mitat: [], varit: [], kuluma: [], sijoitus: [], kuvat: [], ei_tiedeta: [] };
+  assert.match(tauluMd({ ...pohja, hyvaksytty: 'KK 24.11.2026' }), /hyväksytty: KK 24\.11\.2026\n/);
+  assert.match(tauluMd({ ...pohja, hyvaksytty: { kuka: 'KK', paiva: '24.11.2026' } }), /hyväksytty: KK 24\.11\.2026\n/);
+  assert.match(tauluMd({ ...pohja, hyvaksytty: null }), /hyväksytty: EI VIELÄ/);
 });
 
 testiSharpilla('kattavuus laskee hyväksytyt taulut kortin lajeja vasten', () => {
