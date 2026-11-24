@@ -341,9 +341,9 @@ export function skenaariorivi(taulu) {
   return `komento maassa ${p.lat} ${p.lon} ${p.suunta} ${p.nousu ?? 0} ${p.silma ?? 1.6}`;
 }
 
-function tauluMd(taulu) {
+export function tauluMd(taulu) {
   const l = [`# TAULU: ${taulu.taso}/${taulu.laji} — ${taulu.nimi}`, '',
-    `Suoja: ${taulu.suoja || '(ei merkitty)'} · hyväksytty: ${taulu.hyvaksytty ? `${taulu.hyvaksytty.kuka ?? 'KK'} ${taulu.hyvaksytty.paiva ?? ''}` : 'EI VIELÄ'}`, ''];
+    `Suoja: ${taulu.suoja || '(ei merkitty)'} · hyväksytty: ${taulu.hyvaksytty ? (typeof taulu.hyvaksytty === 'string' ? taulu.hyvaksytty : `${taulu.hyvaksytty.kuka ?? 'KK'} ${taulu.hyvaksytty.paiva ?? ''}`.trim()) : 'EI VIELÄ'}`, ''];
   l.push('## Tuntomerkit');
   for (const t of taulu.tuntomerkit) l.push(`- ${t.teksti} (${t.etaisyys_m ?? '?'} m${t.pakollinen ? ', pakollinen' : ''}${t.kuva ? `, kuva ${t.kuva}` : ''})`);
   l.push('', '## Mitat');
