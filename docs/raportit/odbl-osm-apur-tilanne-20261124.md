@@ -20,15 +20,15 @@ Tarkistettu: päärepo origin/main (julkinen), natiivirepo natiivi-backup/julkai
 | Työkalut: `tools/vesipinta/LUEMINUT.md` | krediittirivi ja "tiedostot ovat ODbL-johdannaistietokantoja (teko-ohje tässä)"; lähteet Geofabrik, osmdata | vesi, reitit, kohteet |
 
 ## Aukot (järjestys: velvoitteesta kevyempään)
-1. **Tarjous 4.6 puuttuu kokonaan.** Ei sivua eikä tekstiä "johdettu tietokanta / tekotapa saatavilla osoitteessa …". Ilmoitusteksti (`odbl-ilmoitus`) kertoo vain lisenssin. Pääreponen on julkinen, ja siellä ovat vesipinta-, reitti-, kohde-, tie- ja korkeustyökalut (`tools/vesipinta/*.mjs`, `tools/kartta/tee-tiet.mjs`, `tools/piirra-kaupunkikartta.mjs`): ne ovat tekotapa vesille, reiteille ja teille, mutta tuloksia ei ole tarjolla eikä tekotavan osoitetta kerrota pelaajalle.
+1. **Tarjous 4.6 puuttuu kokonaan.** Ei sivua eikä tekstiä "johdettu tietokanta / tekotapa saatavilla osoitteessa …". Ilmoitusteksti (`odbl-ilmoitus`) kertoo vain lisenssin. Päärepo on julkinen, ja siellä ovat vesipinta-, reitti-, kohde-, tie- ja korkeustyökalut (`tools/vesipinta/*.mjs`, `tools/kartta/tee-tiet.mjs`, `tools/piirra-kaupunkikartta.mjs`): ne ovat tekotapa vesille, reiteille ja teille, mutta tuloksia ei ole tarjolla eikä tekotavan osoitetta kerrota pelaajalle.
 2. **Talojen, ympäristön ja siltojen tekotapa ei ole julkisessa reposessa.** Natiivirepo on yksityinen; Tietoja.cs viittaa työkaluun `natiiviseppa/pariisi-talot/tee-palat.py` (ei löytynyt `/Users/Shared/Claude`-puusta hakusyvyydellä 5) ja KS:n K2-työkaluun ja `sillat.py`:hin. Ne tuottavat pakettiin lähtevät `ymparisto/*.json`, `sillat/*.json` ja ämpärin talot. Tarjous vaatii joko taulukot tai tekotavan julkisesti.
 3. **Apur: ei mainintaa, ei taulukkoa vielä.** Pelissä ei ole yhtään Apur-riviä (`Tietoja.cs`, `ui.fi.json`); KK:n 14.12 ehdot: maininta "Données: Apur, Emprises bâties Paris (MAJ 29.7.2025), licence ODbL" lähdeluetteloon ja pelin tietosivulle ennen ensimmäistä Apur-taulukkoa; taulukko omana erillisenä tiedostona (4.5 a); tarjous samalla kuin OSM:n.
 4. **Pieni:** `Kadonneet/pariisi.json` mainitsee OSM-relaatiot (mitattu OSM:n Palais de Chaillot'n pohjasta) mutta ei ODbL-lisenssiriviä tiedostossa; muissa johdetuissa tiedostoissa rivi on.
-5. **Pieni:** lähdeluettelo ei nimeä Geofabrikia eikä osmdataa, vaikka vesipinta käyttää niitä (LUEMINUT.md kyllä); ODbL ei vaadi, mutta paluuttaa tekotavan jäljitettävyyden.
+5. **Pieni:** lähdeluettelo ei nimeä Geofabrikia eikä osmdataa, vaikka vesipinta käyttää niitä (LUEMINUT.md kyllä); ODbL ei vaadi, mutta parantaa tekotavan jäljitettävyyden.
 
 ## Ehdotus (KK/PT päättävät; yksi pieni askel kerrallaan)
-a) Valitse tarjouksen paikka: pääreponen on jo julkinen → `docs/odbl/README.md` (lista johdetuista tiedostoista, lisenssi, linkki tekotapaan) tai pelin verkkosivun Lähteet-osa. Pelin `odbl-ilmoitus` saa lisälauseen osoitteesta.
-b) Tuo talojen, ympäristön ja siltojen tekotapa (tee-palat.py, K2, sillat.py ja liitos) julkiseen reposen `tools/`-kansioon tai kopioi ne tekotavaksi `docs/odbl/`-kansioon (natiivin tekijä: KS/NS; SK ei koske natiivirepoon).
+a) Valitse tarjouksen paikka: päärepo on jo julkinen → `docs/odbl/README.md` (lista johdetuista tiedostoista, lisenssi, linkki tekotapaan) tai pelin verkkosivun Lähteet-osa. Pelin `odbl-ilmoitus` saa lisälauseen osoitteesta.
+b) Tuo talojen, ympäristön ja siltojen tekotapa (tee-palat.py, K2, sillat.py ja liitos) julkiseen repon `tools/`-kansioon tai kopioi ne tekotavaksi `docs/odbl/`-kansioon (natiivin tekijä: KS/NS; SK ei koske natiivirepoon).
 c) Lisää Apur-maininta `Tietoja.cs`:ään ja web-lähteisiin samassa PR:ssä kuin ensimmäinen Apur-taulukko (KS).
 d) Lisää `Kadonneet/pariisi.json`:iin lisenssirivi (LAV/KS).
 e) Substantial-rajan tarkistus jää lakitiimille: OSM:n yhteisöohjeet eivät avautuneet (robots antoi 301).
