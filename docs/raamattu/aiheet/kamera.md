@@ -21,7 +21,7 @@ SÄÄNNÖT:
 16. Vanha kohtaus kirjastoon työlistan järjestyksessä. [P-261112-1]
 17. Pulun silmin -näkymä (laajakulma, linnun lento) kävelyssä; palat PS1–PS5 kävelyn ja ihmisten jälkeen. [P-261123-16]
 18. Kävelyn katse sormella vedon nopeuden mukaan: hidas 0,5 ×, tavallinen 0,6–0,85 ×, nopea 1,6 ×; perusveto ei nopeampi. [P-261124-32] [P-261124-38]
-19. Laskeutumisen tähtäin ruudulla: siirto napauttaen ja vierittäen, vahvista/peru Pulun palkissa, kelvoton kohta haalean punainen; suunnitelma: Suunnittelu. [P-261124-39]
+19. Laskutähtäin: napauta/vieritä, ✓/✗ palkissa, kelvoton haalean punainen; tarttuu katuun kerran, sitten korjautuu vain pieni ohinapautus. [P-261124-39] [P-261124-40]
 
 EI VIKA:
 - Kamera ei nyökkää kiihdyttäessä eikä jarruttaessa.
