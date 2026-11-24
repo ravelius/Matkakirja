@@ -3,13 +3,18 @@
 Suoja: vapaa (kaupan kangasmarkiisi, yleinen julkisivun varuste) · hyväksytty: EI VIELÄ
 
 ## Tuntomerkit
-- kallistettu kangaskatos kaupan oven tai ikkunan yläpuolella, ulkonee seinästä noin 1,5-2,5 m (30 m, pakollinen)
-- kangas yksivärinen (turkoosi k1, punainen/oranssi k2) tai raidallinen, kirkas väri verrattuna harmaaseen julkisivuun (30 m, pakollinen)
-- etureunassa suora lieve (volangi) ja usein kauppanimi tai kirjaimia kankaassa (10 m, pakollinen)
-- metallinen kehikko ja tukivarret kiinnittävät markiisin seinään; yläreunassa seinää vasten teräspalkki (3 m)
+- kallistettu kangaskatos kaupan oven tai ikkunan yläpuolella; kaupan markiisi ulkonee seinästä noin 1,5 m, kahvilan terassimarkiisi noin 3 m (k2, k3; A-arvio, ei virallista lukua) (30 m, pakollinen)
+- kangas yksivärinen: kirkas turkoosi (k1), punainen tai oranssi (k2) tai vaalea kermanvalkoinen (k3), selvästi erottuva harmaaseen julkisivuun nähden (30 m, pakollinen)
+- etureunassa lieve (volangi), suora (k1, k2) tai aaltoileva ja reunustettu (k3); kankaassa usein kirjaimia tai nimi (pelissä keksitty nimi, ei kuvien oikeita) (10 m, pakollinen)
+- kahvilan markiisin sivukappale (kulmassa tai päässä) roikkuu etulieveen nähden kohtisuoraan ja voi kantaa tekstiä (k2, La Consigne vasen pää) (10 m)
+- metallinen kehikko ja tukivarret kiinnittävät markiisin seinään; yläreunassa seinää vasten teräspalkki (ei selvästi näkyvissä yhdessäkään kuvassa) (3 m)
 - markiisi ulottuu usein koko julkisivun leveydelle, vierekkäisissä kaupoissa eri värit (30 m)
 
 ## Mitat
+- kaupan markiisin ulottuma seinästä: 1.5 m — A: arvio k2:n punaisesta kauppamarkiisista (sivusta: ulottuma ≈ oven leveys ≈ 1–1,5 m, mittakaavana ovi ~0,9 m ja ihmiset); vaihteluväli 1–2 m; k1 edestä, syvyys ei näy; virallista lukua ei haettu
+- kahvilan terassimarkiisin ulottuma seinästä: 3 m — A: arvio k2:n La Consigne ja k3:n Café de Flore; kattaa pöytärivin ja tuolit (pöytä+tuoli ≈ 1,2 m) kahdelta riviltä ≈ 2,5 m + kulkutila; vaihteluväli 2,5–3,5 m; virallista lukua ei haettu
+- alareunan korkeus maasta: 2.4 m — A: k1 ≈ 2,0–2,3 m (puuovi ~2,5 m mittakaavana), k3 ≈ 2,5–2,8 m (istuva ihminen mittakaavana); vaihteluväli 2,0–2,8 m
+- etulieveen (volangin) korkeus: 0.3 m — A: arvio k3:n lievekaistasta (kirjainten korkeus ~0,2 m + reunus); vaihteluväli 0,2–0,4 m
 
 ## Värit
 - turkoosi (k1): #3cd5db — A: otos k1:stä (kirkas aurinko; todellinen sävy tummempi)
@@ -21,7 +26,7 @@ Suoja: vapaa (kaupan kangasmarkiisi, yleinen julkisivun varuste) · hyväksytty:
 - reunan voldit väsyneet
 
 ## Sijoitus
-- kaupan tai kahvilan oven ja ikkunan yläpuolelle ensimmäiseen kerrokseen, alareuna noin 2,2-2,8 m maasta, yli jalkakäytävän — A: k1, k2
+- kaupan tai kahvilan oven ja ikkunan yläpuolelle ensimmäiseen kerrokseen, alareuna noin 2,0-2,8 m maasta, yli jalkakäytävän — A: k1, k2, k3
 
 ## Valokuvat
 - k1 (edestä): Daniel X. O'Neil from USA · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Cremerie_du_Panth%C3%A9on,_Paris_23_July_2015.jpg
@@ -29,7 +34,8 @@ Suoja: vapaa (kaupan kangasmarkiisi, yleinen julkisivun varuste) · hyväksytty:
 - k3 (kadulla-10): Dinkum · CC0 · https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore_-_Boulevard_Saint-Germain.JPG
 
 ## Ei tiedetä
-- markiisin ulottuma ja korkeus (virallista lukua ei haettu)
+- markiisin ulottuma: virallista lukua (Pariisin terassi- ja markiisisääntö, Règlement des étalages et terrasses) ei haettu; luvut ovat A-arvioita kuvista
+- tukivarret ja kehikko: eivät näy selvästi kuvissa; sivu- tai alakulmakuva puuttuu
 - kuvissa värit voivat poiketa auringon takia
 
 ## Pelipaikka

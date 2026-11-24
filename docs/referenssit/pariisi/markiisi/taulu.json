@@ -5,22 +5,27 @@
   "suoja": "vapaa (kaupan kangasmarkiisi, yleinen julkisivun varuste)",
   "tuntomerkit": [
     {
-      "teksti": "kallistettu kangaskatos kaupan oven tai ikkunan yläpuolella, ulkonee seinästä noin 1,5-2,5 m",
+      "teksti": "kallistettu kangaskatos kaupan oven tai ikkunan yläpuolella; kaupan markiisi ulkonee seinästä noin 1,5 m, kahvilan terassimarkiisi noin 3 m (k2, k3; A-arvio, ei virallista lukua)",
       "etaisyys_m": 30,
       "pakollinen": true
     },
     {
-      "teksti": "kangas yksivärinen (turkoosi k1, punainen/oranssi k2) tai raidallinen, kirkas väri verrattuna harmaaseen julkisivuun",
+      "teksti": "kangas yksivärinen: kirkas turkoosi (k1), punainen tai oranssi (k2) tai vaalea kermanvalkoinen (k3), selvästi erottuva harmaaseen julkisivuun nähden",
       "etaisyys_m": 30,
       "pakollinen": true
     },
     {
-      "teksti": "etureunassa suora lieve (volangi) ja usein kauppanimi tai kirjaimia kankaassa",
+      "teksti": "etureunassa lieve (volangi), suora (k1, k2) tai aaltoileva ja reunustettu (k3); kankaassa usein kirjaimia tai nimi (pelissä keksitty nimi, ei kuvien oikeita)",
       "etaisyys_m": 10,
       "pakollinen": true
     },
     {
-      "teksti": "metallinen kehikko ja tukivarret kiinnittävät markiisin seinään; yläreunassa seinää vasten teräspalkki",
+      "teksti": "kahvilan markiisin sivukappale (kulmassa tai päässä) roikkuu etulieveen nähden kohtisuoraan ja voi kantaa tekstiä (k2, La Consigne vasen pää)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "metallinen kehikko ja tukivarret kiinnittävät markiisin seinään; yläreunassa seinää vasten teräspalkki (ei selvästi näkyvissä yhdessäkään kuvassa)",
       "etaisyys_m": 3,
       "pakollinen": false
     },
@@ -30,7 +35,32 @@
       "pakollinen": false
     }
   ],
-  "mitat": [],
+  "mitat": [
+    {
+      "nimi": "kaupan markiisin ulottuma seinästä",
+      "arvo": 1.5,
+      "yksikko": "m",
+      "lahde": "A: arvio k2:n punaisesta kauppamarkiisista (sivusta: ulottuma ≈ oven leveys ≈ 1–1,5 m, mittakaavana ovi ~0,9 m ja ihmiset); vaihteluväli 1–2 m; k1 edestä, syvyys ei näy; virallista lukua ei haettu"
+    },
+    {
+      "nimi": "kahvilan terassimarkiisin ulottuma seinästä",
+      "arvo": 3,
+      "yksikko": "m",
+      "lahde": "A: arvio k2:n La Consigne ja k3:n Café de Flore; kattaa pöytärivin ja tuolit (pöytä+tuoli ≈ 1,2 m) kahdelta riviltä ≈ 2,5 m + kulkutila; vaihteluväli 2,5–3,5 m; virallista lukua ei haettu"
+    },
+    {
+      "nimi": "alareunan korkeus maasta",
+      "arvo": 2.4,
+      "yksikko": "m",
+      "lahde": "A: k1 ≈ 2,0–2,3 m (puuovi ~2,5 m mittakaavana), k3 ≈ 2,5–2,8 m (istuva ihminen mittakaavana); vaihteluväli 2,0–2,8 m"
+    },
+    {
+      "nimi": "etulieveen (volangin) korkeus",
+      "arvo": 0.3,
+      "yksikko": "m",
+      "lahde": "A: arvio k3:n lievekaistasta (kirjainten korkeus ~0,2 m + reunus); vaihteluväli 0,2–0,4 m"
+    }
+  ],
   "varit": [
     {
       "nimi": "turkoosi (k1)",
@@ -54,8 +84,8 @@
   ],
   "sijoitus": [
     {
-      "saanto": "kaupan tai kahvilan oven ja ikkunan yläpuolelle ensimmäiseen kerrokseen, alareuna noin 2,2-2,8 m maasta, yli jalkakäytävän",
-      "lahde": "A: k1, k2"
+      "saanto": "kaupan tai kahvilan oven ja ikkunan yläpuolelle ensimmäiseen kerrokseen, alareuna noin 2,0-2,8 m maasta, yli jalkakäytävän",
+      "lahde": "A: k1, k2, k3"
     }
   ],
   "kuvat": [
@@ -114,7 +144,12 @@
       "haettu": "2026-11-23",
       "sha256": "ab4210039a8ca1a2fe01b9d8772d15451f9b65391ac64b1c79a627ef34f23cdc",
       "kuvausetaisyys_m": null,
-      "kohteen_ruutu": null,
+      "kohteen_ruutu": {
+        "x": 40,
+        "y": 520,
+        "w": 1520,
+        "h": 200
+      },
       "paikka": null,
       "suunta": null,
       "leveys": 1600,
@@ -128,7 +163,8 @@
     "vari": {}
   },
   "ei_tiedeta": [
-    "markiisin ulottuma ja korkeus (virallista lukua ei haettu)",
+    "markiisin ulottuma: virallista lukua (Pariisin terassi- ja markiisisääntö, Règlement des étalages et terrasses) ei haettu; luvut ovat A-arvioita kuvista",
+    "tukivarret ja kehikko: eivät näy selvästi kuvissa; sivu- tai alakulmakuva puuttuu",
     "kuvissa värit voivat poiketa auringon takia"
   ],
   "hyvaksytty": null
