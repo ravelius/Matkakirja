@@ -1,6 +1,6 @@
 # kertojaaanet · vastuu ÄÄ · tarkistettu 12.11.2026
 
-TAVOITE: Äänet ovat tuttuja ja pysyviä: isoisä kertoo omat tekstinsä, William lukee muut ja Pulu vastaa lyhyesti. Puhe on selvää suomea.
+TAVOITE: Äänet ovat tuttuja ja pysyviä: isoisä kertoo omat tekstinsä, William lukee muut rauhallisesti ja Pulu vastaa lyhyesti. Puhe on selvää suomea.
 
 SÄÄNNÖT:
 1. Isoisän tekstit (saapumiset, kohtaamiset, aarteet, matkakirjan luennat) lukee Viisas Kertoja mallilla eleven_v3. [R-5.7] [R-5.22]
