@@ -17,4 +17,5 @@ EI VIKA:
 
 TEKOTAPA:
 - Kaupungit yleensä: kortti kaupungit.
+- OSM: planeettaote peilistä ftp.fau.de.
 - Siltapakettien suunnitelma: scratchpad/keskustelukanava/suunnitelmat/20261121-siltapaketit-eurooppa.md.
