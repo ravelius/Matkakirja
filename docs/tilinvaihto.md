@@ -164,7 +164,7 @@ jokaisen PUUTE-rivin. Samat sessiot jatkavat (14.55) → tarkistus vahvistaa, et
 Tulos KK:lle yhdellä rivillä ("Tilinvaihdon tarkistus: N puutetta korjattu, 0 jäljellä"). Työ jatkuu vasta, kun paluu on 0.
 
 ## 8. Lopuksi
-`node tools/tyotavat/tilinvaihto-valmis.mjs` (paluu 0 = valmis): osoitekirjan id:t elossa sovelluksen sessiotiedostoista (tili,
+`node tools/tyotavat/tilinvaihto-valmis.mjs --ajastukset <asennussivun-kunto-id>,<kuntotarkastus-id>,<simu-yosiivous-id>` (tunnukset `list_scheduled_tasks`ista, kohta 0.5; KK:N PÄÄTÖS 24.11.2026 08.59: kuittaus pakollinen, puuttuva ajastus = paluu 1) (paluu 0 = valmis): osoitekirjan id:t elossa sovelluksen sessiotiedostoista (tili,
 ei arkistoitu, malli ja effort kuten osoitekirjassa, lupatila ja RC tiedoksi), peili ajan tasalla, aloitusviestit olemassa, vanhoja
 id:itä ei jäljellä. OHJEIDEN KOE (Raamattu 7.47 ja 12.23 kohta 18): PT ajaa
 kokeen tuoreella Sonnet-ali-agentilla, joka lukee vain CLAUDE.md:n ja PT:n 7.47-rivin ja vastaa PT:n kysymyslistaan

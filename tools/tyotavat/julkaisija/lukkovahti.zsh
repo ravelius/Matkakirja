@@ -7,7 +7,12 @@ exec </dev/null
 J=/Users/Shared/Claude/julkaisija-tyokalut/jono-20261103-ilta.txt; A=/tmp/lukko-arkisto
 mkdir -p $A
 typeset -A epaily
+# JU 23.11. (KK:N PÄÄTÖS 11.57): SEIS-pidon raukeamisen hälytys (seis-tarkistus.zsh, koe seis-tarkistus-koe.zsh)
+source /Users/Shared/Claude/julkaisija-tyokalut/seis-tarkistus.zsh
 while true; do
+  for h in ${(f)"$(seis_tarkista /Users/Shared/Claude/julkaisija-tyokalut)"}; do
+    print -r -- "$(date +%H.%M) KK-HÄLYTYS SEIS RAUKESI: ${h#HALYTYS } on JARJESTYS.txt:n 1. rivi, mutta YKSIN-merkki > 2 min vanha (pitosilmukka kuollut?) → ajot voivat alkaa; JU uusii pidon tai purkaa" >> $J
+  done
   for d in /tmp/*.lukko(N/); do
     [[ -f $d/pid ]] || continue
     p=$(<$d/pid); [[ $p == <-> ]] || continue

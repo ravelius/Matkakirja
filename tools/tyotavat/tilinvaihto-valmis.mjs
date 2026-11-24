@@ -129,5 +129,25 @@ const PORTTI_LOKI = process.env.PORTTI_LOKI || '/Users/Shared/Claude/julkaisija-
   else console.log(`Junasanan portti: ${js[js.length - 1]}.`);
 }
 
+// 7) Ajastukset (KK:N PÄÄTÖS 24.11.2026 08.59: tilinvaihto 24.11. jätti kaksi kolmesta luomatta; tilinvaihto.md 0.5).
+// Skripti ei näe tilin ajastuksia, joten PT antaa kuittauksen list_scheduled_tasksin tunnuksista:
+//   --ajastukset <asennussivun-kunto-id>,<kuntotarkastus-id>,<simu-yosiivous-id>
+// Ilman kuittausta tai puuttuvalla ajastuksella paluu 1.
+{
+  const TARVITAAN = ['matkakirja-asennussivun-kunto', 'matkakirja-kuntotarkastus', 'matkakirja-simu-yosiivous'];
+  const AJ = join(homedir(), '.claude/scheduled-tasks');
+  const i = process.argv.indexOf('--ajastukset');
+  const annetut = i > 0 && process.argv[i + 1] ? process.argv[i + 1].split(',').map((s) => s.trim()).filter(Boolean) : [];
+  if (!annetut.length) huom(`ajastukset kuittaamatta: aja list_scheduled_tasks ja anna --ajastukset ${TARVITAAN.map((t) => `<${t}-id>`).join(',')}`);
+  else {
+    for (const t of TARVITAAN) {
+      const id = annetut.find((a) => a === t || a.startsWith(`${t}-`));
+      if (!id) huom(`ajastus puuttuu kuittauksesta: ${t} (luo kehotteella tools/kunto/ajastukset/ tai tools/levy/)`);
+      else if (!existsSync(join(AJ, id, 'SKILL.md'))) huom(`ajastus ${id}: ${AJ}/${id}/SKILL.md puuttuu`);
+      else console.log(`Ajastus: ${id}.`);
+    }
+  }
+}
+
 console.log(puutteet.length ? `\nTILINVAIHTO EI VALMIS: ${puutteet.length} puutetta.` : '\nTilinvaihto valmis.');
 process.exit(puutteet.length ? 1 : 0);
