@@ -5,7 +5,7 @@
   "suoja": "vapaa (kaupan kangasmarkiisi, yleinen julkisivun varuste)",
   "tuntomerkit": [
     {
-      "teksti": "kallistettu kangaskatos kaupan oven tai ikkunan yläpuolella; kaupan markiisi ulkonee seinästä noin 1,5 m, kahvilan terassimarkiisi noin 3 m (k2, k3; A-arvio, ei virallista lukua)",
+      "teksti": "kallistettu kangaskatos kaupan oven tai ikkunan yläpuolella; kaupan markiisi ulkonee seinästä noin 1,5 m, kahvilan terassimarkiisi noin 3 m (kauppa k1, kahvila k2 ja k3; A-arvio, ei virallista lukua)",
       "etaisyys_m": 30,
       "pakollinen": true
     },
@@ -40,7 +40,7 @@
       "nimi": "kaupan markiisin ulottuma seinästä",
       "arvo": 1.5,
       "yksikko": "m",
-      "lahde": "A: arvio k2:n punaisesta kauppamarkiisista (sivusta: ulottuma ≈ oven leveys ≈ 1–1,5 m, mittakaavana ovi ~0,9 m ja ihmiset); vaihteluväli 1–2 m; k1 edestä, syvyys ei näy; virallista lukua ei haettu"
+      "lahde": "A: arvio k1:n kauppamarkiisista (Cremerie du Panthéon): hedelmäkojun pöytä (≈ 0,7 m) jää kokonaan katoksen alle ja lieve ylittää sen noin metrin, joten ulottuma ≈ 1,5 m (mittakaavana puuovi ≈ 0,9 m leveä); vaihteluväli 1–2 m; k1 edestä, syvyys ei suoraan näy; k2:n punainen markiisi on kahvila (CAFE), ei kauppa; virallista lukua ei haettu"
     },
     {
       "nimi": "kahvilan terassimarkiisin ulottuma seinästä",
@@ -167,5 +167,5 @@
     "tukivarret ja kehikko: eivät näy selvästi kuvissa; sivu- tai alakulmakuva puuttuu",
     "kuvissa värit voivat poiketa auringon takia"
   ],
-  "hyvaksytty": null
+  "hyvaksytty": "KK 25.11.2026"
 }
