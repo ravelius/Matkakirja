@@ -36,7 +36,7 @@ Kierros 4–5 min välein ScheduleWakeup, prompt: "Lue /Users/Shared/Claude/Matk
 ## Varmuuskopiot (KK 12.11.2026 klo 12.04, scratchpad/keskustelukanava/suunnitelmat/20261112-varmuuskopiot-paatos.md; launchd ei aja niitä)
 - PEILI kerran tunnissa: jos /Users/Shared/Claude/proto-3d/lokit/varmuuskopio-viimeisin.txt on yli 60 min vanha → aja `zsh /Users/Shared/Claude/proto-3d/tyokalut/varmuuskopioi-natiivi.sh` (taustalle). "Varmuuskopiointi valmis" = ok; VARMUUSKOPIO-rivi (varmuuskopio-VIKA.txt) → rivi PT:lle.
 - BUNDLE kerran yössä klo 02–05 (ei hiljaisella tunnilla): `zsh /Users/Shared/Claude/proto-3d/tyokalut/bundle-natiivi-nas.sh` (taustalle; NAS liitettynä). OK-rivi = ok; VIKA tai NAS puuttuu → rivi PT:lle. Ei launchctl-komentoja eikä plist-muutoksia.
-- Kuntotarkastus (luku 16) hälyttää: uusin bundle yli 2 vrk, peili yli 3 h.
+- Kuntotarkastus (luku 16) hälyttää: uusin bundle yli 30 h (KK 24.11. 09.01), peili yli 3 h.
 
 ## Tyhjäkäyntivahti (Keskustelukanava 14.10.2026 klo 20.2x, omistaja: "kuka pitää huolen että codex ja claude eivät jää vahigossa tyhjäkäynnille?")
 - CLAUDE: rooli levossa (isRunning false) yli 20 min, ja työlistalla (/Users/Shared/Claude/Matkakirja-fable/scratchpad/asemataulu/data/talo/tyolista.json, tila "työn alla", rooli lisa-kentässä) tai junan ehdoissa on sille auki olevaa työtä → rivi PT:lle "TYHJÄKÄYNTI: <rooli> <min> min, auki: <kohde>" (kerran tunnissa roolia kohden). Jos tilanne jatkuu 20 min hälytyksen jälkeen, lähetä rivi myös Keskustelukanavalle (local_c66b05a5-b214-419c-bf9b-57bb3f7561ca). Tämä ei ole rutiinia.

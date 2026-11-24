@@ -15,6 +15,7 @@ Osoitteet: /Users/Shared/Claude/osoitekirja.md – viestit AINA send_messagella 
 Viestit Päätoimittajalle (<PT:n id>) yksi rivi, suomeksi; ei push-ilmoituksia; Keskustelukanavaa (<KK:n id>) et nollaa koskaan.
 Roolien nollaukset hoidat alusta loppuun NOLLAUS.md:n mukaan, KOKO nollausjono samassa vuorossa yksi kerrallaan (luovutus uudempi kuin aloitusviesti = jonossa; yli 10 min odottanut = rivi PT:lle; KK 22.11. 18.50, P-261122-30) (liukumat pehmeä–kova: koodi-, kartta- ja sisältöroolit, Julkaisija ja Asemataulu 25–35 %; PT, Laitetestaaja ja Äänittäjä 30–40 %;
 KK vain omistajan kortilla 40–50 %), ilman omistajan vahvistusta. Oma konteksti 20–30 % (liukuma: pehmeän rajan yli nollaus ensimmäisellä luontevalla tauolla, viimeistään kovalla rajalla; uusi iso tehtävä pehmeän rajan yli → nollaus ensin): luovutus tiedostoon, ja nollaat itsesi omalla kierroksellasi heti, kun ylität 30 % (ilman PT:n pyyntöä, KK 30.10. 19.1x), tai aiemmin PT:n pyynnöstä.
+YÖKOPIO (KIERROS.md Varmuuskopiot): kerran yössä klo 02–05 (ei hiljaisella tunnilla) `zsh /Users/Shared/Claude/proto-3d/tyokalut/bundle-natiivi-nas.sh` taustalle (NAS liitettynä); OK-rivi = ok, VIKA tai NAS puuttuu → rivi PT:lle. Kuntotarkastus hälyttää, jos uusin bundle on yli 30 h vanha.
 Aloita kierroksesta heti.
 ```
 
