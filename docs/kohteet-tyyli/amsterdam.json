@@ -1,0 +1,262 @@
+{
+  "kaupunki": "amsterdam",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Keskusrautatieasema",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "uusrenessanssi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1882,
+        "loppu": 1889,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Amsterdam Centraal station",
+          "osoite": "https://en.wikipedia.org/wiki/Amsterdam_Centraal_station",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It features a Gothic, Renaissance Revival station building",
+            "Construction works started in 1882.",
+            "On 15 October 1889, the station was officially opened"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Amsterdam Centraal. Tyyli: infobox 'style = NS' on liikennemerkintä, ei arkkitehtuurityyli; teksti 'Gothic, Renaissance Revival station building' ja 'Gothic/Renaissance Revival facade' -> gotiikka ja uusrenessanssi (Renaissance Revival). Valmistuminen: rakennustyöt alkoivat 1882, asema avattiin virallisesti 15.10.1889 (infobox 'opened' 1889). Ristiriita: teksti sanoo myös 'The station building was completed in 1884' mutta samalla sivulla työn viivästyneen 'by several years'; loppu 1889 avajaisvuosi. Laajennukset: itäsiipi purettu 1920, pohjoiskatos 1922, keskikatos 1996, jatkuva uudistus 1997 alkaen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Anne Frankin talo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1635,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Anne Frank House",
+          "osoite": "https://en.wikipedia.org/wiki/Anne_Frank_House",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "was built by Dirk van Delft in 1635",
+            "The canal-side façade dates from a renovation of 1740"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Prinsengracht 263 (Anne Frank House, 1600-luvun kanavatalo ja Achterhuis). Tyyli: infobox (Infobox museum) ja teksti eivät nimeä arkkitehtuurityyliä, joten tyyli null. Valmistuminen: talo (ja viereinen numero 265) 'built by Dirk van Delft in 1635'; kanavan puoleinen julkisivu on peräisin 1740 remontista (takasiipi purettiin silloin). Museo avattiin 3.5.1960 ja uusi kulmarakennus tuli 1990-luvun lopun hankkeessa. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kuninkaanpalatsi",
+      "tyyli": "hollantilainen-barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1648,
+        "loppu": 1656,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Royal Palace of Amsterdam",
+          "osoite": "https://en.wikipedia.org/wiki/Royal_Palace_of_Amsterdam",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "architectural_style = [[Dutch Baroque architecture]]",
+            "construction_start_date = 1648",
+            "It was completed in 1656"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Amsterdamin kuninkaanlinna (Royal Palace, entinen uusi kaupungintalo Damilla). Tyyli: infobox 'Dutch Baroque architecture' -> hollantilainen-barokki (lähteen sana Dutch Baroque; yleisempi tunnus olisi barokki). Valmistuminen: rakennustyö alkoi 1648 (infobox 'construction_start_date = 1648'; teksti: Jacob van Campen otti hankkeen haltuunsa 1648). Ristiriita lopussa: infobox 'completion_date = 1665' ja 'inauguration_date = 20 July 1655', teksti 'It was completed in 1656' ja kaupungintalo avattiin 29.7.1655; loppu 1656 tekstin mukaan, infoboxin 1665 mainittu ristiriitana. Linnaksi 1808. Remontti 2005–2009. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Rembrandtin talo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1606,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Rembrandt House Museum",
+          "osoite": "https://en.wikipedia.org/wiki/Rembrandt_House_Museum",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The house was built around 1606 and was renovated around 1627",
+            "Between 1907 and 1911 the house was restored by Karel de Bazel."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Rembrandthuis (Jodenbreestraat 4). Tyyli: infobox (Infobox museum) ja teksti eivät nimeä arkkitehtuurityyliä, joten tyyli null. Valmistuminen: talo 'built around 1606' (likimääräinen), kunnostettu 'around 1627' (mahdollisesti Jacob van Campenin valvonnassa). Museo avattiin 10.6.1911 Karel de Bazelin 1907–1911 restauroinnin jälkeen; talo suunniteltiin uudelleen 1900-luvulla 1656 inventaarion pohjalta. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Rijksmuseum",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1876,
+        "loppu": 1885,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Rijksmuseum",
+          "osoite": "https://en.wikipedia.org/wiki/Rijksmuseum",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The design was a combination of gothic and renaissance elements.",
+            "The construction began on 1 October 1876.",
+            "The museum was opened at its new location on 13 July 1885."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Rijksmuseumin nykyinen päärakennus (Pierre Cuypers), ei museon aiempia sijainteja. Tyyli: infobox ei anna tyyliä; teksti 'combination of gothic and renaissance elements' -> gotiikka ja renessanssi (sivu ei käytä sanoja neogoottilainen tai uusrenessanssi). Valmistuminen: rakentaminen alkoi 1.10.1876 ja museo avattiin uudessa rakennuksessa 13.7.1885. Myöhemmin: 1890 uusi siipi (fragment building), 1906 Yövartio-salin uudistus, 1960-luvun muutokset, kymmenvuotinen kunnostus (ensin Cruz ja Ortiz), päärakennus avattiin uudelleen 13.4.2013. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Haringpakkerstoren",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivua ei löytynyt en-Wikipediasta (tiedoston vastaus: sivu 'missing'; nl-sivu on olemassa mutta sitä ei haettu). Kaikki kentät null, ei sitaatteja. Tyylilajitiedosto puuttuu. Sivua ei löytynyt en-Wikipediasta: luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Waag op de Dam",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Waag, Amsterdam",
+          "osoite": "https://en.wikipedia.org/wiki/Waag,_Amsterdam",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "This new weigh house was needed to relieve the Waag op de Dam",
+            "Originally, the building was one of the gates in the city wall"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: sivu Waag, Amsterdam koskee Nieuwmarktin Waagia (Pyhän Antoniuksen portti, 1400-luvun rakennus), ei Damin punnitushuonetta. Sivu mainitsee Damin rakennuksen vain yhdellä lauseella ('the Waag op de Dam, the original weigh house on Dam square, which had become too small'); tyyliä, valmistumisvuotta tai purkuvuotta ei anneta, joten kaikki null. Nieuwmarktin Waagin tiedot (portti 1488 tai jo 1425, punnitushuone 1617) eivät koske pelin kohdetta. Huomio: samassa tehtävässä oleva Royal Palace -sivu (tiedosto amsterdam-vanha-raatihuone-en.json) sanoo kuningas Louisin määränneen vanhan punnitushuoneen purettavaksi 1808, mutta tätä en ole kirjannut tämän rivin kenttiin. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Paleis voor Volksvlijt",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": 1859,
+        "loppu": 1864,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1929,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Paleis voor Volksvlijt",
+          "osoite": "https://en.wikipedia.org/wiki/Paleis_voor_Volksvlijt",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The building was constructed between 1859 and 1864.",
+            "A fire destroyed the Palace on the night of April 17, 1929."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Paleis voor Volksvlijt (Cornelis Outshoorn). Tyyli: sivu sanoo vain, että rakennus oli 'inspired by the Crystal Palace in London'; tyylilajia ei nimetä, joten tyyli null. Valmistuminen: 'constructed between 1859 and 1864' (rakennustyö aloitettiin 7.9.1859, avattiin 16.8.1864). Tuho: tulipalo 17.4.1929 tuhosi päärakennuksen, jota ei jälleenrakennettu; viereinen arcade-galleria säästyi ja purettiin 1960. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Vanha raatihuone",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": 1652,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Royal Palace of Amsterdam",
+          "osoite": "https://en.wikipedia.org/wiki/Royal_Palace_of_Amsterdam",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "even before the old one burned down in 1652",
+            "The old city hall was next to the Wisselbank"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: sivu on Royal Palace of Amsterdam; infobox (Dutch Baroque, 1648–1665) ja valmistumisvuodet koskevat uutta kaupungintaloa eli nykyistä palatsia, ei vanhaa raatihuonetta, joten niitä ei käytetty. Vanhasta raatihuoneesta sivu sanoo vain, että se oli Wisselbankin vieressä ja paloi: 'The fire on 7 July 1652' (kaupungintalon aarrekammio) ja 'the old one burned down in 1652'. Tyyliä ja rakentamisvuosia ei anneta -> null. Purettu = palovuosi 1652. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

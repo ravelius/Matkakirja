@@ -1,0 +1,186 @@
+{
+  "kaupunki": "krakova",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Barbakaani",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1498,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Kraków Barbican",
+          "osoite": "https://en.wikipedia.org/wiki/Kraków_Barbican",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Gothic-style barbican, built around 1498",
+            "| established      = 1498"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'The Gothic-style barbican' (teksti); infoboxissa ei tyyliä. Valmistuminen: teksti 'built around 1498', infobox (museo) established 1498; vuosi on 'noin'. Rakennusajan alkua ei anneta. Tarkistettiin barbakaani, ei kaupunginmuuri. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Collegium Maius",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1364,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Collegium Maius",
+          "osoite": "https://en.wikipedia.org/wiki/Collegium_Maius",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "| architectural_type = [[Polish Gothic]] manor",
+            "| completed          = 1364"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Polish Gothic manor' (infobox architectural_type); teksti: 'rebuilt in the late 15th century as a late-Gothic structure'. Valmistuminen: infobox completed 1364; teksti sanoo vain 'dating back to the 14th century' ja uudelleenrakennettu 1400-luvun lopulla (vuotta ei anneta), restauroitu 1949–1964 'original look from before 1840'. Infoboxin vuosi 1364 ja teksti eivät täsmää tarkasti, siksi väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Mariankirkko",
+      "tyyli": "gotiikka",
+      "ala": "tiiligotiikka",
+      "tyyli2": "barokki",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1221,
+        "loppu": 1397,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St. Mary's Basilica, Kraków",
+          "osoite": "https://en.wikipedia.org/wiki/St._Mary's_Basilica,_Kraków",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "| architectural_type = [[Polish Gothic architecture|Polish Brick Gothic]]",
+            "The main body of the church was completed in 1395–97"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Polish Brick Gothic' (infobox architectural_type) ja teksti 'It is a Brick Gothic church', 'Polish Gothic architecture'. Tyyli2: 1700-luvun sisätilat 'late Baroque style' (teksti); lisäksi 1887–1891 'neo-Gothic design' (vain tähän). Valmistuminen: perustettu 1221–22, tuhottu, uusi varhaisgoottilainen kirkko 1290–1300, uudelleenrakennus 1355–1365, rungon valmistuminen 1395–97 (holvi); sivukappelit lisättiin 1400-luvun alkupuoliskolla. Infobox sanoo completed 1347, mikä on ristiriidassa tekstin kanssa; väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Wawelin linna",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": "gotiikka",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1536,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Wawel Castle",
+          "osoite": "https://en.wikipedia.org/wiki/Wawel_Castle",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "took the decision to rebuild in the Renaissance style",
+            "from 1507 to 1536, Sigismund rebuilt the royal residence"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: infobox architecture luettelee Romanesque, Gothic, Renaissance ja Early Baroque (tässä järjestyksessä); leipätekstissä Renaissance mainitaan useimmin ('a Polish Renaissance courtyard', 'rebuild in the Renaissance style'), sen jälkeen Gothic ('had a Gothic castle erected'); siksi renessanssi tyyli ja gotiikka tyyli2, romaaninen ja varhaisbarokki vain tähän. Tarkistettiin linna (kuninkaallinen asuinrakennus), ei kukkula. Valmistuminen: infobox built 13th and 14th centuries ja teksti 'current castle was built in the 14th century' (ei vuotta), goottilainen linna Kasimir III:n aikana; renessanssirakennus 1507–1536. Palon 1595 jälkeinen Trevanon johtama uudelleenrakennus ilman vuotta. Alku null, loppu 1536. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kazimierz",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Kazimierz",
+          "osoite": "https://en.wikipedia.org/wiki/Kazimierz",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "declared the two western suburbs of Kraków to be a new town",
+            "Once gothic (relics of the 14th-century walls are preserved in the basement)"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä kaupunginosalle tyyliä (infoboxissa ei tyyliä); mainitsee yksittäisiä 'gothic temples' ja barokkikirkon (Skałka). Valmistumisvuotta ei anneta: sivu kertoo vain, että Kasimir III perusti kaupungin 27.3.1335 ja määräsi muurit 1362; perustaminen ei ole valmistuminen. Tarkistettiin kaupunginosa kokonaisuutena. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Wawel",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": "gotiikka",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 970,
+        "loppu": 1536,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Wawel Hill",
+          "osoite": "https://en.wikipedia.org/wiki/Wawel_Hill",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Some of Wawel's oldest stone buildings can be traced back to 970 CE",
+            "from 1507 to 1536, Sigismund rebuilt the royal residence"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: infobox architecture luettelee Romanesque, Gothic, Renaissance ja Early Baroque; leipätekstissä Renaissance (13 mainintaa) ja Gothic (8) ovat yleisimmät, siksi renessanssi tyyli ja gotiikka tyyli2; romaaninen ja barokki vain tähän. Tarkistettiin koko Wawelin kukkulan kompleksi (linna, katedraali, kappelit, tornit). Valmistuminen: alku 970 ('oldest stone buildings ... traced back to 970 CE'; infobox built 13th and 14th centuries ei sovi tähän); loppu 1536 = linnan renessanssiuudistus 1507–1536, viimeinen vuosiluvulla nimetty päärakennus. Sigismundin kappeli aloitettiin 1517 ja rakennettiin 16 vuotta (n. 1533); Trevanon johtama uudelleenrakennus palon 1595 jälkeen ilman vuotta; 1800-luvun sotilassairaalarakennukset ja Coat of Arms Gate eivät ole päärakennuksia. Väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

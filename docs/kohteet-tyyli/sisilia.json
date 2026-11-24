@@ -1,0 +1,133 @@
+{
+  "kaupunki": "sisilia",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Teatro Massimo",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1874,
+        "loppu": 1897,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Teatro Massimo",
+          "osoite": "https://en.wikipedia.org/wiki/Teatro_Massimo",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the exterior was designed in the high neoclassical style",
+            "Construction started on 12 January 1874",
+            "|opened        = 1897"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'high neoclassical style' (ulkopuoli) ja 'late-Renaissance style' (katsomo) tekstissä; infobox ei anna tyyliriviä. Valmistuminen: rakennus aloitettiin 12.1.1874, keskeytyi 1882–1890 ja vihittiin 16.5.1897 (infobox opened 1897); loppuvuodeksi otettu vihkimisvuosi 1897, sivu ei erikseen sano 'completed'. Teksti sanoo myös, että vihkiminen oli 22 vuotta peruskiven jälkeen, mikä viittaisi 1875, mutta rakentaminen alkoi 1874. Sulkeutui kunnostukseen 1974, avattiin uudelleen 1997. Tarkistettu koko oopperatalo. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Quattro Canti",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1608,
+        "loppu": 1630,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Quattro Canti",
+          "osoite": "https://en.wikipedia.org/wiki/Quattro_Canti",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "is a Baroque square in Palermo",
+            "laid out on the orders of the Spanish Viceroys between 1608 and 1620",
+            "The fountains were completed in 1630"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Baroque square' ja 'concave Baroque facades' (teksti; ei infoboxia). Valmistuminen: aukion suunnitelma toteutettiin 1608–1620 (Lasso ja Smiriglio); julkisivujen suihkukaivot valmistuivat 1630; espanjalaisten kuninkaiden patsaat veistettiin 1661–1663. Loppuvuodeksi valittu 1630 (julkisivujen suihkukaivot valmiit), siksi väli; patsaat 1663 jäävät huomiin. Tarkistettu aukio ja sen nelijulkisivuinen kokonaisuus. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Palermon katedraali",
+      "tyyli": "normannilainen",
+      "ala": null,
+      "tyyli2": "islamilainen",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1185,
+        "loppu": 1801,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palermo Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Palermo_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The church was erected in 1185 by Walter Ophamil",
+            "the work carried out over the two decades 1781 to 1801",
+            "characterized by the presence of different styles"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox architecture_style luettelee viisi: Norman, Islamic, Gothic, Baroque, Neoclassical; tekstissä gotiikka (länsiportaali, eteinen 'Gothic-Catalan style') ja 'present neoclassical appearance' (1781–1801). Tyyli = infoboxin ensimmäinen, tyyli2 toinen; loput (gotiikka, barokki, uusklassismi) vain huomissa. Valmistuminen: infobox groundbreaking 1185, completed 'in the Middle Ages but with subsequent additions until the eighteenth century'; nykyinen ulkoasu syntyi 1781–1801 Fugan ja Marvuglian johdolla (loppu 1801; ristiriita infoboxin kanssa, siksi väli). Tornien yläosat 1300–1400-luvuilla, eteinen noin 1465. Tarkistettu koko katedraali. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Normannien palatsi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": null,
+      "valmistui": {
+        "alku": 1072,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palazzo dei Normanni",
+          "osoite": "https://en.wikipedia.org/wiki/Palazzo_dei_Normanni",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Following the Norman conquest in 1072, the Normans built a new building",
+            "the best example of the Norman–Arab–Byzantine style that prevailed"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä itse palatsille tyyliä (infobox on UNESCO-kohde ilman tyylilajia); 'Norman–Arab–Byzantine style' koskee vain Cappella Palatinaa, ei koko palatsia, joten tyyli null. Valmistuminen: kompleksi, jossa on useita vaiheita: normannit rakensivat uuden linnan 1072 valloituksen jälkeen, kappeli 1130, Fountain Courtyard 1584 ja Maqueda Courtyard 1600; sivu sanoo, että suurin osa palatsia rakennettiin uudelleen aragonialaisaikana. Yhtä päärakennuksen valmistumisvuotta ei anneta, joten loppu null. Tarkistettu koko palatsikompleksi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

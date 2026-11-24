@@ -1,0 +1,242 @@
+{
+  "kaupunki": "venetsia",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "San Geminianon kirkko",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1505,
+        "loppu": 1557,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1807,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) San Geminiano, Venice",
+          "osoite": "https://en.wikipedia.org/wiki/San_Geminiano,_Venice",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "This church was a significant example of Venetian Renaissance architecture",
+            "| years_built       = 1505–1557"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Renaissance' (infobox style) ja tekstissä 'Venetian Renaissance architecture'. Valmistuminen: viimeinen jälleenrakennus alkoi 1505 ja valmistui 1557 (infobox years_built 1505–1557; Sansovino viimeisteli suunnitelman). Purku: infobox demolished 1807, teksti: purku alkoi 19.5.1807 (Napoleonin siiven tieltä). Tarkistettiin viimeinen 1500-luvun kirkkorakennus; sivun mukaan ensimmäinen kirkko perustettiin 500-luvulla ja se rakennettiin uudelleen useita kertoja. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Canal Grande",
+      "tyyli": "venetsialais-bysanttilainen",
+      "ala": null,
+      "tyyli2": "gotiikka",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Grand Canal (Venice)",
+          "osoite": "https://en.wikipedia.org/wiki/Grand_Canal_(Venice)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Byzantine art merged with previous elements resulting in a Venetian-Byzantine style",
+            "Venetian Gothic architecture found favor quite late"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Venetian-Byzantine style' ja 'Venetian Gothic architecture' (teksti, osiot rannan rakennusten tyyleistä; infoboxissa ei tyyliä). Sivu nimeää kanavan varren rakennusten tyylit järjestyksessä Venetian-Byzantine, Venetian Gothic, Renaissance, Venetian Baroque ja Neoclassical; kaksi ensimmäistä otettu, loput vain tähän. Kyseessä on kanava, ei yksittäinen rakennus: valmistumisvuotta ei anna; sivu sanoo vain, että yli 170 rakennuksesta useimmat ovat peräisin 1200–1700-luvuilta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "La Fenicen oopperatalo",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": "rokokoo",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1791,
+        "loppu": 1792,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) La Fenice",
+          "osoite": "https://en.wikipedia.org/wiki/La_Fenice",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Work began in 1791 and was completed just 18 months later, in April 1792.",
+            "proposed a neoclassical style building with 170 identical boxes"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'neoclassical style building' (Selvan alkuperäissuunnitelma) ja julkisivun 'colonnade in neo-classical style' (teksti). Sali: 1837 sisustus 'late-Empire luxury', nykyisen salin koristelu 'in a Rococo style' ja jälleenrakennus '19th-century style'; näistä rokokoo tyyli2, muut vain tähän. Valmistuminen: työ alkoi 1791 ja valmistui huhtikuussa 1792 (infobox opened 1792; avajaiset 16.5.1792). Tarkistettiin alkuperäinen talo (Selva); tulipalot 1836 ja 1996, jälleenrakennus 1837 (avattu 26.12.1837) ja uudelleenavaus 14.12.2003 (Aldo Rossi; sivu antaa myös marraskuun 2004 ensimmäisen oopperan). Purkua ei ole. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Rialton silta",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1588,
+        "loppu": 1591,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Rialto Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Rialto_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began in 1588 and was completed in 1591.",
+            "The present stone bridge is a single span designed by Antonio da Ponte"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: ei nimetä (infoboxissa design = stone arch bridge, joka on rakennetyyppi; teksti mainitsee vain hylättyjen ehdotusten 'Classical approach'). Valmistuminen: nykyisen kivisillan rakentaminen alkoi 1588 ja valmistui 1591 (infobox begin 1588, complete 1591). Sivu antaa aiemmalle ponttonisillalle vuodet 1173 ja 1181, ei otettu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pyhän Markuksen tori",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1172,
+        "loppu": 1813,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Piazza San Marco",
+          "osoite": "https://en.wikipedia.org/wiki/Piazza_San_Marco",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Great changes to the area came when Sebastiano Ziani was Doge (1172–78)",
+            "(the Napoleonic Wing) was built between 1810 and 1813"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä aukiolle tyyliä (infoboxissa ei tyyliä); yksittäisistä rakennuksista mainitaan mm. 'neo-classic' Palazzo Patriarcale ja 'Gothic' Doge's Palace, ei aukiota. Tarkistettiin aukio ja Piazzetta rajaavine julkisivuineen: aukio syntyi dogi Zianin aikana (1172–78), Procuratie Vecchie rakennettiin 1500-luvun alussa, Procuratie Nuove saatiin valmiiksi noin 1640 (Longhena) ja viimeisenä länsipään Ala Napoleonica rakennettiin 1810–1813. Alku 1172 on aukion synnyn aloitus, ei yksittäisen rakennuksen valmistuminen; väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "San Giorgio Maggiore",
+      "tyyli": "palladiolainen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1566,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) San Giorgio Maggiore",
+          "osoite": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "more specifically its Palladian church, is an important landmark",
+            "designed by Palladio and begun in 1566"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Palladian church' (teksti; infobox on saaren infobox, ei tyyliä). Sivu käsittelee saarta; kirkosta se kertoo vain 'designed by Palladio and begun in 1566'. Valmistumisvuotta ei anna, joten loppu null. Tarkistettiin saari ja sen kirkko; luostari perustettu 982 (ei kohteen rakennus). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Arsenaali",
+      "tyyli": "bysantti",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "bysantti",
+      "valmistui": {
+        "alku": 1104,
+        "loppu": 1320,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Venetian Arsenal",
+          "osoite": "https://en.wikipedia.org/wiki/Venetian_Arsenal",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Byzantine-style establishment may have existed as early as the 8th century",
+            "in 1320 the Arsenale Nuovo (Italian: New Arsenal) was built"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Byzantine-style establishment' (teksti, koskee varhaista laitosta) ja pääportista Porta Magna 'one of the first works of Venetian Renaissance architecture' (vain portti, rakennettu noin 1460); infoboxissa ei tyyliä. Valmistuminen: teksti: nykyisen rakenteen sanotaan yleensä alkaneen 1104, mutta 'there is no evidence for such a precise date' (infobox opened 1104); Arsenale Nuovo rakennettiin 1320, viimeinen nimetty laajennus (Porta Magna noin 1460 ja leijonat 1687 ovat portti ja koriste, eivät päärakennus). Napoleonin aikaan osia tuhottiin ja rakennettiin uudelleen, vuotta ei anneta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Dogen palatsi",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 810,
+        "loppu": 1510,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Doge's Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Doge's_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a palace built in Venetian Gothic style",
+            "with the Doge's apartments being completed by 1510"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'palace built in Venetian Gothic style' (teksti, ensimmäinen virke); infoboxissa ei tyyliä. Renessanssi: Antonio Rizzo 'would introduce the new Renaissance language' 1483 tulipalon jälkeen; lisäksi sivu mainitsee ground floorin 'Byzantine-Venetian architecture characteristics' ja 1577 jälkeen päätettiin 'respect the original Gothic style'. Valmistuminen: kompleksi; alku 810 (alkuperäinen palatsi 'originally built in 810', jäljettömiin; infobox established 810, reconstructed 1340), nykyinen goottilainen palatsi alkoi noin 1340, Piazzetta-siipi 1424 (Porta della Carta 1442), dogin asunnot siipi 'completed by 1510'; 1577 tulipalon jälkeiset työt päättyivät 1579–80 (korjausta). Väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

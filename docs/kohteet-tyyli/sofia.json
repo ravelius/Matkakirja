@@ -1,0 +1,214 @@
+{
+  "kaupunki": "sofia",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Mineraalikylpylä",
+      "tyyli": "wienin-secessio",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1915,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Sofia Central Mineral Baths",
+          "osoite": "https://en.wikipedia.org/wiki/Sofia_Central_Mineral_Baths",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed in the Vienna Secession style, but integrating typically Bulgarian",
+            "the building was completely finished after 2 more years"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'designed in the Vienna Secession style, but integrating typically Bulgarian, Byzantine and Eastern Orthodox ornamental elements' (teksti; infoboxia ei ole). Bysanttilainen ja ortodoksinen mainitaan koriste-elementteinä, ei tyylinä. Valmistuminen: suunnitelma 1904–1905, rakenteet valmiit 1908, kylpylä avattiin 13.5.1913 ja rakennus valmistui 'after 2 more years' avajaisten jälkeen eli 1915; väli, koska avajais- ja valmistumisvuosi eroavat. Pohjoissiipi vaurioitui toisessa maailmansodassa ja korjattiin. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Banja Bašin moskeija",
+      "tyyli": "ottomaani",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1566,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Banya Bashi Mosque",
+          "osoite": "https://en.wikipedia.org/wiki/Banya_Bashi_Mosque",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "| architecture_style    = [[Ottoman architecture|Ottoman]]",
+            "designed by the famous Ottoman architect Mimar Sinan and completed in 1566"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Ottoman' (infobox architecture_style, linkki Ottoman architecture). Valmistuminen: infobox completed 1566 ja teksti 'completed in 1566'; vuosi on yksiselitteinen, alkua ei anneta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Serdican areena",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Amphitheatre of Serdica",
+          "osoite": "https://en.wikipedia.org/wiki/Amphitheatre_of_Serdica",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The amphitheatre was built in the 3rd–4th century AD",
+            "|type = [[Roman amphitheatre]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä tyylilajia; infobox type = Roman amphitheatre on rakennustyyppi. Valmistuminen: sivu antaa vain ajan 3.–4. vuosisata (infobox built 3rd–4th century AD; rakennettu kahdessa vaiheessa Diocletianuksen ja Konstantinus Suuren aikana, 'late 3rd and early 4th century CE'); vuosilukua ei anneta, joten null. Näyttämörakennus 2.–3. vuosisadalta on aiempi rakennus; areena hylättiin 400-luvulle mennessä (purkuvuotta ei). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pyhän Yrjön rotunda",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "bysantti",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Church of St. George, Sofia",
+          "osoite": "https://en.wikipedia.org/wiki/Church_of_St._George,_Sofia",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Built in the early 4th century CE as Roman baths",
+            "is a late antique red brick rotunda in Sofia"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä tyylilajia; infobox architectural_type = Roman baths ja teksti 'late antique red brick rotunda' ovat rakennustyyppi ja aikakausi. Freskoista mainitaan 'Roman-Byzantine' (4. vuosisata), mikä ei ole rakennuksen tyyli. Valmistuminen: 'early 4th century CE' / infobox completed 4th century CE; vuosilukua ei anneta, joten null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Sofian katedraali",
+      "tyyli": "uusbysantti",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "bysantti",
+      "valmistui": {
+        "alku": 1882,
+        "loppu": 1912,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Alexander Nevsky Cathedral, Sofia",
+          "osoite": "https://en.wikipedia.org/wiki/Alexander_Nevsky_Cathedral,_Sofia",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Built in the Neo-Byzantine style",
+            "but most of it was built between 1904 and 1912"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Neo-Byzantine' (infobox style ja teksti 'Built in the Neo-Byzantine style'). Sivu ei sano sanaa historismi. Valmistuminen: perustuskivi 1882 (infobox groundbreaking 3 March 1882), pääosa rakennettu 1904–1912, infobox completed 1912; vihkiminen 12.9.1924. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Sofian yliopisto",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1924,
+        "loppu": 1934,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Sofia University",
+          "osoite": "https://en.wikipedia.org/wiki/Sofia_University",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the edifice of the university was constructed between 1924 and 1934",
+            "The foundation stone of Sofia University's new edifice was laid on 30 June 1924"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä rakennukselle tyyliä (infobox ei sisällä tyyliä); suunnittelija Henri Bréançon (kilpailu 1907). Valmistuminen: päärakennus rakennettiin 1924–1934, viralliset avajaiset 16.12.1934. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kansalliskulttuuripalatsi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1978,
+        "loppu": 1981,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) National Palace of Culture",
+          "osoite": "https://en.wikipedia.org/wiki/National_Palace_of_Culture",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "| built            = 1978–1981",
+            "It was opened on 31 March 1981"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä tyylilajia; teksti mainitsee vain sisätilojen 'unified visual style' (geometriset aiheet, tummat värit) ilman nimeä. Valmistuminen: infobox built 1978–1981, mutta infobox groundbreaking 1979 poikkeaa alusta; avattu 31.3.1981. Alku ristiriitainen, siksi väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

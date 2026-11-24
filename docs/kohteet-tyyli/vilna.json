@@ -1,0 +1,191 @@
+{
+  "kaupunki": "vilna",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Vilnan suuri synagoga",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": "barokki",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1630,
+        "loppu": 1633,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1957,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Great Synagogue of Vilna",
+          "osoite": "https://en.wikipedia.org/wiki/Great_Synagogue_of_Vilna",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Designed in the Renaissance and Baroque styles, the stone building was completed in 1633",
+            "groundbreaking        = 1630",
+            "ruins were demolished by 1957"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Vilnan suuri synagoga (tuhoutunut). Tyyli: infobox 'architecture_style' Renaissance ja Baroque (teksti: 'Designed in the Renaissance and Baroque styles') -> renessanssi, barokki; sisätila uudistettiin 1700-luvun puolivälissä 'Italian Renaissance style' (Glaubitz). Valmistuminen: infobox 'groundbreaking = 1630', 'completed = 1633 (rebuild)'; paikalla oli aiemmin 1572 rakennettu synagoga. Tuho: natsit tuhosivat/ryöstivät ja polttivat 1941 (rakennus jäi katottomana pystyyn 1945), räjäytys 1947, jäänteet purettiin 1955–1957 (infobox date_destroyed circa 1955/1957); purettu = 1957 (lopullinen purku tekstin 'demolished by 1957' mukaan), sodan vauriovuosi 1941. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Gediminaksen torni",
+      "tyyli": "tiiligotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1409,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Gediminas' Tower",
+          "osoite": "https://en.wikipedia.org/wiki/Gediminas'_Tower",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "architecture         = [[Brick gothic]]",
+            "The first brick castle was completed in 1409 by Grand Duke Vytautas.",
+            "The three-floor tower was rebuilt in 1933 by Polish architect Jan Borowski."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Gediminaksen torni (Ylälinnan jäänne). Tyyli: infobox 'architecture = Brick gothic' -> tiiligotiikka. Valmistuminen: 'The first brick castle was completed in 1409' (infobox 'Brick castle: 1409'); alkuvuotta ei anneta (puulinnoitus 'c. 13th century'). Nykyinen kolmikerroksinen torni 'rebuilt in 1933' (infobox 'Restored: 1933'), joten nykyisen tornin ulkoasu on 1933; 1409 on tiililinnan valmistumisvuosi. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Vilnan tuomiokirkko",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": "gotiikka",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1783,
+        "loppu": 1801,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Vilnius Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Vilnius_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "years_built      = 1783–1801 (present Neoclassical form)",
+            "The Neoclassical architectural style cathedral has an elongated rectangular shape",
+            "completed in 1801 by architect Michał Szulc"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Vilnan tuomiokirkko nykymuodossaan. Tyyli: infobox 'style = Neoclassical, with Gothic, Renaissance and Baroque elements' -> uusklassismi päätyylinä; tyyli2 gotiikka (ensimmäinen elementeistä; renessanssi ja barokki vain huomissa, kirkon goottilainen ydin Vytautaksen ajalta ja Pyhän Kasimirin kappeli barokki 1623–1636 Tencalla). Valmistuminen: infobox 'years_built = 1783–1801 (present Neoclassical form)', teksti 'began in the early 1780s ... completed in 1801' (Gucevičius, Szulc). Aiemmat vaiheet: perustettu 1387, vihitty 1388, palot 1419, 1530, 1610. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pyhän Annan kirkko",
+      "tyyli": "myöhäisgotiikka",
+      "ala": null,
+      "tyyli2": "tiiligotiikka",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1495,
+        "loppu": 1500,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Church of St. Anne, Vilnius",
+          "osoite": "https://en.wikipedia.org/wiki/Church_of_St._Anne,_Vilnius",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "architecture_style    = [[Gothic Architecture|Late Gothic]] and [[Brick Gothic]]",
+            "It is a prominent example of both Flamboyant and Brick Gothic styles.",
+            "completed        = 1500"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Pyhän Annan kirkko Vilnassa (kirkkorakennus; erillinen uusgoottilainen kellotorni 1870-luvulta ei kuulu). Tyyli: infobox 'Late Gothic and Brick Gothic' -> myöhäisgotiikka ja tiiligotiikka; teksti nimeää julkisivun myös 'Flamboyant Gothic style' (liekkigotiikka) ja sisätilan 'Baroque style'. Valmistuminen: 'constructed ... in 1495–1500', infobox 'completed = 1500'. Myöhemmin: jälleenrakennus 1582, korjaus 1747, kunnostus 1902–1909 ja 2009. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Vilnan yliopisto",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Vilnius University",
+          "osoite": "https://en.wikipedia.org/wiki/Vilnius_University",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "developed a unique Vilnius Baroque style",
+            "The Central Library still works in the authentic 16th-century premises."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Vilnan yliopiston vanha kampus (old ensemble, noin 13 sisäpihaa, sivu on koko yliopiston). Tyyli: infobox ei anna arkkitehtuurityyliä; teksti mainitsee 'Baroque era' ja että arkkitehti Glaubitz 'developed a unique Vilnius Baroque style' korjatessaan yliopiston rakennuksia ja Pyhän Johanneksen kirkkoa, mutta ei sano kokonaisuuden tyyliä, joten tyyli null. Valmistuminen: sivu ei anna rakennusvuosia kokonaisuudelle; vain 'Observatory Courtyard ... dating back to the late 16th century', keskuskirjasto '16th-century premises' ja yliopiston perustaminen 1579 (ei rakennusvuosi). Päärakennuksia ei päivätä, joten alku ja loppu null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Aamuportti",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1503,
+        "loppu": 1514,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Gate of Dawn",
+          "osoite": "https://en.wikipedia.org/wiki/Gate_of_Dawn",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "years_built      = 1503–1514",
+            "Built between 1503 and 1514 as part of the city's defensive fortifications",
+            "remodeled in the Neoclassical style in the early 19th century"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Aamuportti (Gate of Dawn, kaupunginportti ja kappeli). Tyyli: infobox ei anna tyyliä; teksti sanoo vain, että portissa oleva kappeli 'remodeled in the Neoclassical style in the early 19th century' (kappelin uudistus 1828–1830), ei portin omaa tyyliä, joten tyyli null. Valmistuminen: infobox 'years_built = 1503–1514' ja teksti 'built between 1503 and 1514'. Kappeli: puukappeli 1672, tuhoutui palossa 1711, uusi tiilikappeli 1713–1715, stukkokoristeet 1785–1787. Muu kaupunginmuuri purettiin 1799–1805, portti jäi. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

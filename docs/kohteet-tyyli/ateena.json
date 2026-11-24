@@ -1,0 +1,245 @@
+{
+  "kaupunki": "ateena",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Antiikin agora",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": -600,
+        "loppu": 150,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Ancient Agora of Athens",
+          "osoite": "https://en.wikipedia.org/wiki/Ancient_Agora_of_Athens",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "|built = 6th century BC",
+            "is dated to the mid 100s C.E."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Muinaisen Ateenan agora (alue/kompleksi). Tyyli: infobox ei nimeä tyyliä (vain 'epochs = Classical era', 'cultures = Ancient Greece'), eikä leipäteksti nimeä arkkitehtuurityyliä; aikakausnimi ei yksin ole tyylilaji, joten tyyli null. Valmistuminen: infobox 'built = 6th century BC' (alku -600 on vuosisadan alku, vuosisadan tarkkuus); sivu ei anna koko alueelle yhtä valmistumisvuotta. Loppu 150 = sivun myöhäisin ajoitettu nimetty rakennus: Basilica ja Monopteros 'mid 100s C.E.' (epävarma, sivu ei kerro mitkä rakennukset kuuluvat pelin kohdetekstin kokonaisuuteen). Muita ajoituksia: Stoa Poikile 400-luvulla eKr., Attaloksen stoa 100-luvulla eKr., Southwest Temple 'early first century AD'. Stoan jälleenrakennus 1950-luvulla ei siirrä loppua. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Akropolis",
+      "tyyli": "dorinen",
+      "ala": null,
+      "tyyli2": "ioninen",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": -570,
+        "loppu": -406,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Acropolis of Athens",
+          "osoite": "https://en.wikipedia.org/wiki/Acropolis_of_Athens",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "was erected between 570 and 550 BC",
+            "Construction of the elegant temple of Erechtheion in Pentelic marble (421–406 BC)",
+            "This Doric limestone building, from which many relics survive"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Ateenan Akropolis (kompleksi). Tyyli: infobox ei anna tyyliä eikä leipäteksti käytä sanaa 'style' koko kohteelle; teksti nimeää pylväsjärjestykset: Hekatompedon 'Doric limestone building', Propylaia 'Doric columns', Erechtheion 'six Ionic columns' ja Athena Niken temppeli 'small Ionic Temple'; tunnukset dorinen ja ioninen ovat näistä (Doric mainittu ensin). Aikakausnimi 'Classical Greece' ei yksin tyylilaji. Alku -570 = vanhin päivätty nimetty temppeli (Hekatompedon, 'erected between 570 and 550 BC'); sivu mainitsee myös mykeneläisen palatsin ja kyklooppimuurin (Late Helladic IIIB 1300–1200 eKr.) mutta ilman tarkkaa rakennusvuotta. Loppu -406 = Erechtheion (421–406 eKr.), viimeinen nimetty klassisen ajan päätemppeli; Athena Niken temppeli valmistui 421–409 eKr. Myöhempi ajoitettu rakennus: Rooma ja Augustus -temppeli 'last significant ancient construction' (Julio-Claudian) ja Herodes Atticuksen odeion 161 jKr. (rinteellä), ei siirrä loppua. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Akropolis-museo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": null,
+        "loppu": 2009,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Acropolis Museum",
+          "osoite": "https://en.wikipedia.org/wiki/Acropolis_Museum",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It opened to the public on 20 June 2009.",
+            "The design by Bernard Tschumi was selected as the winning project"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: uusi Akropolis-museo (Bernard Tschumi), ei vanha Akropoliksella ollut museo (valmistui 1874). Tyyli: infobox (Infobox museum) ja teksti eivät nimeä uudelle rakennukselle tyyliä; 'neoclassical Weiler Building' ja 'Art Deco' koskevat viereisiä vanhoja kasarmirakennuksia, joten tyyli null. Valmistuminen: sivu antaa avajaisvuoden 2009 (avattiin yleisölle 20.6.2009; museo 'founded in 2003'); rakennustöiden alkuvuotta ei sanota, joten alku null. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Zeuksen temppeli",
+      "tyyli": "klassinen",
+      "ala": null,
+      "tyyli2": "korinttilainen",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": -520,
+        "loppu": 131,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Temple of Olympian Zeus, Athens",
+          "osoite": "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Athens",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "architectural_style = [[Classical architecture|Classical]]",
+            "completion_date     = 131 AD",
+            "was begun around 520 BC by his sons, Hippias and Hipparchos",
+            "the order was changed from Doric to Corinthian"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Olympieion (Zeuksen temppeli Ateenassa). Tyyli: infobox 'Classical' (Classical architecture) -> klassinen; teksti mainitsee myös alkuperäisen suunnitelman 'in the Doric style' ja Antiokhos IV:n aikaisen muutoksen dooriasta korinttilaiseen ('Corinthian order', myös 'was of the Corinthian order'); tyyli2 = korinttilainen (toteutunut muoto), dorinen vain huomissa. Valmistuminen: infobox rakennus alkoi '561–527 BC', mutta teksti sanoo suuren uuden temppelin aloitetun 'around 520 BC' (Hippias ja Hipparkhos) ja keskeytyneen 510 eKr.; alku -520 tekstin mukaan. Loppu: infobox 'completion_date = 131 AD'; teksti 'formally dedicated by Hadrian in 132' ja 'completed ... 2nd century AD'; loppu 131 infobox mukaan, vihkiminen 132. Ei purkuvuotta: temppeli vahingoittui 267 jKr., tuhoutui maanjäristyksessä 400-luvulla (jäljellä 15 pylvästä). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Sýntagman aukio",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1836,
+        "loppu": 1843,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Syntagma Square",
+          "osoite": "https://en.wikipedia.org/wiki/Syntagma_Square",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Old Royal Palace neoclassical building, housing the Greek Parliament since 1934",
+            "started in 1836 and lasted until 1843"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Syntagman aukio (aukio). Tyyli: infobox (Infobox urban feature) ei anna tyyliä; teksti nimeää aukion itäpuolella olevan vanhan kuninkaanlinnan 'neoclassical building' (uusklassismi koskee rajaavaa palatsia, ei aukiota itseään). Valmistuminen: 'The square was designed and constructed in the early 19th century, shortly after ... in 1834'; vanhan palatsin rakennustyö 'started in 1836 and lasted until 1843' (alku ja loppu palatsin mukaan, väli). Aukion oman valmistumisvuoden sivu ei anna. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Iliou Melathron",
+      "tyyli": "uusrenessanssi",
+      "ala": null,
+      "tyyli2": "uusklassismi",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1878,
+        "loppu": 1880,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Iliou Melathron",
+          "osoite": "https://en.wikipedia.org/wiki/Iliou_Melathron",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built between 1878 and 1880 for Heinrich Schliemann",
+            "Its design was inspired by the Renaissance Revival movement as well as Neoclassicism"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Iliou Melathron eli Schliemannin kartano (nykyään Numismaattinen museo, sivun otsikko Iliou Melathron). Tyyli: infobox (Infobox museum) ei anna tyyliä; teksti sanoo suunnittelun saaneen vaikutteita 'Renaissance Revival movement as well as Neoclassicism' -> uusrenessanssi (Renaissance Revival) ja uusklassismi. Sanaa historismi sivu ei käytä. Valmistuminen: 'built between 1878 and 1880' (arkkitehti Ernst Ziller). Myöhemmin: myytiin valtiolle 1927, suuri kunnostus ja museon avaus 1998. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kallimarmaro",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 139,
+        "loppu": 144,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Panathenaic Stadium",
+          "osoite": "https://en.wikipedia.org/wiki/Panathenaic_Stadium",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "rebuilt in marble by Herodes Atticus, an Athenian Roman senator, by 144 AD",
+            "(139/140-143/144 AD) are now widely cited as construction dates"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Panathenaic Stadium (Kallimarmaro), marmorinen Herodes Atticuksen stadion. Tyyli: infobox (Infobox venue) ja teksti eivät nimeä tyylilajia (teksti sanoo vain arkkitehtuurin viittaavan 'Classical past', ei tyylisanaa), joten tyyli null. Valmistuminen: stadion jälleenrakennettiin marmorilla 'by 144 AD'; teksti: 'completed four years later, which would have been in 143/4' ja Welchin mukaan 'completed by 143'; alku 139 (139/140) ja loppu 144, ristiriita 143/144 -> väli. Aiemmat vaiheet: kilparata 500-luvulla eKr., Lykurgoksen kalkkikivistadion 'c. 330 BC' ja 1896 olympialaisia varten tehty uudelleenrakennus (arkkitehti Metaxas, infobox 'renovated = 1896'), jotka eivät ole tässä valmistumisvuosi. Ei purkuvuotta (hylätty ja rappeutui 300-luvun lopusta). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Niken temppeli",
+      "tyyli": "ioninen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": -449,
+        "loppu": -420,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Temple of Athena Nike",
+          "osoite": "https://en.wikipedia.org/wiki/Temple_of_Athena_Nike",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "was underway in 449 BC and was finished around 420 BC",
+            "the earliest (and purest expression of) fully Ionic temple on the Acropolis"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu: Athena Niken temppeli Akropoliksella (sivulla ei infoboxia). Tyyli: teksti 'fully Ionic temple' ja 'tetrastyle (four column) Ionic structure' -> ioninen (pylväsjärjestys; sivu ei käytä sanaa style temppelistä, friisien tyyliä kutsutaan 'idealized classical style'). Valmistuminen: 'new temple construction was underway in 449 BC and was finished around 420 BC' (alku -449, loppu -420, 'around'). Myöhemmin: ottomaanit purkivat 1686, jälleenrakennus 1834 (Ross), anastylosis 1836, purku 1998 ja kunnostus valmis 2010. Ei lopullista purkuvuotta, koska temppeli on pystytetty uudelleen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

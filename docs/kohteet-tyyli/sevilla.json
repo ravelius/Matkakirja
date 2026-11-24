@@ -1,0 +1,213 @@
+{
+  "kaupunki": "sevilla",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Katedraali ja Giralda",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "maurilainen",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1402,
+        "loppu": 1519,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Seville Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Seville_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "[[Spanish Gothic architecture|Gothic]], [[Moorish architecture|Moorish]], and [[Spanish Renaissance|Renaissance]]",
+            "Work began in 1402 and continued for over a century.",
+            "designed by Juan Gil de Hontañón the Elder in 1513 and completed in 1519"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox style 'Gothic, Moorish, and Renaissance' (kolme tyyliä; tyyli = gotiikka, tyyli2 = maurilainen, renessanssi vain tässä); teksti: 'the largest Gothic cathedral'. Tarkistettu katedraali (gootti 1402-): infobox groundbreaking 1402, completed 1519; teksti: 'construction of the cathedral was completed in 1506–7', ristikon lyhty romahti 1511 ja uusi valmistui 1519; ristikon uusi romahdus 1888 ja kupolin työt vähintään 1903 asti. Giralda: entinen almohadi-minareetti, rakennus alkoi 1184 ja valmistui 10.3.1198, kellohuone lisätty 1500-luvulla (patsas El Giraldillo 1568). Almohad-moskeija 1172–1198 on edeltävä rakennus. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Alcázar",
+      "tyyli": "mudejar",
+      "ala": null,
+      "tyyli2": "gotiikka",
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": 913,
+        "loppu": 1366,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Alcázar of Seville",
+          "osoite": "https://en.wikipedia.org/wiki/Alcázar_of_Seville",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The palace is a preeminent example of Mudéjar style in the Iberian Peninsula",
+            "In the year 913–914, after a revolt against the government of Córdoba",
+            "an Arabic inscription in the Hall of Ambassadors gives the year 1366"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Mudéjar style' (teksti 'a preeminent example of Mudéjar style ... also includes sections with Gothic and Renaissance elements'; infoboxissa vain type Alcázar). Kompleksi: alku = Abd al-Rahman III:n linnoitus 913–914 (johdanto 'begun in the 10th century'); loppu = Pedro I:n palatsi, jonka latinankielinen kirjoitus antaa vuoden 1364 ja arabiankielinen 1366 (todennäköinen alku ja valmistuminen). Muita vaiheita: Gothic-palatsi 1258, Sala de Justicia 1340-luku, Katolisten kuninkaiden yläkerran laajennus (ennen 1516, ei tarkkaa vuotta). Gothic-palatsi suureksi osaksi tuhoutui 1755. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Torre del Oro",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": 1220,
+        "loppu": 1221,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Torre del Oro",
+          "osoite": "https://en.wikipedia.org/wiki/Torre_del_Oro",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Tower of Gold was built 1220–1221",
+            "Sebastian Van der Borcht in 1760"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä (infobox: building_type Watchtower; teksti: 'dodecagonal military watchtower'), joten tyyli null. Vuodet: alin kerros rakennettu 1220–1221 almohadi-kuvernöörin määräyksestä (teksti myös 'first third of the 13th century'); toinen kerros Pedro I:n aikana 1300-luvulla; kolmas, ylin pyöreä kerros rakennettiin uudelleen 1760 (Sebastian Van der Borcht) Lissabonin maanjäristyksen 1755 jälkeen. Loppu 1221 tarkoittaa alkuperäistä tornia. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Maestranzan areena",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1749,
+        "loppu": 1881,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Maestranza (Seville)",
+          "osoite": "https://en.wikipedia.org/wiki/Maestranza_(Seville)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began in 1749 of a circular ring on Baratillo Hill",
+            "The construction of the ring was completed in 1881"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu Maestranza (Seville); tarkistettu härkätaisteluareena Plaza de Toros de la Real Maestranza. Tyyliä ei nimetä (ei infoboxia, teksti ei sano tyyliä), joten tyyli null. Vuodet: rakennus alkoi 1749, Palco del Príncipe valmis 1765, työt keskeytyivät 1786 (vain kolmasosa valmiina), valmistui 1881 (kaksi kolmasosaa kiveä, loput puuta). Katsomot uusittiin tiilestä 1914–1915 (Aníbal González). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Trianan silta",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1852,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Isabel II Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Isabel_II_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "completed in 1852 as the first solid bridge in Seville",
+            "built during the reign of Isabella II of Spain"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu Isabel II Bridge (Puente de Isabel II eli Triana Bridge). Tyyliä ei nimetä (teksti: 'metal arch bridge'; infobox Infobox bridge ilman tyylikenttää), joten tyyli null. Valmistui 1852 (teksti ja infobox inaugurated 1852); alkuvuotta ei kerrota. Aiempi ponttonisilta oli maurien rakentama 1100-luvulla. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Plaza de España",
+      "tyyli": "regionalismi",
+      "ala": null,
+      "tyyli2": "uusrenessanssi",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1928,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Plaza de España, Seville",
+          "osoite": "https://en.wikipedia.org/wiki/Plaza_de_España,_Seville",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a landmark example of Regionalism Architecture, mixing elements of the Baroque Revival",
+            "It was built in 1928 for the Ibero-American Exposition of 1929"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox architectural_style 'Spanish Regionalism, mixing Spanish Renaissance Revival, Spanish Baroque Revival and Neo-Mudéjar styles'; teksti 'a landmark example of Regionalism Architecture ... Baroque Revival, Renaissance Revival and Moorish Revival (Neo-Mudéjar)' ja myöhemmin '1920s Art Deco'. Neljä mainittua: tyyli = regionalismi, tyyli2 = uusrenessanssi (infoboxin järjestys); uusbarokki ja uusmudejar vain tässä. Valmistuminen: teksti 'built in 1928', infobox completion_date 1928 (näyttely 1929). Restaurointi 2007–2010. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Victorian laituri",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Port of Seville",
+          "osoite": "https://en.wikipedia.org/wiki/Port_of_Seville",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": []
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu Port of Seville (Sevillan satama) löytyi, mutta se ei mainitse Victoria-laituria eikä muuta laituria, jonka tyylistä tai vuodesta kertoisi (vain Muelle de las Delicias, Centenario, Batán Norte ja Tablada -laiturit toiminnallisina nimityksinä). Kaikki null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "kaupunki": "bryssel",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Maison du Peuple",
+      "tyyli": "jugend",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1896,
+        "loppu": 1899,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1965,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Maison du Peuple, Brussels",
+          "osoite": "https://en.wikipedia.org/wiki/Maison_du_Peuple,_Brussels",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "it was constructed between 1896 and 1899, and opened on 2 April 1899",
+            "The Maison du Peuple was demolished in 1965"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Maison du Peuple, Brussels' (Victor Horta; kadonnut rakennus). Tyyli lähteen sanoin: en: 'Art Nouveau' (infobox architectural_style = [[Art Nouveau]]; teksti 'one of the most influential Art Nouveau buildings in Belgium'); tunnus jugend = Art Nouveau. Valmistuminen: infobox construction_start_date 1896, completion_date 1899; teksti 'constructed between 1896 and 1899', avattu 2 April 1899. Purku: infobox demolished_date 1965 ja teksti 'demolished in 1965'. Paikalle rakennettiin Blaton Tower purun jälkeisenä vuonna; purkuvuosi 1965 valittu tapahtumavuodeksi. Ei ristiriitoja. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Brysselin pörssi",
+      "tyyli": "uusrenessanssi",
+      "ala": "eklektinen",
+      "tyyli2": "toinen-keisarikunta",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1868,
+        "loppu": 1873,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Brussels Stock Exchange",
+          "osoite": "https://en.wikipedia.org/wiki/Brussels_Stock_Exchange",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "in an eclectic style mixing borrowings from neo-Renaissance and Second Empire architecture",
+            "the building was erected from 1868 to 1873"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivun 'Brussels Stock Exchange' kohta 'Former building' eli entinen pörssirakennus Palais de la Bourse (arkkitehti Léon-Pierre Suys); sivun infobox koskee pörssiä (Euronext Brussels, founded 1801) eikä anna tyyliä tai rakennuksen vuosia. Tyyli lähteen sanoin: en: 'eclectic style mixing borrowings from neo-Renaissance and Second Empire architecture' (teksti). Sivu nimeää kolme: eclectic, neo-Renaissance, Second Empire; ala = eklektinen, tyyli = uusrenessanssi, tyyli2 = toinen keisarikunta (Second Empire). Valmistuminen: teksti 'erected from 1868 to 1873'. Pörssi perustettiin 1801 ja toimi aiemmin muissa tiloissa; ei koske rakennusta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Manneken Pis",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1619,
+        "loppu": 1620,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Manneken Pis",
+          "osoite": "https://en.wikipedia.org/wiki/Manneken_Pis",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "put in place in 1619",
+            "It was probably cast and installed in 1620"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Manneken Pis' (pronssinen suihkukaivopatsas). Tyyli: sivu ei nimeä itse patsaan tyyliä; ainoa tyylimaininta koskee kiviniche-kehystä: 'blue stone niche in rocaille style dates from 1770' (ei patsaan tyyli), joten tyyli null. Vuodet: ristiriita sisällä: johdanto 'put in place in 1619' ja infobox 1619 original version; historiaosio 'probably cast and installed in 1620'; kopio 1965 ('Since 1965, a replica has been displayed on site'; infobox 1965 existing version). Alku 1619, loppu 1620, tarkkuus väli. Ensimmäinen patsas mainitaan jo 1451–52; nykyinen kopio 1965 ei ole purku. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Oikeuspalatsi",
+      "tyyli": "eklektinen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1866,
+        "loppu": 1883,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palace of Justice, Brussels",
+          "osoite": "https://en.wikipedia.org/wiki/Palace_of_Justice,_Brussels",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the current building was erected between 1866 and 1883",
+            "in an eclectic style of Greco-Roman inspiration"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Palace of Justice, Brussels' (Joseph Poelaert; lisäksi nimetään Joseph Joachim Benoît, joka jatkoi 1879). Tyyli lähteen sanoin: en: 'eclectic style of Greco-Roman inspiration' ja 'undoubtedly eclectic, Greco-Roman inspired with borrowings from Assyro-Babylonian and Egyptian architecture'; infoboxin architectural_style-kenttä on tyhjä listamallin katkaisun vuoksi. Muita tyylilajeja ei nimetä (klassismi mainitaan vain inspiraationa). Valmistuminen: infobox construction_start_date 31 October 1866, inauguration_date 15 October 1883; teksti 'erected between 1866 and 1883'. Jälleenrakennus sodan jälkeen 1947–48 (kupoli tuhoutui 1944) ja kunnostus vuodesta 1984 eivät siirrä valmistumisvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Grand-Place",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": "gotiikka",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1401,
+        "loppu": 1896,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Grand-Place",
+          "osoite": "https://en.wikipedia.org/wiki/Grand-Place",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It is surrounded by opulent Baroque guildhalls of the former Guilds of Brussels",
+            "It was reconstructed once again between 1874 and 1896, in its current neo-Gothic form",
+            "It was erected in stages, between 1401 and 1455"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu aukio Grand-Place kokonaisuutena (sivun infobox ei anna tyyliä eikä rakennusvuosia). Tyyli lähteen sanoin: en: 'opulent Baroque guildhalls' (ensin mainittu, hallitseva), lisäksi 'Flamboyant Town Hall', 'neo-Gothic King's House' ja 'Gothic, Baroque and Louis XIV style'; tyyli = barokki, tyyli2 = gotiikka; Louis XIV -tyyli ja uusgotiikka vain huomissa. Aukio on moniaikainen: rakentaminen alkoi 11. vuosisadalla ja 'largely complete by the 17th'; 1695 pommituksen jälkeen talot rakennettiin 'in the following four years' (gildetalot pääosin italialaisen barokin pohjalta); kaupungintalo 1401–1455; King's House nykyisessä uusgoottilaisessa muodossaan 1874–1896 (vihitty 1896). Alku = vanhin vuosiluvulla nimetty rajaava rakennus (kaupungintalo 1401), loppu = viimeinen rajaavan rakennuksen valmistuminen (King's House 1896); tarkkuus väli. Sivu sanoo myös: 'Town Hall's façade and tower' selvisivät 1695 ja rakennuksia muutettu 1800-luvulla. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Galeries Royales Saint-Hubert",
+      "tyyli": "italianaatti",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1846,
+        "loppu": 1847,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Galeries Royales Saint-Hubert",
+          "osoite": "https://en.wikipedia.org/wiki/Galeries_Royales_Saint-Hubert",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed and built by the architect Jean-Pierre Cluysenaar between 1846 and 1847",
+            "all in an Italianate style inspired by the Cinquecento"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Galeries Royales Saint-Hubert' (kolmen lasikatteisen arkadin kokonaisuus, arkkitehti Cluysenaar). Tyyli lähteen sanoin: en: 'Italianate style inspired by the Cinquecento' (teksti); lisäksi 'historicist elements' ja 'in keeping with 19th-century eclecticism' (ei nimetä erikseen tyylilajiksi); rautarakenne ja lasikatto ovat materiaali eivätkä tyyli. Infobox (shopping mall) antaa vain opened = 20 June 1847. Valmistuminen: teksti 'between 1846 and 1847'; rakennustyö alkoi 6 May 1846, 13 kuukautta, vihkiäiset 20 June 1847. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Mont des Arts",
+      "tyyli": "modernismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1954,
+        "loppu": 1969,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Mont des Arts",
+          "osoite": "https://en.wikipedia.org/wiki/Mont_des_Arts",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Between 1954 and 1969, a major redesign was undertaken by the architects",
+            "architecture      = [[Modern architecture|Modernism]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Mont des Arts' (kaupunkikompleksi, nykyinen asettelu). Tyyli lähteen sanoin: en: 'Modernism' (infobox architecture = [[Modern architecture|Modernism]]). Valmistuminen: infobox built = 1954–1969; teksti: 1954–1969 uudistus (Houyoux ja Ghobert), 'The completed Mont des Arts was inaugurated later that year' (1969). Ensimmäinen versio (puutarha, Vacherot) vihittiin 1910 ja purettiin; ei kuulu nykyiseen asetteluun. Myöhemmät kunnostukset (Congress Palace 2005–2010, uusi lasikuutio-sisäänkäynti) eivät siirrä loppuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kuninkaanpalatsi",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1783,
+        "loppu": 1934,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Royal Palace of Brussels",
+          "osoite": "https://en.wikipedia.org/wiki/Royal_Palace_of_Brussels",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "construction_start_date = {{start date|1783}}",
+            "completion_date         = {{end date|1934}}"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Royal Palace of Brussels'. Tyyli lähteen sanoin: en: 'Neoclassical' (infobox architectural_style = [[Neoclassical architecture|Neoclassical]]); teksti sanoo myös 'characterised by many revival styles' ja mainitsee Suysin uusklassisen julkisivun (1820-luku), mutta ei nimeä muita tyylejä. Vuodet: infobox construction_start_date 1783, completion_date 1934; teksti on erilainen: 'first nucleus ... dates from the end of the 18th century', nykyinen julkisivu rakennettu vasta 1900/1904 jälkeen (Maquet; Leopold II kasvatti palatsia kuolemaansa 1909 asti), työ jatkui Flanneaun johdolla 1920, itäsiiven sisätilat 1930, suunnitelma 1934–1936, Flemish Hall 1938. Infoboxin vuodet 1783–1934 valittu; tarkkuus väli. Coudenbergin palatsi (1731 tuhoutunut) on eri rakennus. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}
