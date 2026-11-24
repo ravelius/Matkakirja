@@ -59,3 +59,9 @@ Kaikki vuodet ja tuntomerkit ovat YHDESTÄ lähteestä (en. Wikipedia, haettu 24
 Huomautukset:
 - Historismin rivi on poistettu (K2). Garnierin tyyli on kohteen kentässä sana historismi, koska fr-lähde sanoo 'style historiciste'; sitä ei käytetä tyylilajitunnuksena.
 - Tuntomerkit ja vuodet puuttuvat riveiltä, joille liite C ei anna sivua; ne haetaan, kun tyylilajitiedosto kirjoitetaan.
+
+Kompleksisääntö ja tyyli2 (kirjannut SK 24.11.2026; KK:N PÄÄTÖS 13.48, 14.51, 14.56, 14.59, 16.39; aiempi: P-261124-14, P-261124-17):
+- Valmistuminen kompleksille: alku = vanhimman nimetyn vaiheen alku; loppu = viimeisen nimetyn PÄÄRAKENNUKSEN tai siiven valmistuminen. Päärakennus = itsenäinen rakennus tai siipi, jossa kohteen pääkäyttö tai joka on sen maamerkki (kirkko, palatsi, kasarmi, linnake, siipi); EI apurakennus (vartiotalo, portti, varasto, mylly, koulu), EI muistomerkki, EI muutostyö tai kunnostus. Huomissa mainitaan alku- ja loppurakennus nimeltä + vuosi.
+- Aukio: aukion ja rajaavien julkisivujen valmistuminen; julkisivuun rakennettu kaari kelpaa (KK 14.59).
+- Kampus tai alue (KK 16.39): loppu = viimeinen päärakennus, joka kuuluu PELIN KOHDETEKSTIN kuvaamaan kokonaisuuteen (maamerkki tai pääkäyttö); myöhempi lisärakennus ei siirrä loppua (esim. Trinity: historiallinen ydin, loppu kappeli 1798; Berkeley-kirjasto 1956 huomiin). Pelin kohdeteksti: js/packs/nahtavyysjutut.js.
+- tyyli2 (KK 16.39): kun lähde antaa kolme tyyliä tai enemmän, tyyli = näkyvin, tyyli2 = toiseksi näkyvin lähteen järjestyksessä, loput huomiin.
