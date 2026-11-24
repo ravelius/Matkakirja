@@ -2,6 +2,35 @@
  "kysymykset": [],
  "rivit": [
   {
+   "otsikko": "Uuden kulun kortit ja aloitustiedostot valmiiksi (PT)",
+   "teksti": "Suunnitelma 20261125-vahemman-viesteja luku 7a; ei käyttöön ennen KK:n vaihtohetkeä",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "odottaa",
+   "tekija": "PT",
+   "karki": "Tekninen kunto",
+   "jarj": 5,
+   "omistajalle": "tekninen: vähemmän viestejä, ohjeet valmiina",
+   "omistaja_vaihe": "ei aloitettu",
+   "tilanne": "25.11. 01.3x: 25.11. 01.4x: tiedostot valmiina, odottaa JU:n tila-komentoa ja KK:n vaihtohetkeä",
+   "pyynto": "P-261125-3",
+   "ts": 1795563289969
+  },
+  {
+   "otsikko": "UK1 Uuden kulun ohjelmat lipun taakse (JU)",
+   "teksti": "KK:N PÄÄTÖS 01.33 (P-261125-3): tehtavat/20261125-uusi-kulku-ohjelmat-ju; RT4:n jälkeen, ennen AL6:ta",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "JU",
+   "karki": "Tekninen kunto",
+   "jarj": 10,
+   "omistajalle": "tekninen: vähemmän viestejä, ohjelmat valmiiksi ennen vaihtoa",
+   "omistaja_vaihe": "ei aloitettu",
+   "pyynto": "P-261125-3",
+   "ts": 1795563289887
+  },
+  {
    "otsikko": "Viestittelyn vähennys: suunnitelma ja käyttöönotto kerralla (Suunnittelu → KK)",
    "teksti": "OMISTAJAN PÄÄTÖS 00.47 \"teetä suunnitelma ja ota kaikki kerralla käyttöön\" (P-261125-3). Tehtävä tehtavat/20261125-viestittelyn-vahennys-SUUNNITTELU-TEHTAVA.md → suunnitelmat/20261125-vahemman-viesteja.md. Nykyinen kulku ei muutu ennen KK:n vaihtohetken sanaa.",
    "lisa": "",
@@ -10,9 +39,10 @@
    "tekija": "Suunnittelu",
    "jarj": 0,
    "omistajalle": "Viestejä vähennetään: suunnitelma tekeillä, käyttöön kerralla",
-   "omistaja_vaihe": "ei aloitettu",
+   "omistaja_vaihe": "kesken",
    "pyynto": "P-261125-3",
-   "ts": 1795560625827
+   "ts": 1795563285153,
+   "tilanne": "25.11. 01.3x: 25.11. 01.4x: KK päätti luvun 8 (hbm). PT: -uusi-tiedostot, T/roolit.tsv ja kortit-vanhat/ valmiina; JU UK1 jonossa. Vaihtohetken päättää KK."
   },
   {
    "otsikko": "Viestien muototarkistus vain kirjaa huomion (PT)",
@@ -22782,7 +22812,7 @@
    "ts": 1795451555081
   }
  ],
- "ts": 1795561312330,
+ "ts": 1795563289969,
  "vahti": "88 vanhaa riviä",
  "asiat": [
   {
