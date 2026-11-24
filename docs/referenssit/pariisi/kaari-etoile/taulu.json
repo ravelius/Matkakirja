@@ -30,7 +30,7 @@
       "pakollinen": true
     },
     {
-      "teksti": "neljä pienempää taistelukohokuvaa (Jemappes, Austerlitz, Aboukir, Arcole) laattoina holvien yläpuolella ja kyljillä; kehykset reunustettuja (k1, k5)",
+      "teksti": "kuusi pienempää taistelukohokuvalaattaa (fr.wikipedia: 'Six bas-reliefs de plus petites dimensions'): pääjulkisivuilla ryhmien yläpuolella Aboukir (Seurre), Marceaun hautajaiset (Lemaire), Aleksandrian valtaus (Chaponnière) ja Arcolen silta (Feuchère), kyljillä Jemappes (Marochetti) ja Austerlitz (Gechter); kehykset reunustettuja (k1, k2, k5: k5 = Austerlitz)",
       "etaisyys_m": 10,
       "pakollinen": false
     },
@@ -118,6 +118,18 @@
       "arvo": 30,
       "yksikko": "kpl",
       "lahde": "L: fr.wikipedia ('trente boucliers', haettu 24.11.2026)"
+    },
+    {
+      "nimi": "leveys (katastri, vertailu)",
+      "arvo": 50.4,
+      "yksikko": "m",
+      "lahde": "katastri (NR 24.11.2026; OSM way/226413508 building=triumphal_arch, lähde cadastre-dgi-fr 2010; pienin ympäröivä suorakaide); ei käytetä kortin vertailuun: n. 2,8 m suurempi joka sivulta kuin fr.wikipedia, todennäköisesti kaarta ympäröivä alusta eikä runko; EI TARKISTETTU kuvasta"
+    },
+    {
+      "nimi": "syvyys (katastri, vertailu)",
+      "arvo": 28.1,
+      "yksikko": "m",
+      "lahde": "katastri (NR 24.11.2026; sama mittaus kuin leveys); vertailu, ei kortin vertailuun"
     }
   ],
   "varit": [
@@ -159,6 +171,10 @@
     {
       "saanto": "ympyrän reunalla puita ja avenuiden suuhun johtavia katuja (kaksitoista, ei laskettu kuvasta); ympyrässä ajoneuvoja",
       "lahde": "A: k3"
+    },
+    {
+      "saanto": "kaaren pitkä sivu on atsimuutissa 25,3°, läpikulku 115,3° / 295,4° (katastrikeskipiste 48.873777 2.295037)",
+      "lahde": "katastri (NR 24.11.2026; OSM way/226413508)"
     }
   ],
   "kuvat": [
@@ -265,7 +281,13 @@
       "korkeus": 1067
     }
   ],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.873316,
+    "lon": 2.296519,
+    "suunta": 295.3,
+    "nousu": 11,
+    "silma": 1.6
+  },
   "kortti": {
     "laji": "kaari-etoile",
     "yksikko": "m",
@@ -278,7 +300,9 @@
     "kilpien lukumäärä (30) vain fr.wikipedian tekstistä; kuvissa k2 ja k3 ne erottuvat vain nauhana",
     "holvin sisäpintojen nimikaiverrukset eivät erotu kuvista tarkasti; lukumäärää ja sijaintia ei tarkistettu",
     "k2 on hämäräkuva (keinovalo): väriä ei lueta siitä",
-    "kainalohahmojen tarkka koko ja terassin kaiteen korkeus eivät erotu kuvista; kaiteen muotoa ei tarkistettu (k3 vain ylhäältä katsottuna pieni)"
+    "kainalohahmojen tarkka koko ja terassin kaiteen korkeus eivät erotu kuvista; kaiteen muotoa ei tarkistettu (k3 vain ylhäältä katsottuna pieni)",
+    "pelipaikka on NR:n ehdotus (Champs-Élysées'n akselilla 120 m kaaresta, katse kaareen); laskupaikka EI TARKISTETTU; k3 on otettu katolta, ei samasta paikasta",
+    "katastrin pitkillä sivuilla välikärjet (x ±11,5 ja ±19,7 m) voivat olla veistosryhmien jalustat; EI TARKISTETTU (NR)"
   ],
   "hyvaksytty": null
 }

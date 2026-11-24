@@ -8,7 +8,7 @@ Suoja: vapaa (1806–36 rakennettu julkinen monumentti; arkkitehdit Chalgrin, Go
 - kolmikerroksinen jäsennys: alin kerros sileää kiveä ja ryhmiä, sen yläpuolella kreikkalaisella nauhakoristeella (grecques) ja ulkonevalla listalla rajattu raja; keskikerroksessa suorakaiteen muotoiset kehystetyt kohokuvalaatat holvin molemmin puolin (k1, k2, k5) (30 m, pakollinen)
 - ylimpänä leveä kohokuvafriisi (Le Départ des armées / Le Retour des armées) ja sen yläpuolella vahva ulkoneva kornissi hammaslistoineen (k1, k2, k5) (30 m, pakollinen)
 - kornissin yläpuolella matala attika, jossa kolmekymmentä pyöreää kilpeä miekkojen välissä (fr-lähde); kuvissa k2 ja k3 pieni nauha yläreunassa, k1 ei erota (30 m) (30 m, pakollinen)
-- neljä pienempää taistelukohokuvaa (Jemappes, Austerlitz, Aboukir, Arcole) laattoina holvien yläpuolella ja kyljillä; kehykset reunustettuja (k1, k5) (10 m)
+- kuusi pienempää taistelukohokuvalaattaa (fr.wikipedia: 'Six bas-reliefs de plus petites dimensions'): pääjulkisivuilla ryhmien yläpuolella Aboukir (Seurre), Marceaun hautajaiset (Lemaire), Aleksandrian valtaus (Chaponnière) ja Arcolen silta (Feuchère), kyljillä Jemappes (Marochetti) ja Austerlitz (Gechter); kehykset reunustettuja (k1, k2, k5: k5 = Austerlitz) (10 m)
 - holvin sisäkatto kassetoitu: sisäkkäiset neliökentät, keskellä ruusukkeet (ei kahta samanlaista, k6), reunoilla kalanruotokuvio; holvin sivuilla sotilaiden nimiä kaiverrettuna (k1, k6) (3 m)
 - kulmat tasaisia ja suorakulmaisia, kornissi ulkoneva kaikilla neljällä sivulla; katto tasainen (k1, k3) (30 m)
 - pääholvin kainaloissa (holvin ja kehyksen väli) vaakasuuntaiset siivekkäät hahmot, Renommée ja Victoire (Pradier, fr.wikipedia); näkyvät k1:ssä ja k2:ssa holvin yläkulmissa (10 m)
@@ -25,6 +25,8 @@ Suoja: vapaa (1806–36 rakennettu julkinen monumentti; arkkitehdit Chalgrin, Go
 - pilarien kohokuvaryhmien korkeus: 18 m — L: fr.wikipedia ('D'une hauteur de 18 mètres', haettu 24.11.2026)
 - kohokuvaryhmien lukumäärä (pilarien juurella): 4 kpl — L: fr.wikipedia; A: k1, k2
 - kilpien lukumäärä attikassa: 30 kpl — L: fr.wikipedia ('trente boucliers', haettu 24.11.2026)
+- leveys (katastri, vertailu): 50.4 m — katastri (NR 24.11.2026; OSM way/226413508 building=triumphal_arch, lähde cadastre-dgi-fr 2010; pienin ympäröivä suorakaide); ei käytetä kortin vertailuun: n. 2,8 m suurempi joka sivulta kuin fr.wikipedia, todennäköisesti kaarta ympäröivä alusta eikä runko; EI TARKISTETTU kuvasta
+- syvyys (katastri, vertailu): 28.1 m — katastri (NR 24.11.2026; sama mittaus kuin leveys); vertailu, ei kortin vertailuun
 
 ## Värit
 - kivi (julkisivu, päiväsaikaan valossa): #c3c3bf — A: otos k1:stä (kirkas valo ja sininen taivas viilentävät; kuvassa lähes neutraali vaalea harmaa)
@@ -41,6 +43,7 @@ Suoja: vapaa (1806–36 rakennettu julkinen monumentti; arkkitehdit Chalgrin, Go
 - keskellä Place Charles-de-Gaullen liikenneympyrää; kaari seisoo vapaana, ei kiinni rakennuksissa — A: k1, k3
 - Champs-Élysées'n päässä; pääholvin aukko avautuu avenuen suuntaan — L: fr.wikipedia (yleistieto); A: k3
 - ympyrän reunalla puita ja avenuiden suuhun johtavia katuja (kaksitoista, ei laskettu kuvasta); ympyrässä ajoneuvoja — A: k3
+- kaaren pitkä sivu on atsimuutissa 25,3°, läpikulku 115,3° / 295,4° (katastrikeskipiste 48.873777 2.295037) — katastri (NR 24.11.2026; OSM way/226413508)
 
 ## Valokuvat
 - k1 (yleiskuva): Alvesgaspar · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_de_l%27%C3%89toile_in_July_2011.jpg
@@ -58,9 +61,11 @@ Suoja: vapaa (1806–36 rakennettu julkinen monumentti; arkkitehdit Chalgrin, Go
 - holvin sisäpintojen nimikaiverrukset eivät erotu kuvista tarkasti; lukumäärää ja sijaintia ei tarkistettu
 - k2 on hämäräkuva (keinovalo): väriä ei lueta siitä
 - kainalohahmojen tarkka koko ja terassin kaiteen korkeus eivät erotu kuvista; kaiteen muotoa ei tarkistettu (k3 vain ylhäältä katsottuna pieni)
+- pelipaikka on NR:n ehdotus (Champs-Élysées'n akselilla 120 m kaaresta, katse kaareen); laskupaikka EI TARKISTETTU; k3 on otettu katolta, ei samasta paikasta
+- katastrin pitkillä sivuilla välikärjet (x ±11,5 ja ±19,7 m) voivat olla veistosryhmien jalustat; EI TARKISTETTU (NR)
 
 ## Pelipaikka
-pelipaikka puuttuu (taulu.json: pelipaikka {lat, lon, suunta, nousu, silma})
+komento maassa 48.873316 2.296519 295.3 11 1.6
 
 ## Kysymykset (Tekijä ja Tarkastaja vastaavat toisistaan riippumatta)
 - K1 Näkyykö jokainen taulun tuntomerkki pelikuvassa sille merkityltä etäisyydeltä? (KYLLÄ tai EI merkeittäin)
