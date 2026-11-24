@@ -129,7 +129,7 @@
    "laji": "puuttuu",
    "lahde": "suunnitelma luku 7 (KK päättää hakematta aiempaa sanaa, 3+ kertaa)",
    "koskee": "kaikki",
-   "tapa": "varoita",
+   "tapa": "kirjaa",
    "este": [
     "KK:N PÄÄTÖS"
    ],
@@ -140,7 +140,7 @@
     "ilman merkintää",
     "sanavahti"
    ],
-   "korjaus": "Ennen päätöstä hae omistajan aiempi sana: node tools/kirjaa.mjs sanat ja node tools/kirjaa.mjs hae \"<sanat>\". Lisää päätökseen merkintä \"aiempi: P-…\" tai \"ei aiempaa (haettu: <hakusanat>)\" ja lähetä korjaus samassa vuorossa.",
+   "korjaus": "Ennen päätöstä hae omistajan aiempi sana: node tools/kirjaa.mjs sanat ja node tools/kirjaa.mjs hae \"<sanat>\". Lisää päätökseen merkintä \"aiempi: P-…\" tai \"ei aiempaa (haettu: <hakusanat>)\" (hookissa vain kirjaus: korjausviestiä ei lähetetä, omistaja 25.11.2026 klo 00.37).",
    "esimerkit": {
     "osuu": [
      "## KK:N PÄÄTÖS 17.11. klo 12.51 (taulusta; KK tarkisti itse gitistä junan 3bbf0ba06 esi-isät)",

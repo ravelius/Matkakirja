@@ -18,6 +18,10 @@ Käyttö:
 Pyyhkäisyn lähteet: päivän luovutukset (/Users/Shared/Claude/luovutukset/), KK:n aloitus.md ja odottaa-ja-luvatut.md,
 päivän tehtavat/, työlistan avoimet rivit ja kirjanpidon (tyolista.json "asiat") avoimet asiat.
 Tulosterivi: SANAVAHTI|<sääntö>|<lähde>|<rivi>|<teksti>; viestille lisäksi korjausohje ja talteenotto (kirjaa / tyolista.py avaa).
+VAIN KIRJAUS (omistaja 25.11.2026 klo 00.37 "muuta"; P-261125-1 kohta 3): hookissa viitteen muotohuomio (säännön "tapa": "kirjaa",
+nyt KK-PAATOS, sekä OMISTAJAN-NIMI silloin, kun sana löytyy päätöslokista) kirjataan tiedostoon
+scratchpad/keskustelukanava/sanavahti-huomiot-<pvm>.tsv eikä lähettäjälle tule varoitusta eikä korjausviestin vaatimusta.
+S-01, S-02 ja OMISTAJAN-NIMI ilman lokista löytyvää sanaa varoittavat kuten ennen.
 """
 import glob
 import json
@@ -245,7 +249,30 @@ def hook_teksti(d, saannot=None, talteen=None):
     tapahtuma = d.get("hook_event_name") or "PostToolUse"
     if tapahtuma == "UserPromptSubmit":
         return talteen_muistutus(d.get("prompt"), talteen or {})
-    return viestin_varoitus(tarkista_teksti(viestin_teksti(d.get("tool_input")), saannot, "viesti"))
+    osumat = tarkista_teksti(viestin_teksti(d.get("tool_input")), saannot, "viesti")
+    muoto = [o for o in osumat if vain_kirjaus(o)]
+    kirjaa_huomiot(d, muoto)
+    return viestin_varoitus([o for o in osumat if not vain_kirjaus(o)])
+
+
+def vain_kirjaus(o):
+    """Viitteen muotohuomio: kirjataan, ei varoitusta lähettäjälle (omistaja 25.11.2026 klo 00.37 "muuta")."""
+    s, _, _, _, lisa = o
+    return s.d.get("tapa") == "kirjaa" or (s.laji == "omistaja-lahde" and str(lisa or "").startswith("päätöslokissa samalta ajalta"))
+
+
+def kirjaa_huomiot(d, osumat):
+    if not osumat:
+        return
+    try:
+        polku = os.environ.get("SANAVAHTI_HUOMIOT") or time.strftime(KK + "/sanavahti-huomiot-%Y%m%d.tsv")
+        sessio = str(d.get("session_id") or "")[:8]
+        with open(polku, "a", encoding="utf-8") as f:
+            for s, _, i, t, lisa in osumat:
+                f.write("\t".join((time.strftime("%H.%M"), sessio, s.tunnus, str(i), re.sub(r"\s+", " ", t)[:180],
+                                   re.sub(r"\s+", " ", str(lisa or "")))) + "\n")
+    except Exception:  # noqa: BLE001 — kirjaus ei saa koskaan kaataa vuoroa
+        pass
 
 
 # ---------------------------------------------------------------- itsetesti
@@ -337,6 +364,19 @@ def itsetesti():
     (virheet.append("hook-viesti ei varoittanut") if "SANAVAHTI" not in v or "tyolista.py avaa" not in v else None)
     if not hook_teksti({"hook_event_name": "PostToolUse", "tool_input": {"message": "NS: valmis, junaan heti."}}, saannot, talteen) == "":
         virheet.append("hook-viesti väärä hälytys")
+    import tempfile
+    with tempfile.TemporaryDirectory() as tmp:  # vain kirjaus: päätösrivi ilman viitettä → ei varoitusta, rivi tiedostoon
+        os.environ["SANAVAHTI_HUOMIOT"] = os.path.join(tmp, "huomiot.tsv")
+        try:
+            v = hook_teksti({"hook_event_name": "PostToolUse", "session_id": "itsetesti",
+                             "tool_input": {"message": "KK:N PÄÄTÖS 22.55: Temple junaan heti."}}, saannot, talteen)
+            kirjattu = lue(os.environ["SANAVAHTI_HUOMIOT"]) if os.path.exists(os.environ["SANAVAHTI_HUOMIOT"]) else ""
+        finally:
+            del os.environ["SANAVAHTI_HUOMIOT"]
+    if v != "" or "KK-PAATOS" not in kirjattu:
+        virheet.append("vain kirjaus: päätösrivin viitehuomio varoitti tai jäi kirjaamatta")
+    else:
+        ok += 1
     t = hook_teksti({"hook_event_name": "UserPromptSubmit", "prompt": "sanoin jo että iPhonella ei testata"}, saannot, talteen)
     (virheet.append("talteenotto ei muistuttanut") if "kirjaa.mjs" not in t else None)
     if hook_teksti({"hook_event_name": "UserPromptSubmit", "prompt": '<cross-session-message from="x">aina</cross-session-message>'},
