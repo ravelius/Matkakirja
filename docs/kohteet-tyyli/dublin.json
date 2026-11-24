@@ -192,7 +192,7 @@
       "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1712,
-        "loppu": 1798,
+        "loppu": 1956,
         "tarkkuus": "väli"
       },
       "purettu": null,
@@ -205,13 +205,14 @@
           "kohdat": [
             "18th-century neoclassical Parliament square",
             "The first building of this period was the Old Library, begun in 1712",
-            "The current chapel was completed in 1798"
+            "The current chapel was completed in 1798",
+            "built in 1956 as the Berkeley Library"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tarkistettu Trinity College Dublin kampuksena (Parliament Square, Old Library ja kappeli). Tyyli lähteen sanoin: infoboxin architectural_style-lista (sivun osion 0 wikitekstistä, rivi jatkuu useammalle riville): 'Neoclassical architecture' (majority), 'Georgian architecture' (oldest buildings) ja 'Ruskinian Gothic architecture' (minority); tekstissä '18th-century neoclassical Parliament square'. Päätyyli uusklassismi, toinen georgiaaninen; Ruskinian Gothic mainitaan vähemmistönä. Valmistuminen: kompleksi, alku = Old Library, jonka rakentaminen alkoi 1712 (ensimmäinen tämän kauden rakennus), loppu = kappeli valmistui 1798; Parliament Square 'slowly emerged' 1700-luvun jälkipuoliskolla ja suuri rakennusvaihe 'mostly completed by the early 19th century' (Botany Bay). Yliopisto perustettu 1592; The Rubrics on 1600-luvun alkuperäisen nelikulmion ainoa säilynyt osa (vuotta ei annettu). Library-rakennus Berkeley (1956) ei ole mukana. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tarkistettu Trinity College Dublin kampuksena (Parliament Square, Old Library ja kappeli). Tyyli lähteen sanoin: infoboxin architectural_style-lista (sivun osion 0 wikitekstistä, rivi jatkuu useammalle riville): 'Neoclassical architecture' (majority), 'Georgian architecture' (oldest buildings) ja 'Ruskinian Gothic architecture' (minority); tekstissä '18th-century neoclassical Parliament square'. Päätyyli uusklassismi, toinen georgiaaninen; Ruskinian Gothic mainitaan vähemmistönä. Valmistuminen: kompleksi, alku = Old Library, jonka rakentaminen alkoi 1712 (ensimmäinen tämän kauden rakennus), loppu = Berkeley-kirjasto, itsenäinen rakennus jonka pääkäyttö on kirjasto, 'built in 1956 as the Berkeley Library' (KK:N PÄÄTÖS 14.56); kappeli valmistui 1798 ja Parliament Square -vaihe on varhaisempi; Parliament Square 'slowly emerged' 1700-luvun jälkipuoliskolla ja suuri rakennusvaihe 'mostly completed by the early 19th century' (Botany Bay). Yliopisto perustettu 1592; The Rubrics on 1600-luvun alkuperäisen nelikulmion ainoa säilynyt osa (vuotta ei annettu). Kampuskompleksin rajaus (historiallinen ydin vai koko kampus) on KK:n päätettävä; tässä on käytetty kompleksisääntöä sellaisenaan. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "St James’s Gate",

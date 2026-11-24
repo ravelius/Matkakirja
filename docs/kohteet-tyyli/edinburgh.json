@@ -80,8 +80,8 @@
       "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": null,
-        "loppu": null,
-        "tarkkuus": null
+        "loppu": 1799,
+        "tarkkuus": "väli"
       },
       "purettu": null,
       "lahteet": [
@@ -92,13 +92,14 @@
           "itsenainen": false,
           "kohdat": [
             "11th century through to the 21st century",
-            "royal castle on the rock since the reign of Malcolm III"
+            "royal castle on the rock since the reign of Malcolm III",
+            "the New Barracks, completed in 1799 to house 600 soldiers"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tarkistettu Edinburgh Castle koko linnakompleksina. Infoboxissa ei ole tyylirivia (built: '11th century through to the 21st century'), eikä teksti nimeä yhtä arkkitehtuurityyliä; yksittäisistä osista mainitaan vain mm. St Margaret's Chapel varhaiselta 1100-luvulta, Great Hall 1500-luvun alusta, New Barracks 1796-1799 ja Argyle Tower 1886-1887 ('Scots baronial tower'), joten tyyli ja yksiselitteinen valmistumisvuosi jäävät tyhjiksi. Kuninkaallinen linna on ollut kalliolla Malcolm III:n ajoista 1000-luvulta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tarkistettu Edinburgh Castle koko linnakompleksina. Infoboxissa ei ole tyylirivia (built: '11th century through to the 21st century'), eikä teksti nimeä yhtä arkkitehtuurityyliä; yksittäisistä osista mainitaan vain mm. St Margaret's Chapel varhaiselta 1100-luvulta, Great Hall 1500-luvun alusta, New Barracks 1796-1799 ja Argyle Tower 1886-1887 ('Scots baronial tower'), joten tyyli jää tyhjäksi. Kompleksi (KK:N PÄÄTÖS 14.56): alku null, koska vanhin nimetty vaihe (St Margaret's Chapel) ajoitetaan vain 'early 12th century' ilman vuotta; loppu 1799 = viimeinen nimetty päärakennus New Barracks (pääkasarmi) 'completed in 1799' (sivu: 1796–1799), tarkkuus väli koska kompleksi. Scottish National War Memorial (1923–1927) on muistomerkki, ei päärakennus, eikä sitä käytetä loppuna; Argyle Tower (1886–1887) on portin päällä ja Gatehouse portti, eivätkä ne ole päärakennuksia. Kuninkaallinen linna on ollut kalliolla Malcolm III:n ajoista 1000-luvulta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "St Gilesin katedraali",

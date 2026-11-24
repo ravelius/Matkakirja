@@ -46,7 +46,7 @@
       "kohde": "Duomo",
       "tyyli": "gotiikka",
       "ala": null,
-      "tyyli2": null,
+      "tyyli2": "renessanssi",
       "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": 1296,
@@ -68,7 +68,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'Commenced in 1296 in the Gothic style' (teksti); infobox style = Romanesque, Gothic, Renaissance (kolme tyyliä), joten tyyli2 jätetty tyhjäksi; julkisivu on 'neo-gothic'/'Gothic Revival' (1800-luku, De Fabris) ja sisätila 'Late Gothic'. Valmistuminen: infobox groundbreaking = 9.9.1296, completed = 1436 (except 19th century façade); teksti: kupoli valmis 1436 ja vihkiminen 25.3.1436, mutta lyhty valmistui 1461, 'completed in 1469' (kuparipallo) ja julkisivu 1887. Siksi tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: 'Commenced in 1296 in the Gothic style' (teksti); infobox style = Romanesque, Gothic, Renaissance (kolme tyyliä: romaaninen, gotiikka, renessanssi); tyyli gotiikka tekstin mukaan ('Commenced in 1296 in the Gothic style') ja tyyli2 renessanssi infoboxin kolmantena tyylinä (kupoli), romaaninen jätetty pois; julkisivu on 'neo-gothic'/'Gothic Revival' (1800-luku, De Fabris) ja sisätila 'Late Gothic'. Valmistuminen: infobox groundbreaking = 9.9.1296, completed = 1436 (except 19th century façade); teksti: kupoli valmis 1436 ja vihkiminen 25.3.1436, mutta lyhty valmistui 1461, 'completed in 1469' (kuparipallo) ja julkisivu 1887. Siksi tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Palazzo Vecchio",
@@ -158,7 +158,7 @@
       "kohde": "Santa Croce",
       "tyyli": "gotiikka",
       "ala": null,
-      "tyyli2": null,
+      "tyyli2": "renessanssi",
       "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": 1294,
@@ -181,7 +181,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: infobox style = Gothic, Renaissance, Gothic Revival (kolme tyyliä), joten tyyli gotiikka (ensimmäinen) ja tyyli2 jätetty tyhjäksi; teksti: 'neo-Gothic marble façade dates from 1857 to 1863' (julkisivu). Valmistuminen: infobox groundbreaking = 1294–1295, completed = 1385; teksti: rakentaminen aloitettiin 12.5.1294, kirkko vihittiin 1442 (infobox consecrated = 1443); kellotorni 1842, julkisivu 1857–1863. Ristiriita, tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: infobox style = Gothic, Renaissance, Gothic Revival (kolme tyyliä: gotiikka, renessanssi, uusgotiikka); tyyli gotiikka (infoboxin ensimmäinen) ja tyyli2 renessanssi (infoboxin toinen), uusgotiikka (julkisivu 1857–1863) jätetty pois; teksti: 'neo-Gothic marble façade dates from 1857 to 1863' (julkisivu). Valmistuminen: infobox groundbreaking = 1294–1295, completed = 1385; teksti: rakentaminen aloitettiin 12.5.1294, kirkko vihittiin 1442 (infobox consecrated = 1443); kellotorni 1842, julkisivu 1857–1863. Ristiriita, tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Galleria dell'Accademia",

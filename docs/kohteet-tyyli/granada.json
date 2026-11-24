@@ -135,8 +135,8 @@
       "muotokieli": "islamilainen",
       "valmistui": {
         "alku": 1238,
-        "loppu": 1537,
-        "tarkkuus": "väli"
+        "loppu": null,
+        "tarkkuus": null
       },
       "purettu": null,
       "lahteet": [
@@ -147,14 +147,14 @@
           "itsenainen": false,
           "kohdat": [
             "The building of the complex was begun in 1238 CE",
-            "six rooms constructed for Charles V between 1528 and 1537",
+            "It was finally completed after 1923, when Leopoldo Torres Balbás began its restoration.",
             "continuation of Moorish (western Islamic) architecture from earlier centuries"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Kompleksi; tarkistettu koko Alhambra-sivu. Tyyli lähteen sanoin: infoboxissa ei tyylirivin; tekstissä 'Moorish (western Islamic) architecture' ja 'Nasrid architecture' (Nasrid-palatsit), lisäksi Kaarle V:n palatsi 'Renaissance style' (tyyli2 renessanssi koskee tätä osaa). Alkurakennus: koko kompleksi aloitettiin 1238 (Muhammad I Ibn al-Ahmar); Alcazaba on 'oldest part'. Loppurakennus: viimeinen vuosiluvulla annettu päärakennus/siipi on Kaarle V:n Emperor's Chambers (Casa Real Vieja -palatsien viereinen siipi), rakennettu 1528–1537. Nasrid-palatsien suurimmat rakennuskaudet olivat 1300-luvulla (Yusuf I ja Muhammad V; Leijonain palatsi 1362–1391). Kaarle V:n palatsi aloitettiin 1527, hylättiin keskeneräisenä 1637 ja 'completed after 1923' (ei tarkkaa vuotta), joten sitä ei käytetty loppuvuotena; siksi tarkkuus väli. Ei purettu; Napoleonin joukot tuhosivat osia 1812. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Kompleksi; tarkistettu koko Alhambra-sivu. Tyyli lähteen sanoin: infoboxissa ei tyylirivin; tekstissä 'Moorish (western Islamic) architecture' ja 'Nasrid architecture' (Nasrid-palatsit), lisäksi Kaarle V:n palatsi 'Renaissance style' (tyyli2 renessanssi koskee tätä osaa). Alkurakennus: koko kompleksi aloitettiin 1238 (Muhammad I Ibn al-Ahmar); Alcazaba on 'oldest part'. Loppurakennus (KK:N PÄÄTÖS 14.56): viimeinen nimetty päärakennus on Kaarle V:n palatsi (itsenäinen palatsirakennus); sivu sanoo sen aloitetuksi 1527, keskeneräiseksi jääneeksi 1637 jälkeen ja 'finally completed after 1923' (restaurointi), joten vuotta ei anneta ja loppu on null. Kaarle V:n Emperor's Chambers -huoneet (1528–1537) ovat vain palatsin viereinen osa, eikä niitä käytetä loppuna. Nasrid-palatsien suurimmat rakennuskaudet olivat 1300-luvulla (Yusuf I ja Muhammad V; Leijonain palatsi 1362–1391). Ei purettu; Napoleonin joukot tuhosivat osia 1812. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Manuel de Fallan talo",
