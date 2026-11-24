@@ -1,4 +1,4 @@
-# aika-ja-ulkoasu · vastuu KK · tarkistettu 12.11.2026
+# aika-ja-ulkoasu · vastuu KK · tarkistettu 24.11.2026
 
 TAVOITE: Pelaaja matkustaa tämän päivän maailmassa vanhan atlaksen läpi. Kartalla on se, mitä paikalla on nyt; menneisyys elää isoisän äänessä, tarinassa ja kadonneissa ihmeissä.
 
@@ -11,6 +11,7 @@ SÄÄNNÖT:
 6. Ensimmäisellä kerralla säätöjen luona näkyy 15 sekunnin kohdalla 5 sekunnin vihje ajasta ja säästä, ei LIVEn aikana. [R-2.98]
 7. Johtoajatus on niukkuus ja elävä liike: kartta saa muistuttaa hieman tietokonepeliä, mutta liikkuvia elementtejä on vähän (kohdemaan liioitellun iso lipputanko, elävät hetket), eikä kuva muutu sekavaksi. Yksinkertaisen elementin sulava animointi on tärkeintä. [R-4.18]
 8. Animointi ei jähmety levossa. Kun kamera seisoo, kartta piirretään kerran ja vain animoidut kohteet omalla kerroksellaan; kun mikään ei animoi, kerros pysähtyy. [R-4.18]
+9. Samalla työllä myöhemmin muut näkymät (isoisän ajan muistot, historia 3D:nä): ihmisten asu, liike ja sijoittelu dataa; pulun näkymä = kameran liike + linssi; talojen vuodet (valmistui, purettu) dataan. [P-261123-12]
 
 EI VIKA:
 - Kadonnut ihme on kartalla ehjänä, vaikka paikalla on nyt raunio tai aukio.

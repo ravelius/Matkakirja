@@ -4,11 +4,11 @@ Aiheita 56 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
-| maailma-ja-rajaukset | Maailma ja rajaukset | KK | 2.4 kt | 12.11.2026 |
-| aika-ja-ulkoasu | Aika ja ulkoasu | KK | 2.2 kt | 12.11.2026 |
+| maailma-ja-rajaukset | Maailma ja rajaukset | KK | 2.8 kt | 24.11.2026 |
+| aika-ja-ulkoasu | Aika ja ulkoasu | KK | 2.4 kt | 24.11.2026 |
 | kartta-ja-pallo | Kartta ja pallo | KS | 3.0 kt | 12.11.2026 |
 | kartan-merkit-ja-nimet | Kartan merkit ja nimet | KS | 3.0 kt | 18.11.2026 |
-| kaupungit | Kaupungit | KS | 3.0 kt | 22.11.2026 |
+| kaupungit | Kaupungit | KS | 3.0 kt | 24.11.2026 |
 | nahtavyydet | Nähtävyydet | KS | 3.0 kt | 12.11.2026 |
 | opas-ja-kuumailmapallo | Opas ja kuumailmapallo | KS | 3.0 kt | 18.11.2026 |
 | kamera | Kamera | PK | 3.0 kt | 22.11.2026 |
@@ -39,7 +39,7 @@ Aiheita 56 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 12.11.2026 |
 | lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 2.9 kt | 12.11.2026 |
 | media-ja-ampari | Media ja ämpäri | JU | 3.0 kt | 12.11.2026 |
-| arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 3.0 kt | 21.11.2026 |
+| arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 2.9 kt | 24.11.2026 |
 | lisenssit-ja-lataukset | Lisenssit ja lataukset | PT | 3.0 kt | 14.11.2026 |
 | oikeudet-ja-ansainta | Oikeudet ja ansainta | KK | 2.9 kt | 12.11.2026 |
 | testit | Testit | NS | 3.0 kt | 18.11.2026 |
