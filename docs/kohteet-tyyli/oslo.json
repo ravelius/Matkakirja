@@ -1,0 +1,214 @@
+{
+  "kaupunki": "oslo",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Kuninkaanlinna",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1825,
+        "loppu": 1849,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Royal Palace, Oslo",
+          "osoite": "https://en.wikipedia.org/wiki/Royal_Palace,_Oslo",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Work on the site started in 1824",
+            "completion_date  = 26 July 1849"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Oslon kuninkaanlinna (Royal Palace, Oslo). Tyyli lähteen sanoin: en: 'architectural_style = [[Neoclassicism]]' (infobox); leipätekstissä tyylilajia ei nimetä. Valmistuminen: infobox construction_start_date 1825, completion_date 26 July 1849; teksti sanoo työn alkaneen 1824 ja perustuskiven laskun 1.10.1825 (alku ristiriita 1824/1825, käytetty infoboxin 1825); katto 1836, sisätilat valmistuivat 1840-luvun lopulla, virallinen vihkiäinen 1849. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Karl Johans gate",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Karl Johans gate",
+          "osoite": "https://en.wikipedia.org/wiki/Karl_Johans_gate",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The wider western section was built during the 1840s as an avenue",
+            "the Norwegian parliament building was completed in 1866"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu katu Karl Johans gate (ei rakennus). Sivulla ei ole infoboxia eikä tyylilajia nimetä, joten tyyli null. Sivu sanoo vain länsiosan rakennetun 1840-luvulla ja nimen annetun 1852; koko katu yhdistettiin nimellä, kun parlamenttitalo valmistui 1866. Tarkkaa valmistumisvuotta ei anneta, joten valmistui null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Oslon tuomiokirkko",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1694,
+        "loppu": 1697,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Oslo Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Oslo_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The foundation stone was laid in 1694 and the church was consecrated in November 1697.",
+            "years_built           = 1694-1697"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Oslon tuomiokirkko (nykyinen rakennus, Vår Frelsers kirke). Infobox Infobox church ei sisällä tyylilajia (vain years_built 1694-1697, completed 1697) eikä leipäteksti nimeä rakennuksen tyyliä (maininnat 'old baroque facade' koskevat urkuja, 'neo-Gothic interior' poistettua sisustusta), joten tyyli null. Myöhemmin: kirkko rakennettiin uudelleen 1848-1850 (Chateauneuf, Schirmer, von Hanno) ja entistettiin 1950 Arnebergin suunnitelmin sekä 2006-2010. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kaupungintalo",
+      "tyyli": "funktionalismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1931,
+        "loppu": 1950,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Oslo City Hall",
+          "osoite": "https://en.wikipedia.org/wiki/Oslo_City_Hall",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The building as it stands today was constructed between 1931 and 1950",
+            "In 1930 they present their final draft, which had undergone significant changes, influenced by functionalism."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Oslon kaupungintalo (Oslo City Hall). Tyyli lähteen sanoin: en: 'architectural_style = [[Functionalism architecture|Functionalism]]' (infobox); tekstissä lopullisen luonnoksen sanotaan olleen 'influenced by functionalism'. Valmistuminen: rakennettiin 1931-1950 (infobox construction_start_date 1931, completion_date 1950; sodan aikana keskeytys), avattiin virallisesti 15.5.1950; runko valmis 1936, toimistotilat käytössä 1947; veistospuisto valmistui vasta 1960-luvulla. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Akershusin linnoitus",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1300,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Akershus Fortress",
+          "osoite": "https://en.wikipedia.org/wiki/Akershus_Fortress",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "After construction of the castle was finished around 1300",
+            "with the new appearance being that of a renaissance castle with Italian inspired bastions"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Akershus Fortress (linna ja linnoitus; sama sivu kuin Akershus-rivillä). Infoboxissa ei ole tyylilajia (built = 1290s, type = Castle). Tyyli lähteen sanoin tekstistä: en: 'the new appearance being that of a renaissance castle with Italian inspired bastions' (kaupungin tulipalon 1624 jälkeen linnoitusta uudistettiin; vuotta ei anneta). Sivu kuvaa lisäksi linnaa sanalla 'medieval castle' (ei tyylilaji). Valmistuminen: rakentaminen alkoi noin 1290-luvun lopulla, ei tiedetä tarkasti; linnan rakennus valmistui noin 1300 (loppu noin-arvo, alkuvuotta ei annettu). Uudistusten loppuvuotta ei kerrota. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). Rivi on sisällöltään sama kuin toinen Akershus-rivi, koska sivu on yksi eikä se erota linnaa ja linnoitusta toisistaan. Loppu 1300 = keskiaikaisen linnan valmistuminen; tyyli renessanssi kuvaa vasta tulipalon 1624 jälkeistä uudistusta, jonka valmistumisvuotta sivu ei anna."
+    },
+    {
+      "kohde": "Oopperatalo",
+      "tyyli": "nykyarkkitehtuuri",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 2003,
+        "loppu": 2007,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Oslo Opera House",
+          "osoite": "https://en.wikipedia.org/wiki/Oslo_Opera_House",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction started in 2003 and was completed in 2007, ahead of schedule",
+            "completion_date     = 2007"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Oslon oopperatalo (Oslo Opera House). Tyyli lähteen sanoin: en: 'architectural_style = [[Contemporary architecture|Contemporary]]' (infobox); leipätekstissä tyylilajia ei nimetä. Valmistuminen: rakennus alkoi 2003 ja valmistui 2007 (infobox completion_date 2007); juhlallinen avajaispäivä 12.4.2008 (opened_date). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Akershus",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1300,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Akershus Fortress",
+          "osoite": "https://en.wikipedia.org/wiki/Akershus_Fortress",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "After construction of the castle was finished around 1300",
+            "with the new appearance being that of a renaissance castle with Italian inspired bastions"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Akershus Fortress -sivun linna (Akershus Castle); sivu käsittelee linnaa ja linnoitusta yhtenä kohteena (huom_rivi: sama sivu kuin Akershusin linnoitus -rivillä). Sivu sanoo: 'Akershus Fortress ... or Akershus Castle ... is a medieval castle'. Infoboxissa ei ole tyylilajia. Tyyli lähteen sanoin tekstistä: en: 'the new appearance being that of a renaissance castle with Italian inspired bastions' (uudistus tulipalon 1624 jälkeen, vuotta ei anneta). Valmistuminen: rakentaminen noin 1290-luvun lopulla (infobox built = 1290s), valmistui noin 1300; alkuvuotta ei tarkasti tiedetä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). Rivi on sisällöltään sama kuin toinen Akershus-rivi, koska sivu on yksi eikä se erota linnaa ja linnoitusta toisistaan. Loppu 1300 = keskiaikaisen linnan valmistuminen; tyyli renessanssi kuvaa vasta tulipalon 1624 jälkeistä uudistusta, jonka valmistumisvuotta sivu ei anna."
+    }
+  ]
+}

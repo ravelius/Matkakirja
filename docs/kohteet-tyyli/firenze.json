@@ -1,0 +1,299 @@
+{
+  "kaupunki": "firenze",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Mercato Vecchio",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": 1888,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Piazza della Repubblica, Florence",
+          "osoite": "https://en.wikipedia.org/wiki/Piazza_della_Repubblica,_Florence",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "In 1888, after the demolition of the hovels in the center of the Mercato",
+            "with particularly intense activity in this Piazza between 1885 and 1895"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu on Piazza della Repubblica (ei infoboxia); tarkistettu vanha Mercato Vecchio ja nykyinen aukio erikseen. Vanha tori: sivu ei nimeä sen tyyliä eikä anna rakennusvuotta (vain 'institutionalised after 1000' ja pitkä matala soikea rakennus), joten tyyli ja valmistuminen null. Purku: sivun mukaan aukion rakennus- ja purkutyö tehtiin erityisen tiiviisti 1885–1895 (Risanamento); vuonna 1888 torin keskustan hökkelit oli purettu, mutta purkua jatkettiin. Sivu ei anna yhtä purkuvuotta; purettu 1888 on sivun nimeämä vuosi torin keskuksen purulle, väli 1885–1895. Nykyinen aukio: monumentti vihittiin 20.9.1890 rakennustyömaiden ollessa vielä auki; aukion palatsit 'followed the eclectic fashion of the time' ja Arcone sai innoituksen 'Florentine Renaissance architecture'. Sivu ei anna aukion valmistumisvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Duomo",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1296,
+        "loppu": 1436,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Florence Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Florence_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Commenced in 1296 in the Gothic style to a design of Arnolfo di Cambio",
+            "Erection of the dome had begun in 1420 and was finished in 1436."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Commenced in 1296 in the Gothic style' (teksti); infobox style = Romanesque, Gothic, Renaissance (kolme tyyliä: romaaninen, gotiikka, renessanssi); tyyli gotiikka tekstin mukaan ('Commenced in 1296 in the Gothic style') ja tyyli2 renessanssi infoboxin kolmantena tyylinä (kupoli), romaaninen jätetty pois; julkisivu on 'neo-gothic'/'Gothic Revival' (1800-luku, De Fabris) ja sisätila 'Late Gothic'. Valmistuminen: infobox groundbreaking = 9.9.1296, completed = 1436 (except 19th century façade); teksti: kupoli valmis 1436 ja vihkiminen 25.3.1436, mutta lyhty valmistui 1461, 'completed in 1469' (kuparipallo) ja julkisivu 1887. Siksi tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Palazzo Vecchio",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1299,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palazzo Vecchio",
+          "osoite": "https://en.wikipedia.org/wiki/Palazzo_Vecchio",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "In 1299, the commune and people of Florence decided to build a palace",
+            "| years_built      = 1299"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Infobox years_built = 1299; teksti: palatsin rakentaminen päätettiin ja aloitettiin 1299 (Arnolfo di Cambio). Tyyli: sivu mainitsee vain 'two-lighted Gothic windows' ikkunoista, ei rakennuksen tyyliä, ja 'Italian Gothic architecture' on vain see also -listassa, joten tyyli null. Valmistumisvuotta sivu ei anna (loppu null). Myöhemmistä muutoksista: Michelozzo lisäsi koristeita 1400-luvulla, Vasari muutti salia ja studiolo 'manneristic style' (1570–1575); nämä ovat sisätilojen osia. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Uffizi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1560,
+        "loppu": 1581,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Uffizi",
+          "osoite": "https://en.wikipedia.org/wiki/Uffizi",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction of the Uffizi complex began in 1560.",
+            "The work was completed in 1581."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Infoboxissa ei tyylirivi (infobox museum). Tyyli: teksti ei nimeä rakennuksen tyyliä ('Italian Renaissance art collection' koskee kokoelmaa, 'Doric screen' on yksityiskohta), joten tyyli null. Valmistuminen: teksti: rakentaminen alkoi 1560 (Vasari) ja työ valmistui 1581; Tribuna valmistui 1584. Virallisesti yleisölle 1769, museoksi rekisteröity 1865. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Ponte Vecchio",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1339,
+        "loppu": 1345,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Ponte Vecchio",
+          "osoite": "https://en.wikipedia.org/wiki/Ponte_Vecchio",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was rebuilt in 1345.",
+            "the current bridge has stood since approximately 1339-1345"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Infobox design = 'Closed-spandrel segmental stone arch bridge' ja teksti 'a medieval stone closed-spandrel segmental arch bridge' ovat rakennetyyppi ja aikakausi, eivät tyylilaji, joten tyyli null. Valmistuminen: teksti: silta tuhoutui tulvassa 1333 ja rakennettiin uudelleen 1345; 'approximately 1339-1345' (arvio), joten tarkkuus väli. Aiempi kivisilta rakennettiin tulvan 1117 jälkeen. Myöhempiä lisäyksiä: Vasarin käytävä 1565. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Santa Croce",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1294,
+        "loppu": 1385,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Santa Croce, Florence",
+          "osoite": "https://en.wikipedia.org/wiki/Santa_Croce,_Florence",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "was begun on 12 May 1294, possibly by Arnolfo di Cambio",
+            "completed = 1385",
+            "The neo-Gothic marble façade dates from 1857 to 1863."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox style = Gothic, Renaissance, Gothic Revival (kolme tyyliä: gotiikka, renessanssi, uusgotiikka); tyyli gotiikka (infoboxin ensimmäinen) ja tyyli2 renessanssi (infoboxin toinen), uusgotiikka (julkisivu 1857–1863) jätetty pois; teksti: 'neo-Gothic marble façade dates from 1857 to 1863' (julkisivu). Valmistuminen: infobox groundbreaking = 1294–1295, completed = 1385; teksti: rakentaminen aloitettiin 12.5.1294, kirkko vihittiin 1442 (infobox consecrated = 1443); kellotorni 1842, julkisivu 1857–1863. Ristiriita, tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Galleria dell'Accademia",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Galleria dell'Accademia",
+          "osoite": "https://en.wikipedia.org/wiki/Galleria_dell'Accademia",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Galleria dell'Accademia was founded in 1784 by Pietro Leopoldo, Grand Duke of Tuscany."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Infoboxissa ei tyylirivi (infobox museum). Sivu kertoo vain gallerian perustamisen 1784 (Pietro Leopoldo) ja kokoelmat; rakennuksen tyyliä tai rakennus- ja valmistumisvuotta ei mainita, joten tyyli ja valmistuminen null (perustamisvuosi 1784 koskee instituutiota, ei rakennusta). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Santa Maria Novella",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1279,
+        "loppu": 1470,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Santa Maria Novella",
+          "osoite": "https://en.wikipedia.org/wiki/Santa_Maria_Novella",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began around 1276 and took close to 200 years",
+            "Leon Battista Alberti, was completed in 1470",
+            "[[Gothic architecture|Gothic]]-[[Renaissance architecture|Renaissance]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox architecture_style = 'Gothic-Renaissance'; teksti: 'Romano-Gothic' kirkko ja julkisivu, ylempi julkisivu Albertin renessanssisuunnittelua -> tyyli gotiikka, tyyli2 renessanssi. Valmistuminen: infobox groundbreaking = 1279, completed = 14th century; teksti: rakentaminen alkoi 'around 1276' / 'started in 1290', kirkko vihittiin 1420, kellotorni ja sakaristo 1360, julkisivun yläosa Alberti 1470 ('close to 200 years'), alaosa vasta 1920. Alkuvuodet ristiriitaiset ja loppu riippuu osasta, tarkkuus väli; loppu = julkisivun yläosan valmistuminen 1470. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Bargello",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1255,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Bargello",
+          "osoite": "https://en.wikipedia.org/wiki/Bargello",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began in 1255.",
+            "Mostly built in the 13th century"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivulla ei ole infoboxia. Tyyli: sivu ei nimeä rakennuksen tyyliä (vain 'medieval building' ja 'austere crenellated building', jotka ovat aikakausi ja kuvaus; 'Gothic' koskee kokoelmaa), joten tyyli null. Valmistuminen: rakentaminen alkoi 1255 (alkuperäinen kaksikerroksinen rakennus 1256), 'mostly built in the 13th century', sisäpiha 1280–1285, kolmas kerros tulipalon 1323 jälkeen, ulkoportaikko 1345–1367; palautettu alkuperäiseen muotoon 1858–1865. Sivu ei anna yhtä valmistumisvuotta, loppu null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Porcellino",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1634,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Il Porcellino",
+          "osoite": "https://en.wikipedia.org/wiki/Il_Porcellino",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "sculpted and cast by Baroque master Pietro Tacca (1577–1640) shortly before 1634",
+            "The present statue is a modern copy, cast in 1998 by Ferdinando Marinelli Artistic Foundry"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Baroque master Pietro Tacca' (teksti; sana koskee tekijää, joka on veistänyt ja valanut patsaan), infoboxia ei ole. Valmistuminen: teksti 'shortly before 1634' (likimääräinen) -> loppu 1634, tarkkuus väli. Nykyinen patsas on 1998 valettu kopio (korvattiin 2008); Taccan alkuperäinen pronssi on Museo Stefano Bardinissa. Sivu mainitsee myös hellenistisen marmorialkuperäisen ja roomalaisen marmorikopion mallina. Tyyliä ei anneta kohteelle: sana 'Baroque' koskee tekijää (Pietro Tacca), ei patsasta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

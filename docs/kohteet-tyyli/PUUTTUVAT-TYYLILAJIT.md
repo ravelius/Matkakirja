@@ -50,6 +50,11 @@ Kaikki vuodet ja tuntomerkit ovat YHDESTÄ lähteestä (en. Wikipedia, haettu 24
 | hollantilainen-renessanssi | Hollantilainen renessanssi / Dutch Renaissance | EI LÄHDETTÄ | renessanssi (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Rosenborgin linna (infobox architectural_style) |
 | hollantilainen-barokki | Hollantilainen barokki / Dutch Baroque | EI LÄHDETTÄ | barokki (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Rundetårn (infobox architectural_style) |
 | uusroomalainen | Uusroomalainen / Roman Revival (lähteen sana 'Roman Revival', ei sama kuin uusromaaninen) | EI LÄHDETTÄ | (ei) | klassinen (ehdotus) | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Marseillen katedraali (teksti 'Byzantine and Roman Revival styles') |
+| maurilainen | Maurilainen / Moorish architecture (lähteen sana 'Moorish (western Islamic) architecture') | EI LÄHDETTÄ | (ei) | islamilainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Alhambra, Leijonain piha (Granada) |
+| skotlantilainen-keskiaikainen | Skotlantilainen keskiaikainen / Scottish Medieval architecture | EI LÄHDETTÄ | (ei) | keskiaikainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Old Tolbooth (Edinburgh; infobox architectural_style) |
+| georgiaaninen | Georgiaaninen / Georgian architecture (lähteen sana 'Georgian palace', 'Georgian style') | EI LÄHDETTÄ | (ei) | klassinen (ehdotus) | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Dublinin linna (tyyli), Trinity College (tyyli2) |
+| funktionalismi | Funktionalismi / Functionalism architecture | EI LÄHDETTÄ | modernismi (ehdotus) | moderni | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Oslon kaupungintalo (infobox architectural_style) |
+| nykyarkkitehtuuri | Nykyarkkitehtuuri / Contemporary architecture | EI LÄHDETTÄ | (ei) | moderni | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Oslon oopperatalo (infobox architectural_style) |
 
 Huomautukset:
 - Historismin rivi on poistettu (K2). Garnierin tyyli on kohteen kentässä sana historismi, koska fr-lähde sanoo 'style historiciste'; sitä ei käytetä tyylilajitunnuksena.

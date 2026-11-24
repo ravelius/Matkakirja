@@ -1,0 +1,219 @@
+{
+  "kaupunki": "edinburgh",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Old Tolbooth",
+      "tyyli": "skotlantilainen-keskiaikainen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1386,
+        "loppu": 1400,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1817,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Old Tolbooth, Edinburgh",
+          "osoite": "https://en.wikipedia.org/wiki/Old_Tolbooth,_Edinburgh",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "[[Architecture of Scotland in the Middle Ages|Scottish Medieval]]",
+            "construction_start_date = 1386",
+            "completion_date     = c. 1400",
+            "until it was finally demolished in 1817"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Old Tolbooth (Edinburghin High Streetin vanha kaupungintalo ja vankila). Tyyli lähteen sanoin: en: 'Scottish Medieval' (infobox, architectural_style). Valmistuminen: infobox antaa rakennuksen aloituksen 1386 ja valmistumisen noin 1400; teksti sanoo, ettei paikalla ole tietoa rakentamisesta ja että 'Pretorio burgi' mainitaan ensi kerran 1403, joten tarkkuus on väli. Rakennus uusittiin ja korjattiin useita kertoja (infobox: renovation 1561; tekstissä 1562 määräys purkaa ja uusia, 1571 torni purettu). Purettu 1817 (sekä infobox että teksti). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Charlotte Square",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1791,
+        "loppu": 1820,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Charlotte Square",
+          "osoite": "https://en.wikipedia.org/wiki/Charlotte_Square",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Much of it was to the 1791 design of Robert Adam",
+            "to be \"completed\" in 1820"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Charlotte Square (aukio ja sitä ympäröivät rakennukset). Sivulla ei ole infoboxia eikä teksti nimeä arkkitehtuurityyliä (mainitaan vain nimi 'The Georgian House' yksittäisen talon nimenä). Valmistuminen: sivu sanoo Robert Adamin suunnitelman olevan vuodelta 1791 ('from the very inception ... in 1791'), rakentaminen alkoi 1792 ja aukio oli New Townin ensimmäisen vaiheen viimeinen osa, joka 'valmistui' 1820; luoteisosa Glenfinlas Streetin kohdalla valmistui vasta 1990 rajariidan takia. West Register House (ent. St. George's Church) suunniteltu 1811, kirkko avattiin 1814. Alku 1791, loppu 1820 (väli). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Edinburghin linna",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1799,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Edinburgh Castle",
+          "osoite": "https://en.wikipedia.org/wiki/Edinburgh_Castle",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "11th century through to the 21st century",
+            "royal castle on the rock since the reign of Malcolm III",
+            "the New Barracks, completed in 1799 to house 600 soldiers"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Edinburgh Castle koko linnakompleksina. Infoboxissa ei ole tyylirivia (built: '11th century through to the 21st century'), eikä teksti nimeä yhtä arkkitehtuurityyliä; yksittäisistä osista mainitaan vain mm. St Margaret's Chapel varhaiselta 1100-luvulta, Great Hall 1500-luvun alusta, New Barracks 1796-1799 ja Argyle Tower 1886-1887 ('Scots baronial tower'), joten tyyli jää tyhjäksi. Kompleksi (KK:N PÄÄTÖS 14.56): alku null, koska vanhin nimetty vaihe (St Margaret's Chapel) ajoitetaan vain 'early 12th century' ilman vuotta; loppu 1799 = viimeinen nimetty päärakennus New Barracks (pääkasarmi) 'completed in 1799' (sivu: 1796–1799), tarkkuus väli koska kompleksi. Scottish National War Memorial (1923–1927) on muistomerkki, ei päärakennus, eikä sitä käytetä loppuna; Argyle Tower (1886–1887) on portin päällä ja Gatehouse portti, eivätkä ne ole päärakennuksia. Kuninkaallinen linna on ollut kalliolla Malcolm III:n ajoista 1000-luvulta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "St Gilesin katedraali",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1387,
+        "loppu": 1518,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St Giles' Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/St_Giles'_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "[[Gothic architecture|Gothic]]",
+            "The church was extended in stages between 1387 and 1518.",
+            "the 12th century Romanesque St Giles' was replaced by the current Gothic church"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu St Giles' Cathedral (nykyinen rakennus). Tyyli lähteen sanoin: en: 'Gothic' (infobox, style) ja 'the current Gothic church' (teksti). Valmistuminen: teksti sanoo nykyisen rakennuksen alkaneen 1300-luvulla ('begun in the 14th century') ja laajennetun vaiheittain 1387-1518 (Holy Blood Aisle valmistui 1518); ydinosa (nave ja aisles) oli 'likely' paikallaan 1385 mennessä, risteys ja nave rakennettu ainakin 1387 mennessä. Myöhemmät muutokset: William Burn 1829-1833, William Hay 1872-1883, Thistle Chapel (Robert Lorimer) 1909-1911. Alku 1387 ja loppu 1518 (väli); alkuperäisen Romanesque-kirkon jäänteet ovat vain fragmentteja. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Calton Hill",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Calton Hill",
+          "osoite": "https://en.wikipedia.org/wiki/Calton_Hill",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Calton Hill is also the location of several monuments and buildings",
+            "Playfair was responsible for many of the monumental structures on the summit of the hill"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Calton Hill (kukkula, jolla on useita monumentteja ja rakennuksia). Sivun infobox on vuoren infobox (name, other_name, prominence_m) eikä sisällä tyyliä; teksti ei nimeä yhtä tyyliä koko kukkulalle. Yksittäisistä kohteista: Scottish National Monument rakennus alkoi 1826 ja keskeytyi 1829 rahapulaan, Royal High School rakennettu 1829, Playfairin Royal Terrace -suunnitelma 1819. Kukkulalle ei voi antaa yhtä valmistumisvuotta, joten tyyli ja vuodet ovat tyhjät. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Holyroodin palatsi",
+      "tyyli": "klassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1671,
+        "loppu": 1678,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palace of Holyroodhouse",
+          "osoite": "https://en.wikipedia.org/wiki/Palace_of_Holyroodhouse",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "[[Classical architecture|Classical]]",
+            "designed by Sir William Bruce and built between 1671 and 1678"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Palace of Holyroodhouse (nykyinen palatsi). Tyyli lähteen sanoin: en: 'Classical' (infobox, architectural_style); tekstissä 'classical-style three-storey plus attic quadrangle'. Valmistuminen: infobox 1671-1678 (luoteistorni 1528-1536); teksti: nykyinen palatsi suunniteltu Sir William Brucen toimesta ja rakennettu 1671-1678 lukuun ottamatta James V:n 1500-luvun luoteistornia; toisaalta teksti sanoo länsijulkisivun valmistuneen 1679 mennessä ja palatsin olleen rakennettu uudelleen 'by 1679', joten tarkkuus on väli. Vanhin säilynyt osa on James V:n torni (1528-1536). Tarkistettu vain nykyinen 1670-luvun palatsi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Scott-monumentti",
+      "tyyli": "viktoriaaninen-gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1840,
+        "loppu": 1844,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Scott Monument",
+          "osoite": "https://en.wikipedia.org/wiki/Scott_Monument",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Scott Monument is a Victorian Gothic monument to Scottish author Sir Walter Scott.",
+            "The foundation stone was laid on 15 August 1840",
+            "It was completed in the autumn of 1844"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Scott Monument. Tyyli lähteen sanoin: en: 'Victorian Gothic' (infobox, type, ja tekstin ensimmäinen lause). Valmistuminen: peruskivi laskettiin 15.8.1840 (infobox begin: 15 August 1840), rakentaminen alkoi tekstin mukaan 1841 ja monumentti valmistui syksyllä 1844; virallisesti vihittiin/avattiin 15.8.1846 (infobox open: 15 August 1846). Alku 1840, loppu 1844; avajaisvuosi 1846 eroaa valmistumisvuodesta, siksi tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}
