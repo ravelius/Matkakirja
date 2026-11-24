@@ -728,6 +728,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-24",
+   "nimi": "Tarkistusajot iPadilla jokaisen julkaisun jälkeen",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "tekeillä: julkaisun iPad-koukku ja ajoportin esto (JU)",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "24.11.2026",
+     "klo": "13.53",
+     "lahde": "P-261124-23",
+     "sanat": "tuo tarkistusajo päivällä ipadilla kuulostaa todella järkevälle. tarkastusajot voisi periaatteessa sitten siirtää aina suoraan ipadille aina kun uusi julkaisu on tehty ja ajaa macilla vain kaikkia muita ajoja optimoidusti. mitenkähän tämän saisi pysyväksi niin että ei hukkuisi tilinvaihdossa tai muuten unohtuisi",
+     "sha": "099dab1ba5fd5932",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-24T11:54:33.646Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
