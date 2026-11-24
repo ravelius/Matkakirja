@@ -180,7 +180,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'style = [[Baroque architecture|Baroque]]' (infobox) ja tekstissä 'The church is built in a Dutch baroque style' (hollantilainen barokki). Valmistuminen: rakennus aloitettiin 1682 (Lambert van Haven); infobox antaa 'completed = 1696' ja 'consecrated = 1696', teksti sanoo vihityn käyttöön 1695 (ristiriita 1695/1696, valittu infoboxin 1696); torni valmistui vasta kärkineen 1752 (Lauritz de Thurah, kärkisuunnitelma hyväksytty 1749). Pysyvä alttari 1732. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: 'style = [[Baroque architecture|Baroque]]' (infobox) ja tekstissä 'The church is built in a Dutch baroque style' (hollantilainen barokki). Valmistuminen: rakennus aloitettiin 1682 (Lambert van Haven); infobox antaa 'completed = 1696' ja 'consecrated = 1696', teksti sanoo vihityn käyttöön 1695 (ristiriita 1695/1696, valittu infoboxin 1696); torni valmistui vasta kärkineen 1752 (Lauritz de Thurah, kärkisuunnitelma hyväksytty 1749). Pysyvä alttari 1732. Tyyli luetaan infoboxin tyylirivistä (Baroque → barokki); tekstin 'Dutch baroque style' on sama tyyli tarkemmin, ja Rundetårnin infobox sanoo itse 'Dutch Baroque' (siksi siellä hollantilainen-barokki). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Rosenborgin linna",
@@ -218,7 +218,7 @@
       "muotokieli": null,
       "valmistui": {
         "alku": 1626,
-        "loppu": 1664,
+        "loppu": null,
         "tarkkuus": "väli"
       },
       "purettu": null,
@@ -236,7 +236,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyliä ei nimetä koko linnoitukselle: infoboxissa ei tyylirivi; teksti sanoo vain osista: portit 1663 'built in the Dutch Baroque style', komendantin talo (1725) ja kirkko (1703–4) barokkia. Linnoitus on rakennustyyppi eikä tyyli, joten tyyli null. Valmistuminen: teksti kertoo rakentamisen alkaneen 1626 (St. Anne's Redoubt) ja uudelleenrakennuksen Ruotsin piirityksen (1658–1660) jälkeen; infobox built = 1664 (aloituspäivä 30.10.1664). Tarkkuus väli, koska sivu ei anna yksiselitteistä valmistumisvuotta. Kastellet kunnostettiin 1989–1999. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyliä ei nimetä koko linnoitukselle: infoboxissa ei tyylirivi; teksti sanoo vain osista: portit 1663 'built in the Dutch Baroque style', komendantin talo (1725) ja kirkko (1703–4) barokkia. Linnoitus on rakennustyyppi eikä tyyli, joten tyyli null. Valmistuminen: teksti kertoo rakentamisen alkaneen 1626 (St. Anne's Redoubt) ja uudelleenrakennuksen Ruotsin piirityksen (1658–1660) jälkeen; infobox built = 30.10.1664 on aloituspäivä ('Start date'), ei valmistuminen; sivu ei anna linnoituksen valmistumisvuotta, joten loppu null (tarkkuus väli). Kastellet kunnostettiin 1989–1999. Kompleksi (KK:N PÄÄTÖS 13.48): alku = vanhimman nimetyn vaiheen alku, loppu = viimeisen nimetyn päärakennuksen tai siiven valmistuminen. Alkuna vanhin nimetty vaihe 1626 (St. Anne's Redoubt). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Tivolin portti",

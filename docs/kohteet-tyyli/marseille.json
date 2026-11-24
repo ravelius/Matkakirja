@@ -105,7 +105,7 @@
       "tyyli2": null,
       "muotokieli": "keskiaikainen",
       "valmistui": {
-        "alku": 1040,
+        "alku": 1020,
         "loppu": 1200,
         "tarkkuus": "väli"
       },
@@ -117,14 +117,14 @@
           "haettu": "24.11.2026",
           "itsenainen": false,
           "kohdat": [
-            "dedicated by Pope Benedict IX in 1040 and rebuilt in 1200",
-            "began construction work in 1020, building the first upper church, tower and altar"
+            "began construction work in 1020, building the first upper church, tower and altar",
+            "dedicated by Pope Benedict IX in 1040 and rebuilt in 1200"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä (ei infoboxia), joten tyyli on null. Valmistuminen: tarkistettiin luostarin kirkko (St Victor), joka on luostarista jäljellä; sivun mukaan se vihittiin 1040 ja 'rebuilt in 1200'; apotti Isarn aloitti rakennustyöt 1020 (ensimmäinen yläkirkko, torni ja alttari); kirkko kunnostettiin 1800-luvulla ja nostettiin basilica minoriksi 1934. Vuodet ovat väli ja ristiriitaisen oloiset, joten tarkkuus väli. Luostari perustettiin 415 ja tuhoutui useasti. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä (ei infoboxia), joten tyyli on null. Valmistuminen: tarkistettiin luostarin kirkko (St Victor), joka on luostarista jäljellä; sivun mukaan se vihittiin 1040 ja 'rebuilt in 1200'; apotti Isarn aloitti rakennustyöt 1020 (ensimmäinen yläkirkko, torni ja alttari); kirkko kunnostettiin 1800-luvulla ja nostettiin basilica minoriksi 1934. Alku 1020 = vanhimman nimetyn kirkkovaiheen alku (Isarn aloitti rakennustyöt), 1040 on vihkimisvuosi ja 1200 jälleenrakennus; loppu 1200 on lähteen 'rebuilt in 1200', joten tarkkuus väli. Luostarin perustamista 415 ei lasketa alkuun, koska se koskee luostaria eikä nykyistä kirkkoa; luostari tuhoutui useasti. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Notre-Dame de la Garde",
