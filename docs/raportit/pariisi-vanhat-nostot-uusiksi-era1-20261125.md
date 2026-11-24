@@ -16,7 +16,7 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 | 4 | käänne | Vain reilua vuotta myöhemmin kaaren alle tuotiin nimetön sotilas, joka oli kaatunut sodassa. Hänet haudattiin tammikuun lopulla, ja hänen nimensä jäi tuntemattomaksi. | 166 | riemukaari-hauta1921 |
 | 5 | tänään | Haudalla palaa ikuinen liekki, ja se sytytetään uudelleen joka ilta. | 68 | riemukaari-liekki |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1806 · Napoleonin käsky ("käski rakentaa kaaren"); 1836 · valmistui ("kolmekymmentä vuotta myöhemmin"); 1919 · lento kaaren läpi ("lensi kaksitasokoneellaan"); 1920 · sotilas tuotiin ("kaaren alle tuotiin"); 1921 · haudattiin ("Hänet haudattiin").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1806 · Napoleonin käsky ("käski rakentaa kaaren"); 1836 · valmistui ("kolmekymmentä vuotta myöhemmin"); 1919 · lento kaaren läpi ("Godefroy lensi vuonna 1919"); 1920 · sotilas tuotiin ("kaaren alle tuotiin"); 1921 · haudattiin ("Hänet haudattiin").
 
 **Visa** (jakso 2): Minkä taistelun voiton muistoksi Napoleon käski rakentaa Riemukaaren? · Marengo · Austerlitz (oikea) · Iéna · Wagram. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
