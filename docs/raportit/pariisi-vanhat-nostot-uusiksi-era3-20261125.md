@@ -22,7 +22,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1970–1971 · arkkitehtikilpailu ("arkkitehtikilpailulla"); 1972 · rakennus alkoi ("alkoivat 1970-luvun alussa"); 1977 · avattiin ("vuonna 1977"); 2000 · peruskorjaus valmis ("vuosituhannen vaihteessa"); 2030 · suunniteltu avaus ("vuonna 2030").
 
-**Visa** (jakso 3): Minkä värisiksi Pompidou-keskuksen sähköputket on maalattu? · Siniseksi · Vihreäksi · Keltaiseksi (oikea) · Punaiseksi. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä Pompidou-keskus jätti tontin toiselle puolelle? · Puiston · Aukion, jota sanotaan piazzaksi (oikea) · Pysäköintialueen · Kirjaston. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -35,21 +35,21 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 
 ## 2. Place des Vosges (1612)
 
-**Otsikko:** Place des Vosges. Puhetekstiä 729 merkkiä (katto 1 200).
+**Otsikko:** Place des Vosges. Puhetekstiä 703 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Place des Vosges. | 17 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään aukiolle, jota ympäröivät punatiiliset talot. | 75 | ei kuvaa |
-| 2 | tapahtuma | Kuningas Henrik neljäs määräsi aukion rakennettavaksi hovin juhlien ja kävelyn paikaksi, mutta hänet murhattiin ennen kuin aukio valmistui. | 139 | ei kuvaa varastossa |
-| 3 | tapahtuma | Aukio vihittiin vuonna 1612 Ludvig kolmannentoista ja Anna Itävaltalaisen kihlajaisten yhteydessä. Sitä ympäröi 36 samanmallista taloa, joilla on samanlainen punatiilinen julkisivu ja jyrkkä katto. | 197 | Place Royale taloineen karusellin aikaan 1612 |
-| 4 | käänne | 1600-luvulla aukiolla järjestettiin turnajaisia. Korkeampina erottuvat kuninkaan ja kuningattaren paviljongit etelä- ja pohjoislaidalla. | 136 | Place des Vosges: punatiilitalot ja suihkulähde |
+| 2 | käänne | Kuningas Henrik neljäs määräsi aukion rakennettavaksi hovin juhlien ja kävelyn paikaksi, mutta hänet murhattiin ennen kuin aukio valmistui. | 139 | ei kuvaa varastossa |
+| 3 | tapahtuma | Aukio vihittiin vuonna 1612 Ludvig kolmannentoista ja Anna Itävaltalaisen kihlajaisten yhteydessä. Sitä ympäröi 36 taloa, joilla on punatiilinen julkisivu ja jyrkkä katto. | 171 | Place Royale taloineen karusellin aikaan 1612 |
+| 4 | tapahtuma | 1600-luvulla aukiolla järjestettiin turnajaisia. Korkeampina erottuvat kuninkaan ja kuningattaren paviljongit etelä- ja pohjoislaidalla. | 136 | Place des Vosges: punatiilitalot ja suihkulähde |
 | 5 | tänään | Aukio sai nykyisen nimensä vuonna 1800 Vosgesin departementin mukaan, ja sitä oli ennen kutsuttu nimellä Place Royale. Kirjailija Victor Hugo asui aukion laidalla kuusitoista vuotta. | 182 | Place des Vosges ja suihkulähde nykyään |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1610 · Henrik IV murhattiin ("murhattiin"); 1612 · vihittiin ("vuonna 1612"); 1800 · nimi vaihtui ("vuonna 1800"); 1832 · Victor Hugo muutti ("asui aukion laidalla").
 
-**Visa** (jakso 4): Mitkä rakennukset erottuvat Place des Vosgesin etelä- ja pohjoislaidalla? · Kirkko ja kellotorni · Kuninkaan ja kuningattaren paviljongit (oikea) · Kaksi obeliskia · Kaupungintalo. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 2, käänne): Mitä Henrik IV:lle tapahtui ennen kuin Place des Vosges valmistui? · Hänet murhattiin (oikea) · Hän luopui kruunusta · Hän kuoli sairauteen. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -76,7 +76,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1670 · kuningas määräsi ("määräsi rakennettavaksi"); 1674 · ensimmäiset asukkaat ("muuttivat taloon"); 1789 · kiväärit viety ("päivän aamuna vuonna 1789"); 1840 · jäännökset tuotiin ("Vuonna 1840"); 1861 · keisari siirrettiin ("parikymmentä vuotta myöhemmin").
 
-**Visa** (jakso 4): Mistä Napoleonin sarkofagin kivi louhittiin? · Italian Carrarasta · Karjalan Äänisjärven rannalta (oikea) · Egyptistä · Bretagnesta. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Minne Napoleonin jäännökset siirrettiin Saint Helenalta? · Kullatun kupolin alle kryptaan (oikea) · Notre-Dameen · Panthéoniin · Versailles'hin. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -89,7 +89,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 
 ## 4. Tour Montparnasse (1969–1973)
 
-**Otsikko:** Tour Montparnasse. Puhetekstiä 788 merkkiä (katto 1 200).
+**Otsikko:** Tour Montparnasse. Puhetekstiä 806 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -98,12 +98,12 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 | 1 | koukku / isoisä | Pariisi, 1873. Seisoin tänään Montparnassen asemalla ja katsoin, kun juna saapui laiturille. | 92 | ei kuvaa |
 | 2 | tapahtuma | Tornin paikalla seisoi ennen rautatieasema. Lokakuussa 1895 Granvillestä tullut juna ei pysähtynyt ajoissa, ja veturi syöksyi seinän läpi kadulle ja jäi seisomaan nokka alaspäin. | 178 | Veturi aseman seinän läpi 22. lokakuuta 1895 |
 | 3 | tapahtuma | Onnettomuudesta jäi kuuluisa valokuva. Vanha asema purettiin 1960-luvulla, ja uusi rakennettiin hieman etelämmäs. | 113 | ei kuvaa |
-| 4 | käänne | Tilalle nousi vuosina 1969–1973 Tour Montparnasse, noin 210 metriä korkea ja 59 kerrosta. Pariisilaiset eivät pitäneet tornista, ja muutama vuosi sen valmistumisen jälkeen keskustan uusien rakennusten korkeutta alettiin rajoittaa. | 230 | Tour Montparnasse näkyy Luxembourgin puiston puiden yli |
+| 4 | käänne | Neljä vuotta kestäneen työn jälkeen tilalle nousi Tour Montparnasse, noin 210 metriä korkea ja 59 kerrosta. Pariisilaiset eivät pitäneet tornista, ja muutama vuosi sen valmistumisen jälkeen keskustan uusien rakennusten korkeutta alettiin rajoittaa. | 248 | Tour Montparnasse näkyy Luxembourgin puiston puiden yli |
 | 5 | tänään | Usein toistetun sanonnan mukaan kaupungin kaunein näköala avautuu tornin huipulta, koska sieltä ei näe itse tornia. Torni oli Ranskan korkein pilvenpiirtäjä vuoteen 2011 asti. | 175 | ei kuvaa |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1895 · veturi seinän läpi ("Lokakuussa 1895"); 1969–1973 · rakennettiin ("vuosina 1969–1973"); 2011 · korkein vuoteen ("vuoteen 2011 asti").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1895 · veturi seinän läpi ("Lokakuussa 1895"); 1969–1973 · rakennettiin ("Neljä vuotta kestäneen työn jälkeen"); 2011 · korkein vuoteen ("vuoteen 2011 asti").
 
-**Visa** (jakso 5): Miksi tornin huipulta sanotaan avautuvan Pariisin kaunein näköala? · Koska sieltä näkee Eiffel-tornin lähelle · Koska sieltä ei näe itse tornia (oikea) · Koska huipulla on lasikatto. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä keskustan uusille rakennuksille tapahtui tornin valmistuttua? · Niiden korkeutta alettiin rajoittaa (oikea) · Niiden korkeutta nostettiin · Ne kiellettiin kokonaan. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -117,21 +117,21 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 
 ## 5. Metro 1900 (1900)
 
-**Otsikko:** Metro 1900. Puhetekstiä 754 merkkiä (katto 1 200).
+**Otsikko:** Metro 1900. Puhetekstiä 822 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Metro 1900. | 11 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
-| 1 | koukku / isoisä | Pariisi, 1873. Katu oli täynnä hevosvaunuja, ja kuljin jalan. | 61 | ei kuvaa |
+| 1 | koukku / isoisä | Pariisi, 1873. Rue de Rivolilla oli täynnä hevosvaunuja, ja kuljin tänään jalan. | 80 | ei kuvaa |
 | 2 | tapahtuma | Pariisin metro avattiin yleisölle maailmannäyttelyn aikaan 19. heinäkuuta 1900. Ensimmäinen linja kulki idästä länteen Pariisin halki ja yhdisti Porte de Vincennesin ja Porte Maillot'n. | 185 | Metron työmaa Rue de Rivolilla heinäkuussa 1899 |
-| 3 | tapahtuma | Metron kuuluisista sisäänkäynneistä järjestettiin arkkitehtikilpailu, mutta työ annettiin lopulta Hector Guimardille, joka ei ollut osallistunut siihen. | 152 | Guimardin sisäänkäynti heinäkuussa 1900 |
-| 4 | käänne | Guimard piirsi valurautaisia vakio-osia, jotka sopivat yhteen kuin rakennussarja. Samoista paloista sai kasattua sopivan sisäänkäynnin mihin tahansa kadunkulmaan, ja sisäänkäyntejä tehtiin yli 140. | 197 | Guimardin sisäänkäynti Rome-asemalla 1903 |
-| 5 | tänään | Sitten tyyli meni pois muodista ja monet sisäänkäynnit purettiin. Jäljellä on noin 90, ja valtaosa niistä suojeltiin vuonna 1978 historiallisina monumentteina. | 159 | Abbesses'n asemalla Guimardin sisäänkäynti nykyään |
+| 3 | tapahtuma | Metron kuuluisista sisäänkäynneistä järjestettiin arkkitehtikilpailu, mutta työ annettiin lopulta Hector Guimardille, joka ei ollut osallistunut siihen. Hän piirsi valurautaisia vakio-osia, jotka sopivat yhteen kuin rakennussarja. | 230 | Guimardin sisäänkäynti heinäkuussa 1900 |
+| 4 | käänne | Samoista paloista sai kasattua sopivan sisäänkäynnin mihin tahansa kadunkulmaan, ja sisäänkäyntejä tehtiin yli 140. Sitten tyyli meni pois muodista ja monet sisäänkäynnit purettiin. | 181 | Guimardin sisäänkäynti Rome-asemalla 1903 |
+| 5 | tänään | Jäljellä on noin 90 sisäänkäyntiä, ja valtaosa niistä suojeltiin vuonna 1978 historiallisina monumentteina. Ne näkyvät yhä Pariisin kadunkulmissa. | 146 | Abbesses'n asemalla Guimardin sisäänkäynti nykyään |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1900 · metro avattiin ("19. heinäkuuta 1900"); 1978 · valtaosa suojeltiin ("vuonna 1978").
 
-**Visa** (jakso 5): Kuinka monta Guimardin sisäänkäyntiä on jäljellä? · Noin 9 · Noin 30 · Noin 90 (oikea) · Noin 140. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä Guimardin sisäänkäynneille tapahtui, kun tyyli meni pois muodista? · Monet purettiin (oikea) · Kaikki suojeltiin heti · Niitä tehtiin lisää. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
