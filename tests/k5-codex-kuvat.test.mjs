@@ -19,7 +19,7 @@ const valot = new Map(JSON.parse(tiedostot.get('kokoelmat/karttavalot.json')).al
 const KUVAT = [
   ['eiffel-torni', 'tarina-eiffel-torni-4-lustig-1200.jpg', 2],
   ['sainte-chapelle', 'tarina-sainte-chapelle-1-piha-1200.jpg', 0],
-  ['sainte-chapelle', 'tarina-sainte-chapelle-2-kaulanauha-1200.jpg', 1],
+  ['sainte-chapelle', 'tarina-sainte-chapelle-2-kaulanauha-valoisa-1200.jpg', 1],
   ['sainte-chapelle', 'tarina-sainte-chapelle-4-parlamentti-1200.jpg', 2],
   ['curie-1898', 'tarina-curie-1898-1-vaja-1200.jpg', 0],
   ['curie-1898', 'tarina-curie-1898-2-radiumtyo-1200.jpg', 1],

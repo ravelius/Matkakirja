@@ -1,6 +1,6 @@
 # TAULU: pariisi/paikka-saint-germain — paikka-saint-germain
 
-Suoja: vapaa (katukuva; kuvissa ihmisiä ja ajoneuvoja, pelissä ei) · hyväksytty: EI VIELÄ
+Suoja: vapaa (katukuva; kuvissa ihmisiä ja ajoneuvoja, pelissä ei) · hyväksytty: KK 24.11.2026
 
 ## Tuntomerkit
 - kaupunkibulevardi: leveä asfalttikatu, kaistamerkinnät, auton kokoiset pysäköintipaikat reunoilla (k1, k2) (30 m, pakollinen)
