@@ -82,6 +82,7 @@
         "tarkkuus": "vuosi"
       },
       "purettu": null,
+      "jalleenrakennettu": 2003,
       "lahteet": [
         {
           "nimi": "Wikipedia (en) La Fenice",
@@ -90,13 +91,14 @@
           "itsenainen": false,
           "kohdat": [
             "Work began in 1791 and was completed just 18 months later, in April 1792.",
-            "proposed a neoclassical style building with 170 identical boxes"
+            "proposed a neoclassical style building with 170 identical boxes",
+            "La Fenice reopened on 14 December 2003 with an inaugural concert"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'neoclassical style building' (Selvan alkuperäissuunnitelma) ja julkisivun 'colonnade in neo-classical style' (teksti). Sali: 1837 sisustus 'late-Empire luxury', nykyisen salin koristelu 'in a Rococo style' ja jälleenrakennus '19th-century style'; näistä rokokoo tyyli2, muut vain tähän. Valmistuminen: työ alkoi 1791 ja valmistui huhtikuussa 1792 (infobox opened 1792; avajaiset 16.5.1792). Tarkistettiin alkuperäinen talo (Selva); tulipalot 1836 ja 1996, jälleenrakennus 1837 (avattu 26.12.1837) ja uudelleenavaus 14.12.2003 (Aldo Rossi; sivu antaa myös marraskuun 2004 ensimmäisen oopperan). Purkua ei ole. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: 'neoclassical style building' (Selvan alkuperäissuunnitelma) ja julkisivun 'colonnade in neo-classical style' (teksti). Sali: 1837 sisustus 'late-Empire luxury', nykyisen salin koristelu 'in a Rococo style' ja jälleenrakennus '19th-century style'; näistä rokokoo tyyli2, muut vain tähän. Valmistuminen: työ alkoi 1791 ja valmistui huhtikuussa 1792 (infobox opened 1792; avajaiset 16.5.1792). Tarkistettiin alkuperäinen talo (Selva); tulipalot 1836 ja 1996, jälleenrakennus 1837 (avattu 26.12.1837) ja uudelleenavaus 14.12.2003 (Aldo Rossi; sivu antaa myös marraskuun 2004 ensimmäisen oopperan). Purkua ei ole. KK 17.44: loppu 1792 (Selvan alkuperäinen talo). Jälleenrakennettu 2003 = viimeisin koko talon palon jälkeinen jälleenrakennus: 29.1.1996 tulipalo tuhosi talon (jäljelle vain ulkoseinät), 'faithfully reconstructed' Aldo Rossin suunnitelman mukaan, 'rebuilt as it was before the 1996 fire', avattu uudelleen 14.12.2003 (johdanto sanoo 're-opened in November 2004': ristiriita, käytetty tarkempaa osiota). Aiemmat huomiin: ensimmäinen teatteri paloi 1774 ja avattiin 1792; toinen palo 13.12.1836, jälleenrakennus valmis 26.12.1837 (Meduna, 'late-Empire' sisustus). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Rialton silta",

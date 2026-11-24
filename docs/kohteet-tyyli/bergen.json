@@ -26,6 +26,7 @@
         "tarkkuus": "väli"
       },
       "purettu": null,
+      "jalleenrakennettu": 1956,
       "lahteet": [
         {
           "nimi": "Wikipedia (en) Nykirken",
@@ -34,13 +35,14 @@
           "itsenainen": false,
           "kohdat": [
             "A new church was built in 1758–1763 according to drawings by Johan Joachim Reichborn",
-            "the plans of the Baroque/Rococo-style church designed by Reichborn"
+            "the plans of the Baroque/Rococo-style church designed by Reichborn",
+            "The church was re-consecrated on 2 December 1956"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tarkistettu Nykirken, Bergen (nykyinen rakennus). Tyyli lähteen sanoin: en: 'Baroque/Rococo-style church designed by Reichborn' (teksti; infoboxissa vain architectural_type Cruciform, ei tyylilajia). Valmistuminen: nykyinen kirkko rakennettiin 1758-1763 (perustuskivi 7.7.1758, vihkiäinen 23.11.1763; infobox completed 1763); johdantokappale sanoo 'The current building dates back to 1764' (ristiriita 1763/1764, käytetty 1763). Myöhemmin: tulipalo 1800 ja uudelleenrakennus, vihkiäinen 25.11.1801; tulipalo 1944 ja jälleenrakennus, vihkiäinen 2.12.1956 (torni ja huippu toteutettiin vasta silloin). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tarkistettu Nykirken, Bergen (nykyinen rakennus). Tyyli lähteen sanoin: en: 'Baroque/Rococo-style church designed by Reichborn' (teksti; infoboxissa vain architectural_type Cruciform, ei tyylilajia). Valmistuminen: nykyinen kirkko rakennettiin 1758-1763 (perustuskivi 7.7.1758, vihkiäinen 23.11.1763; infobox completed 1763); johdantokappale sanoo 'The current building dates back to 1764' (ristiriita 1763/1764, käytetty 1763). Myöhemmin: tulipalo 1800 ja uudelleenrakennus, vihkiäinen 25.11.1801; tulipalo 1944 ja jälleenrakennus, vihkiäinen 2.12.1956 (torni ja huippu toteutettiin vasta silloin). KK 17.44: jalleenrakennettu 1956 = viimeisin koko kirkon palon jälkeinen palautus: 20.4.1944 palo, jälleenrakennus Reichbornin 1756 palon jälkeisten suunnitelmien mukaan, vihitty uudelleen 2.12.1956; loppu pysyy. Aiemmat huomiin: palo 1756 (muurit jäivät), palo 1623 ja 1660, palo 1800 ja jälleenrakennus vihitty 25.11.1801. Torni ja huippu 1956 = osan uusinta (suunniteltu 1760-luvulla muttei koskaan rakennettu): muutostyö, vain huomissa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Fredriksbergin linnake",
