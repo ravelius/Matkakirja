@@ -1,13 +1,166 @@
 {
   "taso": "pariisi",
   "laji": "kaari-carrousel",
-  "nimi": "kaari-carrousel",
-  "suoja": "",
-  "tuntomerkit": [],
-  "mitat": [],
-  "varit": [],
-  "kuluma": [],
-  "sijoitus": [],
+  "nimi": "Carrousel-riemukaari (Arc de triomphe du Carrousel)",
+  "suoja": "vapaa (1806–08 rakennettu julkinen monumentti, tekijät Percier & Fontaine ja Bosio kuolleet yli 70 v sitten); suojeltu historiallinen monumentti (Mérimée PA00085992 vain Wikidatan mukaan, itse tietuetta ei luettu: robots.txt estää)",
+  "tuntomerkit": [
+    {
+      "teksti": "kolme holviaukkoa pääjulkisivulla: keskimmäinen korkeampi ja leveämpi, sivuaukot matalammat; kylkeen yksi aukko",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kahdeksan vapaasti seisovaa korinttilaista pylvästä (4 + 4), runko punertavaa marmoria, kapiteeli ja jalka vihertävää patinaa",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kvadriga kaaren päällä: vaunut ja neljä hevosta vihertynyttä pronssia, keskellä vihreä hahmo ja reunoilla kaksi kullattua siivekästä hahmoa (k1, k6)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "attikassa kahdeksan kivipatsasta (sotilashahmot) pylväiden yläpuolella, välissä kirjoituslaatta ja kohokuvia",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kohokuvat holvien ja sivuaukkojen yläpuolella (kuusi, fr-lähde)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "vaalea lämmin beige kivi; ylälistan alla punertava marmorifriisi (k1)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "kaaren keskiaukon läpi näkyy Louvren pihan lasipyramidi pienenä (k1, kuvaussuunta Tuileries'n puutarhasta)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "vahvasti jäsennelty ylälista (kornissi) ja hammaslista kaikkien kolmen osan päällä",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "holvien katto kassetoitu (sisäkkäiset neliökentät, keskellä kohokuva ja ruusukkeet) (k5)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "korkeus (runko, ilman kvadrigaa)",
+      "arvo": 14.6,
+      "yksikko": "m",
+      "lahde": "A: fr-lähde (Joanne 1863, Paris illustré s. 88–89, fr.wikipedia haettu 24.11.2026) ja k1-suhde (korkeus/leveys 588/780 px = 0,754 vs 14,6/19,5 = 0,749)",
+      "kortti_avain": "korkeus"
+    },
+    {
+      "nimi": "leveys",
+      "arvo": 19.5,
+      "yksikko": "m",
+      "lahde": "A: sama kuin yllä",
+      "kortti_avain": "leveys"
+    },
+    {
+      "nimi": "syvyys",
+      "arvo": 6.7,
+      "yksikko": "m",
+      "lahde": "L: fr-lähde (Joanne 1863); ei tarkistettu valokuvasta"
+    },
+    {
+      "nimi": "kokonaiskorkeus kvadrigan kanssa",
+      "arvo": 17,
+      "yksikko": "m",
+      "lahde": "A: laskettu k1:stä (maasta kvadrigan huippuun 678 px / leveys 780 px = 0,869 × 19,5 m); ±1 m"
+    },
+    {
+      "nimi": "pääaukon korkeus (holvin sulkukiveen)",
+      "arvo": 9,
+      "yksikko": "m",
+      "lahde": "L: Joanne 1863 'près de neuf mètres sous clef'"
+    },
+    {
+      "nimi": "pääaukon leveys",
+      "arvo": 4.45,
+      "yksikko": "m",
+      "lahde": "L: Joanne 1863"
+    },
+    {
+      "nimi": "sivuaukon korkeus",
+      "arvo": 5.3,
+      "yksikko": "m",
+      "lahde": "L: Joanne 1863"
+    },
+    {
+      "nimi": "sivuaukon leveys",
+      "arvo": 2.7,
+      "yksikko": "m",
+      "lahde": "L: Joanne 1863"
+    },
+    {
+      "nimi": "pylväiden lukumäärä",
+      "arvo": 8,
+      "yksikko": "kpl",
+      "lahde": "A: k1, k2 (4 + 4); Louvren sivu vahvistaa kahdeksan"
+    },
+    {
+      "nimi": "patsaiden lukumäärä attikassa",
+      "arvo": 8,
+      "yksikko": "kpl",
+      "lahde": "L: Louvren restaurointisivu (haettu 24.11.2026)"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "kivi (julkisivu, auringossa)",
+      "srgb": "#dfc894",
+      "lahde": "A: otos k1:stä (kultainen iltavalo lämmittää; varjossa harmaampi ja tummempi)"
+    },
+    {
+      "nimi": "punertava marmorifriisi",
+      "srgb": "#ac7a48",
+      "lahde": "A: otos k1:n ylälistan alta"
+    },
+    {
+      "nimi": "pylväs (punertava marmori, vaaleanpunertavat suonet)",
+      "srgb": "#c9ac78",
+      "lahde": "A: otos k1:stä sekoittuu viereiseen kiveen; todellisuudessa punertavampi (fr-lähde: punainen Languedoc-marmori, Louvren sivu: pinkki marmori)"
+    },
+    {
+      "nimi": "patina (pylvään jalka)",
+      "srgb": "#949e77",
+      "lahde": "A: otos k1:stä"
+    },
+    {
+      "nimi": "kvadrigan siivekkäät hahmot (kullattu)",
+      "srgb": "#b27d38",
+      "lahde": "A: otos k1:stä; k6 vahvistaa kullan reunahahmoissa"
+    },
+    {
+      "nimi": "kvadrigan hevoset ja keskihahmo (patinoitu pronssi)",
+      "srgb": "#51634e",
+      "lahde": "A: otos k1:stä; k6 vahvistaa vihertyneen pronssin"
+    }
+  ],
+  "kuluma": [
+    "kivi tummunut nokisesti kornissien ja pylväiden alapuolelta (k1)",
+    "vihreä patina pylväiden jaloissa ja kapiteeleissa",
+    "pronssi vihertynyt, vain reunahahmojen kulta kiiltää (k1, k6)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "Louvren Cour du Carrousel'n ja Tuileries'n puutarhan välissä, itäisessä päässä; kolme aukkoa avautuu itä-länsi-akselille",
+      "lahde": "A: k1, k2 (keskiaukon läpi näkyy Louvren pyramidi)"
+    },
+    {
+      "saanto": "vapaasti seisova, ympärillä tyhjää soraa ja kiveystä, ei rakennuksia kiinni",
+      "lahde": "A: k1, k3"
+    }
+  ],
   "kuvat": [
     {
       "id": "k1",
@@ -113,7 +266,17 @@
     }
   ],
   "pelipaikka": null,
-  "kortti": null,
-  "ei_tiedeta": [],
+  "kortti": {
+    "laji": "kaari-carrousel",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "ensisijainen mittalähde puuttuu: Mérimée PA00085992 ja data.culture.gouv.fr estävät robots.txt:llä (ei kierretä)",
+    "en-lähteen luvut 19 × 23 × 7,3 m hylätty (kuollut sivu, leveys ei täsmää k1-suhteeseen)",
+    "kvadrigan tarkka korkeus ja aukkojen mitat vain yhdestä vanhasta lähteestä (1863)",
+    "marmorin ja kiven todellinen sävy: kuvissa kultainen iltavalo ja varjot",
+    "attikan patsaat ovat nykyisiä kopioita (2024, Louvren sivu); alkuperäisten tarkkaa asua ei tarkistettu"
+  ],
   "hyvaksytty": null
 }

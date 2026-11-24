@@ -1,13 +1,104 @@
 {
   "taso": "pariisi",
   "laji": "talo-haussmann",
-  "nimi": "talo-haussmann",
-  "suoja": "",
-  "tuntomerkit": [],
-  "mitat": [],
-  "varit": [],
-  "kuluma": [],
-  "sijoitus": [],
+  "nimi": "Haussmannin kivitalo (immeuble haussmannien)",
+  "suoja": "vapaa (rakennustyyppi, ei yksittäinen teos; valokuvien kohteet 1800-luvun taloja)",
+  "tuntomerkit": [
+    {
+      "teksti": "julkisivu hakattua vaaleaa kalkkikiveä, tasainen kattolinja ja samat kerrosviivat naapuritaloihin nähden",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "takorautaiset parvekekaiteet joka ikkunassa; usein jatkuva parvekenauha 2. ja 5. kerroksessa (k1, k2, k3; k5:ssä vain yksittäisiä), muissa kerroksissa ranskalaisia parvekkeita",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "katossa mansardi: kallistettu sinkki- tai liuskekatto (noin 45°) ja ullakkokerroksen ikkunat kattolyhdyissä",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "ikkunat korkeita, kapeita ja pystysuoria; avautuvat ranskalaiseen parvekkeeseen; vaaleat luukut tai verhot",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "katutasossa kauppa tai ovi: kivipilarit, leveä ikkuna-aukko; ajoportti (porte cochère) on kaareva kivikehys, kaksoispuuovi ja talonumero laatassa (k4, k5)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "räystään ja kerrosten väliset listat ja konsolit tukevat parvekkeita (k1)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "kerrosjako alhaalta ylös: kauppa/ovi + välikerros, 2. kerros korkein, 3.–4. matalammat, 5. kerros sisennetty, ullakko mansardissa (fr-lähde)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "julkisivun enimmäiskorkeus (katu ≥ 20 m leveä)",
+      "arvo": 20,
+      "yksikko": "m",
+      "lahde": "L: fr.wikipedia 'Transformations de Paris sous le Second Empire' (määräys 1859; haettu 24.11.2026)"
+    },
+    {
+      "nimi": "aiempi enimmäiskorkeus (ennen 1859)",
+      "arvo": 17.55,
+      "yksikko": "m",
+      "lahde": "L: sama"
+    },
+    {
+      "nimi": "katon kaltevuus",
+      "arvo": 45,
+      "yksikko": "°",
+      "lahde": "L: sama (katto mahtuu 45° diagonaalin alle); k1, k2 vahvistavat"
+    },
+    {
+      "nimi": "kerroksia",
+      "arvo": 6,
+      "yksikko": "krs",
+      "lahde": "L: fr.wikipedia 'Immeuble de rapport' (5–7 kerrosta; tässä tyypillinen 6: kauppa/ovi + 4 asuinkerrosta + mansardi)"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "kalkkikivijulkisivu (hämärä, tasainen valo)",
+      "srgb": "#c9c1b4",
+      "lahde": "A: otos k1:n seinäpinnoista (pilvinen ilma); k2:ssa auringossa lämpimämpi ja tummempi (#a4a094)"
+    },
+    {
+      "nimi": "sinkki- tai liuskekatto",
+      "srgb": "#ccd0d9",
+      "lahde": "A: otos k1:stä (sinkki heijastaa taivasta); k2:ssa tummempi sininen harmaa #617194"
+    },
+    {
+      "nimi": "valurautakaide",
+      "srgb": "#3f4b5c",
+      "lahde": "A: otos k2:n kaiteesta, sekoittuu taustaan; käytännössä lähes musta"
+    }
+  ],
+  "kuluma": [
+    "kivi tummunut nokisesti kornissien ja parvekkeiden alta",
+    "sinkkikatto himmeä ja tahraantunut",
+    "kaiteissa ruostetta ja kasveja (k1)",
+    "k3:ssa kivi lämpimän kullanruskea iltavalossa; sävy vaihtelee valon mukaan"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "koko kortteli samalla kerrosjaolla ja kattolinjalla; kadun leveys ≥ 20 m kun julkisivu enimmäiskorkea",
+      "lahde": "L: fr.wikipedia (1859)"
+    },
+    {
+      "saanto": "kauppa katutasossa bulevardien puolella; kadulla ajoportti sisäpihalle",
+      "lahde": "L: fr.wikipedia; A: k1, k4"
+    }
+  ],
   "kuvat": [
     {
       "id": "k1",
@@ -96,7 +187,16 @@
     }
   ],
   "pelipaikka": null,
-  "kortti": null,
-  "ei_tiedeta": [],
+  "kortti": {
+    "laji": "talo-haussmann",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "kerroskorkeudet metreinä: lähteistä puuttuvat; valokuvista ei mitattu, koska kuvat ovat rajattuja (katto tai kauppa leikkautuu) ja kulma vääristää",
+    "ikkunoiden tarkat mitat",
+    "räystään ulkonema metreinä",
+    "kiven ja sinkin todelliset sävyt: valokuvien sää vaihtelee"
+  ],
   "hyvaksytty": null
 }
