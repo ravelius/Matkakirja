@@ -1,0 +1,185 @@
+{
+  "kaupunki": "barcelona",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Barcelonan Ciutadellan linnake",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1714,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Citadel of Barcelona",
+          "osoite": "https://en.wikipedia.org/wiki/Citadel_of_Barcelona",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The works commenced in 1714",
+            "its fortifications were dismantled in the mid-19th century"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: sivulla ei ole infoboxia eikä tyylisanaa; kohdetta kuvataan vain rakennustyypillä 'bastion fort citadel' (linnoitus, ei tyyli). Valmistuminen: 'The works commenced in 1714'; valmistumisvuotta sivu ei anna, joten loppu ja tarkkuus tyhjiä. Purku: sivu antaa vain 'dismantled in the mid-19th century'; tarkemmin 1842 Espartero määräsi pommituksen, joka tuhosi monia rakennuksia ja muureja, ja 1869 jäännökset luovutettiin kaupungille ja osa jäljellä olevista rakennuksista purettiin; arsenaali (nyt Katalonian parlamentti) säilyi, puisto 1872. Koska tapahtumavuosi on epäselvä, purettu jätetty tyhjäksi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Sagrada Família",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "jugend",
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1882,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Sagrada Família",
+          "osoite": "https://en.wikipedia.org/wiki/Sagrada_Família",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "On 19 March 1882, construction of Sagrada Família began",
+            "combining Gothic and curvilinear Art Nouveau forms"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'combining Gothic and curvilinear Art Nouveau forms' (teksti); lisäksi 'variously likened to Spanish Late Gothic, Catalan Modernism or Art Nouveau' (teksti). Infoboxissa ei tyylirivia. Valmistuminen: rakentaminen alkoi 19.3.1882; kirkko on edelleen rakenteilla ('under construction'); Jeesuksen Kristuksen torni valmistui rakenteellisesti 20.2.2026 ja siunattiin 10.6.2026; sivun mukaan koristeiden odotetaan valmistuvan 2030 tai 2032 ja tornin sisätilan 2028. Valmistumisvuotta ei ole, joten loppu on null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Casa Batlló",
+      "tyyli": "katalaaninen-modernismi",
+      "ala": null,
+      "tyyli2": "jugend",
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1904,
+        "loppu": 1906,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Casa Batlló",
+          "osoite": "https://en.wikipedia.org/wiki/Casa_Batlló",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The building was finished and refurbished in 1906.",
+            "can only be considered Modernisme or Art Nouveau in the broadest sense"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Modernisme or Art Nouveau in the broadest sense' (teksti; johdanto: 'identifiable as Modernisme in the broadest sense'); infobox ei anna tyyliä. Tunnus katalaaninen-modernismi = lähteen 'Modernisme' (katalaaninen Modernisme, ei yleinen modernismi). Valmistuminen: 'Renovation (1904-1906)'; 'redesigned in 1904 by Gaudí' ja 'finished and refurbished in 1906'. Alkuperäinen rakennus on vuodelta 1877 (Emili Sala Cortés), tämä jätetty valmistumisvuodesta pois, koska kohde on Gaudín uudistama talo. Myöhemmät kunnostukset 1970, 1983 ym. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Arc de Triomf",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Passeig de Lluís Companys, Barcelona",
+          "osoite": "https://en.wikipedia.org/wiki/Passeig_de_Lluís_Companys,_Barcelona",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Arc de Triomf, by Josep Vilaseca i Casanovas"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "en-Wikipedialla ei ole kaarelle omaa sivua: tarkistettu kadun Passeig de Lluís Companys, Barcelona sivu, joka mainitsee kaaren vain luettelossa ('Arc de Triomf, by Josep Vilaseca i Casanovas'). Sivu ei anna kaarelle tyyliä eikä valmistumisvuotta, joten kaikki null. Sivun maininta 'highly eclectic style' koskee Katalonian ylintä oikeusistuinta (Tribunal Superior de Justícia), ei kaarta. Sivun 1888-maininta koskee patsaiden vihkimistä, ei kaarta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Musiikkipalatsi",
+      "tyyli": "katalaaninen-modernismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1905,
+        "loppu": 1908,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palau de la Música Catalana",
+          "osoite": "https://en.wikipedia.org/wiki/Palau_de_la_Música_Catalana",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "it was built between 1905 and 1908 for Orfeó Català",
+            "It was inaugurated on 9 February 1908"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Designed in the Catalan modernista style by the architect Lluís Domènech i Montaner' (teksti); suunnittelusta myös 'typical of Catalan modernism'. Infoboxissa ei tyylirivia. Valmistuminen: rakennettiin 1905–1908 (infobox 'built = 1905–1908'), vihittiin 9.2.1908. Myöhemmin laaja entisöinti ja laajennus 1982–1989. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Boquerian kauppahalli",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": 1840,
+        "loppu": 1853,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) La Boqueria",
+          "osoite": "https://en.wikipedia.org/wiki/La_Boqueria",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began on 19 March 1840, under the direction of architect Mas Vilá.",
+            "The inauguration of the structure finally took place in 1853."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä arkkitehtuurityyliä (infoboxissa vain nimi ja arkkitehti Mas Vilá; tekstissä mainitaan vain 'metal roof', ei tyylisanaa). Valmistuminen: rakennus aloitettiin 19.3.1840, 'officially opened in the same year' (1840), mutta suunnitelmia muutettiin useasti ja rakenteen vihkiäiset olivat 1853 (valittu väli 1840–1853); uusi kalatori avattiin 1911 ja nykyinen metallikatto rakennettiin 1914. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

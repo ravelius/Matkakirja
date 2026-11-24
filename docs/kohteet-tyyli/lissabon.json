@@ -1,0 +1,203 @@
+{
+  "kaupunki": "lissabon",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Tejon kuninkaallinen ooppera",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1755,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1755,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Ópera do Tejo",
+          "osoite": "https://en.wikipedia.org/wiki/Ópera_do_Tejo",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was inaugurated on March 31, 1755",
+            "destroyed by the earthquake of the same year"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (ei infoboxia; teksti kuvaa vain 'a luxurious opera house'; arkkitehti Giovanni Carlo Galli da Bibbiena, tilaaja José I). Valmistuminen: ooppera vihittiin 31.3.1755 (rakennuksen aloitusvuotta sivu ei anna). Tuho: tuhoutui samana vuonna 1755 maanjäristyksessä (purku-/tuhovuosi 1755). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Rossio",
+      "tyyli": "pombalilainen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Rossio",
+          "osoite": "https://en.wikipedia.org/wiki/Rossio",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "architecture = [[Pombaline style]]",
+            "responsible for the typical Pombaline appearance of the buildings around the square."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox architecture = Pombaline style; teksti: 'typical Pombaline appearance'. Valmistuminen: aukio on ollut tärkeä aukio keskiajalta; suurin osa ympäröivistä rakennuksista on peräisin vuoden 1755 maanjäristyksen jälkeisestä jälleenrakennuksesta, jonka arkkitehdit Eugénio dos Santos ja Carlos Mardel toteuttivat 'in the second half of the 18th century'. Sivu ei anna tarkkoja vuosia, joten vuodet null. Aukion rakennuksista mm. kansallisteatteri (1840-luvulla, uusklassinen), Pedro IV:n pylväs 1874 ja Rossion asema 1886–1887 (uusmanuelilainen) ovat eri aikaisia. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "São Jorgen linna",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) São Jorge Castle",
+          "osoite": "https://en.wikipedia.org/wiki/São_Jorge_Castle",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the oldest fortifications on the site date from the 2nd century BC",
+            "During the 10th century, the fortifications were built by the Moors"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä arkkitehtuurityyliä (infoboxissa ei tyylirivi; tekstissä linnoitus, keskiaikainen linna, ei tyylisanaa). Valmistuminen: sivu kuvaa monivaiheista aluetta ilman yhtä valmistumisvuotta: vanhimmat linnoitukset 2. vuosisadalla eaa. (toisaalla 'first fortifications on this hilltop date from the 1st century BC' ja 'presumably erected in 48 BC'), maurien linnoitukset 900-luvulla, Cerca Nova 1373–1375, laaja kunnostus 1930–40-luvuilla. Siksi vuodet null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Tuomiokirkko",
+      "tyyli": "romaaninen",
+      "ala": null,
+      "tyyli2": "gotiikka",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1147,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Lisbon Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Lisbon_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "This first building, in Late Romanesque style, was completed between 1147",
+            "resulting in a mix of different architectural styles."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Late Romanesque style' (ensimmäinen rakennus, teksti); gotiikkaa: 'Gothic cloister' ja 'main chapel ... in Gothic style' 1200–1300-luvun lopulla. Infoboxissa ei tyylirivi. Sivu sanoo kirkon olevan 'a mix of different architectural styles'. Valmistuminen: 'built in 1147'; ensimmäinen rakennus valmistui 'between 1147 and the first decades of the 13th century' eli loppuvuotta ei anneta. Vuoden 1755 maanjäristys tuhosi gotiikkaisen pääkappelin; laaja kunnostus 1900-luvun alussa antoi nykyilmeen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kauppatori",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1755,
+        "loppu": 1873,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Praça do Comércio",
+          "osoite": "https://en.wikipedia.org/wiki/Praça_do_Comércio",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "After the earthquake, the plaza was completely remodeled",
+            "designed by the Portuguese architect Santos de Carvalho and was completed in 1873"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (infoboxissa vain nimi; tekstissä pombalilainen jälleenrakennus, 'Pombaline Downtown', ei tyylisanaa). Valmistuminen: aukio rakennettiin uudelleen vuoden 1755 maanjäristyksen jälkeen (alku 1755 = maanjäristyksen vuosi, sivu ei anna rakennuksen aloitusvuotta); 'The reconstruction took around a century'; itäinen torni ja Rua Augustan riemukaari valmistuivat 1800-luvulla: kaari 'completed in 1873' mutta toisessa kohdassa 'only realised in 1875' (ristiriita, valittu 1873); Joosef I:n ratsastajapatsas vihittiin 1775. Alkuperäisen suunnitelman laati Eugénio dos Santos. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kansallispanteoni",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1681,
+        "loppu": 1966,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Church of Santa Engrácia",
+          "osoite": "https://en.wikipedia.org/wiki/Church_of_Santa_Engrácia",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "In 1681, construction of the current church began after previous structures collapsed.",
+            "A dome was added, and the church was reinaugurated in 1966."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'baroque' (teksti: 'the façades are undulated like in the baroque designs of Borromini', 'a beautiful baroque portal', João Antunes 'one of the most important baroque architects in Portugal'); infobox ei anna tyyliä. Valmistuminen: infobox groundbreaking 1681, completed 1966; teksti: rakentaminen 1682-1712 (arkkitehdin kuolemaan), kupoli valmistui vasta 1900-luvulla ja kirkko vihittiin uudelleen 1966; muutettu kansallispanteoniksi 1916. Tarkistettu Santa Engrácian kirkon sivu, joka on sama rakennus kuin Kansallispanteoni. Väli, koska rakentaminen kesti yli 280 vuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Largo da Severa",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "kansanrakennus",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivua ei löytynyt en-Wikipediasta (rivitiedoston mukaan sivua ei ole ja lähdetiedosto on tyhjä tai puuttuu); kaikki tiedot null. Tyyli ja valmistumisvuosi eivät selviä lähteestä. Tyylilajitiedosto puuttuu. Sivua ei löytynyt en-Wikipediasta: luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

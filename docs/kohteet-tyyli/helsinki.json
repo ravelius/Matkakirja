@@ -1,0 +1,242 @@
+{
+  "kaupunki": "helsinki",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Helsingin vanha rautatieasema",
+      "tyyli": "uusgotiikka",
+      "ala": null,
+      "tyyli2": "uusrenessanssi",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1862,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1918,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Helsinki Central Station",
+          "osoite": "https://en.wikipedia.org/wiki/Helsinki_Central_Station",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built in 1861, but it was only opened for traffic on 17 March 1862",
+            "were all dismantled in December 1918"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Architecturally, it was a mix of Gothic Revival architecture and Renaissance Revival architecture' (teksti, osio Helsinki's first station; samassa 'Tudor-style' ulkoasusta). Sivu Helsinki Central Station kattaa nykyisen aseman; tarkistettiin vain vanhaa (ensimmäistä) asemaa koskevat kohdat. Valmistuminen: teksti sanoo yhtäältä 'built in 1862' ja toisaalla että asemarakennus oli rakennettu 1861 mutta avattiin liikenteelle 17.3.1862; valittu loppu 1862 ja tarkkuus väli. Rakennuksen aloitusvuotta sivu ei anna (rautatien rakennus alkoi 1858). Purku: vanha asemarakennus, rakennustelineet ja aita purettiin joulukuussa 1918 (pohjoispää purettiin osittain jo 1912, kun uuden aseman paalutus alkoi). Infoboxissa ei ole tyylirivi; infobox koskee nykyistä asemaa (avattu 1862 alun perin, 1919 nykyinen rakennus). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Temppeliaukion kirkko",
+      "tyyli": "modernismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1968,
+        "loppu": 1969,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Temppeliaukio Church",
+          "osoite": "https://en.wikipedia.org/wiki/Temppeliaukio_Church",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the church was completed in 1969",
+            "one of the best-known examples of Finnish modernist sacred architecture"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Finnish modernist sacred architecture' ja 'internationally recognized work of Finnish modernist architecture' (teksti); infobox ei sisällä tyylirivia. Valmistuminen: infobox groundbreaking February 1968 ja completed 1969; teksti 'Construction began in February 1968' ja vihkiäiset syyskuussa 1969. Sivun mukaan Sirénin suunnitelmalla rakentaminen alkoi marraskuussa 1939 mutta keskeytyi talvisotaan ja hylättiin; nykyinen rakennus on Suomalaisten veljesten 1961 kilpailun voittanut suunnitelma. Suojeltu 2004. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Päärautatieasema",
+      "tyyli": "jugend",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1912,
+        "loppu": 1919,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Helsinki Central Station",
+          "osoite": "https://en.wikipedia.org/wiki/Helsinki_Central_Station",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The heavy stone building represents the late Art Nouveau style.",
+            "designed by Eliel Saarinen and inaugurated in 1919"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'late Art Nouveau style' (teksti, osio Facade); infoboxin 'style'-rivillä on vain 'VR Group', ei tyyliä. Sivu kertoo myös, että kilpailuehdotukset olivat kansallisromanttisia ja Saarinen hylkäsi romantiikan uudessa suunnitelmassa, mutta rakennuksen tyyliksi sivu antaa myöhäisen jugendin. Valmistuminen: infobox 'opened' 1862 (alkuperäinen asema) ja 1919 (nykyinen rakennus); johdanto 'inaugurated in 1919'; vihkiäiset 5.3.1919 keskeneräisenä. Ristiriita: osio Reception sanoo 'Following its completion in 1914' ja julkisivun kerrotaan olleen lähes valmis kesällä 1914, mutta vihkiäiset olivat 1919. Vanhan aseman pohjoispää purettiin ja paaluttaminen alkoi 1912 (alku). Loppu 1919 = avajaisvuosi (infobox ja johdanto). Tarkistettu nykyinen Saarisen suunnittelema rakennus, ei vuoden 1862 asemaa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kallion kirkko",
+      "tyyli": "kansallisromantiikka",
+      "ala": null,
+      "tyyli2": "jugend",
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1908,
+        "loppu": 1912,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Kallio Church",
+          "osoite": "https://en.wikipedia.org/wiki/Kallio_Church",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was designed by Lars Sonck and represents National Romanticism with Art Nouveau influences.",
+            "Completed in 1912, the church is one of Helsinki's most prominent landmarks."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'National Romanticism with Art Nouveau influences' (teksti); infoboxissa ei tyylirivi. Valmistuminen: perustuskivi laskettiin 13.7.1908, kirkko vihittiin 1.9.1912; infobox completed = 1912, groundbreaking = 13.7.1908. Kolumbaario valmistui 1991 (myöhempi lisäys). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Tuomiokirkko",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1830,
+        "loppu": 1852,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Helsinki Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Helsinki_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the building is in the neoclassical style",
+            "The church was originally built from 1830 to 1852"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox 'style = Neoclassical' ja teksti 'the building is in the neoclassical style'. Valmistuminen: infobox groundbreaking 1830, completed 1852; teksti 'Construction began in 1830' ja vihkiäiset 15.2.1852. Myöhemmät muutokset: Engelin seuraaja Ernst Lohrmann lisäsi neljä pientä kupolia, kellotornin ja kappelin sekä apostolipatsaat (1849), Engel kuoli 1840. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Uspenskin katedraali",
+      "tyyli": "uusvenalainen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1862,
+        "loppu": 1868,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Uspenski Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Uspenski_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The cathedral was built after his death in 1862–1868",
+            "inaugurated on 25 October 1868"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Russian Revival architecture' (infobox style); tekstissä ei nimetä tyyliä. Valmistuminen: rakennettiin 1862–1868 (Aleksei Gornostajevin suunnitelman mukaan, työtä johti Ivan Varnek), vihittiin 25.10.1868 (infobox consecrated 1868). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Johanneksenkirkko",
+      "tyyli": "uusgotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1888,
+        "loppu": 1891,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St. John's Church, Helsinki",
+          "osoite": "https://en.wikipedia.org/wiki/St._John's_Church,_Helsinki",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed by the Swedish architect Adolf Melander in the Gothic Revival style",
+            "the church was built between 1888 and 1891"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox 'style = Gothic Revival' ja teksti 'in the Gothic Revival style'. Valmistuminen: infobox groundbreaking 1888, completed 1891, consecrated 1891; teksti 'built between 1888 and 1891'. Myöhemmin: urut 1891 (Walcker), laajennus 1921, ulkoreliefien/gargoylien kunnostus valmistui elokuussa 2022. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Suomenlinna",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": null,
+      "valmistui": {
+        "alku": 1748,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Suomenlinna",
+          "osoite": "https://en.wikipedia.org/wiki/Suomenlinna",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction of the fortress began in 1748 under the Swedish Crown",
+            "Sveaborg remained in an incomplete state"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: infoboxissa ei tyylirivia. Teksti kuvaa 'bastion fortress' ja 'the star fort style of fortifications' (linnoitustyyppi, ei arkkitehtuurityyli) sekä 'baroque cityscape composition of the overall plan' ja 'a baroque square on Iso Mustasaari' (suunnitelman kaupunkikuva); koko kohteelle ei nimetä yhtä arkkitehtuurityyliä, joten tyyli on null. Valmistuminen: rakentaminen alkoi tammikuussa 1748; nopea rakennusvaihe päättyi 1757; Gustavssvärdin linnoitukset valmistuivat 1751 ja Vargön 1754; sivun mukaan linnoitus oli keskeneräinen vielä 1788. Koko kompleksille ei anneta yhtä valmistumisvuotta, joten loppu on null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

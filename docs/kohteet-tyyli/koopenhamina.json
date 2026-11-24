@@ -1,0 +1,269 @@
+{
+  "kaupunki": "koopenhamina",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Vor Frue Kirke",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1817,
+        "loppu": 1829,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Church of Our Lady, Copenhagen",
+          "osoite": "https://en.wikipedia.org/wiki/Church_of_Our_Lady,_Copenhagen",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The cornerstone was laid in 1817 and the work completed by Whitsun Day 1829",
+            "designed by the architect Christian Frederik Hansen (1756–1845) in the Neoclassical style"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Neo-Classicism' (infobox style) ja 'in the Neoclassical style' (teksti). Valmistuminen: nykyinen kirkko rakennettiin 1817–1829 (infobox years_built 1817–1829, completed 1829; kulmakivi 1817, työ valmis helluntaina 1829; vihkiäiset 7.6.1829). Tarkistettiin nykyinen C. F. Hansenin kirkko; sivun mukaan keskiaikainen kirkko ja sen myöhemmät versiot tuhoutuivat (viimeksi Kööpenhaminan pommituksessa syyskuussa 1807), tornin malli otettiin vanhasta keskiaikaisesta tornista. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Amalienborg",
+      "tyyli": "rokokoo",
+      "ala": null,
+      "tyyli2": "klassismi",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1750,
+        "loppu": 1760,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Amalienborg",
+          "osoite": "https://en.wikipedia.org/wiki/Amalienborg",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Building of the palaces on the western side of the square started in 1750.",
+            "The palaces were completed in 1760."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox architectural_style = Rococo; johdantotekstissä 'four identical Classical façades ... with Rococo interiors'. Valmistuminen: nykyisen kompleksin neljä palatsia aloitettiin 1750 ja saatiin valmiiksi 1760; länsipuolen kaksi palatsia valmistui 1754 mennessä. Myöhempiä muutoksia: kolonnadi 1794–1795, empire-sisustuksia 1800-luvulla. Aiemmat Amalienborgit (1669–1673, palaneet 1689) ovat eri rakennuksia. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Rundetårn",
+      "tyyli": "hollantilainen-barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1637,
+        "loppu": 1642,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Rundetaarn",
+          "osoite": "https://en.wikipedia.org/wiki/Rundetaarn",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The foundation stone was laid on 7 July 1637",
+            "In 1642, the tower was finally completed"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'architectural_style = [[Dutch Baroque architecture|Dutch Baroque]]' (infobox); tekstissä 'It is now known as Dutch Baroque or sometimes Dutch Classicism.' (hollantilainen barokki eli hollantilainen klassismi, sama tyyli); Steenwinckelin muut työt mainitaan hollantilaisena renessanssina, mutta Trinitatis-kokonaisuus on 'focused and restrained'. Valmistuminen: perustuskivi laskettiin 7.7.1637 (kiviä tuotiin paikalle jo marraskuusta 1636); torni valmistui 1642, kirkko 1657 ja kirjasto 1657 (koko Trinitatis-kokonaisuus). Tarkistettiin tornin vuodet. Suuri tulipalo 1728 vaurioitti kokonaisuutta, mutta se korjattiin. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Nyhavn",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "kansanrakennus",
+      "valmistui": {
+        "alku": 1670,
+        "loppu": 1675,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Nyhavn",
+          "osoite": "https://en.wikipedia.org/wiki/Nyhavn",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Nyhavn was constructed by King Christian V from 1670 to 1675",
+            "The oldest house, at No. 9, dates from 1681."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä (kanavasatama- ja viihdealue), joten tyyli on null. Valmistuminen: Nyhavn rakennettiin (kanava kaivettiin) kuningas Kristian V:n aikana 1670–1675. Rantatalot ovat 1600- ja 1700-luvun alun taloja; vanhin talo (nro 9) on vuodelta 1681, eli myöhempi kuin kanavan valmistuminen. Ensimmäinen silta avattiin 1874 ja nykyinen silta 1912. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Christiansborgin linna",
+      "tyyli": "historismi",
+      "ala": "uusbarokki",
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1907,
+        "loppu": 1928,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Christiansborg Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Christiansborg_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "finished in 1928, is in the historicist Neo-baroque style.",
+            "which was built from 1907 to 1928."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'historicist Neo-baroque style' (teksti); infoboxin architectural_style-rivi listaa 'Baroque, Neoclassicism, Neo-baroque' (kolme aikakautta). Tarkistettu nykyinen, kolmas Christiansborg: rakennettu 1907–1928, rakennettu uusbarokkityylillä teräsbetoniin graniittijulkisivuin. Kappeli (1826) on uusklassinen ja ratsastuskenttärakennukset (1738–1746) barokkia; ne ovat osia, eivät päärakennusta. Edelliset palatsit paloivat 1794 ja 1884 (ei purku vaan tulipalo). Tyyli2 jätetty tyhjäksi, koska infobox nimeää kolme tyyliä eri aikakausilta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Vapahtajan kirkko",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1682,
+        "loppu": 1696,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Church of Our Saviour, Copenhagen",
+          "osoite": "https://en.wikipedia.org/wiki/Church_of_Our_Saviour,_Copenhagen",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The church was inaugurated 14 years later in 1695",
+            "The church is built in a Dutch baroque style"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'style = [[Baroque architecture|Baroque]]' (infobox) ja tekstissä 'The church is built in a Dutch baroque style' (hollantilainen barokki). Valmistuminen: rakennus aloitettiin 1682 (Lambert van Haven); infobox antaa 'completed = 1696' ja 'consecrated = 1696', teksti sanoo vihityn käyttöön 1695 (ristiriita 1695/1696, valittu infoboxin 1696); torni valmistui vasta kärkineen 1752 (Lauritz de Thurah, kärkisuunnitelma hyväksytty 1749). Pysyvä alttari 1732. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Rosenborgin linna",
+      "tyyli": "hollantilainen-renessanssi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1606,
+        "loppu": 1624,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Rosenborg Castle",
+          "osoite": "https://en.wikipedia.org/wiki/Rosenborg_Castle",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The castle was originally built as a country summerhouse in 1606",
+            "finally evolving into its present condition by the year 1624"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Renaissance architecture|Dutch Renaissance' (infobox architectural_style) ja 'in the Dutch Renaissance style' (teksti). Valmistuminen: rakennettiin alun perin kesähuvilaksi 1606, laajennettiin useita kertoja ja saavutti nykyisen muotonsa 1624 mennessä; Pitkä sali (Long Hall) valmistui 1624. Tarkkuus väli, koska rakentaminen kesti useassa vaiheessa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kastellet",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": null,
+      "valmistui": {
+        "alku": 1626,
+        "loppu": 1664,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Kastellet, Copenhagen",
+          "osoite": "https://en.wikipedia.org/wiki/Kastellet,_Copenhagen",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "King Christian IV of Denmark initiated Kastellet's construction in 1626",
+            "built = {{Start date|1664|10|30|df=y}}"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä koko linnoitukselle: infoboxissa ei tyylirivi; teksti sanoo vain osista: portit 1663 'built in the Dutch Baroque style', komendantin talo (1725) ja kirkko (1703–4) barokkia. Linnoitus on rakennustyyppi eikä tyyli, joten tyyli null. Valmistuminen: teksti kertoo rakentamisen alkaneen 1626 (St. Anne's Redoubt) ja uudelleenrakennuksen Ruotsin piirityksen (1658–1660) jälkeen; infobox built = 1664 (aloituspäivä 30.10.1664). Tarkkuus väli, koska sivu ei anna yksiselitteistä valmistumisvuotta. Kastellet kunnostettiin 1989–1999. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Tivolin portti",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Tivoli Gardens",
+          "osoite": "https://en.wikipedia.org/wiki/Tivoli_Gardens",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The park opened on 15 August 1843"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu on koko Tivoli-huvipuiston sivu (Tivoli Gardens); sivu ei mainitse porttia, sen tyyliä eikä valmistumisvuotta. Koko puiston avajaisvuosi 1843 (infobox opening_date 15.8.1843) koskee puistoa eikä porttia, joten vuosia ei käytetty. Tyyli: sivu sanoo vain, että alussa rakennukset olivat 'in the style of an imaginary Orient' ja pantomiimiteatteri 'Chinese style'; kumpikaan ei nimeä tyyliä porttiin, joten tyyli null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

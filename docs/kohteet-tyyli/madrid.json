@@ -1,0 +1,213 @@
+{
+  "kaupunki": "madrid",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Kuninkaanlinna",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": "klassismi",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1738,
+        "loppu": 1755,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Royal Palace of Madrid",
+          "osoite": "https://en.wikipedia.org/wiki/Royal_Palace_of_Madrid",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction took place between 1738 and 1755",
+            "[[Baroque architecture|Baroque]], [[classical architecture|Classical]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'architectural_style = [[Baroque architecture|Baroque]], [[classical architecture|Classical]]' (infobox); tekstissä 'late Baroque classicism' ulkoasusta. Valmistuminen: nykyinen palatsi rakennettiin 1738–1755 vanhan alcázarin paikalle (alcázar paloi 1734, jäännökset purettiin 1738); Kaarle III asui palatsissa ensimmäisen kerran 1764 ja Sabatinin laajennus alkoi 1760 mutta jäi kesken. Myöhempiä muutoksia 1800-luvulla (mm. Ferdinand VII, Alfonso XII). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Plaza Mayor",
+      "tyyli": "klassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1617,
+        "loppu": 1619,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Plaza Mayor, Madrid",
+          "osoite": "https://en.wikipedia.org/wiki/Plaza_Mayor,_Madrid",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was first built (1580–1619) during the reign of Philip III.",
+            "The Plaza was completed in 1619."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infoboxissa ei tyylirivi; tekstissä 'the architect Juan de Herrera was commissioned to redesign the area in the Classical style' (klassinen tyyli, Herreran suunnitelma); myöhemmän Villanuevan jälleenrakennuksen tyyliä sivu ei nimeä. Valmistuminen: johdanto sanoo 'first built (1580–1619)', mutta historiaosio sanoo että rakennus ei alkanut ennen vuotta 1617 ja aukio valmistui 1619 (alku ristiriitainen 1580/1617, valittu 1617; loppu 1619 yhtenevä). Tulipalot 1631, 1670 ja 1790; Villanuevan jälleenrakennus valmistui 1854 (López Aguado ja Moreno). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Puerta del Sol",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Puerta del Sol",
+          "osoite": "https://en.wikipedia.org/wiki/Puerta_del_Sol",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Puerta del Sol originated as one of the gates in the city wall",
+            "built by French architect Jacques Marquet between 1766 and 1768"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: sivu ei nimeä aukion tyyliä (ei infoboxin tyylirivia, ei tyylisanaa leipätekstissä). Sivu on aukion sivu: aukio syntyi Madridin 1400-luvun kaupunginmuurin porttina; vain yksittäinen rakennus aukion laidalla (Postitalo, French architect Jacques Marquet, 1766-1768) saa vuodet, eikä sitä käytetä aukion valmistumisvuotena. Km 0 -laatta vuodelta 1857 (vanha laatta vaihdettu 2009). Aukio kävelykaduksi 2020. Valmistumisvuosi ja tyyli jätetty tyhjiksi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Cibeleen aukio",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Plaza de Cibeles",
+          "osoite": "https://en.wikipedia.org/wiki/Plaza_de_Cibeles",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Plaza de Cibeles is a square with a neo-classical complex of marble sculptures"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'neo-classical complex of marble sculptures with fountains' (teksti, johdanto); infoboxissa vain nimi. Neoklassinen kuvaus koskee aukion veistos- ja suihkukaivokokonaisuutta, ei yksittäisiä ympäröiviä rakennuksia. Valmistumisvuotta ei anneta (sivu mainitsee vain, että aukio nimettiin Plaza de Castelar 1900), joten vuodet null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Prado-museo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1785,
+        "loppu": 1819,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Museo del Prado",
+          "osoite": "https://en.wikipedia.org/wiki/Museo_del_Prado",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "was designed in 1785 by architect of the Enlightenment in Spain Juan de Villanueva",
+            "opened to the public for the first time in November 1819"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä (ei infoboxissa eikä tekstissä), joten tyyli on null. Valmistuminen: rakennuksen suunnitteli Juan de Villanueva 1785 (Kaarle III:n tilaus 1785); museo avattiin yleisölle ensimmäisen kerran marraskuussa 1819 (infobox 'established' 1819). Sivu ei sano erikseen milloin rakennus valmistui, joten loppu on avautumisvuosi ja tarkkuus väli. Rakennus kävi läpi useita remontteja 1800- ja 1900-luvuilla sekä laajennussuunnitelmia (Foster ja Rubio 2016). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Alcalán portti",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1774,
+        "loppu": 1778,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Puerta de Alcalá",
+          "osoite": "https://en.wikipedia.org/wiki/Puerta_de_Alcalá",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Around the year 1774, King Charles III commissioned Francesco Sabatini to construct a monumental gate",
+            "It was inaugurated in 1778."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'The Puerta de Alcalá is a Neo-classical gate' (teksti); infoboxia ei ole. Valmistuminen: Kaarle III tilasi Sabatinilta portin noin vuonna 1774 ('around the year 1774'), portti vihittiin 1778 (laatassa 'rege carolo iii anno mdcclxxviii'). Alku on noin-vuosi, joten tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Gran Vía",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1910,
+        "loppu": 1929,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Gran Vía, Madrid",
+          "osoite": "https://en.wikipedia.org/wiki/Gran_Vía,_Madrid",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Finally in 1904, it was approved and construction started in 1910.",
+            "The last part of the street was completed in 1929."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'early 20th-century revival architecture, with architectural styles including Vienna Secession style, Plateresque, Neo-Mudéjar, and Art Deco, among others' (teksti). Sivu luettelee useita tyylejä eikä nimeä katua yhden tyylin edustajaksi, joten päätyyliä ei valittu; infobox ei anna tyyliä. Art Deco mainitaan myös Capitol-rakennuksesta Plaza del Callaolla. Valmistuminen: katu hyväksyttiin 1904, rakentaminen alkoi 1910, viimeinen osa valmistui 1929 (osat 1910-1917, 1917-1921 ja 1925-1929). Tarkistettu katu kokonaisuutena, ei yksittäisiä rakennuksia (esim. Metropolis 1907-1911, Telefónica 1926-1929). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

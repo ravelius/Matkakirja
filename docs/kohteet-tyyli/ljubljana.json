@@ -1,0 +1,186 @@
+{
+  "kaupunki": "ljubljana",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Križanke",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1228,
+        "loppu": 1956,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Križanke",
+          "osoite": "https://en.wikipedia.org/wiki/Križanke",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The original church was completely rebuilt in Baroque style between 1714 and 1715",
+            "the works were completed in 1956"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infoboxia ei ole; tekstissä 'The original church was completely rebuilt in Baroque style between 1714 and 1715' sekä 'gradually subsumed by Renaissance and Baroque elements' pihasta; alkuperäisistä 'Gothic details' mainitaan myös. Valmistuminen: kompleksi on monivaiheinen: Saksalaisen ritarikunnan luostarin rakentaminen 'believed to have commenced in 1228', maanjäristys 1511 ja osittainen jälleenrakennus 1567–1579, kirkko uusittu 1714–1715 (Domenico Rossi), luostari toimi 1945 asti ja Jože Plečnikin muutostyöt ulkoilmateatteriksi valmistuivat 1956. Sivu koskee Križanken ulkoilmateatteria ja entistä luostaria; vuosiväli kattaa koko kompleksin. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Prešernin aukio",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Prešeren Square",
+          "osoite": "https://en.wikipedia.org/wiki/Prešeren_Square",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "from a funnel-shaped to a circular form in 1987–88",
+            "Prešeren Square gained its current appearance in the 17th century"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä aukiolle tyyliä (ei infoboxia; tekstissä mainitaan vain ympäröivien rakennusten tyylejä: barokkinen Franciscan Church, Secessionist Hauptmann House). Valmistuminen: aukio sai 'current appearance' 1600-luvulla (barokkikirkko), 1800-luvulla se päällystettiin, vuoden 1895 maanjäristyksen jälkeen Max Fabiani suunnitteli sen neljän kadun solmukohdaksi, ja Edvard Ravnikarin suunnitelman mukaan se muotoiltiin suppilosta pyöreäksi 1987–88 ja kunnostettiin 2007. Valittu nykyisen pyöreän muodon vuodet 1987–88, tarkkuus väli. Valmistumisvuosia ei anneta: sivun 1987–88 on muodonmuutos suppilosta pyöreäksi, ei aukion valmistuminen (sivu sanoo aukion saaneen nykyisen ulkonäkönsä 1600-luvulla). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Tromostovje",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1931,
+        "loppu": 1932,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Triple Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Triple_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction started in 1931 and continued until spring 1932.",
+            "The bridge was opened for traffic in April 1932."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox antaa vain 'open=1842; 1932' eikä tyylirivia; teksti ei nimeä tyyliä (Plečnik 'redesigned and expanded' sillan, materiaalit kalkkikivi ja betoni). Valmistuminen: keskisilta avattiin 25.9.1842 (Giovanni Picco, 'opened on 25 September 1842'), Plečnikin suunnittelemat kaksi jalankulkusiltaa rakennettiin 1931-1932 ja koko silta avattiin liikenteelle huhtikuussa 1932. Loppu 1932 = nykyisen kolmen sillan valmistuminen; 1842 on vain keskisillan vuosi (väli koska infobox antaa kaksi vuotta). Peruskorjaus 1992, kävelykatu 2007. Sivun mukaan silta mainitaan jo 1280 (puusilta), 1657 uusittu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Ljubljanan tuomiokirkko",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1701,
+        "loppu": 1706,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Ljubljana Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Ljubljana_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The construction was completed in 1706, the first worship took place",
+            "In the early 18th century, it was replaced by a Baroque building."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Baroque building' / 'a new Baroque hall church' (teksti); infoboxissa ei tyylirivi. Valmistuminen: infobox groundbreaking = 1701, completed = 1706; teksti: rakennus 1701–1706, vihkiäiset 8.5.1707. Edeltäjä oli goottilainen kirkko (korvattu); 1895 maanjäristyksen jälkeen tehtiin julkisivumuutoksia, ja barokkinen päätykolmio rekonstruoitiin 1989. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Ljubljanan linna",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Ljubljana Castle",
+          "osoite": "https://en.wikipedia.org/wiki/Ljubljana_Castle",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "it was probably constructed in the 11th century and rebuilt in the 12th century",
+            "It acquired its present outline with an almost complete overhaul in the 15th century"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox ei sisällä tyylirivia; teksti kuvaa linnaa vain sanoilla 'Originally a medieval fortress' (rakennustyyppi, ei tyyli). Tyylisanoja esiintyy vain yksittäisistä osista: Pyhän Yrjön kappeli 'restored in Baroque style' vuonna 1747 ja sisäpiha 'Gothic and Baroque architectural forms'; näitä ei annettu koko linnan tyyliksi. Valmistuminen: sivu antaa vain vuosisatoja (rakennettu todennäköisesti 1000-luvulla, uudelleenrakennettu 1100-luvulla, nykyinen ääriviiva 1400-luvun lähes täydellisessä uudistuksessa, suurin osa rakennuksista 1500-1600-luvuilta), ei yksittäistä vuotta, joten vuosi jätetty tyhjäksi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Lohikäärmesilta",
+      "tyyli": "secessio",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1900,
+        "loppu": 1901,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Dragon Bridge (Ljubljana)",
+          "osoite": "https://en.wikipedia.org/wiki/Dragon_Bridge_(Ljubljana)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The bridge was solemnly opened for traffic on 4 October 1901",
+            "and of the Vienna Secession style, the bridge is today protected"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Vienna Secession style' (teksti); infoboxissa vain open = 1901. Valmistuminen: työt alkoivat 1.7.1900, silta avattiin liikenteelle 4.10.1901 (infobox open = 1901); sivu lisää, että 'the final works were completed until 1907', joten valmistumisvuosi ei ole täysin yksiselitteinen: loppuvuodeksi valittu avausvuosi 1901. Peruskorjaus 1983–1984. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}
