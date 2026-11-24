@@ -76,7 +76,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1670 · kuningas määräsi ("määräsi rakennettavaksi"); 1674 · ensimmäiset asukkaat ("muuttivat taloon"); 1789 · kiväärit viety ("päivän aamuna vuonna 1789"); 1840 · jäännökset tuotiin ("Vuonna 1840"); 1861 · keisari siirrettiin ("parikymmentä vuotta myöhemmin").
 
-**Visa** (jakso 4, käänne): Minne Napoleonin jäännökset siirrettiin Saint Helenalta? · Kullatun kupolin alle kryptaan (oikea) · Notre-Dameen · Panthéoniin · Versailles'hin. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4): Mistä Napoleonin sarkofagin kivi louhittiin? · Italian Carrarasta · Karjalan Äänisjärven rannalta (oikea) · Egyptistä · Bretagnesta. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -117,13 +117,13 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 
 ## 5. Metro 1900 (1900)
 
-**Otsikko:** Metro 1900. Puhetekstiä 822 merkkiä (katto 1 200).
+**Otsikko:** Metro 1900. Puhetekstiä 819 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Metro 1900. | 11 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
-| 1 | koukku / isoisä | Pariisi, 1873. Rue de Rivolilla oli täynnä hevosvaunuja, ja kuljin tänään jalan. | 80 | ei kuvaa |
+| 1 | koukku / isoisä | Pariisi, 1873. Rue de Rivoli oli täynnä hevosvaunuja, ja kuljin tänään jalan. | 77 | ei kuvaa |
 | 2 | tapahtuma | Pariisin metro avattiin yleisölle maailmannäyttelyn aikaan 19. heinäkuuta 1900. Ensimmäinen linja kulki idästä länteen Pariisin halki ja yhdisti Porte de Vincennesin ja Porte Maillot'n. | 185 | Metron työmaa Rue de Rivolilla heinäkuussa 1899 |
 | 3 | tapahtuma | Metron kuuluisista sisäänkäynneistä järjestettiin arkkitehtikilpailu, mutta työ annettiin lopulta Hector Guimardille, joka ei ollut osallistunut siihen. Hän piirsi valurautaisia vakio-osia, jotka sopivat yhteen kuin rakennussarja. | 230 | Guimardin sisäänkäynti heinäkuussa 1900 |
 | 4 | käänne | Samoista paloista sai kasattua sopivan sisäänkäynnin mihin tahansa kadunkulmaan, ja sisäänkäyntejä tehtiin yli 140. Sitten tyyli meni pois muodista ja monet sisäänkäynnit purettiin. | 181 | Guimardin sisäänkäynti Rome-asemalla 1903 |
