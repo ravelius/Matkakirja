@@ -11,6 +11,8 @@ Suoja: vapaa (1806–36 rakennettu julkinen monumentti; arkkitehdit Chalgrin, Go
 - neljä pienempää taistelukohokuvaa (Jemappes, Austerlitz, Aboukir, Arcole) laattoina holvien yläpuolella ja kyljillä; kehykset reunustettuja (k1, k5) (10 m)
 - holvin sisäkatto kassetoitu: sisäkkäiset neliökentät, keskellä ruusukkeet (ei kahta samanlaista, k6), reunoilla kalanruotokuvio; holvin sivuilla sotilaiden nimiä kaiverrettuna (k1, k6) (3 m)
 - kulmat tasaisia ja suorakulmaisia, kornissi ulkoneva kaikilla neljällä sivulla; katto tasainen (k1, k3) (30 m)
+- pääholvin kainaloissa (holvin ja kehyksen väli) vaakasuuntaiset siivekkäät hahmot, Renommée ja Victoire (Pradier, fr.wikipedia); näkyvät k1:ssä ja k2:ssa holvin yläkulmissa (10 m)
+- katolla terassi ja kaide kornissin ja attikan ylänurkassa, kävijöitä pienenä nauhana ylhäällä (k3, k1 ei näy) (30 m)
 
 ## Mitat
 - korkeus: 49.54 m — L: fr.wikipedia (tietolaatikko 'Hauteur 49,54 m', haettu 24.11.2026); virallisesti usein pyöristetty 50 m
@@ -55,6 +57,7 @@ Suoja: vapaa (1806–36 rakennettu julkinen monumentti; arkkitehdit Chalgrin, Go
 - kilpien lukumäärä (30) vain fr.wikipedian tekstistä; kuvissa k2 ja k3 ne erottuvat vain nauhana
 - holvin sisäpintojen nimikaiverrukset eivät erotu kuvista tarkasti; lukumäärää ja sijaintia ei tarkistettu
 - k2 on hämäräkuva (keinovalo): väriä ei lueta siitä
+- kainalohahmojen tarkka koko ja terassin kaiteen korkeus eivät erotu kuvista; kaiteen muotoa ei tarkistettu (k3 vain ylhäältä katsottuna pieni)
 
 ## Pelipaikka
 pelipaikka puuttuu (taulu.json: pelipaikka {lat, lon, suunta, nousu, silma})
