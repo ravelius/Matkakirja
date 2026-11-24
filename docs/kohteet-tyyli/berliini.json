@@ -136,7 +136,7 @@
       "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1830,
-        "loppu": 1930,
+        "loppu": 2019,
         "tarkkuus": "väli"
       },
       "purettu": null,
@@ -154,7 +154,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyliä ei nimetä: infoboxissa ei ole tyyli- eikä vuosiriviä (vain UNESCO-vuosi 1999), eikä leipäteksti nimeä arkkitehtuurityyliä. Sivu käsittelee koko museosaarta: sen mukaan alun perin rakennettu 1830–1930 viiden arkkitehdin suunnitelmien mukaan. Yksittäiset museot: Altes Museum 1830, Neues Museum valmis 1859, Alte Nationalgalerie 1876, Bode-museo avattu 1904, Pergamon-museo 1910–1930; James Simon -galleria avattu 2019. Valmistumisväli koskee koko kompleksia (kohde on koko Museosaari), ei yksittäistä museota. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyliä ei nimetä: infoboxissa ei ole tyyli- eikä vuosiriviä (vain UNESCO-vuosi 1999), eikä leipäteksti nimeä arkkitehtuurityyliä. Kompleksi (KK:N PÄÄTÖS 13.48): alku = vanhimman lähteen nimeämän rakennusvaiheen alku, loppu = viimeisen nimetyn päärakennuksen tai siiven valmistuminen, tarkkuus väli. Alku 1830 = sivun 'originally built from 1830' (Altes Museum; Schinkelin suunnitelmat 1822, 1797 mainittu 'first exhibition hall' ilman sijaintia saarella, ei käytetty). Loppu 2019 = James Simon -galleria (vierailijakeskus), sivun viimeinen saarella nimetty rakennus; aiemmat: Neues Museum 1859, Alte Nationalgalerie 1876, Bode-museo 1904, Pergamon-museo 1910–1930. Humboldt Forum (2020/2022) on Berliinin palatsissa saaren vastapäätä, ei saarella, joten sitä ei lasketa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Tv-torni",

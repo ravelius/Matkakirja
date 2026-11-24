@@ -110,11 +110,22 @@
         "loppu": null,
         "tarkkuus": null
       },
-      "purettu": null,
-      "lahteet": [],
+      "purettu": 1954,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Ringstraße",
+          "osoite": "https://en.wikipedia.org/wiki/Ringstra%C3%9Fe",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "One of the first buildings was the Heinrichhof",
+            "which stood until 1954, having been damaged in the Second World War"
+          ]
+        }
+      ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Sivua ei löytynyt: en-Wikipedian sivua 'Heinrichhof' ei ole (tiedostoa ei ole), joten tyyliä ja vuosia ei voitu lukea lähteestä. en-Wikipedia-sivua ei löytynyt (haettu 24.11.2026; de-Wikipedia vastaava sivu tyhjä tai puuttui); kaikki kentät null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Kohteella ei ole omaa en-Wikipedia-sivua ('Heinrichhof'; de-Wikipedia vastaava sivu tyhjä tai puuttui). Lähde on en-Wikipedian Ringstraße-sivu: 'One of the first buildings was the Heinrichhof, designed by Theophil von Hansen, which stood until 1954, having been damaged in the Second World War.' Purettu 1954 (sivun mukaan). Tyyliä ja valmistumisvuotta sivu ei anna ('one of the first buildings' ei ole vuosi), joten ne null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Altes Kärntnertor",
@@ -169,8 +180,8 @@
       "muotokieli": "klassinen",
       "valmistui": {
         "alku": null,
-        "loppu": null,
-        "tarkkuus": null
+        "loppu": 1913,
+        "tarkkuus": "väli"
       },
       "purettu": null,
       "lahteet": [
@@ -181,13 +192,14 @@
           "itsenainen": false,
           "kohdat": [
             "architectural_style = [[Baroque Revival architecture|Neo-Baroque]]",
-            "built in the 13th century by Ottokar II of Bohemia"
+            "built in the 13th century by Ottokar II of Bohemia",
+            "In 1913, the south-west wing, the New Castle (Neue Burg), was completed"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'Neo-Baroque' (infobox architectural_style, linkki Baroque Revival architecture). Sivu on koko palatsikompleksin sivu: leipätekstissä mainitaan lisäksi goottilainen kappeli (1400-luku), renessanssi (Schweizerhof, Amalienburg, Leopoldine-siipi) ja barokkiosat, joten toista tyyliä ei merkitty. Valmistuminen: kompleksi rakennettu 1200-luvulla ja laajennettu useasti; vain Neue Burg -siipi valmistui 1913 (rakennettu 1881–1913), mutta se on osa kompleksia, joten vuodet jätettiin null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: 'Neo-Baroque' (infobox architectural_style, linkki Baroque Revival architecture). Sivu on koko palatsikompleksin sivu: leipätekstissä mainitaan lisäksi goottilainen kappeli (1400-luku), renessanssi (Schweizerhof, Amalienburg, Leopoldine-siipi) ja barokkiosat, joten toista tyyliä ei merkitty. Kompleksi (KK:N PÄÄTÖS 13.48): alku = vanhimman lähteen nimeämän rakennusvaiheen alku, loppu = viimeisen nimetyn päärakennuksen tai siiven valmistuminen, tarkkuus väli. Alku null: sivu antaa vain 1200-luvun ('built in the 13th century by Ottokar II of Bohemia'; vuosi puuttuu). Loppu 1913 = Neue Burg -siiven valmistuminen (sivu: 'In 1913, the south-west wing, the New Castle, was completed'); Hall of Ceremonies liitettiin Neue Burgiin 1916 ja sisätyöt valmistuivat 1923, mutta ne ovat sisustusta eivätkä uusi rakennus. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Valtionooppera",

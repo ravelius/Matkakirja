@@ -219,7 +219,7 @@
       "muotokieli": "klassinen",
       "valmistui": {
         "alku": null,
-        "loppu": 608,
+        "loppu": 312,
         "tarkkuus": "väli"
       },
       "purettu": null,
@@ -231,13 +231,13 @@
           "itsenainen": false,
           "kohdat": [
             "built=8th century BC – AD 608",
-            "architecture=[[Ancient Roman architecture]], [[Paleochristian architecture]]"
+            "the last significant expansion of the Forum complex"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'Ancient Roman architecture' ja 'Paleochristian architecture' (infobox architecture-rivi). Rakennusaika infoboxin mukaan 8. vuosisata eKr – 608 jKr (Phokaan pylväs 1.8.608); alkua ei voi antaa yksittäisenä vuotena, joten alku null. Forum on kymmenien rakennusten ja vuosisatojen kokonaisuus; vuodet koskevat koko aluetta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: 'Ancient Roman architecture' ja 'Paleochristian architecture' (infobox architecture-rivi). Kompleksi (KK:N PÄÄTÖS 13.48): alku = vanhimman lähteen nimeämän rakennusvaiheen alku, loppu = viimeisen nimetyn päärakennuksen tai siiven valmistuminen, tarkkuus väli. Alku null: sivun vanhimmat rakennusvaiheet annetaan vain vuosisadalla (infobox 'built = 8th century BC – AD 608'; Vesta-temppeli ja Regia kuningas Numan ajalta, vuosi puuttuu). Loppu 312 = Maxentiuksen basilikan valmistuminen, jonka sivu sanoo 'the last significant expansion of the Forum complex'; infoboxin 608 on yksittäinen muistomerkki (Phokaan pylväs 1.8.608), joten se ei ole loppu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Colosseum",
