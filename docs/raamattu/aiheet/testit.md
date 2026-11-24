@@ -13,11 +13,9 @@ SÄÄNNÖT:
 8. Kuvat 2× suurennettuina, välit pikseleinä, video ruuduittain, välähdykset tools/valahdys-yavg.py:llä; ajoitusehdon mittaa hyväksyjä. [R-9.5]
 9. Mittaus kuitataan avatusta raportista; muistiajo todistaa vain, jos loki näyttää korjatun haaran ja kaatumisehdon; kaatunut sarja toistetaan lyhentämättä. [R-9.6] [P-261112-8]
 10. Laiteajo alkaa nimetystä aloituksesta (ei intro) ja päättyy riviin OK/VIKA. [R-9.13]
-11. Kehittäjäkoodi avaa kehittäjätilan kaikissa käännöksissä, toinen testaajatilan: linssit ja vapaa liike, ei äänisäätimiä tai syvempiä toimintoja. Repoon vain tiiviste. [R-6.17]
-12. Kehittäjätilassa: testien suorat aloitukset, kohtaamislista maanosittain, pelin saapumiszoom. Kävijälaskuri ohittaa omistajan laitteen merkillään. [R-9.13] [R-6.17]
-13. ENNEN-kuva-ajoja ei ole; esto ajo- ja tehtäväportissa. [P-261120-20]
-14. Mac-ajoja 2 rinnakkain (ma–pe 9–17: 1). Koko sarja tyokalut/testivuoro.sh (2 paikkaa, renice 15), 9–17 vain kerran ennen palautusta; suodatinajo nice 15. [P-261120-16]
-15. Ajon optimointi on omistajalle erittäin tärkeää: nopeusvartijan rajat ovat estoja, eivät varoituksia. [P-261124-18]
+11. ENNEN-kuva-ajoja ei ole; esto ajo- ja tehtäväportissa. [P-261120-20]
+12. Mac-ajoja 2 rinnakkain (ma–pe 9–17: 1). Koko sarja tyokalut/testivuoro.sh (2 paikkaa, renice 15), 9–17 vain kerran ennen palautusta; suodatinajo nice 15. [P-261120-16]
+13. Ajo tilataan pienimmällä tasolla, joka vastaa kysymykseen (T1 toiminta, T2 liike, T3 ulkoasu, T4 omistajalle); nopeusvartijan rajat ovat estoja, eivät varoituksia. [P-261124-18] [P-261124-19]
 
 EI VIKA:
 - Sisäisessä TF:ssä kehittäjätila päällä.
