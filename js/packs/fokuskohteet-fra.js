@@ -809,7 +809,7 @@ export const FOKUSKOHTEET_FRA = [
         aanite: 'kertoja-2-jakso2',
         kuva: 'kaulanauha',
         teksti: 'Hovin jalokivikauppiaat tekivät kaulanauhan, jossa oli lähes 650 timanttia. Hinta oli '
-          + '1,6 miljoonaa livreä, eikä Marie Antoinette suostunut ostamaan sitä. Huijari Jeanne de La Motte '
+          + '1,6 miljoonaa livreä, eikä Marie Antoinette huolinut sitä. Huijari Jeanne de La Motte '
           + 'sai kardinaali de Rohanin uskomaan, että kuningatar halusi nauhan salaa.',
       },
       {
