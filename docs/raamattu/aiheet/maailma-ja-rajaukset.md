@@ -1,4 +1,4 @@
-# maailma-ja-rajaukset · vastuu KK · tarkistettu 12.11.2026
+# maailma-ja-rajaukset · vastuu KK · tarkistettu 24.11.2026
 
 TAVOITE: Pelaaja aloittaa Euroopasta ja näkee koko maapallon, mutta pelattava sisältö kasvaa maanosa kerrallaan omistajan tahdissa. Peli ei vie sota-uutisiin eikä pilkkaa ketään.
 
@@ -12,6 +12,8 @@ SÄÄNNÖT:
 7. Sovelluksen nimi on pelaajalle kaikkialla pelkkä Matkakirja, ilman 3D:tä: kotinäyttö, kauppa, TestFlight, Macin ikkuna ja valikot. [R-1.7]
 8. Peking pysyy poissa kartalta, kunnes omistaja päättää toisin; Puyin nosto ja Kielletyn kaupungin juoksupeli eivät avaa sitä. [R-2.200]
 9. Fokusmoodi on pelin oletus: tietoa, kysymyksiä ja valintoja tulee niukasti kerrallaan, ja kartta nostaa esiin yhden kohteen. [R-2.9]
+10. Minivaltiot: lippu, perustiedot, lyhyt esittely, ei maalehteä. Pääkaupunkien kuvat Commonsista. [R-1.13]
+11. Jerusalemilla ei pääkaupunkipistettä; Israelin kortti mainitsee hallinnon paikan kuten Ramallahin Palestiinalle, ilman kannanottoa. [R-1.13]
 
 EI VIKA:
 - Linsseissä ja pääkaupunkipisteissä näkyy koko maailma.
