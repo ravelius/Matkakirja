@@ -13,8 +13,10 @@ Vain alla lueteltuja johdettuja tietokantoja (tiedostoja), ei koodia, kuvia, ä�
 | Vesipinnat (meri, järvet, joet) | `vesi-<nimi>.bytes` + `.json`, navigointimaski `vesi-<nimi>-maski.png` | `tools/vesipinta/vesipinta.mjs`, `alue-osm.mjs`, `vesirelaatiot.mjs`; ohje `tools/vesipinta/LUEMINUT.md` | osmdata `water-polygons-split-4326`, Geofabrik `<maa>-latest-free.shp.zip` |
 | Reitit (kadut, raitiotiet, metro, vesiväylät, puistot, satamat) | `reitit-<nimi>.json` | `tools/vesipinta/reitit.mjs` | Geofabrik free-shp |
 | Kohteet (lautat, piiput, maailmanpyörät, suihkulähteet, vesialueet) | `kohteet-<nimi>.json` | `tools/vesipinta/pbf-kohteet.mjs` | Geofabrik `<maa>-latest.osm.pbf` |
-| Rakennukset ja jalanjäljet | `rakennukset-<id>.json` | `tools/vesipinta/rakennukset.mjs`, `jalanjaljet.mjs` | Geofabrik `<maa>.osm.pbf` |
-| Kaupunkien tiet yövaloille | paketin tiet-tiedostot | `tools/kartta/tee-tiet.mjs` (OSM-haku pois käytöstä: työkalu odottaa Geofabrik-aineistoa) | Geofabrik-aineisto |
+| Rakennukset ja kohteiden jalanjäljet (OSM-pohjapiirrokset) | `rakennukset-<id>.json`, jalanjälki-geojson | `tools/vesipinta/rakennukset.mjs`, `jalanjaljet.mjs` | Geofabrik `<maa>.osm.pbf` |
+| Liputangot | liput-tiedosto (`man_made=flagpole` + OSM-korkeus) | `tools/vesipinta/liput.mjs` | Geofabrik `<maa>.osm.pbf` |
+| Maanpinta- ja pintamallin rakennuskorkeudet | `korkeus-<id>-lahi.png` + `.json` (krediittirivi "© OpenStreetMap contributors (ODbL)" kun `--rakennukset` on käytössä) | `tools/vesipinta/korkeus.mjs --rakennukset` ja `kohde-korkeus.mjs` (jalanjälki-geojson tulee `jalanjaljet.mjs`:stä, siis OSM:stä) | OSM-rakennukset |
+| Kaupunkien tiet yövaloille | `kartta/tiet-v1/<id>.json` | `tools/kartta/tee-tiet.mjs` (OSM-haku pois käytöstä: työkalu odottaa Geofabrik-aineistoa) | Geofabrik-aineisto |
 | Kaupunkikeskustan kartta | `assets/kartat/<kaupunki>-keskusta.png` | `tools/piirra-kaupunkikartta.mjs` | OSM-aineisto |
 | Kaupunkikeskustan paikka | `data/kaupunkikeskustat.json` | `tools/sisalto/kaupunkikeskustat.mjs` (sama rajoitus) | OSM-tarkistus |
 
