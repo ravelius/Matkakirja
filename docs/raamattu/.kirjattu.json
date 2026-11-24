@@ -4,8 +4,8 @@
   "aika": "2026-11-24T10:17:49.004Z"
  },
  "AIHEET.md": {
-  "sha": "b5968cf978b4adc3",
-  "aika": "2026-11-24T10:19:36.513Z"
+  "sha": "bb53def3342f2ade",
+  "aika": "2026-11-24T10:19:48.280Z"
  },
  "KIRJASTOT.md": {
   "sha": "020b0155526e0225",
@@ -270,5 +270,9 @@
  "KIRJASTOT-peli.md": {
   "sha": "79424268f66eded1",
   "aika": "2026-11-24T08:11:36.751Z"
+ },
+ "aiheet/kehittajatila.md": {
+  "sha": "012e5512484c6c3a",
+  "aika": "2026-11-24T10:19:48.280Z"
  }
 }
