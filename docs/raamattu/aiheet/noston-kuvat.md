@@ -12,6 +12,7 @@ SÄÄNNÖT:
 7. Avatussa kortissa ylhäällä vain pääkuva; muut kuvat tekstissä oman jaksonsa kohdalla (aiemmin yläkehys vaihtoi kuvaa ristihäivytyksellä). Kartan päällä kerronnan aikana ristihäivytys ennallaan. [P-261123-9] [P-261120-5] [P-261120-10] [P-261122-43]
 8. Kuvateksti ja lähderivi näkyvät vain koko näytölle napautetussa kuvassa (avattu nosto, tarinanostot, nähtävyysarkki); Lehden jutut ennallaan. [P-261123-13]
 9. KIP:n reunakuva on oikeassa reunassa: se saa olla köyden päällä, mutta ei keskellä. [P-261123-63]
+10. Noston kuva on valoisa: ei mustaa taustaa eikä yökuvaa. Mitta: harmaasävyn keskiarvo vähintään 60/255 ja tummia pikseleitä (< 40) alle 50 %; mittaus 24.11.2026: docs/raportit/nostokuvien-kirkkaus-20261124.md. [P-261124-5]
 
 EI VIKA:
 - Ei vielä merkittyjä.
