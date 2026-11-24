@@ -1,0 +1,892 @@
+{
+  "kaupunki": "lontoo",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 12.53 (aiempi: P-261124-14, P-261124-13; KK 12.22 gqp, 12.26 gqq, 12.47 gqy)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Greenwichin palatsi",
+      "tyyli": "tudor",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1443,
+        "loppu": 1504,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1660,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palace of Placentia",
+          "osoite": "https://en.wikipedia.org/wiki/Palace_of_Placentia",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Henry VII rebuilt the palace between 1498 and 1504.",
+            "In 1660, the old main palace was demolished by Charles II"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'The palace at Greenwich was built in the Tudor style.' Sivu: Humphrey aloitti rakentamisen 1443 (nimi Bella Court); Henrik VII:n uudelleenrakennus 1498–1504 (sivu sanoo tyylin vain koko palatsille, ei erottele 1443- ja 1498–1504-vaiheita). Vanha pääpalatsi purettiin 1660 (Kaarle II); Greenwich Hospital rakennus alkoi 1694. Sivun mukaan Queen's House (Inigo Jones) oli 'a clear departure from the Tudor style', mutta se on eri rakennus, joka on yhä pystyssä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Newgaten vankila",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1769,
+        "loppu": 1782,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1903,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Newgate Prison",
+          "osoite": "https://en.wikipedia.org/wiki/Newgate_Prison",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Dance's new prison was finally completed in 1782.",
+            "Built in the 12th century and demolished in 1904"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli: sivu ei nimeä tyyliä (sivu kertoo vain, että Dancen suunnitelma oli tarkoitettu pelotteeksi, ei tyylinimeä). Valmistuminen: vankila perustettiin 1188, uusi Dancen vankila alkoi 1769 (John Deval) ja valmistui 1782 Gordonin mellakan (1780) tuhojen jälkeen; sivu mainitsee myös Wrenin 1672 jälleenrakennuksen. Ristiriita sivun sisällä: johdanto sanoo purettu 1904, History-osio 'closed in 1902, and was demolished in 1903'. Vuosi 1903 valittu osion mukaan, 1904 johdannon mukaan. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Euston Arch",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1837,
+        "loppu": 1837,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1962,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Euston Arch",
+          "osoite": "https://en.wikipedia.org/wiki/Euston_Arch",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Built in 1837, the arch was demolished in 1962",
+            "Demolition began in December 1961."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'executed like it in strictly classical style' (majatalot/lodges) ja 'a propylaeum of the Doric order'; sivu nimeää myös 'the style of the arch' = Doric. Sana 'Neoclassical' ei esiinny sivulla (tarkistettu). Valmistuminen: sivu sanoo 'Built in 1837'; rakentamisesta ilmoitettiin helmikuussa 1837 (L&BR:n raportti); tarkempaa valmistumisvuotta ei sivulla ole. Purku alkoi joulukuussa 1961, sivu sanoo purettu 1962. Hardwick suunnitteli, Cubitt rakensi. Tyyli null: sivu sanoo 'strictly classical style' (majatalot) ja 'propylaeum of the Doric order' (ordo, ei tyylilaji); ei tyylilajinimeä, ei arvata. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Vanha Westminsterin palatsi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1045,
+        "loppu": 1050,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1834,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palace of Westminster",
+          "osoite": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "from c. 1045 – c. 1050 Edward the Confessor built a palace",
+            "In 1834 a second, larger fire destroyed the majority of the palace"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu VANHA palatsi (ennen 1834 paloa), ei nykyistä. Tyyli: sivu ei nimeä vanhan palatsin tyyliä; Westminster Hall (rakennettu 1097, William II) on säilynyt, ja sen vasarapalkkikatto (1393) on 'a form typical of English Gothic architecture' (kattomuoto, ei koko palatsin tyyli) -> null. Valmistuminen: Edvard Tunnustaja rakensi palatsin n. 1045–n. 1050; Cnut mahdollisesti käytti paikkaa 1016–1035; Westminster Hall 1097; alueella laajennuksia 1700-luvulta (Vardy 1770, Wyatt 1801, Soane 1824–27). Kuninkaalliset huoneet tuhoutuivat tulipalossa 1512, suurin osa palatsista tuhoutui 16.10.1834 tulipalossa (Westminster Hall säästyi). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Vanha Pyhän Paavalin katedraali",
+      "tyyli": "normanni-romaaninen",
+      "ala": null,
+      "tyyli2": "varhaisenglantilainen-gotiikka",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1087,
+        "loppu": 1314,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1666,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Old St Paul's Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Old_St_Paul's_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Built in 1087 and from 1255 to 1314",
+            "the building was completely gutted in the Great Fire of London of 1666"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'the architecture of the church changed from Norman Romanesque to early English Gothic'; sivu mainitsee myös 'Romanesque Norman cathedral' ja että kapitulisalin (n. 1332) mukaan 'earliest example of Perpendicular Gothic' (Harvey). Päätyyli ja tyyli2 asetettu rakennusvaiheiden järjestyksessä. Valmistuminen: työ alkoi 1087 palon jälkeen; 'New Work' valmistui 1314 (vihitty 1300); sivu sanoo myös, että valmistuessaan 'mid-14th century' (ristiriita ~1314 vs. keskimmäinen 1300-luku); kapitulisali n. 1332. Tuhoutui Lontoon suuressa palossa 1666 ja purettiin; Jonesin klassinen portiikki 1630-luvulla oli myöhempi lisäys. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Crystal Palace 1851",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": 1850,
+        "loppu": 1851,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) The Crystal Palace",
+          "osoite": "https://en.wikipedia.org/wiki/The_Crystal_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Fox, Henderson and Co took possession of the site in July 1850",
+            "The Great Exhibition was opened on 1 May 1851 by Queen Victoria."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Hyde Parkin alkuperäinen rakennus (1851), ei Sydenhamin uudelleenrakennusta. Tyyli: sivu ei nimeä Hyde Parkin rakennukselle tyyliä (kuvaus: 'cast iron and plate glass structure'; rakenne/aine ei ole tyyli) -> null. Sivu sanoo Sydenhamin uudelleenrakennuksesta 'a Beaux-arts form in glass and metal' ja että se oli 'quite different structure' (eri rakennus, ei tarkistettu kohteeksi). Valmistuminen: työmaa otettiin haltuun heinäkuussa 1850, rakennus valmistui 39 viikossa ja näyttely avattiin 1.5.1851. Purku: sivu ei anna vuotta Hyde Parkin rakennuksen purulle (rakennus siirrettiin näyttelyn jälkeen, rakennustyöt Sydenhamissa alkoivat 1852, valmis kesäkuussa 1854); Sydenhamin palatsi tuhoutui tulipalossa marraskuussa 1936. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Whitehallin palatsi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1530,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1698,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palace of Whitehall",
+          "osoite": "https://en.wikipedia.org/wiki/Palace_of_Whitehall",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the main residence of the English monarchs from 1530 until 1698",
+            "A second fire on 4 January 1698 destroyed most of the remaining"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli: sivu ei nimeä tyyliä; en: 'its constituent parts were ... in several different architectural styles' (sekalainen, ei yhtä tyyliä); 'Tudor' mainitaan vain Henrik VIII:n viinikellarin holvista. Valmistuminen: Henrik VIII otti York Placen 1530 ja laajensi sitä elinaikanaan (1540-luvulla paljon rahaa); sivu ei anna valmistumisvuotta. Banqueting House 1622 (Inigo Jones) on eri rakennus ja on yhä pystyssä. Palatsi oli pääasuinpaikka 1530–1698; tulipalo 10.4.1691 vahingoitti vanhoja osia, toinen tulipalo 4.1.1698 tuhosi suurimman osan. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Westminster Abbey",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "pystygotiikka",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1245,
+        "loppu": 1509,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Westminster Abbey",
+          "osoite": "https://en.wikipedia.org/wiki/Westminster_Abbey",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction of the present church began in 1245 on the orders of Henry III.",
+            "Work began in 1503 and the main structure was completed by 1509"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'The building is chiefly built in a Geometric Gothic style'; länsipää ja julkisivu 'in a Perpendicular Gothic style' (Yevele) ja Henrik VII:n kappeli 'late Perpendicular'; lisäksi sivu mainitsee varhaisemmat romaaniset osat ('Romanesque', Edvard Tunnustajan kirkko 1042–1052) ja 'Gothic–Baroque' länsitornit 1740-luvulla (Hawksmoor). Valmistuminen: nykyinen kirkko alkoi 6.7.1245; vihkiminen 13.10.1269, rakennus pysähtyi n. 1269, jatkui 1376 alkaen; vuonna 1495 rakennustyö saavutti viimein laivan lännen pään ja länsi-ikkunan; Henrik VII:n kappeli 1503–1509 (koristetyö jatkui myöhemmin). Loppuvuosi 1509 on kappelin päärakenne; länsitornit 1740-luvulla myöhempää lisäystä. Tyyli ja vuosi kuvaavat nykyistä kirkkoa, ei Edvard Tunnustajan abbeya. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Westminsterin palatsi",
+      "tyyli": "uusgotiikka",
+      "ala": null,
+      "tyyli2": "pystygotiikka",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1840,
+        "loppu": 1870,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palace of Westminster",
+          "osoite": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction started in 1840 and lasted for 30 years",
+            "construction was not finished until a decade afterwards"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu NYKYINEN palatsi (Barry ja Pugin, 1834 palon jälkeen), ei vanhaa. Tyyli lähteen sanoin: en: 'Barry, who chose a Gothic Revival style' ja 'a Perpendicular Gothic Revival design' sekä 'uses the Perpendicular Gothic style'. Pugin: 'Tudor details on a classic body'. Valmistuminen: rakennus alkoi 1840 ja kesti 30 vuotta (=1870); sivu: Lordien kamari valmis 1847, alahuone 1852, suurin osa työstä 1860 mennessä, viimeistely vuosikymmen myöhemmin. Westminster Hall (1097) on vanhaa perua ja sisällytetty rakennukseen. Alahuone tuhoutui 1941 ja rakennettiin uudelleen (avattu 1950, yksinkertaistettu tyyli, Giles Gilbert Scott). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Westminster Bridge",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1862,
+        "loppu": 1862,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Westminster Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Westminster_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The current bridge was designed by Thomas Page and opened on 24 May 1862.",
+            "Westminster Bridge was built between 1739–1750"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu NYKYINEN silta (Thomas Page, avattu 24.5.1862), ei Labelyen vanhaa siltaa (rakennettu 1739–1750, avattu 18.11.1750; valurautarakenne ei ole tyyli). Tyyli lähteen sanoin: en: 'a seven-arch, cast-iron bridge with Gothic detailing by Charles Barry'; sivu kuvaa gotiikan vain yksityiskohtina ('detailing'), ei koko sillan tyylinä; sanoja 'Gothic Revival' tai 'historismi' ei sivulla ole tämän sillan yhteydessä -> ala null. Rakennusvuosia nykyiselle sillalle ei sivulla ole, vain avaamisvuosi 1862. Tyyli null: sivu sanoo vain 'Gothic detailing' (yksityiskohdat), ei sillan tyyliä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Cutty Sark",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": null,
+      "valmistui": {
+        "alku": 1869,
+        "loppu": 1869,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Cutty Sark",
+          "osoite": "https://en.wikipedia.org/wiki/Cutty_Sark",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Built on the River Leven, Dumbarton, Scotland in 1869",
+            "finally launched on 22 November 1869 by Captain Moodie's wife"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä tyyliä (kyseessä on laiva; 'composite construction' kuvaa rakennetta, ei tyyliä). Valmistuminen: rakennettu Dumbartonissa 1869, vesillelasku 22.11.1869; sopimus allekirjoitettu 1.2.1869. Sivun mukaan laiva siirrettiin pysyvään kuivatelakkaan Greenwichiin 1954; tulipalot 2007 ja 2014, entisöinti, avattu uudelleen 2012. Ei purkua. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Lontoon Tower",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1078,
+        "loppu": 1100,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Tower of London",
+          "osoite": "https://en.wikipedia.org/wiki/Tower_of_London",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "was built by William the Conqueror in 1078",
+            "At the latest, it was probably finished by 1100"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu koko Tower of London -sivu, erityisesti White Tower. Tyyli lähteen sanoin: sivu ei nimeä White Towerille tyyliä; se kutsuu sitä 'Norman keepiksi' ja 'earliest stone keep in England' (linnatyyppi, ei tyyli). Gothic Revival mainitaan vain myöhemmistä lisäyksistä (New Horse Armoury 1825, Waterloo Block 'castellated Gothic Revival style'). Valmistuminen: White Towerin rakennus katsotaan yleensä alkaneen 1078, tarkka vuosi epävarma; 'may not have been completed until after William's death in 1087'; viimeistään 'probably finished by 1100'. Koko linnan laajennusvaiheet 1100-1200-luvuilla (Richard I, Henry III, Edward I), joten koko linnalle ei yksittäistä valmistumisvuotta. Ei purkua. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "British Museum",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": "uuskreikkalainen",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1823,
+        "loppu": 1847,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) British Museum",
+          "osoite": "https://en.wikipedia.org/wiki/British_Museum",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The neoclassical architect, Sir Robert Smirke",
+            "The Greek Revival façade facing Great Russell Street"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'neoclassical architect' ja 'grand neo-classical building' (Smirke); 'The Greek Revival façade facing Great Russell Street'. Tarkistettu nykyinen Smirken rakennus (ei vanha Montagu House, joka purettiin 1842). Valmistuminen: East Wing 1823-1828 (toisaalla samalla sivulla 'completed by 1831'), North Wing 1833-1838, West Wing 1826-1831 ja viimeinen osa valmis 1846, South Wing ja kolonnadi aloitettu 1843 ja valmis 1847 jolloin Front Hall ja Great Staircase avattiin; julkisivun päätykolmion veistokset asennettu 1852; Sydney Smirken Round Reading Room 1854-1857. Sivu on sisäisesti ristiriitainen East Wingin valmistumisesta (1828/1831), siksi väli. Museo perustettu 1753. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Natural History Museum",
+      "tyyli": "romaaninen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1873,
+        "loppu": 1880,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Natural History Museum, London",
+          "osoite": "https://en.wikipedia.org/wiki/Natural_History_Museum,_London",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed the façades in his own idiosyncratic Romanesque style",
+            "Work began in 1873 and was completed in 1880."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'idiosyncratic Romanesque style' (Alfred Waterhouse); sivu mainitsee lisäksi, että kilpailuehdotuksissa oli 'elements of the Renaissance style'. Sivu ei sano 'historismi'. Valmistuminen: työ alkoi 1873 ja valmistui 1880; museo avattiin 18.4.1881 (muutto vanhasta museosta valmis vasta 1883). Tarkistettu Waterhousen päärakennus; Darwin Centre on myöhempi lisäosa. Ei purkua. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Victoria Memorial",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1901,
+        "loppu": 1924,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Victoria Memorial, London",
+          "osoite": "https://en.wikipedia.org/wiki/Victoria_Memorial,_London",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Designed in 1901, it was unveiled on 16 May 1911",
+            "though it was not completed until 1924"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä (puhuu muistomerkistä, kuvanveistäjä Thomas Brock, ikonografisesta veistosohjelmasta ja Aston Webbin puutarhasuunnitelmasta). Valmistuminen: suunniteltu 1901 (toisaalla sivulla: suunnittelijaksi valittu Brock 21.10.1902), alaosa paljastettu 24.5.1909, paljastettu 16.5.1911, valmis vasta 1924 (sivun omin sanoin). Sivun sisällä pieni ristiriita suunnitteluvuodessa (1901/1902), siksi väli. Ei purkua. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Royal Albert Hall",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1867,
+        "loppu": 1871,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Royal Albert Hall",
+          "osoite": "https://en.wikipedia.org/wiki/Royal_Albert_Hall",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The official opening ceremony of the hall was on 29 March 1871.",
+            "upon laying the hall's foundation stone in 1867"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä; se kertoo vain, että suunnittelijat olivat 'heavily influenced by ancient amphitheatres', rakennus on punatiiltä ja terrakottaa, kupoli lasitettua taottua rautaa, ja että sisätilat on sisustettu tyylillä, joka vahvistaa 'Victorian identity' (ei tyylinimi rakennukselle). Valmistuminen: peruskivi laskettiin 1867, valmistumisen aikataulu joulupäivä 1870, virallinen avajaisseremonia 29.3.1871 (alun perin suunniteltu 1.5.). Valmistumisvuosi väli 1870/1871. Ei purkua. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Albert Memorial",
+      "tyyli": "uusgotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1872,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Albert Memorial",
+          "osoite": "https://en.wikipedia.org/wiki/Albert_Memorial",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Albert Memorial is a Gothic Revival ciborium in Kensington Gardens",
+            "The memorial was opened in July 1872 by Queen Victoria"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Gothic Revival ciborium'; muoto 'derived from the Gothic Scaliger Tombs' Veronassa. Valmistuminen: Scottin suunnitelma hyväksyttiin virallisesti huhtikuussa 1863; 'took over ten years to complete'; avattiin heinäkuussa 1872; Albertin patsas 'seated' 1876 (johdannossa) mutta 1875 (patsasosiossa: 'three years after the memorial opened'), eli sivu on sisäisesti ristiriitainen patsaan paikalleenasettamisesta, siksi väli. Alkuvuotta rakentamiselle sivu ei yksiselitteisesti anna (suunnittelu 1862-1863). Ei purkua. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Kensingtonin palatsi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1605,
+        "loppu": 1689,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Kensington Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Kensington_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "originally a two-storey Jacobean mansion built by Sir George Coppin in 1605",
+            "The royal court took residence in the palace shortly before Christmas 1689."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu nimeää vain alkuperäisen talon: 'two-storey Jacobean mansion' (1605, Nottingham House); sivu ei nimeä nykyiselle palatsille tyyliä (ei Baroque-sanaa), joten tyyli null (jakobiaaninen koskee vain alkuperäistä taloa). Valmistuminen: talo 1605; William ja Mary ostivat 1689 ja Christopher Wren laajensi (paviljongit, siivet), hovi muutti sisään ennen joulua 1689; lisäyksiä: Queen's Gallery 1693, South Front (Hawksmoor), Orangery 1704, George I:n laajennukset ja William Kentin sisustus 1722-1727. Palatsilla ei yhtä valmistumisvuotta, siksi väli 1605-1689. Ei purkua. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Royal Observatory",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1675,
+        "loppu": 1676,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Royal Observatory, Greenwich",
+          "osoite": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "1675 – 10 August, construction began.",
+            "The building was completed in the summer of 1676."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä (Flamsteed House: suunnittelija Christopher Wren, luultavasti Robert Hookein avustamana; 'first purpose-built scientific research facility in Britain'). Tarkistettu Flamsteed House (alkuperäinen osa). Valmistuminen: tilattu 1675, rakentaminen alkoi 10.8.1675, valmis kesällä 1676. Myöhemmät lisärakennukset ja tieteellisen toiminnan siirto 1900-luvulla. Ei purkua. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Old Royal Naval College",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1696,
+        "loppu": 1712,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Old Royal Naval College",
+          "osoite": "https://en.wikipedia.org/wiki/Old_Royal_Naval_College",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed by Christopher Wren, and built between 1696 and 1712",
+            "the palace was finally demolished in 1694"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä (Greenwich Hospital, suunnittelija Christopher Wren; 'architectural centrepiece' ja UNESCOn 'outstanding universal value' eivät ole tyyli). Valmistuminen: 'built between 1696 and 1712'; Painted Hall maalattiin 1707-1726 (James Thornhill, sisustus). Rakennusta ei ole purettu: rivitiedoston arvio kadonnut=1 ei pidä; purettiin vain sen paikalla ollut Greenwichin palatsi vuonna 1694 (John Webbin keskeneräistä rakennusta lukuun ottamatta). Sairaala suljettiin 1869, laivastoakatemia 1873-1998. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Queen's House",
+      "tyyli": "palladiolaisuus",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1616,
+        "loppu": 1635,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Queen's House",
+          "osoite": "https://en.wikipedia.org/wiki/Queen's_House",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was built between 1616 and 1635",
+            "Jones is often credited with the introduction of Palladianism"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Palladian style' ja 'Palladianism' (Jones 'often credited with the introduction of Palladianism'); sivu sanoo myös 'England's first classical building' ja että Jones oli vahvasti italialaisen renessanssiarkkitehtuurin vaikutuksen alainen (vaikutteita, ei rakennuksen tyylinimeä). Sivu toteaa, että rakennus poikkeaa Palladion matemaattisista rajoitteista. Valmistuminen: rakennettu 1616–1635; työ pysähtyi huhtikuussa 1618, jatkui 1629 ja rakenne oli valmis 1635. Sivu mainitsee myös Henrietta Marian toimeksiannon noin 1629–1638. Myöhemmin 1800-luvun alussa lisättiin uusklassiset siipirakennukset (ei rakennuksen alkuperäinen tyyli). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Buckinghamin palatsi",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1703,
+        "loppu": 1913,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Buckingham Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Buckingham_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built for the Duke of Buckingham and Normanby in 1703",
+            "The façade was designed with George IV's preference for French neoclassical architecture in mind.",
+            "in 1913, Aston Webb redesigned Blore's 1850 East Front"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'French neoclassical architecture' vain Nashin 1826 aloittaman julkisivun yhteydessä (George IV:n mieltymys). Sivu ei nimeä koko palatsille yhtä tyyliä; Webbin 1913 uudelleenjulkisivua verrataan Lyme Parkiin (Leoni), tyyliä ei nimetä. Sisätiloista mainitaan Belle Époque -värimaailma ja chinese regency -kalustus (sisustusta, ei rakennuksen tyyli). Valmistuminen: ydin rakennettiin 1703 (Buckingham House), laajennettiin 1800-luvun alussa (Nash, Blore), itäsiipi 1847–1849/1850, 'last major building work' 1913. Sivu antaa vain välin, loppuvuosi 1913 on viimeinen suuri rakennustyö. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Trafalgar Square",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1840,
+        "loppu": 1844,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Trafalgar Square",
+          "osoite": "https://en.wikipedia.org/wiki/Trafalgar_Square",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "new plans by Charles Barry were accepted, and construction started within weeks",
+            "Trafalgar Square was opened to the public on 1 May 1844."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä aukiolle arkkitehtonista tyyliä (tyyli null). Valmistuminen: Nashin suunnitelma 1826, Barryn suunnitelma hyväksyttiin huhtikuussa 1840 ja rakennus alkoi; aukio avattiin yleisölle 1.5.1844. Myöhempiä lisäyksiä: Nelson's Columnin reliefit valmistuivat toukokuussa 1854, leijonat lisättiin 1867, suihkulähteiden keskuskoristeet vaihdettiin Lutyensin suunnitelmin 1937–1939 ja uudistus valmistui 2003. Nelson's Column suunniteltiin erillään (Railton). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Big Ben",
+      "tyyli": "pystygotiikka",
+      "ala": null,
+      "tyyli2": "uusgotiikka",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1843,
+        "loppu": 1859,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Big Ben",
+          "osoite": "https://en.wikipedia.org/wiki/Big_Ben",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed by Augustus Pugin and Sir Charles Barry in the Perpendicular Gothic style",
+            "Completed in 1859, the tower is designed in Pugin's Gothic Revival style",
+            "Construction of the tower began on 28 September 1843."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en johdannossa: 'Perpendicular Gothic style'; suunnitteluosiossa: 'Pugin's Gothic Revival style'; lisäksi Westminsterin palatsia sanotaan 'neo-gothic palace'. Tarkistettu kohde: Elizabeth Tower (Clock Tower, 'Big Ben'). Valmistuminen: rakennus alkoi 28.9.1843, torni valmistui 1859 (kellokoneisto valmistui 1854). Ristiriitaa ei ole. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Lontoon silmä",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": null,
+        "loppu": 2000,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) London Eye",
+          "osoite": "https://en.wikipedia.org/wiki/London_Eye",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "When it opened to the public in 2000 it was the world's tallest Ferris wheel",
+            "formally opened on 31 December 1999 by the Prime Minister, Tony Blair"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtonista tyyliä; kuvaa rakennetta 'cantilevered observation wheel' (rakennustyyppi, ei tyyli), tyyli null. Valmistuminen: muodollisesti avattu 31.12.1999, mutta yleisölle vasta 9.3.2000 kapselin kytkinongelman vuoksi (sivun johdanto: 'opened to the public in 2000'). Rakentamisen alkuvuotta sivulta ei luettu. Suunnittelijat Marks Barfield, rakennesuunnittelu Arup; suunnitelmalupa 1996. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Pyhän Paavalin katedraali",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1675,
+        "loppu": 1710,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St Paul's Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/St_Paul's_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The high-domed present structure, which was completed in 1710",
+            "was designed in the English Baroque style by Sir Christopher Wren",
+            "general agreement that it was laid in June 1675",
+            "declared officially complete by Parliament on 25 December 1711"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en johdannossa: 'English Baroque style'; arkkitehtuuriosiossa 'restrained Baroque style' (Wren yhdistää keskiaikaisia perinteitä, Palladiota, Inigo Jonesin klassismia, Rooman barokkia ja ranskalaisia esikuvia). Aiempi katedraali (Old St Paul's) oli gotiikkaa (eri rakennus, ei tarkistettu tyylin osalta). Valmistuminen: peruskivi laskettiin kesäkuussa 1675 (tarkka päivä kiistanalainen), rakennus kuvataan valmistuneeksi 1710, huipputapahtuma 26.10.1708 ja parlamentti julisti sen virallisesti valmiiksi 25.12.1711; työ jatkui sen jälkeen (patsaat katolle 1720-luvulla). Siksi tarkkuus väli. Tyyli lähteen sanoin 'English Baroque' (tunnus barokki). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Tower Bridge",
+      "tyyli": "viktoriaaninen-gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1886,
+        "loppu": 1894,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Tower Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Tower_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built between 1886 and 1894",
+            "Stevenson replaced Jones's original brick façade with the more ornate Victorian Gothic style",
+            "Tower Bridge was officially opened on 30 June 1894"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'the more ornate Victorian Gothic style' (Stevenson korvasi Jonesin alkuperäisen tiilijulkisivun). Sivu kuvaa lisäksi, että julkisivun piti sopia Towerin arkkitehtuuriin; rakennetyyppi (bascule, suspension, cantilever) on rakenne eikä tyyli. Valmistuminen: rakentaminen alkoi 22.4.1886, silta avattiin virallisesti 30.6.1894; sivun johdannon väli 1886–1894 on yhdenmukainen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Millennium Bridgen portaat",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1998,
+        "loppu": 2000,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Millennium Bridge, London",
+          "osoite": "https://en.wikipedia.org/wiki/Millennium_Bridge,_London",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began in 1998, and it initially opened on 10 June 2000.",
+            "It reopened in February 2002"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu kohde: sivu koskee itse siltaa (Millennium Bridge, London); sivu ei kuvaa siltaan liittyviä portaita lainkaan, vain maininta 'alternative flight of steps' Peter's Hillin rinteessä hissin (Millennium Inclinator, avattu joulukuussa 2003) yhteydessä. Portaiden tyyliä ja valmistumisvuotta ei löytynyt. Tyyli lähteen sanoin: sivu ei nimeä tyyliä ('steel suspension bridge for pedestrians' on rakennetyyppi), tyyli null. Sillan valmistuminen: rakentaminen alkoi 1998, avattiin 10.6.2000, suljettiin kahden päivän jälkeen ja avattiin uudelleen helmikuussa 2002 muutosten jälkeen. Tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Vanha London Bridge",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1176,
+        "loppu": 1209,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1831,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) London Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/London_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Building work began in 1176, supervised by Peter of Colechurch.",
+            "Construction was not finished until 1209.",
+            "and was demolished after the latter opened in 1831."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu kohde: sivun osio 'Old London Bridge (1209–1831)' eli keskiaikainen kivisilta (sivun otsikko London Bridge, sivu on yhteinen kaikille sillan versioille). Tyyli lähteen sanoin: sivu ei nimeä sillalle tyyliä (kuvaus 'stone-built medieval structure'); 1700-luvun lopun kaiteesta sanotaan 'in the Gothic taste' (myöhempi lisäys, ei sillan tyyli), tyyli null. Valmistuminen: rakennus alkoi 1176, valmistui 1209 (Isembert viimeisteli). Purku: vanha silta purettiin sen jälkeen, kun Rennien uusi silta avattiin 1.8.1831; sivu ei anna tarkempaa purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Turbiinihalli",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1947,
+        "loppu": 1963,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Tate Modern",
+          "osoite": "https://en.wikipedia.org/wiki/Tate_Modern",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built in two stages between 1947 and 1963",
+            "the huge main Turbine Hall in the centre"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu kohde: Tate Modernin Turbine Hall, joka on Bankside Power Stationin (Giles Gilbert Scott) alkuperäistä rakennetta; sivu on yhteinen koko Tate Modernille. Tyyli lähteen sanoin: sivu ei nimeä voimalaitokselle tai hallille tyyliä ('steel framed, brick clad' on rakenne/materiaali); 'modern style' mainitaan vain Switch Housen uusista gallerioista, tyyli null. Valmistuminen: voimalaitos rakennettiin kahdessa vaiheessa 1947–1963, suljettiin 1981, muutettu galleriaksi (Herzog & de Meuron) ja avattu 11.5.2000. Sivu on sisäisesti epäjohdonmukainen hallin korkeudesta ('six storeys' ja 'five storeys'). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    },
+    {
+      "kohde": "Dickensin pubi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "kansanrakennus",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1676,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) The George Inn, Southwark",
+          "osoite": "https://en.wikipedia.org/wiki/The_George_Inn,_Southwark",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The George was rebuilt in 1676 after a major fire in Southwark",
+            "The present building dates from the 17th century"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä rakennukselle tyyliä; kuvaa vain osia (avoimet puugalleriat, tiili- ja puurunko, sash-ikkunat; 'Victorian handpumps' on kalustetta), tyyli null. Valmistuminen: nykyinen rakennus ajoitetaan 1600-luvulle ja sivu kertoo CAMRA:n mukaan, että se rakennettiin uudelleen 1676 Southwarkin suuren palon jälkeen; aiempi majatalo tunnettu ainakin 1500-luvulta. Pohjoissiipi purettiin 1874. Tarkkuus väli (1600-luku / 1676 CAMRA:n mukaan). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla). data.culture.gouv.fr: robots.txt antoi HTTP 301, työkalu kielsi (ei kierretty)."
+    }
+  ]
+}

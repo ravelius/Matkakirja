@@ -23,6 +23,14 @@ Kaikki vuodet ja tuntomerkit ovat YHDESTÄ lähteestä (en. Wikipedia, haettu 24
 | eklektinen | Eklektinen / eclecticism, fr. éclectisme | EI LÄHDETTÄ | (ei) | EI LÄHDETTÄ (päätetään, kun kohde rakennetaan) | EI LÄHDETTÄ | EI LÄHDETTÄ | Palais de l'Industrie, Trocadéron palatsi, Palais Garnier (ala) |
 | jugend | Jugend (Art Nouveau) / Art Nouveau, fr. Art nouveau | 1890–1910 | (ei) | vuosisadanvaihde | kiemurtelevat luonnonmuodot; rautakoriste; kukkamaiset lasimaalaukset | en. Wikipedia "Art Nouveau" | Metro 1900 |
 | high-tech | High-tech / high-tech architecture | EI LÄHDETTÄ | moderni | moderni | EI LÄHDETTÄ (en. Pompidou-sivu: 'designed in the style of high-tech architecture') | en. Wikipedia "Centre Pompidou" (vain nimi) | Pompidou-keskus |
+| romaaninen | Romaaninen / Romanesque | EI LÄHDETTÄ | (ei) | keskiaikainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Natural History Museum (lähde: Romanesque) |
+| normanni-romaaninen | Normanni-romaaninen / Norman Romanesque | EI LÄHDETTÄ | romaaninen (ehdotus) | keskiaikainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Vanha Pyhän Paavalin katedraali |
+| varhaisenglantilainen-gotiikka | Varhaisenglantilainen gotiikka / Early English Gothic | EI LÄHDETTÄ | gotiikka (ehdotus) | keskiaikainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Vanha Pyhän Paavalin katedraali (tyyli2) |
+| pystygotiikka | Pystygotiikka / Perpendicular Gothic | EI LÄHDETTÄ | gotiikka (ehdotus) | keskiaikainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Westminster Abbey (tyyli2), Westminsterin palatsi (tyyli2), Big Ben |
+| viktoriaaninen-gotiikka | Viktoriaaninen gotiikka / Victorian Gothic | EI LÄHDETTÄ | uusgotiikka (ehdotus) | keskiaikainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Tower Bridge |
+| tudor | Tudor / Tudor architecture | EI LÄHDETTÄ | (ei) | keskiaikainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Greenwichin palatsi |
+| palladiolaisuus | Palladiolaisuus / Palladian architecture | EI LÄHDETTÄ | renessanssi (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Queen's House |
+| uuskreikkalainen | Uuskreikkalainen / Greek Revival | EI LÄHDETTÄ | uusklassismi (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | British Museum (tyyli2) |
 
 Huomautukset:
 - Historismin rivi on poistettu (K2). Garnierin tyyli on kohteen kentässä sana historismi, koska fr-lähde sanoo 'style historiciste'; sitä ei käytetä tyylilajitunnuksena.
