@@ -55,6 +55,7 @@
         "tarkkuus": "vuosi"
       },
       "purettu": null,
+      "jalleenrakennettu": 1933,
       "lahteet": [
         {
           "nimi": "Wikipedia (en) Gediminas' Tower",
@@ -70,7 +71,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tarkistettu: Gediminaksen torni (Ylälinnan jäänne). Tyyli: infobox 'architecture = Brick gothic' -> tiiligotiikka. Valmistuminen: 'The first brick castle was completed in 1409' (infobox 'Brick castle: 1409'); alkuvuotta ei anneta (puulinnoitus 'c. 13th century'). Nykyinen kolmikerroksinen torni 'rebuilt in 1933' (infobox 'Restored: 1933'), joten nykyisen tornin ulkoasu on 1933; 1409 on tiililinnan valmistumisvuosi. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tarkistettu: Gediminaksen torni (Ylälinnan jäänne). Tyyli: infobox 'architecture = Brick gothic' -> tiiligotiikka. Valmistuminen: 'The first brick castle was completed in 1409' (infobox 'Brick castle: 1409'); alkuvuotta ei anneta (puulinnoitus 'c. 13th century'). Nykyinen kolmikerroksinen torni 'rebuilt in 1933' (infobox 'Restored: 1933'), joten nykyisen tornin ulkoasu on 1933 (jälleenrakennus = muutostyö, loppu pysyy, vuosi kenttään jalleenrakennettu; KK 17.41); 1409 on tiililinnan valmistumisvuosi. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Vilnan tuomiokirkko",

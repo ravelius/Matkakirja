@@ -82,6 +82,7 @@
         "tarkkuus": "vuosi"
       },
       "purettu": null,
+      "jalleenrakennettu": 1949,
       "lahteet": [
         {
           "nimi": "Wikipedia (en) Széchenyi Chain Bridge",
@@ -97,7 +98,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli: sivu ei nimeä arkkitehtuurityyliä; infobox design = 'chain suspension bridge' ja teksti 'chain bridge' ovat rakennetyyppi, ei tyyli, joten tyyli null. Valmistuminen: infobox begin = 1840, complete = 1849; teksti: silta avattiin 1849. Silta räjäytettiin 18.1.1945 ja avattiin uudelleen 1949 (jälleenrakennus, ei alkuperäisen purku kohteena); purettu null koska silta on käytössä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli: sivu ei nimeä arkkitehtuurityyliä; infobox design = 'chain suspension bridge' ja teksti 'chain bridge' ovat rakennetyyppi, ei tyyli, joten tyyli null. Valmistuminen: infobox begin = 1840, complete = 1849; teksti: silta avattiin 1849. Silta räjäytettiin 18.1.1945 ja avattiin uudelleen 1949 ('It was rebuilt, and reopened in 1949'; sivu ei sano muotoa muutetun, joten jälleenrakennus = muutostyö: loppu pysyy 1849, vuosi kenttään jalleenrakennettu; KK 17.41); purettu null koska silta on käytössä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Parlamenttitalo",
