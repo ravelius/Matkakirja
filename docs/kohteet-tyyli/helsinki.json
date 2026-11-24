@@ -159,7 +159,7 @@
       "tyyli": "uusvenalainen",
       "ala": null,
       "tyyli2": null,
-      "muotokieli": "klassinen",
+      "muotokieli": "bysantti",
       "valmistui": {
         "alku": 1862,
         "loppu": 1868,
@@ -218,7 +218,7 @@
       "muotokieli": null,
       "valmistui": {
         "alku": 1748,
-        "loppu": null,
+        "loppu": 1854,
         "tarkkuus": "väli"
       },
       "purettu": null,
@@ -230,13 +230,13 @@
           "itsenainen": false,
           "kohdat": [
             "Construction of the fortress began in 1748 under the Swedish Crown",
-            "Sveaborg remained in an incomplete state"
+            "Suomenlinna Church, built in 1854"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: infoboxissa ei tyylirivia. Teksti kuvaa 'bastion fortress' ja 'the star fort style of fortifications' (linnoitustyyppi, ei arkkitehtuurityyli) sekä 'baroque cityscape composition of the overall plan' ja 'a baroque square on Iso Mustasaari' (suunnitelman kaupunkikuva); koko kohteelle ei nimetä yhtä arkkitehtuurityyliä, joten tyyli on null. Valmistuminen: rakentaminen alkoi tammikuussa 1748; nopea rakennusvaihe päättyi 1757; Gustavssvärdin linnoitukset valmistuivat 1751 ja Vargön 1754; sivun mukaan linnoitus oli keskeneräinen vielä 1788. Koko kompleksille ei anneta yhtä valmistumisvuotta, joten loppu on null. Kompleksi (KK:N PÄÄTÖS 13.48): alku = vanhimman nimetyn vaiheen alku, loppu = viimeisen nimetyn päärakennuksen tai siiven valmistuminen. Loppu null: sivu ei nimeä viimeisen päärakennuksen valmistumisvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: infoboxissa ei tyylirivia. Teksti kuvaa 'bastion fortress' ja 'the star fort style of fortifications' (linnoitustyyppi, ei arkkitehtuurityyli) sekä 'baroque cityscape composition of the overall plan' ja 'a baroque square on Iso Mustasaari' (suunnitelman kaupunkikuva); koko kohteelle ei nimetä yhtä arkkitehtuurityyliä, joten tyyli on null. Valmistuminen: rakentaminen alkoi tammikuussa 1748; nopea rakennusvaihe päättyi 1757; Gustavssvärdin linnoitukset valmistuivat 1751 ja Vargön 1754; sivun mukaan linnoitus oli keskeneräinen vielä 1788. Kompleksi (KK:N PÄÄTÖS 13.48 ja 14.51): alku = vanhimman nimetyn vaiheen alku, loppu = lähteen nimeämän viimeisen uuden päärakennuksen tai siiven valmistuminen; muutostyö, kunnostus tai käyttötarkoituksen vaihto ei ole loppu. Alku 1748 = rakentamisen alku (tammikuu 1748, Ehrensvärdin suunnitelma); loppu 1854 = Suomenlinnan kirkko ('Suomenlinna Church, built in 1854'), viimeinen lähteen nimeämä linnoituksen päärakennus vuosiluvulla; linnoitusosista viimeinen nimetty on Vargön päälinnoitukset 1754 (Gustavssvärdin 1751 aiempi). Päärakennus = itsenäinen rakennus tai siipi, jossa kohteen pääkäyttö tai joka on sen maamerkki (KK:N PÄÄTÖS 14.56); kirkko 1854 on päärakennus. Koulurakennus 1908 (nyt hostelli) ja huoltotunneli 1982 ovat apurakennus ja infrastruktuuri, joita ei lasketa loppuun; 1915 alkanut Krepost Sveaborg -puolustusjärjestelmä on linnoitusrengas Helsingin ympärillä, ei saaren päärakennus. Nopea rakennusvaihe päättyi 1757, ja linnoitus oli sivun mukaan keskeneräinen vielä 1788, joten tarkkuus on väli. Venäjän ajan rakennusohjelmalle (kasarmit, telakka) sivu ei anna vuosia. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     }
   ]
 }
