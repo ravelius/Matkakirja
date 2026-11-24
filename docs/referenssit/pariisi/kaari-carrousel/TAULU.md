@@ -16,10 +16,10 @@ Suoja: vapaa (1806–08 rakennettu julkinen monumentti, tekijät Percier & Fonta
 ## Mitat
 - korkeus (runko, ilman kvadrigaa): 14.6 m — A: fr-lähde (Joanne 1863, Paris illustré s. 88–89, fr.wikipedia haettu 24.11.2026) ja k1-suhde (korkeus/leveys 588/780 px = 0,754 vs 14,6/19,5 = 0,749)
 - leveys (pohja): 18.3 m — katastri (NR 24.11.2026; kaaren pohja, paikka 48.861728 2.332909, läpikulku 115,6°)
-- leveys (fr-lähde, vertailu): 19.5 m — L: fr-lähde (Joanne 1863, Paris illustré s. 88–89; fr.wikipedia haettu 24.11.2026); ei käytetä kortin vertailuun
+- leveys (fr-lähde, vertailu): 19.5 m — L: fr-lähde (Joanne 1863, Paris illustré s. 88–89; fr.wikipedia haettu 24.11.2026); ei käytetä kortin vertailuun; ero katastrin 18,3 m:iin (1,2 m) on selittämätön: katastri on kaaren pohja, fr-lähde ei kerro mistä kohdasta leveys on mitattu; korkeudet ja suhteet lasketaan fr-korkeudesta 14,6 m
 - syvyys (pohja): 6.9 m — katastri (NR 24.11.2026; sama mittaus kuin leveys)
 - syvyys (fr-lähde, vertailu): 6.7 m — L: fr-lähde (Joanne 1863); vertailu
-- kokonaiskorkeus kvadrigan kanssa: 17 m — A: laskettu k1:stä (maasta kvadrigan huippuun 678 px / leveys 780 px = 0,869 × 19,5 m); ±1 m; päivitetään NR:n valokuvasuhteesta myöhemmin (KK 08.47)
+- kokonaiskorkeus kvadrigan kanssa: 18 m — A: ±1 m. Kuvasta k1 korkeussuhde 17,5 m (maa y 990, attikan yläreuna y 420 = 570 px = 14,6 m, keskihahmon pää y 305 = 685 px; 685/570 × 14,6) ja kuvasta k6 18,5 m (attikan korkeus 242 px, pää 366 px attikan yläreunan yläpuolella; nojaa attikan 2,6 m:iin, jolle ei ole lähdettä); valittu 18,0 (OSM height 18 ei ole mittaus). Mittaus: NR 24.11.2026; SK tarkisti 24.11.2026 (KK 08.47: päivitetään valokuvasuhteesta). Aiempi 17 m laski korkeuden fr-lähteen leveydestä 19,5 m, jonka k1 vahvisti vain korkeussuhteella
 - pääaukon korkeus (holvin sulkukiveen): 9 m — L: Joanne 1863 'près de neuf mètres sous clef'
 - pääaukon leveys: 4.45 m — L: Joanne 1863
 - sivuaukon korkeus: 5.3 m — L: Joanne 1863
