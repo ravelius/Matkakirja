@@ -45,8 +45,33 @@
       "pakollinen": false
     }
   ],
-  "mitat": [],
-  "varit": [],
+  "mitat": [
+    {
+      "nimi": "etäisyys pelipaikasta Café de Floren kulmaan (rue Saint-Benoît)",
+      "arvo": 98,
+      "yksikko": "m",
+      "lahde": "A: laskettu Commonsin GPS-pisteistä (k3 48.854078 2.332663; suunta 297°)"
+    },
+    {
+      "nimi": "etäisyys pelipaikasta kadun numeroon 155",
+      "arvo": 99,
+      "yksikko": "m",
+      "lahde": "A: laskettu k5:n GPS-pisteestä (48.853999 2.332599; suunta 291°)"
+    },
+    {
+      "nimi": "etäisyys pelipaikasta Brasserie Lippin ja Armani Caffèn julkisivuun",
+      "arvo": 119,
+      "yksikko": "m",
+      "lahde": "A: laskettu k6:n GPS-pisteestä (48.854035 2.332320; suunta 289°)"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "asfaltti",
+      "srgb": "#7a7f83",
+      "lahde": "A: otos k1:n ajoradasta (hämärä, talvi; kuiva asfaltti)"
+    }
+  ],
   "kuluma": [
     "asfaltin korjaussaumat ja kaistamaalin kuluma (k1, k2)"
   ],
@@ -54,6 +79,10 @@
     {
       "saanto": "terassit ja markiisit kahvilajulkisivun edessä, pysäköinti kadun reunalla, plataanit jalkakäytävän reunassa",
       "lahde": "A: k1, k2, k3, k6"
+    },
+    {
+      "saanto": "länteen katsottaessa (280°) kuvassa on haussmannilaisia taloja molemmin puolin ja kadun päässä markiisikahvilat (Café de Floren, no. 155:n ja Brasserie Lippin kuvauspisteet 98–119 m päässä 289–297° suunnassa; kummallekaan puolelle ei kiinnitetä); vasemmalla puistoaita ja kirkkomainen rakennus (k1); k2 vastaava itään (100°)",
+      "lahde": "A: k1, k2, k3, k5, k6 ja GPS-laskenta"
     }
   ],
   "kuvat": [
@@ -154,9 +183,9 @@
     }
   ],
   "pelipaikka": {
-    "lat": 48.8538,
-    "lon": 2.333,
-    "suunta": 100,
+    "lat": 48.85368,
+    "lon": 2.33386,
+    "suunta": 280,
     "nousu": 0,
     "silma": 1.6
   },
@@ -166,8 +195,8 @@
     "vari": {}
   },
   "ei_tiedeta": [
-    "valokuvien kuvaussuunta (Commonsissa vain piste, ei suuntaa); k1 ja k2 ovat lähes samasta pisteestä, kumpi katsoo itään ja kumpi länteen ratkeaa vasta kuvista",
-    "pelipaikan suunta 100° vai 280° vastaa k1:tä ja k2:ta (verrataan rinnakkaiskuvista); pelipaikka (48.8538 2.3330) on n. 65 m länteen k1/k2:n pisteestä (48.85368 2.33386), siirto vaatii uuden pelikuvan (Tarkastaja H1)",
+    "Commonsissa vain piste, ei kuvaussuuntaa; suunnat päätelty kuvista: k1 katsoo länteen (280°), k2 itään (100°); perusteena k1:n vasemmalla aidattu puisto ja kivirakennus (kirkko, tunnistusta ei varmistettu), valo (aurinko matalalla lounaassa valaisee oikean puolen julkisivut k1:ssä, vasemman k2:ssa) ja k3/k5/k6:n GPS-pisteet 98–119 m länsi-luoteeseen",
+    "pelipaikan siirto pisteeseen 48.85368 2.33386, suunta 280° (KK 24.11.2026 08.46): pelikuva ja K8 tarkistetaan uudelleen siirron jälkeen",
     "Panoramaxin kuvia ei haettu"
   ],
   "hyvaksytty": null

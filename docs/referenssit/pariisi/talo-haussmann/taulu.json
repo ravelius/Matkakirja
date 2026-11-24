@@ -10,7 +10,7 @@
       "pakollinen": true
     },
     {
-      "teksti": "takorautaiset parvekekaiteet joka ikkunassa; usein jatkuva parvekenauha 2. ja 5. kerroksessa (k1, k2, k3; k5:ssä vain yksittäisiä), muissa kerroksissa ranskalaisia parvekkeita",
+      "teksti": "valurautaiset parvekekaiteet joka ikkunassa; usein jatkuva parvekenauha 2. ja 5. kerroksessa (k1, k2, k3; k5:ssä vain yksittäisiä), muissa kerroksissa ranskalaisia parvekkeita",
       "etaisyys_m": 30,
       "pakollinen": true
     },
@@ -171,7 +171,7 @@
     {
       "id": "k5",
       "tiedosto": "k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg",
-      "rooli": "sivulta",
+      "rooli": "edestä",
       "tiedosto_commons": "File:Paris 75007 Boulevard Saint-Germain no 226 facade 01a.jpg",
       "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_75007_Boulevard_Saint-Germain_no_226_facade_01a.jpg",
       "tekija": "Jirnov",
@@ -198,5 +198,5 @@
     "räystään ulkonema metreinä",
     "kiven ja sinkin todelliset sävyt: valokuvien sää vaihtelee"
   ],
-  "hyvaksytty": null
+  "hyvaksytty": "KK 24.11.2026"
 }

@@ -1,6 +1,6 @@
 # TAULU: pariisi/kaari-carrousel — Carrousel-riemukaari (Arc de triomphe du Carrousel)
 
-Suoja: vapaa (1806–08 rakennettu julkinen monumentti, tekijät Percier & Fontaine ja Bosio kuolleet yli 70 v sitten); suojeltu historiallinen monumentti (Mérimée PA00085992 vain Wikidatan mukaan, itse tietuetta ei luettu: robots.txt estää) · hyväksytty: EI VIELÄ
+Suoja: vapaa (1806–08 rakennettu julkinen monumentti, tekijät Percier & Fontaine ja Bosio kuolleet yli 70 v sitten); suojeltu historiallinen monumentti (Mérimée PA00085992 vain Wikidatan mukaan, itse tietuetta ei luettu: robots.txt estää) · hyväksytty: KK 
 
 ## Tuntomerkit
 - kolme holviaukkoa pääjulkisivulla: keskimmäinen korkeampi ja leveämpi, sivuaukot matalammat; kylkeen yksi aukko (30 m, pakollinen)
@@ -15,9 +15,11 @@ Suoja: vapaa (1806–08 rakennettu julkinen monumentti, tekijät Percier & Fonta
 
 ## Mitat
 - korkeus (runko, ilman kvadrigaa): 14.6 m — A: fr-lähde (Joanne 1863, Paris illustré s. 88–89, fr.wikipedia haettu 24.11.2026) ja k1-suhde (korkeus/leveys 588/780 px = 0,754 vs 14,6/19,5 = 0,749)
-- leveys: 19.5 m — A: sama kuin yllä
-- syvyys: 6.7 m — L: fr-lähde (Joanne 1863); ei tarkistettu valokuvasta
-- kokonaiskorkeus kvadrigan kanssa: 17 m — A: laskettu k1:stä (maasta kvadrigan huippuun 678 px / leveys 780 px = 0,869 × 19,5 m); ±1 m
+- leveys (pohja): 18.3 m — katastri (NR 24.11.2026; kaaren pohja, paikka 48.861728 2.332909, läpikulku 115,6°)
+- leveys (fr-lähde, vertailu): 19.5 m — L: fr-lähde (Joanne 1863, Paris illustré s. 88–89; fr.wikipedia haettu 24.11.2026); ei käytetä kortin vertailuun
+- syvyys (pohja): 6.9 m — katastri (NR 24.11.2026; sama mittaus kuin leveys)
+- syvyys (fr-lähde, vertailu): 6.7 m — L: fr-lähde (Joanne 1863); vertailu
+- kokonaiskorkeus kvadrigan kanssa: 17 m — A: laskettu k1:stä (maasta kvadrigan huippuun 678 px / leveys 780 px = 0,869 × 19,5 m); ±1 m; päivitetään NR:n valokuvasuhteesta myöhemmin (KK 08.47)
 - pääaukon korkeus (holvin sulkukiveen): 9 m — L: Joanne 1863 'près de neuf mètres sous clef'
 - pääaukon leveys: 4.45 m — L: Joanne 1863
 - sivuaukon korkeus: 5.3 m — L: Joanne 1863

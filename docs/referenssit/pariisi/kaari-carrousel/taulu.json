@@ -59,23 +59,35 @@
       "kortti_avain": "korkeus"
     },
     {
-      "nimi": "leveys",
-      "arvo": 19.5,
+      "nimi": "leveys (pohja)",
+      "arvo": 18.3,
       "yksikko": "m",
-      "lahde": "A: sama kuin yllä",
+      "lahde": "katastri (NR 24.11.2026; kaaren pohja, paikka 48.861728 2.332909, läpikulku 115,6°)",
       "kortti_avain": "leveys"
     },
     {
-      "nimi": "syvyys",
+      "nimi": "leveys (fr-lähde, vertailu)",
+      "arvo": 19.5,
+      "yksikko": "m",
+      "lahde": "L: fr-lähde (Joanne 1863, Paris illustré s. 88–89; fr.wikipedia haettu 24.11.2026); ei käytetä kortin vertailuun"
+    },
+    {
+      "nimi": "syvyys (pohja)",
+      "arvo": 6.9,
+      "yksikko": "m",
+      "lahde": "katastri (NR 24.11.2026; sama mittaus kuin leveys)"
+    },
+    {
+      "nimi": "syvyys (fr-lähde, vertailu)",
       "arvo": 6.7,
       "yksikko": "m",
-      "lahde": "L: fr-lähde (Joanne 1863); ei tarkistettu valokuvasta"
+      "lahde": "L: fr-lähde (Joanne 1863); vertailu"
     },
     {
       "nimi": "kokonaiskorkeus kvadrigan kanssa",
       "arvo": 17,
       "yksikko": "m",
-      "lahde": "A: laskettu k1:stä (maasta kvadrigan huippuun 678 px / leveys 780 px = 0,869 × 19,5 m); ±1 m"
+      "lahde": "A: laskettu k1:stä (maasta kvadrigan huippuun 678 px / leveys 780 px = 0,869 × 19,5 m); ±1 m; päivitetään NR:n valokuvasuhteesta myöhemmin (KK 08.47)"
     },
     {
       "nimi": "pääaukon korkeus (holvin sulkukiveen)",
@@ -278,5 +290,5 @@
     "marmorin ja kiven todellinen sävy: kuvissa kultainen iltavalo ja varjot",
     "attikan patsaat ovat nykyisiä kopioita (2024, Louvren sivu); alkuperäisten tarkkaa asua ei tarkistettu"
   ],
-  "hyvaksytty": null
+  "hyvaksytty": "KK 24.11.2026"
 }

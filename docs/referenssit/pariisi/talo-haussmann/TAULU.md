@@ -1,10 +1,10 @@
 # TAULU: pariisi/talo-haussmann — Haussmannin kivitalo (immeuble haussmannien)
 
-Suoja: vapaa (rakennustyyppi, ei yksittäinen teos; valokuvien kohteet 1800-luvun taloja) · hyväksytty: EI VIELÄ
+Suoja: vapaa (rakennustyyppi, ei yksittäinen teos; valokuvien kohteet 1800-luvun taloja) · hyväksytty: KK 
 
 ## Tuntomerkit
 - julkisivu hakattua vaaleaa kalkkikiveä, tasainen kattolinja ja samat kerrosviivat naapuritaloihin nähden (30 m, pakollinen)
-- takorautaiset parvekekaiteet joka ikkunassa; usein jatkuva parvekenauha 2. ja 5. kerroksessa (k1, k2, k3; k5:ssä vain yksittäisiä), muissa kerroksissa ranskalaisia parvekkeita (30 m, pakollinen)
+- valurautaiset parvekekaiteet joka ikkunassa; usein jatkuva parvekenauha 2. ja 5. kerroksessa (k1, k2, k3; k5:ssä vain yksittäisiä), muissa kerroksissa ranskalaisia parvekkeita (30 m, pakollinen)
 - katossa mansardi: kallistettu sinkki- tai liuskekatto (noin 45°) ja ullakkokerroksen ikkunat kattolyhdyissä (30 m, pakollinen)
 - ikkunat korkeita, kapeita ja pystysuoria; avautuvat ranskalaiseen parvekkeeseen; vaaleat luukut tai verhot (10 m, pakollinen)
 - katutasossa kauppa tai ovi: kivipilarit, leveä ikkuna-aukko; ajoportti (porte cochère) on kaareva kivikehys, kaksoispuuovi ja talonumero laatassa (k4, k5) (10 m)
@@ -37,7 +37,7 @@ Suoja: vapaa (rakennustyyppi, ei yksittäinen teos; valokuvien kohteet 1800-luvu
 - k2 (yleiskuva): Gary Todd from Xinzheng, China · CC0 · https://commons.wikimedia.org/wiki/File:Haussmannian_building_(28285608446).jpg
 - k3 (edestä): Dale Cruse from San Francisco, CA, USA · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Immeuble_haussmannien_(34321494015).jpg
 - k4 (yksityiskohta): Dinkum · CC0 · https://commons.wikimedia.org/wiki/File:Porte_coch%C3%A8re_boulevard_Saint-Germain.jpg
-- k5 (sivulta): Jirnov · Public domain · https://commons.wikimedia.org/wiki/File:Paris_75007_Boulevard_Saint-Germain_no_226_facade_01a.jpg
+- k5 (edestä): Jirnov · Public domain · https://commons.wikimedia.org/wiki/File:Paris_75007_Boulevard_Saint-Germain_no_226_facade_01a.jpg
 
 ## Ei tiedetä
 - kerroskorkeudet metreinä: lähteistä puuttuvat; valokuvista ei mitattu, koska kuvat ovat rajattuja (katto tai kauppa leikkautuu) ja kulma vääristää
