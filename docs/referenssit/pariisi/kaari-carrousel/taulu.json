@@ -1,0 +1,294 @@
+{
+  "taso": "pariisi",
+  "laji": "kaari-carrousel",
+  "nimi": "Carrousel-riemukaari (Arc de triomphe du Carrousel)",
+  "suoja": "vapaa (1806–08 rakennettu julkinen monumentti, tekijät Percier & Fontaine ja Bosio kuolleet yli 70 v sitten); suojeltu historiallinen monumentti (Mérimée PA00085992 vain Wikidatan mukaan, itse tietuetta ei luettu: robots.txt estää)",
+  "tuntomerkit": [
+    {
+      "teksti": "kolme holviaukkoa pääjulkisivulla: keskimmäinen korkeampi ja leveämpi, sivuaukot matalammat; kylkeen yksi aukko",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kahdeksan vapaasti seisovaa korinttilaista pylvästä (4 + 4), runko punertavaa marmoria, kapiteeli ja jalka vihertävää patinaa",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kvadriga kaaren päällä: vaunut ja neljä hevosta vihertynyttä pronssia, keskellä vihreä hahmo ja reunoilla kaksi kullattua siivekästä hahmoa (k1, k6)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "attikassa kahdeksan kivipatsasta (sotilashahmot) pylväiden yläpuolella, välissä kirjoituslaatta ja kohokuvia",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kohokuvat holvien ja sivuaukkojen yläpuolella (kuusi, fr-lähde)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "vaalea lämmin beige kivi; ylälistan alla punertava marmorifriisi (k1)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "kaaren keskiaukon läpi näkyy Louvren pihan lasipyramidi pienenä (k1, kuvaussuunta Tuileries'n puutarhasta)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "vahvasti jäsennelty ylälista (kornissi) ja hammaslista kaikkien kolmen osan päällä",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "holvien katto kassetoitu (sisäkkäiset neliökentät, keskellä kohokuva ja ruusukkeet) (k5)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "korkeus (runko, ilman kvadrigaa)",
+      "arvo": 14.6,
+      "yksikko": "m",
+      "lahde": "A: fr-lähde (Joanne 1863, Paris illustré s. 88–89, fr.wikipedia haettu 24.11.2026) ja k1-suhde (korkeus/leveys 588/780 px = 0,754 vs 14,6/19,5 = 0,749)",
+      "kortti_avain": "korkeus"
+    },
+    {
+      "nimi": "leveys (pohja)",
+      "arvo": 18.3,
+      "yksikko": "m",
+      "lahde": "katastri (NR 24.11.2026; kaaren pohja, paikka 48.861728 2.332909, läpikulku 115,6°)",
+      "kortti_avain": "leveys"
+    },
+    {
+      "nimi": "leveys (fr-lähde, vertailu)",
+      "arvo": 19.5,
+      "yksikko": "m",
+      "lahde": "L: fr-lähde (Joanne 1863, Paris illustré s. 88–89; fr.wikipedia haettu 24.11.2026); ei käytetä kortin vertailuun"
+    },
+    {
+      "nimi": "syvyys (pohja)",
+      "arvo": 6.9,
+      "yksikko": "m",
+      "lahde": "katastri (NR 24.11.2026; sama mittaus kuin leveys)"
+    },
+    {
+      "nimi": "syvyys (fr-lähde, vertailu)",
+      "arvo": 6.7,
+      "yksikko": "m",
+      "lahde": "L: fr-lähde (Joanne 1863); vertailu"
+    },
+    {
+      "nimi": "kokonaiskorkeus kvadrigan kanssa",
+      "arvo": 17,
+      "yksikko": "m",
+      "lahde": "A: laskettu k1:stä (maasta kvadrigan huippuun 678 px / leveys 780 px = 0,869 × 19,5 m); ±1 m; päivitetään NR:n valokuvasuhteesta myöhemmin (KK 08.47)"
+    },
+    {
+      "nimi": "pääaukon korkeus (holvin sulkukiveen)",
+      "arvo": 9,
+      "yksikko": "m",
+      "lahde": "L: Joanne 1863 'près de neuf mètres sous clef'"
+    },
+    {
+      "nimi": "pääaukon leveys",
+      "arvo": 4.45,
+      "yksikko": "m",
+      "lahde": "L: Joanne 1863"
+    },
+    {
+      "nimi": "sivuaukon korkeus",
+      "arvo": 5.3,
+      "yksikko": "m",
+      "lahde": "L: Joanne 1863"
+    },
+    {
+      "nimi": "sivuaukon leveys",
+      "arvo": 2.7,
+      "yksikko": "m",
+      "lahde": "L: Joanne 1863"
+    },
+    {
+      "nimi": "pylväiden lukumäärä",
+      "arvo": 8,
+      "yksikko": "kpl",
+      "lahde": "A: k1, k2 (4 + 4); Louvren sivu vahvistaa kahdeksan"
+    },
+    {
+      "nimi": "patsaiden lukumäärä attikassa",
+      "arvo": 8,
+      "yksikko": "kpl",
+      "lahde": "L: Louvren restaurointisivu (haettu 24.11.2026)"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "kivi (julkisivu, auringossa)",
+      "srgb": "#dfc894",
+      "lahde": "A: otos k1:stä (kultainen iltavalo lämmittää; varjossa harmaampi ja tummempi)"
+    },
+    {
+      "nimi": "punertava marmorifriisi",
+      "srgb": "#ac7a48",
+      "lahde": "A: otos k1:n ylälistan alta"
+    },
+    {
+      "nimi": "pylväs (punertava marmori, vaaleanpunertavat suonet)",
+      "srgb": "#c9ac78",
+      "lahde": "A: otos k1:stä sekoittuu viereiseen kiveen; todellisuudessa punertavampi (fr-lähde: punainen Languedoc-marmori, Louvren sivu: pinkki marmori)"
+    },
+    {
+      "nimi": "patina (pylvään jalka)",
+      "srgb": "#949e77",
+      "lahde": "A: otos k1:stä"
+    },
+    {
+      "nimi": "kvadrigan siivekkäät hahmot (kullattu)",
+      "srgb": "#b27d38",
+      "lahde": "A: otos k1:stä; k6 vahvistaa kullan reunahahmoissa"
+    },
+    {
+      "nimi": "kvadrigan hevoset ja keskihahmo (patinoitu pronssi)",
+      "srgb": "#51634e",
+      "lahde": "A: otos k1:stä; k6 vahvistaa vihertyneen pronssin"
+    }
+  ],
+  "kuluma": [
+    "kivi tummunut nokisesti kornissien ja pylväiden alapuolelta (k1)",
+    "vihreä patina pylväiden jaloissa ja kapiteeleissa",
+    "pronssi vihertynyt, vain reunahahmojen kulta kiiltää (k1, k6)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "Louvren Cour du Carrousel'n ja Tuileries'n puutarhan välissä, itäisessä päässä; kolme aukkoa avautuu itä-länsi-akselille",
+      "lahde": "A: k1, k2 (keskiaukon läpi näkyy Louvren pyramidi)"
+    },
+    {
+      "saanto": "vapaasti seisova, ympärillä tyhjää soraa ja kiveystä, ei rakennuksia kiinni",
+      "lahde": "A: k1, k3"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-the-arch-from-the-jardin-des-tuileries-paris-23-.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:The Arch from the Jardin des Tuileries, Paris 23 August 2016.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:The_Arch_from_the_Jardin_des_Tuileries,_Paris_23_August_2016.jpg",
+      "tekija": "Guilhem Vellut from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-24",
+      "sha256": "5c14bccf6a40fb783bb7aafb35755f387916db8ac596c339112a84085d7f067a",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-louvre-rudloff-16.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Louvre Rudloff 16.JPG",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Louvre_Rudloff_16.JPG",
+      "tekija": "Pierre Rudloff",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-24",
+      "sha256": "4771d20d2b641a870d445651efc29efa7bdc19172534ba6d182d463fbb71509c",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-arc-de-triomphe-du-carrousel-september-1-2012.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Arc de Triomphe du Carrousel September 1, 2012.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_du_Carrousel_September_1,_2012.jpg",
+      "tekija": "Marko Kudjerski from Toronto, Canada",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-24",
+      "sha256": "a6ae5ac797c91838b9e3ad33908e0c1fb61addb7ecf1d1e6a2e3d7dd6883b427",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k4",
+      "tiedosto": "k4-arc-triomphe-carrousel-vu-de-dessous.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Arc Triomphe Carrousel vu de dessous.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Arc_Triomphe_Carrousel_vu_de_dessous.jpg",
+      "tekija": "Jebulon",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-24",
+      "sha256": "fe416150fe3096fa6177ba882446c6c5b66eef511677d3e8c5c527bfc7d43906",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1073
+    },
+    {
+      "id": "k5",
+      "tiedosto": "k5-vo-te-arc-triomphe-carrousel.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Voûte arc triomphe carrousel.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Vo%C3%BBte_arc_triomphe_carrousel.jpg",
+      "tekija": "Jebulon",
+      "lisenssi": "Public domain",
+      "haettu": "2026-11-24",
+      "sha256": "fcd39762bea4023696f0f15f62bce06dc6ce4efbb870140f0b327c4c5ac468ae",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1047
+    },
+    {
+      "id": "k6",
+      "tiedosto": "k6-upper-part-of-arc-de-triomphe-du-carrousel.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Upper part of Arc de triomphe du Carrousel.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Upper_part_of_Arc_de_triomphe_du_Carrousel.jpg",
+      "tekija": "PierreSelim",
+      "lisenssi": "CC BY 3.0",
+      "haettu": "2026-11-24",
+      "sha256": "c13652267972021e0f8a1e12d379c0c275ff2a6445cf361c400effcb8dbcaf11",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 806
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "kaari-carrousel",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "ensisijainen mittalähde puuttuu: Mérimée PA00085992 ja data.culture.gouv.fr estävät robots.txt:llä (ei kierretä)",
+    "en-lähteen luvut 19 × 23 × 7,3 m hylätty (kuollut sivu, leveys ei täsmää k1-suhteeseen)",
+    "kvadrigan tarkka korkeus ja aukkojen mitat vain yhdestä vanhasta lähteestä (1863)",
+    "marmorin ja kiven todellinen sävy: kuvissa kultainen iltavalo ja varjot",
+    "attikan patsaat ovat nykyisiä kopioita (2024, Louvren sivu); alkuperäisten tarkkaa asua ei tarkistettu"
+  ],
+  "hyvaksytty": "KK 24.11.2026"
+}
