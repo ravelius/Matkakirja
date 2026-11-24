@@ -25,7 +25,7 @@ Suoja: vapaa (katukuva; kuvissa ihmisiä ja ajoneuvoja, pelissä ei) · hyväksy
 
 ## Sijoitus
 - terassit ja markiisit kahvilajulkisivun edessä, pysäköinti kadun reunalla, plataanit jalkakäytävän reunassa — A: k1, k2, k3, k6
-- länteen katsottaessa (280°) kuvassa on haussmannilaisia taloja molemmin puolin ja kadun päässä markiisikahvilat (Café de Floren, no. 155:n ja Brasserie Lippin kuvauspisteet 98–119 m päässä 289–297° suunnassa; kummallekaan puolelle ei kiinnitetä); vasemmalla puistoaita ja kirkkomainen rakennus (k1); k2 vastaava itään (100°) — A: k1, k2, k3, k5, k6 ja GPS-laskenta
+- länteen katsottaessa (280°, k2) kuvassa on haussmannilaisia taloja molemmin puolin ja kadun päässä markiisikahvilat (Café de Floren, no. 155:n ja Brasserie Lippin kuvauspisteet 98–119 m päässä 289–297° suunnassa; kummallekaan puolelle ei kiinnitetä); itään katsottaessa (100°, k1) vasemmalla (pohjoinen) aidattu puisto ja kivirakennus (Saint-Germain-des-Prés'n kirkon puoli) — A: k1, k2, k3, k5, k6, GPS-laskenta ja kartta (fr.wikipedia-rajapinta 24.11.2026)
 
 ## Valokuvat
 - k1 (yleiskuva): Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Boulevard_Saint_Germain_-_Paris_VI_(FR75)_-_2022-01-15_-_1.jpg
@@ -35,8 +35,10 @@ Suoja: vapaa (katukuva; kuvissa ihmisiä ja ajoneuvoja, pelissä ei) · hyväksy
 - k6 (kadulla-30): Alessio Bragadini from Milan, Italy · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Armani_Caff%C3%A8_and_Brasserie_Lipp,_Paris_9_August_2007.jpg
 
 ## Ei tiedetä
-- Commonsissa vain piste, ei kuvaussuuntaa; suunnat päätelty kuvista: k1 katsoo länteen (280°), k2 itään (100°); perusteena k1:n vasemmalla aidattu puisto ja kivirakennus (kirkko, tunnistusta ei varmistettu), valo (aurinko matalalla lounaassa valaisee oikean puolen julkisivut k1:ssä, vasemman k2:ssa) ja k3/k5/k6:n GPS-pisteet 98–119 m länsi-luoteeseen
-- pelipaikan siirto pisteeseen 48.85368 2.33386, suunta 280° (KK 24.11.2026 08.46): pelikuva ja K8 tarkistetaan uudelleen siirron jälkeen
+- Commonsissa vain piste, ei kuvaussuuntaa; suunnat päätelty kartasta ja kuvista (KK 24.11.2026 08.53): k1 katsoo itään (100°), k2 länteen (280°)
+- perusteet: (1) kartta (fr.wikipedia-rajapinta oven kautta, haettu 24.11.2026): Saint-Germain-des-Prés'n kirkko (Abbaye de Saint-Germain-des-Prés) 48.853924 2.334538 on k1:n pisteestä (48.853683 2.333861) 27 m pohjoiseen ja 49 m itään, kun kadun keskilinja samalla kohdalla on noin 48.85361, eli kirkko on bulevardin pohjoispuolella; (2) k1:n vasemmalla aidattu puisto ja vanha kivirakennus: vasen = pohjoinen vain itään katsottaessa; (3) valo: k1:n horisontti kalpea ja vasemman puolen latvat auringossa (aurinko takana lounaassa), k2:n horisontti oranssi (kohti auringonlaskua, länsi)
+- kirkon ja puistikon tunnistus kuvasta k1 on päätelty sijainnista, ei luettu kyltistä
+- pelipaikan siirto pisteeseen 48.85368 2.33386, suunta 280° (KK 24.11.2026 08.46): vertailupari 280°:lle on k2, ei k1; pelikuva ja K8 tarkistetaan uudelleen siirron jälkeen
 - Panoramaxin kuvia ei haettu
 
 ## Pelipaikka
