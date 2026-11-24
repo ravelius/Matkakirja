@@ -18,8 +18,8 @@ SÄÄNNÖT:
 13. Käsin tehdyn paremman version palautus: mitä lisätään kirjastoon tai miksi ei. [P-261121-8]
 14. Kirjastoilla yksi kokonaissuunnitelma. Parannettu osa päivittyy kaikkiin kaupunkeihin; hyväksytyistä yöllä vertailu, selvä muutos omistajalle. Vartija: valintataulujen kultaiset testit. [P-261121-24] [P-261121-26] [P-261121-30] [P-261122-20]
 15. Kirjastoalueiden järjestys: talot ja katot maittain, puut ja puistot, äänimaisema. UI:n osat myöhemmin (nyt vain huononemisen esto); pelien runko Juoksupelin uudistuksessa. [P-261121-31] [P-261121-32]
-16. Samalla työllä myöhemmin muut näkymät (isoisän ajan muistot, historia 3D:nä): ihmisten asu, liike ja sijoittelu dataa; pulun näkymä = kameran liike + linssi; talojen vuodet (valmistui, purettu) dataan. [P-261123-12]
-17. Osan tunnus = rakennusosa ja muoto; tyylilaji, aikakausi, termi arkin kentät; tyylilaji tiedostona tyyliperheet/tyylilajit/; tarkistus testeinä. Uudelleenkäytön koe on seuraavan kohteen valmiin ehto. [P-261124-13] [P-261124-14]
+16. → aika-ja-ulkoasu 9 [P-261123-12]
+17. Osan tunnus = rakennusosa ja muoto; tyylilaji (muotokielen alla), aikakausi, termi arkin kentät, tyylilaji tiedostona tyyliperheet/tyylilajit/. Monistus S | L | J (johdettu_osasta, yksi porras) | U; ensin yksi malli, lisää vain tunnusosaan. Testein; uudelleenkäytön koe on seuraavan kohteen valmiin ehto. [P-261124-13] [P-261124-14] [P-261124-17]
 
 EI VIKA:
 - Natiivissa ei turvatilaa.
