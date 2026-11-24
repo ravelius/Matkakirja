@@ -30,3 +30,4 @@ EI VIKA:
 TEKOTAPA:
 - Linssien luettelo ja tila: docs/linssikatalogi.md.
 - Liike: kamera. Nappien ulkoasu: ui-pohjat. Aikajanalinssin oma musiikki: musiikki-ja-tehosteet.
+- Datalähteet: TerriaJS-palvelut [P-261124-31]
