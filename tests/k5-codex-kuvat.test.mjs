@@ -19,7 +19,6 @@ const valot = new Map(JSON.parse(tiedostot.get('kokoelmat/karttavalot.json')).al
 const KUVAT = [
   ['eiffel-torni', 'tarina-eiffel-torni-4-lustig-1200.jpg', 2],
   ['sainte-chapelle', 'tarina-sainte-chapelle-1-piha-1200.jpg', 0],
-  ['sainte-chapelle', 'tarina-sainte-chapelle-2-kaulanauha-valoisa-1200.jpg', 1],
   ['sainte-chapelle', 'tarina-sainte-chapelle-4-parlamentti-1200.jpg', 2],
   ['curie-1898', 'tarina-curie-1898-1-vaja-1200.jpg', 0],
   ['curie-1898', 'tarina-curie-1898-2-radiumtyo-1200.jpg', 1],
@@ -30,8 +29,8 @@ const KUVAT = [
   ['skandaali-vrain-lucas-kirjevaarennokset', 'tarina-vrain-lucas-2-kirjepino-1200.jpg', 0],   // aloituskuva (SK 23.11., KK 16.40)
 ];
 
-test('11 K-5-kuvaa on oikean noston listassa oikealla jaksopaikalla havainnekuvina', () => {
-  assert.equal(KUVAT.length, 11);
+test('10 K-5-kuvaa on oikean noston listassa oikealla jaksopaikalla havainnekuvina', () => {
+  assert.equal(KUVAT.length, 10);   // kaulanauha ei enää Codex-kuva: Taunayn kaiverrus (SK 24.11., KK 09.16)
   for (const [tunnus, tiedosto, paikka] of KUVAT) {
     const lista = valot.get(tunnus)?.nostokuvat;
     assert.ok(Array.isArray(lista), `${tunnus}: ei nostokuvia`);
@@ -49,7 +48,6 @@ test('selitteissä ei väitetä kuvaa aidoksi eikä mainita viitan väriä', () 
   for (const [tunnus, tiedosto] of KUVAT) {
     const k = valot.get(tunnus).nostokuvat.find((x) => x.osoite.endsWith(`/kuvat/${tiedosto}`));
     assert.doesNotMatch(k.lyhyt, /valokuv|kuvattu|\b1[5-9]\d\d\b/i, `${tiedosto}: ${k.lyhyt}`);
-    if (tiedosto.includes('kaulanauha')) assert.doesNotMatch(k.lyhyt + k.lahde, /viitta|punai|valkoi|harmaa/i);
   }
 });
 
@@ -61,7 +59,7 @@ test('selitteissä ei väitetä kuvaa aidoksi eikä mainita viitan väriä', () 
 const JAKSOT = [
   ['eiffel-torni', 4, 'lustig', /Lustig/],
   ['sainte-chapelle', 1, 'piha', /palatsin pihalla/],
-  ['sainte-chapelle', 3, 'kaulanauha', /Elokuussa 1784 kardinaali tapasi Versailles'n puistossa/],
+  ['sainte-chapelle', 2, 'kaulanauha', /jalokivikauppiaat tekivät timanttikaulanauhan/],   // Taunayn kaiverrus kaulanauhasta (KK 09.16)
   ['sainte-chapelle', 4, 'parlamentti', /Pariisin parlamentissa/],
   ['curie-1898', 1, 'vaja', /Curien vaja/],
   ['curie-1898', 3, 'radiumtyo', /eikä pitänyt sadetta, ja malmia kului tonneittain/],

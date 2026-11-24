@@ -807,6 +807,7 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-2-jakso2',
+        kuva: 'kaulanauha',
         teksti: '1770-luvulla jalokivikauppiaat tekivät timanttikaulanauhan. Marie Antoinette kieltäytyi '
           + 'ostamasta sitä, mutta huijari Jeanne de La Motte sai kardinaali de Rohanin uskomaan, että '
           + 'kuningatar halusi nauhan salaa.',
@@ -814,7 +815,6 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-3-jakso3',
-        kuva: 'kaulanauha',
         teksti: 'Elokuussa 1784 kardinaali tapasi Versailles\'n puistossa naisen, jonka hän luuli kuningattareksi. '
           + 'Alkuvuodesta 1785 hän sai nauhan kauppiailta ja luovutti sen Jeannelle. Kun kauppiaat pyysivät '
           + 'maksua, kuningatar vaati selvitystä, ja kardinaali pidätettiin.',
@@ -857,12 +857,12 @@ export const FOKUSKOHTEET_FRA = [
         korkeus: 800,
       },
       kaulanauha: {
-        osoite: 'https://media.matkakirja.app/kuvat/tarina-sainte-chapelle-2-kaulanauha-valoisa-1200.jpg',
-        laji: 'havainnekuva',
-        lyhyt: 'Kuja Versailles\'n puistossa, kaukana kaksi hahmoa',
-        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Kuja on havainnollistettu, ei pohjapiirroksen kopio; viitteinä Bosquet de la Reine (Wikimedia Commons, CC BY-SA 3.0) ja Château de Versailles',
-        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
-        lisenssi: 'Matkakirjan oma',
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-sainte-chapelle-2-kaulanauha-taunay-valoisa-1200.jpg',
+        laji: 'piirros',
+        lyhyt: 'Kuningattaren kaulanauha: Nicolas-Antoine Taunayn kaiverrus noin vuodelta 1786',
+        lahde: 'Nicolas-Antoine Taunay, noin 1786, Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), rajattu ja paperin väriselle pohjalle sijoitettu',
+        tekija: 'Nicolas-Antoine Taunay (Musée Carnavalet / Paris Musées)',
+        lisenssi: 'CC0',
         leveys: 1200,
         korkeus: 800,
       },
