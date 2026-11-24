@@ -495,12 +495,12 @@ export const FOKUSKOHTEET_FRA = [
      * Historian hetki `ranskan-vallankumous-bastilji-1789` (lehden sivu ja sen kartapiste) jää ennalleen.
      */
     otsikko: 'Linna, joka jaettiin kivinä',
-    aanikansio: 'bastilji/v1',
+    aanikansio: 'bastilji/v2',
     jaksot: [
       {
         osa: 'tapahtuma',
         kuva: 'loisto',
-        aanite: 'kertoja-1-otsikko-jakso2',
+        aanite: 'kertoja-1-jakso1',
         teksti: 'Bastilji rakennettiin 1300-luvun lopulla vartioimaan Pariisin itäistä porttia, ja siinä oli '
           + 'kahdeksan tornia. Myöhemmin siitä tuli valtionvankila. Kuningas saattoi lähettää sinne ihmisen '
           + 'kirjeellä, ilman oikeudenkäyntiä, ja linnasta tuli mielivallan symboli.',
@@ -931,11 +931,12 @@ export const FOKUSKOHTEET_FRA = [
     lahde: 'Matkakirjan oma teksti · lähteinä AIP, History.com, Science Museum Group, Paris.fr ja Institut Curie '
       + '(tarkistettu 18.11.2026).',
     otsikko: 'Vaja, jossa radium hohti',
-    aanikansio: 'curie/v2',
+    aanikansio: 'curie/v3',
     jaksot: [
       {
         osa: 'tapahtuma',
         kuva: 'vaja',
+        aanite: 'kertoja-1-jakso1',
         teksti: 'Curien vaja oli Pariisin fysiikan ja kemian koulun pihalla seissyt vaja, jossa Marie ja Pierre '
           + 'Curie eristivät radiumin. Se oli ennen ollut ruumiiden leikkelysali.',
       },

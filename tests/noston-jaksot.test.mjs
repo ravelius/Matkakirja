@@ -106,8 +106,8 @@ test('äänitteet: kansio ja jokaisella jaksolla oma äänite (Tuileries 17.11.2
   assert.deepEqual(virheet, []);
   // Bastilji: äänitetyt palat ennallaan (P-261120-3 M5); ÄÄ leikkaa otsikon ensimmäisestä otosta (bastilji/v2, L5-7).
   const b = NOSTOT.find((x) => x.id === 'bastilji').n;
-  assert.equal(b.aanikansio, 'bastilji/v1');
-  assert.deepEqual(b.jaksot.map((x) => x.aanite), ['kertoja-1-otsikko-jakso2', 'kertoja-2-jakso3', 'kertoja-3-jakso4', 'kertoja-4-jakso5']);
+  assert.equal(b.aanikansio, 'bastilji/v2');
+  assert.deepEqual(b.jaksot.map((x) => x.aanite), ['kertoja-1-jakso1', 'kertoja-2-jakso3', 'kertoja-3-jakso4', 'kertoja-4-jakso5']);
 });
 
 test('jaksojen määrä, osat, ääni ja pituudet', () => {

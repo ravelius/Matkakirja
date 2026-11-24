@@ -117,8 +117,8 @@ test('erät 1 ja 2 (17 jaksollista): neljä tai viisi jaksoa, pituus 700–1 000
   // M5: Tuileries'n vanha äänikansio (koe/v1) pois, uusi tekstin mukainen v2 (21.11.2026); Bastiljilla säilyy v1, ja äänitetyt palat ovat ennallaan.
   assert.equal(kaikki.find((x) => x.id === 'tuileries').aanikansio, 'tuileries/v2');
   const b = kaikki.find((x) => x.id === 'bastilji');
-  assert.equal(b.aanikansio, 'bastilji/v1');
-  assert.deepEqual(b.jaksot.map((x) => x.aanite), ['kertoja-1-otsikko-jakso2', 'kertoja-2-jakso3', 'kertoja-3-jakso4', 'kertoja-4-jakso5']);
+  assert.equal(b.aanikansio, 'bastilji/v2');
+  assert.deepEqual(b.jaksot.map((x) => x.aanite), ['kertoja-1-jakso1', 'kertoja-2-jakso3', 'kertoja-3-jakso4', 'kertoja-4-jakso5']);
   assert.equal(merkkeja(b.jaksot.map((x) => x.teksti).join('\n\n')), 915, 'Bastiljin äänitettyjen palojen yhteispituus muuttui');
   assert.ok(b.jaksot[0].teksti.startsWith('Bastilji rakennettiin 1300-luvun lopulla vartioimaan Pariisin itäistä porttia'));
   assert.ok(b.jaksot[2].teksti.startsWith('Purku alkoi jo samana iltana.'));
