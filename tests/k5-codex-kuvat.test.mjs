@@ -59,7 +59,7 @@ test('selitteissä ei väitetä kuvaa aidoksi eikä mainita viitan väriä', () 
 const JAKSOT = [
   ['eiffel-torni', 4, 'lustig', /Lustig/],
   ['sainte-chapelle', 1, 'piha', /palatsin pihalla/],
-  ['sainte-chapelle', 2, 'kaulanauha', /jalokivikauppiaat tekivät timanttikaulanauhan/],   // Taunayn kaiverrus kaulanauhasta (KK 09.16)
+  ['sainte-chapelle', [2, 3], 'kaulanauha', /jalokivikauppiaat tekivät timanttikaulanauhan/],   // Taunayn kaiverrus kaulanauhasta; sama kuva jaksoilla 2 ja 3, koska kuvaton jakso näyttäisi paikkamerkin (KK 09.16, 24.11. klo 09.3x)
   ['sainte-chapelle', 4, 'parlamentti', /Pariisin parlamentissa/],
   ['curie-1898', 1, 'vaja', /Curien vaja/],
   ['curie-1898', 3, 'radiumtyo', /eikä pitänyt sadetta, ja malmia kului tonneittain/],
@@ -87,8 +87,9 @@ test('jokainen kuva on sen jakson kohdalla, jossa kertoja sanoo kuvan asian', ()
     // Jakson numero lasketaan kertojan leipäjaksoista: noston alku (nimi, esittely, isoisän lause) ei kuulu mukaan.
     const luettu = k.jaksot.filter((j) => j.osa !== 'nimi' && j.osa !== 'esittely' && j.aani !== 'isoisa');
     const kuvaJaksot = luettu.map((j, i) => (j.kuva === avain ? i + 1 : null)).filter(Boolean);
-    assert.deepEqual(kuvaJaksot, [jakso], `${id}/${avain}: jaksot ${kuvaJaksot}, odotettu ${jakso}`);
-    assert.match(luettu[jakso - 1].teksti, teksti, `${id}/${avain}: jakson ${jakso} teksti ei sano kuvan asiaa`);
+    const odotetut = [].concat(jakso);
+    assert.deepEqual(kuvaJaksot, odotetut, `${id}/${avain}: jaksot ${kuvaJaksot}, odotettu ${odotetut}`);
+    assert.match(luettu[odotetut[0] - 1].teksti, teksti, `${id}/${avain}: jakson ${odotetut[0]} teksti ei sano kuvan asiaa`);
     assert.ok(k.jaksokuvat[avain]?.osoite?.includes('/tarina-'), `${id}/${avain}: jaksokuva puuttuu`);
   }
 });

@@ -815,6 +815,7 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-3-jakso3',
+        kuva: 'kaulanauha',   // sama kaiverrus kuin jaksossa 2: kuvaton jakso näyttäisi paikkamerkin (KK 24.11.2026 klo 09.3x)
         teksti: 'Elokuussa 1784 kardinaali tapasi Versailles\'n puistossa naisen, jonka hän luuli kuningattareksi. '
           + 'Alkuvuodesta 1785 hän sai nauhan kauppiailta ja luovutti sen Jeannelle. Kun kauppiaat pyysivät '
           + 'maksua, kuningatar vaati selvitystä, ja kardinaali pidätettiin.',
