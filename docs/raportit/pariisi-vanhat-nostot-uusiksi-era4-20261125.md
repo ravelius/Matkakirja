@@ -8,21 +8,21 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 1. Bizet 1875 (1875)
 
-**Otsikko:** Bizet 1875. Puhetekstiä 820 merkkiä (katto 1 200).
+**Otsikko:** Bizet 1875. Puhetekstiä 816 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Bizet 1875. | 11 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
-| 1 | koukku / isoisä | Pariisi, 1873. Kuulin tänään, että Opéra-Comique tilaa uutta oopperaa nuorelta säveltäjältä. | 92 | ei kuvaa |
-| 2 | tapahtuma | Georges Bizet sävelsi Carmenin Opéra-Comiquelle. Talo oli perheteatteri, ja sen johtaja Adolphe de Leuven vastusti näin uskaliasta tarinaa. Lupaukset pehmennyksestä eivät riittäneet, ja hän erosi seuraavana vuonna. | 214 | Opéra-Comiquen toinen Salle Favart, rakennettu 1840 |
+| 1 | koukku / isoisä | Pariisi, 1873. Kuulin tänään, että Opéra-Comique valmistelee uutta oopperaa. | 76 | ei kuvaa |
+| 2 | tapahtuma | Georges Bizet aloitti Carmenin vuonna 1873 Opéra-Comiquelle. Talo oli perheteatteri, ja sen johtaja Adolphe de Leuven vastusti näin uskaliasta tarinaa. Lupaukset pehmennyksestä eivät riittäneet, ja hän erosi seuraavana vuonna. | 226 | Opéra-Comiquen toinen Salle Favart, rakennettu 1840 |
 | 3 | tapahtuma | Nimiroolista kieltäytyi Marie Roze, ja rooli meni Célestine Galli-Mariélle. Ensi-ilta oli 3. maaliskuuta 1875, ja salissa istui useita aikakauden säveltäjiä. | 157 | Célestine Galli-Marié Carmenin roolipuvussa |
 | 4 | käänne | Alku meni hyvin, mutta yleisö kylmeni näytös näytökseltä, ja yksi kriitikko moitti pääosan eleitä paheellisiksi. Bizet kuoli 3. kesäkuuta 1875, 36-vuotiaana. | 157 | ei kuvaa varastossa |
 | 5 | tänään | Maine alkoi nousta muualla, ensin Wienissä, ja Pariisiin ooppera palasi vasta kahdeksan vuotta ensi-illan jälkeen. Ensi-illan sali paloi myöhemmin, ja paikalla seisoo nyt kolmas samanniminen teatteri. | 200 | Opéra-Comiquen nykyinen Salle Favart Place Boïeldieulla |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1873 · säveltäminen alkoi ("Pariisi, 1873"); 1874 · johtaja erosi ("erosi seuraavana vuonna"); 1875 · ensi-ilta ("3. maaliskuuta 1875"); 1883 · ooppera palasi ("kahdeksan vuotta ensi-illan jälkeen"); 1887 · sali paloi ("sali paloi myöhemmin").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1873 · säveltäminen alkoi ("vuonna 1873"); 1874 · johtaja erosi ("erosi seuraavana vuonna"); 1875 · ensi-ilta ("3. maaliskuuta 1875"); 1883 · ooppera palasi ("kahdeksan vuotta ensi-illan jälkeen"); 1887 · sali paloi ("sali paloi myöhemmin").
 
-**Visa** (jakso 5): Missä kaupungissa Carmen sai ensin maineen Pariisin jälkeen? · Lontoossa · Wienissä (oikea) · Roomassa · New Yorkissa. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Miten yleisö otti Carmenin vastaan ensi-illassa? · Nousi seisomaan heti ensimmäisen näytöksen jälkeen · Kylmeni näytös näytökseltä (oikea) · Poistui salista kesken. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -31,11 +31,11 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | yleisö kylmeni; kriitikko moitti eleitä; Bizet kuoli 3.6.1875 36-vuotiaana | nykyteksti | OK |
 | maine Wienistä; Pariisiin 1883 (puheessa 8 v ensi-illan jälkeen); sali paloi 1887; kolmas teatteri | nykyteksti; 1883−1875 = 8 | OK; lähde avattava |
 
-**Huom:** Isoisän koukku: "kuulin tänään"-fiktio (työ alkoi 1873, nykyteksti). Puuttuvat kuvat: jakso 4 (Bizet).
+**Huom:** Isoisän koukku ei väitä tilausta (KK 00.29: uusi historiallinen väite pois); 1873 ankkuroituu j2:n "vuonna 1873" (nykyteksti "työ alkoi 1873"), ja "seuraavana vuonna" jatkaa siitä. Puuttuvat kuvat: jakso 4 (Bizet).
 
 ## 2. Kirahvi 1827 (1826–1845)
 
-**Otsikko:** Kirahvi 1827. Puhetekstiä 852 merkkiä (katto 1 200).
+**Otsikko:** Kirahvi 1827. Puhetekstiä 896 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -43,20 +43,20 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Jardin des Plantesin läpi, ja eläintarhassa oli vilinää. | 86 | ei kuvaa |
 | 2 | tapahtuma | Egyptin varakuningas lähetti kirahvin lahjaksi Ranskan kuninkaalle Kaarle kymmenennelle, ja eläin saapui laivalla Marseilleen lokakuussa 1826. Laivan kanteen oli sahattu reikä, josta kaula mahtui ulos. | 201 | Marseillen satama noin vuonna 1825 |
-| 3 | tapahtuma | Merimatkaa Espanjan ympäri pidettiin eläimelle liian vaarallisena, joten päätettiin, että kirahvi kävelee Pariisiin. Se talvehti Marseillessa, ja matkaan lähdettiin toukokuussa 1827. | 182 | ei kuvaa varastossa |
-| 4 | käänne | Kirahvilla oli yllään vahattu sadetakki, johon oli kirjailtu vaakunat. Luonnontieteilijä Étienne Geoffroy Saint-Hilaire käveli mukana, ja Lyonissa vastassa oli noin 30 000 ihmistä. | 180 | Kirahvia esittävä viuhka vuodelta 1827 |
-| 5 | tänään | Matka kesti 41 päivää, ja kirahvi saapui Pariisin Jardin des Plantesiin 30. kesäkuuta. Kesän aikana kirahvia kävi katsomassa noin 600 000 ihmistä. Eläin kuoli siellä lähes kaksikymmentä vuotta myöhemmin. | 203 | Jardin des Plantesin eläintarha nykyään |
+| 3 | käänne | Merimatkaa Espanjan ympäri pidettiin eläimelle liian vaarallisena, joten päätettiin, että kirahvi kävelee Pariisiin. Se talvehti Marseillessa, ja matkaan lähdettiin toukokuussa 1827. | 182 | ei kuvaa varastossa |
+| 4 | tapahtuma | Kirahvilla oli yllään vahattu sadetakki, johon oli kirjailtu vaakunat. Luonnontieteilijä Étienne Geoffroy Saint-Hilaire käveli mukana, ja Lyonissa vastassa oli noin 30 000 ihmistä. | 180 | Kirahvia esittävä viuhka vuodelta 1827 |
+| 5 | tänään | Matka kesti 41 päivää, ja kirahvi saapui Pariisin Jardin des Plantesiin 30. kesäkuuta. Kesän aikana kirahvia kävi katsomassa noin 600 000 ihmistä. Eläin kuoli siellä lähes kahdeksantoista vuotta myöhemmin. Jardin des Plantesissa on yhä eläintarha. | 247 | Jardin des Plantesin eläintarha nykyään |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1826 · kirahvi Marseilleen ("lokakuussa 1826"); 1827 · matka alkoi ("toukokuussa 1827"); 1827 · saapui Pariisiin ("30. kesäkuuta"); 1845 · kirahvi kuoli ("lähes kaksikymmentä vuotta myöhemmin").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1826 · kirahvi Marseilleen ("lokakuussa 1826"); 1827 · matka alkoi ("toukokuussa 1827"); 1827 · saapui Pariisiin ("30. kesäkuuta"); 1845 · kirahvi kuoli ("lähes kahdeksantoista vuotta myöhemmin").
 
-**Visa** (jakso 3): Miksi kirahvi kulki Pariisiin jalan? · Laivoja ei ollut · Merimatkaa pidettiin liian vaarallisena (oikea) · Kuningas halusi näyttää sen kansalle · Se pelkäsi vettä. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 3, käänne): Miksi kirahvi kulki Pariisiin jalan? · Laivoja ei ollut · Merimatkaa pidettiin liian vaarallisena (oikea) · Kuningas halusi näyttää sen kansalle · Se pelkäsi vettä. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
 | Egyptin varakuningas lahjoitti kirahvin Kaarle X:lle; Marseilleen lokakuussa 1826; kannessa reikä | nykyteksti | OK; lähde avattava |
 | merimatka liian vaarallinen; kävely Pariisiin; talvehti; matka toukokuussa 1827 | nykyteksti | OK; lähde avattava |
 | vahattu sadetakki vaakunoilla; Geoffroy Saint-Hilaire mukana; Lyonissa noin 30 000 | nykyteksti | OK; lähde avattava |
-| 41 päivää; Jardin des Plantes 30.6.1827; noin 600 000 kävijää; kuoli tammikuussa 1845 (puheessa "lähes kaksikymmentä vuotta myöhemmin") | nykyteksti; 1845−1827 = 18 | OK |
+| 41 päivää; Jardin des Plantes 30.6.1827; noin 600 000 kävijää; kuoli tammikuussa 1845 (puheessa "lähes kahdeksantoista vuotta myöhemmin") | nykyteksti; 1845−1827 = 18 | OK |
 
 **Huom:** Pois nykytekstistä: kuninkaan tapaaminen Saint-Cloudissa 9.7. ja kampaukset kirahvin tapaan. Puuttuva kuva: jakso 3.
 
@@ -70,18 +70,18 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Seinen rantaa, ja rantamuurilla oli kirjoja myytävänä laatikoissa. | 96 | ei kuvaa |
 | 2 | tapahtuma | Kulkukauppiaat myivät kirjoja Pariisin kaduilla jo 1500-luvulta, ja Pont Neufin valmistuttua he asettuivat sillalle. Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, sillä ranskan arkikielen sana bouquin tarkoittaa kirjaa. | 233 | Pont Neuf Pariisissa 1600-luvun maalauksessa |
-| 3 | tapahtuma | Vuosisadan puolivälissä annettiin määräys, joka kielsi kirjojen myynnin sillalla. Ennen vallankumousta myyjiä oli jo noin 300, ja sana bouquiniste kirjattiin sanakirjaan. | 170 | Pont Neuf 1700-luvun maalauksessa |
+| 3 | tapahtuma | 1600-luvun puolivälissä annettiin määräys, joka kielsi kirjojen myynnin sillalla. Ennen vallankumousta myyjiä oli jo noin 300, ja sana bouquiniste kirjattiin sanakirjaan. | 170 | Pont Neuf 1700-luvun maalauksessa |
 | 4 | käänne | Heitä koskeva erityismääräys annettiin 10. lokakuuta 1859: myyjät saivat jäädä rannoille, mutta laatikot piti silti kantaa pois joka ilta. Laatikot sai jättää kaiteeseen vasta yli kolmekymmentä vuotta myöhemmin. | 211 | Bukinisteja Quai Voltairella 1898 |
 | 5 | tänään | Laatikoille tuli vuoden 1900 tienoilla nykyinen tummanvihreä väri, sama kuin junanvaunuissa. Nyt yli 200 bukinistia myy vanhoja kirjoja kolmen kilometrin matkalla, ja vuonna 2019 heidän perinteensä lisättiin Ranskan aineettoman kulttuuriperinnön luetteloon. | 257 | Bukinistien laatikot Seinen rantamuurilla nykyään |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1606 · Pont Neuf valmistui ("Pont Neufin valmistuttua"); 1649 · kielto sillalla ("Vuosisadan puolivälissä"); 1859 · erityismääräys ("10. lokakuuta 1859"); 1891 · laatikot kaiteeseen ("yli kolmekymmentä vuotta myöhemmin"); 2019 · perinne luetteloon ("vuonna 2019").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1606 · Pont Neuf valmistui ("Pont Neufin valmistuttua"); 1649 · kielto sillalla ("1600-luvun puolivälissä"); 1859 · erityismääräys ("10. lokakuuta 1859"); 1891 · laatikot kaiteeseen ("yli kolmekymmentä vuotta myöhemmin"); 2019 · perinne luetteloon ("vuonna 2019").
 
-**Visa** (jakso 5): Minkä värisiä bukinistien laatikot ovat? · Ruskeita · Tummanvihreitä (oikea) · Mustia · Sinisiä. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä bukinistien piti tehdä laatikoilleen joka ilta erityismääräyksen jälkeen? · Kantaa ne pois (oikea) · Lukita ne kaiteeseen · Peittää ne kankaalla. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
 | kulkukauppiaat 1500-luvulta; Pont Neuf 1606; bouquin = kirja | nykyteksti | OK; lähde avattava |
-| kielto sillalla 1649 (puheessa "vuosisadan puolivälissä"); noin 300 myyjää ennen vallankumousta; sana sanakirjaan 1752 (vuosirivi pois, ≤ 5) | nykyteksti | OK; lähde avattava |
+| kielto sillalla 1649 (puheessa "1600-luvun puolivälissä"); noin 300 myyjää ennen vallankumousta; sana sanakirjaan 1752 (vuosirivi pois, ≤ 5) | nykyteksti | OK; lähde avattava |
 | erityismääräys 10.10.1859; laatikot kaiteeseen vasta 1891 (32 v myöhemmin) | nykyteksti | OK |
 | tummanvihreä väri noin 1900; yli 200 bukinistia, 3 km; perinne Ranskan aineettoman kulttuuriperinnön luetteloon 2019 | nykyteksti | OK; lähde avattava |
 
@@ -89,7 +89,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 4. Patonki 1994 (1993–2022)
 
-**Otsikko:** Patonki 1994. Puhetekstiä 792 merkkiä (katto 1 200).
+**Otsikko:** Patonki 1994. Puhetekstiä 801 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -97,13 +97,13 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Ostin tänään leipää kulmaleipomosta. | 51 | ei kuvaa |
 | 2 | tapahtuma | Patonki on Pariisin kuuluisin leipä, ja Ranskassa sitä koskevat tiukat säännöt. Vuonna 1993 annetun asetuksen mukaan perinteisessä patongissa saa olla käytännössä vain vehnäjauhoa, vettä, suolaa sekä hiivaa tai juurta. | 218 | Pino patonkeja markkinatorilla Pariisissa |
-| 3 | tapahtuma | Taikinaa ei saa missään vaiheessa pakastaa. Kaupunki on järjestänyt yli kolmekymmentä vuotta kilpailun parhaasta perinteisestä patongista. | 138 | Leipuri lisää vettä jauhoihin taikinakoneessa |
+| 3 | tapahtuma | Taikinaa ei saa missään vaiheessa pakastaa. Kaupunki on järjestänyt jo yli kolmenkymmenen vuoden ajan kilpailun parhaasta perinteisestä patongista. | 147 | Leipuri lisää vettä jauhoihin taikinakoneessa |
 | 4 | käänne | Leivät arvostellaan sokkona, jottei raati tiedä, kenen leipää se maistaa. Raadissa istuu ammattilaisia, toimittajia ja arvottuja tavallisia pariisilaisia. | 154 | ei kuvaa varastossa |
 | 5 | tänään | Voittaja saa 4 000 euron palkinnon ja yhden velvollisuuden: hän toimittaa presidentinpalatsille leipiä seuraavan vuoden ajan. Vuonna 2022 UNESCO otti patongin leipomotaidon ja -kulttuurin aineettoman kulttuuriperinnön luetteloonsa. | 231 | Suihkulähde ja palatsin puutarhajulkisivu Pariisissa |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1993 · asetus ("Vuonna 1993"); 1994 · kilpailun alku ("yli kolmekymmentä vuotta"); 2022 · UNESCO-luettelo ("Vuonna 2022").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1993 · asetus ("Vuonna 1993"); 1994 · kilpailun alku ("yli kolmenkymmenen vuoden ajan"); 2022 · UNESCO-luettelo ("Vuonna 2022").
 
-**Visa** (jakso 4): Miten patongit arvostellaan kilpailussa? · Sokkona (oikea) · Vain hinnan mukaan · Asiakasäänestyksellä · Vain ulkonäön perusteella. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Miten patongit arvostellaan kilpailussa? · Sokkona (oikea) · Vain hinnan mukaan · Asiakasäänestyksellä · Vain ulkonäön perusteella. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -115,21 +115,21 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 5. Monet 1874 (1873–1886)
 
-**Otsikko:** Monet 1874. Puhetekstiä 765 merkkiä (katto 1 200).
+**Otsikko:** Monet 1874. Puhetekstiä 756 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Monet 1874. | 11 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kuulin tänään, että nuoret maalarit aikovat esittää töitään itse. | 80 | ei kuvaa |
-| 2 | tapahtuma | Pariisin virallinen vuosinäyttely Salon ei huolinut nuorten maalareiden töitä, ja ilman Salonia maalari jäi näkymättömäksi. Joulukuussa 1873 Monet, Renoir, Pissarro, Sisley, Degas ja muut perustivat oman yhdistyksen esittääkseen työnsä itse. | 241 | Bazillen ateljee Pariisissa, maalaus vuodelta 1870 |
+| 2 | tapahtuma | Pariisin virallinen vuosinäyttely Salon ei huolinut nuorten maalareiden töitä, ja ilman Salonia maalari jäi näkymättömäksi. Joulukuussa 1873 Monet, Renoir ja muut nuoret maalarit perustivat oman yhdistyksen esittääkseen työnsä itse. | 232 | Bazillen ateljee Pariisissa, maalaus vuodelta 1870 |
 | 3 | tapahtuma | Ensimmäinen näyttely pidettiin huhtikuussa 1874 valokuvaaja Nadarin ateljeessa, ja mukana oli kolmekymmentä taiteilijaa. | 120 | Nadarin ateljeen julkisivu noin vuonna 1860 |
 | 4 | käänne | Kriitikko Louis Leroy ivasi Monet'n maalausta Impression, soleil levant ja otsikoi juttunsa Impressionistien näyttely. Pilkkanimi jäi ryhmän nimeksi. | 149 | Claude Monet'n Impression, soleil levant, 1872 |
 | 5 | tänään | Maalaus esittää auringonnousua Le Havren satamassa, ja se kuuluu nykyään Pariisin Musée Marmottan Monet'n kokoelmiin. Ryhmän viimeinen yhteinen näyttely pidettiin vuonna 1886. | 175 | Musée Marmottan Monet Pariisissa nykyään |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1873 · yhdistys perustettu ("Joulukuussa 1873"); 1874 · ensimmäinen näyttely ("huhtikuussa 1874"); 1886 · viimeinen näyttely ("vuonna 1886").
 
-**Visa** (jakso 3): Kuinka monta taiteilijaa ensimmäisessä näyttelyssä oli mukana? · Kymmenen · Kolmekymmentä (oikea) · Kuusikymmentä · Sata. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mikä pilkkanimi jäi ryhmän nimeksi? · Impressionistit (oikea) · Kubistit · Fauvistit. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -142,7 +142,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 6. Piiritys 1870 (1870–1871)
 
-**Otsikko:** Piiritys 1870. Puhetekstiä 785 merkkiä (katto 1 200).
+**Otsikko:** Piiritys 1870. Puhetekstiä 825 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -152,11 +152,11 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | 2 | tapahtuma | Kun preussilaiset sulkivat Pariisin syyskuussa 1870, lennätinlangat ja Seinen pohjassa kulkenut salakaapeli katkaistiin. Lähes ainoa reitti kaupunkiin päin oli kirjekyyhky, ja kyyhkyt vietiin ulos ilmapalloilla. | 211 | Ilmapallot valmiina lähtöön Montmartrella, 1870 |
 | 3 | tapahtuma | Mahdollisuuden viestien kuljettamiseen oli antanut valokuvaaja René Dagron, joka oli patentoinut mikrovalokuvauksen. Sopimus hänen kanssaan allekirjoitettiin marraskuun alussa. | 176 | Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71 |
 | 4 | käänne | Dagron pienensi viestit mikrofilmeiksi. Yksi filmi painoi noin viisi sadasosagrammaa, ja yksi kyyhky jaksoi kantaa niitä jopa kahdeksantoista. | 142 | Dagronin valokuvaama viestilevy piirityksen ajalta |
-| 5 | tänään | Perillä filmi asetettiin kahden lasilevyn väliin ja heijastettiin taikalyhdyllä seinälle, josta viestit kirjoitettiin puhtaaksi. Piiritys päättyi tammikuussa 1871. | 163 | Pariisin Hôtel de Ville Seinen yli nykyään |
+| 5 | tänään | Perillä filmi asetettiin kahden lasilevyn väliin ja heijastettiin taikalyhdyllä seinälle, josta viestit kirjoitettiin puhtaaksi. Piiritys päättyi tammikuussa 1871, ja Hôtel de Ville näkyy yhä Seinen yli. | 203 | Pariisin Hôtel de Ville Seinen yli nykyään |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1859 · mikrokuvapatentti ("patentoinut mikrovalokuvauksen"); 1870 · Pariisi suljettiin ("syyskuussa 1870"); 1871 · piiritys päättyi ("tammikuussa 1871").
 
-**Visa** (jakso 5): Millä viestit heijastettiin seinälle perillä? · Kaukoputkella · Taikalyhdyllä (oikea) · Peilillä · Kynttilällä. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Miten Dagron sai kyyhkyt kantamaan paljon viestejä? · Pienensi viestit mikrofilmeiksi (oikea) · Kirjoitti viestit kyyhkyn siipiin · Käytti isompia kyyhkyjä. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -170,54 +170,53 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 7. Notre-Dame 2019 (2019–2024)
 
-**Otsikko:** Notre-Dame 2019. Puhetekstiä 858 merkkiä (katto 1 200).
+**Otsikko:** Notre-Dame 2019. Puhetekstiä 853 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Notre-Dame 2019. | 16 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
-| 1 | koukku / isoisä | Pariisi, 1873. Katselin tänään Seinen saarella katedraalia, jonka ohut tornihuippu kohosi kattojen yläpuolelle. | 111 | ei kuvaa |
+| 1 | koukku / isoisä | Pariisi, 1873. Katselin tänään Seinen saarella katedraalia, jonka tornit kohosivat kattojen yläpuolelle. | 104 | ei kuvaa |
 | 2 | tapahtuma | Notre-Damen ullakko syttyi 15. huhtikuuta 2019, ja keskitorni romahti noin kello 19.50. Katon alla paloi tammirungoista tehty kattotuolisto, joka oli pääosin 1200-luvulta. | 171 | Notre-Dame palaa 15. huhtikuuta 2019 |
 | 3 | tapahtuma | Tornin huipulla seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala orjantappurakruunua. Ensin sitä luultiin tuhoutuneeksi, mutta se löytyi seuraavana päivänä raunioista lommoilla. | 203 | Tornin kukko ennen paloa, elokuu 2018 |
 | 4 | käänne | Onnea oli muutenkin: kuusitoista patsasta oli nostettu katolta korjattavaksi vain päiviä ennen paloa. Ensimmäinen messu palon jälkeen pidettiin kesäkuussa 2019 kypärät päässä. | 175 | ei kuvaa |
-| 5 | tänään | Uusi kullattu kukko asennettiin tornin huipulle 16. joulukuuta, ja sen sisään pantiin samat pyhäinjäännökset sekä lähes 2 000 jälleenrakentajan nimet. Katedraali avattiin uudelleen joulukuussa 2024. | 198 | Notre-Damen kuoriosa uudelleenavauksen jälkeen 2024 |
+| 5 | tänään | Joulukuussa 2023 tornin huipulle asennettiin uusi kullattu kukko, ja sen sisään pantiin samat pyhäinjäännökset sekä lähes 2 000 jälleenrakentajan nimet. Vuotta myöhemmin katedraali avattiin uudelleen. | 200 | Notre-Damen kuoriosa uudelleenavauksen jälkeen 2024 |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 2019 · tulipalo ("15. huhtikuuta 2019"); 2023 · uusi kukko ("16. joulukuuta"); 2024 · avattiin uudelleen ("joulukuussa 2024").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 2019 · tulipalo ("15. huhtikuuta 2019"); 2023 · uusi kukko ("Joulukuussa 2023"); 2024 · avattiin uudelleen ("Vuotta myöhemmin").
 
-**Visa** (jakso 3): Mitä tornin huipulla olleen kukon sisään oli suljettu? · Kultakolikoita · Pyhäinjäännöksiä (oikea) · Rakennuspiirustuksia · Kirkonkelloja. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä Notre-Damen katolta oli nostettu pois vain päiviä ennen paloa? · Patsaita (oikea) · Kelloja · Kattotuolin tammirunkoja. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
 | 15.4.2019 ullakko; keskitorni romahti n. 19.50; tammirungoista kattotuolisto 1200-luvulta | nykyteksti | OK; lähde avattava |
 | kukko, pyhäinjäännökset, orjantappurakruunun pala; löytyi seuraavana päivänä lommoilla | nykyteksti | OK; lähde avattava |
 | 16 patsasta nostettu pois päiviä ennen paloa; ensimmäinen messu kesäkuussa 2019 kypärät päässä | nykyteksti | OK; lähde avattava |
-| uusi kukko 16.12.2023 (vuosi vain rivillä); lähes 2 000 nimeä; avattiin joulukuussa 2024 | nykyteksti | OK |
+| uusi kukko joulukuussa 2023; lähes 2 000 nimeä; avattiin joulukuussa 2024 (puheessa "vuotta myöhemmin") | nykyteksti | OK |
 
-**Huom:** Eroaa erän 2 Notre-Dame-nostosta (rakennuksen koko tarina): tämä on palon hetki. Isoisän koukku: tornihuippu rakennettu 1859–60 (nykyteksti: "tornihuippu" tuhoutui). Puuttuva kuva: jakso 4.
+**Huom:** Eroaa erän 2 Notre-Dame-nostosta (rakennuksen koko tarina): tämä on palon hetki. Isoisän koukku: tornit (ei tornihuippua, ei uusia väitteitä; KK 00.29). Puuttuva kuva: jakso 4.
 
 ## 8. Piaf ja Django (1915–1935)
 
-**Otsikko:** Piaf ja Django. Puhetekstiä 854 merkkiä (katto 1 200).
+**Otsikko:** Piaf ja Django. Puhetekstiä 744 merkkiä (katto 1 200). Rakenne (KK 00.29): päätarina Piaf (kartan Belleville), Django lyhyenä lisätarinana jaksossa 3; uutta nostoa ei tehdä.
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Piaf ja Django. | 15 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kuljin tänään Bellevillen kukkuloilla, ja kaduilla soi harmonikka. | 81 | ei kuvaa |
-| 2 | tapahtuma | Édith Piaf syntyi Pariisissa joulukuussa 1915, tarinan mukaan Bellevillessä kadulla talon portaille. Django Reinhardt kasvoi romaniperheen asuntovaunussa Pariisin porttien luona ja soitti banjoa jo lapsena. | 206 | Rue de Belleville helmikuussa 1910 |
-| 3 | tapahtuma | Kun Django oli kahdeksantoistavuotias, vaunussa syttyi tulipalo, kun kynttilä kaatui selluloidikukkien päälle. Django ei enää voinut käyttää vasemman käden nimetöntä ja pikkurilliä kunnolla, ja lääkärit sanoivat, ettei hän soita enää. | 234 | Asuntovaunut Porte de Choisyn luona, 1913 |
-| 4 | käänne | Veli toi hänelle kitaran, ja hän opetteli soolot kahdella sormella. Vuonna 1934 hän perusti Pariisissa Quintette du Hot Club de Francen. | 136 | ei kuvaa varastossa |
-| 5 | tänään | Piaf lauloi teininä kaduilla. Seuraavana vuonna yökerhon omistaja Louis Leplée kuuli hänet kadulta ja antoi hänelle lempinimen la Môme Piaf: piaf on pariisilaista puhekieltä ja tarkoittaa varpusta. | 197 | Édith Piaf Rotterdamissa joulukuussa 1962 |
+| 2 | tapahtuma | Édith Piaf syntyi Pariisissa joulukuussa 1915, tarinan mukaan Bellevillessä kadulla talon portaille. Teininä hän lauloi kaduilla. | 129 | Rue de Belleville helmikuussa 1910 |
+| 3 | tapahtuma | Samoihin aikoihin Pariisin porttien luona asuntovaunussa kasvoi Django Reinhardt. Vaunun tulipalossa kaksi vasemman käden sormea vaurioitui, ja lääkärit sanoivat, ettei hän soita enää. Veli toi hänelle kitaran, ja hän opetteli soolot kahdella sormella. Vuonna 1934 hän perusti Quintette du Hot Club de Francen. | 310 | Asuntovaunut Porte de Choisyn luona, 1913 |
+| 4 | käänne | Vuonna 1935 yökerhon omistaja Louis Leplée kuuli Piafin laulavan kadulla ja antoi hänelle lempinimen la Môme Piaf. | 114 | ei kuvaa varastossa |
+| 5 | tänään | Lempinimi jäi hänen nimekseen: piaf on pariisilaista puhekieltä ja tarkoittaa varpusta, ja nimi tunnetaan yhä. | 110 | Édith Piaf Rotterdamissa joulukuussa 1962 |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1915 · Piaf syntyi ("joulukuussa 1915"); 1928 · Djangon vaunu paloi ("kahdeksantoistavuotias"); 1934 · Hot Club syntyi ("Vuonna 1934"); 1935 · Piaf löydettiin ("Seuraavana vuonna").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1915 · Piaf syntyi ("joulukuussa 1915"); 1934 · Hot Club syntyi ("Vuonna 1934"); 1935 · Piaf löydettiin ("Vuonna 1935").
 
-**Visa** (jakso 4): Montako sormea Django käytti soolojen soittamiseen onnettomuuden jälkeen? · Viittä · Neljää · Kahta (oikea) · Yhtä. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä yökerhon omistaja antoi Piafille kuultuaan hänet kadulla? · Rahaa · Lempinimen (oikea) · Levytyssopimuksen. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
-| Piaf syntyi joulukuussa 1915 (tarina: kadulla Bellevillessä); Django romaniperheen vaunussa, banjoa lapsena | nykyteksti | OK; Piafin synnyinpaikka "tarinan mukaan"; lähde avattava |
-| vaunun tulipalo syksyllä 1928 (Django 18-vuotias, s. 1910); kynttilä, selluloidikukat; kaksi sormea toimimatta | nykyteksti; ikä laskettu (Django s. 23.1.1910) | OK; syntymävuosi lähde avattava |
-| kitara, soolot kahdella sormella; Hot Club 1934 | nykyteksti | OK |
-| Piaf lauloi kaduilla; Leplée 1935 (puheessa "seuraavana vuonna" = 1934→1935); la Môme Piaf; piaf = varpunen | nykyteksti | OK; lähde avattava |
+| Piaf syntyi joulukuussa 1915 (tarina: kadulla Bellevillessä); lauloi teininä kaduilla | nykyteksti | OK; Piafin synnyinpaikka "tarinan mukaan"; lähde avattava |
+| Django romaniperheen vaunussa; tulipalo, kaksi sormea; kitara, soolot kahdella sormella; Hot Club 1934 | nykyteksti (ikä 18 ja kynttilä/selluloidikukat pois: uusi väite/tylsä tarkennus) | OK; syntymävuosi lähde avattava |
+| Leplée kuuli Piafin 1935; la Môme Piaf; piaf = varpunen | nykyteksti | OK; lähde avattava |
 
-**Huom:** Pois nykytekstistä: alle 150 cm ja La Vie en rose (ei vaikuta tarinaan). Puuttuva kuva: jakso 4 (Django).
+**Huom:** Pois nykytekstistä: Djangon ikä palossa (uusi väite, lähde avattava), alle 150 cm, La Vie en rose, Djangon banjo lapsena. Piaf-päätarina ankkuroi 1935 itse ("Vuonna 1935"), joten Djangon vuosi ei kanna sitä. Puuttuva kuva: jakso 4 (Piaf Leplée). Kuva "Asuntovaunut Porte de Choisyn luona" kuuluu Djangon lisätarinaan.
