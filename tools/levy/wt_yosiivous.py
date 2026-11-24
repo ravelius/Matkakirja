@@ -61,6 +61,8 @@ def main():
         p = os.path.join(a.kansio, nimi)
         if nimi in a.ohita:
             print(f'JÄÄ {nimi}: --ohita'); continue
+        if nimi.startswith('julkaisija-'):
+            print(f'JÄÄ {nimi}: JU:n ajopuu (JU 24.11. 23.3x)'); continue
         if not os.path.isdir(p) or not os.path.isfile(os.path.join(p, '.git')):
             continue  # päächeckoutit (.git-kansio) ja tavalliset tiedostot jäävät
         rc, haara, _ = git(p, 'rev-parse', '--abbrev-ref', 'HEAD')
