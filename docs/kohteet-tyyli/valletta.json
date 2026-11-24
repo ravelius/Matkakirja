@@ -1,0 +1,149 @@
+{
+  "kaupunki": "valletta",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Auberge de Castille",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1741,
+        "loppu": 1744,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Auberge de Castille",
+          "osoite": "https://en.wikipedia.org/wiki/Auberge_de_Castille",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "rebuilt in the Spanish Baroque style between 1741 and 1744",
+            "| completion_date     = 1741–1744"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Spanish Baroque' (infobox architectural_style: Spanish Baroque; teksti: 'Baroque style'); tunnukseksi valittu barokki, tarkempi sana espanjalainen barokki. Valmistuminen: nykyinen rakennus 1741–1744 (Andrea Belli); alkuperäinen manieristinen auberge (Girolamo Cassar, 1573–74) purettiin ja rakennettiin kokonaan uudelleen. Ovi suurennettiin 1791 (infobox renovation_date 1791); restaurointi 2009–2014. Tarkistettu nykyinen 1700-luvun rakennus. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pyhän Johanneksen ko-katedraali",
+      "tyyli": "manierismi",
+      "ala": null,
+      "tyyli2": "barokki",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1572,
+        "loppu": 1577,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St John's Co-Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/St_John's_Co-Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Once St. John's was completed in 1577",
+            "The cathedral's exterior is built in the Mannerist style",
+            "its interior was redecorated in the Baroque style"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox style: 'Mannerist (exterior)' ja 'Baroque (interior)'; teksti: ulkopuoli Mannerist style, sisätilat Mattia Preti Baroque style. Valmistuminen: infobox groundbreaking 1572 ja completed 1577; teksti: 'commissioned in 1572', 'completed in 1577', mutta johdannossa 'built ... between 1573 and 1578' (ristiriita, siksi väli). Oratorio ja sakaristo valmistuivat 1604. Tarkistettu koko ko-katedraali. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Suurmestarin palatsi",
+      "tyyli": "manierismi",
+      "ala": null,
+      "tyyli2": "barokki",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1574,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Grandmaster's Palace, Valletta",
+          "osoite": "https://en.wikipedia.org/wiki/Grandmaster's_Palace,_Valletta",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built in the simple and austere Mannerist style",
+            "| construction_start_date = 1574",
+            "which gave the building a Baroque character"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox architectural_style 'Mannerist and Baroque'; teksti: pääjulkisivu 'Mannerist style' ja myöhemmät muutokset antoivat 'Baroque character'. Valmistuminen: rakennus alkoi 1574 (infobox construction_start_date; talo 1569 ja auberge noin 1571 sisällytettiin); sivu sanoo 'built between the 16th and 18th centuries' ja että 1740s Pinton muutokset antoivat nykyisen muodon, mutta ei anna yhtä valmistumisvuotta, joten loppu null. Tarkistettu koko palatsi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Piirityskello-muistomerkki",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivua 'Siege Bell Memorial' ei löytynyt en-Wikipediasta (tiedosto tyhjä), joten kaikki null. Tyylilajitiedosto puuttuu. Sivua ei löytynyt en-Wikipediasta: luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pyhän Elmon linnake",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": null,
+      "valmistui": {
+        "alku": 1552,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Fort Saint Elmo",
+          "osoite": "https://en.wikipedia.org/wiki/Fort_Saint_Elmo",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a new star fort began to be built",
+            "| built          = 1552–1570s"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu nimeää rakennustyypin 'star fort' (ei tyylilaji), ei tyylilajia infoboxissa tai tekstissä, joten null. Valmistuminen: uusi linnake alettiin rakentaa 1552 (vanha torni purettiin); infobox 'built = 1552–1570s' (loppu vain vuosikymmen, joten null); linnake rakennettiin uudelleen kaupunginmuuriin 1566 alkaen piirityksen 1565 jälkeen; muutoksia jatkui 1900-luvun alkuun. Tarkistettu koko linnake. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

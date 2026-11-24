@@ -1,0 +1,243 @@
+{
+  "kaupunki": "bukarest",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Văcărești-luostari",
+      "tyyli": "brancovenesc",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "bysantti",
+      "valmistui": {
+        "alku": 1716,
+        "loppu": 1736,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1987,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Văcărești Monastery",
+          "osoite": "https://en.wikipedia.org/wiki/Văcărești_Monastery",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built by Romanian Phanariot ruler Nicholas Mavrocordatos between 1716 and 1736 in the Brâncovenesc style",
+            "In 1987, the entire ensemble was razed to the ground"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Brâncovenesc' (infobox architecture_style ja teksti 'in the Brâncovenesc style'; kirkosta teksti mainitsee myös 'influences of the Mountainside Baroque'). Tarkistettu Văcărești-luostarin koko ryhmä: rakennus 1716–1736 (infobox groundbreaking 1716, completed 1736; teksti: ensimmäinen aitaus valmis 1722, kirkko vihitty 24.9.1724, Constantine Mavrocordatos lisäsi kappelin ja toisen aitauksen 1736). Purku: infobox 'date_demolished' 1986–1987, johdanto 'between December 11, 1986, and early 1987', toisaalta teksti sanoo purun alkaneen syksyllä 1985 ja koko ryhmän tasatun maan tasalle 1987; valittu 1987. Luostari oli 1850-luvulta vankilana. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Romanian ateneum",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1888,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Romanian Athenaeum",
+          "osoite": "https://en.wikipedia.org/wiki/Romanian_Athenaeum",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The overall style is neoclassical, with some more romantic touches.",
+            "inaugurated in 1888, although work continued until 1897"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox 'Neoclassical'; teksti 'The overall style is neoclassical, with some more romantic touches' (romanttinen ei ole nimetty tyylilaji, joten tyyli2 null). Valmistuminen: infobox opened_date 1888; teksti 'inaugurated in 1888, although work continued until 1897'; rakennuksen alkua ei anneta vuosina (seura perustettu 1865). Arkkitehti Albert Galleron. Peruskorjaus 1992. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Yliopiston aukio",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1857,
+        "loppu": 1943,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) University Square, Bucharest",
+          "osoite": "https://en.wikipedia.org/wiki/University_Square,_Bucharest",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "University Square was established in 1857",
+            "The facade existing today was constructed between 1921 and 1943"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu University Square (Piața Universității), ei infoboxia. Aukion tyyliä ei nimetä; 'neoclassical aesthetic principles' koskee yliopiston rakennusta, ei aukiota, joten tyyli null. Vuodet: aukio perustettu 1857 (yliopiston perustamisen yhteydessä); yliopiston nykyinen julkisivu rakennettu 1921–1943; ympäröivät muut rakennukset myöhemmin (Hotel InterContinental 1968–1970, Kansallisteatteri 1964–1973, uudelleenrakennettu 1982–1984, uusi ilme vuoden 2014 jälkeen) ja patsaat 1870–1930-luvuilla. Loppu 1943 on yliopiston julkisivu; aukio ei ole yhtenäinen valmistumisvuosi, joten väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Stavropoleoksen kirkko",
+      "tyyli": "brancovenesc",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "bysantti",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1724,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Stavropoleos Monastery",
+          "osoite": "https://en.wikipedia.org/wiki/Stavropoleos_Monastery",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Its church is built in Brâncovenesc style.",
+            "The church was built in 1724, during the reign of Nicholas Mavrocordatos"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Brâncovenesc' (infobox architecture_style ja teksti 'Its church is built in Brâncovenesc style'). Tarkistettu Stavropoleoksen luostarin kirkko: rakennettu 1724 (teksti 'built in 1724'; infobox completed 30 October 1724). Luostarin majatalo ja sivurakennukset purettiin 1800-luvun lopussa; vuosisadan alun kirjastorakennus on Ion Mincun suunnittelema (ei kirkko). Kupoli romahti maanjäristyksissä, maalaukset korjattu 1900-luvun alussa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Vanha ruhtinaanhovi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1459,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Curtea Veche",
+          "osoite": "https://en.wikipedia.org/wiki/Curtea_Veche",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "during the rule of Vlad III Dracula in 1459",
+            "This princely church was built by Mircea Ciobanul in 1559"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu Curtea Veche, ei infoboxia. Tyyliä ei nimetä (lähde kuvaa vain palatsin rakennus- ja korjausvaiheita), joten tyyli null. Vuodet: palatsi rakennettu Vlad III Draculan aikana 1459; Mircea Ciobanul korjasi, Matei Basarab korjasi ja Constantin Brâncoveanu rakensi uudelleen ja laajensi kivestä (vuosia ei anneta); ruhtinaskirkko (Annunciation Church of Saint Anthony) rakennettu 1559. Vanha hovi huutokaupattiin 1798. Loppuvuotta ei voi päätellä, koska viimeisen laajennuksen vuotta ei kerrota. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Parlamenttipalatsi",
+      "tyyli": "postmodernismi",
+      "ala": null,
+      "tyyli2": "uusklassismi",
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1984,
+        "loppu": 1997,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palace of the Parliament",
+          "osoite": "https://en.wikipedia.org/wiki/Palace_of_the_Parliament",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "constructed over a period of 13 years (1984–1997) in modernist Neoclassical architectural forms and styles",
+            "[[Postmodern architecture|Postmodern]] (mainly [[Neoclassical architecture|Neoclassical]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox architectural_style 'Postmodern (mainly Neoclassical, described as \"Neo-Neoclassical\")'; teksti 'in modernist Neoclassical architectural forms and styles, with socialist realism in mind'. Valmistuminen: infobox groundbreaking 25 June 1984 ja completion 1997; teksti 'constructed over a period of 13 years (1984–1997)'. Lasiliitännäinen rakennettu 2003–2004 (palatsin valmistumisen jälkeen). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Antipan museo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1908,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Grigore Antipa National Museum of Natural History",
+          "osoite": "https://en.wikipedia.org/wiki/Grigore_Antipa_National_Museum_of_Natural_History",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed by the architect Grigore Cerchez",
+            "inaugurated by Carol I of Romania in 1908"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä (infoboxissa ei tyylikenttää, teksti ei sano tyyliä), joten tyyli null. Vuosi: museo perustettu 1834 ja sijoitettu uuteen rakennukseen, jonka suunnitteli Grigore Cerchez ja jonka Carol I vihki 1908; alkuvuotta ei kerrota. Peruskorjaus avattiin uudelleen 2011. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Colțean torni",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1709,
+        "loppu": 1714,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1888,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Turnul Colței",
+          "osoite": "https://en.wikipedia.org/wiki/Turnul_Colței",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The tower was built between 1709 and 1714",
+            "The roof, made in the baroque style, presented four turrets",
+            "In 1888, it was demolished completely."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu Turnul Colței. Tyyli lähteen sanoin: en: 'baroque' vain katosta ('The roof, made in the baroque style'); alaosa 'reminiscent of the local style of fortified monasteries' ja yläosa 'more of German or Swedish architecture' (eivät tyylinimiä); infoboxissa ei tyylikenttää. Valmistuminen: teksti 'built between 1709 and 1714', infobox completion_date 1714. Purku: teksti 'In 1888, it was demolished completely', infobox demolished_date 1888. Maanjäristys 1802 tuhosi yläosan, joka uusittiin puusta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

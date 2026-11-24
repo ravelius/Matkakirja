@@ -1,0 +1,213 @@
+{
+  "kaupunki": "luxemburg",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Luxemburgin linnoitus",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": null,
+      "valmistui": {
+        "alku": 963,
+        "loppu": 1867,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1867,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Fortress of Luxembourg",
+          "osoite": "https://en.wikipedia.org/wiki/Fortress_of_Luxembourg",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The fortifications were built gradually over nine centuries",
+            "Over 16 years, from 1867 to 1883, the fortress",
+            "in 963 Count Siegfried of the House of Ardennes acquired the land"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä (tyyppi Fortress; infobox built '15th–19th centuries'), joten tyyli null. Vuodet: teksti 'built gradually over nine centuries, from soon after the city's foundation in the tenth century until 1867'; vanhin vuosiluvulla nimetty vaihe 963 (Count Siegfried hankki Bockin ja rakensi pienen linnan); infobox built '15th–19th centuries' poikkeaa tekstistä (väli). Purku: infobox demolished 1867–1883, teksti 'dismantled beginning in 1867' ja 'Over 16 years, from 1867 to 1883'; purettu = alkamisvuosi 1867 (Lontoon sopimus 1867), loppu 1883. Osa rakenteista säilyi (Bock, Kolme tornia, Fort Thüngen). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Adolphe-silta",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1900,
+        "loppu": 1903,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Adolphe Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Adolphe_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The foundation stone of the bridge was laid on 14 July 1900",
+            "inaugurated just over three years later, on 24 July 1903"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä (teksti: 'double-decked arch bridge'; infobox design 'Open spandrel deck arch bridge'), joten tyyli null. Valmistuminen: perustuskivi 14.7.1900, vihkiäiset 24.7.1903 (infobox begin ja complete samoin; teksti 'built between 1900 and 1903'). Alempi pyöräilykansi avattiin 2018 uudistustöiden 2014–2017 jälkeen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Guillaume II:n aukio",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1829,
+        "loppu": 1838,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Place Guillaume II",
+          "osoite": "https://en.wikipedia.org/wiki/Place_Guillaume_II",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "plans were put in place to build a new town hall on the square",
+            "The town hall was completed in 1838"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu Place Guillaume II, ei infoboxia. Tyyliä ei nimetä, joten tyyli null. Vuodet koskevat aukion hallitsevaa rakennusta eli kaupungintaloa: suunnitelmat ja entisen luostarin purku 1829, kaupungintalo valmis 1838, virallinen paljastus ja Wilhelm II:n patsas 15.7.1844. Aukio itse lahjoitettiin kaupungille 1804 (Napoleon); aukion omaa valmistumisvuotta ei kerrota, joten väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Notre-Damen katedraali",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1613,
+        "loppu": 1938,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Notre-Dame Cathedral, Luxembourg",
+          "osoite": "https://en.wikipedia.org/wiki/Notre-Dame_Cathedral,_Luxembourg",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The church is an example of late Gothic architecture",
+            "The cathedral was expanded and enlarged from 1935 to 1938."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'late Gothic architecture' (myöhäisgotiikka; tunnus gotiikka) ja 'many Renaissance elements and adornments'; infoboxin architecture_style-rivi on tyhjä (Plainlist ilman sisältöä), 1800-luvun sisätilat uusgoottilaisiksi 1854 alkaen. Valmistuminen: jesuiittakirkon peruskivi 7.5.1613 ja vihkiminen 17.10.1621 (kuorin kaksi lahtea 1613–1621); laajennus 1935–1938 (Hubert Schumacher), infobox groundbreaking 1613 ja completed 1938. Loppu 1938 laajennuksen mukaan; alkuperäinen kirkko oli valmis 1621. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Suurherttuallinen palatsi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Grand Ducal Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Grand_Ducal_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The building was first the city hall of Luxembourg from 1572 to 1795"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä (infobox building_type Palace; teksti ei sano tyyliä), joten tyyli null. Sivu sanoo vain, että rakennus oli ensin kaupungintalo 1572–1795 (ei rakennusvuotta); Adolphen aikana sai uuden siiven (Gédéon Bordiau ja Charles Arendt, vuotta ei anneta, 1890-luvun jälkeen); sisätilat uusittu 1883, kunnostettu 1991–1996. Rakennus- tai valmistumisvuosia ei ole, joten valmistui null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Chemin de la Corniche",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Old City of Luxembourg",
+          "osoite": "https://en.wikipedia.org/wiki/Old_City_of_Luxembourg",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Pont du Château, Chemin de la Corniche, and Bock casemates"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu Old City of Luxembourg (UNESCO-kohde) kattaa koko vanhankaupungin; Chemin de la Corniche mainitaan vain luettelossa 'Highlights'. Sivu ei kerro kävelykadun tyyliä eikä vuotta; muuri-/linnoitusosuus: kaupungin alku linnoituksena 900-luvulla ja linnoitus purettu suureksi osaksi 1800-luvulla koskee koko kaupunkia, ei kohdetta. Kaikki null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Bockin kasematit",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": null,
+      "valmistui": {
+        "alku": null,
+        "loppu": 1744,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Bock (Luxembourg)",
+          "osoite": "https://en.wikipedia.org/wiki/Bock_(Luxembourg)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a system of casemates, which originated in the cellars of the medieval castle",
+            "In 1744, during the Austrian period, these underground passages were enlarged considerably"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu Bock (Luxembourg). Tyyliä ei nimetä (ei infoboxia), joten tyyli null. Kasemattien alku: 'originated in the cellars of the medieval castle' (Siegfriedin linna 963; kasemattien omaa alkuvuotta ei kerrota); 1744 Neipperg laajensi niitä huomattavasti (pääkäytävä 110 m); Vauban lisäsi maanalaisia käytäviä 1684 jälkeen. Pont du château 1735. Linnoitus purettiin Lontoon sopimuksen 1867 mukaan (16 vuotta), kasemattien osa jäi; purettu null, koska sivu ei sano kasemattien purkautuneen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

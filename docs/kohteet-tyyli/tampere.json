@@ -1,0 +1,276 @@
+{
+  "kaupunki": "tampere",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Näsinneula",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1970,
+        "loppu": 1971,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Näsinneula",
+          "osoite": "https://en.wikipedia.org/wiki/Näsinneula",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was built in 1970–1971 and was designed by Pekka Ilveskoski.",
+            "The tower opened in 1971 and is located in the Särkänniemi amusement park."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Näsinneulan (näkötorni) sivu. Tyyli: lähde ei nimeä arkkitehtuurityyliä (infobox: building_type = Observation, communication, restaurant; teksti kuvaa vain tornia ja ravintolaa), joten null. Valmistuminen: en: 'built in 1970–1971'; infoboxissa construction_start_date 1970, completion_date 1971, opening_date 28 April 1971. Ei ristiriitoja. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Finlaysonin tehdasalue",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1820,
+        "loppu": 1837,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Finlayson industrial area",
+          "osoite": "https://en.wikipedia.org/wiki/Finlayson_industrial_area",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Finlayson factory was founded in 1820 by Scottish industrialist James Finlayson.",
+            "The Kuusvooninkinen building was completed in 1837."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Finlayson industrial area' (Finlaysonin tehdasalue); sivulla ei ole infoboxia. Tyyli: sivu ei nimeä arkkitehtuurityyliä (kuvaa vain rakennuksia, rautapilareita ja tehdasalueen vaiheita), joten null. Vuodet: tehdas perustettiin 1820 (James Finlayson), mutta 'None of the original buildings commissioned by Finlayson remain'; vanhin säilynyt rakennus TR 1 Kuusvooninkinen valmistui 1837 (rakennuksen aloitusvuotta ei kerrota; kehruu alkoi 1839). Alkuna käytetty tehtaan perustamisvuosi 1820 ja loppuna viimeisen sivulla vuoden saaneen tehdasrakennuksen valmistuminen 1837 (väli). Sivu mainitsee lisäksi savupiipun 1899 (Siperia-rakennus), Finlayson outlet store 1923 ja Siperia-liikekeskuksen avaamisen 2001 (uudistetussa kehräämössä); useimmille muille rakennuksille (TR 2, TR 4 jne.) ei anneta vuosia. Alue-sääntö: käytetty vain sivun nimeämiä vuosia, tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Museokeskus Vapriikki",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1996,
+        "loppu": 2000,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Vapriikki",
+          "osoite": "https://en.wikipedia.org/wiki/Vapriikki",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The facility was first opened to the public in 1996",
+            "the centre was completed in 2000"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Vapriikki Museum Centre' (museokeskus Tampellan vanhoissa tehdastiloissa). Tyyli: sivu ei nimeä arkkitehtuurityyliä (infobox museum-malli ilman tyylikenttää; teksti kertoo vain museoista ja kävijämääristä), joten null. Vuodet: sivun mukaan tilat avattiin yleisölle ensi kerran 1996 ja keskus valmistui 2000 (infobox established = 1996); nämä koskevat museokeskusta, ei alkuperäisiä Tampellan tehdasrakennuksia, joiden rakennusvuosia sivu ei anna. Tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Hämeensilta",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1928,
+        "loppu": 1929,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Hämeensilta",
+          "osoite": "https://en.wikipedia.org/wiki/Hämeensilta",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The 68-metre-long (223 ft) Hämeensilta was completed in 1929.",
+            "the present Hämeensilta was built in 1928–1929"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Hämeensillan sivu. Tyyli: sivu ei nimeä arkkitehtuurityyliä (infobox: design = Arch, material = Stone eli rakennetyyppi ja aine, ei tyyli; teksti: holvit betonia ja punaista graniittia), joten null. Valmistuminen: teksti 'completed in 1929' ja 'built in 1928–1929'; infobox open = 1929. Aiempi teräsrakenteinen silta 1884 ei kuulu nykyiseen siltaan. Sivu sanoo holvien olevan betonia punagraniittiverhouksella, infobox sanoo materiaalin olevan kivi; ei vaikuta vuosiin. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Tampereen tuomiokirkko",
+      "tyyli": "kansallisromantiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1902,
+        "loppu": 1907,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Tampere Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Tampere_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed in the National Romantic style by Lars Sonck, and built between 1902 and 1907",
+            "architecture_style    = [[National Romantic style]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Tampere Cathedral' (Tampereen tuomiokirkko, Lars Sonck). Tyyli lähteen sanoin: en: 'National Romantic style' (infobox architecture_style = [[National Romantic style]] ja teksti 'designed in the National Romantic style'). Valmistuminen: teksti 'built between 1902 and 1907', infobox completed = 1907. Freskot (Hugo Simberg) maalattiin 1905–1906. Ei ristiriitoja. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pyynikin näkötorni",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1929,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Pyynikki observation tower",
+          "osoite": "https://en.wikipedia.org/wiki/Pyynikki_observation_tower",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was completed in 1929 by the design of the city architect Vilho Kolho",
+            "the new tower and cafe was opened in 1929 for the city's 150th anniversary"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu 'Pyynikki observation tower'. Tyyli: sivu ei nimeä arkkitehtuurityyliä (infobox: building_type = Observation, restaurant; teksti mainitsee vain paikallisen punaisen graniitin materiaalina), joten null. Valmistuminen: teksti 'completed in 1929', infobox completion_date = 1929; uuden tornin suunnittelu alkoi 1925 ('Rebuilding plans started from 1925'). Sivun mukaan vanhempi torni (1888, Georg Schreck) vaurioitui 1918; tarkistettu nykyinen torni. Ei ristiriitoja. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Tallipiha",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "kansanrakennus",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivua ei löytynyt en-Wikipediasta (tiedostossa 'missing'); tyyli ja vuodet null. Tarkistettu sivun otsikko 'Tallipiha'. (Finlaysonin tehdasalueen sivu mainitsee Tallipihan vain nimeltä luettelossa, ei vuosia.). Tyylilajitiedosto puuttuu. Sivua ei löytynyt en-Wikipediasta: luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Amurin työläismuseokortteli",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "kansanrakennus",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivua ei löytynyt en-Wikipediasta (tiedostossa 'missing'); tyyli ja vuodet null. Tarkistettu sivun otsikko 'Amuri Museum of Workers' Housing'. Tyylilajitiedosto puuttuu. Sivua ei löytynyt en-Wikipediasta: luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Finlayson",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1820,
+        "loppu": 1837,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Finlayson industrial area",
+          "osoite": "https://en.wikipedia.org/wiki/Finlayson_industrial_area",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Finlayson factory was founded in 1820 by Scottish industrialist James Finlayson.",
+            "The Kuusvooninkinen building was completed in 1837."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sama sivu 'Finlayson industrial area' kuin Finlaysonin tehdasalue -rivillä; kohde Finlayson = tehdas/alue, joten sisältö on sama. Tarkistettu sivu 'Finlayson industrial area' (Finlaysonin tehdasalue); sivulla ei ole infoboxia. Tyyli: sivu ei nimeä arkkitehtuurityyliä (kuvaa vain rakennuksia, rautapilareita ja tehdasalueen vaiheita), joten null. Vuodet: tehdas perustettiin 1820 (James Finlayson), mutta 'None of the original buildings commissioned by Finlayson remain'; vanhin säilynyt rakennus TR 1 Kuusvooninkinen valmistui 1837 (rakennuksen aloitusvuotta ei kerrota; kehruu alkoi 1839). Alkuna käytetty tehtaan perustamisvuosi 1820 ja loppuna viimeisen sivulla vuoden saaneen tehdasrakennuksen valmistuminen 1837 (väli). Sivu mainitsee lisäksi savupiipun 1899 (Siperia-rakennus), Finlayson outlet store 1923 ja Siperia-liikekeskuksen avaamisen 2001 (uudistetussa kehräämössä); useimmille muille rakennuksille (TR 2, TR 4 jne.) ei anneta vuosia. Alue-sääntö: käytetty vain sivun nimeämiä vuosia, tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Tuomiokirkko",
+      "tyyli": "kansallisromantiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1902,
+        "loppu": 1907,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Tampere Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Tampere_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed in the National Romantic style by Lars Sonck, and built between 1902 and 1907",
+            "architecture_style    = [[National Romantic style]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sama sivu 'Tampere Cathedral' kuin Tampereen tuomiokirkko -rivillä; rivit sisällöltään samat. Tarkistettu sivu 'Tampere Cathedral' (Tampereen tuomiokirkko, Lars Sonck). Tyyli lähteen sanoin: en: 'National Romantic style' (infobox architecture_style = [[National Romantic style]] ja teksti 'designed in the National Romantic style'). Valmistuminen: teksti 'built between 1902 and 1907', infobox completed = 1907. Freskot (Hugo Simberg) maalattiin 1905–1906. Ei ristiriitoja. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

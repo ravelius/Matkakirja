@@ -1,0 +1,240 @@
+{
+  "kaupunki": "kosice",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Pyhän Elisabetin tuomiokirkko",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "uusgotiikka",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1378,
+        "loppu": 1508,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Cathedral of St. Elizabeth",
+          "osoite": "https://en.wikipedia.org/wiki/Cathedral_of_St._Elizabeth",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "is a Gothic cathedral in Košice, Slovakia",
+            "| groundbreaking        = 1378",
+            "The presbytery was completed in 1508"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Gothic' ja 'Neogothic' (infobox architecture_style: Gothic, Neogothic; teksti: 'is a Gothic cathedral'); 1800-luvun korjaukset olivat uusgoottilaisia (Fábry 1858–1863, Steindl 1877–1896). Valmistuminen: infobox groundbreaking 1378, valmistuminen 1508; tekstin mukaan rakennus alkoi vuoden 1380 tulipalon jälkeen (ensimmäinen vaihe 1380–1420), joten alku on ristiriitainen (1378 vs 1380). Presbyteeri valmistui 1508, jota pidetään rakennuksen valmistumisvuotena. Tarkistettu itse tuomiokirkko (ei Pyhän Mikaelin kappelia tai Urbanin tornia). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Urbanin torni",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St. Urban Tower",
+          "osoite": "https://en.wikipedia.org/wiki/St._Urban_Tower",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "is a renaissance prismatic campanile with a pyramidal roof",
+            "It was erected in the 16th century."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'renaissance prismatic campanile' (teksti; ei infoboxia). Valmistuminen: lähde antaa vain 'erected in the 16th century' (ei vuotta), joten vuodet null. Lähde mainitsee myös barokkityylisen sipulikupolin, joka rakennettiin 1775 pyramidikaton tilalle, kaariaukion 1912 ja tulipalon 1966 jälkeisen jälleenrakennuksen (avattu uudelleen 1971); näitä ei käytetty tyyliksi. Tarkistettu itse torni. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Hlavná-katu",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Hlavná ulica",
+          "osoite": "https://en.wikipedia.org/wiki/Hlavná_ulica",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The main street was originally a medieval square.",
+            "Most important historical monuments of Košice are located on it."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu (Hlavná ulica, katu/aukio) ei nimeä arkkitehtuurityyliä; infobox on tyyppiä katu (length_m 1200) ilman tyyli- tai valmistumisriviä. Valmistuminen: sivu sanoo vain, että katu oli alun perin keskiaikainen aukio ja nykyinen nimi palautettiin 1990; rakentamisvuosia ei anneta, joten null. Tarkistettu koko katu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Valtionteatteri",
+      "tyyli": "uusbarokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1879,
+        "loppu": 1899,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) State Theatre Košice",
+          "osoite": "https://en.wikipedia.org/wiki/State_Theatre_Košice",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built in a Neo-baroque style according to projects of Adolf Lang during the years 1879–1899"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Neo-baroque style' (teksti; ei infoboxia). Sana 'historismi' ei esiinny sivulla. Valmistuminen: 'during the years 1879–1899'. Tarkistettu sivu National Theatre Košice / State Theatre Košice (itse teatterirakennus). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Immaculata",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1723,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Plague Column, Košice",
+          "osoite": "https://en.wikipedia.org/wiki/Plague_Column,_Košice",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "is a Baroque plague column (Marian and Holy Trinity column)",
+            "now called Hlavná ulica) in 1723."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Baroque plague column' (teksti; ei infoboxia). Valmistuminen: pystytetty 1723 ('erected ... in 1723'). Myöhemmät restauroinnit 1949–1951, 1971–1972 ja 1996–1998 eivät muuta vuotta. Tarkistettu rutto-/Immaculata-pylväs. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Miklušin vankila",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Old Town, Košice",
+          "osoite": "https://en.wikipedia.org/wiki/Old_Town,_Košice",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Mikluš Prison (late-medieval city houses converted into the old city prison)"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu on koko vanhankaupungin (Old Town, Košice) sivu, ei Miklušin vankilaa. Se mainitsee Mikluš-vankilan vain luettelossa: 'late-medieval city houses converted into the old city prison' (aikakausi, ei tyylilaji) ilman vuosilukuja. Tyyli ja valmistumisvuodet null. Tarkistettu vain vankilan maininta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pyövelin bastioni",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1500,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Executioner's Bastion",
+          "osoite": "https://en.wikipedia.org/wiki/Executioner's_Bastion",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "erected around the year 1500",
+            "The bastion was converted in the years 1920–1930"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä tyylilajia (kuvaa puolipyöreää linnoitusrakennusta, jossa kahdeksan tykkikammiota; ei infoboxia), joten null. Valmistuminen: 'erected around the year 1500' eli likimääräinen vuosi (siksi väli). Muutettiin museokäyttöön 1920–1930. Tarkistettu itse bastioni (Rákóczin muistotalo on sen osa). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Jakabin palatsi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Old Town, Košice",
+          "osoite": "https://en.wikipedia.org/wiki/Old_Town,_Košice",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Jakab Palace (Mlynská Street)"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu on koko vanhankaupungin (Old Town, Košice) sivu, ei Jakabin palatsia. Se mainitsee Jakab Palacen vain luettelossa (Mlynská Street) ilman tyyliä tai vuosilukuja. Tyyli ja valmistumisvuodet null. Tarkistettu vain palatsin maininta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

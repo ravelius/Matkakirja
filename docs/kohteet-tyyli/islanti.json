@@ -1,0 +1,130 @@
+{
+  "kaupunki": "islanti",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Hallgrímskirkja",
+      "tyyli": "ekspressionismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1945,
+        "loppu": 1986,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Hallgrímskirkja",
+          "osoite": "https://en.wikipedia.org/wiki/Hallgrímskirkja",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began in 1945 and ended in 1986",
+            "best described as a piece of Expressionist architecture"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox style 'Expressionist'; teksti 'Expressionist architecture'. Valmistuminen: infobox founded 1945 ja completed 1986; teksti: rakennus alkoi 1945 ja päättyi 1986 (krypta vihitty 1948, torni ja siivet valmiit 1974, laivan vihkiminen 1986). Tarkistettu koko kirkko. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Harpa",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 2007,
+        "loppu": 2011,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Harpa (concert hall)",
+          "osoite": "https://en.wikipedia.org/wiki/Harpa_(concert_hall)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "| completion_date         = 2011",
+            "Construction started in 2007 but was halted"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä (infobox ei tyylilajia; teksti kuvaa vain lasijulkisivua ja teräsrunkoa), joten null. Valmistuminen: infobox construction_start_date 12.1.2007 ja completion_date 2011; avajaiskonsertti 4.5.2011. Rakennus keskeytyi 2008-2011 talouskriisissä. Liitännäiset hotelli- ja toimistorakennukset valmistuivat myöhemmin eikä niitä lasketa. Tarkistettu konserttitalo. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Perlan",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1991,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Perlan",
+          "osoite": "https://en.wikipedia.org/wiki/Perlan",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "on June 21, 1991, the building was opened to the public",
+            "In 1939, a single hot water tank was constructed"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä tyylilajia (kuvaa lasikupolia kuuden kaukolämpösäiliön päällä), joten null. Valmistuminen: rakennus avattiin yleisölle 21.6.1991 (infobox established June 21, 1991); ensimmäinen vesisäiliö rakennettiin 1939 ja säiliöt purettiin ja rakennettiin uudelleen 1980-luvun lopulla (ei tarkkaa vuotta), joten alku null. Tarkistettu Perlan-rakennus. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Höfði",
+      "tyyli": "jugend",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1909,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Höfði",
+          "osoite": "https://en.wikipedia.org/wiki/Höfði",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The house, which shows the influence of Jugendstil",
+            "is a house in Reykjavík, Iceland, built in 1909"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: infobox architectural_style 'Jugendstil'; teksti 'shows the influence of Jugendstil'. Valmistuminen: 'built in 1909' (infobox opened_date 1909); talo valmistettiin esivalmisteena Norjassa ja pystytettiin 1909. Tarkistettu itse talo. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}
