@@ -218,7 +218,7 @@
       "muotokieli": null,
       "valmistui": {
         "alku": 1748,
-        "loppu": 1754,
+        "loppu": 1854,
         "tarkkuus": "väli"
       },
       "purettu": null,
@@ -230,14 +230,13 @@
           "itsenainen": false,
           "kohdat": [
             "Construction of the fortress began in 1748 under the Swedish Crown",
-            "Sveaborg remained in an incomplete state",
-            "the main fortifications on Vargö were ready in 1754"
+            "Suomenlinna Church, built in 1854"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: infoboxissa ei tyylirivia. Teksti kuvaa 'bastion fortress' ja 'the star fort style of fortifications' (linnoitustyyppi, ei arkkitehtuurityyli) sekä 'baroque cityscape composition of the overall plan' ja 'a baroque square on Iso Mustasaari' (suunnitelman kaupunkikuva); koko kohteelle ei nimetä yhtä arkkitehtuurityyliä, joten tyyli on null. Valmistuminen: rakentaminen alkoi tammikuussa 1748; nopea rakennusvaihe päättyi 1757; Gustavssvärdin linnoitukset valmistuivat 1751 ja Vargön 1754; sivun mukaan linnoitus oli keskeneräinen vielä 1788. Kompleksi (KK:N PÄÄTÖS 13.48 ja 14.51): alku = vanhimman nimetyn vaiheen alku, loppu = lähteen nimeämän viimeisen uuden päärakennuksen tai siiven valmistuminen; muutostyö, kunnostus tai käyttötarkoituksen vaihto ei ole loppu. Alku 1748 = rakentamisen alku (tammikuu 1748, Ehrensvärdin suunnitelma); loppu 1754 = Vargön (Susisaari) päälinnoitukset valmiit ('ready in 1754'), viimeinen lähteen nimeämä linnoitusosa vuosiluvulla (Gustavssvärd 1751 aiempi). Nopea rakennusvaihe päättyi 1757, ja linnoitus oli sivun mukaan keskeneräinen vielä 1788, joten loppu on väli. Venäjän ajan rakennusohjelmalle (kasarmit, telakka) sivu ei anna vuosia. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: infoboxissa ei tyylirivia. Teksti kuvaa 'bastion fortress' ja 'the star fort style of fortifications' (linnoitustyyppi, ei arkkitehtuurityyli) sekä 'baroque cityscape composition of the overall plan' ja 'a baroque square on Iso Mustasaari' (suunnitelman kaupunkikuva); koko kohteelle ei nimetä yhtä arkkitehtuurityyliä, joten tyyli on null. Valmistuminen: rakentaminen alkoi tammikuussa 1748; nopea rakennusvaihe päättyi 1757; Gustavssvärdin linnoitukset valmistuivat 1751 ja Vargön 1754; sivun mukaan linnoitus oli keskeneräinen vielä 1788. Kompleksi (KK:N PÄÄTÖS 13.48 ja 14.51): alku = vanhimman nimetyn vaiheen alku, loppu = lähteen nimeämän viimeisen uuden päärakennuksen tai siiven valmistuminen; muutostyö, kunnostus tai käyttötarkoituksen vaihto ei ole loppu. Alku 1748 = rakentamisen alku (tammikuu 1748, Ehrensvärdin suunnitelma); loppu 1854 = Suomenlinnan kirkko ('Suomenlinna Church, built in 1854'), viimeinen lähteen nimeämä linnoituksen päärakennus vuosiluvulla; linnoitusosista viimeinen nimetty on Vargön päälinnoitukset 1754 (Gustavssvärdin 1751 aiempi). Koulurakennus 1908 (nyt hostelli) ja huoltotunneli 1982 ovat apurakennus ja infrastruktuuri eivätkä linnoituksen päärakennus tai linnoitusosa, joten niitä ei lasketa loppuun; 1915 alkanut Krepost Sveaborg -puolustusjärjestelmä on linnoitusrengas Helsingin ympärillä, ei saaren päärakennus. Nopea rakennusvaihe päättyi 1757, ja linnoitus oli sivun mukaan keskeneräinen vielä 1788, joten tarkkuus on väli. Venäjän ajan rakennusohjelmalle (kasarmit, telakka) sivu ei anna vuosia. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     }
   ]
 }
