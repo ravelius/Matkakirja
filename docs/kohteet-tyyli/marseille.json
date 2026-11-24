@@ -1,0 +1,186 @@
+{
+  "kaupunki": "marseille",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Marseillen siirtosilta",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1905,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1944,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Marseille Transporter Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Marseille_Transporter_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "inaugurated in 1905 and destroyed in 1944",
+            "It was inaugurated on 15 December 1905."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei infoboxia eikä tyylisanaa; sivu kuvaa vain tyypin 'transporter bridge' (siirtosilta) ja suunnittelijan Ferdinand Arnodinin (rakennetyyppi, ei tyyli). Valmistuminen: 'built in nineteen months' ja vihitty 15.12.1905; alkuvuotta sivu ei anna, joten alku tyhjä. Purku/tuho: saksalaiset räjäyttivät sillan 22.8.1944 (vain pohjoistorni putosi veteen); loput romahtivat 1.9.1945 räjäytyksen jälkeen; johdanto sanoo 'destroyed in 1944', joten tuhovuosi 1944. 1930-luvulla silta oli vain koriste, koska kunnossapitoon ei ollut varoja. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "MuCEM",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": null,
+        "loppu": 2013,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Museum of European and Mediterranean Civilisations",
+          "osoite": "https://en.wikipedia.org/wiki/Museum_of_European_and_Mediterranean_Civilisations",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was inaugurated in 2013",
+            "{{Start date and age|2013|06|01|df=y}}"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä arkkitehtuurityyliä (infoboxissa vain nimi, perustamispäivä ja arkkitehdit; tekstissä rakennuksen kuvaus 'a latticework shell of fibre-reinforced concrete', ei tyylisanaa). Valmistuminen: museo vihittiin 2013 (infobox established 1.6.2013; Marseille-Provence 2013 -kulttuuripääkaupunkivuosi); rakennuksen aloitusvuotta sivu ei anna. Arkkitehti Rudy Ricciotti yhdessä Roland Cartan kanssa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Marseillen katedraali",
+      "tyyli": "uusbysantti",
+      "ala": null,
+      "tyyli2": "uusroomalainen",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1852,
+        "loppu": 1896,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Marseille Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Marseille_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The foundation stone was laid by Emperor Napoleon III in 1852",
+            "It was completed in 1896, given the title of minor basilica"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'built on an enormous scale in the Byzantine and Roman Revival styles' (teksti); infoboxissa ei tyylirivia. Sivu ei sano erikseen 'Byzantine Revival', joten tulkinta uusbysantti ja uusroomalainen perustuu sanaparin 'Byzantine and Roman Revival'; ala jätetty null. Valmistuminen: tarkistettiin nykyinen 'Nouvelle Major': peruskivi 1852 (Napoleon III), ensimmäinen jumalanpalvelus 1893, valmis 1896, vihitty 1897. Vanha katedraali (12. vuosisata, 'simple Romanesque style') on eri rakennus, josta osa on jäljellä; sen kaksi nave-jaksoa purettiin 1850-luvulla. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Saint-Victorin kirkko",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1020,
+        "loppu": 1200,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Abbey of St Victor, Marseille",
+          "osoite": "https://en.wikipedia.org/wiki/Abbey_of_St_Victor,_Marseille",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "began construction work in 1020, building the first upper church, tower and altar",
+            "dedicated by Pope Benedict IX in 1040 and rebuilt in 1200"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä arkkitehtuurityyliä (ei infoboxia), joten tyyli on null. Valmistuminen: tarkistettiin luostarin kirkko (St Victor), joka on luostarista jäljellä; sivun mukaan se vihittiin 1040 ja 'rebuilt in 1200'; apotti Isarn aloitti rakennustyöt 1020 (ensimmäinen yläkirkko, torni ja alttari); kirkko kunnostettiin 1800-luvulla ja nostettiin basilica minoriksi 1934. Alku 1020 = vanhimman nimetyn kirkkovaiheen alku (Isarn aloitti rakennustyöt), 1040 on vihkimisvuosi ja 1200 jälleenrakennus; loppu 1200 on lähteen 'rebuilt in 1200', joten tarkkuus väli. Luostarin perustamista 415 ei lasketa alkuun, koska se koskee luostaria eikä nykyistä kirkkoa; luostari tuhoutui useasti. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Notre-Dame de la Garde",
+      "tyyli": "uusbysantti",
+      "ala": null,
+      "tyyli2": "romaaninen",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1853,
+        "loppu": 1897,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Notre-Dame de la Garde",
+          "osoite": "https://en.wikipedia.org/wiki/Notre-Dame_de_la_Garde",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "completed = 1897",
+            "Construction of the basilica began in 1853 and lasted for over 40 years."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'upper church of Neo-Byzantine style' (teksti); alakirkko (krypta) 'in the Romanesque style' (teksti). Infoboxissa ei tyylirivi. Valmistuminen: infobox groundbreaking = 1853, completed = 1897; teksti sanoo rakentamisen alkaneen 1853 ja kestäneen yli 40 vuotta ja kirkon vihityn keskeneräisenä 5.6.1864. Päätyyli on yläkirkon tyyli; kryptan romaaninen merkitty tyyli2:ksi. Sivu mainitsee myös ensimmäisen kappelin (1214–1218) ja 1500-luvun linnakkeen, jotka eivät ole nykyinen basilika. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Saint-Charlesin asema",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1848,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Marseille-Saint-Charles station",
+          "osoite": "https://en.wikipedia.org/wiki/Marseille-Saint-Charles_station",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It opened on 8 January 1848",
+            "the grand staircase was opened on 22 December 1925"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: infoboxin rivi on 'style = SNCF', joka ei ole arkkitehtuurityyli, eikä teksti nimeä tyyliä; tyyli on null. Valmistuminen: asema avattiin 8.1.1848 (PLM:n rakennuttama), joten loppu on avausvuosi; alkua ei kerrota. Suuret portaat rakennettiin 1923–1925 (avattiin 22.12.1925, vihittiin 24.4.1927), pohjoispuolen rakennukset rakennettiin sodan jälkeen uudelleen ja asemaa uudistettiin 2001–2007 (valmis joulukuussa 2007). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}
