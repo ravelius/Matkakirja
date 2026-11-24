@@ -8,6 +8,8 @@ import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 
 const juuri = join(dirname(fileURLToPath(import.meta.url)), '..');
 const skripti = join(juuri, 'tools/tyotavat/sanavahti.py');
@@ -28,8 +30,15 @@ test('teksti: mittausehto osuu, jälkikäteinen mittaus ei', () => {
   assert.equal(e.status, 0, e.stdout);
 });
 
-test('hook: KK:N PÄÄTÖS ilman hakua varoittaa, merkinnällä ei', () => {
-  const h = (m) => aja(['--hook'], JSON.stringify({ hook_event_name: 'PostToolUse', tool_input: { message: m } })).stdout;
-  assert.match(h('KK:N PÄÄTÖS 13.40: Temple junaan.'), /KK-PAATOS/);
+test('hook: KK:N PÄÄTÖS ilman hakua vain kirjataan (P-261125-2), merkinnällä ei mitään', () => {
+  const tmp = mkdtempSync(join(tmpdir(), 'sanavahti-'));
+  const tsv = join(tmp, 'huomiot.tsv');
+  const h = (m) => spawnSync('python3', ['-I', skripti, '--hook'], {
+    input: JSON.stringify({ hook_event_name: 'PostToolUse', tool_input: { message: m } }),
+    encoding: 'utf8', env: { ...process.env, SANAVAHTI_HUOMIOT: tsv },
+  }).stdout;
+  assert.equal(h('KK:N PÄÄTÖS 13.40: Temple junaan.'), '');
+  assert.match(readFileSync(tsv, 'utf8'), /KK-PAATOS/);
   assert.equal(h('KK:N PÄÄTÖS 13.40 (aiempi: P-261117-55): Temple junaan.'), '');
+  rmSync(tmp, { recursive: true, force: true });
 });
