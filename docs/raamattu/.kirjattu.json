@@ -1,11 +1,11 @@
 {
  "aiheet.json": {
-  "sha": "e053d45ff5a52565",
-  "aika": "2026-11-23T16:32:54.872Z"
+  "sha": "e98d61a2f6ff8cd2",
+  "aika": "2026-11-24T10:17:49.004Z"
  },
  "AIHEET.md": {
-  "sha": "5c2ec6e42b41313a",
-  "aika": "2026-11-24T10:12:59.304Z"
+  "sha": "bb53def3342f2ade",
+  "aika": "2026-11-24T10:19:48.280Z"
  },
  "KIRJASTOT.md": {
   "sha": "020b0155526e0225",
@@ -92,8 +92,8 @@
   "aika": "2026-11-12T15:03:17.426Z"
  },
  "aiheet/testit.md": {
-  "sha": "862cac496eef6424",
-  "aika": "2026-11-24T10:11:32.126Z"
+  "sha": "ee5cc219218f7edd",
+  "aika": "2026-11-24T10:19:36.513Z"
  },
  "aiheet/tyylikirja.md": {
   "sha": "cee451132050695b",
@@ -270,5 +270,9 @@
  "KIRJASTOT-peli.md": {
   "sha": "79424268f66eded1",
   "aika": "2026-11-24T08:11:36.751Z"
+ },
+ "aiheet/kehittajatila.md": {
+  "sha": "012e5512484c6c3a",
+  "aika": "2026-11-24T10:19:48.280Z"
  }
 }

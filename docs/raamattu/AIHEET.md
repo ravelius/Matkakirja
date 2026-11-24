@@ -1,6 +1,6 @@
 # AIHEET (generoitu: node tools/kirjaa.mjs; älä muokkaa käsin)
 
-Aiheita 56 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
+Aiheita 57 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
@@ -42,7 +42,7 @@ Aiheita 56 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 2.9 kt | 24.11.2026 |
 | lisenssit-ja-lataukset | Lisenssit ja lataukset | PT | 3.0 kt | 14.11.2026 |
 | oikeudet-ja-ansainta | Oikeudet ja ansainta | KK | 2.9 kt | 12.11.2026 |
-| testit | Testit | NS | 3.0 kt | 24.11.2026 |
+| testit | Testit | NS | 2.7 kt | 24.11.2026 |
 | valmiin-maaritelma | Valmiin määritelmä | KK | 3.0 kt | 18.11.2026 |
 | juna-ja-julkaisu | Juna ja julkaisu | JU | 3.0 kt | 18.11.2026 |
 | laitteet-ja-simulaattorit | Laitteet ja simulaattorit | JU | 3.0 kt | 22.11.2026 |
@@ -60,3 +60,4 @@ Aiheita 56 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | noston-kuvat | Noston kuvat | NUI | 1.8 kt | 18.11.2026 |
 | ohjain | Ohjain | PK | 1.8 kt | 22.11.2026 |
 | referenssit | Referenssit | SK | 1.6 kt | 23.11.2026 |
+| kehittajatila | Kehittäjä- ja testaajatila | NS | 0.7 kt | 24.11.2026 |
