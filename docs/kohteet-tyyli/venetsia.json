@@ -184,10 +184,10 @@
     },
     {
       "kohde": "Arsenaali",
-      "tyyli": "bysantti",
+      "tyyli": null,
       "ala": null,
-      "tyyli2": "renessanssi",
-      "muotokieli": "bysantti",
+      "tyyli2": null,
+      "muotokieli": null,
       "valmistui": {
         "alku": 1104,
         "loppu": 1320,
@@ -202,13 +202,14 @@
           "itsenainen": false,
           "kohdat": [
             "The Byzantine-style establishment may have existed as early as the 8th century",
-            "in 1320 the Arsenale Nuovo (Italian: New Arsenal) was built"
+            "in 1320 the Arsenale Nuovo (Italian: New Arsenal) was built",
+            "the Newest Arsenal (1473), the Galeazze canal (1564) and the Porta Nova canal (1810)"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'Byzantine-style establishment' (teksti, koskee varhaista laitosta) ja pääportista Porta Magna 'one of the first works of Venetian Renaissance architecture' (vain portti, rakennettu noin 1460); infoboxissa ei tyyliä. Valmistuminen: teksti: nykyisen rakenteen sanotaan yleensä alkaneen 1104, mutta 'there is no evidence for such a precise date' (infobox opened 1104); Arsenale Nuovo rakennettiin 1320, viimeinen nimetty laajennus (Porta Magna noin 1460 ja leijonat 1687 ovat portti ja koriste, eivät päärakennus). Napoleonin aikaan osia tuhottiin ja rakennettiin uudelleen, vuotta ei anneta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli null: lause 'The Byzantine-style establishment may have existed as early as the 8th century, though the present structure…' koskee edeltäjää, ei nykyistä rakennusta (tarkistus 24.11.). Renessanssi vain huomissa portin tyylinä: pääportista Porta Magna 'one of the first works of Venetian Renaissance architecture' (vain portti, rakennettu noin 1460, ei koko kohteen tyyli); infoboxissa ei tyyliä. Valmistuminen: teksti: nykyisen rakenteen sanotaan yleensä alkaneen 1104, mutta 'there is no evidence for such a precise date' (infobox opened 1104); Loppu 1320 = Arsenale Nuovo, tekstin viimeinen nimetty päärakennus; sivun kuvateksti mainitsee myöhemmät allasalueen laajennukset Newest Arsenal 1473, Galeazze-kanava 1564 ja Porta Nova -kanava 1810, jotka ovat laajennuksia eivätkä siirrä loppua (KK 16.39 kampussääntö); myös (Porta Magna noin 1460 ja leijonat 1687 ovat portti ja koriste, eivät päärakennus). Napoleonin aikaan osia tuhottiin ja rakennettiin uudelleen, vuotta ei anneta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Dogen palatsi",
