@@ -44,9 +44,10 @@
     },
     {
       "kohde": "Akropolis",
-      "tyyli": "dorinen",
+      "tyyli": null,
       "ala": null,
-      "tyyli2": "ioninen",
+      "tyyli2": null,
+      "jarjestys": null,
       "muotokieli": "klassinen",
       "valmistui": {
         "alku": -570,
@@ -63,13 +64,13 @@
           "kohdat": [
             "was erected between 570 and 550 BC",
             "Construction of the elegant temple of Erechtheion in Pentelic marble (421–406 BC)",
-            "This Doric limestone building, from which many relics survive"
+            "the Parthenon, the Propylaea, the Erechtheion and the Temple of Athena Nike"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tarkistettu: Ateenan Akropolis (kompleksi). Tyyli: infobox ei anna tyyliä eikä leipäteksti käytä sanaa 'style' koko kohteelle; teksti nimeää pylväsjärjestykset: Hekatompedon 'Doric limestone building', Propylaia 'Doric columns', Erechtheion 'six Ionic columns' ja Athena Niken temppeli 'small Ionic Temple'; tunnukset dorinen ja ioninen ovat näistä (Doric mainittu ensin). Aikakausnimi 'Classical Greece' ei yksin tyylilaji. Alku -570 = vanhin päivätty nimetty temppeli (Hekatompedon, 'erected between 570 and 550 BC'); sivu mainitsee myös mykeneläisen palatsin ja kyklooppimuurin (Late Helladic IIIB 1300–1200 eKr.) mutta ilman tarkkaa rakennusvuotta. Loppu -406 = Erechtheion (421–406 eKr.), viimeinen nimetty klassisen ajan päätemppeli; Athena Niken temppeli valmistui 421–409 eKr. Myöhempi ajoitettu rakennus: Rooma ja Augustus -temppeli 'last significant ancient construction' (Julio-Claudian) ja Herodes Atticuksen odeion 161 jKr. (rinteellä), ei siirrä loppua. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tarkistettu: Ateenan Akropolis (kompleksi). Tyyli null: infobox ei anna tyyliä eikä leipäteksti käytä sanaa 'style' koko kohteelle (KK 17.41: pylväsjärjestys ei ole tyylitunnus). Järjestys null, koska kompleksissa on kaksi: Propylaia 'Doric columns', Erechtheion 'six Ionic columns'; sivulla ei ole lausetta, joka nimeäisi Parthenonin järjestyksen. Aikakausnimi 'Classical Greece' ei yksin tyylilaji. Alku -570 = vanhin päivätty nimetty temppeli (Hekatompedon, 'erected between 570 and 550 BC'); sivu mainitsee myös mykeneläisen palatsin ja kyklooppimuurin (Late Helladic IIIB 1300–1200 eKr.) mutta ilman tarkkaa rakennusvuotta. Loppu -406 = Erechtheion (421–406 eKr.), viimeinen nimetty klassisen ajan päätemppeli; Athena Niken temppeli valmistui 421–409 eKr. Myöhempi ajoitettu rakennus: Rooma ja Augustus -temppeli 'last significant ancient construction' (Julio-Claudian) ja Herodes Atticuksen odeion 161 jKr. (rinteellä), ei siirrä loppua. Ei purkuvuotta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Akropolis-museo",
@@ -103,7 +104,8 @@
       "kohde": "Zeuksen temppeli",
       "tyyli": "klassinen",
       "ala": null,
-      "tyyli2": "korinttilainen",
+      "tyyli2": null,
+      "jarjestys": "korinttilainen",
       "muotokieli": "klassinen",
       "valmistui": {
         "alku": -520,
@@ -127,7 +129,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tarkistettu: Olympieion (Zeuksen temppeli Ateenassa). Tyyli: infobox 'Classical' (Classical architecture) -> klassinen; teksti mainitsee myös alkuperäisen suunnitelman 'in the Doric style' ja Antiokhos IV:n aikaisen muutoksen dooriasta korinttilaiseen ('Corinthian order', myös 'was of the Corinthian order'); tyyli2 = korinttilainen (toteutunut muoto), dorinen vain huomissa. Valmistuminen: infobox rakennus alkoi '561–527 BC', mutta teksti sanoo suuren uuden temppelin aloitetun 'around 520 BC' (Hippias ja Hipparkhos) ja keskeytyneen 510 eKr.; alku -520 tekstin mukaan. Loppu: infobox 'completion_date = 131 AD'; teksti 'formally dedicated by Hadrian in 132' ja 'completed ... 2nd century AD'; loppu 131 infobox mukaan, vihkiminen 132. Ei purkuvuotta: temppeli vahingoittui 267 jKr., tuhoutui maanjäristyksessä 400-luvulla (jäljellä 15 pylvästä). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tarkistettu: Olympieion (Zeuksen temppeli Ateenassa). Tyyli: infobox 'Classical' (Classical architecture) -> klassinen; teksti mainitsee myös alkuperäisen suunnitelman 'in the Doric style' ja Antiokhos IV:n aikaisen muutoksen dooriasta korinttilaiseen ('Corinthian order', myös 'was of the Corinthian order'); järjestys = korinttilainen (toteutunut muoto; KK 17.41 pylväsjärjestys omaan kenttään), dorinen vain huomissa. Valmistuminen: infobox rakennus alkoi '561–527 BC', mutta teksti sanoo suuren uuden temppelin aloitetun 'around 520 BC' (Hippias ja Hipparkhos) ja keskeytyneen 510 eKr.; alku -520 tekstin mukaan. Loppu: infobox 'completion_date = 131 AD'; teksti 'formally dedicated by Hadrian in 132' ja 'completed ... 2nd century AD'; loppu 131 infobox mukaan, vihkiminen 132. Ei purkuvuotta: temppeli vahingoittui 267 jKr., tuhoutui maanjäristyksessä 400-luvulla (jäljellä 15 pylvästä). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Sýntagman aukio",
@@ -215,9 +217,11 @@
     },
     {
       "kohde": "Niken temppeli",
-      "tyyli": "ioninen",
+      "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "jarjestys": "joonialainen",
+      "jalleenrakennettu": 1834,
       "muotokieli": "klassinen",
       "valmistui": {
         "alku": -449,
@@ -239,7 +243,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tarkistettu: Athena Niken temppeli Akropoliksella (sivulla ei infoboxia). Tyyli: teksti 'fully Ionic temple' ja 'tetrastyle (four column) Ionic structure' -> ioninen (pylväsjärjestys; sivu ei käytä sanaa style temppelistä, friisien tyyliä kutsutaan 'idealized classical style'). Valmistuminen: 'new temple construction was underway in 449 BC and was finished around 420 BC' (alku -449, loppu -420, 'around'). Myöhemmin: ottomaanit purkivat 1686, jälleenrakennus 1834 (Ross), anastylosis 1836, purku 1998 ja kunnostus valmis 2010. Ei lopullista purkuvuotta, koska temppeli on pystytetty uudelleen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tarkistettu: Athena Niken temppeli Akropoliksella (sivulla ei infoboxia). Tyyli null (pylväsjärjestys ei ole tyylitunnus, KK 17.41); järjestys joonialainen: teksti 'fully Ionic temple' ja 'tetrastyle (four column) Ionic structure' (sivu ei käytä sanaa style temppelistä, friisien tyyliä kutsutaan 'idealized classical style'). Valmistuminen: 'new temple construction was underway in 449 BC and was finished around 420 BC' (alku -449, loppu -420, 'around'). Myöhemmin: ottomaanit purkivat 1686, jälleenrakennus 1834 (Ross; alkuperäisistä kivistä pystytetty uudelleen = muutostyö, loppu pysyy, vuosi kenttään jalleenrakennettu; KK 17.41), anastylosis 1836, purku 1998 ja kunnostus valmis 2010. Ei lopullista purkuvuotta, koska temppeli on pystytetty uudelleen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     }
   ]
 }
