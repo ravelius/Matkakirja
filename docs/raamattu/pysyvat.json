@@ -557,6 +557,16 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-11-20T17:46:22.882Z"
+    },
+    {
+     "pvm": "24.11.2026",
+     "klo": "12.13",
+     "lahde": "P-261124-19",
+     "sanat": "pitääkö ajaa aina täydellä tarkkuudella ja 50fps, pitäisikö ajot speksata vain tarpeen mukaan tarkemmin?",
+     "sha": "38c3fe305e6f9814",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-11-24T10:14:37.337Z"
     }
    ],
    "muutokset": []
