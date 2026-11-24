@@ -4,8 +4,8 @@ TAVOITE: Jokainen tietää, kuka päättää ja tekee ja minne tulos lähtee; ty
 
 SÄÄNNÖT:
 1. Pysyvät roolit: JU julkaisu, NS natiivi, NUI käyttöliittymä, PK pelilogiikka, KS kartat, VS valo, LAV kohtaukset, SK tekstit, ÄÄ äänet. SUUNNITTELU suunnittelee KK:n tehtävästä ja jonottaa roolien tehtävät, ei toteuta. [P-261116-18] TARKASTAJA tarkistaa palautukset: omistajan pyytämä ensin; työkaluista päivällä lupaus, kiertotiet kerran yössä. [P-261120-23] [P-261121-29] [R-7.4]
-2. Session nimi on Rooli (malli, taso); versaalilla vain PÄÄTOIMITTAJA ja CHAT (= KK). Nimi asetetaan luonnissa, nollauksessa ja mallin vaihtuessa. Roolisessiot ylätasolla. [R-7.5] [P-261117-115] [P-261123-49]
-3. KK antaa tehtävän ja linjan; rooli päättää tekniikan ja kertoo jälkikäteen. Näkyvä, sisältö ja järjestys ovat KK:n ja omistajan. Erimielisyydestä KK ja PT sopivat. [P-261110-8] [P-261121-28]
+2. Session nimi on Rooli (malli, taso); versaalilla vain PÄÄTOIMITTAJA ja CHAT (= KK). Nimi asetetaan luonnissa, nollauksessa ja mallinvaihdossa. Roolisessiot ylätasolla. [R-7.5] [P-261117-115] [P-261123-49]
+3. KK antaa tehtävän ja linjan; rooli päättää tekniikan, kertoo jälkikäteen. Näkyvä, sisältö ja järjestys ovat KK:n ja omistajan. Erimielisyydestä KK ja PT sopivat. [P-261110-8] [P-261121-28]
 4. Roolit palauttavat Tarkastajalle; varaukseton KELPAA = junasana myös näkyvälle, aina ilman versioriviä: PT nippuun. KK:n junasana roolille yhtenä viestinä; PT katsoo sen tila-nyt.md:stä; lepäävän tai nollautuvan roolin sana suoraan PT:lle. KK:lle ei suoraan: Kirjuri nippuina ~15 min; heti vain omistajan pyyntöjen päätettävät ja jumi. PT päättää levyn, koneen ja Codexin vuorot. [P-261116-22] [P-261122-22] [P-261123-8] [P-261124-34] [P-261125-1]
 5. Viesti PT:lle ≤ 3 riviä, raportti repoon. [R-7.24] [P-261023-2]
 6. Tulos omana viestinä samassa vuorossa; tiedosto ei tavoita ketään. [P-261107-2] [P-261101-2]
@@ -13,11 +13,11 @@ SÄÄNNÖT:
 8. Nollatun tunnus osoitekirjasta tai sessiolistasta, viesti heti uudelleen. Estynyt kanava: posti, Postivahti välittää. [R-7.23] [R-12.20]
 9. Jumiviestissä tilanne, vaihtoehdot, suositus; luvat: avaimet-ja-luvat. Yli 30 min hiljaiselta ensin tapahtumat. [R-7.25]
 10. Postivahti herättää PT:n (lepo, Codex-posti, levy, TestFlight) ja kytkee pudonneen etäohjauksen. [R-7.38] [P-261116-22]
-11. Codex-posti vain postilaatikkohaarassa. Vastaamaton Codex-viesti: 30 min PT, 60 min KK; kuittaamaton tilaus 60 min: rivi KK:lle. [R-7.18] [P-261031-1]
+11. Codex-posti vain postilaatikkohaarassa. Vastaamaton Codex-viesti: 30 min PT, 60 min KK; kuittaamaton tilaus 60 min → KK. [R-7.18] [P-261031-1]
 12. Rajapinta sovitaan ennen rinnakkaista työtä; toisen tiedostoja ei paikata hiljaa. [R-7.17]
-13. Ennen isoa erää katsotaan muiden haarat. [R-7.28]
-14. PT harkitsee eikä sovella sääntöä sokeasti; PT:n oma ehto puretaan, jos se estää omistajan sanat. [R-7.35] [R-9.5]
-15. Työtä ei lykätä kellon mukaan; odotus on tapahtuma (ajo, sana, tulos). HEREILLÄ ≤ 5 ajojonon roolia (tila-nyt.md); ajoa odottava lepää; lepäävä herää vain omaan ajotulokseen tai KORJATTAVA-riviin. Omistajan pysäytys: kesken omaan haaraan, lepo hänen sanaansa asti. [P-261116-28] [P-261119-36] [P-261125-1]
+13. Ennen isoa erää katso muiden haarat. [R-7.28]
+14. PT harkitsee eikä sovella sääntöä sokeasti; käskyssä on ehdon lähde, ja PT:n oma ehto puretaan, jos se estää omistajan sanat. [R-7.35] [R-9.5]
+15. Työtä ei lykätä kellon mukaan; odotus on tapahtuma (ajo, sana, tulos). HEREILLÄ ≤ 5 ajojonon roolia (tila-nyt.md); ajoa odottava lepää; lepäävä herää vain omaan ajotulokseen tai KORJATTAVAAN. Omistajan pysäytys: kesken omaan haaraan, lepo hänen sanaansa. [P-261116-28] [P-261119-36] [P-261125-1]
 
 EI VIKA:
 - Rooli ei kuittaa viestiä.
