@@ -2,7 +2,7 @@
   "kaupunki": "pariisi",
   "laadittu": "24.11.2026",
   "tekija": "SK",
-  "paatos": "KK:N PÄÄTÖS 11.58 ja 12.22 (aiempi: P-261124-14, P-261124-13; B 3, B 7)",
+  "paatos": "KK:N PÄÄTÖS 11.58, 12.22 ja 12.26 (aiempi: P-261124-14, P-261124-13; B 3, B 7)",
   "selite": {
     "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
     "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
@@ -10,7 +10,8 @@
     "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
     "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
     "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
-    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos"
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
   },
   "kohteet": [
     {
@@ -18,6 +19,7 @@
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": 1130,
         "loppu": 1684,
@@ -56,6 +58,7 @@
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": 1240,
         "loppu": null,
@@ -93,6 +96,7 @@
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1810,
         "loppu": 1838,
@@ -127,9 +131,10 @@
     },
     {
       "kohde": "Palais de l'Industrie",
-      "tyyli": "historismi",
-      "ala": "eklektinen",
-      "tyyli2": "rautarakenne",
+      "tyyli": "eklektinen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1855,
         "loppu": 1855,
@@ -162,13 +167,14 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: fr: 'architecture rationaliste de fer et de verre' pitkän kivijulkisivun takana, 'façade en pierre de style éclectique'; en: kriitikot 'Gothic heaviness', kivikuori rauta-lasi-rakenteen päällä. Kadonnut kohde (1855 -rakennus; en mainitsee, että samalla paikalla oli aiemmat Palais de l'Industrie 1839, 1844, 1849). Valmistuminen: rakennettu vuoden 1855 maailmannäyttelyyn, vihitty 15.5.1855; en: ei vielä valmis näyttelyn avautuessa, joten loppu 1855 on likimääräinen. Purku: en 'demolished in 1897'; fr 'démoli dès 1896' (käytti 1897 asti salonkeihin) – ristiriita 1896/1897; purettu-kenttään 1897 (en), purku alkoi fr:n mukaan 1896. Tyyli: fr sanoo julkisivun olevan 'style éclectique' (ala eklektinen vahvistuu fr:stä, en ei käytä sanaa); rakenne on rauta ja lasi (tyyli2 rautarakenne). 'historismi' ei esiinny lähteissä sanana; se on arvion luokittelu eklektisen kivijulkisivun päälle, siksi tyyli on vain osittain lähteen sana. en: kriitikot moittivat 'Gothic heaviness' -piirrettä (ei tyylinimi). Tyylilajitiedosto puuttuu. Muotokieli: rauta-lasi (rakenne; fr kuvaa julkisivun kaariarkadit 'arcades en plein cintre')."
+      "huom": "Tyyli lähteen sanalla: fr 'style éclectique'; rauta ja lasi on aine, ei tyyli (tyyli2 null). Tyyli lähteen sanoin: fr: 'architecture rationaliste de fer et de verre' pitkän kivijulkisivun takana, 'façade en pierre de style éclectique'; en: kriitikot 'Gothic heaviness', kivikuori rauta-lasi-rakenteen päällä. Kadonnut kohde (1855 -rakennus; en mainitsee, että samalla paikalla oli aiemmat Palais de l'Industrie 1839, 1844, 1849). Valmistuminen: rakennettu vuoden 1855 maailmannäyttelyyn, vihitty 15.5.1855; en: ei vielä valmis näyttelyn avautuessa, joten loppu 1855 on likimääräinen. Purku: en 'demolished in 1897'; fr 'démoli dès 1896' (käytti 1897 asti salonkeihin) – ristiriita 1896/1897; purettu-kenttään 1897 (en), purku alkoi fr:n mukaan 1896. Tyyli: fr sanoo julkisivun olevan 'style éclectique' (ala eklektinen vahvistuu fr:stä, en ei käytä sanaa); rakenne on rauta ja lasi (tyyli2 rautarakenne). 'historismi' ei esiinny lähteissä sanana; se on arvion luokittelu eklektisen kivijulkisivun päälle, siksi tyyli on vain osittain lähteen sana. en: kriitikot moittivat 'Gothic heaviness' -piirrettä (ei tyylinimi). Tyylilajitiedosto puuttuu. Muotokieli: rauta-lasi (rakenne; fr kuvaa julkisivun kaariarkadit 'arcades en plein cintre')."
     },
     {
       "kohde": "Trocadéron palatsi",
-      "tyyli": "historismi",
-      "ala": "uusmaurilainen",
+      "tyyli": "eklektinen",
+      "ala": null,
       "tyyli2": null,
+      "muotokieli": "islamilainen",
       "valmistui": {
         "alku": 1876,
         "loppu": 1878,
@@ -200,13 +206,14 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'eclectic building of Moorish and neo-Byzantine inspiration'; fr: 'de tendance éclectique, d'inspirations mauresque et néo-byzantine'. Kadonnut kohde (keskiosa; siivet säilytettiin uudessa Palais de Chaillot'ssa 1937, en: 'retained most of the original structure, except for the central part'). Arkkitehdit Davioud ja Bourdais. Molemmat lähteet sanovat tyylin olevan 'mauresque ou néo-byzantin' (en: 'Moorish or neo-Byzantine'); ala uusmaurilainen vahvistuu vain osittain, koska uusbysantti on lähteissä yhtä perusteltu vaihtoehto – ei ratkaista. Lisäksi 'Flemish-style' -päätykoriste (julkisivu puiston puolella) ja 'style fantaisiste'. 'historismi' = 'eclectic' -sanan luokittelu. Valmistui: työt marraskuu 1876 – kesäkuu 1878 (en ja fr samat), ensimmäinen virallinen konsertti 8.6.1878. Purettu: 'dismantled 1935' (en ja fr). Tyylilajitiedosto puuttuu. Muotokieli: islamilainen tai bysantti (lähteet: 'mauresque ou néo-byzantin'); ei ratkaista."
+      "huom": "Ala null: lähteet sanovat yhtä lailla mauresque/Moorish ja néo-byzantin (en 'Moorish or neo-Byzantine', fr 'mauresque ou néo-byzantin'); tyyli lähteen sanalla 'eclectic'/'éclectique'. Tyyli lähteen sanoin: en: 'eclectic building of Moorish and neo-Byzantine inspiration'; fr: 'de tendance éclectique, d'inspirations mauresque et néo-byzantine'. Kadonnut kohde (keskiosa; siivet säilytettiin uudessa Palais de Chaillot'ssa 1937, en: 'retained most of the original structure, except for the central part'). Arkkitehdit Davioud ja Bourdais. Molemmat lähteet sanovat tyylin olevan 'mauresque ou néo-byzantin' (en: 'Moorish or neo-Byzantine'); ala uusmaurilainen vahvistuu vain osittain, koska uusbysantti on lähteissä yhtä perusteltu vaihtoehto – ei ratkaista. Lisäksi 'Flemish-style' -päätykoriste (julkisivu puiston puolella) ja 'style fantaisiste'. 'historismi' = 'eclectic' -sanan luokittelu. Valmistui: työt marraskuu 1876 – kesäkuu 1878 (en ja fr samat), ensimmäinen virallinen konsertti 8.6.1878. Purettu: 'dismantled 1935' (en ja fr). Tyylilajitiedosto puuttuu. Muotokieli: islamilainen tai bysantti (lähteet: 'mauresque ou néo-byzantin'); ei ratkaista."
     },
     {
       "kohde": "Galerie des Machines",
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "rauta-lasi",
       "valmistui": {
         "alku": 1889,
         "loppu": 1889,
@@ -244,6 +251,7 @@
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "rauta-lasi",
       "valmistui": {
         "alku": 1857,
         "loppu": 1874,
@@ -267,13 +275,14 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli null: lähde ei nimeä tyyliä; rautarakenne on rakennustyyppi tai rakennetapa, ei tyyli (ei kirjata tyyliksi). Tyyli lähteen sanoin: fr: 'pavillons Baltard, de verre et de métal'; 'colonnettes en fonte'; keisari vaati 'système de construction en métal'. Kadonnut kohde. Tarkistettu rakennus: Victor Baltardin rautaiset hallipaviljongit (Halles centrales, 1. kaupunginosa), jotka purettiin 1971–73; ei keskiaikaisia halleja eikä nykyistä Forumia/Canopéeta. en-tiedosto tyhjä (sivua ei ole), fr-sivu 'Halles de Paris' kattaa Baltardin hallit; käytössä vain yksi lähde. Ajoitus: fr:n alkukappale 'terminés entre 1863 et 1874', mutta rungon mukaan ensimmäiset paviljongit avattiin 1857, muut 1858, 1860 ja 1874 (sama sivu ristiriidassa itsensä kanssa; mainitsee myös 'ensemble des dix pavillons' ja 12 suunniteltua). Ensimmäinen kivipaviljonki (1853) purettiin 1866 ja rakennettiin 1869 muiden mallin mukaan. Valmistui-väli 1857–1874 (avaus–viimeinen); arvion '1850-luku' vahvistuu vain osittain, koska valmistuminen kesti 1874 asti. Purku: 1971 ensimmäiset kuusi paviljonkia, 1973 lihahallit ja loput; purettu-kenttään loppuvuosi 1973 (koko purku 1971–73). Tyylinimeä ei mainita, vain verrattu lasi-metalli -rakenteeseen ('Baltard, architecte classique jusque-là'). Muotokieli: rauta-lasi."
+      "huom": "Tyyli null: lähde ei nimeä tyyliä; rautarakenne on rakennustyyppi tai rakennetapa, ei tyyli (ei kirjata tyyliksi). Tyyli lähteen sanoin: fr: 'pavillons Baltard, de verre et de métal'; 'colonnettes en fonte'; keisari vaati 'système de construction en métal'. Kadonnut kohde. Tarkistettu rakennus: Victor Baltardin rautaiset hallipaviljongit (Halles centrales, 1. kaupunginosa), jotka purettiin 1971–73; ei keskiaikaisia halleja eikä nykyistä Forumia/Canopéeta. en-tiedosto tyhjä (sivua ei ole), fr-sivu 'Halles de Paris' kattaa Baltardin hallit; käytössä vain yksi lähde. Ajoitus: fr:n alkukappale 'terminés entre 1863 et 1874', mutta rungon mukaan ensimmäiset paviljongit avattiin 1857, muut 1858, 1860 ja 1874 (sama sivu ristiriidassa itsensä kanssa; mainitsee myös 'ensemble des dix pavillons' ja 12 suunniteltua). Ensimmäinen kivipaviljonki (1853) purettiin 1866 ja rakennettiin 1869 muiden mallin mukaan. Valmistui-väli 1857–1874 (avaus–viimeinen); arvion '1850-luku' vahvistuu vain osittain, koska valmistuminen kesti 1874 asti. Purku: 1971 ensimmäiset kuusi paviljonkia, 1973 lihahallit ja loput; purettu-kenttään loppuvuosi 1973 (koko purku 1971–73). Tyylinimeä ei mainita, vain verrattu lasi-metalli -rakenteeseen ('Baltard, architecte classique jusque-là'). Muotokieli: rauta-lasi. Yksi lähde (luonnos)."
     },
     {
       "kohde": "Eiffel-torni",
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "rauta-lasi",
       "valmistui": {
         "alku": 1887,
         "loppu": 1889,
@@ -311,6 +320,7 @@
       "tyyli": "uusklassismi",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1806,
         "loppu": 1836,
@@ -356,6 +366,7 @@
       "tyyli": "uusklassismi",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1755,
         "loppu": 1775,
@@ -394,6 +405,7 @@
       "tyyli": "renessanssi",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1190,
         "loppu": 1857,
@@ -429,9 +441,10 @@
     },
     {
       "kohde": "Sacré-Cœur",
-      "tyyli": "historismi",
-      "ala": "uusbysantti",
+      "tyyli": "romano-bysanttilainen",
+      "ala": null,
       "tyyli2": null,
+      "muotokieli": "bysantti",
       "valmistui": {
         "alku": 1875,
         "loppu": 1914,
@@ -472,13 +485,14 @@
       ],
       "tila_tyyli": "tarkistettu",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: Romano-Byzantine (en: 'free interpretation of Romano-Byzantine architecture'; neo-Byzantine-Romanesque plan; fr: basilique romano-byzantine; virallinen: style romano-byzantin). TYYLI on vahvistettu kahdesta itsenäisestä lähteestä (Wikipedia en/fr + basilikan virallinen sivu: romano-byzantin) -> ala uusbysantti, tyyli historismi. VUOSI jää luonnokseksi, koska lähteet eroavat: en 'completed in 1914' (kupoli 1899, kellotorni 1912), fr 'officiellement achevé en 1923' (fr-johdannossa; Hulot johti töitä 1916-1924), virallinen sivu: 1875 peruskivi, 5.6.1891 vihkiäiset ilman suurta kupolia, 6.4.1912 kellotorni valmis, vihkimys (consécration) suunniteltu 17.10.1914 mutta siirtyi sodan vuoksi ja tapahtui 16.10.1919. Virallinen sivu ei sano 'valmistui 1914' sanatarkasti, vaan tukee sitä vain epäsuorasti (1912 + suunniteltu vihkimys 1914), ja 1923 jää vain fr-Wikipedian varaan. Siksi väli 1875-1914 (en), vaihtoehdot 1919 vihkimys / 1923 fr. Apulaisen arvio 1914 vastaa en:ää. en-lisä: myöhemmät arkkitehdit lisäsivät uusklassisia piirteitä (pitkänomaiset kupolit, eteläjulkisivun ikkunat). Tyylilajitiedosto puuttuu. Muotokieli: bysantti."
+      "huom": "Tyyli lähteen sanalla (romano-byzantin / Romano-Byzantine); tyylilajitunnus ratkaistaan (uusbysantti vai oma). Tyyli lähteen sanoin: Romano-Byzantine (en: 'free interpretation of Romano-Byzantine architecture'; neo-Byzantine-Romanesque plan; fr: basilique romano-byzantine; virallinen: style romano-byzantin). TYYLI on vahvistettu kahdesta itsenäisestä lähteestä (Wikipedia en/fr + basilikan virallinen sivu: romano-byzantin) -> ala uusbysantti, tyyli historismi. VUOSI jää luonnokseksi, koska lähteet eroavat: en 'completed in 1914' (kupoli 1899, kellotorni 1912), fr 'officiellement achevé en 1923' (fr-johdannossa; Hulot johti töitä 1916-1924), virallinen sivu: 1875 peruskivi, 5.6.1891 vihkiäiset ilman suurta kupolia, 6.4.1912 kellotorni valmis, vihkimys (consécration) suunniteltu 17.10.1914 mutta siirtyi sodan vuoksi ja tapahtui 16.10.1919. Virallinen sivu ei sano 'valmistui 1914' sanatarkasti, vaan tukee sitä vain epäsuorasti (1912 + suunniteltu vihkimys 1914), ja 1923 jää vain fr-Wikipedian varaan. Siksi väli 1875-1914 (en), vaihtoehdot 1919 vihkimys / 1923 fr. Apulaisen arvio 1914 vastaa en:ää. en-lisä: myöhemmät arkkitehdit lisäsivät uusklassisia piirteitä (pitkänomaiset kupolit, eteläjulkisivun ikkunat). Tyylilajitiedosto puuttuu. Muotokieli: bysantti."
     },
     {
       "kohde": "Panthéon",
       "tyyli": "uusklassismi",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1758,
         "loppu": 1790,
@@ -524,6 +538,7 @@
       "tyyli": "gotiikka",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": 1163,
         "loppu": 1345,
@@ -558,9 +573,10 @@
     },
     {
       "kohde": "Orsayn taidemuseo",
-      "tyyli": "historismi",
-      "ala": "beaux-arts",
+      "tyyli": "beaux-arts",
+      "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1898,
         "loppu": 1900,
@@ -591,13 +607,14 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'a Beaux-Arts railway station'; fr-tekstissä rakennuksen tyyliä ei mainita (en lisäksi: suunnittelu 'anachronism'). Tarkistettu rakennus: Gare d'Orsay (arkkitehdit Laloux, Magne, Bénard; en), joka on edelleen pystyssä museona (vihitty 1986). Kohteen kadonnut=1 -lippu ei saa tukea lähteistä: asema ei ole purettu (en: purkulupa 1970, mutta ministeri Duhamel kielsi purkamisen), joten purettu=null; sen sijaan samalla paikalla ollut aiempi Palais d'Orsay (fr: rakennettu 1810-, tuhoutui 1871 Kommuunissa, rauniona kunnes asema rakennettiin) on KADONNUT; pelin kohde Palais d'Orsay on oma rivinsä. Tyyli: Beaux-Arts vain en:ssä (fr ei sano rakennuksen tyyliä, vain museon kokoelmajaon 'Éclectisme du Second Empire' ja Art nouveau), joten 'beaux-arts' on yhden lähteen sana; ala=beaux-arts ja tyyli 'historismi' on ehdotus (lähteet eivät sano 'historismi'). Apulaisen arvio 1900 vastaa (valmistui 1900, rakennettu 1898-1900). Ei itsenäistä lähdettä -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: klassinen (ehdotus; lähteet eivät käytä muotokieltä, rautarakenne ei ole tekstissä tyylinä). Kadonnut-lippu: pelin nosto kertoo kadonneesta edeltäjästä Palais d'Orsay (1810–1838, poltettiin 1871, rauniot purettiin 1898; oma kohde 'Palais d'Orsay'). Tyylikirjaus koskee paikalla seisovaa Gare d'Orsay -rakennusta (1898–1900, nyt museo); pelin dataa ei muuteta."
+      "huom": "Tyyli lähteen sanalla (en 'Beaux-Arts'). Tyyli lähteen sanoin: en: 'a Beaux-Arts railway station'; fr-tekstissä rakennuksen tyyliä ei mainita (en lisäksi: suunnittelu 'anachronism'). Tarkistettu rakennus: Gare d'Orsay (arkkitehdit Laloux, Magne, Bénard; en), joka on edelleen pystyssä museona (vihitty 1986). Kohteen kadonnut=1 -lippu ei saa tukea lähteistä: asema ei ole purettu (en: purkulupa 1970, mutta ministeri Duhamel kielsi purkamisen), joten purettu=null; sen sijaan samalla paikalla ollut aiempi Palais d'Orsay (fr: rakennettu 1810-, tuhoutui 1871 Kommuunissa, rauniona kunnes asema rakennettiin) on KADONNUT; pelin kohde Palais d'Orsay on oma rivinsä. Tyyli: Beaux-Arts vain en:ssä (fr ei sano rakennuksen tyyliä, vain museon kokoelmajaon 'Éclectisme du Second Empire' ja Art nouveau), joten 'beaux-arts' on yhden lähteen sana; ala=beaux-arts ja tyyli 'historismi' on ehdotus (lähteet eivät sano 'historismi'). Apulaisen arvio 1900 vastaa (valmistui 1900, rakennettu 1898-1900). Ei itsenäistä lähdettä -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: klassinen (ehdotus; lähteet eivät käytä muotokieltä, rautarakenne ei ole tekstissä tyylinä). Kadonnut-lippu: pelin nosto kertoo kadonneesta edeltäjästä Palais d'Orsay (1810–1838, poltettiin 1871, rauniot purettiin 1898; oma kohde 'Palais d'Orsay'). Tyylikirjaus koskee paikalla seisovaa Gare d'Orsay -rakennusta (1898–1900, nyt museo); pelin dataa ei muuteta."
     },
     {
       "kohde": "Palais Garnier",
       "tyyli": "historismi",
       "ala": "eklektinen",
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1861,
         "loppu": 1875,
@@ -628,13 +645,14 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'Napoleon III style' (Second Empire), 'highly eclectic', elementtejä barokista, Palladion klassismista ja renessanssista; fr: 'architecture éclectique et du style historiciste', 'style Second Empire'. Vuosi: en ja fr sopivat (1861-1875; vihitty 5.1.1875; osittainen/väliaikainen julkisivun vihkiäinen 15.8.1867 fr/en). Tyyli: lähteet käyttävät sanoja 'Napoleon III style / Second Empire', 'eclectic', 'historicist'; sanaa 'uusbarokki' EI käytetä Garnierin omissa sivuilla (en sanoo vain sisätilan 'Baroque sumptuousness' ja että Sacré-Cœur-artikkelin mukaan se oli 'neo-Baroque' vertailukohtana), joten apulaisen ala=uusbarokki ei vahvistu; ala=eklektinen lähteiden sanoin. Apulaisen arvio historismi vahvistuu fr:stä ('style historiciste'). Sivuhuomio: Sacré-Cœur-en-sivu ja fr-sivu kutsuvat Garnierin tyyliä neo-barokkiksi, mutta se on toisen kohteen artikkeli. Ei itsenäistä lähdettä (Garnierin virallista sivua ei annettu tälle ryhmälle) -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: klassinen (runsaan koristeellinen Second Empire -eklektinen, ei yksittäinen luokka). Apulaisen arvio (uusbarokki) poistettu; lähteen sanat: Napoleon III style / Second Empire, eklektinen, historismi; luonnos."
+      "huom": "Tyyli lähteen sanalla (fr 'style historiciste'; en 'highly eclectic'). Tyyli lähteen sanoin: en: 'Napoleon III style' (Second Empire), 'highly eclectic', elementtejä barokista, Palladion klassismista ja renessanssista; fr: 'architecture éclectique et du style historiciste', 'style Second Empire'. Vuosi: en ja fr sopivat (1861-1875; vihitty 5.1.1875; osittainen/väliaikainen julkisivun vihkiäinen 15.8.1867 fr/en). Tyyli: lähteet käyttävät sanoja 'Napoleon III style / Second Empire', 'eclectic', 'historicist'; sanaa 'uusbarokki' EI käytetä Garnierin omissa sivuilla (en sanoo vain sisätilan 'Baroque sumptuousness' ja että Sacré-Cœur-artikkelin mukaan se oli 'neo-Baroque' vertailukohtana), joten apulaisen ala=uusbarokki ei vahvistu; ala=eklektinen lähteiden sanoin. Apulaisen arvio historismi vahvistuu fr:stä ('style historiciste'). Sivuhuomio: Sacré-Cœur-en-sivu ja fr-sivu kutsuvat Garnierin tyyliä neo-barokkiksi, mutta se on toisen kohteen artikkeli. Ei itsenäistä lähdettä (Garnierin virallista sivua ei annettu tälle ryhmälle) -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: klassinen (runsaan koristeellinen Second Empire -eklektinen, ei yksittäinen luokka). Apulaisen arvio (uusbarokki) poistettu; lähteen sanat: Napoleon III style / Second Empire, eklektinen, historismi; luonnos."
     },
     {
       "kohde": "Place des Vosges",
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1605,
         "loppu": 1612,
@@ -670,6 +688,7 @@
       "tyyli": "barokki",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1671,
         "loppu": 1706,
@@ -707,6 +726,7 @@
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": null,
         "loppu": null,
@@ -734,6 +754,7 @@
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1512,
         "loppu": 1736,
@@ -769,6 +790,7 @@
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1841,
         "loppu": 1847,
@@ -806,6 +828,7 @@
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": null,
         "loppu": null,
@@ -833,6 +856,7 @@
       "tyyli": "gotiikka",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": 1242,
         "loppu": 1248,
@@ -867,9 +891,10 @@
     },
     {
       "kohde": "Grand Palais",
-      "tyyli": "historismi",
-      "ala": "beaux-arts",
-      "tyyli2": "rautarakenne",
+      "tyyli": "beaux-arts",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1897,
         "loppu": 1900,
@@ -900,13 +925,14 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'Designed according to Beaux-Arts tastes'; 'imposing Classical stone façade with a riot of Art Nouveau ironwork'; 'iron and light steel framing'. Kadonnut-lippu ei koske seisovaa rakennusta (selite lopussa): en kuvaa vuoden 1900 Grand Palaisin yhä olemassa olevaksi (suojeltu monument historique 1975/2000, restauroitu 2001-2007, avattu uudelleen 2024-2025); purettu null. Ainoa purettu rakennus en-tekstissä on Palais de l'Industrie, joka purettiin ennen Grand Palaisin rakentamista 1897. fr-sivu on pelkkä täsmennyssivu (Bangkok, Charleroi, Konstantinopoli, Hanoi, Lille, Kreml, Pariisi), ei vuosia eikä tyyliä. Valmistumisväli 1897-1900 en: rakennus alkoi 1897, avajaiset 1.5.1900; en: rakenteessa ongelmia jo ennen valmistumista. Tyyli: en nimeää Beaux-Artsin, klassisen kivijulkisivun, Art Nouveau -rautakoristeet ja rauta-/teräs-/lasirungon; 'historismi' ei ole lähteen sana, joten tyyli on vain osittain lähteen sana. Muotokieli: epäselvä (klassinen / rauta-lasi / vuosisadanvaihde kaikki sopivat); ratkaisu KK:lle. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (fr täsmennyssivu): luonnos. Kadonnut-lippu: pelin nosto 'Halli, jonka paikalle tuli Grand Palais' kertoo kadonneesta edeltäjästä Palais de l'Industrie (rakennettu 1855, purettu 1897; oma kohde 'Palais de l'Industrie'). Tyylikirjaus koskee paikalla seisovaa Grand Palaisia (1897–1900); pelin dataa ei muuteta."
+      "huom": "Tyyli lähteen sanalla (en 'Beaux-Arts'; lisäksi 'Art Nouveau ironwork' ja rauta/teräs/lasi-runko: rauta on aine, ei tyyli). Tyyli lähteen sanoin: en: 'Designed according to Beaux-Arts tastes'; 'imposing Classical stone façade with a riot of Art Nouveau ironwork'; 'iron and light steel framing'. Kadonnut-lippu ei koske seisovaa rakennusta (selite lopussa): en kuvaa vuoden 1900 Grand Palaisin yhä olemassa olevaksi (suojeltu monument historique 1975/2000, restauroitu 2001-2007, avattu uudelleen 2024-2025); purettu null. Ainoa purettu rakennus en-tekstissä on Palais de l'Industrie, joka purettiin ennen Grand Palaisin rakentamista 1897. fr-sivu on pelkkä täsmennyssivu (Bangkok, Charleroi, Konstantinopoli, Hanoi, Lille, Kreml, Pariisi), ei vuosia eikä tyyliä. Valmistumisväli 1897-1900 en: rakennus alkoi 1897, avajaiset 1.5.1900; en: rakenteessa ongelmia jo ennen valmistumista. Tyyli: en nimeää Beaux-Artsin, klassisen kivijulkisivun, Art Nouveau -rautakoristeet ja rauta-/teräs-/lasirungon; 'historismi' ei ole lähteen sana, joten tyyli on vain osittain lähteen sana. Muotokieli: epäselvä (klassinen / rauta-lasi / vuosisadanvaihde kaikki sopivat); ratkaisu KK:lle. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (fr täsmennyssivu): luonnos. Kadonnut-lippu: pelin nosto 'Halli, jonka paikalle tuli Grand Palais' kertoo kadonneesta edeltäjästä Palais de l'Industrie (rakennettu 1855, purettu 1897; oma kohde 'Palais de l'Industrie'). Tyylikirjaus koskee paikalla seisovaa Grand Palaisia (1897–1900); pelin dataa ei muuteta. Yksi lähde (luonnos)."
     },
     {
       "kohde": "Petit Palais",
-      "tyyli": "historismi",
-      "ala": "beaux-arts",
+      "tyyli": "beaux-arts",
+      "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1897,
         "loppu": 1900,
@@ -945,13 +971,14 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: Beaux-Arts (en: 'The Beaux-Arts style Petit Palais'; Britannica-sivun tiivistelmä: Beaux Arts, 'blending Classicism and Art Nouveau'); en lisäksi: Girault 'draws on the late 17th and early 18th century French style'. tyylilajitiedosto puuttuu. Vuosi: rakennus 1897 (alkoi 10.10.1897) – valmistui huhtikuussa 1900 (Exposition Universelle); museoksi virallisesti 1902 (en; fr: museon avausta varten uudet työt talvi 1901–kevät 1902). en ja fr sopivat. Tyyli: fr ei nimeä koko rakennuksen tyyliä (vain komposiittipilarit julkisivulla, toskanalaiset pylväät pihalla). Itsenäisen lähteen (Britannica) sivu on 'Britannica doesn't have a full article' -kuratoitu sivu, jonka Quick Summary on tekoälyn tekemä ('AI can make mistakes'), joten pidin tilan luonnoksena vaikka se sopii en:n kanssa (1897–1900, Beaux-Arts); KK voi nostaa tarkistetuksi, jos sivu hyväksytään itsenäiseksi lähteeksi. Britannica mainitsee myös Art Nouveau -sekoituksen (ei tuettu en/fr-tekstissä). Historismi on KK:n luokituksen sovitus (lähteet sanovat Beaux-Arts, ala beaux-arts). Muotokieli: klassinen."
+      "huom": "Tyyli lähteen sanalla (en 'Beaux-Arts'). Tyyli lähteen sanoin: Beaux-Arts (en: 'The Beaux-Arts style Petit Palais'; Britannica-sivun tiivistelmä: Beaux Arts, 'blending Classicism and Art Nouveau'); en lisäksi: Girault 'draws on the late 17th and early 18th century French style'. tyylilajitiedosto puuttuu. Vuosi: rakennus 1897 (alkoi 10.10.1897) – valmistui huhtikuussa 1900 (Exposition Universelle); museoksi virallisesti 1902 (en; fr: museon avausta varten uudet työt talvi 1901–kevät 1902). en ja fr sopivat. Tyyli: fr ei nimeä koko rakennuksen tyyliä (vain komposiittipilarit julkisivulla, toskanalaiset pylväät pihalla). Itsenäisen lähteen (Britannica) sivu on 'Britannica doesn't have a full article' -kuratoitu sivu, jonka Quick Summary on tekoälyn tekemä ('AI can make mistakes'), joten pidin tilan luonnoksena vaikka se sopii en:n kanssa (1897–1900, Beaux-Arts); KK voi nostaa tarkistetuksi, jos sivu hyväksytään itsenäiseksi lähteeksi. Britannica mainitsee myös Art Nouveau -sekoituksen (ei tuettu en/fr-tekstissä). Historismi on KK:n luokituksen sovitus (lähteet sanovat Beaux-Arts, ala beaux-arts). Muotokieli: klassinen."
     },
     {
       "kohde": "Tour Saint-Jacques",
       "tyyli": "gotiikka",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": 1509,
         "loppu": 1523,
@@ -989,6 +1016,7 @@
       "tyyli": "gotiikka",
       "ala": null,
       "tyyli2": "renessanssi",
+      "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": 1532,
         "loppu": 1633,
@@ -1023,9 +1051,10 @@
     },
     {
       "kohde": "Pompidou-keskus",
-      "tyyli": "nykyarkkitehtuuri",
+      "tyyli": "high-tech",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "moderni",
       "valmistui": {
         "alku": 1971,
         "loppu": 1977,
@@ -1056,13 +1085,14 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'designed in the style of high-tech architecture'; fr: ei nimeä 'high-techiä', vaan 'dernier grand bâtiment moderne et premier grand bâtiment post-moderne' sekä 'bâtiment futuriste' ja kunnianosoitus 'à l'architecture métallique du XXe siècle et au modernisme'. tyylilajitiedosto puuttuu. Valmistuminen 1977 (avaus 31.1.1977) sopii; rakennus alkoi 1971 (valinta 19.3.1971 fr; en: voittaja julkistettiin 1971). Tyyli: en sanoo high-tech, fr sanoo moderni/post-moderni (ei high-techiä), joten tyyli on vain osittain lähteen sana; tunnus nykyarkkitehtuuri on lähin valittavissa oleva (high-tech ei ole tunnuslistassa; KK päättää, onko erillinen tunnus tai rautarakenne/modernismi parempi). Rakennus suljettu remonttiin syyskuusta 2025, avataan uudelleen 2030 (en). Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: moderni."
+      "huom": "Tyyli lähteen sanalla 'high-tech' (en); fr nimeää modernin/post-modernin; laajempi tyyli moderni. Tyyli lähteen sanoin: en: 'designed in the style of high-tech architecture'; fr: ei nimeä 'high-techiä', vaan 'dernier grand bâtiment moderne et premier grand bâtiment post-moderne' sekä 'bâtiment futuriste' ja kunnianosoitus 'à l'architecture métallique du XXe siècle et au modernisme'. tyylilajitiedosto puuttuu. Valmistuminen 1977 (avaus 31.1.1977) sopii; rakennus alkoi 1971 (valinta 19.3.1971 fr; en: voittaja julkistettiin 1971). Tyyli: en sanoo high-tech, fr sanoo moderni/post-moderni (ei high-techiä), joten tyyli on vain osittain lähteen sana; tunnus nykyarkkitehtuuri on lähin valittavissa oleva (high-tech ei ole tunnuslistassa; KK päättää, onko erillinen tunnus tai rautarakenne/modernismi parempi). Rakennus suljettu remonttiin syyskuusta 2025, avataan uudelleen 2030 (en). Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: moderni."
     },
     {
       "kohde": "Tour Montparnasse",
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "moderni",
       "valmistui": {
         "alku": 1969,
         "loppu": 1973,
@@ -1100,6 +1130,7 @@
       "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "klassinen",
       "valmistui": {
         "alku": 1564,
         "loppu": null,
@@ -1143,9 +1174,10 @@
     },
     {
       "kohde": "Bastilji",
-      "tyyli": "keskiaika-linnoitus",
+      "tyyli": null,
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "keskiaikainen",
       "valmistui": {
         "alku": 1370,
         "loppu": 1383,
@@ -1176,13 +1208,14 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'medieval fortress' (kahdeksan tornia, 'innovative design'); fr: 'forteresse construite au XIVe siècle', 'château urbain'. tyylilajitiedosto puuttuu. Kohde on kadonnut. Rakentaminen: ensimmäinen bastide 1356/1357–1358 (Étienne Marcel; fr 1356–1358, en 1357), laaja linnoitus 1370 alkaen (fr: päätös 1367, peruskivi 22.4.1370, valmis 1383; en: ei valmis ennen Kaarle V:n kuolemaa 1380, valmistui Kaarle VI:n aikana, vuotta ei anna). Loppuvuosi 1383 vain fr:stä. Purku: aloitettiin heinäkuussa 1789 (fr: 15.7.1789; en: Hôtel de Ville -komitean määräys); raivaus jatkui 1790 (en: huhtikuu 1790 luut; Palloy), joten purettu 1789 on aloitusvuosi. Lähteet eivät nimeä goottia; 'medieval fortress' (en). Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: keskiaikainen."
+      "huom": "Tyyli null: lähde ei nimeä tyyliä ('medieval fortress' on rakennustyyppi). Tyyli lähteen sanoin: en: 'medieval fortress' (kahdeksan tornia, 'innovative design'); fr: 'forteresse construite au XIVe siècle', 'château urbain'. tyylilajitiedosto puuttuu. Kohde on kadonnut. Rakentaminen: ensimmäinen bastide 1356/1357–1358 (Étienne Marcel; fr 1356–1358, en 1357), laaja linnoitus 1370 alkaen (fr: päätös 1367, peruskivi 22.4.1370, valmis 1383; en: ei valmis ennen Kaarle V:n kuolemaa 1380, valmistui Kaarle VI:n aikana, vuotta ei anna). Loppuvuosi 1383 vain fr:stä. Purku: aloitettiin heinäkuussa 1789 (fr: 15.7.1789; en: Hôtel de Ville -komitean määräys); raivaus jatkui 1790 (en: huhtikuu 1790 luut; Palloy), joten purettu 1789 on aloitusvuosi. Lähteet eivät nimeä goottia; 'medieval fortress' (en). Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: keskiaikainen."
     },
     {
       "kohde": "Metro 1900",
       "tyyli": "jugend",
       "ala": null,
       "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
       "valmistui": {
         "alku": 1898,
         "loppu": 1900,

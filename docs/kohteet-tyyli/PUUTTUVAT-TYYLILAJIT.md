@@ -1,23 +1,29 @@
-# Puuttuvat tyylilajit (SK 24.11.2026; KK:N PÄÄTÖS 11.58 ja 12.07 kohta 7.1)
+# Puuttuvat tyylilajit (SK 24.11.2026; KK:N PÄÄTÖS 11.58, 12.07 kohta 7.1 ja 12.26 K2)
 
 Pariisin kohteet (pariisi.json) viittaavat näihin tyylilajitunnuksiin, joille ei ole tyylilajitiedostoa. Tiedostoja ei kirjoiteta tänne: yksi koti on tyyliperheet/tyylilajit/, ja siirron päättää KK ohjeen päivityksen yhteydessä. Olemassa: haussmann, empire.
 
-Kaikki vuodet ja tuntomerkit ovat YHDESTÄ lähteestä (en. Wikipedia, haettu 24.11.2026, liite C 36 sivua); toista itsenäistä lähdettä ei ole haettu, joten jokainen rivi on luonnos eikä sitä saa merkitä tarkistetuksi. Muotokieli kymmenestä: klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia.
+Säännöt (KK 12.26): jokainen tyylilaji on oma rivinsä ja sen laajempi-ketju päättyy YHTEEN kymmenestä muotokielestä (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia). Historismi EI ole tyylilajitiedosto eikä kenenkään laajempi; kohteen kentässä tyyli saa olla sana historismi, kun lähde niin sanoo (Palais Garnier, fr 'style historiciste'). Rautarakenne ja keskiaika-linnoitus eivät ole tyylejä (aine ja rakennustyyppi), joten niitä ei ole tässä listassa.
 
-| tunnus | nimi suomeksi / alkukieli | vuodet (lähteen mukaan) | laajempi tyyli | muotokieli | 3–6 tuntomerkkiä (lähteen nimeämät) | lähteet |
-|---|---|---|---|---|---|---|
-| gotiikka | Gotiikka / Gothic architecture, fr. architecture gothique | 1100-luvun loppu – 1500-luku | (ei) | keskiaikainen | suippokaari; ristiripaholvi; lentävä tukikaari | en. Wikipedia "Gothic architecture" |
-| renessanssi | Renessanssi / Renaissance architecture | noin 1400–1525 Italiassa, muualla myöhemmin | (ei) | klassinen | antiikin ordot ja pilasterit; symmetrinen julkisivu; puolipyöreä kaari ja kupoli | en. Wikipedia "Renaissance architecture" |
-| barokki | Barokki / Baroque architecture | 1584–1750 | (ei) | klassinen | kupolit; kaareva liikkuva julkisivu; runsas veistos- ja stukkokoriste | en. Wikipedia "Baroque architecture" |
-| uusklassismi | Uusklassismi / Neoclassical architecture, fr. néoclassicisme | 1700-luvun puoliväli – 1800-luvun alku | (ei) | klassinen | symmetria ja yksinkertainen geometria; klassiset pylväät ja päätykolmio; tasomainen hillitty seinä | en. Wikipedia "Neoclassical architecture" |
-| historismi | Historismi / Historicism, fr. historicisme | 1800-luku (vahvin 1850-luvulta), vaikutus 1950-luvulle | (ei) | klassinen (alaluokan mukaan myös keskiaikainen, bysantti, islamilainen: ks. ala) | kopioi menneitä tyylejä; ei omaa muotokieltä; rakennusosat kunkin elvytystyylin omalla rivillä | en. Wikipedia "Historicism (art)" (lyhyt) |
-| ala: beaux-arts | Beaux-Arts / Beaux-Arts architecture | 1830-luku – 1800-luvun loppu | historismi | klassinen | symmetria; rustikoitu korotettu alakerta; kaariikkunat ja syvä räystäslista | en. Wikipedia "Beaux-Arts architecture" |
-| ala: eklektinen | Eklektinen / eclecticism | lähdettä ei haettu | historismi | klassinen (arvio; huom: sekoittaa tyylejä) | ei lähdettä | EI LÄHDETTÄ (liitteessä C ei omaa sivua) |
-| ala: uusbysantti | Uusbysanttilainen / Neo-Byzantine, romano-byzantin | Bysantti 330–1453 (esikuva); elvytys ei haettu | historismi | bysantti | kupoli; pyöreä kaari; kultamosaiikki (esikuvan piirteet) | en. Wikipedia "Byzantine architecture"; Sacré-Cœurin virallinen sivu (romano-byzantin) |
-| ala: uusmaurilainen | Uusmaurilainen / Moorish Revival, fr. mauresque | esikuva 700–1500-luku; elvytys ei haettu | historismi | islamilainen | hevosenkenkäkaari; monilohkoiset kaaret; arabeski, stukko, zellij (esikuvan piirteet) | en. Wikipedia "Moorish architecture" |
-| jugend | Jugend (Art Nouveau) / Art Nouveau, fr. Art nouveau | 1890–1910 | (ei) | vuosisadanvaihde | kiemurtelevat luonnonmuodot; rautakoriste; kukkamaiset lasimaalaukset | en. Wikipedia "Art Nouveau" |
-| rautarakenne | Rautarakenne / iron architecture | 1800-luku | (ei) | rauta-lasi | EI LÄHDETTÄ (liitteessä C ei omaa sivua; Pariisin lähteet sanovat vain "wrought iron", "iron frame", "lattice") | EI LÄHDETTÄ |
-| nykyarkkitehtuuri | Nykyarkkitehtuuri / contemporary architecture | EI LÄHDETTÄ | moderni | moderni | EI LÄHDETTÄ (Pompidou: en. Wikipedia sanoo "high-tech", fr. "moderni ja post-moderni") | EI LÄHDETTÄ |
-| keskiaika-linnoitus | Keskiajan linnoitus / medieval fortress | EI LÄHDETTÄ (Grand Châtelet 1130-, Temple-torni 1240-, Bastilji 1370–1383 yksittäisistä lähteistä) | (ei) | keskiaikainen | EI LÄHDETTÄ (tyyppi, ei tyyli: lähteet sanovat vain "fortress", "forteresse") | EI LÄHDETTÄ |
+Kaikki vuodet ja tuntomerkit ovat YHDESTÄ lähteestä (en. Wikipedia, haettu 24.11.2026, liite C 36 sivua); toista itsenäistä lähdettä ei ole haettu, joten jokainen rivi on luonnos eikä sitä saa merkitä tarkistetuksi. "EI LÄHDETTÄ" = liitteessä C ei ole sivua; vuosia ja tuntomerkkejä ei kirjata muistista.
 
-Huomautus: "keskiaika-linnoitus" on rakennustyyppi eikä tyyli, ja "rautarakenne" on rakennetapa; KK päättää, kuuluvatko ne tyylilajeihin vai omiksi ryhmikseen. Lähteettömät rivit eivät voi saada vuosia eivätkä tuntomerkkejä ennen haun tekemistä.
+| tunnus | nimi suomeksi / alkukieli | vuodet (lähteen mukaan) | laajempi tyyli | muotokieli | 3–6 tuntomerkkiä (lähteen nimeämät) | lähteet | käyttö Pariisissa |
+|---|---|---|---|---|---|---|---|
+| gotiikka | Gotiikka / Gothic architecture, fr. architecture gothique | 1100-luvun loppu – 1500-luku | (ei) | keskiaikainen | suippokaari; ristiripaholvi; lentävä tukikaari | en. Wikipedia "Gothic architecture" | Notre-Dame, Sainte-Chapelle, Tour Saint-Jacques, Saint-Eustache |
+| renessanssi | Renessanssi / Renaissance architecture | noin 1400–1525 Italiassa, muualla myöhemmin | (ei) | klassinen | antiikin ordot ja pilasterit; symmetrinen julkisivu; puolipyöreä kaari ja kupoli | en. Wikipedia "Renaissance architecture" | Louvre; Saint-Eustache (tyyli2) |
+| barokki | Barokki / Baroque architecture | 1584–1750 | (ei) | klassinen | kupolit; kaareva liikkuva julkisivu; runsas veistos- ja stukkokoriste | en. Wikipedia "Baroque architecture" | Invalidit |
+| uusklassismi | Uusklassismi / Neoclassical architecture, fr. néoclassicisme | 1700-luvun puoliväli – 1800-luvun alku | (ei) | klassinen | symmetria ja yksinkertainen geometria; klassiset pylväät ja päätykolmio; tasomainen hillitty seinä | en. Wikipedia "Neoclassical architecture" | Riemukaari, Concorden aukio, Panthéon |
+| beaux-arts | Beaux-Arts / Beaux-Arts architecture | 1830-luku – 1800-luvun loppu | (ei) | klassinen | symmetria; rustikoitu korotettu alakerta; kaariikkunat ja syvä räystäslista | en. Wikipedia "Beaux-Arts architecture" | Orsayn taidemuseo, Grand Palais, Petit Palais |
+| uusrenessanssi | Uusrenessanssi / Renaissance Revival | EI LÄHDETTÄ | (ei) | klassinen | EI LÄHDETTÄ | EI LÄHDETTÄ | (ei kohteita vielä) |
+| uusbarokki | Uusbarokki / Baroque Revival, fr. néo-baroque | EI LÄHDETTÄ | (ei) | klassinen | EI LÄHDETTÄ | EI LÄHDETTÄ | (ei; Garnierin lähteet eivät sano uusbarokkia) |
+| uusgotiikka | Uusgotiikka / Gothic Revival | 1800-luvun alkupuolisko; hiipui 1880–90-luvulla | (ei) | keskiaikainen | lansetti-/suippokaari-ikkunat; jyrkät katot; huiput ja hood mould | en. Wikipedia "Gothic Revival architecture" | (ei kohteita vielä) |
+| uusromaaninen | Uusromaaninen / Romanesque Revival | EI LÄHDETTÄ | (ei) | keskiaikainen | EI LÄHDETTÄ | EI LÄHDETTÄ | (ei kohteita vielä) |
+| uusbysantti | Uusbysanttilainen / Neo-Byzantine | esikuva Bysantti 330–1453; elvytyksen vuodet EI LÄHDETTÄ | (ei) | bysantti | kupoli; pyöreä kaari; kultamosaiikki (esikuvan piirteet) | en. Wikipedia "Byzantine architecture" | (ei; Trocadéron lähteet sanovat 'Moorish or neo-Byzantine') |
+| romano-bysanttilainen | Romano-bysanttilainen / Romano-Byzantine, fr. romano-byzantin | EI LÄHDETTÄ | (ei) | bysantti (ehdotus; tunnus ratkaistaan: uusbysantti vai oma) | EI LÄHDETTÄ | Sacré-Cœurin virallinen sivu ja en/fr Wikipedia (kohteen tyyli) | Sacré-Cœur |
+| uusmaurilainen | Uusmaurilainen / Moorish Revival, fr. néo-mauresque | esikuva 700–1500-luku; elvytyksen vuodet EI LÄHDETTÄ | (ei) | islamilainen | hevosenkenkäkaari; monilohkoiset kaaret; arabeski, stukko, zellij (esikuvan piirteet) | en. Wikipedia "Moorish architecture" | (ei; Trocadéron ala jätetty tyhjäksi) |
+| eklektinen | Eklektinen / eclecticism, fr. éclectisme | EI LÄHDETTÄ | (ei) | EI LÄHDETTÄ (päätetään, kun kohde rakennetaan) | EI LÄHDETTÄ | EI LÄHDETTÄ | Palais de l'Industrie, Trocadéron palatsi, Palais Garnier (ala) |
+| jugend | Jugend (Art Nouveau) / Art Nouveau, fr. Art nouveau | 1890–1910 | (ei) | vuosisadanvaihde | kiemurtelevat luonnonmuodot; rautakoriste; kukkamaiset lasimaalaukset | en. Wikipedia "Art Nouveau" | Metro 1900 |
+| high-tech | High-tech / high-tech architecture | EI LÄHDETTÄ | moderni | moderni | EI LÄHDETTÄ (en. Pompidou-sivu: 'designed in the style of high-tech architecture') | en. Wikipedia "Centre Pompidou" (vain nimi) | Pompidou-keskus |
+
+Huomautukset:
+- Historismin rivi on poistettu (K2). Garnierin tyyli on kohteen kentässä sana historismi, koska fr-lähde sanoo 'style historiciste'; sitä ei käytetä tyylilajitunnuksena.
+- Tuntomerkit ja vuodet puuttuvat riveiltä, joille liite C ei anna sivua; ne haetaan, kun tyylilajitiedosto kirjoitetaan.
