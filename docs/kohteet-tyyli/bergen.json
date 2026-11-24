@@ -1,0 +1,242 @@
+{
+  "kaupunki": "bergen",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Nykirken",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": "rokokoo",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1758,
+        "loppu": 1763,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Nykirken",
+          "osoite": "https://en.wikipedia.org/wiki/Nykirken",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "A new church was built in 1758–1763 according to drawings by Johan Joachim Reichborn",
+            "the plans of the Baroque/Rococo-style church designed by Reichborn"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Nykirken, Bergen (nykyinen rakennus). Tyyli lähteen sanoin: en: 'Baroque/Rococo-style church designed by Reichborn' (teksti; infoboxissa vain architectural_type Cruciform, ei tyylilajia). Valmistuminen: nykyinen kirkko rakennettiin 1758-1763 (perustuskivi 7.7.1758, vihkiäinen 23.11.1763; infobox completed 1763); johdantokappale sanoo 'The current building dates back to 1764' (ristiriita 1763/1764, käytetty 1763). Myöhemmin: tulipalo 1800 ja uudelleenrakennus, vihkiäinen 25.11.1801; tulipalo 1944 ja jälleenrakennus, vihkiäinen 2.12.1956 (torni ja huippu toteutettiin vasta silloin). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Fredriksbergin linnake",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": null,
+      "valmistui": {
+        "alku": 1666,
+        "loppu": 1706,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Fredriksberg Fortress",
+          "osoite": "https://en.wikipedia.org/wiki/Fredriksberg_Fortress",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The fort was built between 1666 and 1667.",
+            "By 1706 construction had been completed, albeit in a less complicated layout than originally planned."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Fredriksberg Fortress (Fredriksbergin linnake), Nordnes, Bergen. Sivulla ei ole infoboxia eikä tyylilajia nimetä, joten tyyli null. Valmistuminen: linnake rakennettiin 1666-1667, työ pysähtyi ja käynnistyi uudelleen 1695 jälkeen, ja 1706 mennessä rakennus oli valmis alkuperäistä yksinkertaisemmassa asussa (loppu 1706). Lavette-varastot rakennettiin 1810 ja 1843. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Munkelivin luostari",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": 1536,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Munkeliv Abbey",
+          "osoite": "https://en.wikipedia.org/wiki/Munkeliv_Abbey",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The entire building complex however was destroyed by fire in 1536.",
+            "in about 1110 and was dedicated to Saint Michael"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Munkeliv Abbey (Munkelivin luostari), kadonnut. Sivulla ei ole infoboxia eikä tyylilajia nimetä, joten tyyli null. Luostari perustettiin noin 1110 (perustamisvuosi, ei valmistumisvuosi), länsitorni lisättiin 1200-luvulla; valmistumisvuotta ei anneta. Tuho: koko rakennuskompleksi tuhoutui tulipalossa 1536 (purettu = 1536); jäännösten seinät purettiin vasta 1857 ja 1860 kaivausten jälkeen, eikä jäännöksiä ole näkyvissä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Korskirken",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1150,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Holy Cross Church, Bergen",
+          "osoite": "https://en.wikipedia.org/wiki/Holy_Cross_Church,_Bergen",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The large stone church was built in a cruciform design around the year 1150",
+            "dates back to the second half of the 12th century"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Holy Cross Church, Bergen (Korskirken). Infobox (Infobox church) ei sisällä tyylilajia (architectural_type = Cruciform on pohjakaava, materials = Stone); leipätekstissä tyylilajia ei nimetä, joten tyyli null. Valmistuminen: infobox founded c. 1150, completed c. 1150; teksti sanoo kirkon rakennetun noin vuonna 1150 mutta vanhimman osan olevan 1100-luvun jälkipuoliskolta (noin-arvo, lievä ristiriita, siksi väli). Myöhemmin: palot 1198, 1248, 1413, 1582, 1623, 1640 ja 1702; poikkilaivat lisättiin noin 1615-1623. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pyhän Yrjänän kirkko",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1706,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St George's Church, Bergen",
+          "osoite": "https://en.wikipedia.org/wiki/St_George's_Church,_Bergen",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The church building was largely designed in late Baroque style.",
+            "The green, wooden church was built in a cruciform design in 1706"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu St George's Church, Bergen (Sankt Jørgen kirke, entinen Hospitalskirken; sivu koskee Lepramuseetin yhteydessä olevaa sairaalan kirkkoa, huom_rivin tarkistus OK). Tyyli lähteen sanoin: en: '|style              = [[Baroque]]' (infobox); tekstissä 'late Baroque style'. Valmistuminen: kirkko rakennettiin 1706 (infobox consecrated 1706, completed 1706), uudelleen 1702 kaupunkipalon jälkeen; nykyinen ulkoasu on peräisin suuresta uudistuksesta 1789-90. Aiempi kirkko paloi 1640. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Permanenten",
+      "tyyli": "uusrenessanssi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Permanenten",
+          "osoite": "https://en.wikipedia.org/wiki/Permanenten",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a Renaissance Revival structure designed by Henry Bucher (1864–1944)",
+            "In 1896 the museum moved into a permanent exhibition building"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Permanenten (KODE 1), museon rakennus. Infoboxissa (Infobox museum) ei ole tyylilajia. Tyyli lähteen sanoin tekstistä: en: 'a Renaissance Revival structure designed by Henry Bucher'. Valmistuminen: sivu sanoo vain, että museo muutti pysyvään näyttelyrakennukseen 1896 (muuttovuosi, ei rakennuksen valmistumisvuotta); museo perustettiin 1887. Rakennus vaurioitui 1916 Bergenin palossa mutta säilyi. Valmistumisvuotta ei anneta, joten valmistui null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kaupunginkirjasto",
+      "tyyli": "uusromaaninen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1917,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Bergen Public Library",
+          "osoite": "https://en.wikipedia.org/wiki/Bergen_Public_Library",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The current building, built in the neo-Romanesque style, is designed by architect Olaf Nordhagen",
+            "was erected in 1917, after he won the 1906 architect competition"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Bergen Public Library (nykyinen kirjastorakennus, Strømgaten 6). Tyyli lähteen sanoin: en: 'built in the neo-Romanesque style' (teksti; infoboxissa ei tyylilajia). Valmistuminen: rakennus pystytettiin 1917 (infobox completion_date 1917, arkkitehti Olaf Nordhagen); arkkitehtikilpailu voitettiin 1906. Alkuvuotta ei anneta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Yliopistomuseo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1898,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) University Museum of Bergen",
+          "osoite": "https://en.wikipedia.org/wiki/University_Museum_of_Bergen",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The current natural history building was designed by Johan Henrik Nebelong and finished in 1865",
+            "The wings of the building were added in 1898"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu University Museum of Bergen, luonnonhistoriarakennus (Nebelong). Sivulla ei ole infoboxia eikä tyylilajia nimetä, joten tyyli null. Valmistuminen: päärakennus valmistui 1865 (museo muutti sisään 1866), siivet lisättiin 1898 (loppu = siipien vuosi); rakennuksen aloitusvuotta ei anneta. Kulttuurihistorian osasto sai oman rakennuksen 1927 (ei tarkistettu kohteena). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

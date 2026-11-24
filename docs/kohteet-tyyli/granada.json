@@ -1,0 +1,273 @@
+{
+  "kaupunki": "granada",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Sacromonten luolat",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "kansanrakennus",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Sacromonte",
+          "osoite": "https://en.wikipedia.org/wiki/Sacromonte",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It is assumed that they began to be built from the 16th century",
+            "cave houses installed in whitewashed caves"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu Sacromonte (kaupunginosa ja sen luola-asunnot). Tyyli lähteen sanoin: ei nimetä rakennustyyliä; luolat ovat 'the traditional dwelling type of the neighbourhood' (asuntotyyppi, ei tyyli), infoboxia ei ole. Valmistuminen: lähde sanoo vain, että luolia oletetaan alettu kaivaa 16. vuosisadalta ('from the 16th century'), ei yksittäistä vuotta eikä loppuvuotta; siksi vuodet null. Museo avattiin 2002 (en: 'This Museum opened its doors in 2002'), mutta se ei ole luolien valmistumisvuosi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Albaicínin näköalapaikka",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Albaicín",
+          "osoite": "https://en.wikipedia.org/wiki/Albaicín",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Church and mirador of San Nicolas: The church overlooking Plaza de San Nicolas",
+            "a famous lookout point (mirador) with views of the Alhambra"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu Albaicín (koko kaupunginosa); infobox on Infobox settlement eikä anna tyyliä tai vuosia. Näköalapaikasta (Mirador de San Nicolas, myös Mirador de San Cristobal mainitaan) sivu sanoo vain, että kyseessä on kuuluisa lookout point Albaicín-kukkulan laella; näköalapaikalle ei anna rakennusvuotta eikä tyyliä. Viereinen kirkko: 'The original church, built on the site of a former mosque, was in a Mudéjar style in the 16th century' ja tuhoutui 1932 (ei sama kuin näköalapaikka), joten tyyli ja vuodet null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Generalife",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Generalife",
+          "osoite": "https://en.wikipedia.org/wiki/Generalife",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "| built = 14th century",
+            "most likely constructed by Muhammad II (r. 1273–1302) at the end of the 13th century"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Generalifen palatsi ja puutarhat. Tyyli lähteen sanoin: infoboxissa ei tyylirivin, tekstissä ei nimetä rakennustyyliä (vain 'Nasrid period' aikakausi sekä puutarhoista 'Islamic/Moorish gardens', jotka koskevat puutarhoja eikä rakennuksen tyyliä); tyyli null. Valmistuminen: infobox 'built = 14th century'; teksti: rakennettu todennäköisesti Muhammad II:n aikana 13. vuosisadan lopulla tai mahdollisesti Muhammad III:n aikana 14. vuosisadan alussa, uudistettu 1319 (Isma'il I). Lähde antaa vain vuosisadan ja hallitsijoiden hallintovuosia, ei yksiselitteistä valmistumisvuotta, joten vuodet null. Myöhempiä muutoksia: 1494 yläkerros, 1584–1586 arkadirakenne, 1836 Romantic Pavilion, Jardines Nuevos valmistui 1951. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Granadan katedraali",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": "barokki",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1523,
+        "loppu": 1704,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Granada Cathedral",
+          "osoite": "https://en.wikipedia.org/wiki/Granada_Cathedral",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "| groundbreaking       = 25 March 1523",
+            "| completed            = 24 December 1704",
+            "| style                = [[Renaissance architecture|Renaissance]], [[Baroque architecture|Baroque]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Renaissance, Baroque' (infobox style); tekstissä: 'Spanish Renaissance style' vallitsevana, alkuperäiset suunnitelmat goottilaiset, ja 'In 1667 Alonso Cano ... altered the initial plan for the main façade, introducing Baroque elements'. Valmistuminen: infobox groundbreaking 25.3.1523 ja completed 24.12.1704; teksti sanoo rakennustyön alkaneen 1518 ('construction was not begun until ... 1518') ja perustusten laskun 1518–1523 sekä 'The cathedral took 181 years to build' (1523+181 = 1704). Alku valittu infoboxin 1523 mukaan; ristiriita 1518/1523 vuoksi tarkkuus väli. Tornit jäivät rakentamatta (suunnitelma keskeneräinen). Tarkistettu Granadan katedraali. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Alhambra",
+      "tyyli": "maurilainen",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": 1238,
+        "loppu": 1537,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Alhambra",
+          "osoite": "https://en.wikipedia.org/wiki/Alhambra",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The building of the complex was begun in 1238 CE",
+            "six rooms constructed for Charles V between 1528 and 1537",
+            "continuation of Moorish (western Islamic) architecture from earlier centuries"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Kompleksi; tarkistettu koko Alhambra-sivu. Tyyli lähteen sanoin: infoboxissa ei tyylirivin; tekstissä 'Moorish (western Islamic) architecture' ja 'Nasrid architecture' (Nasrid-palatsit), lisäksi Kaarle V:n palatsi 'Renaissance style' (tyyli2 renessanssi koskee tätä osaa). Alkurakennus: koko kompleksi aloitettiin 1238 (Muhammad I Ibn al-Ahmar); Alcazaba on 'oldest part'. Loppurakennus: viimeinen vuosiluvulla annettu päärakennus/siipi on Kaarle V:n Emperor's Chambers (Casa Real Vieja -palatsien viereinen siipi), rakennettu 1528–1537. Nasrid-palatsien suurimmat rakennuskaudet olivat 1300-luvulla (Yusuf I ja Muhammad V; Leijonain palatsi 1362–1391). Kaarle V:n palatsi aloitettiin 1527, hylättiin keskeneräisenä 1637 ja 'completed after 1923' (ei tarkkaa vuotta), joten sitä ei käytetty loppuvuotena; siksi tarkkuus väli. Ei purettu; Napoleonin joukot tuhosivat osia 1812. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Manuel de Fallan talo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "kansanrakennus",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Manuel de Falla",
+          "osoite": "https://en.wikipedia.org/wiki/Manuel_de_Falla",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "From 1921 to 1939 Manuel de Falla lived in Granada",
+            "was a villa overlooking the city which has been preserved as a biographical museum"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivu on säveltäjän Manuel de Fallan elämäkerta (Infobox person), ei rakennuksen. Talosta sivu sanoo vain, että se oli kaupunkia hallitseva huvila ('villa overlooking the city'), joka on säilytetty elämäkerrallisena museona; Falla asui Granadassa 1921–1939. Ei tyyliä eikä rakennus- tai valmistumisvuotta, joten tyyli ja vuodet null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Leijonain piha",
+      "tyyli": "maurilainen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": 1362,
+        "loppu": 1390,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Court of the Lions",
+          "osoite": "https://en.wikipedia.org/wiki/Court_of_the_Lions",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "| construction_start_date = 1362",
+            "the rest of the palace was built between 1377 and 1390",
+            "| architectural_style = [[Moorish architecture|Moorish]] ([[Emirate of Granada|Nasrid period]])"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Moorish architecture' (infobox, 'Nasrid period' on aikakausi); tekstissä lisäksi 'apogee of Nasrid architecture'. Valmistuminen: infobox construction_start_date 1362 ja completion_date 'between 1377 and 1390'; teksti: Dos Hermanas -sali valmistui 1362 tai 1362–1365, loput 1377–1390 (Felix Arnold), 'most likely completed in 1380' joidenkin tutkijoiden mukaan; 'chronology ... is not clearly established'. Loppu valittu 1390 (infoboxin ja Arnoldin yläraja); tarkkuus väli. Myöhemmät muutokset: 1714 barokkikatto (Sala de los Mocárabes), 1859 Contrerasin kupoli (purettu 1934). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Irvingin huoneet",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Alhambra",
+          "osoite": "https://en.wikipedia.org/wiki/Alhambra",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the American writer Washington Irving lived in Granada and wrote his Tales of the Alhambra",
+            "Washington Irving, whose Tales of the Alhambra (1832) brought international attention to the site"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu koko Alhambra-sivu etsien Washington Irvingiä: sivu mainitsee hänet vain kirjailijana (Tales of the Alhambra, 1832; asui Granadassa 1830), mutta ei Irvingin huoneita, niiden rakennusvuotta eikä tyyliä. Infoboxissa vain sijainti. Siksi tyyli ja vuodet null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Alcaicería",
+      "tyyli": "uusmaurilainen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Alcaicería of Granada",
+          "osoite": "https://en.wikipedia.org/wiki/Alcaicería_of_Granada",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "rebuilt on a much smaller scale, using a different Neo-Moorish style that emulated Nasrid architecture",
+            "destroyed by fire in 1843 and subsequently rebuilt in its current form"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Neo-Moorish style that emulated Nasrid architecture' (nykyinen rakennettu uudelleen; infoboxia ei ole). Alkuperäinen basaari on Nasrid-kaudelta (13.–15. vuosisata, Yusuf I:n aikana uudistettu 1333–1354), tuhoutui tulipalossa 1843 ja rakennettiin uudelleen pienempänä; uudelleenrakennuksen vuotta ei sivulla anneta, joten valmistumisvuosi null. Basaari ei ole kadonnut (nykyinen versio on olemassa), joten purettu null; 1843 on alkuperäisen tuhovuosi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "kaupunki": "dublin",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Nelsonin pylväs",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1808,
+        "loppu": 1809,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1966,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Nelson's Pillar",
+          "osoite": "https://en.wikipedia.org/wiki/Nelson's_Pillar",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "groundbreaking_date = 15 February 1808",
+            "Completed in 1809 when Ireland was part of the United Kingdom",
+            "On 8 March 1966, a powerful explosion destroyed the upper portion of the Pillar"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Nelson's Pillar (kadonnut pylväs O'Connell Streetillä). Tyylirivi puuttuu infoboxista; teksti sanoo vain, että tuolloin monumenttirakentamisessa oli muodissa 'the classical form' ja että William Wilkinsin alkuperäinen ehdotus oli korkea Doric column, jota Francis Johnston muokkasi kustannussyistä; rakennuksen omaa tyyliä sivu ei suoraan nimeä, joten tyyli null. Valmistuminen: peruskivi 15.2.1808, valmis 1809 (teksti: 'Completed in 1809'; avattiin 21.10.1809 infoboxin mukaan, 29.10.1809 tekstin mukaan). Purku: räjähdys 8.3.1966 ja jäännökset räjäytettiin 14.3.1966 (infobox destruction_date: 8 and 14 March 1966); tapahtumavuosi 1966. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Guinness-panimo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St. James's Gate Brewery",
+          "osoite": "https://en.wikipedia.org/wiki/St._James's_Gate_Brewery",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a brewery founded in 1759 in Dublin, Ireland, by Arthur Guinness",
+            "There is an attached exhibition on the 250-year-old history of Guinness"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu St. James's Gate Brewery eli Guinness-panimo kokonaisuutena (sama sivu kuin St James's Gate -rivillä; sivun infobox on yritysinfobox). Tyyliä ei nimetä missään. Sivu antaa vain perustamisvuoden 1759 (vuokrasopimus 31.12.1759) ja laajennushankkeen valmistumisen kesäkuussa 2013, ei rakennusten rakennus- tai valmistumisvuotta, joten valmistumisvuosi on null (1759 on perustamisvuosi, ei rakennuksen valmistuminen). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Patrickin katedraali",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1191,
+        "loppu": 1270,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St Patrick's Cathedral, Dublin",
+          "osoite": "https://en.wikipedia.org/wiki/St_Patrick's_Cathedral,_Dublin",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "[[Gothic architecture|Gothic]]",
+            "in the Early English Gothic style",
+            "was built between 1191 and 1270"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu St Patrick's Cathedral (nykyinen rakennus). Tyyli lähteen sanoin: en: 'Gothic' (infobox, style) ja tekstissä 'Early English Gothic style'. Valmistuminen: teksti sanoo nykyisen rakennuksen perustan rakennetun 1191-1270 (vähän säilynyt kasteuimala lukuun ottamatta); työ lasketaan Early English Gothic -tyylisenä kestäneen vähintään uudelleenvihkimiseen 1254, Lady Chapel lisättiin noin 1270. Myöhemmät muutokset: torni ja läntinen laivan osa uudelleen 1362-1370 tulipalon jälkeen, torni/kärki 1749 (George Semple), laaja restaurointi 1860-1865 (Benjamin Guinness). Alku 1191, loppu 1270 (väli). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Dublinin linna",
+      "tyyli": "georgiaaninen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1204,
+        "loppu": 1761,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Dublin Castle",
+          "osoite": "https://en.wikipedia.org/wiki/Dublin_Castle",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "it was mostly rebuilt, from the late 17th century onward, as a Georgian palace",
+            "and was completed in 1761 by Thomas Eyre"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Dublin Castle koko kompleksina. Infoboxissa ei ole tyylirivia; teksti sanoo linnan rakennetun suurelta osin uudelleen 1600-luvun lopulta alkaen 'as a Georgian palace' ('Georgian palace' ei ole rakennustyypin nimi vaan tyylin ja ajan nimitys, tunnus georgiaaninen). Valmistuminen: alku 1204 (linna perustettu kuningas Johnin määräyksestä 1204; infobox opened_date 1204, 'Largely complete by 1230'); viimeinen nimetty päärakennusosa Bedford Tower valmistui 1761 (alkoi 1750); State Apartments 1740-luvulla ja State Corridor noin 1758. Keskiaikaisesta linnasta säilyy maan päällä lähinnä Record Tower. Myöhemmät lisäykset (1900-luvun toimistorakennus 1970, jälleenrakennukset 1960-luvulla tulipalon jälkeen) eivät ole mukana. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Ha’penny-silta",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1816,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Ha'penny Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Ha'penny_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a pedestrian bridge built in May 1816 over the River Liffey",
+            "the bridge was opened in May 1816"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Ha'penny Bridge. Infobox nimeää rakennetyypin ('Arch bridge') ja aineen (cast iron, wood), mutta ei arkkitehtuurityyliä, eikä teksti nimeä tyyliä (vuoden 1890 matkaopas kuvaa siltaa vain 'an iron structure of a single span'), joten tyyli null. Valmistuminen: silta rakennettiin/avattiin toukokuussa 1816 (infobox open: May 1816). Kunnostus 2001. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Spire",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 2002,
+        "loppu": 2003,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Spire of Dublin",
+          "osoite": "https://en.wikipedia.org/wiki/Spire_of_Dublin",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The first section was installed on 18 December 2002.",
+            "which were installed on 21 January 2003"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Spire of Dublin. Infobox kuvaa tyypiksi 'Monument, sculpture' ja materiaaliksi 'Stainless steel'; tyylisanaa ei ole, joten tyyli null. Valmistuminen: infobox construction_start_date 2002 ja completion_date 21.1.2003; teksti: ensimmäinen osa asennettiin 18.12.2002 ja kahdeksan teräskartio-osaa 21.1.2003. Valmistumisvuosi 2003. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Trinity College",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": "georgiaaninen",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1712,
+        "loppu": 1798,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Trinity College Dublin",
+          "osoite": "https://en.wikipedia.org/wiki/Trinity_College_Dublin",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "18th-century neoclassical Parliament square",
+            "The first building of this period was the Old Library, begun in 1712",
+            "The current chapel was completed in 1798"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Trinity College Dublin kampuksena (Parliament Square, Old Library ja kappeli). Tyyli lähteen sanoin: infoboxin architectural_style-lista (sivun osion 0 wikitekstistä, rivi jatkuu useammalle riville): 'Neoclassical architecture' (majority), 'Georgian architecture' (oldest buildings) ja 'Ruskinian Gothic architecture' (minority); tekstissä '18th-century neoclassical Parliament square'. Päätyyli uusklassismi, toinen georgiaaninen; Ruskinian Gothic mainitaan vähemmistönä. Valmistuminen: kompleksi, alku = Old Library, jonka rakentaminen alkoi 1712 (ensimmäinen tämän kauden rakennus), loppu = kappeli valmistui 1798; Parliament Square 'slowly emerged' 1700-luvun jälkipuoliskolla ja suuri rakennusvaihe 'mostly completed by the early 19th century' (Botany Bay). Yliopisto perustettu 1592; The Rubrics on 1600-luvun alkuperäisen nelikulmion ainoa säilynyt osa (vuotta ei annettu). Library-rakennus Berkeley (1956) ei ole mukana. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "St James’s Gate",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St. James's Gate Brewery",
+          "osoite": "https://en.wikipedia.org/wiki/St._James's_Gate_Brewery",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the St. James's Gate area has been the home of Guinness ever since",
+            "a brewery founded in 1759 in Dublin, Ireland, by Arthur Guinness"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu sivu St. James's Gate Brewery (sama sivu kuin Guinness-panimo -rivillä). Sivu kertoo panimosta ja sen alueesta ('the St. James's Gate area'), ei erikseen portista tai portin rakennuksesta, eikä siinä ole tyylisanaa tai portin rakentamisvuotta; sivu antaa vain panimon perustamisvuoden 1759. Siksi tyyli ja valmistuminen ovat null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

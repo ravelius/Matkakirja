@@ -1,0 +1,245 @@
+{
+  "kaupunki": "budapest",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 13.48 (aiempi: P-261124-14, P-261124-17; KK 12.53, KK 13.13)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Alkuperäinen Erzsébet-silta",
+      "tyyli": "eklektinen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": 1897,
+        "loppu": 1903,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1945,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Elisabeth Bridge (Budapest)",
+          "osoite": "https://en.wikipedia.org/wiki/Elisabeth_Bridge_(Budapest)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The original eclectic flamboyant style bridge was built between 1897 and 1903.",
+            "damaged by the German army when they blew up the bridge in 1945"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu alkuperäinen Erzsébet-silta (ei nykyinen 1961–1964 silta). Tyyli lähteen sanoin: en: 'eclectic flamboyant style' (teksti); infoboxissa ei tyylirivi (infobox koskee nykyistä siltaa). Valmistuminen: teksti sanoo alkuperäisen sillan rakennetun 1897–1903. Purku/tuho: sivu kertoo Wehrmachtin sapöörien räjäyttäneen sillan sodan lopussa, ja patsasosion mukaan saksalaiset räjäyttivät sillan 1945. Nykyinen silta (1961–1964, 'brutalist version') ei kuulu kohteeseen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kalastajanlinnake",
+      "tyyli": "uusromaaninen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1895,
+        "loppu": 1902,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Fisherman's Bastion",
+          "osoite": "https://en.wikipedia.org/wiki/Fisherman's_Bastion",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The current structure was built between 1895 and 1902, in Neo-Romanesque style",
+            "the entire Fisherman's Bastion was completed after the construction was completed, 1905"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Neo-Romanesque style' (teksti), infobox architectural_style = Romanesque Revival. Valmistuminen: infobox construction_start_date = 1895, completion_date = 1902 ja ingressi 'built between 1895 and 1902'; Renovation-osio sen sijaan sanoo koko linnakkeen valmistuneen ja luovutetun kaupungille 1905 (portaat 1901–1902), joten ristiriita, tarkkuus väli. Sivu mainitsee myös 1700-luvun alkuperäiset muurit, jotka eivät ole nykyinen rakennelma. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Ketjusilta",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1840,
+        "loppu": 1849,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Széchenyi Chain Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Széchenyi_Chain_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was opened in 1849.",
+            "|begin=1840"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli: sivu ei nimeä arkkitehtuurityyliä; infobox design = 'chain suspension bridge' ja teksti 'chain bridge' ovat rakennetyyppi, ei tyyli, joten tyyli null. Valmistuminen: infobox begin = 1840, complete = 1849; teksti: silta avattiin 1849. Silta räjäytettiin 18.1.1945 ja avattiin uudelleen 1949 (jälleenrakennus, ei alkuperäisen purku kohteena); purettu null koska silta on käytössä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Parlamenttitalo",
+      "tyyli": "uusgotiikka",
+      "ala": null,
+      "tyyli2": "uusrenessanssi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1885,
+        "loppu": 1904,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Hungarian Parliament Building",
+          "osoite": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction from the winning plan was started in 1885",
+            "it was however not fully completed until 1904",
+            "The dome is Renaissance Revival architecture."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Gothic Revival' (infobox architectural_style; teksti 'The Parliament Building is built in the Gothic Revival style' ja 'neo-Gothic style'); kupoli 'Renaissance Revival architecture' (teksti) -> tyyli2 uusrenessanssi. Valmistuminen: infobox construction_start_date = 1885, completion_date = 1904; teksti: rakennus vihittiin 1896, avaimet luovutettiin ja se avattiin 1902, mutta valmis vasta 1904. Ristiriita vuosien 1896/1902/1904 välillä, tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pyhän Tapanin kirkko",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": "uusrenessanssi",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1851,
+        "loppu": 1905,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St. Stephen's Basilica",
+          "osoite": "https://en.wikipedia.org/wiki/St._Stephen's_Basilica",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The church was designed in neo-classical style by József Hild.",
+            "Construction commenced in 1851 and continued for fifty-four years.",
+            "Work was completed in 1905 by József Kauser.",
+            "modified Hild's initial plan to a more neo-Renaissance style"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Neoclassical' (infobox style); teksti: suunniteltu 'neo-classical style' (Hild), Ybl muokkasi suunnitelmaa 'a more neo-Renaissance style' -> tyyli2 uusrenessanssi. Valmistuminen: teksti: rakentaminen alkoi 1851, kesti 54 vuotta ja työ valmistui 1905 (Kauser); infobox years_built = 1851–1906 eli loppuvuosi ristiriidassa tekstin 1905 kanssa, tarkkuus väli. Kupoli romahti 1858 ja rakennettiin uudelleen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Suuri kauppahalli",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1897,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Great Market Hall (Budapest)",
+          "osoite": "https://en.wikipedia.org/wiki/Great_Market_Hall_(Budapest)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The building was designed and built by Samu Pecz in 1897.",
+            "participated in the opening ceremony on February 15, 1897"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivulla ei ole infoboxia. Tyyli: sivu ei nimeä rakennuksen tyyliä; vain 'The entrance gate has a neogothic touch' (sisäänkäyntiportti) ja 'covered by steel structure' (rakennetyyppi), joten tyyli null. Valmistuminen: teksti 'designed and built by Samu Pecz in 1897' ja avajaiset 15.2.1897; rakennusajan alkua ei anneta (alku null). Sota-aikana vaurioitui, kunnostus 1991, avattiin uudelleen 1997. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Sankarien aukio",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1896,
+        "loppu": 1900,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Heroes' Square (Budapest)",
+          "osoite": "https://en.wikipedia.org/wiki/Heroes'_Square_(Budapest)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began in 1896 to commemorate the thousandth anniversary",
+            "Construction was mostly completed in 1900, which was when the square received its name."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Sankarien aukio ja sen Millennium Monument. Tyyli: infoboxissa ei tyylirivi (infobox_tyyppi UNESCO) eikä teksti nimeä aukion tai muistomerkin tyyliä, joten tyyli null. Valmistuminen: teksti: rakentaminen alkoi 1896 ja valmistui enimmäkseen 1900, jolloin aukio sai nimensä; monumentti vihittiin 1905 jolloin vain viisi suunnitelluista patsaista oli valmiina, ja virallinen nimi Heroes' Square on vuodelta 1932. Siksi tarkkuus väli. Aukion rajaavia julkisivuja (Museum of Fine Arts, Hall of Art) ei sivulla ajoiteta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Maanalainen",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1894,
+        "loppu": 1896,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Millennium Underground Railway",
+          "osoite": "https://en.wikipedia.org/wiki/Millennium_Underground_Railway",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the oldest line of the Budapest Metro, built from 1894 to 1896",
+            "It was finished by April 1896"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu Line 1 (Millennium Underground Railway) alkuperäinen osuus. Tyyli: infoboxissa ei tyylirivi ja teksti ei nimeä tyyliä, joten tyyli null. Valmistuminen: teksti: rakennettu 1894–1896, valmis huhtikuuhun 1896 mennessä; infobox open = 2.5.1896 (teksti kertoo vihkiäisistä sekä 2.5. että 3.5.1896). Laajennus ja uudelleenrakennus 1970–1973 (infobox lastextension = 1973) on myöhempi muutos. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}
