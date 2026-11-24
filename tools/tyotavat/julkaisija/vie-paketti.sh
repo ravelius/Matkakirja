@@ -18,7 +18,8 @@
 #   5) julkinen URL (?t=) → 200 + access-control-allow-origin + SHA täsmää; tulos lokiin
 #   4e) olemassa oleva avain eri sisällöllä (luettelon koko/md5-ETag tai 412 + julkinen sha) → VIKA, exit 11 (PT 17.11.2026)
 #   4b) omat-mallit-vienti-*: LS2:n portti omat_mallit_ktx2.py --portti läpäistävä (PT 10.10.2026)
-#   4c) mp3/wav-paketit: Pelikoodarin aaniportti.py läpäistävä (PT 10.10.2026)
+#   4c) äänipaketit (mp3/wav/ogg/m4a; KK 21.11. 14.16): Pelikoodarin aaniportti.py läpäistävä (PT 10.10.2026)
+#   4f) äänipaketit (mp3/wav/ogg/m4a): reunat.py (alku ja loppu 0–80 ms hiljaiset, purkuvirhe/tyhjä/alle 0,2 s hylätään) läpäistävä (KK 21.11.2026 13.36, 14.16)
 # Avaimet vain ympäristöstä (~/.zshrc); niitä ei tulosteta.
 set -euo pipefail
 
@@ -103,11 +104,18 @@ esac
 
 # 4c) Ääniportti (PT 10.10.2026, Pelikoodarin aaniportti.py): pakollinen jokaiselle paketille, jossa on mp3/wav, myös kuiva-ajossa.
 #     Hylkää: true peak > 0 dBTP, leikkautumat, kovuus > 6 dB perheestä, hiljainen. Paluuarvo = hylättyjen määrä.
-if [[ -n $(find "$R" -type f \( -name '*.mp3' -o -name '*.wav' \) -print -quit) ]]; then
+# KK 14.16 (G4b): kaikki äänityypit, joille content-type hyväksytään (mp3, wav, ogg, m4a), käynnistävät 4c:n ja 4f:n.
+if [[ -n $(find "$R" -type f \( -iname '*.mp3' -o -iname '*.wav' -o -iname '*.ogg' -o -iname '*.m4a' \) -print -quit) ]]; then
   PY=/Users/Shared/Claude/proto-3d/_tyo/venv-aaniluokitin/bin/python; APORTTI=/Users/Shared/Claude/proto-3d/tyokalut/aaniportti.py
   [ -f "$APORTTI" ] && [ -x "$PY" ] || { echo "HYLÄTTY: ääniportti puuttuu ($APORTTI)" >&2; exit 10; }
   "$PY" -I "$APORTTI" "$R" >&2 || { echo "HYLÄTTY: ääniportti ei läpäissyt ($NIMI)" >&2; exit 10; }
   echo "ääniportti: läpi"
+  # 4f) REUNATARKISTUS (JU 21.11.2026, KK:N PÄÄTÖS 13.36, aiempi: P-261121-16, P-261121-1 S-17; ÄÄ:n reunat.py): jokaisen mp3:n alku ja loppu (40–80 ms)
+  #     hiljaiset (huippu ≤ 0,08), muuten HYLÄTTY. Pelin soittamattomat nimi/isoisa/esittely ohitetaan. Koe: vie-reunat-koe.zsh.
+  RPORTTI=/Users/Shared/Claude/proto-3d/tyokalut/reunat.py
+  [ -f "$RPORTTI" ] || { echo "HYLÄTTY: reunatarkistus puuttuu ($RPORTTI)" >&2; exit 10; }
+  python3 -I "$RPORTTI" "$R" --ohita nimi,isoisa,esittely >&2 || { echo "HYLÄTTY: reunatarkistus ei läpäissyt ($NIMI): alku tai loppu ei hiljainen, purkuvirhe, tyhjä tai alle 0,2 s" >&2; exit 10; }
+  echo "reunatarkistus: läpi"
 fi
 
 N=$(grep -c . "$R/SHA256SUMS")

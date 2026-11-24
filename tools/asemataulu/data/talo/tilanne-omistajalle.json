@@ -1,0 +1,140 @@
+{
+ "valmis": [
+  {
+   "teksti": "Pariisin synty: matala kierros",
+   "versio": "224.197",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Puut väistyvät Pariisin hologrammeista",
+   "versio": "224.197",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Kamera perille ennen hologrammia",
+   "versio": "224.196",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Kartan lennot pehmeät, ei kallistusta",
+   "versio": "224.196",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Mac: esittely yhtenä palstana",
+   "versio": "224.196",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Mac-versio: Asenna Maciin",
+   "versio": "224.196",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Kamera kohteen koon mukaan",
+   "versio": "224.196",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Grand Châtelet omalla kiveyksellään",
+   "versio": "224.195",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Lontoon talot esiin sekunnissa",
+   "versio": "224.194",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Kohteen kuvat kuvakkeina palkin alla",
+   "versio": "224.194",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "AUTO pysyy kaupungissa",
+   "versio": "224.194",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "iPhonella kartan napit ylärivillä",
+   "versio": "224.194",
+   "omistajan_pyynto": true
+  },
+  {
+   "teksti": "Kohteen kortti aukeaa suoraan isona",
+   "versio": "224.193",
+   "omistajan_pyynto": true
+  }
+ ],
+ "kesken": [
+  {
+   "teksti": "Kehittäjätila: esittely ja Ohita-nappi"
+  },
+  {
+   "teksti": "Lennon loppu pehmeämmäksi"
+  },
+  {
+   "teksti": "Sacré-Cœurin alta puut pois"
+  },
+  {
+   "teksti": "Minikuvat kuvan yläpuolelle oikealle"
+  },
+  {
+   "teksti": "Nostojen sivun vieritys sujuvaksi"
+  },
+  {
+   "teksti": "Esittelyn kuvat tekstin sivuun"
+  },
+  {
+   "teksti": "Asennussivu päivittyy itsestään"
+  },
+  {
+   "teksti": "Mac: nostopalkki korkeammaksi"
+  },
+  {
+   "teksti": "Riemukaaren kivipinta"
+  },
+  {
+   "teksti": "Aito maa ja tiepohja läheltä (koe)"
+  },
+  {
+   "teksti": "Temple-torni nukkekotina"
+  },
+  {
+   "teksti": "Grand Châtelet: katto ja portti"
+  },
+  {
+   "teksti": "Isoisän ja pulun tekstit Wieniin ym."
+  },
+  {
+   "teksti": "Aarretehtävät viiteen kaupunkiin"
+  },
+  {
+   "teksti": "Pulun avaus vaihtelee kaupungeittain"
+  },
+  {
+   "teksti": "3D-mallit: Hallgrímskirkja ja Parthenon"
+  },
+  {
+   "teksti": "Tarkka malli vain läheltä (koe)"
+  },
+  {
+   "teksti": "Galerien hologrammi aina kokonaan"
+  }
+ ],
+ "ei_aloitettu": [
+  {
+   "teksti": "Grand Châtelet: kertojan kierros"
+  },
+  {
+   "teksti": "Hologrammista oikea rakennus"
+  },
+  {
+   "teksti": "Turun linna halkaistuna"
+  },
+  {
+   "teksti": "Autot kartalle läheltä"
+  }
+ ],
+ "paivitetty": "16.11.2026, versio 224.197"
+}

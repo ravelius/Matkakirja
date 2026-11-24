@@ -1,0 +1,55 @@
+{
+ "_ohje": "KK muuttaa vain kenttää 'tila' (valmis, työn alla, alussa, odottaa; lisäsanat sallittu). tyo-osio.py näyttää tämän asennussivun yläosassa ennen Työn alla -osiota. Lähde: suunnitelmat/20261123-maalilista-ja-iso-kaari.md A.2 (KK:N PÄÄTÖS 23.11. 16.57).",
+ "otsikko": "Iso kaari: matka maaliin",
+ "vaiheet": [
+  {
+   "nimi": "Pariisi ilmasta",
+   "tila": "valmis, pelissä",
+   "kuvaus": "Kartta, talot, katot, puut, nähtävyydet, nostot ja tarinat ovat pelissä."
+  },
+  {
+   "nimi": "Saapuminen sujuvaksi",
+   "tila": "työn alla",
+   "kuvaus": "Tulo Pariisiin toimii joka kerta: kuva pysähtyy, kaupunki latautuu kokonaan, ja lento lähtee vasta valmiin kaupungin ylle."
+  },
+  {
+   "nimi": "Kävely Pariisissa",
+   "tila": "työn alla",
+   "kuvaus": "Laskeudut mille tahansa kadulle, kävelet kadun ja sillan yli ja nouset napista takaisin lentoon."
+  },
+  {
+   "nimi": "Kaupunki näyttää aidolta läheltä",
+   "tila": "työn alla, tämän hetken painopiste",
+   "kuvaus": "Maa, katumerkinnät, penkit ja liikennemerkit, talojen syvyys, valo ja sävyt sekä Seine rantamuureineen näyttävät oikeilta kävelijän silmin."
+  },
+  {
+   "nimi": "Elämää kaduille",
+   "tila": "alussa",
+   "kuvaus": "Kaduilla kävelee ihmisiä, autoja on pysäköitynä, joki elää ja Pulu näyttää kaupungin ylhäältä."
+  },
+  {
+   "nimi": "Pariisi valmis",
+   "tila": "odottaa vaiheita 2–5",
+   "kuvaus": "Tekstit, kuvat ja äänet on tarkistettu, peli on mitattu iPadilla ja iPhonella, ja sinä sanot \"Pariisi valmis\": ensimmäinen TestFlight."
+  },
+  {
+   "nimi": "Muut kaupungit samoilla osilla",
+   "tila": "odottaa Pariisia",
+   "kuvaus": "Lontoo ensin, sitten Ranskan kaupungit ja Eurooppa ilman uutta käsityötä."
+  },
+  {
+   "nimi": "Matkat ja tunnelma",
+   "tila": "odottaa",
+   "kuvaus": "Taksi kaupungissa, juna kartalla, vuorokaudenajat ja sää."
+  },
+  {
+   "nimi": "Julkaisu kauppaan",
+   "tila": "viimeisenä",
+   "kuvaus": "Luvat, lisenssit ja pelin koko kuntoon, ja peli App Storeen."
+  }
+ ],
+ "rinnalla": {
+  "nimi": "Juoksupeli",
+  "teksti": "korjataan taustalla, kun päälinjalla on väli."
+ }
+}

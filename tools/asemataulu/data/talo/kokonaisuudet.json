@@ -1,0 +1,81 @@
+{
+ "paivitetty": "15.11.2026, versio 224.192",
+ "tyon_alla": [
+  {
+   "otsikko": "Pariisi valmiiksi",
+   "kuvaus": "Tavallisten talojen oikeat katot, Montmartre omana alueenaan ja kadonneet rakennukset hologrammeina ovat pelissä. Versiossa 224.190 talojen katot ja julkisivut vaihtelevat sävyltään kortteleittain. Versiossa 224.191 Pariisin talot ovat kattojen sinertävän harmaat jo kaukaa katsottuna. Seuraavaksi: ohjaimet selvemmiksi ja kaupungin nimi lukittuna nappulan alle. Lopuksi tarkistus iPadilla.",
+   "roolit": [
+    "KS",
+    "VS"
+   ]
+  },
+  {
+   "otsikko": "Aarretehtävät viiteen kaupunkiin",
+   "kuvaus": "Pariisin tehtävään neljä rakennusta ja valittava vaikeampi versio: jos onnistut, isoisä merkitsee karttaan, missä pääaarre ei ole. Lontoon, Rooman, Amsterdamin ja Wienin tehtävien sisältö on tekeillä. Wienin tehtävässä soivat oikeat sävelmät.",
+   "roolit": [
+    "PK",
+    "Näyttämöseppä",
+    "SK"
+   ]
+  },
+  {
+   "otsikko": "Kartan kohteet ja tarinapaikat",
+   "kuvaus": "Tarinamerkin napautus toimimaan kuin nähtävyyden: lento paikalle ja kierto sen ympäri. Lisäksi pienet tehtävät kohteiden yhteyteen ja pääaarteen paljastus selkeämmäksi. Versiossa 224.191 kartalla ei ole enää huntua muiden maiden päällä, ja tähdet ja muut merkit pysyvät paikallaan, kun karttaa liikutetaan. Versiossa 224.192 napautus avaa vain kohdemaan kaupungit, nimet, tähdet ja kohteet, Pulu palaa paikalleen myös kohteen esittelyn aikana ja Ohjain-nappi tuo ohjaimet esiin silloinkin, kun Pulu on poissa. Seuraavaksi: kadonneen rakennuksen luona kamera ehtii ensin perille, ja vasta sitten tontti tyhjenee ja hologrammi syttyy.",
+   "roolit": [
+    "NUI",
+    "PK"
+   ]
+  },
+  {
+   "otsikko": "Juoksupeli: Kielletty kaupunki",
+   "kuvaus": "Valo ja varjot aidoiksi koko alueella. Versiossa 224.182 rakennusten terassit ja portaat ovat varjossa tummempia, eikä varjon keskellä ole vaaleita laikkuja. Versiossa 224.184 kattojen tummat juovat ja portaiden raidat ovat poissa. Uusia ominaisuuksia ei tehdä ennen kuin Pariisi on valmis.",
+   "roolit": [
+    "LAV"
+   ]
+  },
+  {
+   "otsikko": "Sujuvuus ja tekninen kunto",
+   "kuvaus": "Kartan liike pehmeäksi, muistin käyttö ja ISS-näkymän tarkkuus. Versiossa 224.167 kartta korjaa itsensä verkkokatkon jälkeen. Versiosta 224.178 peli kootaan Unityn uusimmalla betalla. Versiossa 224.184 kartan nimet asettuvat paikoilleen muutaman ruudun aikana, joten zoomaus ja kierto eivät nyi nimien kohdalla; kaupunkiin lennettäessä nimet häipyvät lennon ajaksi. Seuraavaan versioon tulee kaupunkilennon lopun nykäysten poisto.",
+   "roolit": [
+    "NS",
+    "JU",
+    "PT"
+   ]
+  },
+  {
+   "otsikko": "Elämää kartalle",
+   "kuvaus": "Versiossa 224.187 Seinellä ja Thamesilla kulkee veneitä. Seuraavaksi linnut ja liput, sitten autot vain läheltä katsottaessa. Sama tehdään kaikkiin kaupunkeihin. Junat ja ihmiset kokeillaan sen jälkeen.",
+   "roolit": [
+    "NUI",
+    "KS"
+   ]
+  },
+  {
+   "otsikko": "Äänet",
+   "kuvaus": "Liftauksen ja leimojen äänet sekä kertojan puuttuvat kappaleet.",
+   "roolit": [
+    "Äänittäjä"
+   ]
+  }
+ ],
+ "tulossa": [
+  {
+   "otsikko": "Lontoo",
+   "kuvaus": "Sama työ kuin Pariisille: tarkistettu tietopohja, maasto ja rakennukset; tehtävänä keksinnöt ja keksijät. Kolme uutta tarinapaikkaa (Händel ja Hendrix, Johnson, Punch) on nyt kartalla ilman uutta versiota; kertojan ääni niihin tulee myöhemmin. Isoisän ja pulun tekstit ja kuvat tarkistetaan samalla. Versiossa 224.187 Lontoossa on puut ja ensimmäinen kadonnut rakennus hologrammina: Vanha London Bridge. Versiossa 224.188 hologrammeina nousevat myös Newgaten vankila ja Shakespearen Globe-teatteri, ja Lontoon talot saivat harmaat liuskekatot. Versiossa 224.192 Thamesin yli kulkevat myös Waterloon, Lambethin ja Vauxhallin sillat, Hungerfordin rautatiesilta ja Millennium-kävelysilta.",
+   "roolit": [
+    "Sisältökirjuri",
+    "KS"
+   ]
+  },
+  {
+   "otsikko": "Amsterdam, Rooma ja Wien",
+   "kuvaus": "Kaupungit rakennetaan samoista osista kuin Pariisi ja Lontoo. Isoisän ja pulun tekstit ja kuvat tarkistetaan jokaisessa kaupungissa samalla, kun kaupunki tehdään Pariisin tyylillä.",
+   "roolit": []
+  },
+  {
+   "otsikko": "Juoksupelin peruskorjauksen loput osat",
+   "kuvaus": "Alkavat, kun Pariisi on valmis.",
+   "roolit": []
+  }
+ ]
+}
