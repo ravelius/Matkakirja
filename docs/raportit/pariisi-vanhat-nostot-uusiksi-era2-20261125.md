@@ -36,7 +36,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 
 ## 2. Notre-Dame (1163–1345)
 
-**Otsikko:** Notre-Dame. Puhetekstiä 692 merkkiä (katto 1 200).
+**Otsikko:** Notre-Dame. Puhetekstiä 615 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -45,7 +45,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Seinen saarella, ja edessäni kohosi valtava kirkko kahdella tornilla. | 99 | ei kuvaa |
 | 2 | tapahtuma | Notre-Damen rakentaminen alkoi vuonna 1163, ja työ kesti yli sata vuotta. Kirkko oli aikansa insinööritaidon huippu, sillä sen kivikattoa kannattelivat ulkopuoliset tukikaaret eli lentävät tukipilarit. | 201 | Notre-Damen lentävät tukipilarit |
 | 3 | tapahtuma | Katedraalissa nähtiin historian suuria hetkiä. Pariisin vapautumisen kiitosjumalanpalvelukseen osallistui kenraali de Gaulle. | 125 | ei kuvaa varastossa |
-| 4 | käänne | Jo sitä ennen Napoleon oli tehnyt kirkossa oman ratkaisunsa: hän ei antanut kruunuaan kenenkään muun päähän vaan kruunasi itsensä keisariksi alttarilla. | 152 | Napoleonin kruunajaiset Davidin maalauksessa |
+| 4 | käänne | Jo sitä ennen Napoleon oli kruunannut itsensä keisariksi kirkon alttarilla. | 75 | Napoleonin kruunajaiset Davidin maalauksessa |
 | 5 | tänään | Tulipalosta toipunut katedraali on nykyään taas avoinna yleisölle, ja sen kaksi tornia kohoavat Seinen saaren yllä. | 115 | Notre-Damen länsijulkisivu maaliskuussa 2025 |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1163 · rakennus alkoi ("vuonna 1163"); 1804 · Napoleonin kruunaus ("kruunasi itsensä keisariksi"); 1944 · de Gaulle kiitti ("vapautumisen kiitosjumalanpalvelukseen"). Palo ja avaus 2019/2024 kerrotaan vain nostossa Notre-Dame 2019 (KK 00.29).
