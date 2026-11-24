@@ -218,7 +218,7 @@
       "muotokieli": null,
       "valmistui": {
         "alku": 1626,
-        "loppu": 1874,
+        "loppu": 1725,
         "tarkkuus": "väli"
       },
       "purettu": null,
@@ -230,13 +230,13 @@
           "itsenainen": false,
           "kohdat": [
             "King Christian IV of Denmark initiated Kastellet's construction in 1626",
-            "the Central Guard House was built from 1873 to 1874"
+            "It was built in 1725 in the Baroque style"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyliä ei nimetä koko linnoitukselle: infoboxissa ei tyylirivi; teksti sanoo vain osista: portit 1663 'built in the Dutch Baroque style', komendantin talo (1725) ja kirkko (1703–4) barokkia. Linnoitus on rakennustyyppi eikä tyyli, joten tyyli null. Valmistuminen: teksti kertoo rakentamisen alkaneen 1626 (St. Anne's Redoubt) ja uudelleenrakennuksen Ruotsin piirityksen (1658–1660) jälkeen; infobox built = 30.10.1664 on aloituspäivä ('Start date'), ei valmistuminen; sivu ei anna koko linnoituksen valmistumisvuotta, joten loppu on viimeisen nimetyn päärakennuksen vuosi (ks. kompleksisääntö alla). Kastellet kunnostettiin 1989–1999. Kompleksi (KK:N PÄÄTÖS 13.48 ja 14.51): alku = vanhimman nimetyn vaiheen alku, loppu = lähteen nimeämän viimeisen uuden päärakennuksen tai siiven valmistuminen; muutostyö, kunnostus tai käyttötarkoituksen vaihto ei ole loppu. Alku 1626 = St. Anne's Redoubt (ensimmäinen etuvartio); loppu 1874 = Keskusvartiotalo (Central Guard House, 'built from 1873 to 1874' vankilaosineen), viimeinen sivun nimeämä uusi rakennus vuosilukuineen; aiemmat nimetyt rakennukset: portit 1663, kirkko 1703–4, ruutivarasto 1712, Komendantin talo 1725 ja tuulimylly 1847 (korvasi vanhan myllyn; apurakennus, ei lasketa loppuun, mutta on myös aiempi kuin 1874). Tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyliä ei nimetä koko linnoitukselle: infoboxissa ei tyylirivi; teksti sanoo vain osista: portit 1663 'built in the Dutch Baroque style', komendantin talo (1725) ja kirkko (1703–4) barokkia. Linnoitus on rakennustyyppi eikä tyyli, joten tyyli null. Valmistuminen: teksti kertoo rakentamisen alkaneen 1626 (St. Anne's Redoubt) ja uudelleenrakennuksen Ruotsin piirityksen (1658–1660) jälkeen; infobox built = 30.10.1664 on aloituspäivä ('Start date'), ei valmistuminen; sivu ei anna koko linnoituksen valmistumisvuotta, joten loppu on viimeisen nimetyn päärakennuksen vuosi (ks. kompleksisääntö alla). Kastellet kunnostettiin 1989–1999. Kompleksi (KK:N PÄÄTÖS 13.48 ja 14.51): alku = vanhimman nimetyn vaiheen alku, loppu = lähteen nimeämän viimeisen uuden päärakennuksen tai siiven valmistuminen; muutostyö, kunnostus tai käyttötarkoituksen vaihto ei ole loppu. Alku 1626 = St. Anne's Redoubt (ensimmäinen etuvartio); loppu 1725 = viimeinen päärakennus: Komendantin talo (Commander's House, barokki, Elias Häuser; aiemmat päärakennukset kirkko 1703–4). Päärakennus = itsenäinen rakennus, jossa kohteen pääkäyttö tai joka on sen maamerkki (KK:N PÄÄTÖS 14.56); apurakennuksia, joita ei lasketa loppuun: Keskusvartiotalo 1873–74 ('built from 1873 to 1874'), portit 1663, ruutivarasto 1712 ja tuulimylly 1847. Tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Tivolin portti",
