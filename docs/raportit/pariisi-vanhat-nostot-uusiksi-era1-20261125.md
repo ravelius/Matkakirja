@@ -5,14 +5,14 @@ Tehtävä: KK:N PÄÄTÖS 00.01 (aiempi P-261117-88, P-261122-1): SK luonnos eri
 Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen jaksollisella tavalla; kuvat ja visat säilyvät. Äänitettävät palat: Riemukaari 5, Concorden aukio 5, Luxembourg 5, Sacré-Cœur 5 jaksoa (nimi + esittely + 5 jaksoa kutakin; vanhat 3 palaa/nosto pois).
 
 ## 1. Riemukaari (1806–1836)
-**Otsikko:** Riemukaari. Puhetekstiä 688 merkkiä (katto 1 200).
+**Otsikko:** Riemukaari. Puhetekstiä 701 merkkiä (katto 1 200).
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Riemukaari. | 11 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään pitkää leveää katua, ja sen päässä seisoi valtava kivikaari. | 90 | ei kuvaa |
 | 2 | tapahtuma | Keisari Napoleon käski rakentaa kaaren voiton muistoksi, kun hänen armeijansa oli voittanut Austerlitzin taistelun. Kaari valmistui kolmekymmentä vuotta myöhemmin, eikä Napoleon nähnyt sitä koskaan valmiina. | 207 | riemukaari-1890 (valokuva noin 1890–1900) |
-| 3 | tapahtuma | Kaari on lähes viisikymmentä metriä korkea, mutta lentäjä Charles Godefroy lensi kaksitasokoneellaan sen läpi. Aukko on vain reilut neljätoista metriä leveä. | 157 | riemukaari-godefroy (kuvateksti ilman nimeä: "Kaksitaso kaaren alla 1919") |
+| 3 | tapahtuma | Kaari on lähes viisikymmentä metriä korkea. Lentäjä Charles Godefroy lensi vuonna 1919 kaksitasokoneellaan sen läpi, vaikka aukko on vain reilut neljätoista metriä leveä. | 170 | riemukaari-godefroy (kuvateksti ilman nimeä: "Kaksitaso kaaren alla 1919") |
 | 4 | käänne | Vain reilua vuotta myöhemmin kaaren alle tuotiin nimetön sotilas, joka oli kaatunut sodassa. Hänet haudattiin tammikuun lopulla, ja hänen nimensä jäi tuntemattomaksi. | 166 | riemukaari-hauta1921 |
 | 5 | tänään | Haudalla palaa ikuinen liekki, ja se sytytetään uudelleen joka ilta. | 68 | riemukaari-liekki |
 
@@ -32,13 +32,13 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 **Huom:** Koukku ilman kuvaa; jaksot 2–5 kuvitettu varastosta (neljä kuvaa, kaikki jo pelissä).
 
 ## 2. Concorden aukio (1757–1772)
-**Otsikko:** Concorden aukio. Puhetekstiä 796 merkkiä (katto 1 200).
+**Otsikko:** Concorden aukio. Puhetekstiä 745 merkkiä (katto 1 200).
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Concorden aukio. | 16 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Ylitin tänään Concorden aukion, ja se oli niin suuri, että vastakkaiselle laidalle oli pitkä matka. | 114 | ei kuvaa |
-| 2 | tapahtuma | Arkkitehti Ange-Jacques Gabriel suunnitteli aukion 1700-luvulla kuningas Ludvig viidennentoista kunniaksi. Aukion keskellä seisoi kuninkaan ratsastajapatsas. | 157 | Ludvig XV:n aukio ja kuninkaan ratsastajapatsas (Rijksmuseum, CC0) |
+| 2 | tapahtuma | Arkkitehti Ange-Jacques Gabriel suunnitteli aukion 1700-luvulla kuningas Ludvig viidennentoista kunniaksi. | 106 | Ludvig XV:n aukio ja kuninkaan ratsastajapatsas (Rijksmuseum, CC0; kuvan oma nimi) |
 | 3 | tapahtuma | Vallankumouksen aikana aukiolle pystytettiin giljotiini. Vuonna 1793 siellä mestattiin kuningas Ludvig kuudestoista, ja samana vuonna myös kuningatar Marie Antoinette. Kaikkiaan aukiolla teloitettiin yli tuhat ihmistä. | 218 | Mestaus giljotiinilla (Demachy, PD) |
 | 4 | käänne | Egyptin hallitsija lahjoitti Ranskalle kolmetuhatta kolmesataa vuotta vanhan obeliskin. Se tuotiin laivalla Niililtä asti ja pystytettiin aukiolle valtavan väkijoukon seuratessa. | 178 | Luxorin obeliskin pystytys 1836 (Dubois, CC BY 2.0) |
 | 5 | tänään | Nykyään obeliskin ympärillä poreilevat suihkulähteet, ja aukiota reunustavat naispatsaat, jotka esittävät Ranskan suurkaupunkeja. | 129 | Suihkulähde ja obeliski (Menezes, CC BY-SA 3.0) |
@@ -50,7 +50,6 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 | Väite | Lähde | Tila |
 |---|---|---|
 | Gabriel suunnitteli aukion 1700-luvulla Ludvig XV:n kunniaksi | nykyteksti | OK |
-| keskellä seisoi kuninkaan ratsastajapatsas | kuvan kuvaus (Rijksmuseum, sarja Vues de Paris); nykytekstissä ei | LÄHDE AVATTAVA ennen dataa (Bouchardonin patsas, yleistieto) |
 | 1793 Ludvig XVI ja Marie Antoinette mestattiin; yli tuhat teloitettua | nykyteksti | OK; lähde Wikipedia, avattava |
 | obeliski lahjoitettiin 1830 (vuosirivi), pystytettiin 1836 väkijoukon seuratessa; 3 300 vuotta; tuotiin Niililtä laivalla | nykyteksti | OK; lähde Wikipedia, avattava |
 | suihkulähteet obeliskin ympärillä; naispatsaat Ranskan suurkaupunkeja | nykyteksti | OK |
@@ -69,7 +68,7 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 | 4 | käänne | Puisto kasvoi ja kutistui vallanpitäjien mukana: Napoleon kolmannen katutyöt veivät 1860-luvulla osan siitä. | 108 | Väkeä Luxembourgin puistossa, maalaus 1876 (Menzel, PD) |
 | 5 | tänään | Nykyään puistossa on nukketeatteri, ja kahdeksankulmaisella altaalla lapset uittavat purjeveneitä. Palatsissa kokoontuu senaatti. | 129 | Nukketeatteri 1933 (Agence Rol, PD) tai allas (Dinkum, CC0) |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1610 · Henrik IV murhattiin ("murhattiin"); 1612 · kartano ostettiin ("osti vuonna 1612"); 1933 · nukketeatteri ("nukketeatteri").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1610 · Henrik IV murhattiin ("murhattiin"); 1612 · kartano ostettiin ("osti vuonna 1612").
 
 **Visa** (jakso 3): Minkä firenzeläisen palatsin mukaan Maria de' Medici rakennutti Luxembourgin palatsin? · Palazzo Vecchio · Palazzo Pitti (oikea) · Uffizi · Palazzo Strozzi. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
@@ -79,18 +78,18 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 | hän osti Luxembourgin kartanon 1612 | nykyteksti | OK |
 | esikuvana Palazzo Pitti; Tommaso Francini mukana muotoilussa | nykyteksti | OK; lähde avattava |
 | Napoleon III:n katutyöt veivät 1860-luvulla osan puistoa | nykyteksti | OK |
-| nukketeatteri 1933; kahdeksankulmainen allas; senaatti palatsissa | nykyteksti | OK |
+| nukketeatteri (1933 vain nykytekstissä, ei puheessa eikä vuosirivillä); kahdeksankulmainen allas; senaatti palatsissa | nykyteksti | OK |
 
 **Huom:** Puuttuvat kuvat KK:lle: jakso 2 (Maria de' Medici, varastossa ei kuvaa; Commons-haku ennen dataa, ei generointia). Jaksoissa 3–5 kuvat jo pelissä.
 
 ## 4. Sacré-Cœur (1875–1914)
-**Otsikko:** Sacré-Cœur. Puhetekstiä 822 merkkiä (katto 1 200).
+**Otsikko:** Sacré-Cœur. Puhetekstiä 817 merkkiä (katto 1 200).
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Sacré-Cœur. | 11 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Nousin tänään Montmartren kukkulalle, ja koko kaupunki levisi allani. | 84 | ei kuvaa |
-| 2 | tapahtuma | Ranska oli hävinnyt sodan Preussille, ja häviön jälkeen annettiin kansallinen lupaus rakentaa Jeesuksen sydämelle omistettu kirkko sovitukseksi. Kansalliskokous hyväksyi hankkeen samana vuonna, ja arkkitehti Paul Abadie valittiin suunnittelijaksi lähes kahdeksankymmenen ehdotuksen joukosta. | 291 | ei kuvaa varastossa |
+| 2 | tapahtuma | Ranska oli hävinnyt sodan Preussille, ja häviön jälkeen annettiin kansallinen lupaus rakentaa Jeesuksen sydämelle omistettu kirkko sovitukseksi. Kansalliskokous hyväksyi hankkeen vuonna 1873. Arkkitehti Paul Abadie valittiin suunnittelijaksi lähes kahdeksankymmenen ehdotuksen joukosta. | 286 | ei kuvaa varastossa |
 | 3 | tapahtuma | Rakennustyöt alkoivat kukkulalla, ja kirkko valmistui vasta lähes neljäkymmentä vuotta myöhemmin. Se vihittiin käyttöön viiden vuoden kuluttua. | 143 | Rakennustyömaa 1882 (Durandelle, PD) |
 | 4 | käänne | Ulkoseinät on tehty erikoisesta kalkkikivestä, joka valkenee sateella. Siksi kirkko pysyy valkoisena, vaikka se on yli satavuotias. | 131 | Sacré-Cœur Montmartren huipulla (Giò Terra, CC BY-SA 4.0) |
 | 5 | tänään | Sisällä kattoa koristaa yksi maailman suurimmista mosaiikeista, noin 470 neliömetrin kokoinen. Tornissa riippuu Savoyarde, Ranskan suurin kello, joka painaa lähes 19 tonnia. | 173 | Kristus-mosaiikki (Jorge Láscar, CC BY 2.0) |
@@ -101,7 +100,7 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 
 | Väite | Lähde | Tila |
 |---|---|---|
-| häviö Preussille 1870–1871; kansallinen lupaus; hanke hyväksyttiin 1873; Abadie lähes 80 ehdotuksesta | nykyteksti; "samana vuonna" = 1873 (isoisän vuosi) | OK; lähde Wikipedia, avattava |
+| häviö Preussille 1870–1871; kansallinen lupaus; hanke hyväksyttiin 1873 (oma lause); Abadie lähes 80 ehdotuksesta (oma lause) | nykyteksti | OK; lähde Wikipedia, avattava |
 | työ alkoi 1875; valmistui pääosin 1914 (~39 v); vihittiin 1919 (5 v) | nykyteksti, laskettu | OK |
 | ulkoseinät kalkkikivi, valkenee sateella; yli sata vuotta vanha | nykyteksti | OK; lähde avattava |
 | mosaiikki noin 470 m²; Savoyarde lähes 19 t, Ranskan suurin kello | nykyteksti | OK; lähde avattava |
