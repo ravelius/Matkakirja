@@ -1,6 +1,6 @@
 # TAULU: pariisi/talo-haussmann — Haussmannin kivitalo (immeuble haussmannien)
 
-Suoja: vapaa (rakennustyyppi, ei yksittäinen teos; valokuvien kohteet 1800-luvun taloja) · hyväksytty: KK 
+Suoja: vapaa (rakennustyyppi, ei yksittäinen teos; valokuvien kohteet 1800-luvun taloja) · hyväksytty: KK 24.11.2026
 
 ## Tuntomerkit
 - julkisivu hakattua vaaleaa kalkkikiveä, tasainen kattolinja ja samat kerrosviivat naapuritaloihin nähden (30 m, pakollinen)

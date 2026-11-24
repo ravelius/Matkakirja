@@ -1,6 +1,6 @@
 # TAULU: pariisi/kaari-carrousel — Carrousel-riemukaari (Arc de triomphe du Carrousel)
 
-Suoja: vapaa (1806–08 rakennettu julkinen monumentti, tekijät Percier & Fontaine ja Bosio kuolleet yli 70 v sitten); suojeltu historiallinen monumentti (Mérimée PA00085992 vain Wikidatan mukaan, itse tietuetta ei luettu: robots.txt estää) · hyväksytty: KK 
+Suoja: vapaa (1806–08 rakennettu julkinen monumentti, tekijät Percier & Fontaine ja Bosio kuolleet yli 70 v sitten); suojeltu historiallinen monumentti (Mérimée PA00085992 vain Wikidatan mukaan, itse tietuetta ei luettu: robots.txt estää) · hyväksytty: KK 24.11.2026
 
 ## Tuntomerkit
 - kolme holviaukkoa pääjulkisivulla: keskimmäinen korkeampi ja leveämpi, sivuaukot matalammat; kylkeen yksi aukko (30 m, pakollinen)
