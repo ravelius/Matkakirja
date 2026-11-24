@@ -791,7 +791,7 @@ export const FOKUSKOHTEET_FRA = [
     lahde: 'Matkakirjan oma teksti · lähteinä Château de Versailles, Hérodote, History Is Now, HistorySkills ja '
       + 'Sortiraparis (tarkistettu 17.11.2026).',
     otsikko: 'Kappeli ja kuningattaren kaulanauha',
-    aanikansio: 'sainte-chapelle/v3',
+    aanikansio: 'sainte-chapelle/v4',
     jaksot: [
       {
         osa: 'tapahtuma',
@@ -808,9 +808,9 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tapahtuma',
         aanite: 'kertoja-2-jakso2',
         kuva: 'kaulanauha',
-        teksti: '1770-luvulla jalokivikauppiaat tekivät timanttikaulanauhan. Marie Antoinette kieltäytyi '
-          + 'ostamasta sitä, mutta huijari Jeanne de La Motte sai kardinaali de Rohanin uskomaan, että '
-          + 'kuningatar halusi nauhan salaa.',
+        teksti: 'Hovin jalokivikauppiaat tekivät kaulanauhan, jossa oli lähes 650 timanttia. Hinta oli '
+          + '1,6 miljoonaa livreä, eikä Marie Antoinette suostunut ostamaan sitä. Huijari Jeanne de La Motte '
+          + 'sai kardinaali de Rohanin uskomaan, että kuningatar halusi nauhan salaa.',
       },
       {
         osa: 'tapahtuma',

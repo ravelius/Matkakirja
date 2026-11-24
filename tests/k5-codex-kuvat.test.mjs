@@ -59,7 +59,7 @@ test('selitteissä ei väitetä kuvaa aidoksi eikä mainita viitan väriä', () 
 const JAKSOT = [
   ['eiffel-torni', 4, 'lustig', /Lustig/],
   ['sainte-chapelle', 1, 'piha', /palatsin pihalla/],
-  ['sainte-chapelle', 2, 'kaulanauha', /jalokivikauppiaat tekivät timanttikaulanauhan/],   // Taunayn kaiverrus kaulanauhasta (KK 09.16)
+  ['sainte-chapelle', 2, 'kaulanauha', /Hovin jalokivikauppiaat tekivät kaulanauhan/],   // Taunayn kaiverrus kaulanauhasta (KK 09.16); teksti KK 09.21
   ['sainte-chapelle', 4, 'parlamentti', /Pariisin parlamentissa/],
   ['curie-1898', 1, 'vaja', /Curien vaja/],
   ['curie-1898', 3, 'radiumtyo', /eikä pitänyt sadetta, ja malmia kului tonneittain/],
