@@ -18,12 +18,15 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - launchagent | fi.matkakirja.pehmeys-aamu | JU | pehmeysvahdin aamuraportti 07.00 (pehmeys-aamu.zsh → raportti-pehmeys-<pvm>.md + jonolokin rivi KK:lle; ei junan ehto, PT 22.11. 22.4x)
 - launchagent | fi.matkakirja.kunto | PT | kuntotarkastus.py --pika 10 min: _kunto/kunto-nyt.json, viat.tsv, kooste.tsv (PT-3; tools/kunto/fi.matkakirja.kunto.plist)
 - launchagent | fi.matkakirja.kunto-paiva | PT | kuntotarkastus.py --kirjaa klo 06.30: päivän luvut historia.csv:hen (PT-3; tools/kunto/fi.matkakirja.kunto-paiva.plist)
+- launchagent | fi.matkakirja.juna | JU | juna (pysyvällä tauolla, launchd ladattuna; JU 24.11.)
+- launchagent | fi.matkakirja.juna-vahti | JU | junan vahti (tauolla junan mukana; JU 24.11.)
 
 ## Julkaisijan vahdit (/Users/Shared/Claude/julkaisija-tyokalut/)
 - prosessi | lukkovahti.zsh | JU | Macin ajolukko
 - prosessi | unity-cpu-vahti.zsh | JU | jumittunut Unity-käännös → rivi PT:lle
 - prosessi | ajoportti-vahti.zsh | JU | ajoportti; jono odottanut > 60 min → rivi PT:lle (korvasi jono-ika-vahdin 16.11.)
 - prosessi | jumi-vahti.zsh | JU | jumittuneet ajot (launchagent fi.matkakirja.jumi-vahti)
+- prosessi | ipad-tarkistus-vahti.zsh | JU | iPad-tarkistus linkin 224.N jälkeen (KK:N PÄÄTÖS 16.43, P-261124-23)
 
 ## PT:n Monitorit (/Users/Shared/Claude/hooks/)
 - prosessi | odottajat-vahti.py | PT | odottajavahti 30 min
