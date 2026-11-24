@@ -1,0 +1,345 @@
+{
+  "kaupunki": "wien",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 12.53 ja 13.13 (aiempi: P-261124-14, P-261124-13, P-261124-17; KK 12.22 gqp, 12.26 gqq, 12.47 gqy)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Ringtheater",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1872,
+        "loppu": 1874,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1881,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Ringtheater",
+          "osoite": "https://en.wikipedia.org/wiki/Ringtheater",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Ringtheater was built between 1872 and 1874 by Heinrich von Förster",
+            "In 1881, it was destroyed in the Ringtheater fire that killed 384 people."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä tyyliä (infoboxissa ei tyylirivejä, leipätekstissä ei tyylimainintaa). Valmistuminen: rakennettu 1872–1874, avattu 17.1.1874. Tuho: tuhoutui Ringtheaterin tulipalossa 8.12.1881; paikalle rakennettiin Sühnhaus, joka vaurioitui 1945 ja romahti 1951 (ei itse teatterin purku). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kärntnertor-teatteri",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1709,
+        "loppu": 1763,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1870,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Theater am Kärntnertor",
+          "osoite": "https://en.wikipedia.org/wiki/Theater_am_Kärntnertor",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The theatre was built in 1709 to designs by Antonio Beduzzi",
+            "The first theatre burned in 1761 and was rebuilt by court architect Nicolò Pacassi",
+            "in 1870, the former theatre was razed"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä tyyliä (infoboxissa ei tyylirivejä). Valmistuminen: sivun mukaan teatteri rakennettiin 1709 (Antonio Beduzzi); ensimmäinen teatteri paloi 1761, Nicolò Pacassi rakensi sen uudelleen ja se avattiin kaksi vuotta myöhemmin eli 1763; väli 1709–1763 kattaa molemmat rakennusvaiheet. Purku: teatteri purettiin 1870 Hotel Sacherin tieltä (Valtionoopperan valmistuttua 1869). Sivu on hakusanalla Kärntnertortheater ohjautuva sivu 'Theater am Kärntnertor'. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Vanha Burgtheater",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1741,
+        "loppu": 1741,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Burgtheater",
+          "osoite": "https://en.wikipedia.org/wiki/Burgtheater",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The theater opened on 14 March 1741",
+            "The last performance, in October 1888, was of Goethe's Iphigenie auf Tauris."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä rakennuksen tyyliä (infoboxissa vain opened-rivi; teksti puhuu vain esitystyylistä 'classic Burgtheater style', joka ei ole arkkitehtuurityyli). Valmistuminen: avattu 14.3.1741; sivun mukaan alkuperäinen Burgtheater perustettiin Ferdinand I:n 1540 rakennuttamaan pallohuoneeseen (tennishalliin). Vanhan rakennuksen viimeinen esitys oli lokakuussa 1888, jolloin teatteri siirtyi uuteen rakennukseen Ringstraßelle (14.10.1888). Sivu ei kerro vanhan rakennuksen purkuvuotta, joten purettu on null. Sivu käsittelee sekä vanhaa että uutta Burgtheateria. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Heinrichshof",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": 1954,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Ringstraße",
+          "osoite": "https://en.wikipedia.org/wiki/Ringstra%C3%9Fe",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "One of the first buildings was the Heinrichhof",
+            "which stood until 1954, having been damaged in the Second World War"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Kohteella ei ole omaa en-Wikipedia-sivua ('Heinrichhof'; de-Wikipedia vastaava sivu tyhjä tai puuttui). Lähde on en-Wikipedian Ringstraße-sivu: 'One of the first buildings was the Heinrichhof, designed by Theophil von Hansen, which stood until 1954, having been damaged in the Second World War.' Purettu 1954 (sivun mukaan). Tyyliä ja valmistumisvuotta sivu ei anna ('one of the first buildings' ei ole vuosi), joten ne null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Altes Kärntnertor",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Sivua ei löytynyt: en-Wikipedian sivua 'Kärntner Tor' ei ole (tiedostoa ei ole), joten tyyliä ja vuosia ei voitu lukea lähteestä. en-Wikipedia-sivua ei löytynyt (haettu 24.11.2026; de-Wikipedia vastaava sivu tyhjä tai puuttui); kaikki kentät null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Raatihuone",
+      "tyyli": "uusgotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1872,
+        "loppu": 1883,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Vienna City Hall",
+          "osoite": "https://en.wikipedia.org/wiki/Vienna_City_Hall",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "constructed between 1872 and 1883",
+            "architectural_style = [[Gothic Revival architecture|Gothic Revival]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Gothic Revival' (infobox architectural_style); leipätekstissä 'Neo-Gothic building with Renaissance elements' ja Festsaalin 'Renaissance-style barrel vault'. Toista tyyliä ei merkitty, koska renessanssi mainitaan vain elementteinä. Valmistuminen: rakennettu 1872–1883 (infobox completion_date 1883; viimeinen kivi asetettiin 12.9.1883 ulkoisen valmistumisen merkiksi); kaupunginvaltuusto muutti taloon 23.6.1885. Ei ristiriitaa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Hofburg",
+      "tyyli": "uusbarokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1913,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Hofburg",
+          "osoite": "https://en.wikipedia.org/wiki/Hofburg",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "architectural_style = [[Baroque Revival architecture|Neo-Baroque]]",
+            "built in the 13th century by Ottokar II of Bohemia",
+            "In 1913, the south-west wing, the New Castle (Neue Burg), was completed"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Neo-Baroque' (infobox architectural_style, linkki Baroque Revival architecture). Sivu on koko palatsikompleksin sivu: leipätekstissä mainitaan lisäksi goottilainen kappeli (1400-luku), renessanssi (Schweizerhof, Amalienburg, Leopoldine-siipi) ja barokkiosat, joten toista tyyliä ei merkitty. Kompleksi (KK:N PÄÄTÖS 13.48): alku = vanhimman lähteen nimeämän rakennusvaiheen alku, loppu = viimeisen nimetyn päärakennuksen tai siiven valmistuminen, tarkkuus väli. Alku null: sivu antaa vain 1200-luvun ('built in the 13th century by Ottokar II of Bohemia'; vuosi puuttuu). Loppu 1913 = Neue Burg -siiven valmistuminen (sivu: 'In 1913, the south-west wing, the New Castle, was completed'); Hall of Ceremonies liitettiin Neue Burgiin 1916 ja sisätyöt valmistuivat 1923, mutta ne ovat sisustusta eivätkä uusi rakennus. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Valtionooppera",
+      "tyyli": "uusrenessanssi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1861,
+        "loppu": 1869,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Vienna State Opera",
+          "osoite": "https://en.wikipedia.org/wiki/Vienna_State_Opera",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Work commenced on the house in 1861 and was completed in 1869",
+            "It was built in the Neo-Renaissance style"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Renaissance Revival' (johtolause) ja 'Neo-Renaissance style' (leipäteksti); infoboxissa ei tyylirivi. Valmistuminen: rakennettu 1861–1869 (infobox opened 25.5.1869). Sivu mainitsee toisen maailmansodan vauriot ja jälleenrakennuksen, mutta julkisivu, aula ja Schwind-aula säilytettiin alkuperäistyylisinä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Stephansdom",
+      "tyyli": "romaaninen",
+      "ala": null,
+      "tyyli2": "gotiikka",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1137,
+        "loppu": 1578,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St. Stephen's Cathedral, Vienna",
+          "osoite": "https://en.wikipedia.org/wiki/St._Stephen's_Cathedral,_Vienna",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "completed = 1578",
+            "The current Romanesque and Gothic form of the cathedral"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Romanesque, Gothic' (infobox style, tässä järjestyksessä) ja leipätekstissä 'Romanesque and Gothic form'; tyyli = romaaninen, tyyli2 = gotiikka infoboxin järjestyksen mukaan. Valmistuminen: infobox groundbreaking 1137, completed 1578. Teksti antaa muita vuosia: ensimmäinen rakennus valmis 1160, 'major reconstruction and expansion lasted until 1511', etelätorni valmistui 1433, ja pohjoistornin tynkään lisättiin renessanssihuippu 1578; restaurointi jatkuu nykypäivään. Siksi tarkkuus väli. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Belvedere",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1712,
+        "loppu": 1723,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Belvedere, Vienna",
+          "osoite": "https://en.wikipedia.org/wiki/Belvedere,_Vienna",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built = 1723",
+            "architecture = [[Baroque]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Baroque' (infobox architecture). Valmistuminen: infobox built 1723; tekstin mukaan Ala-Belvederen rakennus oli alkanut 1712 mennessä, Ylä-Belvederen rakennus alkoi 1717 ja 'The building was finished in 1723'. Sivu käsittelee koko kompleksia (Ylä- ja Ala-Belvedere, Orangeria, Stallit); väli 1712–1723 kattaa kaksi palatsia. Sivu ei anna Orangerian tai tallien omia valmistumisvuosia. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Jättiratas",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": 1897,
+        "loppu": 1897,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Wiener Riesenrad",
+          "osoite": "https://en.wikipedia.org/wiki/Wiener_Riesenrad",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Constructed in 1897, it was the world's tallest extant Ferris wheel",
+            "constructed in 1897 by the English engineer Lieutenant Walter Basset Bassett"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: sivu ei nimeä tyyliä (infoboxissa ei tyylirivejä; kyseessä on maailmanpyörä). Valmistuminen: rakennettu 1897 (Harry Hitchins ja Hubert Cecil Booth suunnittelivat, Walter Basset Bassett rakensi). Purkulupa myönnettiin 1916, mutta rakennus säilyi; toisessa maailmansodassa pahoin vaurioitunut ja jälleenrakennettaessa gondoleita palautettiin 15 (alun perin 30). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Schönbrunn",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": "uusklassismi",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1740,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Schönbrunn Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Schönbrunn_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Schönbrunn Palace in its present form was built and remodelled during the 1740–1750s",
+            "The 1,441-room Baroque palace"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Baroque palace' (leipäteksti; infoboxissa ei tyylirivejä) ja 'Franz I commissioned the redecoration of the palace exterior in the neoclassical style as it appears today' (tyyli2 = uusklassismi, vain julkisivun uudelleenkoristelu). Valmistuminen: nykyisessä muodossaan rakennettu ja muokattu 1740–1750-luvuilla (Baron Diego Pereira d'Aguilar, Maria Teresian aikana); loppuvuotta ei anneta, joten loppu null. Aiempi vaihe: Eleonora Gonzaga lisäsi palatsin Katterburgin kartanoon 1638–1643. Pommitettu helmikuussa 1945. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

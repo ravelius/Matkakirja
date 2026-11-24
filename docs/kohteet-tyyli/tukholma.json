@@ -1,0 +1,214 @@
+{
+  "kaupunki": "tukholma",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 12.53 ja 13.13 (aiempi: P-261124-14, P-261124-13, P-261124-17; KK 12.22 gqp, 12.26 gqq, 12.47 gqy)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Kustaa III:n ooppera",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1775,
+        "loppu": 1782,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1892,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Royal Swedish Opera",
+          "osoite": "https://en.wikipedia.org/wiki/Royal_Swedish_Opera",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began in 1775, and the theatre was inaugurated on 30 September 1782",
+            "The old opera was demolished in 1892"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli: sivu ei nimeä rakennuksen tyyliä (infoboxissa vain arkkitehti, ja sekin viittaa uuteen oopperaan). Teksti mainitsee vain aulan 'neoclassic medallions and pilasters' ja Korinttilaisen tetrastyyli-portiikin, jotka eivät ole rakennuksen tyylin nimi -> null. Valmistuminen: rakennus aloitettiin 1775 (Carl Fredrik Adelcrantz) ja vihittiin 30.9.1782. Tarkistettu Kustaa III:n vanha ooppera, ei nykyistä Anderbergin oopperaa. Purettu 1892 sivun tekstin mukaan; uusi ooppera valmistui seitsemän vuotta myöhemmin (1899, ei seuraavan rakennuksen vuotta käytetty). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kaupungintalo",
+      "tyyli": "kansallisromantiikka",
+      "ala": null,
+      "tyyli2": "uusromaaninen",
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1911,
+        "loppu": 1923,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Stockholm City Hall",
+          "osoite": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction took twelve years, from 1911 to 1923.",
+            "Stockholm City Hall is an example of National Romantic style."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'architectural_style=[[National Romantic style]] [[Romanesque revival]]' (infobox); teksti: 'Stockholm City Hall is an example of National Romantic style.' ja 'refined eclecticism' sekä Venetsialaisen gotiikan muistumat. Päätyyli National Romantic, toinen infoboxin Romanesque revival. Valmistuminen: rakentaminen 1911-1923; vihittiin 23.6.1923; infobox completion_date=1923. Ei ristiriitoja. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Riddarholmenin kirkko",
+      "tyyli": "tiiligotiikka",
+      "ala": null,
+      "tyyli2": "barokki",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1292,
+        "loppu": 1300,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Riddarholmen Church",
+          "osoite": "https://en.wikipedia.org/wiki/Riddarholmen_Church",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "completed=1292-1300",
+            "Most of the church is a Northern European Gothic style"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'style=[[Brick Gothic]]' (infobox); teksti: 'Northern European Gothic style, but parts of the church are also baroque' ja 'eclectic from various eras'. Päätyyli Brick Gothic, tyyli2 barokki (osittain). Valmistuminen: infobox 'completed=1292-1300'; teksti: osia myöhäiseltä 1200-luvulta, rakennettu fransiskaaniluostariksi. Myöhempiä muutoksia: Willem Boyn suunnittelema torni lisättiin Juhana III:n aikana ja tuhoutui salamaniskussa 28.7.1835, korvattu nykyisellä valurautaisella tornilla. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Sergelin tori",
+      "tyyli": "modernismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1967,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Sergels torg",
+          "osoite": "https://en.wikipedia.org/wiki/Sergels_torg",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The construction of the square was completed in 1967.",
+            "the modernist composition of Helldén"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: infoboxissa ei tyyliriviä; teksti: 'the modernist composition of Helldén' ja 'an unarticulated modernistic concept' (vuoden 1946 kaavasuunnitelma). Sivu ei käytä erillistä tyylilajinimeä rakennukselle, vain sanaa modernist/modernistic, joten tyyli on heikosti nimetty. Valmistuminen: aukio 'constructed in the 1960s'; 'completed in 1967'. Helldén esitti lopullisen ehdotuksensa 1960. Lasiobeliski Kristall valmistui vasta 1974 ja Kulturhuset vihittiin 1974 (lisäyksiä, eivät aukion valmistumisvuosi). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kuninkaanlinna",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": "rokokoo",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1697,
+        "loppu": 1754,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Stockholm Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Stockholm_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Stockholm Palace was ready to be used in 1754.",
+            "architectural_style=[[Baroque architecture|Baroque]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'architectural_style=[[Baroque architecture|Baroque]]' (infobox); teksti: 'austere Roman Baroque style' ja Hårlemanin suunnittelema sisustus 'Rococo'. Päätyyli barokki, tyyli2 rokokoo (sisustus). Valmistuminen: ristiriita: infobox completion_date 1760, teksti 'ready to be used in 1754' (kuningasperhe muutti 1754) ja sisustustyöt jatkuivat 1770-luvulle. Rakentaminen alkoi Tre Kronor -linnan palon (7.5.1697) jälkeen (vaihe 1697-1709), keskeytyi 1709, jatkui 1727; Tessin kuoli 1728 ja Hårleman viimeisteli. Loppuvuodeksi valittu 1754 tekstin mukaan, infoboxin 1760 jätetty huomioon. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Vasa-museo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1987,
+        "loppu": 1990,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Vasa Museum",
+          "osoite": "https://en.wikipedia.org/wiki/Vasa_Museum",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The museum was officially opened on 15 June 1990.",
+            "with an inauguration ceremony hosted by Prince Bertil on 2 November 1987"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli: sivu ei nimeä museorakennuksen tyyliä (infoboxissa vain established-rivi, teksti kertoo vain Marianne Dahlbäckin ja Göran Månssonin voittaneen suunnittelukilpailun työllä 'Ask') -> null. Valmistuminen: rakentaminen alkoi vihkiäisseremonialla 2.11.1987, museo avattiin virallisesti 15.6.1990 (infobox established 1990-06-15); vuosina 1961-1983 laiva oli väliaikaisessa Wasavarvet-rakennuksessa (eri rakennus). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Skansen",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "kansanrakennus",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1891,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Skansen",
+          "osoite": "https://en.wikipedia.org/wiki/Skansen",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was opened on 11 October 1891 by Artur Hazelius",
+            "Hazelius bought around 150 houses from all over the country"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli: sivu ei nimeä tyyliä (ulkoilmamuseo, jonne siirrettiin n. 150 vanhaa rakennusta eri puolilta maata; rakennustyyppi ei ole tyyli) -> null. Valmistuminen: sivu antaa vain avaamisvuoden 11.10.1891 (infobox established 1891-10-11). Kyse on museoalueesta eikä yksittäisestä rakennuksesta; rakennuksia siirrettiin alueelle jatkuvasti, joten vuosi on perustamis/avaamisvuosi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

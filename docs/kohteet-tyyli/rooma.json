@@ -1,0 +1,411 @@
+{
+  "kaupunki": "rooma",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 12.53 ja 13.13 (aiempi: P-261124-14, P-261124-13, P-261124-17; KK 12.22 gqp, 12.26 gqq, 12.47 gqy)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Septizodium",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 203,
+        "loppu": 203,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1588,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Septizodium",
+          "osoite": "https://en.wikipedia.org/wiki/Septizodium",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was built in 203 AD by Emperor Septimius Severus",
+            "the eastern facade of the building was demolished"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (infoboxia ei ole; teksti kuvaa rakennusta koristeelliseksi julkisivuksi eli nymphaeumiksi, mikä on rakennustyyppi). Valmistuminen 203 jKr (teksti). Purku: vuonna 1588 purettiin vain rakennuksen itäjulkisivu paavi Sixtus V:n aikana; sivu ei kerro täydellisestä purusta, 700-luvulla rakennus oli jo raunioina ja sisällytetty linnoitettuun asuntoon. Vuosi 1588 on siis osittaisen purun vuosi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Jupiterin temppeli",
+      "tyyli": "etruskilainen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": -509,
+        "tarkkuus": "väli"
+      },
+      "purettu": -83,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Temple of Jupiter Optimus Maximus",
+          "osoite": "https://en.wikipedia.org/wiki/Temple_of_Jupiter_Optimus_Maximus",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "the largest Etruscan-style temple recorded",
+            "Traditionally dedicated in 509 BC",
+            "The first temple burned in 83 BC"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu ENSIMMÄINEN temppeli (sivu käsittelee neljää peräkkäistä temppeliä samalla paikalla; Infobox historic site ei anna tyylirivi). Tyyli lähteen sanoin: en: 'the largest Etruscan-style temple recorded' (koskee ensimmäistä rakennusta). Myöhemmät temppelit: toinen 'essentially Greek in style', seuraavat 'contemporary Roman architectural style'; niitä ei kirjata tähän. Valmistuminen: ensimmäinen 'traditionally dedicated in 509 BC' (Livyn mukaan; Horatius konsulina 509 ja 507 -> päiväys kiistanalainen, siksi tarkkuus väli); alkuvuotta ei anneta (Tarquinius Priscus aloitti tasanteen, Superbus viimeisteli). Tuho: ensimmäinen temppeli paloi 83 eKr. Toinen temppeli valmis 69 eKr, kolmas vihitty 75 jKr, neljäs 82 jKr (ei lasketa tähän kohteeseen). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pietarinkirkko",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": "barokki",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1506,
+        "loppu": 1626,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) St. Peter's Basilica",
+          "osoite": "https://en.wikipedia.org/wiki/St._Peter's_Basilica",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "style=[[Renaissance architecture|Renaissance]] and [[Baroque architecture|Baroque]]",
+            "began on 18 April 1506 and was completed on 18 November 1626"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Renaissance and Baroque' (infobox style-rivi); johdannossa myös 'a church of the Italian Renaissance'. Valmistuminen: nykyisen basilikan rakennus alkoi 18.4.1506 ja valmistui 18.11.1626 (teksti ja infobox samoin). Tarkistettu nykyinen basilika, ei vanhaa Pietarinkirkkoa (300-luku). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Castel Sant’Angelo",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 123,
+        "loppu": 139,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Castel Sant'Angelo",
+          "osoite": "https://en.wikipedia.org/wiki/Castel_Sant'Angelo",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built=123–139 AD",
+            "between 134 and 139 AD"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (infobox: vain built-rivi; teksti kuvaa mausoleumia, linnaa ja vankilaa eli rakennustyyppejä; 'Baroque' mainitaan vain viereisen Pons Aeliuksen enkelipatsaista). Valmistuminen: infobox 123–139 jKr, teksti 'erected ... between 134 and 139 AD'; alkuvuosi ristiriidassa (123 vs 134), loppuvuosi 139 molemmissa. Käytetty infoboxin alkua 123. Tarkistettu Hadrianuksen mausoleumi (alkuperäinen rakennus); myöhemmät linnoitusmuutokset 1300-luvulta eteenpäin eivät ole valmistumisvuosi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Espanjalaiset portaat",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1723,
+        "loppu": 1725,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Spanish Steps",
+          "osoite": "https://en.wikipedia.org/wiki/Spanish_Steps",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "opened=1725",
+            "A competition held in 1717 was won by Francesco de Sanctis"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä portaiden tyyliä (infobox: ei tyylirivi; teksti mainitsee 'baroque' vain ympäröivästä kontekstista ja Barcaccia-suihkulähteestä). Valmistuminen: infobox 'constructed = 1723–1725' ja opened 1725; suunnittelukilpailu 1717 (Francesco de Sanctis voitti). Restaurointeja 1995 ja 2015–2016 ei lasketa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Trevin suihkulähde",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1732,
+        "loppu": 1762,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Trevi Fountain",
+          "osoite": "https://en.wikipedia.org/wiki/Trevi_Fountain",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "completed by Giuseppe Pannini in 1762",
+            "the largest Baroque fountain in the world"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'the largest Baroque fountain in the world' (teksti; Infobox urban feature ei anna tyylirivi). Valmistuminen: infobox 'constructed = 1732–1762'; teksti: 'Work began in 1732', 'finished in 1762 by Pannini', vihitty 22. toukokuuta 1762. Rococo mainitaan vain sivuhuomautuksessa Ranskasta ja Saksasta, ei suihkulähteen tyylinä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Pantheon",
+      "tyyli": "antiikin-rooma",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 126,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Pantheon, Rome",
+          "osoite": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "probably dedicated c. AD 126",
+            "completed={{start date and age|126}}"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en infobox architecture_style = 'Roman' (Roman architecture) -> tunnus antiikin-rooma; leipätekstissä ei nimetä muuta tyyliä ('Neoclassical' liittyy 1700-luvun ullakkokerroksen muutokseen). Valmistuminen: nykyinen rakennus valmistui Hadrianuksen aikana, vihitty todennäköisesti n. 126 jKr (infobox completed 126). Sivu sanoo rakennusajankohdan olevan epävarma, koska Hadrianus kirjoitti uudelleen Agrippan alkuperäisen päiväysmerkinnän; Augustuksen aikainen edeltäjä paloi. Alkuvuotta ei anneta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Forum Romanum",
+      "tyyli": "antiikin-rooma",
+      "ala": null,
+      "tyyli2": "varhaiskristillinen",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 312,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Roman Forum",
+          "osoite": "https://en.wikipedia.org/wiki/Roman_Forum",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built=8th century BC – AD 608",
+            "the last significant expansion of the Forum complex"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Ancient Roman architecture' ja 'Paleochristian architecture' (infobox architecture-rivi). Kompleksi (KK:N PÄÄTÖS 13.48): alku = vanhimman lähteen nimeämän rakennusvaiheen alku, loppu = viimeisen nimetyn päärakennuksen tai siiven valmistuminen, tarkkuus väli. Alku null: sivun vanhimmat rakennusvaiheet annetaan vain vuosisadalla (infobox 'built = 8th century BC – AD 608'; Vesta-temppeli ja Regia kuningas Numan ajalta, vuosi puuttuu). Loppu 312 = Maxentiuksen basilikan valmistuminen, jonka sivu sanoo 'the last significant expansion of the Forum complex'; infoboxin 608 on yksittäinen muistomerkki (Phokaan pylväs 1.8.608), joten se ei ole loppu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Colosseum",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 72,
+        "loppu": 80,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Colosseum",
+          "osoite": "https://en.wikipedia.org/wiki/Colosseum",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "in 72 and was completed in AD 80",
+            "built=AD 70–{{Start date and age|80}}"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (infobox: vain built-rivi; teksti kuvaa amfiteatteria ja mainitsee doorilaisen, joonialaisen ja korinttilaisen pylvästyypin, jotka eivät ole tyyli). Valmistuminen: teksti 'Construction began ... in 72 and was completed in AD 80'; infobox antaa alun 70 jKr. Alkuvuosi ristiriidassa (70 vs 72); käytetty tekstin 72. Vihkijäiset 80 tai 81 jKr; Domitianuksen aikaiset muutokset myöhemmin. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Torre Argentina",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Largo di Torre Argentina",
+          "osoite": "https://en.wikipedia.org/wiki/Largo_di_Torre_Argentina",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built=4th century BC – 1st century AD",
+            "four Roman Republican temples"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (infobox: vain built-rivi; 'Roman Republican' on ajanjakso). Sivu käsittelee arkeologista aluetta, jossa neljä temppeliä eri aikoina (A 200-luvulla eKr, B vuonna 101 eKr, C 290–280-luvuilla eKr, D 100-luvulla eKr) sekä Pompeiuksen teatterin jäännökset; infobox antaa koko alueelle 300-luku eKr – 100-luku jKr. Yksittäistä valmistumisvuotta ei voi antaa, joten null. Alue paljastui 1927 purkutöiden yhteydessä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Vatikaanin palatsi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1471,
+        "loppu": 1605,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Apostolic Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Apostolic_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction of the Palace took place mainly between 1471 and 1605",
+            "began on 30 April 1589 under Pope Sixtus V"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä palatsin tyyliä (Infobox building ilman tyylirivi; 'Renaissance' mainitaan vain Sikstuksen kappelin freskoista ja taiteilijoista). Rakennusaika: tekstin 'mainly between 1471 and 1605'. RISTIRIITA sivun sisällä: infobox 'construction_start_date = 30 April 1589' (nykyisen version aloitus Sixtus V:n aikana) vs tekstin 1471; lisäksi 1447 Nikolaus V:n uusi rakennus. Käytetty tekstin väli 1471–1605 (koko palatsi), tarkkuus väli; 1900-luvulla Pius XI lisäsi taidegallerian ja museon sisäänkäynnin. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Norsu ja obeliski",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1667,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Elephant and Obelisk",
+          "osoite": "https://en.wikipedia.org/wiki/Elephant_and_Obelisk",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was unveiled in 1667 in the Piazza della Minerva",
+            "designed by the Italian artist Gian Lorenzo Bernini"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (Infobox artwork: year 1667, ei tyylirivi; teksti kuvaa patsasta ja obeliskia, Bernini suunnittelijana). Valmistuminen: paljastettu 1667 (loppuvuosi, alkua ei anneta); obeliski on egyptiläinen, noin 580 eKr, löydetty uudelleen 1665. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Meta Sudans",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 89,
+        "loppu": 96,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1936,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Meta Sudans",
+          "osoite": "https://en.wikipedia.org/wiki/Meta_Sudans",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "was built some time between 89 and 96 under the Flavian emperors",
+            "The ruins of Meta Sudans survived until 1936"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (infobox: built=Imperial period, joka on ajanjakso, ei tyyli; teksti kuvaa kartiomaista suihkulähdettä). Valmistuminen: rakennettu 'some time between 89 and 96'. Purku: Mussolini purki jäänteet 1936 Colosseumin liikenneympyrän tieltä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Porto di Ripetta",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1704,
+        "loppu": 1704,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Porto di Ripetta",
+          "osoite": "https://en.wikipedia.org/wiki/Porto_di_Ripetta",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed and built in 1704 by the Italian Baroque architect Alessandro Specchi",
+            "the Porto di Ripetta was demolished"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä rakennuksen tyyliä (infoboxia ei ole); 'Baroque' kuvaa vain arkkitehtia Alessandro Specchia, ei satamaa. Valmistuminen: 'designed and built in 1704'. Purku: sivu kertoo satamaa puretun Ponte Cavourin (avattu 1901) rakentamisen yhteydessä 1800-luvun lopun Tiberin penkereiden uudistuksen jälkeen, mutta ei anna purkuvuotta, joten purettu null (1901 on sillan avausvuosi, ei purku). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}
