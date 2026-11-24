@@ -1,4 +1,4 @@
-# valo-ja-materiaalit · vastuu VS · tarkistettu 20.11.2026
+# valo-ja-materiaalit · vastuu VS · tarkistettu 24.11.2026
 
 TAVOITE: Maailma näyttää valokuvalta oikeasta paikasta elokuvan lämmöllä. Valo ja sää elävät itsestään, pelaajan säätämättä.
 
@@ -11,15 +11,15 @@ SÄÄNNÖT:
 6. Juoksupelin sävyt ja kontrasti havainnekuvan tasolla: mustat eivät liian tummia, värit eivät liian voimakkaita. [P-261024-2]
 7. Museon kohdevalon keila on tasainen ilman kuumaa kohtaa eikä heijastu teoksesta; seinä terävä pysähdysetäisyydeltä. Kehysten, patsaiden ja nurkkien varjot pehmeinä, leivottuina. [R-2.132] [R-2.133]
 8. Säätä ei valita; oletus selkeä, harvoin lyhyt kuuro pilvien tummuessa, joskus ukkonen ja märät kiiltävät kadut. Hosteet kevyitä. [R-2.99]
-9. Taivas (Pariisin maalattu taivas kaikkialla) ja kaupunki elävät kevyesti: pilvet, usva, liput, savu, välke, linnut. Kaupungissa aina selvä valon suunta, talojen varjot ja pilvien lomasta isot valon ja varjon läikät; pallokierroksen pysäkillä kohdevalo kuin nostossa. [R-2.100] [P-261118-29] [P-261118-30] [P-261118-35] [P-261120-7]
+9. Taivas (Pariisin maalattu kaikkialla) ja kaupunki elävät kevyesti: pilvet, usva, liput, savu, välke, linnut. Kaupungissa aina selvä valon suunta, talojen varjot ja pilvien lomasta isot kartan mukana liikkuvat valo- ja varjoläikät; pallon pysäkillä kohdevalo kuin nostossa. [R-2.100] [P-261118-29] [P-261118-30] [P-261118-35] [P-261120-7] [P-261124-42]
 10. Yö on loppuilta: taivaanrannassa purppuraa, katu-, mainos- ja ikkunavalot; julkisivut valaistaan pohjapiirroksen mukaan. Kuuron jälkeen voi näkyä sateenkaari. [R-2.101]
 11. Pinnat generoidaan vain kaupallisen käytön sallivilla malleilla. [R-2.95]
 
 EI VIKA:
-- Eiffel-tornissa ei omaa kultaista valoa eikä kimallusta.
+- Eiffelissä ei omaa kultaista valoa eikä kimallusta.
 - Sää vaihtuu ilman pelaajan valintaa.
 
 TEKOTAPA:
-- Pohja: docs/moduulit/yhteiset-pohjat.md. Ortokuvaportti, havainnemittari: mallit-ja-3d; pinnat: grafiikan-tuotanto; kevennys: suorituskyky-ja-muisti.
+- Pohja: docs/moduulit/yhteiset-pohjat.md. Ortokuva ja havainnemittari: mallit-ja-3d; pinnat: grafiikan-tuotanto; kevennys: suorituskyky-ja-muisti.
 - Sävy pelikuvasta, todetaan laitekuvasta.
-- Museon, linnan, avaruuden valo: omat kortit.
+- Museo, linna, avaruus: omat kortit.
