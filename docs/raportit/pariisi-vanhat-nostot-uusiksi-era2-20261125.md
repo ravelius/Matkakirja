@@ -48,7 +48,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 | 4 | käänne | Jo sitä ennen Napoleon oli kruunannut itsensä keisariksi kirkon alttarilla. | 75 | Napoleonin kruunajaiset Davidin maalauksessa |
 | 5 | tänään | Tulipalosta toipunut katedraali on nykyään taas avoinna yleisölle, ja sen kaksi tornia kohoavat Seinen saaren yllä. | 115 | Notre-Damen länsijulkisivu maaliskuussa 2025 |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1163 · rakennus alkoi ("vuonna 1163"); 1804 · Napoleonin kruunaus ("kruunasi itsensä keisariksi"); 1944 · de Gaulle kiitti ("vapautumisen kiitosjumalanpalvelukseen"). Palo ja avaus 2019/2024 kerrotaan vain nostossa Notre-Dame 2019 (KK 00.29).
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1163 · rakennus alkoi ("vuonna 1163"); 1804 · Napoleonin kruunaus ("kruunannut itsensä keisariksi"); 1944 · de Gaulle kiitti ("vapautumisen kiitosjumalanpalvelukseen"). Palo ja avaus 2019/2024 kerrotaan vain nostossa Notre-Dame 2019 (KK 00.29).
 
 **Visa** (jakso 4, käänne): Mitä Napoleon teki Notre-Damen alttarilla? · Kruunasi itsensä keisariksi (oikea) · Antoi kruunun paaville · Kruunasi veljensä kuninkaaksi. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
