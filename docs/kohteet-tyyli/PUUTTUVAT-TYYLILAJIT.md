@@ -31,6 +31,9 @@ Kaikki vuodet ja tuntomerkit ovat YHDESTÄ lähteestä (en. Wikipedia, haettu 24
 | tudor | Tudor / Tudor architecture | EI LÄHDETTÄ | (ei) | keskiaikainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Greenwichin palatsi |
 | palladiolaisuus | Palladiolaisuus / Palladian architecture | EI LÄHDETTÄ | renessanssi (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Queen's House |
 | uuskreikkalainen | Uuskreikkalainen / Greek Revival | EI LÄHDETTÄ | uusklassismi (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | British Museum (tyyli2) |
+| edwardiaaninen-barokki | Edvardiaaninen barokki / Edwardian Baroque | EI LÄHDETTÄ | barokki (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Victoria Memorial (tyyli2, infobox) |
+| italianate | Italianate / Italianate architecture | EI LÄHDETTÄ | (ei) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Royal Albert Hall (infobox) |
+| viktoriaaninen | Viktoriaaninen / Victorian (aikakausnimi) | EI LÄHDETTÄ | (ei) | KK ratkaisee: aikakausnimi, ei yksiselitteistä muotokieltä (Crystal Palace: rauta-lasi) | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Crystal Palace 1851 (infobox) |
 
 Huomautukset:
 - Historismin rivi on poistettu (K2). Garnierin tyyli on kohteen kentässä sana historismi, koska fr-lähde sanoo 'style historiciste'; sitä ei käytetä tyylilajitunnuksena.
