@@ -23,3 +23,14 @@ Huom. kohdat 1 ja 3 ovat tekoälykuvia (Codex): niissä on helpoin ja nopein kor
 
 ## Jo korjattu
 Grand Châtelet, jakso 5 (nykyinen): yökuva → päivä (besopha, CC BY-SA 2.0), ka 95,3 / tummia 21,2 %; PR 7530, vientipaketti grand-chatelet-nykyinen-valoisa-vienti-20261124 (kuiva ok).
+
+Korjaus: Grand Châtelet uusi avain grand-chatelet-nykyinen-valoisa-2.jpg (PR 7532, KK 08.13; vanha pakettiautokuva korvattu).
+
+## Korvaajaerä (KK 09.00, P-261124-5): PR sk/korvaajaera-nostokuvat
+Pasteurin pullo (Microbe Hunters -piirros, PD, ka 246), Trocadéron urut (Lyon Auditorium, CC0, ka 105), Piaf (Studio Harcourt 1950, PD, ka 142), Sainte-Chapellen kaulanauha (valotuksen nosto gamma 0,5, ka 87, VÄLIAIKAINEN; uusi kuva myöhemmin). Curie: ei valotuksen nostoa, KK tilaa Codexilta.
+
+## POIKKEUKSET (mittari ei nosta uudelleen; KK 24.11.2026 09.00)
+| Nosto | Kuva | Syy |
+|---|---|---|
+| trocadero (hahmotelma) | trocadero-purku (yötyötä purkutyömaalla 1936, Meurisse, ka 73,6 / tummia 53,6 %) | ainoa kuva itse purusta, selite sanoo "yötyötä"; Commonsissa vain yökuvia (päiväkuvaa ei ole); palatsista on jo 1878 kaiverrus |
+| tuileries | tuileries-palo (havainnekuva, palava palatsi, ka 53,9 / tummia 34,2 %) | liekit valaisevat, ei mustaa taustaa; palo on yö |
