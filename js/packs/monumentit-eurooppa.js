@@ -764,7 +764,7 @@ export const EUROOPAN_KADONNEET = {
         nykyinen: {
           osoite: 'https://media.matkakirja.app/kuvat/trocadero-urut-lyon-valoisa.jpg',
           laji: 'valokuva',
-          lyhyt: 'Trocadéron entiset urut ovat nykyään Lyonin Auditorium Maurice-Ravelissa; kuvassa Cavaillé-Collin vanha soittopöytä',
+          lyhyt: 'Trocadéron entiset urut ovat nykyään Lyonin Auditorium Maurice-Ravelissa; kuvassa urkujen vanha soittopöytä (vaihdettu 2024)',
           lahde: 'Romainbehar, Wikimedia Commons (CC0), rajattu; urkujen sijainti: fr.wikipedia, Orgue du palais de Chaillot',
           tekija: 'Romainbehar',
           lisenssi: 'CC0',
