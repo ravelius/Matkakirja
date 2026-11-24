@@ -210,7 +210,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyliä ei nimetä: sivu kuvaa muistomerkkiä ja ulkoilmagalleriaa Berliinin muurin jäännöksellä; infoboxissa vain established=1990, eikä tekstissä ole arkkitehtuurityyliä. Valmistuminen: muurin osa maalattiin kevään 1990 aikana 118 taiteilijan toimesta; muurin rakennusvuotta sivu ei anna. Alkuperäiset maalaukset korvattiin jäljennöksillä 2009 (sivun mukaan). Ei purettu kokonaan: osa 23 metrin pätkästä oli määrä poistaa 2013 ja 40 metrin osa siirrettiin 2006. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyliä ei nimetä: sivu kuvaa muistomerkkiä ja ulkoilmagalleriaa Berliinin muurin jäännöksellä; infoboxissa vain established=1990, eikä tekstissä ole arkkitehtuurityyliä. Valmistuminen: muurin osa maalattiin kevään 1990 aikana 118 taiteilijan toimesta; muurin rakennusvuotta sivu ei anna. Alkuperäiset maalaukset tuhoutuivat sivun mukaan kunnostuksessa kokonaan ja maalattiin uudelleen 2009. Ei purettu kokonaan: osa 23 metrin pätkästä oli määrä poistaa 2013 ja 40 metrin osa siirrettiin 2006. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Kulta-Liisa",
@@ -219,9 +219,9 @@
       "tyyli2": null,
       "muotokieli": "klassinen",
       "valmistui": {
-        "alku": null,
+        "alku": 1864,
         "loppu": 1873,
-        "tarkkuus": "vuosi"
+        "tarkkuus": "väli"
       },
       "purettu": null,
       "lahteet": [
@@ -238,7 +238,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyliä ei nimetä: infoboxissa ei ole tyylirivi (vain complete=1873) eikä leipäteksti nimeä arkkitehtuurityyliä. Valmistuminen: vihkiäiset 2.9.1873 (infobox complete=1873); sivu mainitsee lisäksi 'completion'-seremonian 15.4.1876 (mosaiikin valmistuttua). Suunnittelu 1864 alkaen (Heinrich Strack), patsas Friedrich Drake; rakentamisen alkuvuotta ei anneta yksiselitteisesti. Pylväs siirrettiin 1938–1939 nykyiselle paikalleen ja sitä korotettiin 6,5 metriä. Ei purettu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyliä ei nimetä: infoboxissa ei ole tyylirivi eikä leipäteksti nimeä arkkitehtuurityyliä. Valmistuminen: infobox begin = 1864, complete = 1873; vihkiäiset 2.9.1873; sivu mainitsee lisäksi 'completion'-seremonian 15.4.1876 (mosaiikin valmistuttua). Suunnittelu Heinrich Strack, patsas Friedrich Drake. Pylväs siirrettiin 1938–1939 nykyiselle paikalleen ja sitä korotettiin 6,5 metriä. Ei purettu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Radialsystem V",

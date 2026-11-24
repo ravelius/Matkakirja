@@ -49,11 +49,11 @@
       "tyyli2": null,
       "muotokieli": "klassinen",
       "valmistui": {
-        "alku": -509,
-        "loppu": 82,
+        "alku": null,
+        "loppu": -509,
         "tarkkuus": "väli"
       },
-      "purettu": null,
+      "purettu": -83,
       "lahteet": [
         {
           "nimi": "Wikipedia (en) Temple of Jupiter Optimus Maximus",
@@ -63,13 +63,13 @@
           "kohdat": [
             "the largest Etruscan-style temple recorded",
             "Traditionally dedicated in 509 BC",
-            "It was completed in 82 AD"
+            "The first temple burned in 83 BC"
           ]
         }
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'the largest Etruscan-style temple recorded' (teksti, koskee ensimmäistä rakennusta; infoboxia ei ole). Sivu kertoo toisen rakennuksen olleen oletettavasti 'essentially Greek in style' ja myöhempien seuranneen 'contemporary Roman architectural style', joten tyyli vaihtui rakennuskertojen välillä; tyyli on vain ensimmäisen temppelin. Sivu käsittelee neljää peräkkäistä temppeliä samalla paikalla: ensimmäinen vihitty perinteisesti 509 eKr, toinen valmis 69 eKr, kolmas vihitty 75 jKr, neljäs (Domitianus) valmis 82 jKr. Vuodet: alku -509 (eKr), loppu 82 (viimeisen rakennuksen valmistuminen). Tuho/purku: sivun mukaan viimeinen temppeli sulkeutui 392 ja jäljellä olleet rauniot 'destroyed in the 16th century' Palazzo Caffarellin rakentamisen yhteydessä; tarkkaa vuotta ei anneta, joten purettu null. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tarkistettu ENSIMMÄINEN temppeli (sivu käsittelee neljää peräkkäistä temppeliä samalla paikalla; Infobox historic site ei anna tyylirivi). Tyyli lähteen sanoin: en: 'the largest Etruscan-style temple recorded' (koskee ensimmäistä rakennusta). Myöhemmät temppelit: toinen 'essentially Greek in style', seuraavat 'contemporary Roman architectural style'; niitä ei kirjata tähän. Valmistuminen: ensimmäinen 'traditionally dedicated in 509 BC' (Livyn mukaan; Horatius konsulina 509 ja 507 -> päiväys kiistanalainen, siksi tarkkuus väli); alkuvuotta ei anneta (Tarquinius Priscus aloitti tasanteen, Superbus viimeisteli). Tuho: ensimmäinen temppeli paloi 83 eKr. Toinen temppeli valmis 69 eKr, kolmas vihitty 75 jKr, neljäs 82 jKr (ei lasketa tähän kohteeseen). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Pietarinkirkko",
@@ -134,9 +134,9 @@
       "tyyli2": null,
       "muotokieli": "klassinen",
       "valmistui": {
-        "alku": null,
+        "alku": 1723,
         "loppu": 1725,
-        "tarkkuus": "vuosi"
+        "tarkkuus": "väli"
       },
       "purettu": null,
       "lahteet": [
@@ -153,7 +153,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: ei nimeä portaiden tyyliä (infobox: vain opened-rivi; teksti mainitsee 'baroque' vain ympäröivästä kontekstista ja Barcaccia-suihkulähteestä). Avaus 1725 (infobox); tekstissä ei anneta valmistumisvuotta eikä rakennuksen alkua, vain suunnittelukilpailu 1717 ja 1700-luvun alku. Alkuvuosi null. Restaurointeja 1995 ja 2015–2016 ei lasketa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä portaiden tyyliä (infobox: ei tyylirivi; teksti mainitsee 'baroque' vain ympäröivästä kontekstista ja Barcaccia-suihkulähteestä). Valmistuminen: infobox 'constructed = 1723–1725' ja opened 1725; suunnittelukilpailu 1717 (Francesco de Sanctis voitti). Restaurointeja 1995 ja 2015–2016 ei lasketa. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Trevin suihkulähde",
@@ -181,11 +181,11 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: 'the largest Baroque fountain in the world' (teksti; infoboxia ei ole). Valmistuminen: 'Work began in 1732', 'finished in 1762 by Pannini', vihitty 22. toukokuuta (sama vuosi 1762). Rococo mainitaan vain sivuhuomautuksessa Ranskasta ja Saksasta, ei suihkulähteen tyylinä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: 'the largest Baroque fountain in the world' (teksti; Infobox urban feature ei anna tyylirivi). Valmistuminen: infobox 'constructed = 1732–1762'; teksti: 'Work began in 1732', 'finished in 1762 by Pannini', vihitty 22. toukokuuta 1762. Rococo mainitaan vain sivuhuomautuksessa Ranskasta ja Saksasta, ei suihkulähteen tyylinä. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Pantheon",
-      "tyyli": null,
+      "tyyli": "antiikin-rooma",
       "ala": null,
       "tyyli2": null,
       "muotokieli": "klassinen",
@@ -209,7 +209,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (infobox: vain completed-rivi; teksti kuvaa rakennuksen 'Roman architecture' -ympäristössä ja että se on 'standard exemplar when classical styles were revived', ei rakennuksen omaa tyylilajia; 'Neoclassical' liittyy 1700-luvun ullakkokerroksen muutokseen). Valmistuminen: nykyinen rakennus valmistui Hadrianuksen aikana, vihitty todennäköisesti n. 126 jKr (infobox 126). Sivu sanoo rakennusajankohdan olevan epävarma, koska Hadrianus kirjoitti uudelleen Agrippan alkuperäisen päiväysmerkinnän; Augustuksen aikainen edeltäjä paloi. Alkuvuotta ei anneta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en infobox architecture_style = 'Roman' (Roman architecture) -> tunnus antiikin-rooma; leipätekstissä ei nimetä muuta tyyliä ('Neoclassical' liittyy 1700-luvun ullakkokerroksen muutokseen). Valmistuminen: nykyinen rakennus valmistui Hadrianuksen aikana, vihitty todennäköisesti n. 126 jKr (infobox completed 126). Sivu sanoo rakennusajankohdan olevan epävarma, koska Hadrianus kirjoitti uudelleen Agrippan alkuperäisen päiväysmerkinnän; Augustuksen aikainen edeltäjä paloi. Alkuvuotta ei anneta. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Forum Romanum",
@@ -321,7 +321,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: ei nimeä palatsin tyyliä (infoboxia ei ole; 'Renaissance' mainitaan vain Sikstuksen kappelin freskoista ja taiteilijoista). Rakennusaika: 'mainly between 1471 and 1605'. Sivu antaa myös muita vuosia: 1447 Nikolaus V:n uusi rakennus ja 30.4.1589 nykyisen version rakentamisen alku Sixtus V:n aikana; 1900-luvulla Pius XI lisäsi taidegallerian ja museon sisäänkäynnin. Tarkistettu koko palatsi. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä palatsin tyyliä (Infobox building ilman tyylirivi; 'Renaissance' mainitaan vain Sikstuksen kappelin freskoista ja taiteilijoista). Rakennusaika: tekstin 'mainly between 1471 and 1605'. RISTIRIITA sivun sisällä: infobox 'construction_start_date = 30 April 1589' (nykyisen version aloitus Sixtus V:n aikana) vs tekstin 1471; lisäksi 1447 Nikolaus V:n uusi rakennus. Käytetty tekstin väli 1471–1605 (koko palatsi), tarkkuus väli; 1900-luvulla Pius XI lisäsi taidegallerian ja museon sisäänkäynnin. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Norsu ja obeliski",
@@ -349,7 +349,7 @@
       ],
       "tila_tyyli": "luonnos",
       "tila_vuosi": "luonnos",
-      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (infoboxia ei ole; teksti kuvaa patsasta ja obeliskia, Bernini suunnittelijana). Valmistuminen: paljastettu 1667 (loppuvuosi, alkua ei anneta); obeliski on egyptiläinen, noin 580 eKr, löydetty uudelleen 1665. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+      "huom": "Tyyli lähteen sanoin: en: ei nimeä tyyliä (Infobox artwork: year 1667, ei tyylirivi; teksti kuvaa patsasta ja obeliskia, Bernini suunnittelijana). Valmistuminen: paljastettu 1667 (loppuvuosi, alkua ei anneta); obeliski on egyptiläinen, noin 580 eKr, löydetty uudelleen 1665. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
     },
     {
       "kohde": "Meta Sudans",
