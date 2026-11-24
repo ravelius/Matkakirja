@@ -32,8 +32,16 @@ Kaikki vuodet ja tuntomerkit ovat YHDESTÄ lähteestä (en. Wikipedia, haettu 24
 | palladiolaisuus | Palladiolaisuus / Palladian architecture | EI LÄHDETTÄ | renessanssi (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Queen's House |
 | uuskreikkalainen | Uuskreikkalainen / Greek Revival | EI LÄHDETTÄ | uusklassismi (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | British Museum (tyyli2) |
 | edwardiaaninen-barokki | Edvardiaaninen barokki / Edwardian Baroque | EI LÄHDETTÄ | barokki (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Victoria Memorial (tyyli2, infobox) |
-| italianate | Italianate / Italianate architecture | EI LÄHDETTÄ | (ei) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Royal Albert Hall (infobox) |
-| viktoriaaninen | Viktoriaaninen / Victorian (aikakausnimi) | EI LÄHDETTÄ | (ei) | KK ratkaisee: aikakausnimi, ei yksiselitteistä muotokieltä (Crystal Palace: rauta-lasi) | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Crystal Palace 1851 (infobox) |
+| italianate | Italianate / Italianate architecture | EI LÄHDETTÄ | uusrenessanssi (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Royal Albert Hall (infobox) |
+| viktoriaaninen | Viktoriaaninen / Victorian (aikakausnimi: ei tyylilajia; KK:N PÄÄTÖS 13.13) | EI LÄHDETTÄ | (ei) | (tyhjä; kohteen oma muotokieli-kenttä ratkaisee: Crystal Palace rauta-lasi) | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Crystal Palace 1851 (infobox) |
+| antiikin-rooma | Antiikin Rooman arkkitehtuuri / Ancient Roman architecture | EI LÄHDETTÄ | (ei) | klassinen (ehdotus) | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Forum Romanum (lähde: antiikin Rooma) |
+| etruskilainen | Etruskilainen / Etruscan architecture | EI LÄHDETTÄ | (ei) | klassinen (ehdotus) | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Jupiterin temppeli (ensimmäinen temppeli) |
+| varhaiskristillinen | Varhaiskristillinen / Early Christian architecture | EI LÄHDETTÄ | (ei) | keskiaikainen (ehdotus) | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Forum Romanum (tyyli2) |
+| tiiligotiikka | Tiiligotiikka / Brick Gothic | EI LÄHDETTÄ | gotiikka (ehdotus) | keskiaikainen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Riddarholmenin kirkko |
+| kansallisromantiikka | Kansallisromantiikka / National Romantic style | EI LÄHDETTÄ | (ei) | vuosisadanvaihde (ehdotus) | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Tukholman kaupungintalo |
+| rokokoo | Rokokoo / Rococo | EI LÄHDETTÄ | barokki (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Tukholman kuninkaanlinna (tyyli2) |
+| manierismi | Manierismi / Mannerism | EI LÄHDETTÄ | renessanssi (ehdotus) | klassinen | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Prahan linna (tyyli2) |
+| modernismi | Modernismi / Modernist architecture | EI LÄHDETTÄ | (ei) | moderni | EI LÄHDETTÄ | en. Wikipedia (kohteen sivu; tunnus on kohteen lähteen sana) | Sergelin tori, Palast der Republik |
 
 Huomautukset:
 - Historismin rivi on poistettu (K2). Garnierin tyyli on kohteen kentässä sana historismi, koska fr-lähde sanoo 'style historiciste'; sitä ei käytetä tyylilajitunnuksena.

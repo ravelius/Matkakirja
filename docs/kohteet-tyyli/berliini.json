@@ -1,0 +1,300 @@
+{
+  "kaupunki": "berliini",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 12.53 ja 13.13 (aiempi: P-261124-14, P-261124-13, P-261124-17; KK 12.22 gqp, 12.26 gqq, 12.47 gqy)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Anhalter Bahnhof",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1876,
+        "loppu": 1880,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1960,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Berlin Anhalter Bahnhof",
+          "osoite": "https://en.wikipedia.org/wiki/Berlin_Anhalter_Bahnhof",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "On 15 June 1880, the new terminus was opened by Kaiser Wilhelm I",
+            "demolition was begun on 25 August 1960 and completed by 27 August"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä: infoboxin style-rivi on 'Deutsche Bahn' (asemaruudun nimi, ei arkkitehtuurityyli) ja architectural_style on tyhjä; leipätekstissä ei ole tyylisanaa. Valmistuminen: ensimmäinen asema avattiin 1841 (infobox opened=1841), vanha purettiin 1875 ja Franz Heinrich Schwechtenin suunnittelema uusi pääteasema aloitettiin 1876 ja avattiin 15.6.1880; valmistumisvuodeksi otettu 1880 (uusi rakennus). Asema suljettiin liikenteeltä 1952, purku alkoi 25.8.1960 ja päättyi 27.8.1960; osa julkisivun keskiosasta jäi pystyyn ja on edelleen paikallaan. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Palast der Republik",
+      "tyyli": "modernismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1973,
+        "loppu": 1976,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 2008,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palace of the Republic, Berlin",
+          "osoite": "https://en.wikipedia.org/wiki/Palace_of_the_Republic,_Berlin",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "architectural_style=[[Modern architecture|Modernist]]",
+            "The palace was completed in 1976 to house the Volkskammer",
+            "it was taken down between 2006 and 2008"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Modernist' (infobox architectural_style, linkki Modern architecture). Valmistuminen: rakennus aloitettiin 1973, valmistui 1976 (virallinen avaus 23.4.1976). Purku: päätös 2003, purku alkoi 6.2.2006 ja päättyi 2008 (infobox 'demolished_date 6 February 2006 – 2008'; teksti 'taken down between 2006 and 2008'); purettu-vuodeksi otettu purun päättymisvuosi 2008. Tilalle rakennettiin Berliinin kaupunginlinnan jäljennös (alkoi 2013, valmistui 2020). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Valtiopäivätalo",
+      "tyyli": "uusrenessanssi",
+      "ala": null,
+      "tyyli2": "uusbarokki",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1884,
+        "loppu": 1894,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Reichstag building",
+          "osoite": "https://en.wikipedia.org/wiki/Reichstag_building",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Neo-Renaissance building was constructed between 1884 and 1894",
+            "the winner—the Frankfurt architect Paul Wallot—would actually see his Neo-Baroque project executed"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Neo-Renaissance' (johdantoteksti) ja 'Neo-Baroque' (Wallotin projekti, osio History); infoboxin architectural_style on tyhjä. Sivu sanoo myös, että julkisivun tyylien sekoitus herätti laajaa kritiikkiä. Valmistuminen: peruskivi 9.6.1884, rakennus valmis 1894 (infobox completion_date 1894). Myöhemmät muutokset: palo 1933, osittainen entisöinti 1950-luvulla ja Norman Fosterin uudelleensuunnittelu 1995–1999. Ei purettu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Brandenburgin portti",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": "uuskreikkalainen",
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1788,
+        "loppu": 1791,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Brandenburg Gate",
+          "osoite": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The current structure was built from 1788 to 1791",
+            "an 18th-century neoclassical monument in Berlin, Germany",
+            "one of the first examples of Greek Revival architecture in Germany"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Neoclassical' (infobox architectural_style ja johdantoteksti); lisäksi teksti: 'Greek Revival architecture' (kreikkalaisen esikuvan mukainen, tyyli2). Valmistuminen: rakennus 1788–1791 (infobox construction_start_date 1788, completion_date 1791), arkkitehti Carl Gotthard Langhans. Aiemmat portit samalla paikalla olivat barokkityylisiä (sivun mukaan), mutta nykyinen rakennus on vuodelta 1791. Portti selvisi toisesta maailmansodasta vaurioituneena. Ei purettu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Museosaari",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1830,
+        "loppu": 1930,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Museum Island",
+          "osoite": "https://en.wikipedia.org/wiki/Museum_Island",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Originally built from 1830 to 1930, initially by order of the Prussian Kings",
+            "The Pergamon Museum, constructed from 1910 to 1930"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä: infoboxissa ei ole tyyli- eikä vuosiriviä (vain UNESCO-vuosi 1999), eikä leipäteksti nimeä arkkitehtuurityyliä. Sivu käsittelee koko museosaarta: sen mukaan alun perin rakennettu 1830–1930 viiden arkkitehdin suunnitelmien mukaan. Yksittäiset museot: Altes Museum 1830, Neues Museum valmis 1859, Alte Nationalgalerie 1876, Bode-museo avattu 1904, Pergamon-museo 1910–1930; James Simon -galleria avattu 2019. Valmistumisväli koskee koko kompleksia (kohde on koko Museosaari), ei yksittäistä museota. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Tv-torni",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1965,
+        "loppu": 1969,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Berlin Television Tower",
+          "osoite": "https://en.wikipedia.org/wiki/Berlin_Television_Tower",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "constructed between 1965 and 1969 by the government of the German Democratic Republic",
+            "completion_date={{start date and age|df=yes|1969|10|03}}"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä: infoboxissa ei ole architectural_style-riviä eikä leipäteksti nimeä arkkitehtuurityyliä (puhuu vain 'universal and timeless design'). Valmistuminen: rakennettu 1965–1969, vihitty 3.10.1969 (infobox completion_date 3.10.1969); yleisölle avattu 7.10.1969. Ei purettu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "East Side Gallery",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1990,
+        "loppu": 1990,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) East Side Gallery",
+          "osoite": "https://en.wikipedia.org/wiki/East_Side_Gallery",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "this section was painted by 118 artists from 21 countries",
+            "established=1990"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä: sivu kuvaa muistomerkkiä ja ulkoilmagalleriaa Berliinin muurin jäännöksellä; infoboxissa vain established=1990, eikä tekstissä ole arkkitehtuurityyliä. Valmistuminen: muurin osa maalattiin kevään 1990 aikana 118 taiteilijan toimesta; muurin rakennusvuotta sivu ei anna. Alkuperäiset maalaukset korvattiin jäljennöksillä 2009 (sivun mukaan). Ei purettu kokonaan: osa 23 metrin pätkästä oli määrä poistaa 2013 ja 40 metrin osa siirrettiin 2006. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kulta-Liisa",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1873,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Berlin Victory Column",
+          "osoite": "https://en.wikipedia.org/wiki/Berlin_Victory_Column",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "inaugurated the column on Königsplatz on 2 September 1873",
+            "A further ceremony marking the monument's completion took place on 15 April 1876"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä: infoboxissa ei ole tyylirivi (vain complete=1873) eikä leipäteksti nimeä arkkitehtuurityyliä. Valmistuminen: vihkiäiset 2.9.1873 (infobox complete=1873); sivu mainitsee lisäksi 'completion'-seremonian 15.4.1876 (mosaiikin valmistuttua). Suunnittelu 1864 alkaen (Heinrich Strack), patsas Friedrich Drake; rakentamisen alkuvuotta ei anneta yksiselitteisesti. Pylväs siirrettiin 1938–1939 nykyiselle paikalleen ja sitä korotettiin 6,5 metriä. Ei purettu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Radialsystem V",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1881,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Radialsystem V",
+          "osoite": "https://en.wikipedia.org/wiki/Radialsystem_V",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "entering operation in 1881",
+            "it opened in 2006 in a former industrial pumping station"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä: infoboxissa vain opened=2006 ja arkkitehti Gerhard Spangenberg (muutostyö); teksti puhuu säilytetystä teollisesta tiilirakennuksesta ja nykyaikaisesta lisärakennuksesta, mutta ei nimeä tyyliä. Valmistuminen: rakennus tehtiin pumppuasema V:ksi, käyttöön 1881 ('entering operation in 1881'); kulttuurikäyttöön avattiin uudelleen 2006 (infobox opened=2006). Valmistumisvuodeksi otettu 1881 (alkuperäinen rakennus). Valtio osti kiinteistön 2018. Ei purettu. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Maailmankello",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1969,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) World Clock (Alexanderplatz)",
+          "osoite": "https://en.wikipedia.org/wiki/World_Clock_(Alexanderplatz)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The sixteen ton world clock was opened to the public on 30 September 1969",
+            "Since its erection by East Germany in 1969"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyliä ei nimetä: infoboxissa ei ole tyyli- eikä vuosiriviä, eikä teksti nimeä arkkitehtuurityyliä (kuvaa vain 'turret-style' -tyyppistä maailmankelloa, joka on rakennetyyppi eikä tyyli). Valmistuminen: avattu yleisölle 30.9.1969 Fernsehturmin kanssa; suunnittelija Erich John. Päivitetty 1997. Ei purettu. Sivun otsikko haussa 'World Clock (Alexanderplatz)'. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}

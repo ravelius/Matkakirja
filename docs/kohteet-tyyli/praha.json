@@ -1,0 +1,214 @@
+{
+  "kaupunki": "praha",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 12.53 ja 13.13 (aiempi: P-261124-14, P-261124-13, P-261124-17; KK 12.22 gqp, 12.26 gqq, 12.47 gqy)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Prahan vanhan raatihuoneen itäsiipi",
+      "tyyli": "uusgotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1840,
+        "loppu": 1849,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1945,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Old Town Hall (Prague)",
+          "osoite": "https://en.wikipedia.org/wiki/Old_Town_Hall_(Prague)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "during the 1840s a new wing was built in a Neo-Gothic style",
+            "Both these wings were destroyed by fire during the Prague uprising in May 1945"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tarkistettu itäsiipi: sivu kertoo alkuperäisen myöhäisgoottilaisen itäsiiven (rakennettu 1400-1500-lukujen vaihteessa) rapistuneen 1700-luvun lopun muutoksissa ja kadonneen kokonaan, kun 1840-luvulla rakennettiin uusi siipi uusgoottilaiseen tyyliin; kohteeksi valittu tämä 1840-luvun siipi. Tyyli lähteen sanoin: en: 'a new wing was built in a Neo-Gothic style'; infoboxissa ei tyyli/vuosirivejä. Valmistuminen: sivu antaa vain vuosikymmenen ('1840s'), tarkkaa vuotta ei ole, joten väli 1840-1849. Itä- ja pohjoissiipi tuhoutuivat tulipalossa Prahan kansannousun aikana toukokuussa 1945; jäljelle jäi vain tornin viereinen torso. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Petřínin näkötorni",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": 1891,
+        "loppu": 1891,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Petřín Lookout Tower",
+          "osoite": "https://en.wikipedia.org/wiki/Petřín_Lookout_Tower",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built in 1891",
+            "in March 1891 the building of the tower started"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli: sivu kuvaa 'steel-framework tower' ja vertaa Eiffel-torniin, mutta ei nimeä arkkitehtuurityyliä (rakenne/aine ei ole tyyli) -> null; infoboxissa vain completion_date=1891. Valmistuminen: 'built in 1891'; rakentaminen alkoi maaliskuussa 1891 maailmannäyttelyä (Jubilee Exhibition) varten. Myöhemmät muutokset: sulkuna 1979-1992 korjauksen ajan, uusi peruskorjaus 1999-2002. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Prahan linna",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": "manierismi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 870,
+        "loppu": 1929,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Prague Castle",
+          "osoite": "https://en.wikipedia.org/wiki/Prague_Castle",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The history of the castle began in 870",
+            "architectural_style=[[Baroque]], [[Mannerism]]"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'architectural_style=[[Baroque]], [[Mannerism]]' (infobox). Teksti sanoo lisäksi, että linna on 'a unique blend of styles from different periods' (romaaninen, goottilainen, renessanssi ym.), joten yksittäistä tyyliä ei voi erottaa; päätyyli ja tyyli2 infoboxin mukaan. Valmistuminen: kohde on koko linnakompleksi, jolla ei ole yhtä valmistumisvuotta. Sivu: ensimmäinen muurein ympäröity rakennus (Neitsyt Marian kirkko) 870; Pyhän Vituksen katedraali valmistui 28.9.1929 (kompleksin osa). Väli 870-1929 on kompleksin rakennusajan ääripäät, ei yksittäisen rakennuksen valmistuminen. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kaarlensilta",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1357,
+        "loppu": 1402,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Charles Bridge",
+          "osoite": "https://en.wikipedia.org/wiki/Charles_Bridge",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The bridge was completed 45 years later in 1402.",
+            "forms a unique connection of artistic styles with the underlying Gothic bridge."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: infoboxissa ei tyyli/vuosirivejä; teksti: 'the underlying Gothic bridge' ja 'medieval stone arch bridge'. Barokkipatsaat (n. 1700, nyt kopioita) ovat koristeita, eivät sillan tyyli, joten tyyli2 null. Valmistuminen: rakentaminen alkoi 1357; teksti sanoo 'completed 45 years later in 1402' mutta johdanto 'finished in the early 15th century' (pieni ristiriita, valittu 1402). Korjauksia 1496-1503 (kolmas kaari romahti). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Vanhauusi synagoga",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": null,
+        "loppu": 1270,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Old New Synagogue",
+          "osoite": "https://en.wikipedia.org/wiki/Old_New_Synagogue",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Completed in 1270",
+            "It is one of the earliest Gothic buildings in Prague."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'one of the earliest Gothic buildings in Prague'; infoboxissa vain completed=1270. Valmistuminen: 'Completed in 1270'. Sivu ei kerro rakentamisen alkua. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Kansallismuseo",
+      "tyyli": "uusrenessanssi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1885,
+        "loppu": 1891,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) National Museum (Prague)",
+          "osoite": "https://en.wikipedia.org/wiki/National_Museum_(Prague)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Built in neo-Renaissance style in 1891",
+            "built by prominent Czech neo-renaissance architect Josef Schulz between 1885 and 1891"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Built in neo-Renaissance style in 1891' ja 'prominent Czech neo-renaissance architect Josef Schulz'. Infoboxin established=1818 on museoinstituution perustamisvuosi, ei rakennuksen (ohitettu). Tarkistettu päärakennus Wenceslas-aukiolla: rakennettu 1885-1891, valmistuminen 1891. Myöhemmät muutokset: peruskorjaus 2011-2018 (museo suljettu 7.7.2011-28.10.2018); Metron rakennus vaurioitti rakennusta 1972 ja 1978. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    },
+    {
+      "kohde": "Klementinum",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1709,
+        "loppu": 1726,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Clementinum",
+          "osoite": "https://en.wikipedia.org/wiki/Clementinum",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The main building phase of Clementinum was in the years 1709–1726",
+            "The architecture is a notable example of Baroque architecture"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'The architecture is a notable example of Baroque architecture' (teksti; infoboxissa ei tyyli/vuosirivejä). Valmistuminen: kohde on laaja kompleksi, jolla on pitkä historia (kappeli 1000-luvulla, dominikaaniluostari, jesuiittakollegio 1556, yhdistetty yliopistoon 1654); sivu sanoo 'main building phase' 1709-1726, jolloin barokkikirjasto rakennettiin. Käytetty tätä päävaihetta; tarkkaa valmistumisvuotta ei sivulla ole. Tyylilajitiedosto puuttuu. Vain en-Wikipedia (yksi lähde): luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu). Toinen itsenäinen lähde ei luettu (KK:N PÄÄTÖS 12.47, 12.53): yritystä ei tehty (robots-sallittua staattista sivukohtaista lähdesivua ei ollut tiedossa; Britannica antoi 403 samana päivänä Pariisin sivuilla)."
+    }
+  ]
+}
