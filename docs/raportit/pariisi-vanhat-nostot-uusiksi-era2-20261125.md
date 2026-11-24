@@ -22,7 +22,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1790 · valmistui ("vasta vuonna 1790"); 1791 · suurmiesten hauta ("Seuraavana vuonna kansalliskokous"); 1794 · Mirabeau ulos ("Kolme vuotta myöhemmin"); 1851 · Foucaultin heiluri ("Vuonna 1851").
 
-**Visa** (jakso 5): Mitä Léon Foucault näytti heilurillaan Panthéonissa? · Että valo kulkee kaarevaa rataa · Että maa kääntyy (oikea) · Että ilmalla on paino · Että kupoli kallistuu. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä kreivi Mirabeaulle tapahtui kolme vuotta kryptaan viennin jälkeen? · Hänet kannettiin ulos kryptasta (oikea) · Hänet nimitettiin kryptan vartijaksi · Hänen hautansa siirrettiin kupolin alle. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -36,7 +36,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 
 ## 2. Notre-Dame (1163–1345)
 
-**Otsikko:** Notre-Dame. Puhetekstiä 746 merkkiä (katto 1 200).
+**Otsikko:** Notre-Dame. Puhetekstiä 692 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -44,22 +44,21 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Seinen saarella, ja edessäni kohosi valtava kirkko kahdella tornilla. | 99 | ei kuvaa |
 | 2 | tapahtuma | Notre-Damen rakentaminen alkoi vuonna 1163, ja työ kesti yli sata vuotta. Kirkko oli aikansa insinööritaidon huippu, sillä sen kivikattoa kannattelivat ulkopuoliset tukikaaret eli lentävät tukipilarit. | 201 | Notre-Damen lentävät tukipilarit |
-| 3 | tapahtuma | Katedraalissa nähtiin historian suuria hetkiä. Napoleon kruunasi itsensä keisariksi kirkon alttarilla, ja Pariisin vapautumisen kiitosjumalanpalvelukseen osallistui kenraali de Gaulle. | 184 | Napoleonin kruunajaiset Davidin maalauksessa |
-| 4 | käänne | Huhtikuussa 2019 katedraalin vintillä syttyi tulipalo, joka tuhosi vanhan puukaton ja tornihuipun. Palomiehet pelastivat tornit ja julkisivun, ja ruusuikkunatkin säilyivät. | 172 | Notre-Damen tornit ja ruusuikkuna palon savussa |
-| 5 | tänään | Katedraali avattiin yleisölle uudelleen joulukuussa 2024, alle kuusi vuotta palon jälkeen. | 90 | Notre-Damen länsijulkisivu maaliskuussa 2025 |
+| 3 | tapahtuma | Katedraalissa nähtiin historian suuria hetkiä. Pariisin vapautumisen kiitosjumalanpalvelukseen osallistui kenraali de Gaulle. | 125 | ei kuvaa varastossa |
+| 4 | käänne | Jo sitä ennen Napoleon oli tehnyt kirkossa oman ratkaisunsa: hän ei antanut kruunuaan kenenkään muun päähän vaan kruunasi itsensä keisariksi alttarilla. | 152 | Napoleonin kruunajaiset Davidin maalauksessa |
+| 5 | tänään | Tulipalosta toipunut katedraali on nykyään taas avoinna yleisölle, ja sen kaksi tornia kohoavat Seinen saaren yllä. | 115 | Notre-Damen länsijulkisivu maaliskuussa 2025 |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1163 · rakennus alkoi ("vuonna 1163"); 1804 · Napoleonin kruunaus ("kruunasi itsensä keisariksi"); 1944 · de Gaulle kiitti ("vapautumisen kiitosjumalanpalvelukseen"); 2019 · tulipalo ("Huhtikuussa 2019"); 2024 · avattiin uudelleen ("joulukuussa 2024").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1163 · rakennus alkoi ("vuonna 1163"); 1804 · Napoleonin kruunaus ("kruunasi itsensä keisariksi"); 1944 · de Gaulle kiitti ("vapautumisen kiitosjumalanpalvelukseen"). Palo ja avaus 2019/2024 kerrotaan vain nostossa Notre-Dame 2019 (KK 00.29).
 
-**Visa** (jakso 4): Mikä osa Notre-Damesta tuhoutui vuoden 2019 palossa? · Ruusuikkunat · Vanha puukatto ja tornihuippu (oikea) · Länsijulkisivu · Molemmat tornit. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä Napoleon teki Notre-Damen alttarilla? · Kruunasi itsensä keisariksi (oikea) · Antoi kruunun paaville · Kruunasi veljensä kuninkaaksi. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
 | rakennus alkoi 1163, kesti yli sata vuotta; lentävät tukipilarit | nykyteksti | OK; lähde Wikipedia, avattava |
 | Napoleon kruunasi itsensä (1804); de Gaulle kiitosjumalanpalvelus (1944) | nykyteksti; vuodet vain vuosiriveillä | OK; lähde avattava |
-| 2019: vintti, vanha puukatto ja tornihuippu tuhoutui; tornit, julkisivu, ruusuikkunat säilyivät | nykyteksti | OK; lähde avattava |
-| avattiin joulukuussa 2024, alle kuusi vuotta palon jälkeen | nykyteksti | OK |
+| katedraali tulipalosta toipunut ja avoinna; kaksi tornia | nykyteksti (palo kerrotaan vain nostossa Notre-Dame 2019) | OK |
 
-**Huom:** Vuosia puheessa vain 1873, 1163 ja 2019; 1804, 1944 ja 2024 ovat vuosiriveillä. Puuttuva kuva: ei (jakso 1 ilman kuvaa).
+**Huom:** Vuosia puheessa vain 1163 (koukun 1873 ei lasketa, KK 00.29); 1804 ja 1944 ovat vuosiriveillä. Käänne on Napoleonin ratkaisu (ei palo; KK 00.29). Puuttuva kuva: jakso 3 (de Gaulle).
 
 ## 3. Tour Saint-Jacques (1509–1523)
 
@@ -70,14 +69,14 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 | 0a | nimi / kertoja | Tour Saint-Jacques. | 19 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Rue de Rivolia, ja kadun varrella kohosi korkea kivitorni. | 88 | ei kuvaa |
-| 2 | tapahtuma | Torni rakennettiin vuosina 1509–1523 Saint-Jacques-de-la-Boucherien kirkon kellotorniksi. Kirkko oli Grande Boucherien, Pariisin teurastajien kaupunginosan, keskellä. | 166 | Torni Théâtre de la Villen ja asuintalon välissä (valokuva) |
-| 3 | tapahtuma | Vallankumouksen aikana kirkko myytiin louhokseksi, ja sen kivet kelpasivat rakennusaineeksi. Kellotorni säästyi: kaupan ehtona kerrotaan olleen, ettei tornia saa purkaa. | 169 | Tornin piirros 1800-luvun Pariisin kattojen yllä |
-| 4 | käänne | Huipulla seisonut pyhä Jaakob tuhoutui, ja nykyinen patsas on tehty 1800-luvulla. Vuonna 1836 Pariisin kaupunki osti tornin, ja Haussmannin työt avasivat Rue de Rivolin tornin eteen. Sen ympärille tehtiin puisto. | 212 | Tornin ympäristön purkutyöt, Pernot'n piirros |
+| 2 | tapahtuma | Torni rakennettiin 1500-luvun alussa Saint-Jacques-de-la-Boucherien kirkon kellotorniksi. Kirkko oli Grande Boucherien, Pariisin teurastajien kaupunginosan, keskellä. | 166 | Torni Théâtre de la Villen ja asuintalon välissä (valokuva) |
+| 3 | käänne | Vallankumouksen aikana kirkko myytiin louhokseksi, ja sen kivet kelpasivat rakennusaineeksi. Kellotorni säästyi: kaupan ehtona kerrotaan olleen, ettei tornia saa purkaa. | 169 | Tornin piirros 1800-luvun Pariisin kattojen yllä |
+| 4 | tapahtuma | Huipulla seisonut pyhä Jaakob tuhoutui, ja nykyinen patsas on tehty 1800-luvulla. Vuonna 1836 Pariisin kaupunki osti tornin, ja Haussmannin työt avasivat Rue de Rivolin tornin eteen. Sen ympärille tehtiin puisto. | 212 | Tornin ympäristön purkutyöt, Pernot'n piirros |
 | 5 | tänään | Torniin perustettiin sääasema vuonna 1891. Tornin juurella on Blaise Pascalin patsas, koska hänen kerrotaan tehneen tornissa ilmanpainekokeita, vaikka asiasta kiistellään. | 171 | Entisen sääaseman jäänteitä tornissa |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1509–1523 · rakennettiin ("vuosina 1509–1523"); 1836 · kaupunki osti ("Vuonna 1836"); 1891 · sääasema ("vuonna 1891").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1509–1523 · rakennettiin ("1500-luvun alussa"); 1836 · kaupunki osti ("Vuonna 1836"); 1891 · sääasema ("vuonna 1891").
 
-**Visa** (jakso 3): Miksi Tour Saint-Jacquesin torni säästyi, kun kirkko myytiin louhokseksi? · Se oli liian korkea purettavaksi · Kaupan ehtona kerrotaan olleen, ettei tornia saa purkaa (oikea) · Se oli kirkon uudempi osa. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 3, käänne): Miksi Tour Saint-Jacquesin torni säästyi, kun kirkko myytiin louhokseksi? · Se oli liian korkea purettavaksi · Kaupan ehtona kerrotaan olleen, ettei tornia saa purkaa (oikea) · Se oli kirkon uudempi osa. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
@@ -104,7 +103,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1532 · rakennus alkoi ("vuonna 1532"); 1637 · vihittiin ("yli sata vuotta myöhemmin"); 1649 · Ludvigin ehtoollinen ("ensimmäisellä ehtoollisellaan"); 1754 · julkisivutyö alkoi ("alettiin rakentaa uudelleen"); 1969 · tori Rungisiin ("vuonna 1969").
 
-**Visa** (jakso 4): Minkä nimen Saint-Eustache sai vallankumouksessa? · Järjen temppeli · Maanviljelyksen temppeli (oikea) · Suurmiesten temppeli · Kansan kirkko. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mikä Saint-Eustachesta tehtiin vallankumouksessa? · Järjen temppeli · Maanviljelyksen temppeli (oikea) · Suurmiesten temppeli · Kansan kirkko. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
