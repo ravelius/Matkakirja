@@ -46,8 +46,21 @@ class _EiOhjausta(urllib.request.HTTPRedirectHandler):
 
 _AVAA = urllib.request.build_opener(_EiOhjausta)
 
+def uri(url):
+    # PT 24.11. (KK 11.58 gqg sivuhavainto): ü- ja muut ei-ASCII-merkit prosenttikoodataan (polku, kysely, ankkuri; host IDNA),
+    # muuten http.client kaatuu UnicodeEncodeErroriin. Valmiiksi koodattu %XX säilyy.
+    u = urllib.parse.urlsplit(url)
+    netloc = u.netloc
+    if not netloc.isascii():
+        h = u.hostname or ''
+        netloc = netloc.replace(h, h.encode('idna').decode('ascii'))
+    q = lambda s, safe: urllib.parse.quote(s, safe=safe)
+    return urllib.parse.urlunsplit((u.scheme, netloc, q(u.path, "/%:@!$&'()*+,;=-._~"),
+                                    q(u.query, "=&%:@!$'()*+,;/?-._~"), q(u.fragment, "%:@!$&'()*+,;=/?-._~")))
+
 def pyyda(url, host, viive=8):
     odota(host, viive)
+    url = uri(url)
     req = urllib.request.Request(url, headers={"User-Agent": ua_hostille(url), "Accept": "*/*"})
     return _AVAA.open(req, timeout=60)
 
@@ -112,6 +125,7 @@ def main():
     print(r[1]); return r[0]
 
 def _aja(url, ulos, kuiva, wmf):
+    url = uri(url)  # robots-polku ja haku samassa koodatussa muodossa
     u = urllib.parse.urlsplit(url)
     host = u.netloc
     polku = u.path or '/'
