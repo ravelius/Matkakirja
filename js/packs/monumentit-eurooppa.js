@@ -302,9 +302,11 @@ export const EUROOPAN_KADONNEET = {
       laudat: { maailmankartta: { x: 5912.0, y: 1439.2 }, europe: { x: 256.5, y: 608.4 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Erä 2 (L5-4, KK 20.11.2026): jaksollinen kuten Palais de l'Industrie; raportti docs/raportit/pariisi-nostot-era2-teksti-20261120.md.
       otsikko: 'Torni, jonne kuningasperhe vangittiin',
+      aanikansio: 'temple-torni/v1',
       jaksot: [
         {
           osa: 'tapahtuma',
+          aanite: 'kertoja-1-jakso1',
           kuva: 'linnoitus',
           teksti: 'Temple-torni rakennettiin Pariisiin 1200-luvulla temppeliritarien, keskiajan sotilasritarikunnan, linnoitetulle alueelle. Kuningas Filip IV pidätytti ritarit vuonna 1307, ja heidän omaisuutensa siirtyi johanniittaritarikunnalle.',
           vuodet: [
@@ -313,6 +315,7 @@ export const EUROOPAN_KADONNEET = {
         },
         {
           osa: 'tapahtuma',
+          aanite: 'kertoja-2-jakso2',
           kuva: 'vangiksi',
           teksti: 'Elokuussa 1792 kuningasperhe vietiin Temple-torniin vangiksi. Ludvig XVI vietiin sieltä giljotiinille seuraavan vuoden tammikuussa, ja hänen poikansa Ludvig XVII kuoli tornissa vuonna 1795.',
           vuodet: [
@@ -322,6 +325,7 @@ export const EUROOPAN_KADONNEET = {
         },
         {
           osa: 'tapahtuma',
+          aanite: 'kertoja-3-jakso3',
           kuva: 'kadonnut',
           teksti: 'Torni pysyi valtionvankilana. Brittiupseeri Sidney Smith pakeni sieltä vuonna 1798 väärennetyllä siirtomääräyksellä, jonka mukaan hänet muka vietiin toiseen vankilaan. Huhtikuussa 1804 Napoleonia vastaan juonitellut kenraali Pichegru löydettiin sellistään kuolleena.',
           vuodet: [
@@ -331,6 +335,7 @@ export const EUROOPAN_KADONNEET = {
         },
         {
           osa: 'kaanne',
+          aanite: 'kertoja-4-jakso4',
           teksti: 'Napoleon määräsi tornin purettavaksi vuonna 1808, koska siitä oli tullut rojalistien pyhiinvaelluskohde, paikka, jossa kuningasperhe oli ollut vankina.',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Napoleon määräsi tornin purettavaksi',
@@ -340,6 +345,7 @@ export const EUROOPAN_KADONNEET = {
         },
         {
           osa: 'tanaan',
+          aanite: 'kertoja-5-jakso5',
           kuva: 'nykyinen',
           teksti: 'Tornista ei jäänyt mitään. Sen paikalla kulkee nykyisin Rue Eugène-Spuller kaupunginosan kaupungintalon ja Square du Temple -puiston välissä.',
         },
