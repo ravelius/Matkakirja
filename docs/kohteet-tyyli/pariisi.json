@@ -1,0 +1,1252 @@
+{
+  "kaupunki": "pariisi",
+  "laadittu": "24.11.2026",
+  "tekija": "SK",
+  "paatos": "KK:N PÄÄTÖS 11.58, 12.22 ja 12.26 (aiempi: P-261124-14, P-261124-13; B 3, B 7)",
+  "selite": {
+    "valmistui": "rakennusaika alku–loppu (loppu = valmistumisvuosi); tarkkuus: vuosi = loppuvuosi yksiselitteinen lähteissä, väli = lähteet ristiriidassa tai antavat vain aikavälin; null = lähteet eivät sano",
+    "purettu": "kadonneille: purku- tai tuhovuosi lähteen mukaan",
+    "tyyli": "tyylilajin tunnus; null = yksikään lähde ei nimeä tyyliä (ei arvata)",
+    "lahteet": "itsenainen=true vain virallinen sivu tai Britannica; Wikipedia en ja fr lasketaan yhdeksi lähteeksi (ei itsenäisiä toisiinsa nähden)",
+    "tila": "KORVATTU kentillä tila_tyyli ja tila_vuosi (KK 12.22); kohde on tarkistettu, kun molemmat ovat tarkistettu. Pelaajalle ei näytetä mitään ennen sitä",
+    "tila_tyyli": "tarkistettu vain kun tyyli on nimetty kahdessa itsenäisessä lähteessä (Wikipedian kieliversiot = yksi lähde); muuten luonnos; tyyli null = lähde ei nimeä tyyliä, ei arvata",
+    "tila_vuosi": "tarkistettu vain kun valmistumisvuosi sopii kahdesta itsenäisestä lähteestä; ristiriita = väli + huom; muuten luonnos",
+    "muotokieli": "projektin oma luokittelu (mitä osia kohde käyttää), ei lähdeväite: yksi kymmenestä tunnuksesta (klassinen, moderni, keskiaikainen, islamilainen, vuosisadanvaihde, kansanrakennus, bysantti, rauta-lasi, etela-aasia, ita-aasia) tai null; arvo suunnitelman liitteen (kohteet-luokiteltu) apulaisen luokittelusta, ei tila-kenttää"
+  },
+  "kohteet": [
+    {
+      "kohde": "Grand Châtelet",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1130,
+        "loppu": 1684,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1810,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Grand Châtelet",
+          "osoite": "https://en.wikipedia.org/wiki/Grand_Ch%C3%A2telet",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Louis VI built a stronger structure in stone ... in 1130",
+            "In 1684 the structure was almost completely rebuilt by Louis XIV",
+            "it was demolished between 1802 and 1810"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Grand Châtelet",
+          "osoite": "https://fr.wikipedia.org/wiki/Grand_Ch%C3%A2telet",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Vers 1130, Louis VI le Gros fit remplacer les tours en bois",
+            "celle-ci ne débuta effectivement qu'en 1802 en commençant par les cachots"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli null: lähde ei nimeä tyyliä; keskiaika-linnoitus on rakennustyyppi tai rakennetapa, ei tyyli (ei kirjata tyyliksi). Kadonnut kohde. Kumpikaan lähde ei nimeä arkkitehtuurityyliä (vain 'fortress'/'forteresse', kivinen châtelet); keskiaika-linnoitus on rakennustyyppi, ei tyylisana. Arviolla ei ollut valmistumisvuotta, joten vuosi ei 'vahvistunut'. Valmistui-väli: kivilinnoitus 1130 (en 'in 1130', fr 'vers 1130'); en kertoo Kaarle V:n uudelleenrakennuksen (ei vuotta) ja että Ludvig XIV:n aikana 1684 rakenne 'almost completely rebuilt', jolloin se sai muodon, joka säilyi purkuun asti; väli 1130–1684 kattaa nämä. Purettu: en 'between 1802 and 1810'; fr: purku alkoi 1802 (tyrmistä), muut rakennukset purettiin 1808–1810 (rue Trop-Va-Qui-Dure vasta 1813); purettu-kenttään loppuvuosi 1810. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Temple-torni",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1240,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1808,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (fr) Tour du Temple",
+          "osoite": "https://fr.wikipedia.org/wiki/Tour_du_Temple",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construite par les Templiers à partir de 1240, pendant le règne de saint Louis",
+            "une robuste bâtisse féodale",
+            "détruite sur ordre de Napoléon Ier en 1808"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (en) Square du Temple – Elie-Wiesel",
+          "osoite": "https://en.wikipedia.org/wiki/Square_du_Temple_%E2%80%93_Elie-Wiesel",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "In 1808, Napoleon had the Grosse Tour demolished"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli null: lähde ei nimeä tyyliä; keskiaika-linnoitus on rakennustyyppi tai rakennetapa, ei tyyli (ei kirjata tyyliksi). Tyyli lähteen sanoin: fr: 'robuste bâtisse féodale' .. 'voûtes en ogives' (tyylinimeä ei mainita). Kadonnut kohde. Tarkistettu rakennus: Templarien Grosse Tour / Temple-torni (Enclos du Temple, Maison du Temple), ei nykyistä puistoa. en-sivu on Square du Temple – Elie-Wiesel (puisto, perustettu 1857) ja kertoo vain tornin purusta 1808; en ei anna tornin rakennusvuotta eikä tyyliä. Rakennusvuosi vain fr: 'à partir de 1240' (alku; loppua ei kerrota) – arvion '1200-luku' sopii, mutta vain alkuvuosi tiedossa. fr sanoo myös, että purku kesti kaksi vuotta (alkoi 1808). Lähteet eivät käytä tyylinimeä; 'keskiaika-linnoitus' tulee kuvauksesta (feodaalinen linnoitustorni, ogiivivoltit). Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Palais d'Orsay",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1810,
+        "loppu": 1838,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1898,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palais d'Orsay",
+          "osoite": "https://en.wikipedia.org/wiki/Palais_d'Orsay",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built at the initiative of Napoleon between 1810 and 1838",
+            "burned by the Communards on the night of May 23 to 24, 1871"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Palais d'Orsay",
+          "osoite": "https://fr.wikipedia.org/wiki/Palais_d'Orsay",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "édifié à l'initiative de Napoléon Ier, entre 1810 et 1838",
+            "démolition des ruines du palais en 1898"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Kadonnut kohde. Tarkistettu rakennus: hallinnollinen Palais d'Orsay (Conseil d'État, Cour des comptes; arkkitehdit Bonnard ja Lacornée), ei Gare d'Orsayta eikä Musée d'Orsayta. Valmistuminen 1810–1838 (peruskivi 4.4.1810) sama en ja fr. Kommunardit polttivat palatsin 23.–24.5.1871; ruinoiden purku alkoi 1898 (en: sivusto 'from 1810 to 1898'), purettu 1898. Kumpikaan lähde ei nimeä tyyliä; arvio 'uusklassismi' ei vahvistu (fr sitaatti Zolalta 'cube de pierre géant, aux deux étages de portiques' on kuvaus, ei tyylinimi), joten tyyli null. Pienehkö ristiriita (ei vaikuta kohteeseen): Chassériaun freskojen maalausvuodet en 1844–1846, fr 1845–1848. Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Palais de l'Industrie",
+      "tyyli": "eklektinen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1855,
+        "loppu": 1855,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1897,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palais de l'Industrie",
+          "osoite": "https://en.wikipedia.org/wiki/Palais_de_l'Industrie",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "erected for the Paris World Fair in 1855",
+            "not completed by the day the World Fair opened",
+            "sheathing of an iron and glass structure with a stone casing"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Palais de l'Industrie",
+          "osoite": "https://fr.wikipedia.org/wiki/Palais_de_l'Industrie",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "architecture rationaliste de fer et de verre",
+            "façade en pierre de style éclectique",
+            "Inauguré le 15 mai 1855"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanalla: fr 'style éclectique'; rauta ja lasi on aine, ei tyyli (tyyli2 null). Tyyli lähteen sanoin: fr: 'architecture rationaliste de fer et de verre' pitkän kivijulkisivun takana, 'façade en pierre de style éclectique'; en: kriitikot 'Gothic heaviness', kivikuori rauta-lasi-rakenteen päällä. Kadonnut kohde (1855 -rakennus; en mainitsee, että samalla paikalla oli aiemmat Palais de l'Industrie 1839, 1844, 1849). Valmistuminen: rakennettu vuoden 1855 maailmannäyttelyyn, vihitty 15.5.1855; en: ei vielä valmis näyttelyn avautuessa, joten loppu 1855 on likimääräinen. Purku: en 'demolished in 1897'; fr 'démoli dès 1896' (käytti 1897 asti salonkeihin) – ristiriita 1896/1897; purettu-kenttään 1897 (en), purku alkoi fr:n mukaan 1896. en: kriitikot moittivat 'Gothic heaviness' -piirrettä (ei tyylinimi). Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Trocadéron palatsi",
+      "tyyli": "eklektinen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "islamilainen",
+      "valmistui": {
+        "alku": 1876,
+        "loppu": 1878,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1935,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Trocadéro Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Trocad%C3%A9ro_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "an eclectic building of Moorish and neo-Byzantine inspiration",
+            "Work on the Trocadéro Palace took place between November 1876 and June 1878",
+            "It was dismantled in 1935 in preparation for the 1937 Exposition Universelle"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Palais du Trocadéro",
+          "osoite": "https://fr.wikipedia.org/wiki/Palais_du_Trocad%C3%A9ro",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "de tendance éclectique, d'inspirations mauresque et néo-byzantine",
+            "entre novembre 1876 et juin 1878"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Ala null: lähteet sanovat yhtä lailla mauresque/Moorish ja néo-byzantin (en 'Moorish or neo-Byzantine', fr 'mauresque ou néo-byzantin'); tyyli lähteen sanalla 'eclectic'/'éclectique'. Tyyli lähteen sanoin: en: 'eclectic building of Moorish and neo-Byzantine inspiration'; fr: 'de tendance éclectique, d'inspirations mauresque et néo-byzantine'. Kadonnut kohde (keskiosa; siivet säilytettiin uudessa Palais de Chaillot'ssa 1937, en: 'retained most of the original structure, except for the central part'). Arkkitehdit Davioud ja Bourdais. Lisäksi 'Flemish-style' -päätykoriste (julkisivu puiston puolella) ja 'style fantaisiste'. Valmistui: työt marraskuu 1876 – kesäkuu 1878 (en ja fr samat), ensimmäinen virallinen konsertti 8.6.1878. Purettu: 'dismantled 1935' (en ja fr). Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Galerie des Machines",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": 1889,
+        "loppu": 1889,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1910,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Galerie des machines",
+          "osoite": "https://en.wikipedia.org/wiki/Galerie_des_machines",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a pavilion built for the 1889 Exposition Universelle in Paris",
+            "demolished in 1910 to open up the view along the Champ de Mars"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Galerie des Machines",
+          "osoite": "https://fr.wikipedia.org/wiki/Galerie_des_Machines",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "conçu pour l'Exposition universelle de Paris de 1889",
+            "il a été démoli en 1909"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli null: lähde ei nimeä tyyliä; rautarakenne on rakennustyyppi tai rakennetapa, ei tyyli (ei kirjata tyyliksi). Tyyli lähteen sanoin: en: 'made of iron, steel and glass'; fr: 'immense nef de verre et métal' (tyylinimeä ei mainita). Kadonnut kohde. Tarkistettu 1889 rakennettu Galerie des machines (Contamin, Dutert), ei 1878 samannimistä. Valmistumisvuosi: lähteet sanovat vain 'rakennettu 1889 näyttelyyn' (ei tarkkaa valmistumispäivää), joten 1889 on pääteltävissä vain tästä. Ristiriita purussa: en 'demolished in 1910' (kappale Destruction: 'demolished in 1910'), fr alkukappale 'démoli en 1909' mutta fr-rungon mukaan kaupunki ilmoitti hävittämisestä 1909; purettu-kenttään 1910 (en), fr 1909. Kumpikaan lähde ei käytä tyylinimeä; 'rautarakenne' perustuu materiaalikuvaukseen (rauta/teräs/lasi), siksi tyyli on vain osittain lähteen sana. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Les Hallesin hallit",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": 1857,
+        "loppu": 1874,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1973,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (fr) Halles de Paris",
+          "osoite": "https://fr.wikipedia.org/wiki/Halles_de_Paris",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "douze hauts pavillons Baltard, de verre et de métal, terminés entre 1863 et 1874",
+            "Les premiers pavillons sont ouverts en 1857, les autres en 1858, 1860 et 1874",
+            "Napoléon III demande l'arrêt des travaux et l'adoption d'un système de construction en métal",
+            "En 1971, les six premiers pavillons ... sont démolis",
+            "En 1973, les pavillons de la viande ... sont démolis"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli null: lähde ei nimeä tyyliä; rautarakenne on rakennustyyppi tai rakennetapa, ei tyyli (ei kirjata tyyliksi). Tyyli lähteen sanoin: fr: 'pavillons Baltard, de verre et de métal'; 'colonnettes en fonte'; keisari vaati 'système de construction en métal'. Kadonnut kohde. Tarkistettu rakennus: Victor Baltardin rautaiset hallipaviljongit (Halles centrales, 1. kaupunginosa), jotka purettiin 1971–73; ei keskiaikaisia halleja eikä nykyistä Forumia/Canopéeta. en-tiedosto tyhjä (sivua ei ole), fr-sivu 'Halles de Paris' kattaa Baltardin hallit; käytössä vain yksi lähde. Ajoitus: fr:n alkukappale 'terminés entre 1863 et 1874', mutta rungon mukaan ensimmäiset paviljongit avattiin 1857, muut 1858, 1860 ja 1874 (sama sivu ristiriidassa itsensä kanssa; mainitsee myös 'ensemble des dix pavillons' ja 12 suunniteltua). Ensimmäinen kivipaviljonki (1853) purettiin 1866 ja rakennettiin 1869 muiden mallin mukaan. Valmistui-väli 1857–1874 (avaus–viimeinen); arvion '1850-luku' vahvistuu vain osittain, koska valmistuminen kesti 1874 asti. Purku: 1971 ensimmäiset kuusi paviljonkia, 1973 lihahallit ja loput; purettu-kenttään loppuvuosi 1973 (koko purku 1971–73). Tyylinimeä ei mainita, vain verrattu lasi-metalli -rakenteeseen ('Baltard, architecte classique jusque-là'). Muotokieli: kenttä muotokieli (projektin luokittelu). Yksi lähde (luonnos)."
+    },
+    {
+      "kohde": "Eiffel-torni",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "rauta-lasi",
+      "valmistui": {
+        "alku": 1887,
+        "loppu": 1889,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Eiffel Tower",
+          "osoite": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed and built the tower from 1887 to 1889",
+            "the world's tallest structure when completed in 1889"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Tour Eiffel",
+          "osoite": "https://fr.wikipedia.org/wiki/Tour_Eiffel",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "débute le 28 janvier 1887, s'achèvera finalement en mars 1889",
+            "une tour autoportante de fer puddlé de 330 m"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli null: lähde ei nimeä tyyliä; rautarakenne on rakennustyyppi tai rakennetapa, ei tyyli (ei kirjata tyyliksi). Tyyli lähteen sanoin: en: 'a lattice tower' .. 'its use of wrought iron'; fr: 'tour autoportante de fer puddlé' (tyylinimeä ei mainita). Ei kadonnut. en ja fr sopivat: rakennus 1887–1889 (fr: aloitus 28.1.1887, valmis maaliskuussa 1889; en: yleisölle avattiin yhdeksän päivää näyttelyn avajaisten (6.5.) jälkeen, hissit eivät vielä valmiit). Kumpikaan lähde ei nimeä arkkitehtuurityyliä; 'rautarakenne' tulee materiaali-/rakennekuvauksesta (lattice tower, wrought iron / fer puddlé), siksi tyyli on vain osittain lähteen sana. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Riemukaari",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1806,
+        "loppu": 1836,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Arc de Triomphe (Arc de Triomphe de l'Étoile)",
+          "osoite": "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "in the Neoclassical version of ancient Roman architecture"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (en) Arc de Triomphe",
+          "osoite": "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "not be completed until the reign of Louis Philippe I in 1836"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Arc de triomphe de l'Étoile",
+          "osoite": "https://fr.wikipedia.org/wiki/Arc_de_triomphe_de_l'%C3%89toile",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "débute en 1806 et s'achève en 1836 sous le règne de Louis-Philippe",
+            "Portail du néo-classicisme (vain portaalirivi, ei leipätekstiä)"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: Neoclassical version of ancient Roman architecture (astylar design by Chalgrin); fr-tekstissä ei tyylisanaa, vain sivun portaali 'néo-classicisme'. Avain etoile = Arc de triomphe de l'Étoile (ei Carrousel); en-sivun otsikko 'Arc de Triomphe' ja se mainitsee Carrouselin vain vertailuna. Vuosi: en ja fr sopivat (1806 tilaus/alku, 1836 valmis; fr: vihitty 29.7.1836; työ seisoi Restauraation aikana 1823 asti). en/fr-ero: fr-leipäteksti ei sano tyyliä lainkaan (vain portaali), en sanoo Neoclassical. Apulaisen arvion ala=empire EI löydy lähteistä (en vertaa vain veistoksia Empire-huonekaluihin; rakennus valmistui Louis-Philippen aikana), joten ala=null ja empire-tyyli2 jätetty pois. Ei itsenäistä lähdettä (vain en+fr Wikipedia = yksi lähde) -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu). Apulaisen arvio (ala empire) poistettu; tyyli on lähteen sana (en: Neoclassical) ja luonnos."
+    },
+    {
+      "kohde": "Concorden aukio",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1755,
+        "loppu": 1775,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Place de la Concorde",
+          "osoite": "https://en.wikipedia.org/wiki/Place_de_la_Concorde",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Neoclassical facades of the two major buildings",
+            "the square was finished by 1772"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Place de la Concorde",
+          "osoite": "https://fr.wikipedia.org/wiki/Place_de_la_Concorde",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "La place est terminée en 1772.",
+            "la naissance d'un nouveau classicisme dont Ange-Jacques Gabriel, son architecte",
+            "Seules les façades ont été dessinées par Gabriel et érigées entre 1766 et 1775"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: Neoclassical facades (Gabrielin hotellit, Louvren kolonnadin mukaan); fr: 'nouveau classicisme' (Gabriel), rocaillen väistyminen. Kohde on aukio, ei rakennus: tarkistettu aukion Gabrielin suunnitelma (hyväksytty 1755 fr) ja sen pohjoislaidan kaksi Gabrielin palatsijulkisivua (Hôtel de la Marine ja Hôtel de Crillon). Ei yksittäistä rakennusta. Ajoitus: aukio valmis 1772 (en ja fr sopivat), julkisivut 1775 asti (en: 1760-1775, fr: 1766-1775; alkuvuosi eri), joten väli 1755-1775 (alku = suunnitelman hyväksyntä, ei rakennustyön alku). Aukion myöhemmät muutokset: Hittorffin obeliski 1836 ja suihkulähteet 1840 (fr), vallihautojen täyttö 1854 (fr). Apulaisen arvio 1770 ei täsmää lähteisiin (1772 / 1775). en/fr-ero: en sanoo 'Neoclassical' suoraan, fr kuvaa 'nouveau classicisme' ja kutsuu vain USA:n suurlähetystöä (1931-33) 'pastiche de style néo-classique'. Ei itsenäistä lähdettä -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Louvre",
+      "tyyli": "renessanssi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1190,
+        "loppu": 1857,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Louvre Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Louvre_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "to modernize the Louvre into a Renaissance style palace",
+            "the 'Nouveau Louvre' was inaugurated by the Emperor on 14 August 1857",
+            "produced a symmetrical and classical design featuring a giant Corinthian order colonnade"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Palais du Louvre",
+          "osoite": "https://fr.wikipedia.org/wiki/Palais_du_Louvre",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "un symbole de l'architecture de la Renaissance française",
+            "Le palais est achevé et inauguré par Napoléon III le 14 août 1857."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: Renaissance style palace (Lescot-siipi 1540-luvulta), kolonnadi 'symmetrical and classical design'; fr: 'architecture de la Renaissance française', kolonnadi 'tout à fait classique'. Rakennus: Palais du Louvre (en-sivu 'Louvre Palace'). Palatsi rakennettiin yli 800 vuotta (fr): linnoitus noin 1190-1202, Lescot-siipi 1546- (en: 'late 1540s', fr: hanke hyväksytty 2.8.1546, valmis 1554-56), Grande Galerie 1594-1610, kolonnadi 1660-luvulla, Napoleon III:n 'Nouveau Louvre' vihitty 14.8.1857 (en ja fr sopivat), Pyramidi 1980-luvulla (en; pelin kannalta ei rakennuksen valmistumisvuosi). Apulaisen arvio 'renessanssi + barokki, 1500-l' vain osittain: renessanssi vahvistuu (Lescot), mutta 'barokki' ei esiinny leipätekstissä (fr:llä vain portaali 'Portail du baroque'); Perraultin kolonnadi on lähteissä 'classical/classique' (ei barokki, ei uusklassismi), siksi tyyli2=null. Valmistumisvuosi 1500-l. ei riitä: lopullinen valmistuminen 1857. Valitse pelissä, kumpaa kerrosta kohde esittää. en/fr-ero: en: Lescot-siipi 'late 1540s', fr 1546 (täsmällisempi); muuten sopivat. Ei itsenäistä lähdettä -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Sacré-Cœur",
+      "tyyli": "romano-bysanttilainen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "bysantti",
+      "valmistui": {
+        "alku": 1875,
+        "loppu": 1914,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Sacré-Cœur, Paris",
+          "osoite": "https://en.wikipedia.org/wiki/Sacr%C3%A9-C%C5%93ur,_Paris",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "free interpretation of Romano-Byzantine architecture",
+            "Completed in 1914, the basilica was formally consecrated in 1919"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Basilique du Sacré-Cœur de Montmartre",
+          "osoite": "https://fr.wikipedia.org/wiki/Basilique_du_Sacr%C3%A9-C%C5%93ur_de_Montmartre",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Abadie conçoit une basilique romano-byzantine",
+            "le bâtiment est officiellement achevé en 1923"
+          ]
+        },
+        {
+          "nimi": "Basilique du Sacré-Cœur, virallinen sivu (Les grandes étapes de la construction)",
+          "osoite": "https://www.sacre-coeur-montmartre.com/decouvrir/notre-histoire/les-grandes-etapes-de-la-construction/",
+          "haettu": "24.11.2026",
+          "itsenainen": true,
+          "kohdat": [
+            "qui donne à la basilique son style romano-byzantin",
+            "6 avril 1912 : achèvement du campanile"
+          ]
+        }
+      ],
+      "tila_tyyli": "tarkistettu",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanalla (romano-byzantin / Romano-Byzantine); tyylilajitunnus ratkaistaan (uusbysantti vai oma). Tyyli lähteen sanoin: Romano-Byzantine (en: 'free interpretation of Romano-Byzantine architecture'; neo-Byzantine-Romanesque plan; fr: basilique romano-byzantine; virallinen: style romano-byzantin). TYYLI on vahvistettu kahdesta itsenäisestä lähteestä (Wikipedia en/fr + basilikan virallinen sivu: romano-byzantin) -> tyyli romano-bysanttilainen. VUOSI jää luonnokseksi, koska lähteet eroavat: en 'completed in 1914' (kupoli 1899, kellotorni 1912), fr 'officiellement achevé en 1923' (fr-johdannossa; Hulot johti töitä 1916-1924), virallinen sivu: 1875 peruskivi, 5.6.1891 vihkiäiset ilman suurta kupolia, 6.4.1912 kellotorni valmis, vihkimys (consécration) suunniteltu 17.10.1914 mutta siirtyi sodan vuoksi ja tapahtui 16.10.1919. Virallinen sivu ei sano 'valmistui 1914' sanatarkasti, vaan tukee sitä vain epäsuorasti (1912 + suunniteltu vihkimys 1914), ja 1923 jää vain fr-Wikipedian varaan. Siksi väli 1875-1914 (en), vaihtoehdot 1919 vihkimys / 1923 fr. Apulaisen arvio 1914 vastaa en:ää. en-lisä: myöhemmät arkkitehdit lisäsivät uusklassisia piirteitä (pitkänomaiset kupolit, eteläjulkisivun ikkunat). Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Panthéon",
+      "tyyli": "uusklassismi",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1758,
+        "loppu": 1790,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Panthéon",
+          "osoite": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The edifice was built between 1758 and 1790, from designs by Jacques-Germain Soufflot",
+            "The architecture of the Panthéon is an early example of Neoclassicism"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Panthéon de Paris",
+          "osoite": "https://fr.wikipedia.org/wiki/Panth%C3%A9on_de_Paris",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construit dans un style néo-classique sous la direction de Jacques-Germain Soufflot"
+          ]
+        },
+        {
+          "nimi": "Centre des monuments nationaux, Panthéon (virallinen sivu)",
+          "osoite": "https://www.paris-pantheon.fr/decouvrir/histoire-du-pantheon",
+          "haettu": "24.11.2026",
+          "itsenainen": true,
+          "kohdat": [
+            "prennent le relais jusqu'à la fin du chantier, en 1790"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "tarkistettu",
+      "huom": "Tyyli lähteen sanoin: en: 'an early example of Neoclassicism'; fr: 'style néo-classique' (fr mainitsee myös gotiikan keveyden, 'premier édifice éclectique' Lavedan/Hautecœur). VUOSI vahvistettu kahdesta itsenäisestä lähteestä: Wikipedia en (1758-1790; fr: työt alkoivat 1758, Rondelet viimeisteli 1780-90) ja CMN:n virallinen sivu (peruskivi 6.9.1764, työmaa päättyi 1790). TYYLI vain Wikipediasta (en+fr = yksi lähde): CMN:n sivu ei nimeä tyylilajia (sanoo vain 'architecture novatrice', kreikkalainen risti, kolminkertainen kupoli), joten tyyli on yhden lähteen varassa ja tila jää luonnokseksi itsenäisyyssäännön mukaan. en/fr-ero: sopivat vuosista ja tyylistä; fr korostaa Soufflotin sekatyyliä (gotiikka rakenteessa, klassinen kupoli, kreikkalais-roomalainen peristyyli) ja 'premier édifice éclectique' -luonnehdintaa; en: Soufflot yhdisti gotiikan keveyden klassisiin periaatteisiin. Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Notre-Dame",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1163,
+        "loppu": 1345,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Notre-Dame de Paris",
+          "osoite": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "considered one of the finest examples of French Gothic architecture",
+            "began in 1163 under Bishop Maurice de Sully and was largely completed by 1260"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Notre-Dame de Paris",
+          "osoite": "https://fr.wikipedia.org/wiki/Notre-Dame_de_Paris",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "La construction, commencée sous le règne de Louis VII le Jeune [...] dure de 1163 à 1345",
+            "la cathédrale possède certains des caractères du gothique primitif et du gothique rayonnant"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: French Gothic architecture (poikkeaa aiemmasta romaanisesta tyylistä); fr: gothique primitif ja gothique rayonnant, tyyli ei täysin yhtenäinen Viollet-le-Ducin restauroinnin vuoksi. RISTIRIITA en/fr loppuvuodessa: en 'largely completed by 1260' (muuttui myöhemmin), fr 'se terminer au milieu du XIVe siècle vers 1345' (Jean Ravy, mestari 1318-1344; kuoron kappelit/tukikaaret). fr: katedraali 'terminée et totalement fonctionnelle' jo 1250 Ludvig IX:n aikana. Siksi väli 1163-1345; 1260-lukema on en:n 'pääosin valmis'. Apulaisen arvio 1345 vastaa fr:ää, ei en:ää. Muut tapahtumat: restaurointi 1844/45-1864/67 (en/fr eroavat vuosissa), tulipalo 15.4.2019, avattu uudelleen 7-8.12.2024 (en); Viollet-le-Ducin lisäykset (mm. uusi huippu) eivät muuta tyyliä lähteiden mukaan. Ei itsenäistä lähdettä -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Orsayn taidemuseo",
+      "tyyli": "beaux-arts",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1898,
+        "loppu": 1900,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Musée d'Orsay",
+          "osoite": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d'Orsay",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a Beaux-Arts railway station built from 1898 to 1900",
+            "finished in time for the 1900 Exposition Universelle"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Musée d'Orsay",
+          "osoite": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_d'Orsay",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "construite par Victor Laloux de 1898 à 1900",
+            "Le musée d'Orsay a ouvert ses portes dans la gare reconvertie, le 9 décembre 1986."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanalla (en 'Beaux-Arts'). Tyyli lähteen sanoin: en: 'a Beaux-Arts railway station'; fr-tekstissä rakennuksen tyyliä ei mainita (en lisäksi: suunnittelu 'anachronism'). Tarkistettu rakennus: Gare d'Orsay (arkkitehdit Laloux, Magne, Bénard; en), joka on edelleen pystyssä museona (vihitty 1986). Kohteen kadonnut=1 -lippu ei saa tukea lähteistä: asema ei ole purettu (en: purkulupa 1970, mutta ministeri Duhamel kielsi purkamisen), joten purettu=null; sen sijaan samalla paikalla ollut aiempi Palais d'Orsay (fr: rakennettu 1810-, tuhoutui 1871 Kommuunissa, rauniona kunnes asema rakennettiin) on KADONNUT; pelin kohde Palais d'Orsay on oma rivinsä. Apulaisen arvio 1900 vastaa (valmistui 1900, rakennettu 1898-1900). Ei itsenäistä lähdettä -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu). Kadonnut-lippu: pelin nosto kertoo kadonneesta edeltäjästä Palais d'Orsay (1810–1838, poltettiin 1871, rauniot purettiin 1898; oma kohde 'Palais d'Orsay'). Tyylikirjaus koskee paikalla seisovaa Gare d'Orsay -rakennusta (1898–1900, nyt museo); pelin dataa ei muuteta."
+    },
+    {
+      "kohde": "Palais Garnier",
+      "tyyli": "eklektinen",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1861,
+        "loppu": 1875,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Palais Garnier",
+          "osoite": "https://en.wikipedia.org/wiki/Palais_Garnier",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "It was built for the Paris Opera from 1861 to 1875",
+            "The Napoleon III style was highly eclectic, and borrowed from many historical sources"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Opéra Garnier",
+          "osoite": "https://fr.wikipedia.org/wiki/Op%C3%A9ra_Garnier",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "particulièrement représentatif de l'architecture éclectique et du style historiciste",
+            "La construction s'étend sur près de quinze années, de 1861 à 1875."
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanalla: en 'highly eclectic', fr 'architecture éclectique'; fr nimeää lisäksi 'style historiciste' ja 'style Second Empire' (en 'Napoleon III style'). Tyyli lähteen sanoin: en: 'Napoleon III style' (Second Empire), 'highly eclectic', elementtejä barokista, Palladion klassismista ja renessanssista; fr: 'architecture éclectique et du style historiciste', 'style Second Empire'. Vuosi: en ja fr sopivat (1861-1875; vihitty 5.1.1875; osittainen/väliaikainen julkisivun vihkiäinen 15.8.1867 fr/en). Sivuhuomio: Sacré-Cœur-en-sivu ja fr-sivu kutsuvat Garnierin tyyliä neo-barokkiksi, mutta se on toisen kohteen artikkeli. Ei itsenäistä lähdettä (Garnierin virallista sivua ei annettu tälle ryhmälle) -> luonnos. Tyylilajitiedosto puuttuu. Muotokieli: kenttä muotokieli (projektin luokittelu). Apulaisen arvio (uusbarokki) poistettu; lähteen sanat: Napoleon III style / Second Empire, eklektinen, historismi; luonnos."
+    },
+    {
+      "kohde": "Place des Vosges",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1605,
+        "loppu": 1612,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Place des Vosges",
+          "osoite": "https://en.wikipedia.org/wiki/Place_des_Vosges",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built by Henry IV of France from 1605 to 1612"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Place des Vosges",
+          "osoite": "https://fr.wikipedia.org/wiki/Place_des_Vosges",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Démarrés en 1605, les travaux sont achevés en 1612"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Kohde on aukio (kuninkaallinen aukio ympäröivine rakennuksineen), ei yksittäinen rakennus; tarkistettu koko aukio. Vuosi 1612 vahvistuu (en ja fr: valmis/vihitty 1612, työt alkoivat 1605). Tyyliä EI sanota kummassakaan lähteessä: en kuvaa vain 'same design .. red brick with strips of stone quoins', fr 'architecture ordonnancée' ja tiilen/kiven yhdistelmän; sanat renessanssi/barokki puuttuvat, joten arvion tyyli (renessanssi + tyyli2 barokki) ei vahvistu, tyyli null. Arkkitehti lähteissä epäselvä (en: 'probably' du Cerceau; fr: Métezeau ensin, sitten du Cerceau ja Chastillon). Muotokieli: kenttä muotokieli (projektin luokittelu). Tyylilajitiedosto puuttuu. Vain en/fr-Wikipedia (yksi lähde), ei itsenäistä toista: luonnos."
+    },
+    {
+      "kohde": "Invalidit",
+      "tyyli": "barokki",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1671,
+        "loppu": 1706,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Les Invalides",
+          "osoite": "https://en.wikipedia.org/wiki/Les_Invalides",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The Dome chapel was finished in 1706.",
+            "prime exemplars of French Baroque architecture"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Hôtel des Invalides",
+          "osoite": "https://fr.wikipedia.org/wiki/H%C3%B4tel_des_Invalides",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Elle n'est achevée que le 28 août 1706",
+            "l'un des chefs-d'œuvre ... de l'architecture classique française"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: Dôme 'one of the prime exemplars of French Baroque architecture'; fr: 'chefs-d'œuvre .. de l'architecture classique française' (kupolin volyytit 'typiquement baroques'). Kohde on koko kompleksi (hôtel, sotilaskirkko ja Dôme). Vuosi: Bruantin päärakennukset fr: työt maaliskuu 1671 - helmikuu 1674 (peruskivi 30.11.1671); en: laajennettu hanke valmis 1676 (käsky 24.11.1670; fr: 24.2.1670). Dôme alkoi 1676 (Hardouin-Mansart), valmis 1706 (en ja fr), mutta fr sanoo toisaalla myös 'achevée en 1708'; sotilaskirkko avattiin fr:n mukaan 1679 (urut 1679-1687). Arvion 1679 ei ole valmistumisvuosi, vaan sotilaskirkon avaus, joten vuosi vain osittain. Tyylin ristiriita: en nimeää Dômen barokiksi, fr nimeää koko kompleksin ranskalaiseksi klassiseksi arkkitehtuuriksi ja Dômen 'rigueur classique' siirtyy ylöspäin barokkimuotoihin. Pelin tyyliluettelossa ei ole erillistä 'klassismi'-tunnusta (vain uusklassismi, joka tarkoittaisi eri aikaa), joten ehdotus 'barokki' (kuten arviossa); muotokieli klassinen (fr:n 'classique'). Tyylilajitiedosto puuttuu. Vain en/fr-Wikipedia: luonnos."
+    },
+    {
+      "kohde": "Grand Café",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Salon Indien du Grand Café",
+          "osoite": "https://en.wikipedia.org/wiki/Salon_Indien_du_Grand_Caf%C3%A9",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a room in the basement of the Grand Café, on the Boulevard des Capucines",
+            "the building standing at No. 14 Boulevard des Capucines is the Hotel Scribe"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Kohde on huone tai toiminta rakennuksessa: Grand Café, 14 Boulevard des Capucines (Salon Indien, kellarisali). Tyyli ja vuosi koskevat rakennusta. Tarkistettu sivu on Salon Indien du Grand Café (kellarisali Grand Cafén alla, Boulevard des Capucines 14), EI rakennus sinänsä. fr-sivua ei ole (tyhjä). en kertoo vain tapahtuman (Lumièren ensimmäinen kaupallinen julkinen elokuvaesitys 28.12.1895) ja että paikalla on nykyisin Hotel Scribe (Café Lumière); tapahtuman päivä EI ole rakennuksen valmistumisvuosi. Rakennuksen valmistumisvuotta ja tyyliä ei sanota lähteessä: null. Arvion (historismi) ei vahvistu. Muotokieli: kenttä muotokieli (projektin luokittelu). Tyylilajitiedosto puuttuu. Yksi lähde: luonnos."
+    },
+    {
+      "kohde": "Lavoisierin laboratorio",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1512,
+        "loppu": 1736,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Bibliothèque de l'Arsenal",
+          "osoite": "https://en.wikipedia.org/wiki/Biblioth%C3%A8que_de_l'Arsenal",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "founded by King François I in the 16th century, later rebuilt by Sully"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Bibliothèque de l'Arsenal",
+          "osoite": "https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_de_l'Arsenal",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Louis XII ... décide en 1512 ... de construire un endroit"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Kohde on huone tai toiminta rakennuksessa: Bibliothèque de l'Arsenal (vanha Pariisin arsenaali, rue de Sully 1). Tyyli ja vuosi koskevat rakennusta. Tarkistettu rakennus on Bibliothèque de l'Arsenal / vanha Pariisin arsenaali (rue de Sully 1), EI laboratorio. Kumpikaan lähde ei mainitse Lavoisieria eikä laboratoriota (hakusanat Lavoisier/laborat eivät löydy): laboratorion sijainti, tyyli ja vuosi null lähteistä. Rakennus: en 'founded by François I in the 16th century, later rebuilt by Sully, expanded by Boffrand in 18th'; fr: Louis XII päättää 1512 (ristiriita François I:n kanssa), Sullyn 'grand logis' sisustettu 1600, Boffrandin uusi siipi aloitettu 1715 ja vain rakenteet valmiit 1736 (viimeistelemätön). Vuosiväli 1512-1736 ei ole yksi valmistumisvuosi; arvion '1600-l' = Sullyn logis 1600 -> vuosi vain osittain. Tyyliä ei sanota kummassakaan lähteessä (renessanssi-arvio ei vahvistu). Muotokieli: kenttä muotokieli (projektin luokittelu). Tyylilajitiedosto puuttuu. Vain en/fr-Wikipedia: luonnos."
+    },
+    {
+      "kohde": "Pasteurin laboratorio",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1841,
+        "loppu": 1847,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) École normale supérieure (Paris)",
+          "osoite": "https://en.wikipedia.org/wiki/%C3%89cole_normale_sup%C3%A9rieure_(Paris)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "built by architect Alphonse de Gisors and given to ENS by law in 1841",
+            "In 1847 the school moved into its current quarters at the rue d'Ulm"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) École normale supérieure (Paris)",
+          "osoite": "https://fr.wikipedia.org/wiki/%C3%89cole_normale_sup%C3%A9rieure_(Paris)",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Le Pavillon Pasteur ... a abrité le laboratoire du célèbre biologiste",
+            "s'installe dans ses nouveaux locaux au 45 rue d'Ulm"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Kohde on huone tai toiminta rakennuksessa: École normale supérieure, 45 rue d'Ulm (Pavillon Pasteur). Tyyli ja vuosi koskevat rakennusta. Tarkistettu rakennus on ENS:n päärakennus 45 rue d'Ulm (arkkitehti Alphonse de Gisors; fr: lakiin 24.4.1841 ja luotto 24.3.1841 rakentamiseen, koulu muutti 4.11.1847), EI laboratorio. Laboratorio: fr sanoo 'Pavillon Pasteur (Louis Édouard Fournierin freskoineen) a abrité le laboratoire' Pasteurin, osa historiallisia rakennuksia 45 rue d'Ulm / Cour Pasteur; en ei mainitse Pasteurin laboratoriota (vain että Pasteur johti koulua). Paviljongin omaa valmistumisvuotta ei sanota: null; rakennuskokonaisuuden väli 1841-1847 (alku = rahoitus/laki, ei työmaan avaus). Tyyliä ei sanota kummassakaan lähteessä: null; historismi-arvio ei vahvistu. Muita ENS-rakennuksia (rue Lhomond 1936, rue d'Ulm 46 1969) ei kirjattu. Muotokieli: kenttä muotokieli (projektin luokittelu). Tyylilajitiedosto puuttuu. Vain en/fr-Wikipedia: luonnos."
+    },
+    {
+      "kohde": "Curien vaja",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": null,
+        "loppu": null,
+        "tarkkuus": null
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) ESPCI Paris",
+          "osoite": "https://en.wikipedia.org/wiki/ESPCI_Paris",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "In 1882 the École Supérieure de Chimie Industrielles de la Ville de Paris was established",
+            "After numerous experiments in the ESPCI laboratories, she discovered that pitchblende"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Kohde on huone tai toiminta rakennuksessa: ESPCI Paris (koulu). Tyyli ja vuosi koskevat rakennusta. Tarkistettu kohde on ESPCI Paris (koulu), EI vaja. fr-sivua ei ole (tyhjä); en ei kuvaa rakennusta, vajaa eikä tyyliä: mainitsee vain koulun perustamisen 1882 (kaupunki) ja että Curiet tekivät kokeita ESPCI:n laboratorioissa (Marie Curie 1897-1898 poloniumin ja radiumin löytö; Pierre ja Jacques Curie 1880 lähtien), sekä 2015 ilmoitetun remontin. Sana 'shed'/vaja ei esiinny. Koulun perustamisvuosi 1882 ei ole rakennuksen/vajan valmistumisvuosi, joten null; arvion (historismi, 1800-l) ei vahvistu. Muotokieli: kenttä muotokieli (projektin luokittelu). Tyylilajitiedosto puuttuu. Yksi lähde: luonnos."
+    },
+    {
+      "kohde": "Sainte-Chapelle",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1242,
+        "loppu": 1248,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Sainte-Chapelle",
+          "osoite": "https://en.wikipedia.org/wiki/Sainte-Chapelle",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Built between 1238 and 1248",
+            "1248 - Sainte-Chapelle completed and consecrated"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Sainte-Chapelle",
+          "osoite": "https://fr.wikipedia.org/wiki/Sainte-Chapelle",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "L'édifice est officiellement consacré le 26 avril 1248",
+            "emblématique du style gothique rayonnant"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: 'Rayonnant period of Gothic architecture'; fr: 'style gothique rayonnant'. Valmistuminen 1248 (vihkiäiset 26.4.1248) sopii kummassakin lähteessä. Alkuvuosi lähteissä epätarkka: en-johdanto 'built between 1238 and 1248' mutta en-aikajana '1242-44 Construction begins'; fr: tarkkaa alkua ei tiedetä, työt alkoivat syksyn 1241 ja toukokuun 1244 välillä; alku 1242 on en-aikajanan mukainen. Myöhempiä muutoksia: flamboyant-ruusuikkuna 1400-l (fr: Kaarle VIII; en: 1400-l lopussa), nykyinen huippu 1850-luvulla (en 1853-55, fr: Lassus 1850; uusgoottilainen restaurointi), en: 1700-luvun uusklassinen urkukotelo. Muotokieli: kenttä muotokieli (projektin luokittelu). Tyylilajitiedosto puuttuu. Vain en/fr-Wikipedia (yksi lähde); virallista sivua ei annettu tälle tehtävälle, joten luonnos."
+    },
+    {
+      "kohde": "Grand Palais",
+      "tyyli": "beaux-arts",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1897,
+        "loppu": 1900,
+        "tarkkuus": "väli"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Grand Palais",
+          "osoite": "https://en.wikipedia.org/wiki/Grand_Palais",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction ... began in 1897",
+            "The grand opening was held on 1 May 1900",
+            "Designed according to Beaux-Arts tastes"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Grand Palais",
+          "osoite": "https://fr.wikipedia.org/wiki/Grand_Palais",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "le Grand Palais à Paris, situé en bordure de l'avenue des Champs-Élysées"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanalla (en 'Beaux-Arts'; lisäksi 'Art Nouveau ironwork' ja rauta/teräs/lasi-runko: rauta on aine, ei tyyli). Tyyli lähteen sanoin: en: 'Designed according to Beaux-Arts tastes'; 'imposing Classical stone façade with a riot of Art Nouveau ironwork'; 'iron and light steel framing'. Kadonnut-lippu ei koske seisovaa rakennusta (selite lopussa): en kuvaa vuoden 1900 Grand Palaisin yhä olemassa olevaksi (suojeltu monument historique 1975/2000, restauroitu 2001-2007, avattu uudelleen 2024-2025); purettu null. Ainoa purettu rakennus en-tekstissä on Palais de l'Industrie, joka purettiin ennen Grand Palaisin rakentamista 1897. fr-sivu on pelkkä täsmennyssivu (Bangkok, Charleroi, Konstantinopoli, Hanoi, Lille, Kreml, Pariisi), ei vuosia eikä tyyliä. Valmistumisväli 1897-1900 en: rakennus alkoi 1897, avajaiset 1.5.1900; en: rakenteessa ongelmia jo ennen valmistumista. Muotokieli: kenttä muotokieli (projektin luokittelu). Tyylilajitiedosto puuttuu. Vain en-Wikipedia (fr täsmennyssivu): luonnos. Kadonnut-lippu: pelin nosto 'Halli, jonka paikalle tuli Grand Palais' kertoo kadonneesta edeltäjästä Palais de l'Industrie (rakennettu 1855, purettu 1897; oma kohde 'Palais de l'Industrie'). Tyylikirjaus koskee paikalla seisovaa Grand Palaisia (1897–1900); pelin dataa ei muuteta. Yksi lähde (luonnos)."
+    },
+    {
+      "kohde": "Petit Palais",
+      "tyyli": "beaux-arts",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1897,
+        "loppu": 1900,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Petit Palais",
+          "osoite": "https://en.wikipedia.org/wiki/Petit_Palais",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "began on 10 October 1897 and was completed in April 1900",
+            "The Beaux-Arts style Petit Palais was designed by Charles Girault"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Petit Palais",
+          "osoite": "https://fr.wikipedia.org/wiki/Petit_Palais",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "La construction commence entre septembre et octobre 1897 et se poursuivent jusqu'en avril 1900"
+          ]
+        },
+        {
+          "nimi": "Britannica: Petit Palais (kuratoitu sivu, ei täyttä artikkelia; tiivistelmä tehty tekoälyllä Britannica-artikkeleista)",
+          "osoite": "https://www.britannica.com/place/Petit-Palais",
+          "haettu": "24.11.2026",
+          "itsenainen": true,
+          "kohdat": [
+            "a Beaux Arts structure, blending Classicism and Art Nouveau styles"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanalla (en 'Beaux-Arts'). Tyyli lähteen sanoin: Beaux-Arts (en: 'The Beaux-Arts style Petit Palais'; Britannica-sivun tiivistelmä: Beaux Arts, 'blending Classicism and Art Nouveau'); en lisäksi: Girault 'draws on the late 17th and early 18th century French style'. tyylilajitiedosto puuttuu. Vuosi: rakennus 1897 (alkoi 10.10.1897) – valmistui huhtikuussa 1900 (Exposition Universelle); museoksi virallisesti 1902 (en; fr: museon avausta varten uudet työt talvi 1901–kevät 1902). en ja fr sopivat. Tyyli: fr ei nimeä koko rakennuksen tyyliä (vain komposiittipilarit julkisivulla, toskanalaiset pylväät pihalla). Itsenäisen lähteen (Britannica) sivu on 'Britannica doesn't have a full article' -kuratoitu sivu, jonka Quick Summary on tekoälyn tekemä ('AI can make mistakes'), joten pidin tilan luonnoksena vaikka se sopii en:n kanssa (1897–1900, Beaux-Arts); KK voi nostaa tarkistetuksi, jos sivu hyväksytään itsenäiseksi lähteeksi. Britannica mainitsee myös Art Nouveau -sekoituksen (ei tuettu en/fr-tekstissä). Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Tour Saint-Jacques",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1509,
+        "loppu": 1523,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Tour Saint-Jacques",
+          "osoite": "https://en.wikipedia.org/wiki/Tour_Saint-Jacques",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "This 52-metre (171 ft) Flamboyant Gothic tower",
+            "It was built in 1509 to 1523, during the reign of King Francis I"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Tour Saint-Jacques",
+          "osoite": "https://fr.wikipedia.org/wiki/Tour_Saint-Jacques",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Ce clocher-tour est construit entre 1509 et 1523",
+            "fidèle pour l'essentiel au gothique flamboyant du passé"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: Flamboyant Gothic (en); gothique flamboyant, jossa Louis XII -tyylin piirteitä, siirtymä gotiikan ja varhaisrenessanssin välillä (fr). tyylilajitiedosto puuttuu. Kohde on kirkon (Saint-Jacques-de-la-Boucherie) kellotorni, ainoa jäännös; tarkistettu torni, ei kirkko. Kirkon purkuvuosi ristiriidassa: en intro 1797, en historia 1793 ('demolished in 1793'), fr 1797 (myynnin jälkeen); purettu-kenttään null, koska kohde (torni) on pystyssä. Tornin korkeus: en 52 m, fr 54 m balustradille. fr: osa koristeista Louis XII -tyyliä (siirtymä gotiikasta varhaisrenessanssiin), ei italialaisia koristeita; tyyli2 jätetty tyhjäksi. Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Saint-Eustache",
+      "tyyli": "gotiikka",
+      "ala": null,
+      "tyyli2": "renessanssi",
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1532,
+        "loppu": 1633,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Saint-Eustache, Paris",
+          "osoite": "https://en.wikipedia.org/wiki/Saint-Eustache,_Paris",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The present building was built between 1532 and 1633",
+            "its structure is Flamboyant Gothic while its interior decoration ... [is] Renaissance and classical"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Église Saint-Eustache de Paris",
+          "osoite": "https://fr.wikipedia.org/wiki/%C3%89glise_Saint-Eustache_de_Paris",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Bâtie dans un style gothique en pleine Renaissance",
+            "Après maintes interruptions, l'église fut terminée en 1633 et consacrée le 26 avril 1637"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: en: rakenne Flamboyant Gothic, sisustus ja yksityiskohdat Renaissance ja klassiset; fr: gotiikkaa renessanssin aikana (gothique .. plein-cintre), gotiikan korkeus, romaanisia kaaria ja renessanssikoristeita. tyylilajitiedosto puuttuu. Arvio '1600-l' vahvistuu vain osittain: rakennus aloitettiin 1532 (1500-l) ja valmistui 1633 (1600-l). Pienet erot: en historia sanoo rakennustyön jatkuneen 1632 asti, vihkiminen 1637 (molemmissa), 'ei täysin valmis ennen 1640' (en); lisäksi julkisivu purettiin ja rakennettiin uudelleen 1754 (en, Mansart de Jouy; fr: uusi julkisivu 1754 klassinen) ja sitä muutettiin 1928–1929 (en). en ja fr sopivat 1532–1633. Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Pompidou-keskus",
+      "tyyli": "high-tech",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1971,
+        "loppu": 1977,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Centre Pompidou",
+          "osoite": "https://en.wikipedia.org/wiki/Centre_Pompidou",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "designed in the style of high-tech architecture",
+            "The centre was built by GTM and completed in 1977"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Centre national d'art et de culture Georges-Pompidou",
+          "osoite": "https://fr.wikipedia.org/wiki/Centre_national_d'art_et_de_culture_Georges-Pompidou",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "La construction a duré de 1971 à 1977",
+            "Finalement inauguré le 31 janvier 1977"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanalla 'high-tech' (en); fr nimeää modernin/post-modernin; laajempi tyyli moderni. Tyyli lähteen sanoin: en: 'designed in the style of high-tech architecture'; fr: ei nimeä 'high-techiä', vaan 'dernier grand bâtiment moderne et premier grand bâtiment post-moderne' sekä 'bâtiment futuriste' ja kunnianosoitus 'à l'architecture métallique du XXe siècle et au modernisme'. tyylilajitiedosto puuttuu. Valmistuminen 1977 (avaus 31.1.1977) sopii; rakennus alkoi 1971 (valinta 19.3.1971 fr; en: voittaja julkistettiin 1971). Rakennus suljettu remonttiin syyskuusta 2025, avataan uudelleen 2030 (en). Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Tour Montparnasse",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "moderni",
+      "valmistui": {
+        "alku": 1969,
+        "loppu": 1973,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Tour Montparnasse",
+          "osoite": "https://en.wikipedia.org/wiki/Tour_Montparnasse",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Constructed from 1969 to 1973",
+            "The first stone was laid in 1970 and the inauguration took place in 1973"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Tour Montparnasse",
+          "osoite": "https://fr.wikipedia.org/wiki/Tour_Montparnasse",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Inaugurée en 1973, la tour Montparnasse fut conçue par les architectes",
+            "La tour Montparnasse a été bâtie entre 1969 et 1973"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "tyylilajitiedosto puuttuu. Vuosi: rakennus 1969–1973 (peruskivi 1970, vihkiäiset 1973), en ja fr sopivat; fr: työt alkoivat 1968 (rakennuslupa 1968), mutta rakentaminen 1969–1973 molemmissa. Tyyli: kumpikaan lähde ei nimeä arkkitehtuurin tyyliä (en: 'office skyscraper'; fr: 'gratte-ciel', 'emblématique des Trente Glorieuses'); arvio 'modernismi' ei vahvistunut, joten null (ei arvata). Mahdollinen tulevaisuus: julkisivun uudistus (Nouvelle AOM, voitti 2017). Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Tuileries'n palatsi",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "klassinen",
+      "valmistui": {
+        "alku": 1564,
+        "loppu": null,
+        "tarkkuus": "väli"
+      },
+      "purettu": 1883,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Tuileries Palace",
+          "osoite": "https://en.wikipedia.org/wiki/Tuileries_Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "Construction began in 1564, originally to serve as a home for Queen Catherine de' Medici",
+            "until it was burned by the Paris Commune in 1871 and demolished in 1883"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Palais des Tuileries",
+          "osoite": "https://fr.wikipedia.org/wiki/Palais_des_Tuileries",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "sa construction commença en 1564 sous l'impulsion de Catherine de Médicis",
+            "Les ruines du palais des Tuileries furent abattues en 1883"
+          ]
+        },
+        {
+          "nimi": "Britannica: Tuileries Palace",
+          "osoite": "https://www.britannica.com/topic/Tuileries-Palace",
+          "haettu": "24.11.2026",
+          "itsenainen": true,
+          "kohdat": [
+            "destroyed by arson in 1871. Construction ... was begun in 1564"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "tyylilajitiedosto puuttuu. Kohde on kadonnut: rakentaminen alkoi 1564 (Philibert de l'Orme, sitten Jean Bullant; en, fr ja Britannica sopivat), palatsia laajennettiin satojen vuosien ajan (Henri IV, Le Vau 1659–66, Napoleon III), joten yhtä valmistumisvuotta ei ole (loppu null). Tuhoutui tulipalossa 23.5.1871 (fr; Britannica 'arson in 1871'; en 'burned by the Paris Commune in 1871'), rauniot purettiin 1883 (en ja fr): purettu 1883, tuho 1871. Britannica vahvistaa alun 1564 ja tuhon 1871 itsenäisesti, mutta ei valmistumisvuotta eikä koko rakennuksen tyyliä (Britannica: Delormen 'French Ionic order'); tyyli null. Tyylit mainitaan vain sisustuksille: en 'Neoclassical Empire style' (Percier ja Fontaine sisustus) ja 'Second Empire style' (juhlahuoneet); arviot 'renessanssi' ja 'barokki' eivät vahvistu lähteistä. Tila luonnos, koska tyyli ja valmistumisvuosi eivät ole kahden itsenäisen lähteen vahvistamia. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Bastilji",
+      "tyyli": null,
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "keskiaikainen",
+      "valmistui": {
+        "alku": 1370,
+        "loppu": 1383,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": 1789,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Bastille",
+          "osoite": "https://en.wikipedia.org/wiki/Bastille",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "a medieval fortress (bastille) in Paris",
+            "probably not finished by the time Charles died in 1380"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Bastille",
+          "osoite": "https://fr.wikipedia.org/wiki/Bastille",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "La construction ordonnée en 1367 eut lieu ... de 1370 à 1383",
+            "La Bastille fut abattue à partir du 15 juillet 1789"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli null: lähde ei nimeä tyyliä ('medieval fortress' on rakennustyyppi). Tyyli lähteen sanoin: en: 'medieval fortress' (kahdeksan tornia, 'innovative design'); fr: 'forteresse construite au XIVe siècle', 'château urbain'. tyylilajitiedosto puuttuu. Kohde on kadonnut. Rakentaminen: ensimmäinen bastide 1356/1357–1358 (Étienne Marcel; fr 1356–1358, en 1357), laaja linnoitus 1370 alkaen (fr: päätös 1367, peruskivi 22.4.1370, valmis 1383; en: ei valmis ennen Kaarle V:n kuolemaa 1380, valmistui Kaarle VI:n aikana, vuotta ei anna). Loppuvuosi 1383 vain fr:stä. Purku: aloitettiin heinäkuussa 1789 (fr: 15.7.1789; en: Hôtel de Ville -komitean määräys); raivaus jatkui 1790 (en: huhtikuu 1790 luut; Palloy), joten purettu 1789 on aloitusvuosi. Lähteet eivät nimeä goottia; 'medieval fortress' (en). Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    },
+    {
+      "kohde": "Metro 1900",
+      "tyyli": "jugend",
+      "ala": null,
+      "tyyli2": null,
+      "muotokieli": "vuosisadanvaihde",
+      "valmistui": {
+        "alku": 1898,
+        "loppu": 1900,
+        "tarkkuus": "vuosi"
+      },
+      "purettu": null,
+      "lahteet": [
+        {
+          "nimi": "Wikipedia (en) Paris Metro",
+          "osoite": "https://en.wikipedia.org/wiki/Paris_Metro",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "The first line opened without ceremony on 19 July 1900",
+            "Entrances to stations were designed in Art Nouveau style by Hector Guimard"
+          ]
+        },
+        {
+          "nimi": "Wikipedia (fr) Métro de Paris",
+          "osoite": "https://fr.wikipedia.org/wiki/M%C3%A9tro_de_Paris",
+          "haettu": "24.11.2026",
+          "itsenainen": false,
+          "kohdat": [
+            "La première ligne ... est ouverte au public le 19 juillet 1900",
+            "Les édicules sont conçus par l'architecte phare de l'Art nouveau, Hector Guimard"
+          ]
+        }
+      ],
+      "tila_tyyli": "luonnos",
+      "tila_vuosi": "luonnos",
+      "huom": "Tyyli lähteen sanoin: Art Nouveau (sisäänkäynnit, Hector Guimard); en: 'uniform architecture and historical entrances influenced by Art Nouveau'; fr: 'style architectural homogène influencé par l'Art nouveau'. tyylilajitiedosto puuttuu. KOHDE ON VERKKO, EI YKSI RAKENNUS: tarkistettiin Pariisin metron avaus (linja 1, Porte Maillot – Porte de Vincennes, avattu 19.7.1900, rakennus alkoi marraskuussa 1898 en; laki 30.3.1898 fr) ja Guimardin sisäänkäynnit (Art Nouveau; en: 'Eighty-six of his entrances are still in existence' alussa, mutta myöhemmin samassa artikkelissa 'There are 83'; ristiriita en:n sisällä, fr ei anna lukua). Verkko laajeni nopeasti 1920-luvulle (en: ydin valmis 1920-luvulla). Fr: avaus oli tarkoitus Exposition Universellen aikaan (avautui 14.4.1900), linja palveli myös olympialaisia. Vuosi 1898–1900 tarkoittaa linjan 1 rakennusta ja avausta, ei koko verkkoa; en kutsuu entrance-tyyliä 'le style Métro'. Ei itsenäistä toista lähdettä, joten luonnos. Muotokieli: kenttä muotokieli (projektin luokittelu)."
+    }
+  ]
+}
