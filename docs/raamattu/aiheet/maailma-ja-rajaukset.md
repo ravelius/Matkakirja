@@ -12,8 +12,9 @@ SÄÄNNÖT:
 7. Sovelluksen nimi on pelaajalle kaikkialla pelkkä Matkakirja, ilman 3D:tä: kotinäyttö, kauppa, TestFlight, Macin ikkuna ja valikot. [R-1.7]
 8. Peking pysyy poissa kartalta, kunnes omistaja päättää toisin; Puyin nosto ja Kielletyn kaupungin juoksupeli eivät avaa sitä. [R-2.200]
 9. Fokusmoodi on pelin oletus: tietoa, kysymyksiä ja valintoja tulee niukasti kerrallaan, ja kartta nostaa esiin yhden kohteen. [R-2.9]
-10. Minivaltiot: lippu, perustiedot, lyhyt esittely, ei maalehteä. Pääkaupunkien kuvat Commonsista. [R-1.13]
-11. Jerusalemilla ei pääkaupunkipistettä; Israelin kortti mainitsee hallinnon paikan kuten Ramallahin Palestiinalle, ilman kannanottoa. [R-1.13]
+10. Jokaisen maan pääkaupunki on oma kokoelma, ei pysäkki eikä reitti; napautus avaa maakortin. Maa ilman pelikaupunkia näyttää pääkaupunkinsa aina. [R-1.13]
+11. Minivaltiot: lippu, perustiedot, lyhyt esittely, ei maalehteä. Pääkaupunkien kuvat Commonsista. [R-1.13]
+12. Jerusalemilla ei pääkaupunkipistettä; Israelin kortti mainitsee hallinnon paikan kuten Ramallahin Palestiinalle, ilman kannanottoa. [R-1.13]
 
 EI VIKA:
 - Linsseissä ja pääkaupunkipisteissä näkyy koko maailma.
@@ -22,4 +23,4 @@ EI VIKA:
 TEKOTAPA:
 - Poikkeuskohteiden lista ja tila: työlista.
 - Nimen tarkistus kaupassa: tools/testflight/sovellusnimi.py.
-- Pääkaupungit: kaupungit. Linssit: linssit. Tauot: tyolista-ja-karjet.
+- Pääkaupungit: kokoelmat/paakaupungit.json. Linssit: linssit. Tauot: tyolista-ja-karjet.
