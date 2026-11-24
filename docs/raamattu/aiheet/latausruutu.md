@@ -9,6 +9,7 @@ SÄÄNNÖT:
 2b. Odotuksen lyhennys (esirakennus, kävelytarkkuus myöhemmin) päätetään lennon laskuririvin luvuista; toteutus palat LL0a–LL8. Paketin koko: kortti suorituskyky-ja-muisti 12. [P-261123-52] [P-261123-53] [P-261123-54] [P-261123-55]
 3. Kaupungin nimen ja sloganin kirjaimet lentävät ruudulle. [P-261118-19]
 4. Kaupungin nimi on keskellä ruutua kaikilla laitteilla. [P-261118-20]
+5. Saapuminen yhtenä liikkeenä: kuvat tulevat heti, kun zoomaus on valmis, eikä kartta kierrä ennen niitä; kuvina tärkeimpien nähtävyyksien havainnekuvat; lento on jo käynnissä, kun viimeinen kuva häipyy (ei taukoa eikä nykäystä). [P-261124-27]
 
 TARKISTUS:
 - Lennon laskuririvi LL0b: näkyvissä ilmestyneitä, nousuja, piilossa myöhästyneitä ja kesken olevia näkyviä karttapaloja kaikkia 0.
