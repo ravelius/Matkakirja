@@ -1,0 +1,34 @@
+{
+  "images": [
+    {
+      "id": 2821,
+      "file": "pariisi-sinkkikatto-albedo.png",
+      "attempt": 2,
+      "size": [
+        1024,
+        1024
+      ],
+      "sourceIndex": 0,
+      "crop": [
+        57,
+        50,
+        1213,
+        1206
+      ],
+      "qa": "Siniharmaa 1024 px, neljä pystysaumaa 59–61 cm välein. 2 × 2 -toistossa ei näy kovaa reunaviivaa. Pikselihypyn RGB-keskiarvo reunoilla 3,7/255.",
+      "sha256": "ff90c6a5dfe8b45c1a9101b873f5a5c673354bf640701dcf4eed56b5a08360cf",
+      "bytes": 1336853,
+      "nativeSize": [
+        1254,
+        1254
+      ],
+      "generationCalls": 2,
+      "sourceAttemptSHA256": "c018fb2ecaef4069ea5feb4abbf020210065016262a6ab927b2372d0f3b3164a"
+    }
+  ],
+  "sharedPath": "/Users/Shared/Claude/luovutukset/codex-pariisi-sinkkikatto-20261125",
+  "receiptState": "awaiting-recipient",
+  "kkApproval": "not-requested-for-source-handoff",
+  "gameIntegrated": false,
+  "published": false
+}
