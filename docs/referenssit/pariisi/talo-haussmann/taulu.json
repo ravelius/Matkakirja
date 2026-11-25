@@ -270,18 +270,6 @@
       "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m (k5) = 80 px, ≈ 67 px/m; ±20 %; x 380 → 1285 = 905 px"
     },
     {
-      "nimi": "sokkeli (kauppapilarin kivijalusta jalkakäytävän tasolla): korkeus",
-      "arvo": 0.4,
-      "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±35 %; pilarin jalusta näkyy selvästi auton oikealla puolella y ≈ 1107–1143 = 36 px"
-    },
-    {
-      "nimi": "sokkeli (kauppapilarin kivijalusta): ulkonema",
-      "arvo": 0.03,
-      "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±60 %; suuruusluokka; jalustan reuna näkyy vain varjoviivana"
-    },
-    {
       "nimi": "kerroskorkeus: kauppa + välikerros (k1), alaraja",
       "arvo": 4.6,
       "yksikko": "m",
@@ -431,10 +419,10 @@
     "yksikko": "m",
     "vari": {}
   },
-  "hyvaksytty": "",
+  "hyvaksytty": "KK 25.11.2026 klo 13.16: suuruusluokkana, ei tarkkana mittana; viivakuvat seuraavasta taulusta",
   "ei_tiedeta": [
     "julkisivun enimmäiskorkeus (20 m) ja aiempi enimmäiskorkeus (17,55 m): tietosanakirjalähde ei kelpaa, virallista tekstiä (1859 asetus) ei haettu; kuvista ei mitattavissa (katto ja katutaso leikkautuvat)",
-    "sokkeli: vain kauppapilarin jalusta näkyy k5:ssä (±50 %); koko julkisivun kivijalkaa ja sokkelin ulkonemaa verhoavan rustikoinnin kanssa ei näy missään kuvassa k1–k6, joten mitta koskee vain pilarin jalustaa",
+    "sokkeli: Ei tiedetä (ei näy yhdessäkään kuvassa k1–k6); KR käyttää ulkonemaa alle 0,1 m, arvio",
     "kiven ja sinkin todelliset sävyt: valokuvien sää vaihtelee",
     "kaikki ulkonemat ovat suuruusluokkia: kuvat ovat alaviistoja tai suoria, eikä tarkkaa syvyyttä voi mitata ilman sivukuvaa"
   ]

@@ -1,6 +1,6 @@
 # TAULU: pariisi/talo-julkinen-kivitalo — Julkinen kivitalo (1600–1900; esimerkkinä Sainte-Geneviève-kirjasto)
 
-Suoja: vapaa (rakennustyyppi; valokuvien kohde 1850-luvun julkinen rakennus, jonka julkisivut ovat esimerkkejä tyypin osista) · hyväksytty: EI VIELÄ
+Suoja: vapaa (rakennustyyppi; valokuvien kohde 1850-luvun julkinen rakennus, jonka julkisivut ovat esimerkkejä tyypin osista) · hyväksytty: KK 25.11.2026 klo 13.16: suuruusluokkana, ei tarkkana mittana; viivakuvat seuraavasta taulusta (vain osien mitat: kaari-ikkuna, vyölista, päälista)
 
 ## Tuntomerkit
 - yläkerroksessa korkea rivi kaari-ikkunoita, jotka on jaettu pienruutuihin (k1, k2, k3) (30 m, pakollinen)
@@ -50,7 +50,7 @@ Suoja: vapaa (rakennustyyppi; valokuvien kohde 1850-luvun julkinen rakennus, jon
 - lukkokivi: kaarissa ei ole erillistä lukkokiveä, vain pyöreät mitalit; sokkelia ei erotu rustikoidusta alakerrasta; mitta puuttuu
 - mittakaavan hajonta: auto- ja pakettiautovertailut antavat 15 m ± 35 %, ei tarkkaa korkeutta
 - kiven todelliset sävyt: valokuvien valo vaihtelee
-- kerroskorkeudet ja julkisivun korkeus: kuva on yksi 2-kerroksinen kirjasto, kun pelin tyylilaji on 3–5 kerrosta ja 26–34 m leveä; alakerroksen k1- ja k3-mitat eroavat 1,75-kertaisesti (7,2 / 4,1 m), joten mittaa ei anneta; osien mitat (kaari-ikkuna, vyölista, päälista) pätevät
+- kerroskorkeus-rivit: Ei tiedetä — kuva on yksi 2-kerroksinen kirjasto, kun pelin tyylilaji on 3–5 kerrosta ja 26–34 m leveä; alakerroksen k1- ja k3-mitat eroavat 1,75-kertaisesti (7,2 / 4,1 m), joten mittaa ei anneta; osien mitat (kaari-ikkuna, vyölista, päälista) pätevät
 
 ## Pelipaikka
 pelipaikka puuttuu (taulu.json: pelipaikka {lat, lon, suunta, nousu, silma})
