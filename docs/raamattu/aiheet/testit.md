@@ -1,4 +1,4 @@
-# testit · vastuu NS · tarkistettu 24.11.2026
+# testit · vastuu NS · tarkistettu 25.11.2026
 
 TAVOITE: Kone tarkistaa muutokset ennen junaa.
 
@@ -14,7 +14,7 @@ SÄÄNNÖT:
 9. Mittaus kuitataan avatusta raportista; muistiajo todistaa vain, jos loki näyttää korjatun haaran ja kaatumisehdon; kaatunut sarja toistetaan lyhentämättä. [R-9.6] [P-261112-8]
 10. Laiteajo alkaa nimetystä aloituksesta (ei intro) ja päättyy riviin OK/VIKA. [R-9.13]
 11. ENNEN-kuva-ajoja ei ole; esto ajo- ja tehtäväportissa. [P-261120-20]
-12. Mac-ajoja 2 rinnakkain (ma–pe 9–17: 1). Koko sarja tyokalut/testivuoro.sh (2 paikkaa, renice 15), 9–17 vain kerran ennen palautusta; suodatinajo nice 15. [P-261120-16]
+12. Mac-ajoja 2 rinnakkain (ma–pe 9–17: 1; 25.11. 2); yöajot suunnitteilla. Koko sarja tyokalut/testivuoro.sh (2 paikkaa, renice 15), 9–17 vain kerran ennen palautusta; suodatinajo nice 15. [P-261120-16] [P-261125-13]
 13. Ajo tilataan pienimmällä tasolla, joka vastaa kysymykseen (T1 toiminta, T2 liike, T3 ulkoasu, T4 omistajalle); nopeusvartijan rajat ovat estoja, eivät varoituksia. [P-261124-18] [P-261124-19]
 
 EI VIKA:
