@@ -50,6 +50,8 @@ Suoja: vapaa (rakennustyyppi, ei yksittäinen teos; valokuvien kohteet 1800-luvu
 - pilasteri: leveys: 0.9 m — ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m (k5) = 80 px, ≈ 67 px/m; ±20 %; x 350–410 = 60 px
 - pilasteri: kapiteelin korkeus: 0.6 m — ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m (k5) = 80 px, ≈ 67 px/m; ±25 %; kapiteeli y 318–360 = 42 px
 - pilasteri: väli (reunapilastereiden akseliväli): 13.5 m — ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m (k5) = 80 px, ≈ 67 px/m; ±20 %; x 380 → 1285 = 905 px
+- sokkeli (kauppapilarin kivijalusta jalkakäytävän tasolla): korkeus: 0.25 m — ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±50 %; pilarin alaosan vaalea jalusta x 440–520, y 1105–1127 = 22 px; näkyy vain kapeana nauhana jalankulkijoiden ja auton takana, joten arvio on epävarma
+- sokkeli (kauppapilarin kivijalusta): ulkonema: 0.03 m — ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±60 %; suuruusluokka; jalustan reuna näkyy vain varjoviivana
 
 ## Värit
 - kalkkikivijulkisivu (hämärä, tasainen valo): #c9c1b4 — A: otos k1:n seinäpinnoista (pilvinen ilma); k2:ssa auringossa lämpimämpi ja tummempi (#a4a094)
@@ -76,7 +78,7 @@ Suoja: vapaa (rakennustyyppi, ei yksittäinen teos; valokuvien kohteet 1800-luvu
 
 ## Ei tiedetä
 - julkisivun enimmäiskorkeus (20 m) ja aiempi enimmäiskorkeus (17,55 m): tietosanakirjalähde ei kelpaa, virallista tekstiä (1859 asetus) ei haettu; kuvista ei mitattavissa (katto ja katutaso leikkautuvat)
-- sokkeli (ulkonema, korkeus): katutaso on kaikissa kuvissa k1–k6 kauppojen, ajoportin tai autojen peitossa, joten kivijalkaa ei näy; ei mitata
+- sokkeli: vain kauppapilarin jalusta näkyy k5:ssä (±50 %); koko julkisivun kivijalkaa ja sokkelin ulkonemaa verhoavan rustikoinnin kanssa ei näy missään kuvassa k1–k6, joten mitta koskee vain pilarin jalustaa
 - kiven ja sinkin todelliset sävyt: valokuvien sää vaihtelee
 - kaikki ulkonemat ovat suuruusluokkia: kuvat ovat alaviistoja tai suoria, eikä tarkkaa syvyyttä voi mitata ilman sivukuvaa
 

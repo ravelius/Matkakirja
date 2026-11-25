@@ -268,6 +268,18 @@
       "arvo": 13.5,
       "yksikko": "m",
       "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m (k5) = 80 px, ≈ 67 px/m; ±20 %; x 380 → 1285 = 905 px"
+    },
+    {
+      "nimi": "sokkeli (kauppapilarin kivijalusta jalkakäytävän tasolla): korkeus",
+      "arvo": 0.25,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±50 %; pilarin alaosan vaalea jalusta x 440–520, y 1105–1127 = 22 px; näkyy vain kapeana nauhana jalankulkijoiden ja auton takana, joten arvio on epävarma"
+    },
+    {
+      "nimi": "sokkeli (kauppapilarin kivijalusta): ulkonema",
+      "arvo": 0.03,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±60 %; suuruusluokka; jalustan reuna näkyy vain varjoviivana"
     }
   ],
   "varit": [
@@ -416,7 +428,7 @@
   "hyvaksytty": "",
   "ei_tiedeta": [
     "julkisivun enimmäiskorkeus (20 m) ja aiempi enimmäiskorkeus (17,55 m): tietosanakirjalähde ei kelpaa, virallista tekstiä (1859 asetus) ei haettu; kuvista ei mitattavissa (katto ja katutaso leikkautuvat)",
-    "sokkeli (ulkonema, korkeus): katutaso on kaikissa kuvissa k1–k6 kauppojen, ajoportin tai autojen peitossa, joten kivijalkaa ei näy; ei mitata",
+    "sokkeli: vain kauppapilarin jalusta näkyy k5:ssä (±50 %); koko julkisivun kivijalkaa ja sokkelin ulkonemaa verhoavan rustikoinnin kanssa ei näy missään kuvassa k1–k6, joten mitta koskee vain pilarin jalustaa",
     "kiven ja sinkin todelliset sävyt: valokuvien sää vaihtelee",
     "kaikki ulkonemat ovat suuruusluokkia: kuvat ovat alaviistoja tai suoria, eikä tarkkaa syvyyttä voi mitata ilman sivukuvaa"
   ]
