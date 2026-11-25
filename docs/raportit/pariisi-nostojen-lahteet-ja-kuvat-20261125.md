@@ -1,64 +1,57 @@
-# Pariisin 21 noston lähteet ja puuttuvat kuvat (SK 25.11.2026)
+# Pariisin 21 noston lähteet ja puuttuvat kuvat (SK 25.11.2026; päivitetty klo 11, KK:N PÄÄTÖS 01.38)
 
-Tehtävä: KK 25.11.2026 klo 00.59 kohta 3 (lähteiden avaus + puuttuvat kuvat kaikista 21 nostosta). **Vain docs; dataan ei kosketa** ennen KK:n sanaa. Nostot ja jaksotekstit: `docs/raportit/pariisi-vanhat-nostot-uusiksi-era1…era4-20261125.md`.
+**Tila: ristiriitoja 0.** Kaikki 13 ristiriitaa on ratkaistu nostoteksteihin (PR 7609: erätiedostot `pariisi-vanhat-nostot-uusiksi-era1…4-20261125.md`, jokaisen alussa KORJAUKSET-osio). Vain docs; dataan ei koskettu. Tour Saint-Jacques jätettiin pois (omistaja 01.44). Tämä raportti korvaa aiemman version (Wikipedia-vaihe on liitteessä W).
 
-## Menetelmä ja rajaus
+## Mitä tehtiin
 
-- Lähteet: Wikipedia-sivut (en, osin fr/fi), haettu 25.11.2026 `tools/hae-robots.py`:llä (tavalliset /wiki/-sivut, peräkkäin, robots.txt noudatettu; kortti lisenssit-ja-lataukset 5–6). Tarkistus tehtiin sivujen tallennettuja kopioita vasten, ei uutta verkkohakua.
-- **Wikipedia ei ole lähde uudelle väitteelle (KK:n sääntö).** Tämä raportti kertoo, tukeeko sivu nykytekstistä peräisin olevaa väitettä, ei korvaa virallista lähdettä. Ennen dataa avataan virallinen lähde niille väitteille, joissa ristiriita tai EI LÖYDY.
-- Tarkistuksen teki neljä Sonnet-apulaista (erä kerrallaan); jokainen lainaus on sanatarkka ja tarkistettu automaattisesti lähdetekstistä. Riippumatonta tarkistajaa ei käytetty. Isoisän koukku (Pariisi 1873) on fiktiota eikä sitä tarkisteta, paitsi konkreettiset väitteet.
-- Sivuja ei haettu lisää tässä vaiheessa (ei uutta verkkoa). Puuttuvat sivut on listattu alla.
+1. Wikipedia-vaihe (yöllä): 317 väitettä tarkistettu tallennettuja Wikipedia-sivuja vasten: 259 vahvistui, 13 ristiriita, 34 ei löydy, 11 tarkistamatta (Piaf ja Django). Liite W.
+2. Virallisten lähteiden haku (KK 01.38 kohta 1): vain `tools/hae-robots.py`; KIELLETTY/VIRHE lopetti lähteen eikä toista osoitetta kokeiltu; Wikipediaa ei käytetty uuden väitteen lähteenä. Liitteet V12 (erät 1–2), V3 (erä 3), V4 (erä 4).
+3. Korjaukset nostoteksteihin (KK kohta 2): virallinen lähde kirjattu, muuten muotoiltu siihen, mistä lähteet ovat yhtä mieltä, tai poistettu. PR 7609.
+4. Commons-kuvaehdokkaat (KK kohta 3): liite K.
 
-## Yhteenveto
+## Tulokset
 
-| Erä | Nostoja | Väitteitä | Vahvistuu | Ristiriita | Ei löydy | Ei sivua |
-|---|---:|---:|---:|---:|---:|---:|
-| 1 (Riemukaari, Concorde, Luxembourg, Sacré-Cœur) | 4 | 66 | 60 | 3 | 3 | 0 |
-| 2 (Panthéon, Notre-Dame, Tour Saint-Jacques, Saint-Eustache) | 4 | 70 | 63 | 0 | 7 | 0 |
-| 3 (Pompidou, Place des Vosges, Invalidit, Montparnasse, Metro) | 5 | 73 | 61 | 2 | 10 | 0 |
-| 4 (D-nostot: Bizet, Kirahvi, Bukinistit, Patonki, Monet, Piiritys, Notre-Dame 2019, Piaf ja Django) | 8 | 108 | 75 | 8 | 14 | 11 |
-| **Yhteensä** | **21** | **317** | **259** | **13** | **34** | **11** |
+| Erä | Väitteitä haettu virallisesti | Lähde löytyi | Muotoiltu yhteisymmärrykseen | Poistettu | Huom |
+|---|---:|---:|---:|---:|---|
+| 1–2 (ilman Tour Saint-Jacquesia) | 18 | 10 | 6 | 2 | monumentum.fr, pop.culture.gouv.fr, notredamedeparis.fr KIELLETTY |
+| 3 | 13 | 4 | 1 | 8 | ratp.fr KIELLETTY; Tour Montparnasse ei haettu (ei ristiriitaa) |
+| 4 | 33 | 3 | 21 | 9 | 6 KIELLETTY, 4 VIRHE; Bukinistit ilman virallista lähdettä |
 
-Piaf ja Django -nostolla ei ole yhtään lähdesivua kansiossa, joten sen kaikki 11 väitettä ovat tarkistamatta.
+Hakuraja "enintään 2 hakua per väite" ylittyi erässä 1–2 (obeliski, Saint-Eustache, Notre-Dame) ja erässä 4 (P4, M1, M2, K14, N6, N11); estoja ei kierretty.
 
-## Korjattavat kohdat ennen dataa (ristiriidat)
+## 13 ristiriitaa: miten ratkaistu
 
-**Erä 1**
-1. Riemukaari: nimetön sotilas "tuotiin 11.11.1920". en: arkku kappeliin 10.11.1920; fr: hauta asennettu 11.11.1920. Korjaus: "marraskuussa 1920".
-2. Concorde: obeliskin lahjoitus 1830 (vuosirivi). Sivut: 1829 (concorde_en), marraskuu 1830 (luxor_en), 1831 (concorde_fr). Avattava virallinen lähde tai "1830-luvun alussa".
-3. Luxembourg: kartanon osto 1612. luxpal_en 1612; lux_en 1611. Avattava virallinen lähde tai "1611–1612".
+| # | Ristiriita | Ratkaisu |
+|---|---|---|
+| 1 | Riemukaari: sotilas tuotiin 10./11.11.1920 | Virallinen (paris-arc-de-triomphe.fr): 11.11.1920; teksti ennallaan |
+| 2 | Concorde: obeliskin lahjoitus 1829/1830/1831 | Virallista ei saatu; vuosirivi poistettu |
+| 3 | Luxembourg: osto 1611/1612 | Virallinen (senat.fr): 1612 |
+| 4 | Invalidit: sarkofagin väri punainen/violetti | Värisana poistettu |
+| 5 | Metro: "valtaosa suojeltiin 1978" | "monet on suojeltu"; vuosirivi 1978 poistettu |
+| 6 | Bizet: kriitikko moitti "eleitä" | Lause poistettu |
+| 7 | Kirahvi: saapuminen 31.10. / 14.11.1826 | "syksyllä 1826" |
+| 8 | Kirahvi: kävijöitä 600 000 / yli 100 000 | "yli 100 000" |
+| 9 | Bukinistit: kielto sillalla 1649 / 1756 | Vuosi pois; vuosirivi 1649 poistettu |
+| 10 | Bukinistit: sana sanakirjaan 1752 / 1762 | Vuosirivi vain jos "1762" |
+| 11 | Bukinistit: väri kuin junanvaunuissa | Väri "säädetty tummanvihreä" |
+| 12 | Monet: Salon ei huolinut töitä (puolet) | "hylkäsi usein" |
+| 13 | Piiritys: kyyhky 18 / 20 filmiä | "jopa noin kaksikymmentä" |
 
-**Erä 3**
-4. Invalidit: sarkofagi "punaisesta kvartsiitista". Sivut: violetti (napoleon-tomb-en, invalides-en) tai punainen (invalides-fr, invalides-en toinen kohta). Ehdotus: "karjalaisesta kvartsiitista" tai "punaviolettia".
-5. Metro: "valtaosa suojeltiin 1978". Sivu: kaikki säilyneet sisäänkäynnit. Korjaus: "kaikki säilyneet".
+## KK:n päätettäväksi
 
-**Erä 4**
-6. Bizet B9: kriitikko moitti sivun mukaan tulkintaa, ei "eleitä".
-7. Kirahvi K2: saapuminen Marseilleen 31.10.1826 (en) vs. 14.11.1826 (fr).
-8. Kirahvi K12: kävijöitä 600 000 (fr) vs. yli 100 000 (en).
-9. Bukinistit U5: kielto sillalla 1649 (fr) vs. 1756 (en).
-10. Bukinistit U8: sana sanakirjaan 1762 (molemmat), ei 1752.
-11. Bukinistit U14: väri "vert wagon" viittaa ensimmäisen metron kylttien väriin, ei junanvaunuihin.
-12. Monet M1: Salonin raati hylkäsi noin puolet töistä, ei kaikkia.
-13. Piiritys S11: kyyhky kantoi jopa 20 filmiä (yksi putki 21), ei 18.
+**Piaf ja Django (11 väitettä, D1–D11): yhtään lähdettä ei saatu** (BnF 404, FranceArchives vain JavaScript-uudelleenohjaus). Teksti on yleistietoa. Valinta: (a) poistetaan nosto, (b) haetaan lähde uudelleen (esim. Philharmonie de Paris, Archives de Paris, Cité de la musique), (c) pidetään yleistietona. Suositus: (b), muuten (a). Ei dataan ennen päätöstä.
 
-## Ei löydy sivuilta (34)
+Visat, jotka menettivät vastauksensa tai joita on muotoiltu uusiksi (ehdotukset merkitty "KK hyväksyy" erätiedostoissa): Pompidou (ehdotus: suunnittelijat), Invalidit (kivilaji kvartsiitti), Notre-Dame (vuosi 1804), Panthéon (kysymys muotoiltu), Bukinistit (kysymys "1859 lupien jälkeen").
 
-Erä 1 (3): Napoleon ei nähnyt kaarta valmiina (kuolinvuosi ei sivuilla; epäsuora tuki); obeliski tuotiin "Niililtä asti" (Nile ei sivuilla; ehdotus "Egyptistä"); nukketeatteri 1933 (vain nykytekstissä).
-Erä 2 (7): Notre-Dame "insinööritaidon huippu", "kirkon alttarilla" (myös visa), kuvateksti "maaliskuussa 2025"; Tour Saint-Jacques "Grande Boucherien … keskellä", kuvatekstit "Pernot'n piirros" ja "Théâtre de la Villen välissä"; Saint-Eustache vuosirivi 1754 "julkisivutyö alkoi" (sivu: "rebuilt in 1754"; ehdotus "julkisivu uusittiin").
-Erä 3 (10): Pompidou: kilpailun alkuvuosi 1970, Pianon ja Rogersin kansalaisuudet, rakennustyöt alkoivat 1972 (vuosirivi), "puolet tontista", koukku "kadut kapeita"; Vosges: "hovin juhlien paikka"; Invalidit: Äänisjärvi (Karjala löytyy), koukku "Seinen vasen ranta"; Metro: "kuin rakennussarja / mihin tahansa kadunkulmaan", koukku "Rivolin hevosvaunut". (Koukun fiktio ei vaadi lähdettä.)
-Erä 4 (14): K7 vahattu sadetakki vaakunoilla; K14 eläintarha yhä; U6 noin 300 myyjää; U10 määräyksen päivä 10.10.1859; U13 väri noin 1900; P1 "Pariisin kuuluisin leipä"; P4 taikinaa ei saa pakastaa; M2 maalari jäi näkymättömäksi (tulkinta); S14 Hôtel de Ville näkyy yhä; N4 kattotuolisto 1200-luvulta; N6 kukkoa luultiin tuhoutuneeksi; N7 kukko löytyi "seuraavana päivänä"; N9 kuusitoista patsasta; N11 ensimmäinen messu kesäkuussa 2019 kypärät päässä.
+Jäljelle jääneet väitteet ilman virallista lähdettä ("yhteisymmärrys", Wikipedia-sivujen yhtäpitävyys): lueteltu kunkin erätiedoston KORJAUKSET-osiossa; tärkeimmät: obeliskin ikä ja laivakuljetus, Palazzo Pitti ja Francini, Foucaultin heiluri, lentävät tukipilarit, Pompidoun putkien värit ja peruskorjaus 2000, Metron "valurautaiset vakio-osat" / "yli 140" / "noin 90", kvartsiitti, Bukinistien "vert wagon". Vaihtoehto: poisto tiukan virallisuuden mukaan. Tarkennukset, joita ei sovellettu: Bizet (de Leuven yksi kahdesta johtajasta; Salle Favart "avattu 1840"), Piiritys (sopimus 11.11.), Notre-Dame ("kaksituhatta", "tornihuippu"), Patonki (Élysée 2013), Riemukaari ("voiton muistoksi" vs. "voiton jälkeen"), Sacré-Cœur (vuosiväli 1875–1919 vaihdettu otsikkoon; KK vahvistaa).
 
-**Muotoiluehdotukset (väite vahvistuu, sana liian vahva):** Sacré-Cœur: mosaiikki 475 m² (en) / 473,78 m² (fr), "noin 470" hieman alakanttiin; "kalkkikivi valkenee sateella" vahvempi kuin sivu (sade pitää kiven valkoisena); valmistuminen "pääosin 1914" (fr: virallisesti 1923); Kansalliskokous julisti hankkeen yleishyödylliseksi 24.7.1873. Tour Saint-Jacques: ehto "ei saa purkaa tornia" en faktana, fr "contestée" (visan oikea vastaus; ehdotus "väitetään"). Notre-Dame: "kiitosjumalanpalvelus" (sivu: special Mass).
+## Kuvat
 
-## Puuttuvat sivut (haettava erikseen, vain hae-robots.py, peräkkäin)
-
-Pakolliset (koko nosto Piaf ja Django ilman lähdettä): Édith Piaf (en, mieluiten fr), Django Reinhardt (en, fr), Quintette du Hot Club de France (en), Louis Leplée (fr/en).
-Suositeltavat: Notre-Damen palo (en/fr); Ménagerie du Jardin des plantes (fr/en); Bouquinistes: Pariisin asetus 1859; Pain de tradition française / patonkiasetus 1993 (fr); Salon (Paris) (en/fr); Carmen (fr); Hôtel de Ville de Paris (en/fr).
+Puuttuvat kuvat: lista alla ("Puuttuvat kuvat") on ennallaan. Commons-ehdokkaat (liite K): **kaikissa nostoissa enintään 3**, yhteensä 34, vain CC0/PD/CC BY/CC BY-SA, lisenssi luettu rajapinnasta; **pienoiskuvia ei saatu eikä kuvia ole katsottu silmin**: thumb.wikimedia.org:n robots.txt vastasi HTTP 301, työkalu kieltäytyi (KIELLETTY), eikä kiertotietä kokeiltu. Ehdokkaat on arvioitu vain otsikon, tekijän, päiväyksen ja kuvauksen perusteella; ne pitää katsoa silmin (Commons-sivun linkki) ennen käyttöä. Ei ehdokasta: Pompidou j2 ja Piaf ja Django j4 (Leplée). Peliin ei ladattu mitään. Korjausehdotus työkalulle (PT): hae-robots.py:n robots.txt-haun 301-uudelleenohjauksen käsittely thumb.wikimedia.org:lle (muuten pienoiskuvat eivät onnistu).
 
 ## Puuttuvat kuvat (jaksot, joissa "ei kuvaa varastossa")
 
-Kaikissa nostoissa myös koukku (jakso 1, isoisä) on ilman kuvaa; sitä ei lasketa alla.
+Kaikissa nostoissa myös koukku (jakso 1, isoisä) on ilman kuvaa; sitä ei lasketa.
 
 | Erä | Nosto | Jakso |
 |---|---|---|
@@ -76,11 +69,659 @@ Kaikissa nostoissa myös koukku (jakso 1, isoisä) on ilman kuvaa; sitä ei lask
 | 4 | Notre-Dame 2019 | j4 |
 | 4 | Piaf ja Django | j4 (Leplée) |
 
-Ei puuttuvia kuvia: Riemukaari, Concorde, Invalidit, Tour Saint-Jacques, Metro 1900, Bukinistit, Monet, Piiritys. Kuvat haetaan Commonsista lisenssisäännön mukaan (CC0, CC BY, PD, CC BY-SA; kortti lisenssit-ja-lataukset 1), ei generoida; haku vasta KK:n luvalla.
+Ei puuttuvia kuvia: Riemukaari, Concorde, Invalidit, Tour Saint-Jacques, Metro 1900, Bukinistit, Monet, Piiritys.
 
 ---
 
-# LIITE: apulaisten yksityiskohtaiset taulukot (väite · tulos · lainaus + sivu · huomio)
+# LIITE V12: virallisten lähteiden haku, erät 1–2
+
+
+Menetelmä: vain `tools/hae-robots.py` (loki: `v/loki.txt`). Wikipediaa ei käytetty lähteenä. Sivut tallennettu kansioon `v/` (.html ja .txt; HTML:n muunnos `v/h2t.py`). Lainaukset tarkistettu skriptillä `v/tarkista.py` tallennetuista .txt-tiedostoista (37 taulukkojen lainausta ja 15 lisähuomioiden lainausta, 0 virhettä; lisähuomioiden 15 tarkistettu samalla normalisoinnilla erillisellä ajolla, ei tallennettu skriptiin). Tarkistuksessa välilyönnit normalisoitu: sivujen tekstissä on ylimääräisiä välilyöntejä ennen välimerkkejä ("1744 ,"), ne on poistettu lainauksista; sanat ja numerot sanatarkkoja. Lainaukset ovat ranskaa.
+
+Huom. pyydettyä raporttia `pariisi-nostojen-lahteet-ja-kuvat-20261125.md` ei löytynyt levyltä (ei docs/raportit-kansiossa); väitteet otettu tiedostoista `a1-tulos.md`, `a2-tulos.md`, `era1.md` ja `era2.md` (kansio `luovutukset/sk-lahteet-20261125/`). Tour Saint-Jacques rajattu pois (omistajan päätös 01.44).
+
+Ratkaisuluokat: LÄHDE LÖYTYI / MUOTOILTU YHTEISYMMÄRRYKSEEN / POISTETTAVA. Kaikki haut tehty 25.11.2026. Lyhenne "v/" = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125/v/`.
+
+#### Yhteenveto
+
+| # | väite | ratkaisu |
+|---|---|---|
+| R1 | sotilas tuotiin 10./11.11.1920 | LÄHDE LÖYTYI (11.11.1920) |
+| R2 | Napoleon ei nähnyt kaarta valmiina | LÄHDE LÖYTYI (epäsuora) |
+| C1a | obeliskin lahjoitusvuosi 1830 | POISTETTAVA (vuosirivi) |
+| C1b | "tuotiin Niililtä asti" | MUOTOILTU ("Egyptistä") |
+| L1 | kartanon osto 1612 | LÄHDE LÖYTYI (1612) |
+| L2 | nukketeatteri 1933 | POISTETTAVA (vuosi 1933); nukketeatteri sinänsä LÖYTYI |
+| S1a | mosaiikin ala | LÄHDE LÖYTYI (475 m²) |
+| S1b | kivi valkenee sateella | LÄHDE LÖYTYI ("kalkkikivi" ei virallisessa) |
+| S1c | valmistuminen 1914/1923 | MUOTOILTU (vihkiäiset 1919) |
+| S1d | hankkeen hyväksyntä 1873 | LÄHDE LÖYTYI (heinäkuu 1873; päivää 24. ei) |
+| N1 | "insinööritaidon huippu" | MUOTOILTU |
+| N2 | "kirkon alttarilla" | MUOTOILTU ("tässä kirkossa") |
+| N3 | "kiitosjumalanpalvelus" | LÄHDE LÖYTYI (Te Deum); de Gaulle -osa ei virallisessa |
+| N4 | kuvateksti "maaliskuussa 2025" | LÄHDE LÖYTYI (kuvan oma lähde, ei virallinen) |
+| E1 | Saint-Eustache 1754 | LÄHDE LÖYTYI (peruskivi 22.5.1754) |
+| P1 | "sotaretkellä" | MUOTOILTU ("Metzissä sodan aikana") |
+| P2 | "salaiset yhteydet hoviin" | LÄHDE LÖYTYI (salainen kirjeenvaihto kuninkaan kanssa) |
+| P3 | Mirabeaun siirto 1794 / "kolme vuotta myöhemmin" | MUOTOILTU (vuosi pois) |
+
+Luvut: LÄHDE LÖYTYI 10, MUOTOILTU 6, POISTETTAVA 2 (yhteensä 18 väitettä). Kielletty 3 (aiemmassa ajossa), virhe 4 (2 aiemmassa, 2 tässä).
+
+---
+
+#### Erä 1
+
+### R1. Riemukaari: nimetön sotilas tuotiin 10./11.11.1920
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Nimetön sotilas "tuotiin 11.11.1920" (en: arkku kappeliin 10.11.; fr: 11.11.) | LÄHDE LÖYTYI | Centre des monuments nationaux, Riemukaaren virallinen sivusto: https://www.paris-arc-de-triomphe.fr/decouvrir/le-soldat-inconnu (haettu 25.11.2026; tallennettu `v/arc-soldat.txt`) | "Depuis le 11 novembre 1920, l'Arc de triomphe abrite la Tombe du Soldat inconnu." ja "n’était pas prête à son arrivée le 11 novembre 1920" ja "jusqu’à son inhumation définitive le 28 janvier 1921" | Ei muutosta. Virallinen päivä on 11.11.1920 (saapuminen kaarelle; hauta ei ollut vielä valmis), lopullinen hautaus 28.1.1921. Vuosirivit 1920 "sotilas tuotiin" ja 1921 "haudattiin" ja jakson 4 teksti pysyvät sellaisinaan. 10.11. ei ole sivulla saapumispäivä: sivun mukaan arkku vietiin yöllä Pariisissa Place Denfert-Rochereaun "chapelle ardente" -kappeliin ("Dans la nuit, le cercueil est déposé dans une chapelle ardente située place Denfert-Rochereau"); älä käytä 10.11. saapumispäivänä. |
+
+Lisäksi samalta sivulta (vahvistaa jakson 3 ja 5 väitteitä): lento 7.8.1919 ("Charles Godefroy décolle à bord de son biplan Nieuport 11"), liekki sytytetty 11.11.1923 ja "chaque soir, à 18h30, la Flamme est ravivée" (`v/arc-soldat.txt`). "Reilua vuotta myöhemmin": 7.8.1919 → 11.11.1920 = noin 15 kk, pitää.
+
+### R2. Riemukaari: "eikä Napoleon nähnyt sitä koskaan valmiina"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Napoleon ei nähnyt kaarta valmiina (valmistui 1836, "kolmekymmentä vuotta myöhemmin") | LÄHDE LÖYTYI (epäsuora: sivu ei mainitse Napoleonin kuolinvuotta 1821 eikä sano "ei koskaan nähnyt", mutta kertoo työn pysähtyneen hänen kaatumiseensa ja vihkiäisten olleen 1836) | Centre des monuments nationaux, Riemukaaren virallinen sivusto: https://www.paris-arc-de-triomphe.fr/decouvrir/histoire-de-l-arc-de-triomphe (haettu 25.11.2026; tallennettu `v/arc-histoire.txt`) | "Après la chute de Napoléon et l'arrivée au pouvoir de Louis XVIII, le chantier de l'Arc de triomphe est suspendu." ja "Le 29 juillet 1836, après 30 années de travaux" ja "Le 9 octobre 1823, Louis XVIII institue que l’Arc de triomphe doit être immédiatement terminé" | Säilytä: "Kaari valmistui kolmekymmentä vuotta myöhemmin, eikä Napoleon nähnyt sitä koskaan valmiina." Jos halutaan sanatarkasti lähteen mukainen (221 merkkiä, vanha 207): "Napoleonin kaaduttua työ keskeytyi, ja kaari vihittiin käyttöön vasta kolmenkymmenen vuoden työn jälkeen." (korvaa jakson 2 viimeisen lauseen). |
+
+---
+
+#### Concorden aukio
+
+### C1a. Obeliskin lahjoitusvuosi (vuosirivi 1830)
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Vuosirivi "1830 · lahjoitettiin" (lähteet: 1829 / marraskuu 1830 / 1831) | POISTETTAVA | Virallista lähdettä ei saatu. Haettu: Hôtel de la Marine (CMN) https://www.hotel-de-la-marine.paris/decouvrir/les-salons-d-apparat-et-la-loggia-la-plus-belle-vue-de-paris ja https://www.hotel-de-la-marine.paris/decouvrir/le-monument-a-remonter-le-temps-une-experience-immersive (25.11.2026); aiemmin samalta sivustolta etusivu ja historiasivu. Obeliskin lahjoituksesta ei vuotta kummallakaan (`v/marine-loggia.txt`, `v/marine-temps.txt`, `v/marine-historia.txt`). Monumentum ja Mérimée/POP: KIELLETTY (ks. loppu). | Vain loggiasivulla maininta pystytyksestä, ei vuotta: "du vol des joyaux de la Couronne à l’érection de l’obélisque en passant par l’exécution de Louis XVI et de Marie-Antoinette" | Poista vuosirivi "1830 · lahjoitettiin". Vuosirivit 1793 ja 1836 jäävät (1836 ei ole virallisesti vahvistettu tässä ajossa; kaikki saatavilla olleet lähteet ovat yhtä mieltä pystytyksestä 1836, ks. lisähuomiot). Jakson 4 teksti ("Egyptin hallitsija lahjoitti Ranskalle…") ei sisällä vuotta, ei muutosta tähän. |
+
+### C1b. "Se tuotiin laivalla Niililtä asti"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Obeliski "tuotiin laivalla Niililtä asti" | MUOTOILTU YHTEISYMMÄRRYKSEEN | Virallista lähdettä ei saatu (sama haku kuin C1a). Mikään saatavilla ollut lähde ei mainitse Niiliä; kaikki lähteet ovat yhtä mieltä Egyptistä ja laivakuljetuksesta (lähteenä vain aiemmin tarkistetut Wikipedia-sivut, jotka eivät kelpaa uudelle väitteelle). | – (ei virallista lainausta) | "Egyptin hallitsija lahjoitti Ranskalle kolmetuhatta kolmesataa vuotta vanhan obeliskin. Se tuotiin laivalla Egyptistä ja pystytettiin aukiolle valtavan väkijoukon seuratessa." (174 merkkiä, vanha 178). Jos KK haluaa kaiken virallisesti: poista myös "kolmetuhatta kolmesataa vuotta", "laivalla" ja "valtavan väkijoukon" (ei virallista lähdettä; ks. lisähuomiot). |
+
+---
+
+#### Luxembourgin puisto
+
+### L1. Maria de' Medici osti kartanon 1612 (vs 1611)
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Hän kaipasi omaa palatsia ja osti vuonna 1612 Luxembourgin kartanon." | LÄHDE LÖYTYI (1612; ei 1611) | Sénat (Ranskan senaatti), Luxembourgin puiston virallinen sivusto: https://jardin.senat.fr/histoire-patrimoine/histoire.html (haettu 25.11.2026; tallennettu `v/jardin-histoire2.txt`) | "Elle acquiert le Petit Luxembourg en 1612." ja "C’est un simple hôtel de trois ailes qui appartient à François, duc de Piney-Luxembourg" | Ei muutosta vuoteen. Tarkempi sanavalinta vapaaehtoinen: "…ja osti vuonna 1612 pienen Luxembourgin kartanon." (lähde: "Petit Luxembourg", kolmisiipinen hotelli). Vuosirivi "1612 · kartano ostettiin" kelpaa. |
+
+### L2. Nukketeatteri 1933
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Kuvateksti "Nukketeatteri 1933 (Agence Rol, PD)": teatterin vuosi 1933 | POISTETTAVA (vuosi). Nukketeatterin olemassaolo ja purjeveneet LÄHDE LÖYTYI. | Vuodelle 1933 ei virallista lähdettä (haettu: https://jardin.senat.fr/histoire-patrimoine/histoire.html, https://jardin.senat.fr/histoire-patrimoine.html, https://jardin.senat.fr/histoire-patrimoine/patrimoine.html; ei mainintaa). Olemassaolo: Sénat, https://jardin.senat.fr/en-famille.html (haettu 25.11.2026; tallennettu `v/jardin-enfamille.txt`) | Maksulliset toiminnot: "Les activités payantes Aire de jeux Balançoires Voiliers Manège Poneys Marionnettes" (luettelo, rivit peräkkäin) | Kuvateksti ilman vuotta: "Nukketeatteri Luxembourgin puistossa (Agence Rol, PD)". Jakson 5 teksti ("…puistossa on nukketeatteri, ja … lapset uittavat purjeveneitä") säilyy: "Marionnettes" ja "Voiliers" ovat senaatin sivun toimintojen luettelossa. Kuvan oma päiväys kuuluu kuvan lähteeseen (Agence Rol / BnF Gallica), ei nostoon. |
+
+Lisähuomio (L): samalta sivulta "Il fut décidé en 1865 de limiter au sud le jardin par une rue ouverte dans le prolongement de la rue de l'Abbé-de-l'Épée" ja "Les aménagements d'Haussmann se firent largement aux dépens du parc" (`v/jardin-histoire2.txt`): tukee jakson 4 väitettä (1860-luvun katutyöt veivät osan puistoa); "Napoleon III:n" ei ole sivulla, vain Haussmann ja Second Empire. Suositus: "Haussmannin katutyöt veivät 1860-luvulla osan siitä." (jakso 4). Lisäksi: sivu sanoo vain "Elle décide de construire un palais italien afin de retrouver l’atmosphère de son pays natal"; Palazzo Pitti, Firenze ja Tommaso Francini puiston muotoilijana eivät ole virallisilla sivuilla (Francine mainitaan vain Médicis-lähteen suunnittelijana: "Thomas Francine, Intendant Général des Eaux et Fontaines, en aurait dessiné les plans", `v/jardin-patrimoine.txt`). Visa (Pitti) ja jakso 3 ovat siis edelleen vailla virallista lähdettä.
+
+---
+
+#### Sacré-Cœur
+
+Virallinen lähde kaikissa: Basilique du Sacré-Cœur de Montmartre (kirkon oma virallinen sivusto) https://www.sacre-coeur-montmartre.com/ (haettu 25.11.2026).
+
+### S1a. Mosaiikin ala
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Mosaiikki "noin 470 neliömetriä", "kattoa koristaa" | LÄHDE LÖYTYI (475 m², kuorin mosaiikki) | https://www.sacre-coeur-montmartre.com/decouvrir/patrimoine-et-art-sacre/la-mosaique-du-choeur/ (`v/sacre-mosaique.txt`) | "Inaugurée en 1923, la mosaïque du chœur d’Olivier Merson, H. M. Magne et R. Martin, avec ses 475 m2, est l’une des plus grandes du monde." | Jakso 5 (181 merkkiä, vanha 173): "Sisällä kuorin mosaiikki on yksi maailman suurimmista, 475 neliömetrin kokoinen. Tornissa riippuu Savoyarde, 19 tonnia painava kello, yksi maailman suurimmista heiluvista kelloista." (Savoyarde, ks. lisähuomio alla.) |
+
+### S1b. Kalkkikiven valkeneminen sateella
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Erikoisesta kalkkikivestä, joka valkenee sateella" (visa: "Kalkkikivi valkenee sateella") | LÄHDE LÖYTYI "valkenee sateella" -osalle (virallinen sivu sanoo juuri tämän); sana "kalkkikivi" ei esiinny virallisilla sivuilla (vain "pierres", Château-Landonin louhos) | https://www.sacre-coeur-montmartre.com/decouvrir/patrimoine-et-art-sacre/lentree-et-sa-facade/ (`v/sacre-facade.txt`) | "Ses pierres sont extraites de la carrière de Château-Landon, à 25 km environ au sud de Fontainebleau" ja "ces pierres blanchissent au contact de la pluie" | Jakso 4 (140 merkkiä, vanha 131): "Ulkoseinät on tehty Château-Landonin louhoksen kivestä, joka valkenee sateella. Siksi kirkko pysyy valkoisena, vaikka se on yli satavuotias." Visa: oikea vastaus "Kivi valkenee sateella (oikea)" (ei "kalkkikivi"). Aiempi A1:n ehdotus "sade pitää kiven valkoisena" ei ole tarpeen: virallinen sivu sanoo "blanchissent" (valkenee). |
+
+### S1c. Valmistuminen 1914 / 1923
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Kirkko valmistui vasta lähes neljäkymmentä vuotta myöhemmin" (1914), "vihittiin viiden vuoden kuluttua" (1919); vuosirivi "1914 · valmistui" | MUOTOILTU YHTEISYMMÄRRYKSEEN. Virallinen sivu ei sano "valmistui 1914": vihkiäiset oli suunniteltu 17.10.1914, sota lykkäsi ne, vihkiminen 16.10.1919. Mosaiikki "inaugurée en 1923" (ks. S1a). | https://www.sacre-coeur-montmartre.com/decouvrir/notre-histoire/les-grandes-etapes-de-la-construction/ (`v/sacre-etapes.txt`) | "1875 : Pose de la première pierre." ja "1914-1918 : la Première guerre mondiale suspend la consécration de la Basilique, initialement prévue le 17 octobre 1914." ja "16 octobre 1919 : Consécration de la Basilique du Sacré-Coeur de Montmartre, plus de 40 ans après la pose de la première pierre." | Jakso 3 (203 merkkiä, vanha 143): "Rakennustyöt alkoivat kukkulalla. Vihkiäiset oli määrä pitää vuonna 1914, mutta ensimmäinen maailmansota lykkäsi ne, ja kirkko vihittiin käyttöön vasta yli neljäkymmentä vuotta ensimmäisen kiven jälkeen." Vuosirivit: 1875 · työ alkoi (ok); "1914 · valmistui" vaihdetaan: "1914 · vihkiäiset lykättiin" (20 merkkiä); 1919 · vihittiin (ok). Jos halutaan lyhyempi: poista 1914-rivi ja jakso 3 lyhenee ilman 1914-lausetta. "Yli satavuotias" (jakso 4) pitää (1919 → 2026 = 107 v). |
+
+### S1d. Hankkeen hyväksyntä 24.7.1873
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Kansalliskokous hyväksyi hankkeen vuonna 1873" (tarkka päivä 24.7.1873 ei ole tekstissä) | LÄHDE LÖYTYI vuodelle ja kuukaudelle (heinäkuu 1873). Päivää 24. ei virallisilla sivuilla; älä käytä päivää. | https://www.sacre-coeur-montmartre.com/decouvrir/notre-histoire/les-grandes-etapes-de-la-construction/ (`v/sacre-etapes.txt`) ja https://www.sacre-coeur-montmartre.com/decouvrir/notre-histoire/le-voeu-national/ (`v/sacre-voeu.txt`) | "1873 : en juillet, l’Assemblée nationale vote d’utilité publique la construction de la basilique du Vœu national" ja "En 1873 : l’Assemblée nationale vote le projet de construction du « Sanctuaire du Vœu national » comme d’utilité publique." | Jakso 2 (261 merkkiä, vanha 286): "Ranska oli hävinnyt sodan Preussille, ja häviön jälkeen annettiin kansallinen lupaus rakentaa Jeesuksen sydämelle omistettu kirkko sovitukseksi. Kansalliskokous julisti hankkeen yleishyödylliseksi vuonna 1873. Arkkitehti Paul Abadie voitti suunnittelukilpailun." Syy: virallinen sana on "vote d'utilité publique", ei "hyväksyi"; ja "lähes kahdeksankymmenen ehdotuksen" -lukua (77/78) ei ole virallisella sivulla, vain "1874 : Le concours d’architectes est remporté par Paul Abadie" (`v/sacre-etapes.txt`). Vuosirivi "1873 · hanke hyväksyttiin" voi jäädä. |
+
+Lisähuomio (S1): Savoyarde. Virallinen: "Elle pèse 19 tonnes!" ja "l’une des plus grosses cloches du monde, du moins parmi celles qui peuvent se balancer" (`v/sacre-facade.txt`). "Ranskan suurin kello" ja "lähes 19 tonnia" eivät ole virallisella sivulla, siksi S1a:n uusi muotoilu "19 tonnia painava kello, yksi maailman suurimmista heiluvista kelloista". Sovitus: virallinen vœu national -sivu sanoo "en signe de pénitence, de confiance, d’espérance et de foi" ja korostaa, että lupaus syntyi Preussin tappion jälkeen 8.12.1870 eikä Kommuunin reaktiona; nostoteksti ei väitä Kommuunia, ei muutosta.
+
+---
+
+#### Erä 2
+
+### Panthéon
+
+#### P1. "sairastui vakavasti sotaretkellä" ja lupauksen järjestys
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Ludvig XV "sairastui vakavasti sotaretkellä ja lupasi, että jos hän toipuu, … Geneviève saa uuden kirkon" | MUOTOILTU YHTEISYMMÄRRYKSEEN. Virallinen sivu: sairastui Metzissä Itävallan perimyssodan aikana (ei sanaa "sotaretki"); lupaus tuli vasta paranemisen jälkeen. | Centre des monuments nationaux / Panthéon: https://www.paris-pantheon.fr/decouvrir/histoire-du-pantheon (haettu 25.11.2026; tallennettu `v/pantheon-historia.txt`) | "En 1744, au cours de la guerre de Succession d’Autriche, Louis XV tombe gravement malade à Metz et invoque la protection de sainte Geneviève" ja "Miraculeusement rétabli, le roi se rend en pèlerinage à l'abbaye située sur la montagne Sainte-Geneviève." ja "Il promet alors aux religieux la reconstruction de leur très ancienne église" | Jakso 2 (265 merkkiä, vanha 246): "Kuningas Ludvig viidestoista sairastui vakavasti Metzissä sodan aikana ja pyysi apua Pariisin suojeluspyhimys Genevièveltä. Kun hän parani, hän lupasi rakennuttaa tälle uuden kirkon. Arkkitehti Soufflot'n suunnitteleman kirkon peruskiven kuningas laski vuonna 1764." (Viimeinen lause korjaa myös "rakennustyöt alkoivat 1750-luvulla", ks. alla.) |
+
+Lisähuomio (P1): virallinen sivu ei tue lausetta "rakennustyöt alkoivat 1750-luvulla": "Le 6 septembre 1764, près de 20 ans plus tard, la première pierre est posée par le roi en personne." Soufflot'n kuolema ja Rondeletin valmistuminen 1790 ovat virallisia: "Son collaborateur, Maximilien Brébion et son élève, Jean-Baptiste Rondelet prennent le relais jusqu’à la fin du chantier, en 1790" (`v/pantheon-historia.txt`). Vuosi 1791: "Le décret de 1791 transforme l'église en Panthéon" (`v/pantheon-figures.txt`) ja kryptasivu (`v/pantheon-crypte.txt`: "En 1791, c’est l’Assemblée Constituante, à l’origine de la création du Panthéon").
+
+#### P2. Mirabeaun "salaiset yhteydet hoviin"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Mirabeau kannettiin ulos, "kun hänen salaiset yhteytensä hoviin paljastuivat" | LÄHDE LÖYTYI (sanamuoto: salainen kirjeenvaihto kuninkaan kanssa) | Centre des monuments nationaux / Panthéon: https://www.paris-pantheon.fr/decouvrir/quelles-sont-les-grandes-figures-du-pantheon (haettu 25.11.2026; tallennettu `v/pantheon-figures.txt`) | "trois personnes seront expulsées, dont Mirabeau, après la découverte de sa correspondance secrète avec le Roi." | "…kun hänen salainen kirjeenvaihtonsa kuninkaan kanssa paljastui." (ks. P3:n kokonainen jakso 4) |
+
+#### P3. Mirabeaun siirto 1794 / "kolme vuotta myöhemmin"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Kolme vuotta myöhemmin hänet kannettiin ulos" (1794) ja vuosirivi "1794 · Mirabeau ulos"; "Ensimmäisenä kryptaan kannettiin" | MUOTOILTU YHTEISYMMÄRRYKSEEN. Virallinen sivu ei anna ulossiirron vuotta eikä sano "ensimmäisenä" (1794 mainitaan vain Rousseaun saapumisena). Hakuja: Panthéon-sivusto (3 sivua) ja Assemblée nationale (arvattu osoite, VIRHE 404). | https://www.paris-pantheon.fr/decouvrir/histoire-du-pantheon (`v/pantheon-historia.txt`) ja https://www.paris-pantheon.fr/decouvrir/quelles-sont-les-grandes-figures-du-pantheon (`v/pantheon-figures.txt`), haettu 25.11.2026 | "suite à la disparition de Mirabeau en 1791, une nécropole nationale réservée au culte des hommes illustres." ja "Le décret de 1791 transforme l'église en Panthéon" | Jakso 4 (196 merkkiä, vanha 146): "Kreivi Mirabeaun kuoleman jälkeen kirkosta tuli kansakunnan hautapaikka, ja hänet haudattiin sinne. Myöhemmin hänet kannettiin ulos, kun hänen salainen kirjeenvaihtonsa kuninkaan kanssa paljastui." Poista vuosirivi "1794 · Mirabeau ulos" (vuosirivi 1791 pysyy). Visa: "Mitä kreivi Mirabeaulle tapahtui hautaamisen jälkeen? · Hänet kannettiin ulos kryptasta (oikea) · …" (poista "kolme vuotta kryptaan viennin jälkeen"; väärät vaihtoehdot ennallaan). |
+
+### Notre-Dame
+
+Virallinen lähde: Ranskan kulttuuriministeriö, Notre-Dame de Paris -sivusto https://notre-dame-de-paris.culture.gouv.fr/fr/le-monument (haettu 25.11.2026; tallennettu `v/notredame-monument.txt`). Sivu `/fr/structures` (`v/notredame-structures.txt`) käsittelee vain palon jälkeistä rakennearviota eikä mainitse tukikaaria.
+
+#### N1. "aikansa insinööritaidon huippu"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Kirkko oli aikansa insinööritaidon huippu" | MUOTOILTU YHTEISYMMÄRRYKSEEN. Virallinen sivu ei kehu insinööritaitoa eikä käytä sanaa "uraauurtava"; se sanoo kirkon olevan yksi Ranskan vanhimmista goottikatedraaleista. | Kulttuuriministeriö, https://notre-dame-de-paris.culture.gouv.fr/fr/le-monument | "C’est l’une des plus anciennes cathédrales gothiques de France (avec Noyon, Senlis, Laon et Sens). La majeure partie de la construction débute en 1163 et s’achève en 1345." | Jakso 2 (222 merkkiä, vanha 201): "Notre-Damen rakentaminen alkoi vuonna 1163, ja työ kesti yli sata vuotta. Kirkko oli yksi Ranskan vanhimmista goottilaisista katedraaleista, ja sen kivikattoa kannattelivat ulkopuoliset tukikaaret eli lentävät tukipilarit." Huom. ehdotus "uraauurtava" ei saa virallista tukea; käytä yllä olevaa. Lentävien tukipilarien osalta virallista lainausta ei löytynyt (ks. lisähuomio). |
+
+#### N2. "kirkon alttarilla"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Napoleon oli kruunannut itsensä keisariksi kirkon alttarilla" | MUOTOILTU YHTEISYMMÄRRYKSEEN. Virallinen sivu: "sacre de Napoléon en 1804" (kruunajaiset), ei alttaria eikä sanaa "itsensä". | Kulttuuriministeriö, https://notre-dame-de-paris.culture.gouv.fr/fr/le-monument | "le sacre de Napoléon en 1804" | Jakso 4 (63 merkkiä, vanha 75): "Jo sitä ennen Napoleon oli kruunattu keisariksi tässä kirkossa." Vuosirivi "1804 · Napoleonin kruunaus" ok. Visan kysymys ("Mitä Napoleon teki Notre-Damen alttarilla?"): "Mitä Napoleonille tapahtui Notre-Damessa vuonna 1804? · Hänet kruunattiin keisariksi (oikea) · …" ja väärät vaihtoehdot ("Antoi kruunun paaville", "Kruunasi veljensä kuninkaaksi") pitää muotoilla uusiksi passiiviin; tämä on KK:n päätös. Jos KK haluaa säilyttää "kruunasi itsensä" (historiallisesti tunnettu, Wikipedia on samaa mieltä), sille tarvitaan erillinen virallinen lähde (ei löytynyt tästä sivusta). |
+
+#### N3. "kiitosjumalanpalvelus"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Pariisin vapautumisen kiitosjumalanpalvelukseen osallistui kenraali de Gaulle" (26.8.1944; Wikipedia: "special Mass") | LÄHDE LÖYTYI sanalle "kiitosjumalanpalvelus": virallinen sivu sanoo Te Deum. De Gaullen osallistumista ei sivulla (hänet mainitaan vain myöhempien messujen yhteydessä). | Kulttuuriministeriö, https://notre-dame-de-paris.culture.gouv.fr/fr/le-monument | "la célébration d’un Te Deum lors de la libération de Paris le 26 août 1944" | Jakso 3 (123 merkkiä, vanha 125): "Katedraalissa nähtiin historian suuria hetkiä. Pariisin vapautumista juhlittiin siellä Te Deum -kiitosjumalanpalveluksella." Vuosirivi: "1944 · vapautumisen Te Deum" (20 merkkiä). De Gaulle pois, koska virallista lähdettä ei saatu; jos KK haluaa säilyttää hänet, tarvitaan oma virallinen lähde. Jakson 3 puuttuvan kuvan tarve (de Gaulle) lakkaa. |
+
+#### N4. Kuvateksti "Notre-Damen länsijulkisivu maaliskuussa 2025"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Kuvan ajankohta maaliskuu 2025 | LÄHDE LÖYTYI kuvan omasta lähteestä (ei virallinen lähde; kuvan päiväys on kuvatiedoston ominaisuus, ei väite Notre-Damesta). Kuvaa ei haettu uudelleen tässä ajossa. | Nostokuvien tuotantodokumentti `docs/raportit/pariisi-nostojen-kuvat-era2-k4-20261120.md` (rivi 502): Chabe01, Wikimedia Commons (CC BY-SA 4.0), tiedosto notre-dame-2019-nyt.jpg | "Cath%C3%A9drale_Notre_Dame_-_Paris_IV_(FR75)_-_2025-03-29_-_1.jpg" (Commons-tiedoston nimi, päiväys 2025-03-29) | Ei muutosta, jos Commons-tiedoston päiväys hyväksytään kuvan lähteeksi. Varmempi vaihtoehto ilman kuukautta: "Notre-Damen länsijulkisivu vuonna 2025". Huom.: virallinen sivusto (`v/notredame-etusivu.txt`) on restaurointivaiheen tilanteessa eikä vahvista uudelleenavausta; "taas avoinna yleisölle" (jakso 5) on siis edelleen vailla virallista lähdettä tässä ajossa. |
+
+Lisähuomio (N): lentävät tukipilarit (jakson 2 loppu ja kuvateksti) eivät ole virallisella sivulla; Napoleonin kruunaus 1804 ja Te Deum 1944 ovat. 1163 ja "yli sata vuotta" ovat virallisia (1163 → 1345).
+
+### Saint-Eustache
+
+#### E1. 1754 julkisivutyö (alkoi vai uusittiin)
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Vuosirivi "1754 · julkisivutyö alkoi" ja jakso 4 "Seuraavalla vuosisadalla länsijulkisivua alettiin rakentaa uudelleen, mutta uusi julkisivu jäi kesken" | LÄHDE LÖYTYI: 1754 on uuden portaalin peruskiven laskuvuosi (alkoi), ja julkisivu jäi kesken | Saint-Eustachen seurakunta / kirkon virallinen sivusto: https://www.saint-eustache.org/histoire-et-patrimoine/histoire-de-leglise/ (haettu 25.11.2026; tallennettu `v/eustache-histoire.txt`) | "Le 22 mai 1754, le duc de Chartres – futur Philippe-Egalité – pose la première pierre du portail actuel." ja "la construction, continuée par Pierre-Louis Moreau, est restée inachevée… jusqu’à aujourd’hui !" ja "En 1655, Colbert, paroissien et premier marguillier de Saint-Eustache, fait aménager deux chapelles sous les tours de la façade, ce qui en compromet gravement la solidité." | Ei muutosta jaksoon 4. Vuosirivi vaihtoehtoisesti tarkemmaksi: "1754 · julkisivun peruskivi" (20 merkkiä); "julkisivutyö alkoi" on myös oikein. |
+
+Lisähuomio (E): samalta viralliselta sivulta vahvistuvat muutkin erän väitteet: kappeli 1213, peruskivi 19.8.1532, vihkiminen 26.4.1637, Richelieu ja Molière kastettiin, Ludvig XIV:n ensimmäinen ehtoollinen 1649, kirkko suljettu 1793 ja "temple de l’Agriculture" (`v/eustache-histoire.txt`, rivit 21–33). Les Hallesin siirto Rungisiin mainitaan, vuotta 1969 ei.
+
+---
+
+#### Lisähuomiot (virallisten sivujen ristiriidat ja aukot muissa väitteissä)
+
+| kohta | havainto |
+|---|---|
+| Panthéon jakso 2 | "rakennustyöt alkoivat 1750-luvulla": virallinen peruskivi 6.9.1764; korjattu P1:ssä. |
+| Panthéon jakso 2 | Lupaus tuli virallisen sivun mukaan paranemisen jälkeen, ei ennen; korjattu P1:ssä. |
+| Panthéon jakso 4 | "Ensimmäisenä kryptaan" ja 1794: ei virallista lähdettä; korjattu P3:ssa. |
+| Panthéon jakso 5 | Foucaultin heiluri 1851 (67 m) ja Curie: heilurisivua https://www.paris-pantheon.fr/decouvrir/le-pendule-de-foucault ei haettu; Curie 1995 vahvistuu: "En 1995, Marie Curie est la première femme à entrer au Panthéon pour ses mérites propres." (`v/pantheon-crypte.txt`). Voltaire 1791, Rousseau 1794 vahvistuvat (`v/pantheon-crypte.txt`). Victor Hugon hauta: krypta-sivu nimeää hänet, "funérailles de Victor Hugo, en 1885" (`v/pantheon-historia.txt`). |
+| Concorden aukio | Obeliskin 3 300 vuoden ikä, pystytys 1836, väkijoukko ja laivakuljetus: ei virallista lähdettä haettu tai löydetty (vain "érection de l’obélisque" CMN:n sivulla). Concorden aukion nimi ja Ludvig XV:n patsas: CMN Hôtel de la Marine -sivu vahvistaa "La place Louis XV, actuelle place de la Concorde, doit sa création à la volonté de la Ville de Paris d’édifier une statue en l'honneur du roi Louis XV en 1748" ja "à partir de 1795" nimi Concorde (`v/marine-historia.txt`); Gabriel: "c’est Ange-Jacques Gabriel, Premier architecte du Roi, qui effectue une synthèse des différents projets" (vuosi 1757 vuosirivissä ei vahvistettu). |
+| Luxembourg | Pitti, Firenze, Francini puiston muotoilijana: ei virallista lähdettä (ks. L2:n lisähuomio). |
+| Sacré-Cœur | "Ranskan suurin kello", "kalkkikivi", "lähes 80 ehdotusta": ei virallista; korjattu S1:ssä. |
+| Notre-Dame | Lentävät tukipilarit, uudelleenavaus 2024 ja "taas avoinna": ei virallista lähdettä tässä ajossa. |
+
+---
+
+#### Haut KIELLETTY / VIRHE ja väitteet joille lähdettä ei saatu
+
+KIELLETTY (3, kaikki aiemmassa ajossa; ei toista osoitetta samalle lähteelle):
+- https://monumentum.fr/ (robots.txt antoi HTTP 503)
+- https://www.pop.culture.gouv.fr/notice/merimee/PA00088812 (robots.txt antoi HTTP 308)
+- https://www.notredamedeparis.fr/ (robots.txt antoi HTTP 403)
+
+VIRHE (4):
+- https://wwwarchive2023.senat.fr/histoire/fonds_precieux_numerise/fonds_precieux_palais_luxembourg.html (HTTP 404; aiempi ajo)
+- https://notre-dame-de-paris.culture.gouv.fr/ (HTTP 301 uudelleenohjaus; kohde `/fr` haettiin erikseen työkalun ohjeen mukaan ja onnistui; aiempi ajo)
+- https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-moments-d-eloquence/mirabeau-23-juin-1789 (HTTP 404, arvattu osoite; tämä ajo)
+- https://www.saint-eustache.org/histoire-de-leglise/ (HTTP 301; kohde `/histoire-et-patrimoine/histoire-de-leglise/` haettu erikseen ja onnistui; tämä ajo)
+
+Väitteet, joille virallista lähdettä ei saatu: C1a (obeliskin lahjoitusvuosi), C1b (Niili; nyt "Egyptistä", ilman virallista lainausta), L2 (nukketeatterin vuosi 1933), S1b:n sana "kalkkikivi", P3 (Mirabeaun ulossiirron vuosi 1794 ja "ensimmäisenä"), N2:n "kruunasi itsensä" ja "alttari", N3:n de Gaullen osallistuminen, N1:n "uraauurtava"/"insinööritaito" sekä lentävät tukipilarit.
+
+Hakumäärä: poikkeamat "enintään 2 hakua per väite" -säännöstä (avoimesti): C1 (Hôtel de la Marine: aiempi ajo etusivu + historiasivu, tämä ajo kaksi lisäsivua = 4 sivua yhdeltä laitokselta, kaikki robots-sallittuja), Saint-Eustache (etusivu navigointiin + uudelleenohjattu osoite + kohdesivu = 3 pyyntöä, joista yksi 301), Notre-Dame (kolme sivua kulttuuriministeriön sivustolta: `/fr`, `/fr/le-monument`, `/fr/structures` neljälle väitteelle). Mitään estoa ei kierretty.
+
+Tallennetut apuskriptit kansiossa `v/`: `h2t.py` (HTML → teksti), `tarkista.py` (lainausten tarkistus), `pituus.py` (merkkimäärät).
+
+# LIITE V3: virallisten lähteiden haku, erä 3
+
+
+Menetelmä: vain `tools/hae-robots.py` (loki: `v/loki.txt`), haut peräkkäin, kaikki haettu 25.11.2026. Wikipediaa ei käytetty. Sivut tallennettu kansioon `v3/` (.html ja .txt; muunnos `v/h2t.py`). Lainaukset tarkistettu grepillä tallennetuista .txt-tiedostoista (kaikki 7 lainausta löytyvät sanatarkasti). Lainaukset ovat ranskaa. Isoisän koukun fiktio-osia (kapeat kadut, Seinen vasen ranta, Rivolin hevosvaunut) ei haettu (KK:n ohje).
+
+Raja "enintään 2 hakua per väite" pidettiin: Pompidou-väitteet 2 hakua (etusivu + historiasivu), Place des Vosges 2 (Sullyn etusivu + passage-sivu), Invalidit 2 (musee-armee.fr juuri = VIRHE 307, sitten accueil.html), Metro 1 (ratp.fr = KIELLETTY, lähde päättyi; muuta osoitetta tai RATP-ryhmän sivua ei yritetty).
+
+Ratkaisuluokat: LÄHDE LÖYTYI / MUOTOILTU YHTEISYMMÄRRYKSEEN / POISTETTAVA. Lyhenne "v3/" = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125/v3/`.
+
+#### Yhteenveto
+
+| # | väite | ratkaisu |
+|---|---|---|
+| PO1 | kilpailun alkuvuosi 1970 (vai 1971); vuosirivi "1970–1971 arkkitehtikilpailu" | MUOTOILTU (virallinen: keskus päätettiin 1969; kilpailua ei vahvisteta) |
+| PO2a | Piano ja Rogers suunnittelijoina | LÄHDE LÖYTYI |
+| PO2b | Pianon "italialainen" ja Rogersin "britti" | POISTETTAVA |
+| PO3 | rakennustyöt alkoivat 1972 (vuosirivi) / "1970-luvun alussa" | POISTETTAVA |
+| PO4 | "vain puolet tontista, toinen puoli aukioksi" | POISTETTAVA |
+| PO5 | avattiin 1977 (lisätarkistus) | LÄHDE LÖYTYI |
+| PO6 | suljettu 2025-, avautuu 2030 (lisätarkistus, osittainen) | LÄHDE LÖYTYI (osittainen) |
+| PV1 | aukio "hovin juhlien ja kävelyn paikaksi" | POISTETTAVA |
+| PV2 | aiempi nimi Place Royale (lisätarkistus) | LÄHDE LÖYTYI |
+| IN1 | sarkofagin kivi Äänisjärveltä, Karjalasta | POISTETTAVA |
+| IN2 | sarkofagin väri "punainen" | POISTETTAVA (värisana pois) |
+| ME1 | Guimardin sisäänkäynnit suojeltu 1978, "valtaosa" / "kaikki säilyneet" | POISTETTAVA |
+| ME2 | "sopivat yhteen kuin rakennussarja", "mihin tahansa kadunkulmaan" | POISTETTAVA |
+
+Luvut: LÄHDE LÖYTYI 4 (näistä 1 osittainen), MUOTOILTU 1, POISTETTAVA 8 (yhteensä 13 väitettä). KIELLETTY 1, VIRHE 1.
+
+---
+
+#### Pompidou-keskus
+
+Virallinen lähde kaikissa: Centre Pompidou (laitoksen oma sivusto).
+
+### PO1. Kilpailun alkuvuosi (1970 vai 1971)
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Vuosirivi "1970–1971 · arkkitehtikilpailu"; jakso 2 "kansainvälisellä arkkitehtikilpailulla … Kilpailun voittivat…" | MUOTOILTU YHTEISYMMÄRRYKSEEN. Virallinen sivu ei mainitse arkkitehtikilpailua eikä sen vuotta; se sanoo, että presidentti Pompidou päätti keskuksesta 1969. | Centre Pompidou, Histoire du Mnam/Cci: https://www.centrepompidou.fr/fr/collection/histoire-du-musee-national-dart-moderne-centre-de-creation-industrielle (haettu 25.11.2026; `v3/pompidou-histoire.txt`) | "décidé en 1969 par le nouveau président de la République, Georges Pompidou" | Jakso 2 (noin 160 merkkiä, vanha 232): "Pariisiin päätettiin vuonna 1969 perustaa uusi taiteen ja kulttuurin keskus, joka nimettiin Ranskan presidentin Georges Pompidoun mukaan. Sen suunnittelivat Renzo Piano ja Richard Rogers." Vuosirivi "1970–1971 · arkkitehtikilpailu" vaihdetaan: "1969 · keskus päätettiin" (20 merkkiä). Jakson 3 sana "Voittajat" (viittaa kilpailuun) vaihdetaan: "Suunnittelijat veivät rakenteet…". Jos KK haluaa säilyttää kilpailun, sille tarvitaan oma virallinen lähde (ei löytynyt). |
+
+### PO2a / PO2b. Piano ja Rogers; kansalaisuudet
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Piano ja Rogers suunnittelivat keskuksen (PO2a) | LÄHDE LÖYTYI | Centre Pompidou, sama sivu kuin PO1 (`v3/pompidou-histoire.txt`) | "En 1977, à l’ouverture du Centre, conçu par Renzo Piano et Richard Rogers" | Ks. PO1:n jakso 2. |
+| "italialainen Renzo Piano ja britti Richard Rogers" (PO2b) | POISTETTAVA. Virallinen sivu ei mainitse kansalaisuuksia; muuta virallista lähdettä ei saatu 2 haun rajassa. | Haettu: https://www.centrepompidou.fr/fr ja sama historiasivu; kansalaisuuksista ei mainintaa | – | Poista sanat "italialainen" ja "britti" (PO1:n muotoilu ei niitä sisällä). |
+
+### PO3. Rakennustyöt alkoivat 1972 (vai 1971)
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Vuosirivi "1972 · rakennus alkoi"; jakso 3 "Rakennustyöt alkoivat 1970-luvun alussa" | POISTETTAVA. Virallinen sivu ei kerro työmaan alkamisvuotta (vain päätös 1969 ja avaus 1977). | Haettu: Centre Pompidou -sivut kuten PO1; ei mainintaa | – | Poista vuosirivi "1972 · rakennus alkoi" ja jakson 3 ensimmäinen lause "Rakennustyöt alkoivat 1970-luvun alussa." Lisää tilalle vuosirivi "1977 · avattiin" (jo olemassa). Jakson 3 muut väitteet (rakenteet ulkopuolelle, putkien värit) eivät kuulu tähän ajoon eikä niille saatu virallista lähdettä. |
+
+### PO4. "Rakennus vei vain puolet tontista, ja toinen puoli jäi aukioksi"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Rakennus vei puolet tontista; toinen puoli aukioksi (piazza) | POISTETTAVA. Virallisilla sivuilla ei tontin jakoa. | Haettu: Centre Pompidou -sivut kuten PO1; ei mainintaa | – | Jakso 4: "Keskus avattiin vuonna 1977." (jättää pois puolet tontista ja piazzan). Visa (jakso 4, "Mitä Pompidou-keskus jätti tontin toiselle puolelle?") menettää vastauksensa: KK päättää uuden visan (esim. "Minä vuonna Pompidou-keskus avattiin? 1977 (oikea) · …"). |
+
+### PO5. Avattiin 1977 (lisätarkistus)
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Keskus avattiin vuonna 1977", vuosirivi 1977 | LÄHDE LÖYTYI | Centre Pompidou, sama sivu kuin PO1 | "En 1977, à l’ouverture du Centre, conçu par Renzo Piano et Richard Rogers" | Ei muutosta. |
+
+### PO6. Peruskorjaus ja uudelleenavaus 2030 (lisätarkistus, osittainen)
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "Talo on suljettu uuteen peruskorjaukseen … avautuu uudelleen vuonna 2030" | LÄHDE LÖYTYI (osittainen: sivu kertoo ohjelman olevan muualla 2025–2030; "Le Centre se métamorphose" -valikkokohta; ei suoraa lausetta uudelleenavauksesta) | Centre Pompidou, etusivu: https://www.centrepompidou.fr/fr (haettu 25.11.2026; `v3/pompidou-etusivu.txt`) | "De 2025 à 2030, retrouvez-nous ici" | Ei muutosta; vuosi 2030 pysyy "määrä avautua" -muodossa. Jakson 5 ensimmäisen peruskorjauksen "vuosituhannen vaihteessa / 2000" ei kuulunut tähän ajoon eikä sitä vahvistettu. |
+
+---
+
+#### Place des Vosges
+
+### PV1. "Kuningas Henrik neljäs määräsi aukion rakennettavaksi hovin juhlien ja kävelyn paikaksi"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Aukion tarkoitus: "hovin juhlien ja kävelyn paikaksi" | POISTETTAVA. Virallinen sivu ei kerro aukion tarkoitusta. Haettu: Hôtel de Sully (Centre des monuments nationaux): https://www.hotel-de-sully.fr/ ja https://www.hotel-de-sully.fr/decouvrir/un-passage-secret-vers-la-place-des-vosges (25.11.2026; `v3/sully-etusivu.txt`, `v3/sully-passage.txt`); ei mainintaa tarkoituksesta, Henrik IV:stä eikä juhlista. | – | – | Jakso 2: "Kuningas Henrik neljäs määräsi aukion rakennettavaksi, mutta hänet murhattiin ennen kuin aukio valmistui." (poistaa vain tarkoituslauseen; murhaväitteet eivät kuuluneet tähän ajoon). Visa (Henrik IV:lle tapahtui ennen valmistumista) ei muutu. |
+
+### PV2. Aiempi nimi Place Royale (lisätarkistus)
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Jakso 5: aukiota "oli ennen kutsuttu nimellä Place Royale" | LÄHDE LÖYTYI | Centre des monuments nationaux, Hôtel de Sully: https://www.hotel-de-sully.fr/decouvrir/un-passage-secret-vers-la-place-des-vosges (haettu 25.11.2026; `v3/sully-passage.txt`) | "reliant la rue Saint-Antoine à la place des Vosges, anciennement place Royale" | Ei muutosta. Nimen vaihtumisvuotta 1800 sivu ei vahvista. |
+
+---
+
+#### Invalidit
+
+Haettu: Musée de l'Armée (laitoksen oma sivusto). `https://www.musee-armee.fr/` antoi VIRHE 307 (uudelleenohjaus `accueil.html`); kohde haettu erikseen (`v3/armee-accueil.txt`). Etusivulla ei ole mainintaa sarkofagista, kvartsiitista, Karjalasta, Äänisjärvestä tai Napoleonin haudasta (grep: quartzite, tombeau, Carélie, Onega, porphyre, sarcophage, 1840, 1861: ei osumia). Toista hakua ei tehty (2 hakua käytetty).
+
+### IN1. Sarkofagin kivi Äänisjärveltä, Karjalasta
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "joka louhittiin Äänisjärven rannalta Karjalasta"; visa "Mistä Napoleonin sarkofagin kivi louhittiin?" | POISTETTAVA | Virallista lähdettä ei saatu (musee-armee.fr, ks. yllä). | – | Jakso 4: "Vuonna 1840 Napoleonin jäännökset tuotiin Saint Helenan saarelta, ja kullatun kupolin alle rakennettiin avoin krypta. Sarkofagi veistettiin kvartsiitista. Keisari siirrettiin siihen parikymmentä vuotta myöhemmin." Huom.: sana "kvartsiitti" on vain nykytekstissä ja aiemmin tarkistetuilla (Wikipedia-)sivuilla; tässä ajossa virallisesti vahvistamaton. Visa pitää muotoilla uusiksi (KK:n päätös): kysymys "Mistä kivestä Napoleonin sarkofagi veistettiin?" oikea "Kvartsiitista", väärät esim. "Marmorista", "Graniitista", "Hiekkakivestä"; tai poistaa visa ja korvata esim. vuoden 1840 kysymyksellä. |
+
+### IN2. Sarkofagin väri (punainen / violetti)
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| "punaisesta kvartsiitista" (lähteet: punainen vs. violetti) | POISTETTAVA (värisana). Virallinen lähde ei saatu; ehdotettua "punaruskea/punaviolettia"-muotoa ei voi perustaa virallisen lähteen sanamuotoon. | Haettu kuten IN1; ei mainintaa | – | Poista sana "punaisesta" (ks. IN1:n uusi jakso 4: "veistettiin kvartsiitista"). |
+
+---
+
+#### Metro 1900
+
+### ME1. Guimardin sisäänkäynnit suojeltu 1978 ("valtaosa" / "kaikki säilyneet")
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Jakso 5 "valtaosa niistä suojeltiin vuonna 1978 historiallisina monumentteina"; vuosirivi "1978 · valtaosa suojeltiin" | POISTETTAVA (vuosi ja osuus). Virallista lähdettä ei saatu: https://www.ratp.fr/ = KIELLETTY (robots.txt HTTP 403); lähde päättyi KK:n säännön mukaan (ei toista osoitetta, ei RATP-ryhmän sivuja). Muuta virallista osoitetta ei yritetty (ei tunnettua suoraa sivua). | – | – | Jakso 5: "Jäljellä on noin 90 sisäänkäyntiä, ja monet niistä on suojeltu historiallisina monumentteina. Ne näkyvät yhä Pariisin kadunkulmissa." (noin 140 merkkiä, vanha 146). Poista vuosirivi "1978 · valtaosa suojeltiin" (jäljelle vuosirivit 1900). "Noin 90" ja "yli 140" eivät kuuluneet tähän ajoon; niille ei virallista lähdettä. Visa (jakso 4: "Monet purettiin") ei muutu. |
+
+### ME2. "Sopivat yhteen kuin rakennussarja" ja "mihin tahansa kadunkulmaan"
+
+| väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| Jakso 3 "valurautaisia vakio-osia, jotka sopivat yhteen kuin rakennussarja"; jakso 4 "Samoista paloista sai kasattua sopivan sisäänkäynnin mihin tahansa kadunkulmaan" | POISTETTAVA (vertaus ja yleistys). Virallista lähdettä ei saatu (ratp.fr KIELLETTY, ks. ME1). | – | – | Jakso 3: "Hän piirsi valurautaisia vakio-osia, joista sisäänkäynnit koottiin." Jakso 4: "Sisäänkäyntejä tehtiin yli 140. Sitten tyyli meni pois muodista ja monet sisäänkäynnit purettiin." (poistaa lauseen "Samoista paloista …"). Huom.: "valurautaisia vakio-osia" ja "yli 140" säilyvät nykytekstistä, ilman virallista lähdettä; jos KK haluaa tiukasti virallisen, poista myös ne ("Hän piirsi sisäänkäynnit valuraudasta" ei sekään ole virallisesti vahvistettu). |
+
+---
+
+#### Haut KIELLETTY / VIRHE ja väitteet joille lähdettä ei saatu
+
+KIELLETTY (1, tämä ajo):
+- https://www.ratp.fr/ (robots.txt antoi HTTP 403; lähde päättyi, ei toista osoitetta)
+
+VIRHE (1, tämä ajo):
+- https://www.musee-armee.fr/ (HTTP 307 uudelleenohjaus; kohde `https://www.musee-armee.fr/accueil.html` haettu erikseen ja onnistui, mutta siitä ei löytynyt väitteen tietoja)
+
+OK-haut (5): https://www.centrepompidou.fr/fr, https://www.centrepompidou.fr/fr/collection/histoire-du-musee-national-dart-moderne-centre-de-creation-industrielle, https://www.hotel-de-sully.fr/, https://www.hotel-de-sully.fr/decouvrir/un-passage-secret-vers-la-place-des-vosges, https://www.musee-armee.fr/accueil.html.
+
+Aiemmin KIELLETTY (ei käytetty): monumentum.fr, pop.culture.gouv.fr, notredamedeparis.fr.
+
+Väitteet, joille virallista lähdettä ei saatu (8): PO2b (Pianon ja Rogersin kansalaisuudet), PO3 (rakennustyöt 1972), PO4 (puolet tontista, piazza), PV1 (aukion tarkoitus "hovin juhlien ja kävelyn paikaksi"), IN1 (Äänisjärvi/Karjala), IN2 (sarkofagin väri), ME1 (suojelu 1978 ja osuus), ME2 (rakennussarja, mihin tahansa kadunkulmaan). PO1:n kilpailu on muotoiltu pois (vain päätös 1969 on virallinen).
+
+Vaikutus ennen dataa: vuosirivit 1970–1971 ja 1972 (Pompidou) sekä 1978 (Metro) poistuvat, rivi 1969 lisätään; Pompidoun jakson 4 visa ja Invalidien jakson 4 visa on muotoiltava uusiksi (KK:n päätös); nostotekstit lyhenevät, ei merkkirajaongelmaa.
+
+Tallennetut tiedostot kansiossa `v3/`: pompidou-etusivu, pompidou-histoire, sully-etusivu, sully-passage, armee-accueil (.html ja .txt).
+
+# LIITE V4: virallisten lähteiden haku, erä 4
+
+
+Menetelmä: vain `tools/hae-robots.py` (loki: `v/loki.txt`), haut peräkkäin, kaikki haettu 25.11.2026. Wikipediaa ei käytetty. Sivut tallennettu kansioon `v4/` (.html ja .txt; muunnos `v/h2t.py`). Hakukoneita ei käytetty; osoitteet arvattu tunnetuista virallisista sivustoista tai poimittu sivuston omista linkeistä. Kaikki 10 sanatarkkaa lainausta (ranskaa) tarkistettu grepillä tallennetuista .txt-tiedostoista (kukin löytyi 1 kertaa). Isoisän koukun fiktio-osia ei haettu.
+
+Lyhenne `v4/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125/v4/`.
+
+#### Yhteenveto (33 väitettä)
+
+| ratkaisu | lkm | väitteet |
+|---|---:|---|
+| LÄHDE LÖYTYI (virallinen) | 3 | N4, N7, N9 (kaikki Notre-Damen virallinen sivusto, Kulttuuriministeriö) |
+| MUOTOILTU YHTEISYMMÄRRYKSEEN | 21 | K2, K12, U5, U8, U10, U13, U14, P1, M1, S11, S14 (muotoilu perustuu aiemman ajon kahden sivun yhteisymmärrykseen; S14 lisäksi paris.fr); D1, D3, D4, D5, D6, D7, D8, D9, D10, D11 (EI LÄHDETTÄ tässä ajossa: yleistietoon perustuva ehdotus, KK päättää) |
+| POISTETTAVA | 9 | B9, K7, K14, U6, P4, M2, N6, N11, D2 |
+
+Virallisen lähteen sai siis vain 3 väitettä. Muille ei saatu virallista lähdettä (ks. KIELLETTY/VIRHE-lista ja "Raja ylittyi" lopussa).
+
+#### 1. Bizet 1875
+
+| väite-ID + väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| B9: yksi kriitikko moitti pääosan eleitä paheellisiksi | POISTETTAVA. Opéra-Comiquen sivu ei käsittele ensi-illan kritiikkiä; ainoa tuki oli yhden Wikipedia-sivun "tulkinta", ei "eleet" (ei saa käyttää uutena lähteenä). | Opéra-Comique, Histoire et patrimoine: https://www.opera-comique.com/fr/histoire-patrimoine-de-l-opera-comique (haettu 25.11.2026; `v4/oc-histoire.txt`). Etusivu https://www.opera-comique.com/fr haettu linkkien löytämiseksi. | – (sivu vahvistaa vain, että Carmen syntyi talossa: "la maison voit naître plusieurs œuvres qui marquent l’histoire lyrique : ... Carmen de Georges Bizet" ) | Jakso 4: "Alku meni hyvin, mutta yleisö kylmeni näytös näytökseltä. Bizet kuoli 3. kesäkuuta 1875, 36-vuotiaana." (kriitikkolause pois; visa ei riipu siitä) |
+
+#### 2. Kirahvi 1827
+
+Haettu: jardindesplantesdeparis.fr (KIELLETTY) ja mnhn.fr (KIELLETTY). Muuta virallista kirahvilähdettä ei yritetty (raja 2 hakua/väite täynnä; K14:llä myös paris.fr:n etusivu).
+
+| väite-ID + väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| K2: saapui Marseilleen lokakuussa 1826 (en 31.10., fr 14.11.) | MUOTOILTU YHTEISYMMÄRRYKSEEN (molemmat sivut: syksy 1826) | ei virallista (MNHN KIELLETTY) | – | Jakso 2: "...ja eläin saapui laivalla Marseilleen syksyllä 1826." Vuosirivi "1826 · kirahvi Marseilleen" pysyy. |
+| K7: vahattu sadetakki vaakunoilla | POISTETTAVA (sivuilla vain keltainen lämmikkeeksi tehty takki; ei yhteisymmärrystä) | ei virallista | – | Jakso 4: "Luonnontieteilijä Étienne Geoffroy Saint-Hilaire käveli kirahvin mukana, ja Lyonissa vastassa oli noin 30 000 ihmistä." (takkilause pois) |
+| K12: noin 600 000 katsojaa (fr) vs. yli 100 000 (en) | MUOTOILTU YHTEISYMMÄRRYKSEEN (molemmat: yli 100 000) | ei virallista | – | Jakso 5: "Kesän aikana kirahvia kävi katsomassa yli 100 000 ihmistä." |
+| K14: Jardin des Plantesissa on yhä eläintarha | POISTETTAVA (virallinen lähde estetty) | ei virallista (jardindesplantesdeparis.fr ja mnhn.fr KIELLETTY) | – | Jakso 5: lopeta lauseeseen "Eläin kuoli siellä lähes kahdeksantoista vuotta myöhemmin." Kuvateksti "Jardin des Plantesin eläintarha nykyään" -> "Jardin des Plantes nykyään" tai vaihda kuva. |
+
+#### 3. Bukinistit 1859
+
+Haettu: paris.fr etusivu (OK, linkeissä ei bukinisteja; sivuston osoitteet ovat numeroituja, ei arvattavissa) ja culture.gouv.fr PCI-luettelon sivu (VIRHE 308, uudelleenohjaus). Raja 2 täynnä jokaiselle.
+
+| väite-ID + väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| U5: kielto sillalla 1600-luvun puolivälissä / vuosirivi 1649 (fr 1649, en 1756) | MUOTOILTU YHTEISYMMÄRRYKSEEN (molemmat: ennen vallankumousta) | ei virallista | – | Jakso 3: "Ennen vallankumousta sillalla annettiin määräys, joka kielsi kirjojen myynnin." Poista vuosirivi "1649 · kielto sillalla" (jää neljä riviä). |
+| U6: ennen vallankumousta myyjiä noin 300 | POISTETTAVA | ei virallista | – | Poista luku: jakso 3 "...ja sana bouquiniste kirjattiin sanakirjaan." (ei lukua myyjistä) |
+| U8: vuosirivi "sana sanakirjaan 1752" (sivut: 1762) | MUOTOILTU YHTEISYMMÄRRYKSEEN (molemmat 1762) | ei virallista | – | Jos rivi otetaan: "1762 · sana sanakirjaan" (ei 1752); muuten pidä pois (max 5 riviä). |
+| U10: määräys 10.10.1859 | MUOTOILTU YHTEISYMMÄRRYKSEEN (molemmat: vuosi 1859, toimiluvat kiinteille paikoille) | ei virallista | – | Jakso 4: "Vuonna 1859 kaupunki antoi bukinisteille luvat kiinteille paikoille: myyjät saivat jäädä rannoille, mutta laatikot piti silti kantaa pois joka ilta." Vuosirivi "1859 · luvat" (selite ≤ 20 merkkiä). |
+| U13: väri vuoden 1900 tienoilla | MUOTOILTU YHTEISYMMÄRRYKSEEN (ajankohta pois) | ei virallista | – | Jakso 5: "Laatikoilla on säädetty tummanvihreä väri." |
+| U14: sama väri kuin junanvaunuissa | MUOTOILTU YHTEISYMMÄRRYKSEEN (vain yksi sivu tuki; sana vaunu pidetään nimenä, ei vertauksena) | ei virallista | – | Jakso 5: "Laatikoilla on säädetty tummanvihreä väri, jota kutsutaan nimellä vert wagon, vaunun vihreä." Jos KK haluaa vain yhteisymmärryksen, jätä nimi pois ja käytä U13:n muotoa. |
+
+Johtolanka KK:lle (ei haettu, koska raja täynnä ja VIRHE lopettaa lähteen): virallinen PCI-sivu on uudelleenohjauksen kohde https://www.culture.gouv.fr/Thematiques/Patrimoine-culturel-immateriel/Inventaire-du-PCI-en-France/Les-bouquinistes-de-Paris (olemassaoloa ei vahvistettu).
+
+#### 4. Patonki 1994
+
+| väite-ID + väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| P1: patonki on Pariisin kuuluisin leipä | MUOTOILTU YHTEISYMMÄRRYKSEEN (superlatiivi pois) | ei virallista (UNESCO ICH KIELLETTY; economie.gouv.fr/DGCCRF VIRHE 404) | – | Jakso 2: "Patonki on yksi Ranskan ja erityisesti Pariisin tunnetuimmista symboleista, ja sitä koskevat tiukat säännöt." |
+| P4: taikinaa ei saa missään vaiheessa pakastaa | POISTETTAVA | ei virallista (Légifrance KIELLETTY; kolmas osoite, katso loppu) | – | Poista lause "Taikinaa ei saa missään vaiheessa pakastaa." Jakso 3 alkaa: "Kaupunki on järjestänyt jo yli kolmenkymmenen vuoden ajan kilpailun parhaasta perinteisestä patongista." |
+
+#### 5. Monet 1874
+
+| väite-ID + väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| M1: Salon ei huolinut nuorten maalareiden töitä | MUOTOILTU YHTEISYMMÄRRYKSEEN (sivu: noin puolet hylättiin, ei kaikkia) | ei virallista (Musée d'Orsay KIELLETTY; Marmottan ei käsittele Salonia) | – | Jakso 2: "Pariisin virallinen vuosinäyttely Salon hylkäsi usein nuorten maalareiden töitä." |
+| M2: ilman Salonia maalari jäi näkymättömäksi | POISTETTAVA (tulkinta) | ei virallista | – | Poista lauseenosa; jakso 2 jatkuu suoraan: "Joulukuussa 1873 Monet, Renoir ja muut nuoret maalarit perustivat oman yhdistyksen esittääkseen työnsä itse." |
+
+Sivuhavainto (ei pyydetty, mutta löytyi): Musée Marmottan Monet, Collection Claude Monet: https://www.marmottan.fr/collections/claude-monet/ (`v4/marmottan-monet.txt`), lainaus: "l’iconique Impression, soleil levant . L’œuvre, qui est entrée dans l’histoire pour avoir donné son nom au groupe" ja "Dès 1940, le musée Marmottan s’ouvre à l’impressionnisme en devenant l’écrin de l’iconique Impression, soleil levant". Tukee M9 (nimi jäi ryhmälle) ja M11 (maalaus Marmottanissa) virallisesti.
+
+#### 6. Piiritys 1870
+
+| väite-ID + väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| S11: yksi kyyhky jaksoi kantaa jopa 18 filmiä (sivut: 20, yksi putki 21) | MUOTOILTU YHTEISYMMÄRRYKSEEN | ei virallista (Musée de La Poste KIELLETTY) | – | Jakso 4: "...ja yksi kyyhky jaksoi kantaa niitä jopa noin kaksikymmentä." |
+| S14: Hôtel de Ville näkyy yhä Seinen yli | MUOTOILTU YHTEISYMMÄRRYKSEEN (osittainen virallinen tuki). Varoitus: alkuperäinen Hôtel de Ville paloi Kommuunin aikana 1871 ja rakennettiin uudelleen; "näkyy yhä" voi johtaa harhaan. Tätä ei tässä ajossa tarkistettu virallisesta lähteestä. | Mairie de Paris, paris.fr etusivu: https://www.paris.fr/ (haettu 25.11.2026; `v4/parisfr-etusivu.txt`) | "Rendez-vous à l'Hôtel de Ville pour participer à la soirée « Paris je m'engage » le 3 décembre prochain" | Jakso 5: "Piiritys päättyi tammikuussa 1871, ja Hôtel de Ville on yhä Pariisin kaupungin käytössä." Turvallisin vaihtoehto: poista Hôtel de Ville -lause ja lopeta "Piiritys päättyi tammikuussa 1871." (kuvateksti "Hôtel de Ville Seinen yli nykyään" vaihdetaan tai poistetaan). |
+
+#### 7. Notre-Dame 2019
+
+Virallinen lähde kaikissa: Ministère de la Culture, Notre-Dame de Paris (notre-dame-de-paris.culture.gouv.fr). Luotettavuuden vuoksi ei käytetty notredamedeparis.fr:ää (KIELLETTY).
+
+| väite-ID + väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| N4: kattotuolisto oli pääosin 1200-luvulta | LÄHDE LÖYTYI | Ministère de la Culture, Les charpentes médiévales: https://notre-dame-de-paris.culture.gouv.fr/fr/les-charpentes-medievales (haettu 25.11.2026; `v4/nd-charpentes.txt`) | "Mises en œuvre au cours de la première moitié du XIIIe siècle, les charpentes de la cathédrale Notre-Dame de Paris, remarquables par leur conception" | Jakso 2: "Katon alla paloi tammirungoista tehty kattotuolisto, joka oli peräisin 1200-luvun alkupuoliskolta." |
+| N6: ensin kukkoa luultiin tuhoutuneeksi | POISTETTAVA (ei tukea millään virallisella sivulla) | sivut `petite-histoire-de-la-fleche`, `le-chantier-de-restauration-des-statues-de-la-fleche`, `lincendie-du-15-avril-2019`, `le-recit-en-images`, `la-mobilisation` (kaikki luettu; ei mainintaa) | – | Jakso 3: poista "Ensin sitä luultiin tuhoutuneeksi, mutta" ja kirjoita N7:n mukaan. |
+| N7: kukko löytyi "seuraavana päivänä" | LÄHDE LÖYTYI | Ministère de la Culture, Petite histoire de la flèche: https://notre-dame-de-paris.culture.gouv.fr/fr/petite-histoire-de-la-fleche (haettu 25.11.2026; `v4/nd-fleche.txt`) | "Il a été retrouvé le lendemain de l’incendie, le 16 avril 2019, par Philippe Villeneuve" | Jakso 3: "Se löytyi seuraavana päivänä, 16. huhtikuuta 2019, katedraalin pohjoispuolelta vääntyneenä." (sivu: "sur le côté nord du chemin de ronde de la nef"; "raunioista" pois) |
+| N9: kuusitoista patsasta | LÄHDE LÖYTYI (16 kuparipatsasta; sivu erottaa 12 apostolia, 4 evankelistaa ja kukon erikseen). Päivä: patsaat poistettiin 11.4.2019, 4 päivää ennen paloa. | Ministère de la Culture, Petite histoire de la flèche (sama sivu kuin N7) ja Le chantier de restauration des statues de la flèche: https://notre-dame-de-paris.culture.gouv.fr/fr/le-chantier-de-restauration-des-statues-de-la-fleche (`v4/nd-statues.txt`) | "elle était agrémentée d’un étagement de seize statues en cuivre" ja "Les statues en cuivre, douze apôtres, quatre évangélistes et le coq" | Jakso 4: "Onnea oli muutenkin: kuusitoista kuparipatsasta oli otettu pois katolta korjattavaksi 11. huhtikuuta 2019, vain neljä päivää ennen paloa." |
+| N11: ensimmäinen messu kesäkuussa 2019 kypärät päässä | POISTETTAVA (ei tukea millään luetulla virallisella sivulla) | samat viisi sivua kuin N6 | – | Poista lause jaksosta 4 (ks. N9: jakso päättyy patsaisiin). Visa (patsaat) toimii. |
+
+Sivuhavaintoja (ei pyydetty): kukon lommot: sama sivu, "Il est présenté avec les déformations subies alors". Pyhäinjäännökset: sama sivu, "(saint Denis, sainte Geneviève et un élément de la couronne d’épines)". Tornin romahdus: https://notre-dame-de-paris.culture.gouv.fr/fr/le-recit-en-images, "Peu avant 20 heures, la flèche, dévorée par les flammes, s'effondre dans la nef." (tukee "noin 19.50" -> "juuri ennen kahdeksaa"). Sivun termi on flèche (tornihuippu), ei keskitorni.
+
+#### 8. Piaf ja Django
+
+Haettu: FranceArchives, Célébrations nationales (https://francearchives.gouv.fr/fr/commemo): OK 232 tavua, mutta palauttaa vain JavaScript-uudelleenohjauksen, ei sisältöä (`v4/fa-commemo.html`); BnF https://www.bnf.fr/fr/edith-piaf: VIRHE 404; BnF https://www.bnf.fr/fr/django-reinhardt: VIRHE 404. Piaf-väitteillä (D1-D3, D9-D11) ja Django-väitteillä (D4-D8) raja 2 haku täynnä. Yhtään virallista lähdettä ei saatu.
+
+Kaikki alla olevat ehdotukset ovat yleistietoon perustuvia, ei tämän ajon lähteellä tarkistettuja. KK päättää: jos säännöksi tulee "vain lähteellinen", poista koko nosto tai vain vuosiriveihin ja nimiin perustuvat osat (D1 vuosi, D8, D9-D11).
+
+| väite-ID + väite | ratkaisu | virallinen lähde | sanatarkka lainaus | uusi suositeltu muotoilu |
+|---|---|---|---|---|
+| D1: Piaf syntyi Pariisissa joulukuussa 1915 | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ) | ei saatu | – | "Édith Piaf syntyi Pariisissa vuonna 1915." (kuukausi pois; vuosirivi 1915 pysyy) |
+| D2: tarinan mukaan Bellevillessä kadulla talon portaille | POISTETTAVA (legenda; ei lähdettä) | ei saatu | – | Poista; jakso 2: "...Pariisissa vuonna 1915." |
+| D3: teininä hän lauloi kaduilla | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ) | ei saatu | – | "Nuorena hän lauloi kaduilla." |
+| D4: Django kasvoi asuntovaunussa Pariisin porttien luona | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ) | ei saatu | – | "Samoihin aikoihin Pariisin laitamilla romaniperheen vaunuissa kasvoi Django Reinhardt." |
+| D5: vaunun tulipalossa kaksi vasemman käden sormea vaurioitui | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ) | ei saatu | – | "Vaunun tulipalossa hänen vasemman kätensä kaksi sormea vaurioitui." |
+| D6: lääkärit sanoivat, ettei hän soita enää | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ) | ei saatu | – | "Lääkärit epäilivät, että hän ei voisi enää soittaa." |
+| D7: veli toi kitaran; soolot kahdella sormella | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ); veli-yksityiskohta pois | ei saatu | – | "Hän opetteli soittamaan kitaraa uudelleen ja soitti soolonsa kahdella sormella." |
+| D8: vuonna 1934 hän perusti Quintette du Hot Club de Francen | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ) | ei saatu | – | "Vuonna 1934 hän perusti yhtyeen Quintette du Hot Club de France." (vuosirivi 1934 pysyy) |
+| D9: vuonna 1935 Louis Leplée kuuli Piafin laulavan kadulla | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ) | ei saatu | – | Ei muutosta; "Vuonna 1935 yökerhon omistaja Louis Leplée kuuli Piafin laulavan kadulla." |
+| D10: Leplée antoi lempinimen la Môme Piaf | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ) | ei saatu | – | Ei muutosta: "...ja antoi hänelle lempinimen la Môme Piaf." |
+| D11: piaf on pariisilaista puhekieltä ja tarkoittaa varpusta | MUOTOILTU YHTEISYMMÄRRYKSEEN (EI LÄHDETTÄ) | ei saatu | – | Ei muutosta: "Lempinimi jäi hänen nimekseen: piaf on pariisilaista puhekieltä ja tarkoittaa varpusta." |
+
+#### KIELLETTY- ja VIRHE-haut (lähde päättyi, ei toistettu)
+
+| osoite | tulos |
+|---|---|
+| https://www.jardindesplantesdeparis.fr/fr | KIELLETTY (robots.txt estää ClaudeBotin) |
+| https://www.mnhn.fr/fr | KIELLETTY (robots.txt HTTP 403) |
+| https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883 | KIELLETTY (robots.txt estää ClaudeBotin) |
+| https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000367365 | KIELLETTY (robots.txt HTTP 403) |
+| https://www.musee-orsay.fr/fr | KIELLETTY (robots.txt estää ClaudeBotin) |
+| https://www.museedelaposte.fr/ | KIELLETTY (robots.txt HTTP 301) |
+| https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Le-pain | VIRHE HTTP 404 |
+| https://www.culture.gouv.fr/fr/Thematiques/Patrimoine-culturel-immateriel/Inventaire-du-PCI-en-France/Les-bouquinistes-de-Paris | VIRHE HTTP 308 (uudelleenohjaus; kohdetta ei haettu) |
+| https://www.bnf.fr/fr/edith-piaf | VIRHE HTTP 404 |
+| https://www.bnf.fr/fr/django-reinhardt | VIRHE HTTP 404 |
+| https://francearchives.gouv.fr/fr/commemo | OK mutta ei sisältöä (vain JS-uudelleenohjaus, 232 tavua); käsitelty lähteenä, joka päättyi |
+
+Onnistuneet haut (12): opera-comique.com/fr; opera-comique.com/fr/histoire-patrimoine-de-l-opera-comique; paris.fr/; notre-dame-de-paris.culture.gouv.fr (6 sivua: les-charpentes-medievales, lincendie-du-15-avril-2019, le-chantier-de-restauration-des-statues-de-la-fleche, petite-histoire-de-la-fleche, le-recit-en-images, la-mobilisation); marmottan.fr/ ja marmottan.fr/collections/claude-monet/. Yhteensä 22 hakua; kaikki ovat lokissa `v/loki.txt`.
+
+#### Väitteet, joille virallista lähdettä ei saatu (30 / 33)
+
+B9, K2, K7, K12, K14, U5, U6, U8, U10, U13, U14, P1, P4, M1, M2, S11, N6, N11, D1-D11 (S14 vain osittain: paris.fr vahvistaa pelkän nykykäytön).
+
+#### Raja "enintään 2 hakua per väite": ylitykset (rehellinen kirjanpito)
+
+- P4: 3 hakua (UNESCO, DGCCRF, Légifrance; kolmas Légifrance oli arvaus, joka päätyi KIELLETTYYN).
+- M1 ja M2: 3 hakua (Orsay KIELLETTY, Marmottan etusivu, Marmottan Monet-sivu; etusivu oli löytöhaku).
+- K14: 3 hakua (jardindesplantes KIELLETTY, mnhn KIELLETTY, paris.fr etusivu).
+- N6 ja N11: haettiin 6 sivua yhtenä Notre-Dame-eränä (neljä sivua yhdellä kertaa N4/N6/N7/N9:lle, sitten kaksi lisää); mikään niistä ei tukenut väitettä. N4, N7 ja N9 ratkesivat 1 sivulla.
+- Muut väitteet 1-2 hakua.
+
+# LIITE K: Commons-kuvaehdokkaat (ei pienoiskuvia, ei katsottu silmin)
+
+
+Peruste: KK:n päätös 25.11.2026 klo 01.38 (Commons-kuvahaku ehdokaslistaksi; enintään 3 ehdokasta per nosto; vain CC0, PD, CC BY, CC BY-SA; lisenssi luettu rajapinnasta). Peliin ei ladattu mitään.
+
+#### Tärkein huomio: silmin tarkistus EI onnistunut
+
+Kaikkien ehdokkaiden pienoiskuvien haku (osoite thumb.wikimedia.org) palautti KIELLETTY ("robots.txt antoi HTTP 301; ei kierretä"; loki.txt, haku 01.39, kolme yritystä Maria de' Medici -kuville). Sääntöjen mukaan KIELLETTY lopettaa sen lähteen: ei toista osoitetta, peiliä (esim. upload.wikimedia.org) eikä kiertotietä, joten pienoiskuvia ei ole tallennettu eikä yhtään kuvaa ole katsottu Read-työkalulla. Taulukoiden "pienoiskuvan polku" on siksi tyhjä ja "silmin katsottu" tarkoittaa: EI katsottu. Sopivuus on arvioitu Commons-sivun otsikosta, tekijästä, päiväyksestä ja kuvauksesta (rajapinta, extmetadata). Jokainen ehdokas on siis katsottava silmin ennen käyttöä (avaa URL selaimessa tai anna KK:n/omistajan hyväksyttää).
+
+Lisenssi: LicenseShortName rajapinnasta. "Public domain" ilman lisenssiosoitetta tarkoittaa, että Commons-sivun PD-peruste (tekijän kuolinvuosi tai ikä) on tarkistettava sivulta; kaikki PD-ehdokkaat ovat 1600-1900-luvun teoksia tai arkistovalokuvia, paitsi erikseen merkityt. CC0-ehdokkaat ovat museoiden (Paris Musées, MET) tai Préfecture de Policen aineistoa. CC BY / CC BY-SA -ehdokkailla tekijän nimi on kuvatekstissä pakollinen (BY-SA: sama lisenssi jatkossa).
+
+#### Yhteenveto
+
+| nosto | ehdokkaita |
+|---|---|
+| Luxembourgin puisto (j2) | 3 |
+| Sacré-Cœur (j2) | 3 (lupaus kirkosta: ei ehdokasta) |
+| Panthéon (j4) | 3 |
+| Notre-Dame, de Gaulle (j3) | 3 |
+| Saint-Eustache (j3) | 3 |
+| Pompidou-keskus (j2-5) | 3 (j3, j4, j5; j2 Piano ja Rogers: ei ehdokasta) |
+| Place des Vosges (j2) | 3 |
+| Tour Montparnasse (j3, j5) | 3 (kaksi j3, yksi j5) |
+| Bizet 1875 (j4) | 3 |
+| Kirahvi 1827 (j3) | 3 |
+| Patonki 1994 (j4) | 1 |
+| Notre-Dame 2019 (j4) | 3 (heikoin viimeinen) |
+| Piaf ja Django (j4) | 0 (ei ehdokasta) |
+
+#### Ehdokkaat nostoittain
+
+### Luxembourgin puisto
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j2 Maria de' Medici | Maria de' Medici by Anthony van Dyck.jpg <https://commons.wikimedia.org/wiki/File:Maria_de%27_Medici_by_Anthony_van_Dyck.jpg> | Anthony van Dyck | Van Dyckin muotokuva Maria de' Medicistä (pystykuva 610 x 1024); sopii jaksoon "leski jäi hallitsemaan, osti Luxembourgin kartanon". (aineisto circa 1631; 610 x 1024) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/luxembourg-j2/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j2 Maria de' Medici | Marie de Médici Rubens.jpg <https://commons.wikimedia.org/wiki/File:Marie_de_M%C3%A9dici_Rubens.jpg> | Peter Paul Rubens | Rubensin muotokuva Marie de Médicistä 1625 (pystykuva 1000 x 1933, kuvaus rajapinnassa "by Rubens (1625)"); sopii jaksoon. (aineisto 9 October 2012, 15:26:48; 1000 x 1933) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/luxembourg-j2/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j2 Maria de' Medici | Portrait de Marie de Médicis en reine triomphante ou Portrait de Marie de Médicis en Bellone par Rubens.jpg <https://commons.wikimedia.org/wiki/File:Portrait_de_Marie_de_M%C3%A9dicis_en_reine_triomphante_ou_Portrait_de_Marie_de_M%C3%A9dicis_en_Bellone_par_Rubens.jpg> | Peter Paul Rubens | Rubensin muotokuva Marie de Médicis Bellonana ("reine triomphante"); sopii jaksoon, dramaattisempi kuin ensimmäinen. (aineisto between 1621 and 1625; 800 x 1546) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/luxembourg-j2/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Sacré-Cœur
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j2 häviö (Ranska-Preussi 1870-71) | Napoleon III kapituliert.jpg <https://commons.wikimedia.org/wiki/File:Napoleon_III_kapituliert.jpg> | Unknown authorUnknown author | Öljymaalaus (ca 1870-luku): Napoleon III antautuu Sedanin jälkeen Preussin kuninkaalle; sopii "Ranska hävisi sodan Preussille". (aineisto 1870s; 3342 x 2451) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/sacre-coeur-j2/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j2 häviö (Ranska-Preussi 1870-71) | Napoleon III and Bismarck in front of the weaver's cottage near Donchery after the battle of Sedan - Anton von Werner.jpg <https://commons.wikimedia.org/wiki/File:Napoleon_III_and_Bismarck_in_front_of_the_weaver%27s_cottage_near_Donchery_after_the_battle_of_Sedan_-_Anton_von_Werner.jpg> | Anton von Werner | Anton von Wernerin maalaus: Napoleon III ja Bismarck Donchéryn kutojan mökin edessä Sedanin jälkeen; sopii samaan kohtaan. Teoksen tekijä kuollut 1915 (PD). (aineisto 1870 (or after); 480 x 353) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/sacre-coeur-j2/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j2 häviö (Pariisin antautuminen 28.1.1871) | Souvenir du siège et de la capitulation de Paris, 1870-1871, ND5086.jpg <https://commons.wikimedia.org/wiki/File:Souvenir_du_si%C3%A8ge_et_de_la_capitulation_de_Paris,_1870-1871,_ND5086.jpg> | AnonymousUnknown author | Saksalainen muistomitali Pariisin piirityksestä ja antautumisesta 28.1.1871 (kuvaus: numismatiikka, halkaisija 3,9 cm); sopii "häviöön", mutta pieni esine ja saksalaisen voittajan näkökulma. (aineisto En 1871; 4256 x 2832) | CC0; http://creativecommons.org/publicdomain/zero/1.0/deed.en | ei (kuvat/sacre-coeur-j2/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Panthéon
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j4 Mirabeau | Portrait of Honoré Gabriel Riqueti, comte de Mirabeau 1749-1791.jpg <https://commons.wikimedia.org/wiki/File:Portrait_of_Honor%C3%A9_Gabriel_Riqueti,_comte_de_Mirabeau_1749-1791.jpg> | Joseph Boze | Joseph Bozen muotokuva Mirabeausta (1749-1791); sopii jaksoon "ensimmäisenä kryptaan kannettiin Mirabeau". (aineisto 1789; 1040 x 1260) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/pantheon-j4/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j4 Mirabeau | Laurent Dabos - Portrait de Mirabeau (1749-1791) dans son cabinet de travail - P108 - Musée Carnavalet.jpg <https://commons.wikimedia.org/wiki/File:Laurent_Dabos_-_Portrait_de_Mirabeau_(1749-1791)_dans_son_cabinet_de_travail_-_P108_-_Mus%C3%A9e_Carnavalet.jpg> | Laurent Dabos | Laurent Dabosin muotokuva Mirabeausta työhuoneessaan (Musée Carnavalet); sopii jaksoon. (aineisto 1791; 3624 x 4383) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/pantheon-j4/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j4 Mirabeau | Portrait d'Honoré-Gabriel Riqueti, comte de Mirabeau (1749-1791).jpg <https://commons.wikimedia.org/wiki/File:Portrait_d%27Honor%C3%A9-Gabriel_Riqueti,_comte_de_Mirabeau_(1749-1791).jpg> | François-Louis Lonsing | François-Louis Lonsingin muotokuva Mirabeausta; sopii jaksoon. (aineisto second half of 18th century; 820 x 1024) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/pantheon-j4/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Notre-Dame (de Gaulle)
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j3 de Gaulle | Libération de Paris - 26 août 1944 - La foule attend le général de Gaulle devant la cathédrale Notre-Dame, rue de la Cit, PH11024.jpg <https://commons.wikimedia.org/wiki/File:Lib%C3%A9ration_de_Paris_-_26_ao%C3%BBt_1944_-_La_foule_attend_le_g%C3%A9n%C3%A9ral_de_Gaulle_devant_la_cath%C3%A9drale_Notre-Dame,_rue_de_la_Cit,_PH11024.jpg> | Préfecture de Police (Paris), photographe | Pariisin vapautus 26.8.1944: väkijoukko odottaa kenraali de Gaullea Notre-Damen edessä (Préfecture de Police). Paras osuma jaksoon "kiitosjumalanpalvelukseen osallistui de Gaulle". (aineisto En 1944; 4372 x 5816) | CC0; http://creativecommons.org/publicdomain/zero/1.0/deed.en | ei (kuvat/notre-dame-j3/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j3 de Gaulle | Libération de Paris - 26 août 1944 - Le général de Gaulle descend de voiture devant l'Hôtel-de-Ville, 4ème arrondissemen, PH11023.jpg <https://commons.wikimedia.org/wiki/File:Lib%C3%A9ration_de_Paris_-_26_ao%C3%BBt_1944_-_Le_g%C3%A9n%C3%A9ral_de_Gaulle_descend_de_voiture_devant_l%27H%C3%B4tel-de-Ville,_4%C3%A8me_arrondissemen,_PH11023.jpg> | Anonyme, photographe | Pariisin vapautus 26.8.1944: de Gaulle nousee autosta Hôtel de Villen edessä (Préfecture de Police); samaan päivään ja kulkueeseen kuuluva, mutta ei itse katedraali. (aineisto En 1944; 4240 x 5542) | CC0; http://creativecommons.org/publicdomain/zero/1.0/deed.en | ei (kuvat/notre-dame-j3/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j3 de Gaulle | The Liberation of Paris, 25 - 26 August 1944 HU66477.jpg <https://commons.wikimedia.org/wiki/File:The_Liberation_of_Paris,_25_-_26_August_1944_HU66477.jpg> | Unknown authorUnknown author | De Gaulle seurueineen kulkueessa Riemukaarelta Notre-Dameen kiitosjumalanpalvelukseen; kuvan lisenssi "Public domain" (tekijä tuntematon, kuvaustekstin tyyli viittaa brittiläiseen sotakuva-arkistoon): PD-peruste tarkistettava Commons-sivulta ennen käyttöä. (aineisto August 1944; 2480 x 1819) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/notre-dame-j3/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Saint-Eustache
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j3 kaste/Ludvig XIV | Portrait du Dauphin futur Louis XIV.1642.jpg <https://commons.wikimedia.org/wiki/File:Portrait_du_Dauphin_futur_Louis_XIV.1642.jpg> | Philippe de Champaigne / Claude Deruet | Dauphinin, tulevan Ludvig XIV:n muotokuva 1642 (Philippe de Champaigne / Claude Deruet); lapsi-Ludvig XIV, sopii kohtaan "nuori Ludvig XIV ensimmäisellä ehtoollisella". Muotokuva, ei kirkkokuvaa. (aineisto 17th century; 764 x 1024) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/saint-eustache-j3/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j3 kaste/Ludvig XIV | Portrait of Louis XIV 1644.jpg <https://commons.wikimedia.org/wiki/File:Portrait_of_Louis_XIV_1644.jpg> | Unidentified painter | Ludvig XIV:n muotokuva lapsena 1644 (öljy kankaalle 62 x 49,5 cm, tuntematon maalari). (aineisto 1644; 4600 x 5830) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/saint-eustache-j3/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j3 kaste/Ludvig XIV | Workshop of Beaubrun - Louis XIV as a child.png <https://commons.wikimedia.org/wiki/File:Workshop_of_Beaubrun_-_Louis_XIV_as_a_child.png> | French School / Workshop of Henri and Charles Beaubrun | Beaubrunin työpajan muotokuva lapsi-Ludvig XIV:stä (PNG 3408 x 4254). (aineisto 17th century; 3408 x 4254) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/saint-eustache-j3/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Pompidou-keskus
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j3 putket / rakenteet ulos | Air Vents at the Centre Pompidou 2.jpg <https://commons.wikimedia.org/wiki/File:Air_Vents_at_the_Centre_Pompidou_2.jpg> | DiscoA340 | Ilmastointiputket Pompidou-keskuksessa (kuvaus: "Air Vents at the Centre Pompidou"); sopii jaksoon "putket maalattiin käyttönsä mukaan". Huom: kuvauksesta ei selviä, näkyvätkö värilliset julkisivuputket. (aineisto 2022-07-27 19:39:44; 4000 x 3000) | CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0 | ei (kuvat/pompidou/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j4 piazza | La piazza devant le centre Georges Pompidou (Paris) (7195537716).jpg <https://commons.wikimedia.org/wiki/File:La_piazza_devant_le_centre_Georges_Pompidou_(Paris)_(7195537716).jpg> | Jean-Pierre Dalbéra from Paris, France | Piazza Pompidou-keskuksen edessä (Dalbéra 2012); sopii jaksoon "toinen puoli jäi aukioksi, piazzaksi". (aineisto 2012-05-13 15:34; 1365 x 1024) | CC BY 2.0; https://creativecommons.org/licenses/by/2.0 | ei (kuvat/pompidou/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j5 suljettu peruskorjaukseen | Le Centre Georges-Pompidou en travaux (2026).jpg <https://commons.wikimedia.org/wiki/File:Le_Centre_Georges-Pompidou_en_travaux_(2026).jpg> | JeremyJeanguenin | Pompidou-keskus peruskorjauksessa (kuvaus: täysi sulku 2026, otettu 8.7.2026); sopii jaksoon "nykyään suljettu uuteen peruskorjaukseen". (aineisto 2026-07-08 18:08:13; 3264 x 2448) | CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0 | ei (kuvat/pompidou/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Place des Vosges
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j2 Henrik IV | Pourbus, Frans - Official portrait of Henry IV as King of France.jpg <https://commons.wikimedia.org/wiki/File:Pourbus,_Frans_-_Official_portrait_of_Henry_IV_as_King_of_France.jpg> | Frans Pourbus the Younger | Frans Pourbus nuoremman virallinen muotokuva Henrik IV:stä Ranskan kuninkaana (1500 x 1658); sopii jaksoon "Henrik IV määräsi aukion rakennettavaksi". (aineisto 1613; 1500 x 1658) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/place-des-vosges-j2/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j2 Henrik IV | Portrait d'Henri IV - Frans Pourbus - Musée Condé.jpg <https://commons.wikimedia.org/wiki/File:Portrait_d%27Henri_IV_-_Frans_Pourbus_-_Mus%C3%A9e_Cond%C3%A9.jpg> | Frans Pourbus the Younger | Pourbusin muotokuva Henrik IV:stä (Musée Condé, 474 x 650); sama aihe kuin edellinen, pienempi. (aineisto 1610; 474 x 650) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/place-des-vosges-j2/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j2 Henrik IV | Portrait of Henri IV MET DP828946.jpg <https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_IV_MET_DP828946.jpg> | Augustin de Saint-Aubin / Frans Pourbus the Younger | Saint-Aubinin kaiverrus Pourbusin muotokuvan mukaan (MET); sama aihe, eri tekniikka. (aineisto 1777; 2474 x 4000) | CC0; http://creativecommons.org/publicdomain/zero/1.0/deed.en | ei (kuvat/place-des-vosges-j2/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Tour Montparnasse
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j3 onnettomuuden valokuva | Train wreck at Montparnasse 1895.jpg <https://commons.wikimedia.org/wiki/File:Train_wreck_at_Montparnasse_1895.jpg> | Photo credited to the firm Levy &amp; fils by this site. (It is credited to a photographer | Veturi seinän läpi Montparnassen asemalla lokakuussa 1895 (Lévy & fils), Place de Rennesin puolella; kuuluisa kuva. Huom: jakso 2 käyttää jo samaa tapahtumaa varastokuvana (22.10.1895), tarkista ettei sama kuva. (aineisto Taken in October 1895 // The dat; 1750 x 2100) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/tour-montparnasse/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j3 onnettomuuden valokuva | L'accident de la gare Montparnasse, PH10241.jpg <https://commons.wikimedia.org/wiki/File:L%27accident_de_la_gare_Montparnasse,_PH10241.jpg> | Neurdein Frères, photographe | Neurdein Frères: Montparnassen aseman onnettomuus 1895 (albumiinivedos); toinen otos samasta tapahtumasta. (aineisto En 1895; 3738 x 4606) | CC0; http://creativecommons.org/publicdomain/zero/1.0/deed.en | ei (kuvat/tour-montparnasse/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j5 näköala tornin huipulta | Eiffel Tower from Montparnasse Tower.jpg <https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_Montparnasse_Tower.jpg> | Pointois | Eiffel-torni nähtynä Tour Montparnassen huipulta (otettu 17.5.2022); sopii jaksoon "kaunein näköala, koska sieltä ei näe tornia". (aineisto 2022-05-17; 1396 x 1118) | CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0 | ei (kuvat/tour-montparnasse/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Bizet 1875
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j4 Bizet kuolee 1875 | Georges bizet.jpg <https://commons.wikimedia.org/wiki/File:Georges_bizet.jpg> | Étienne Carjat | Étienne Carjatin valokuvamuotokuva Georges Bizet'stä 1875; sopii jaksoon "Bizet kuoli 3. kesäkuuta 1875, 36-vuotiaana". (aineisto 1875; 1182 x 1632) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/bizet-1875/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j4 Carmenin ensi-ilta | Prudent-Louis Leray - Poster for the première of Georges Bizet's Carmen.jpg <https://commons.wikimedia.org/wiki/File:Prudent-Louis_Leray_-_Poster_for_the_premi%C3%A8re_of_Georges_Bizet%27s_Carmen.jpg> | Prudent-Louis Leray (1820-1879); Restored by Adam Cuerden | Prudent-Louis Leray: Carmenin ensi-illan litografiajuliste 1875 (Choudens / Lemercier; kunnostanut Adam Cuerden); sopii jaksoon "alku meni hyvin, yleisö kylmeni". (aineisto 1875; 6536 x 8944) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/bizet-1875/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j4 Bizet | Portrait de Georges Bizet (1838-1875), compositeur. PH20531.jpg <https://commons.wikimedia.org/wiki/File:Portrait_de_Georges_Bizet_(1838-1875),_compositeur._PH20531.jpg> | Carjat, Etienne (Fareins, 01–04–1828 - Paris, 09–03–1906), photographe | Carjatin Bizet-muotokuva (Paris Musées, valokuvatuloste, 1850-1875); sama aihe kuin ensimmäinen. (aineisto Entre 1850 et 1875; 3522 x 5598) | CC0; http://creativecommons.org/publicdomain/zero/1.0/deed.en | ei (kuvat/bizet-1875/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Kirahvi 1827
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j3 kirahvi kävelee Pariisiin | Giraffe Crossing (1827) by Jacques Raymond Brascassat.jpg <https://commons.wikimedia.org/wiki/File:Giraffe_Crossing_(1827)_by_Jacques_Raymond_Brascassat.jpg> | Jacques Raymond Brascassat | Brascassatin maalaus "Giraffe Crossing (1827)" (Commonsin otsikossa 1827, päiväyskentässä 1831; kuvaus niukka); mahdollisesti kirahvin matka. Sopivuus varmistettava silmin. (aineisto 1831; 600 x 502) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/kirahvi-1827/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j3 kirahvi / Geoffroy Saint-Hilaire | Giraffe du Sennaar.png <https://commons.wikimedia.org/wiki/File:Giraffe_du_Sennaar.png> | Drawing: Meunier (?) Lithography : Langlumé | Litografia "Giraffe du Sennaar" 1827 (Meunier, Langlumé) Geoffroy Saint-Hilairen artikkelista kuninkaan kirahvista; sopii jaksoon (hänen mukanaan kävelyllä), mutta tieteellinen kuva, ei kävelykuva. (aineisto 1827; 2383 x 3455) | Public domain; ei osoitetta rajapinnassa | ei (kuvat/kirahvi-1827/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j3 kirahvi | Girafe agée de 2 ans haute de 12 pieds. Envoyée au Roi de France par le Pacha d'Egypte. 2022.0.1439.jpg <https://commons.wikimedia.org/wiki/File:Girafe_ag%C3%A9e_de_2_ans_haute_de_12_pieds._Envoy%C3%A9e_au_Roi_de_France_par_le_Pacha_d%27Egypte._2022.0.1439.jpg> | Anonyme, dessinateur-lithographe | Värillinen litografia ca 1827 "Kaksivuotias, 12 jalan korkuinen kirahvi, lähetetty Ranskan kuninkaalle Egyptin pashalta" (Paris Musées); kuvaa kirahvin saapumista kuninkaalle. (aineisto Vers 1827; 2325 x 3000) | CC0; http://creativecommons.org/publicdomain/zero/1.0/deed.en | ei (kuvat/kirahvi-1827/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Patonki 1994
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j4 raati | 040105 Brabyn 4640wc.jpg <https://commons.wikimedia.org/wiki/File:040105_Brabyn_4640wc.jpg> | David Brabyn (davidbrabyn.com) | David Brabyn: raatilainen tarkastelee patonkeja Grand Prix de la Baguette -kilpailussa Pariisissa 5.1.2004 (120 leipuria; voittaja Pierre Thilloux, La Fournée d'Augustine). Osuu suoraan jaksoon "raati arvostelee leivät". (aineisto 2004-01-05 16:01:37; 1500 x 999) | CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0 | ei (kuvat/patonki-1994/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Notre-Dame 2019
+
+| jakso | Commons-sivun otsikko + URL | tekijä | teos/kuvaus | lisenssi (rajapinta) + osoite | pienoiskuvan polku | silmin katsottu |
+|---|---|---|---|---|---|---|
+| j4 patsaat nostettu pois | Flèche et statues en restauration.jpg <https://commons.wikimedia.org/wiki/File:Fl%C3%A8che_et_statues_en_restauration.jpg> | SamuelPrr14 | SamuelPrr14 13.2.2019: "Flèche et statues en restauration", tornin huippu ja patsaat restauroinnissa ennen paloa; sopii jaksoon "kuusitoista patsasta nostettu katolta". (aineisto 2019-02-13 16:33:21; 3456 x 4608) | CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0 | ei (kuvat/notre-dame-2019/ehdokas1.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j4 patsaat | Paryz, Notre Dame, fot Ivonna Nowicka (141).jpg <https://commons.wikimedia.org/wiki/File:Paryz,_Notre_Dame,_fot_Ivonna_Nowicka_(141).jpg> | Ivonna Nowicka | Ivonna Nowicka 2014: lyödyt kuparipatsaat (apostolit) ja katon/tornin osa, joka tuhoutui 15.4.2019; patsaat vielä paikoillaan. (aineisto 2014-09-06 17:02:00; 3016 x 2010) | CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0 | ei (kuvat/notre-dame-2019/ehdokas2.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+| j4 patsaat (heikoin) | Paryz, Notre Dame, fot Ivonna Nowicka (132).jpg <https://commons.wikimedia.org/wiki/File:Paryz,_Notre_Dame,_fot_Ivonna_Nowicka_(132).jpg> | Ivonna Nowicka | Ivonna Nowicka 2014: palossa tuhoutunut katon ja tornin osa sekä patsaat; sama aihe kuin edellinen, laajempi näkymä. (aineisto 2014-09-06 17:00:32; 3217 x 2142) | CC BY-SA 4.0; https://creativecommons.org/licenses/by-sa/4.0 | ei (kuvat/notre-dame-2019/ehdokas3.jpg ei luotu) | EI katsottu (pienoiskuvan haku KIELLETTY); arvio otsikosta ja kuvauksesta |
+
+### Piaf ja Django (j4, Louis Leplée)
+
+Ei ehdokasta. Haut "Louis Leplée Piaf" (tuloksina vain La Vie en rose -ruusuja ja lehden kansi), "Edith Piaf 1936 Gerny's" ja "Edith Piaf young 1930s" (tyhjät), "Edith Piaf 1935" (yksi aiheeseen kuulumaton PDF) ja "Édith Piaf portrait" (Studio Harcourt 1950, Correio da Manhã 1957-59 ja pieni lapsikuva 143 x 269; kaikki väärältä ajalta, 1935-tilanteeseen ei sovi). Louis Leplée -kuvaa tai 1930-luvun Piaf-kuvaa ei löytynyt Commonsista näillä hauilla.
+
+### Pompidou-keskus, j2 (Piano ja Rogers, kilpailu 1971)
+
+Ei ehdokasta. Haut "Renzo Piano Richard Rogers" (tulokset: Veilhanin veistos "Renzo Piano & Richard Rogers" 2013, tekijänoikeudenalainen nykytaideteos, hylätty), "Georges Pompidou president portrait" (ei osumia presidentin muotokuvaan), "Centre Pompidou construction site 1974", "Beaubourg 1976", "Plateau Beaubourg" ja rakennusvaiheen haut (tyhjiä tai Metzin keskus). 1970-luvun rakennusvaiheen kuvaa ei löytynyt; rajoitus 3 ehdokasta yhteensä käytettiin jaksoille j3, j4 ja j5.
+
+### Sacré-Cœur j2, lupaus kirkosta
+
+Abadien suunnitelmaa tai kansalliskokouksen päätöstä esittävää kuvaa ei löytynyt (hakujen "Abadie projet 1874" ja "construction chantier" tulokset: tyhjä ja yksi PDF). Ehdokkaat kuvaavat vain häviötä.
+
+#### Huomioita ehdokkaista
+
+- Kirahvi: yksikään ehdokas ei esitä varmasti kirahvin kävelyä Marseillesta Pariisiin; Brascassatin maalauksen aihe on varmistettava silmin.
+- Montparnasse j3: jakso 2 käyttää jo varastokuvaa samasta onnettomuudesta; ehdokas ei saa olla sama kuva.
+- Notre-Dame de Gaulle: kolmannen ehdokkaan (HU66477) PD-peruste on epäselvä (kuva näyttää lähtöisin brittiläisestä sotakuva-arkistosta); käytä ensisijaisesti ehdokkaita 1 ja 2 (CC0).
+- Notre-Dame 2019: palon jälkeisen ensimmäisen messun (kypärät) kuvaa ei löytynyt; ehdokkaat esittävät patsaita tai tornia ennen paloa.
+- Tekijänimi pakollinen (CC BY / CC BY-SA): Pompidou j3-j5 (DiscoA340, Dalbéra, JeremyJeanguenin), Montparnasse j5 (Pointois), Patonki (Brabyn), Notre-Dame 2019 (SamuelPrr14, Nowicka). Kaikki muut ehdokkaat ovat CC0 (museoiden ja Préfecture de Policen aineistoa) tai PD.
+
+#### Haut ja virheet
+
+Rajapintahaut (commons.wikimedia.org/w/api.php) kaikki OK; lokiin: /Users/Shared/Claude/luovutukset/sk-lahteet-20261125/kuvat/loki.txt. KIELLETTY: kolme pienoiskuvahakua (thumb.wikimedia.org, 01.39). VIRHE: ei yhtään. Haettu API-vastaukset: kansio kuvat/haut/ (tämän ajon uudet: notredame2019a-c, piaf-*, patonki2, kirahvi2-3, bizet2-3, sacre-coeur5, pompidou11-13, vosges3).
+
+
+# LIITE W: Wikipedia-vaihe (yöllä 25.11.2026; apulaisten yksityiskohtaiset taulukot, korvattu virallisilla lähteillä siltä osin kuin V-liitteet kattavat)
 
 
 ## A1: era1.md väitteiden tarkistus lähdesivuja vasten (25.11.2026)
