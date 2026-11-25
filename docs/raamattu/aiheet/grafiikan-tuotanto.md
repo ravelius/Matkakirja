@@ -4,9 +4,9 @@ TAVOITE: Pelaaja näkee yhtenäistä, todentuntuista grafiikkaa, joka vastaa tod
 
 SÄÄNNÖT:
 1. Codex tekee kuvat, pinnat ja Tripo-mallit; Claude pelin koodin, ei aja Tripoa eikä kuvageneraattoria. [R-7.15] [R-2.181] [R-2.182]
-2. Kuvat tilaa Codexin kuvasessio, mallit Tripo-sessio; tilaukset postilaatikossa. [R-7.15] [R-7.14]
+2. Kuvat tilaa Codexin kuvasessio, mallit Tripo-sessio. [R-7.15] [R-7.14]
 3. Ennen tilausta tarkistetaan kohde, aiempi työ, päätökset. Tilaus kertoo, liikkuuko malli; liikkumaton ilman luurankoa. [P-261023-1] [R-7.15]
-4. Kuvaputki: HERO (nykyinen kohde, 2–3 Commons-viitekuvaa), IHME (kadonnut tai loistoaika, havainnekuva) tai AARRE (esine vaalealla pergamentilla). [R-11.11] [R-11.13] [R-2.51]
+4. Kuvaputki: JULISTE (mainostolppien koe), HERO (nykyinen kohde, 2–3 Commons-viitekuvaa), IHME (kadonnut tai loistoaika, havainnekuva) tai AARRE (esine vaalealla pergamentilla). [R-11.11] [R-11.13] [R-2.51] [P-261125-29]
 5. Ei tekstiä tai vesileimaa. Uusin OpenAI-malli (vaihto kokeella); JPG, peliin webp. Pulun kuva aina Codexilta: aidon näköinen neliö, aihe ympyrässä; paikkaan sopivia lintuja, eläimiä tai söpöä, pullaa säästeliäästi; Venetsiassa ihastussarja. [R-2.51] [R-11.12] [R-11.11] [P-261115-6] [P-261115-7] [P-261116-3] [P-261116-9] [P-261116-10]
 6. Talot ja ympäristö koodilla. Koristeellinen merkkirakennus Tripolla, kaksi tasoa (kaukaa kevyt, läheltä tarkka); peliin omistajan vertailukuvan jälkeen. Hahmot, eläimet ja esineet Tripolla, katukalusteet koodilla (L1); katuihmiset ilmaisella MakeHumanilla, vaatteet, kasvot ja hiukset kuvapintana; skannattu ihminen vain vertailuun [P-261124-24] [P-261124-25]. Temple-nukkekoti (2D-nuket) odottaa omistajaa. [P-261109-2] [P-261115-20] [P-261116-4] [P-261116-5] [P-261116-7] [P-261116-8] [P-261117-57] [P-261117-114] Loput Tripo-mallit peliin, ellei koodiversiota ole; tunnetuimmat (mallit-ja-3d) aina kartalla, muut avattaessa. [P-261120-18] [P-261120-22] [P-261122-55] [P-261122-56]
 7. Codexin kuvilla ja Tripolla pysyvä lupa ilman korttia; Tripolla massaerätkin saldon rajoissa, ei ostoja. Lupa ei ole mallin hyväksyntä (mallit-ja-3d). [R-7.15] [P-261105-3] [P-261117-2]
@@ -22,6 +22,6 @@ SÄÄNNÖT:
 EI VIKA:
 
 TEKOTAPA:
-- Posti: haara claude/postilaatikko. Vahti: codex-odottaa.py.
+- Posti: haara claude/postilaatikko.
 - Herokuvat: hero-kuvakulmat.mjs. Mallit: codex-3d-toimitus.md.
 - Muu generointi: kertojaaanet, omistajan-kanssa.
