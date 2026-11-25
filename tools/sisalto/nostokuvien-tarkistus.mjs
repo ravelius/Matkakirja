@@ -8,7 +8,7 @@
  * Nostot ja tunnukset samat kuin tekstien tarkistuksessa (SK:n tools/sisalto/noston-tarkistus.mjs, PR 7223): A 13 jaksollista
  * (karttavalo = kohteen id), B 4 kadonnutta, C 14 nähtävyysjuttua, D 9 tarinapaikkaa, F 6 historian hetkeä (nähtävyysjuttu;
  * jutun nosto-linkki → linkitetyn noston karttavalo, jonka kuvat pelaaja näkee).
- *   vajaa     alle 3 kuvaa                    liikaa   yli 4 kuvaa (Pariisissa; yleinen katto 7 tests/noston-jaksot.test.mjs)
+ *   vajaa     alle 3 kuvaa                    liikaa   yli 4 kuvaa (Pariisissa; nostokohtainen poikkeus KUVIA_MAX_NOSTO; yleinen katto 7 tests/noston-jaksot.test.mjs)
  *   viimeinen viimeinen kuva ei ole laji valokuva
  *   laji | lyhyt | lahde | tekija | lisenssi   jollakin kuvalla kenttä puuttuu (laji myös: ei sallitusta joukosta)
  *   mitat     jollakin kuvalla viedyn kuvan mitat eivät ole 1200 × 800 (tools/sisalto/nostokuva.mjs kirjoittaa ne)
@@ -40,11 +40,19 @@ export const HETKET_F = ['Curie 1898', 'Lavoisier 1780', 'Pasteur 1862', 'Eiffel
 
 const tyhja = (x) => typeof x !== 'string' || !x.trim();
 
-/** Yhden noston rikkeet kuvalistasta (nostokuvat-muoto). */
-export function kuvienRikkeet(kuvat) {
+/*
+ * Nostokohtainen yläraja yleisen KUVIA.max (4) sijaan. VAIN tämä nosto; yleinen raja ei muutu.
+ * sainte-chapelle 5: KK:N PÄÄTÖS 25.11.2026 klo 20.43 (aiempi: K-3 'Pariisin katto 4', KK 20.11. 09.18; P-261122-61;
+ * KK 20.11. 14.00 'kuva jaksossa, jossa kertoja sanoo asian'): piha, kaulanauha, yotapaaminen, parlamentti, ikkunat,
+ * koska jokainen kuva näkyy jaksossa, jossa sen asia kerrotaan.
+ */
+export const KUVIA_MAX_NOSTO = { 'sainte-chapelle': 5 };
+
+/** Yhden noston rikkeet kuvalistasta (nostokuvat-muoto); id antaa nostokohtaisen ylärajan (KUVIA_MAX_NOSTO). */
+export function kuvienRikkeet(kuvat, id) {
   const r = new Set();
   if (kuvat.length < KUVIA.min) r.add('vajaa');
-  if (kuvat.length > KUVIA.max) r.add('liikaa');
+  if (kuvat.length > (KUVIA_MAX_NOSTO[id] ?? KUVIA.max)) r.add('liikaa');
   if (kuvat.at(-1)?.laji !== 'valokuva') r.add('viimeinen');
   for (const k of kuvat) {
     if (!LAJIT.has(k.laji)) r.add('laji');
@@ -92,7 +100,7 @@ export async function keraaPariisinNostokuvat({ juuri, tiedostot = null } = {}) 
 
 export async function laskeRikkeet(opts) {
   return (await keraaPariisinNostokuvat(opts)).map((n) => ({ id: n.id, ryhma: n.ryhma, nimi: n.nimi, rivi: n.rivi, kuvia: n.kuvat.length,
-    rikkeet: kuvienRikkeet(n.kuvat) }));
+    rikkeet: kuvienRikkeet(n.kuvat, n.id) }));
 }
 
 /** Rikkeiden määrä lajeittain (montako nostoa rikkoo kutakin). */

@@ -19,7 +19,8 @@ const valot = new Map(JSON.parse(tiedostot.get('kokoelmat/karttavalot.json')).al
 const KUVAT = [
   ['eiffel-torni', 'tarina-eiffel-torni-4-lustig-1200.jpg', 2],
   ['sainte-chapelle', 'tarina-sainte-chapelle-1-piha-1200.jpg', 0],
-  ['sainte-chapelle', 'tarina-sainte-chapelle-4-parlamentti-1200.jpg', 2],
+  ['sainte-chapelle', 'tarina-sainte-chapelle-3-yotapaaminen-1200.jpg', 2],   // valoisampi yökuva (KK 25.11.2026 klo 20.39)
+  ['sainte-chapelle', 'tarina-sainte-chapelle-4-parlamentti-1200.jpg', 3],
   ['curie-1898', 'tarina-curie-1898-1-vaja-1200.jpg', 0],
   ['curie-1898', 'tarina-curie-1898-2-radiumtyo-1200.jpg', 1],
   ['curie-1898', 'tarina-curie-1898-4-hohto-1200.jpg', 2],
@@ -30,7 +31,7 @@ const KUVAT = [
 ];
 
 test('10 K-5-kuvaa on oikean noston listassa oikealla jaksopaikalla havainnekuvina', () => {
-  assert.equal(KUVAT.length, 10);   // kaulanauha ei enää Codex-kuva: Taunayn kaiverrus (SK 24.11., KK 09.16)
+  assert.equal(KUVAT.length, 11);   // kaulanauha on Taunayn kaiverrus (KK 24.11. 09.16); jakson 3 yökuva Codexilta (KK 25.11. 20.39)
   for (const [tunnus, tiedosto, paikka] of KUVAT) {
     const lista = valot.get(tunnus)?.nostokuvat;
     assert.ok(Array.isArray(lista), `${tunnus}: ei nostokuvia`);
@@ -59,7 +60,8 @@ test('selitteissä ei väitetä kuvaa aidoksi eikä mainita viitan väriä', () 
 const JAKSOT = [
   ['eiffel-torni', 4, 'lustig', /Lustig/],
   ['sainte-chapelle', 1, 'piha', /palatsin pihalla/],
-  ['sainte-chapelle', [2, 3], 'kaulanauha', /Hovin jalokivikauppiaat tekivät kaulanauhan/],   // Taunayn kaiverrus kaulanauhasta, sama kuva jaksoilla 2 ja 3 (KK 09.16, 09.3x); teksti KK 09.21
+  ['sainte-chapelle', 2, 'kaulanauha', /Hovin jalokivikauppiaat tekivät kaulanauhan/],   // Taunayn kaiverrus kaulanauhasta (KK 24.11. 09.16); teksti KK 09.21
+  ['sainte-chapelle', 3, 'yotapaaminen', /Elokuussa 1784 kardinaali tapasi Versailles'n puistossa/],   // KK 25.11.2026 klo 20.39
   ['sainte-chapelle', 4, 'parlamentti', /Pariisin parlamentissa/],
   ['curie-1898', 1, 'vaja', /Curien vaja/],
   ['curie-1898', 3, 'radiumtyo', /eikä pitänyt sadetta, ja malmia kului tonneittain/],
