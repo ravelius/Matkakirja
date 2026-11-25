@@ -389,3 +389,13 @@ test('portti: automaattinen nosto nostaa kelpaavan rivin (tehty)', () => {
   assert.match(r.stdout, /SEURAAVA NS: Seuraava/);
   assert.equal(lue(k).rivit[1].tila, 'työn alla');
 });
+
+test('lukko: 20 rinnakkaista lisäystä säilyy kaikki (JU 25.11., Tarkastaja V2)', async () => {
+  const k = uusi();
+  const { spawn } = await import('node:child_process');
+  const tulokset = await Promise.all(Array.from({ length: 20 }, (_, i) => new Promise((ok) => {
+    spawn('python3', ['-I', komento, '--kansio', k, 'lisaa', `Rinnakkainen ${i}.`, '--teksti', 't', '--tila', 'jonossa']).on('close', ok);
+  })));
+  assert.deepEqual(tulokset, Array(20).fill(0));
+  assert.equal(lue(k).rivit.filter((r) => r.otsikko.startsWith('Rinnakkainen')).length, 20);
+});

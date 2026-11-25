@@ -49,6 +49,8 @@ Junavaihe ajetaan ensin: jos juna.py hylkää, työlistaan ei kirjoiteta mitää
 Tallennus: .tmp + os.replace + copymode, tarkistus ennen tallennusta. Paluukoodi 0 = ok, 1 = hylätty, 2 = käyttövirhe.
 """
 import argparse
+import contextlib
+import fcntl
 import importlib.util
 import json
 import os
@@ -509,6 +511,30 @@ def junavaihe(komento, juna, teksti, kansio):
         raise Virhe("junavaihe hylätty (työlistaan ei kirjoitettu): %s" % e)
 
 
+@contextlib.contextmanager
+def lukko(args, odotus_s=20):
+    """Luku–muutos–tallennus yksi kerrallaan (JU 25.11., Tarkastaja V2): kirjoittavat komennot lukitsevat <tyolista.json>.lukko (flock vapautuu
+    prosessin loppuessa). Lukevat komennot eivät odota."""
+    if args.komento in ("seuraava", "paketti", "avoimet", "tila"):
+        yield
+        return
+    polku = args.tiedosto or os.path.join(etsi_kansio(args.kansio), "tyolista.json")
+    if not os.path.exists(polku):
+        yield
+        return
+    with open(polku + ".lukko", "a") as f:
+        loppu = time.time() + odotus_s
+        while True:
+            try:
+                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except OSError:
+                if time.time() > loppu:
+                    raise Virhe("työlistan lukko ei vapaudu %d s:ssa: %s.lukko" % (odotus_s, polku))
+                time.sleep(0.05)
+        yield
+
+
 def toiminta(args):
     kansio = etsi_kansio(args.kansio) if not args.tiedosto or args.kansio else os.path.dirname(os.path.abspath(args.tiedosto))
     polku = args.tiedosto or os.path.join(kansio, "tyolista.json")
@@ -914,7 +940,8 @@ def main(argv):
     except SystemExit as e:
         return 2 if e.code else 0
     try:
-        return toiminta(args)
+        with lukko(args):
+            return toiminta(args)
     except Virhe as e:
         print("HYLÄTTY: %s" % e)
         return 1
