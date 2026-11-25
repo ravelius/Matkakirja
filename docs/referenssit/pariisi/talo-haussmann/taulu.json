@@ -363,7 +363,7 @@
       "nimi": "parvekenauhan konsolit (k1, 2. kerroksen jatkuva parveke): akseliväli",
       "arvo": 0.63,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m = 80 px, 66,7 px/m; tarkistus: kaksi kerrosta 411 px = 6,16 m (2 x 3,0 m: ero 3 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k1-viivat.jpg; 5 väliä = 211 px (x 251–462, ensimmäisen konsolin keskeltä), väli 42,2 px = 0,63 m (Tarkastajan mittaus 42,3 px); ala- ja etuviisto, ±25 %"
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m = 80 px, 66,7 px/m; tarkistus: kaksi kerrosta 411 px = 6,16 m (2 x 3,0 m: ero 3 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k1-viivat.jpg; 5 väliä = 211 px (x 251–462, ensimmäisen konsolin keskeltä), väli 42,2 px (Tarkastajan mittaus 42,3 px); ala- ja etuviisto, ±25 %"
     },
     {
       "nimi": "parvekenauhan konsoli hattulistoineen (k1): korkeus",
@@ -381,7 +381,7 @@
       "nimi": "iso parvekekonsoli: syvyys (ulkonema laatan alla)",
       "arvo": "Ei tiedetä",
       "yksikko": "",
-      "lahde": "Ei tiedetä: k8 näyttää ison konsolin kyljen, mutta kamera on alhaalla ja sivulla eikä kuvassa ole ihmistä, ovea tai kerrosta mittakaavaksi (ero yli 20 %); suhdelukua ei anneta, koska viisto kulma vääristää syvyyttä; KR käyttää 0,3 m (taulun konsoli-rivi), arvio (kuva k8: /Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k8-boulevard-de-magenta-paris-num-ro-56-console-01.jpg)"
+      "lahde": "Ei tiedetä: k8 näyttää ison konsolin kyljen, mutta kamera on alhaalla ja sivulla eikä kuvassa ole ihmistä, ovea tai kerrosta mittakaavaksi (ero yli 20 %); syvyyden ja korkeuden suhdelukua ei anneta: konsolin ylä- ja alareunaa ei voi rajata (kierre liukuu laatan alapintaan, alhaalla akantus liittyy leijonanpäähän) ja kuva on viisto (2,4x-suurennos x 250–850 y 120–820 ja 4x-suurennos x 250–580 y 120–420); KR käyttää 0,3 m (taulun konsoli-rivi), arvio (kuva k8: /Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k8-boulevard-de-magenta-paris-num-ro-56-console-01.jpg)"
     },
     {
       "nimi": "pieni räystäskonsoli: syvyys",
@@ -525,7 +525,7 @@
       "nimi": "3. asuinkerroksen kartussi kasvon ympärillä (simpukkamainen kehä): leveys",
       "arvo": 0.63,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m = 80 px, 66,7 px/m; tarkistus: kaksi kerrosta 411 px = 6,16 m (2 x 3,0 m: ero 3 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k1-viivat.jpg; kehä 42 px (x 466–508, y 466: kehän vasen reuna – oikea reuna), ei kasvo; 8x-suurennos x 430–560 y 435–500; matala resoluutio, ±35 %"
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m = 80 px, 66,7 px/m; tarkistus: kaksi kerrosta 411 px = 6,16 m (2 x 3,0 m: ero 3 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k1-viivat.jpg; kehä 42 px = 0,63 m (x 466–508, y 466: kehän vasen reuna – oikea reuna), ei kasvo; 8x-suurennos x 430–560 y 435–500; matala resoluutio, ±35 %"
     },
     {
       "nimi": "3. asuinkerroksen kasvo kartussissa: korkeus",
@@ -603,7 +603,7 @@
       "nimi": "kiven pituus (2. asuinkerroksen seinäpinta, k5): reunasta reunaan syöksytorven yli (yläraja)",
       "arvo": 0.77,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; kiven reunat x 728 ja 796 = 68 px (viiva y 440); syöksytorvi x 757–770 peittää kohdan eikä sauma näy torven takana: jos sauma on torven takana, kivet ovat 0,32–0,34 m (28–30 px torven kummallakin puolella); 6x-suurennos x 690–840 y 340–510; ±40 %"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; kiven reunat x 728 ja 796 = 68 px (viiva y 440); syöksytorvi x 758–769 (Tarkastaja) peittää kohdan eikä sauma näy torven takana: jos sauma on torven takana, kivet ovat 0,32–0,34 m (28–30 px torven kummallakin puolella); 6x-suurennos x 690–840 y 340–510; ±40 %"
     },
     {
       "nimi": "kiven limitys 1. asuinkerroksen seinäpinnalla (k5): pystysaumojen siirros peräkkäisissä kivikerroksissa",
