@@ -750,6 +750,30 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-25",
+   "nimi": "Viasta uusi tehtävä, ei korjauskehotus",
+   "roolit": [
+    "KK",
+    "PT",
+    "Tarkastaja"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "25.11.2026",
+     "klo": "10.40",
+     "lahde": "P-261125-18",
+     "sanat": "älä tee pelkkää korjauskehotusta sessioille vaan anna uusi tehtävä joka on promptattu niin että vastaavaa ongelmaa ei tule jos havaitset sellaisen tarkistuksessa. uusi prompti antaa seuraavan työn ja korjaa myös vanhan ongelman. tämän idea on välttää turhaa viestittelyä ja hioa prompteja niin että lopputulos olisi aina kerralla valmis.",
+     "sha": "cd20856179c4020a",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-25T08:43:39.359Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
