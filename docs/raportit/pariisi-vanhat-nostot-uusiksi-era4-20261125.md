@@ -183,7 +183,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 5. Monet (1872)
 
-**Otsikko:** Monet. Puhetekstiä 274 merkkiä (katto 1 200).
+**Otsikko:** Monet. Puhetekstiä 268 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -192,7 +192,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | 1 | koukku / isoisä | Pariisi, 1873. Kävin tänään katsomassa maalauksia. | 50 | ei kuvaa |
 | 2 | tapahtuma | Claude Monet maalasi vuonna 1872 teoksen nimeltä Impression, soleil levant. | 75 | Claude Monet'n Impression, soleil levant, 1872 |
 | 3 | tapahtuma | Maalaus antoi nimensä Monet’n ryhmälle. | 39 | ei kuvaa varastossa |
-| 4 | käänne | Siksi ryhmä tunnetaan nimellä impressionistit. | 46 | ei kuvaa varastossa |
+| 4 | käänne | Ryhmä tunnetaan nimellä impressionistit. | 40 | ei kuvaa varastossa |
 | 5 | tänään | Nykyään maalaus on Pariisin Musée Marmottan Monet'n kokoelmissa. | 64 | Musée Marmottan Monet Pariisissa nykyään |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1872 · maalaus valmistui ("vuonna 1872"). Vain yksi rivi: muut (1873, 1874, 1886) poistettu, eikä uusia faktoja lisätty (vuosirivejä 2–4 ei täyty).
