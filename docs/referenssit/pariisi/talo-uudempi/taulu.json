@@ -1,0 +1,174 @@
+{
+  "taso": "pariisi",
+  "laji": "talo-uudempi",
+  "nimi": "Uudempi talo (yleispinta) 1945–",
+  "suoja": "vapaa (rakennustyyppi; valokuvien kohteet 1960–1991 asuin- ja toimistotaloja)",
+  "tuntomerkit": [
+    {
+      "teksti": "tasainen ruudukko: vaakasuora kerrosjako ja pystysuora pilarijako, julkisivu kivilaattoja tai rappausta (k1, k2)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "ikkunat neliömäisiä tai nauhana, ei vyölistoja eikä koristeita (k1, k2)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "parvekkeet betonilaatikoita tai jatkuvia laattoja, kaide matala (k1, k3 oikea reuna)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "katutaso pilotis-kerros: pylväät, kaupan tai aulan lasi (k2)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "tasakatto, ylin kerros sisennetty tai kaide kattoreunassa (k1)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "kerroskorkeus",
+      "arvo": 2.6,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±25 %; kerrosväli 95 px / ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: ikkunaruutu ≈ k2:n ikkuna 1,5 m; kerrosväli 180 px = 2,6 m (k2: 2,4 m, k3 oikea reuna 2,5–2,9 m); ±25 %; 180 px"
+    },
+    {
+      "nimi": "ikkunan leveys (neliöikkuna)",
+      "arvo": 1.5,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±25 %; ikkuna 60 px"
+    },
+    {
+      "nimi": "ikkunan korkeus (neliöikkuna)",
+      "arvo": 1.25,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±25 %; ikkuna 50 px"
+    },
+    {
+      "nimi": "ruudukon pystyjako (ikkunoiden akseliväli)",
+      "arvo": 2.4,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±25 %; väli 96 px"
+    },
+    {
+      "nimi": "betoniparvekelaatikko (k1): leveys",
+      "arvo": 1.2,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: ikkunaruutu ≈ k2:n ikkuna 1,5 m; kerrosväli 180 px = 2,6 m (k2: 2,4 m, k3 oikea reuna 2,5–2,9 m); ±35 %; laatikko 80 px"
+    },
+    {
+      "nimi": "betoniparvekelaatikko (k1): ulkonema",
+      "arvo": 0.6,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: ikkunaruutu ≈ k2:n ikkuna 1,5 m; kerrosväli 180 px = 2,6 m (k2: 2,4 m, k3 oikea reuna 2,5–2,9 m); ±40 %; suuruusluokka; syvyys viistokuvassa 40 px"
+    },
+    {
+      "nimi": "pilotis-kerros (k2): korkeus",
+      "arvo": 3.7,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±30 %; y 850–1000 = 150 px"
+    },
+    {
+      "nimi": "pilotis-kerros: pylväsväli",
+      "arvo": 3.7,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±30 %; väli 150 px"
+    },
+    {
+      "nimi": "kerroksia (k2)",
+      "arvo": 8,
+      "yksikko": "krs",
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); kerrokset laskettu kuvasta: 7 ikkunariviä ja pilotis-kerros; laskettu"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "kivilaattaverhous (toimistotalo, k2)",
+      "srgb": "#bdbdbb",
+      "lahde": "A: otos k2:sta x 100–160, y 300–360"
+    },
+    {
+      "nimi": "betoniparveke (k1, aurinko)",
+      "srgb": "#c5b9a8",
+      "lahde": "A: otos k1:stä x 425–495, y 445–465"
+    }
+  ],
+  "kuluma": [
+    "laattapinta tasaisen likainen kehysten alta (k2)",
+    "tasapintainen betoni ei patinoidu, mutta kosteus tummentaa laattojen liitokset (k2)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "uudempi talo seisoo leveän kadun varrella, katutaso pilotis-kerroksena kaupoille tai aulalle",
+      "lahde": "ARVIO VALOKUVASTA: k2 (Avenue d'Italie, pilotis-kerros)"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Paris 75013 Rue Charcot no 002 Immeuble 1991.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_75013_Rue_Charcot_no_002_Immeuble_1991.jpg",
+      "tekija": "ArchiModerne",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-25",
+      "sha256": "73f515f019704c390f3b7e45a19a829fe975dc0cb206f0987ddd8caad3ca973b",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1417,
+      "korkeus": 1088
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-avenue-d-italie-2-12-paris.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Avenue d'Italie, 2-12 (Paris).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Avenue_d%27Italie,_2-12_(Paris).jpg",
+      "tekija": "Tangopaso",
+      "lisenssi": "Public domain",
+      "haettu": "2026-11-25",
+      "sha256": "c757392358ac5e14a05697dbdb727d5663a5acb6173acae10649919daef4eb60",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-f8635-paris-13-rues-charcot-et-xaintrailles-imme.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:F8635 Paris 13 rues Charcot et Xaintrailles immeuble angle rwk.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:F8635_Paris_13_rues_Charcot_et_Xaintrailles_immeuble_angle_rwk.jpg",
+      "tekija": "Mbzt",
+      "lisenssi": "CC BY 4.0",
+      "haettu": "2026-11-25",
+      "sha256": "1139e7c2bb73370286a4dc0818170aa3b979deaa21ad7c65142de01aa9ceb7ec",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1067,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [
+    "otsalista, lukkokivi, pilasteri, sokkeli: tyypillä ei näitä osia kuvissa k1–k3; ruudukon pilarit ovat julkisivun runko, ei koriste",
+    "kaiteen korkeus ja parvekkeen leveys: k1:n parvekkeet ovat 1991-talon erikoismuoto, k3:n oikea reuna kuvattu vain osittain",
+    "syöksytorvi ja kattoikkuna: eivät näy kuvissa",
+    "tyypin 1945-luvun taloja on kuvattu vain kolme (1991, 1960-luvun toimistotalo, yksi oikea reuna): yleistys on karkea",
+    "kaikki ulkonemat ovat suuruusluokkia: viistokuva ilman mittakaavaa"
+  ],
+  "hyvaksytty": ""
+}
