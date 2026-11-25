@@ -606,7 +606,7 @@
       "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; kiven reunat x 728 ja 796 = 68 px (viiva y 440); syöksytorvi x 758–769 (Tarkastaja) peittää kohdan eikä sauma näy torven takana: jos sauma on torven takana, kivet ovat 0,32–0,34 m (28–30 px torven kummallakin puolella); 6x-suurennos x 690–840 y 340–510; ±40 %"
     },
     {
-      "nimi": "kiven limitys 1. asuinkerroksen seinäpinnalla (k5): pystysaumojen siirros peräkkäisissä kivikerroksissa",
+      "nimi": "kiven limitys 1. asuinkerroksen seinäpinnalla (k5): pystysaumojen siirros peräkkäisissä uraväleissä; uravälin sisällä 0",
       "arvo": 0.33,
       "yksikko": "m",
       "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±40 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; pystysauma ylemmässä uravälissä x 1034 ja seuraavassa x 1063 = 29 px (viiva y 644); kivet 34–69 px = 0,39–0,78 m; 8x-suurennos x 1000–1103 y 588–700; 2. asuinkerroksen limitystä ei voi lukea (syöksytorvi)"
@@ -857,7 +857,7 @@
     "yksikko": "m",
     "vari": {}
   },
-  "hyvaksytty": "KK 25.11.2026 klo 13.17: suuruusluokkana, ei tarkkana mittana; 25.11. lisätyt rivit (pää, kartussi, pilasteri, konsolit, hammaslista, urat, katto) odottavat KK:n katsetta korjatuista viivakuvista",
+  "hyvaksytty": "KK 25.11.2026 klo 13.17: suuruusluokkana, ei tarkkana mittana; KK 25.11.2026 klo 15.50: 25.11. lisätyt rivit (pää, kartussi, pilasteri, konsolit, hammaslista, urat, katto) hyväksytty suuruusluokkana; KK katsoi k1:n ja k5:n suurennokset, muut Tarkastajan katseella (TARKASTUS-5c1992917 ja 55de47c7f)",
   "ei_tiedeta": [
     "julkisivun enimmäiskorkeus (20 m) ja aiempi enimmäiskorkeus (17,55 m): tietosanakirjalähde ei kelpaa, virallista tekstiä (1859 asetus) ei haettu; kuvista ei mitattavissa (katto ja katutaso leikkautuvat)",
     "sokkelin ulkonema: Ei tiedetä (k1–k6 ja k12 ovat suoria tai alaviistoja kuvia, sivukuvaa sokkelista ei ole); KR käyttää ulkonemaa alle 0,1 m, arvio",
