@@ -61,3 +61,4 @@
 14.00 https://www.larousse.fr/dictionnaires/francais/traiteur/78983 :: OK 50391 tavua; robots=sallii
 14.01 https://www.larousse.fr/dictionnaires/francais/v%c3%aatement/81742 :: OK 55193 tavua; robots=sallii
 14.01 https://www.larousse.fr/dictionnaires/francais/tabac/76279 :: OK 61304 tavua; robots=sallii
+14.04 https://opendatacommons.org/licenses/odbl/1-0/ :: OK 51176 tavua; robots=sallii
