@@ -168,7 +168,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 
 ## 4. Tour Montparnasse (ei otsikkovuotta)
 
-**Otsikko:** Tour Montparnasse. Puhetekstiä 421 merkkiä (katto 1 200).
+**Otsikko:** Tour Montparnasse. Puhetekstiä 410 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -176,8 +176,8 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Seisoin tänään asemalla ja katsoin, kun juna saapui laiturille. | 78 | ei kuvaa |
 | 2 | tapahtuma | Tour Montparnassen näköalatasanne avattiin vuonna 1974, vuosi itse tornin jälkeen. | 82 | ei kuvaa |
-| 3 | tapahtuma | Tasanne sijaitsee Pariisin korkeimman pilvenpiirtäjän huipulla, ja sieltä avautuu 360 asteen näköala. | 101 | ei kuvaa |
-| 4 | käänne | Tasanteella on käynyt avaamisen jälkeen yli 30 miljoonaa kävijää. | 65 | ei kuvaa |
+| 3 | tapahtuma | Tasanne oli Pariisin korkeimman pilvenpiirtäjän huipulla, ja sieltä avautui 360 asteen näköala. | 95 | ei kuvaa |
+| 4 | käänne | Tasanteella kävi avaamisen jälkeen yli 30 miljoonaa kävijää. | 60 | ei kuvaa |
 | 5 | tänään | Tasanne suljettiin yleisöltä 31. maaliskuuta 2026 usean vuoden kestävän peruskorjauksen vuoksi. | 95 | ei kuvaa |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1974 · tasanne avattiin (”vuonna 1974”); 2026 · tasanne suljettiin (”maaliskuuta 2026”). Poistettu: 1895 · veturi seinän läpi; 1969–1973 · rakennettiin; 2011 · korkein vuoteen (ei luotettavaa lähdettä).
@@ -187,8 +187,8 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 | Väite | Lähde | Tila |
 |---|---|---|
 | tasanne avattiin 1974, vuosi tornin jälkeen | Paris Montparnasse Observatory (Magnicity/OPTM, tornin näköalatasanteen omistaja ja ylläpitäjä), https://www.tourmontparnasse56.com/paris-montparnasse-observatory-to-close-on-march-31-2026/ , haettu 25.11.2026: ”Opened in 1974, one year after the Montparnasse Tower” | OK, virallinen lähde (operaattorin oma sivu) |
-| tasanne on Pariisin korkeimman pilvenpiirtäjän huipulla; 360 asteen näköala | sama sivu, haettu 25.11.2026: ”Located at the top of the capital’s tallest skyscraper”, ”a 360-degree view of Paris and its suburbs” | OK, virallinen lähde (operaattorin oma sivu) |
-| yli 30 miljoonaa kävijää avaamisesta | sama sivu, haettu 25.11.2026: ”it has welcomed more than 30 million visitors since its opening” | OK, virallinen lähde (operaattorin oma sivu) |
+| tasanne oli Pariisin korkeimman pilvenpiirtäjän huipulla; 360 asteen näköala (aikamuoto menneessä: tasanne on suljettu, Tarkastajan kierros 5 V4) | sama sivu, haettu 25.11.2026: ”Located at the top of the capital’s tallest skyscraper”, ”a 360-degree view of Paris and its suburbs” | OK, virallinen lähde (operaattorin oma sivu) |
+| yli 30 miljoonaa kävijää avaamisen jälkeen (menneessä) | sama sivu, haettu 25.11.2026: ”it has welcomed more than 30 million visitors since its opening” | OK, virallinen lähde (operaattorin oma sivu) |
 | tasanne suljettiin 31.3.2026 usean vuoden peruskorjauksen vuoksi | sama sivu, haettu 25.11.2026: ”closed to the public on March 31, 2026, for a renovation project that will last several years” | OK, virallinen lähde (operaattorin oma sivu) |
 | poistettu: 22.10.1895 Granvillestä tullut juna ei pysähtynyt ajoissa Montparnassen asemalla; veturi syöksyi seinän läpi kadulle ja jäi nokka alaspäin | Wikipedia (EN) https://en.wikipedia.org/wiki/Gare_Montparnasse ei kelpaa; Musée Carnavalet / Paris Musées -tietue PH10241 luettu vain Commons-rajapinnan metatiedosta (ei museon omalta sivulta), ei lasketa; ei luotettavaa lähdettä | poistettu: ei kahta riippumatonta lähdettä |
 | poistettu: onnettomuudesta jäi kuuluisa valokuva | Wikipedia (EN) https://en.wikipedia.org/wiki/Gare_Montparnasse (”widely known photographs”) ei kelpaa; Carnavalet-tietueet vain Commons-metatietona, ei lasketa; ei luotettavaa lähdettä | poistettu: ei kahta riippumatonta lähdettä |
