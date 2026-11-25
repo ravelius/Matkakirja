@@ -1,0 +1,199 @@
+{
+  "images": [
+    {
+      "id": 2829,
+      "attempt": 2,
+      "file": "julisteet-1-chatelet.jpg",
+      "qa": "Tyhjä sali, lasikatto, kattokruunu ja pilvilavastus. Yläkenttä avautuu lasikaton keskelle.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "752d49f402fac2dc3fc00415a3d6d4ee48f1865dfc8593ebc13595e785aabdcc",
+      "bytes": 1015931,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 2,
+      "sourceAttemptSHA256": "02a0df21b1e96c255f0e18cc79cf8e297062e07c1b66b9d34c10dc5285e7f3fe"
+    },
+    {
+      "id": 2830,
+      "attempt": 1,
+      "file": "julisteet-2-carmen.jpg",
+      "qa": "Kukka ja kirjailtu huivi kivetyksellä, väkijoukko siluetteina. Alakenttä kiveyksellä.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "e96914d8356552787538499c43b01ed5f56ca327a0aad990024550933b734c3d",
+      "bytes": 1069726,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "4d069e5a977fa26a65e8c2a6265e075d3c0fb3fc341053f563bcab8f1b867327"
+    },
+    {
+      "id": 2831,
+      "attempt": 1,
+      "file": "julisteet-3-hoffmann.jpg",
+      "qa": "Avainnukke, gondoli ja viulu. Nuottitelineen sivuilla vain haaleita viivoja. Yläkenttä yötaivaalla.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "28c429758afd438589659f4f827089847ac60a32b9a5b99cb5591b0b34e7e7c5",
+      "bytes": 918171,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "7c79c55968ac4eac006ee027c774181b93f856eff8cdf66163cb02fc504cf94f"
+    },
+    {
+      "id": 2832,
+      "attempt": 1,
+      "file": "julisteet-4-chat-noir.jpg",
+      "qa": "Kattokissa, kuunsirppi ja varjoteatteri. Yläkenttä taivaalla.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "ea8e6a036d5abb6a18d5dc3bb95c1e89fddf077d94c1e5901ffdeb28675f7045",
+      "bytes": 976745,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "330e956bafbe8ebf6a849892e16eb922f45a8f7b2ce3979f6a2f57d33555cc82"
+    },
+    {
+      "id": 2833,
+      "attempt": 1,
+      "file": "julisteet-5-cinematographe.jpg",
+      "qa": "Pölyinen projektorikeila, tyhjät tuolit ja epätarkka katukuva. Alakenttä lattian sävyssä.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "704be6446f34e95ea918f79753cb3bfcd47c02a5c11476d77aa3a6ccb86225e8",
+      "bytes": 710746,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "cfb264cf2d9c2e13f005f8c969843f2e70b25aec2a34b4330f646e8706890784"
+    },
+    {
+      "id": 2834,
+      "attempt": 1,
+      "file": "julisteet-6-exposition-1900.jpg",
+      "qa": "Rautasilta, valonauhat, liput ja höyrylaiva. Yläkenttä yönsinisessä taivaassa.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "e476cbf552c6e90231aac551cd52d7cf41f750516ac7f854a57de5ea6f724b51",
+      "bytes": 992367,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "05e713aa224b3eac48d62554b4c29aac0d7762170bc1923e7c4b7cf2b3227863"
+    },
+    {
+      "id": 2835,
+      "attempt": 1,
+      "file": "julisteet-7-pelleas.jpg",
+      "qa": "Tornin ikkuna, palmikko ja lähteen pohjalla sormus. Alakenttä veden sävyssä.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "8c9f3f00b663eeb60d49fde29311a0d22c9380ce37dfd1d2541576284b4d8628",
+      "bytes": 902318,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "9e3ef86e6f9770cc356706ba5df6bd7cbc6710b582f8155fae380c889552e0ee"
+    },
+    {
+      "id": 2836,
+      "attempt": 1,
+      "file": "julisteet-8-cirque-napoleon.jpg",
+      "qa": "Trapetsi, monikulmainen sirkus ja lumi. Ei kupolia, veistoksia, friisejä tai ihmisiä. Alakenttä lumessa.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "f4674983898b0f91a0ce3a5d69ea252445ac9a299413a83f09556e8984e271d5",
+      "bytes": 1001610,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "b982f67b6916594cc6639db56b95f817c9c47c421945918180a4ddca92848b6d"
+    },
+    {
+      "id": 2837,
+      "attempt": 2,
+      "file": "julisteet-9-faune.jpg",
+      "qa": "Maisema, vaalea huivi, ruokopilli ja viinirypäleet, fauni pienenä siluettina. Yläkenttä yhtenäisessä lämpimässä taivaassa.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "fb6dd5cfb17ee0384b87ab810745c56f7065478fbc7cc015e39fea0bee2f79a9",
+      "bytes": 973154,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 2,
+      "sourceAttemptSHA256": "037a2e8b413dc124937bc8effe0052d8ec699c13d645671075b3e65ed3e027b6"
+    },
+    {
+      "id": 2838,
+      "attempt": 2,
+      "file": "julisteet-10-grand-opera.jpg",
+      "qa": "Pääportaikko ylhäältä, kullatut valot, kattoholvi sekä iltapuvun helma. Alakenttä marmoritasanteella.",
+      "size": [
+        1024,
+        1536
+      ],
+      "sourceIndex": 4,
+      "sha256": "4a63577c42439f539fe7cdafd516b74ff1b9964c4f7041b764788480b230a1cc",
+      "bytes": 906106,
+      "nativeSize": [
+        1024,
+        1536
+      ],
+      "generationCalls": 2,
+      "sourceAttemptSHA256": "12cebf15df2dd0de5763af824e5bc3bb708c6d6271fccb3c631b2488e21e018e"
+    }
+  ],
+  "sharedPath": "/Users/Shared/Claude/luovutukset/codex-pariisi-julisteet-20261125",
+  "receiptState": "awaiting-recipient",
+  "kkApproval": "awaiting",
+  "gameIntegrated": false,
+  "published": false
+}
