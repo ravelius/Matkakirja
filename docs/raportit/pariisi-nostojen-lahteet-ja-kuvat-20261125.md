@@ -1,6 +1,6 @@
 # Pariisin 21 noston lähteet ja puuttuvat kuvat (SK 25.11.2026; päivitetty klo 08.36, KK:N PÄÄTÖS 01.38)
 
-**Tila: ristiriitoja 0.** Kaikki 13 ristiriitaa on ratkaistu nostoteksteihin (PR 7609: erätiedostot `pariisi-vanhat-nostot-uusiksi-era1…4-20261125.md`, jokaisen alussa KORJAUKSET-osio). Vain docs; dataan ei koskettu. Tour Saint-Jacques jätettiin pois (omistaja 01.44). Tämä raportti korvaa aiemman version (Wikipedia-vaihe on liitteessä W).
+**Tila: 13 alkuperäistä ristiriitaa ratkaistu nostoteksteihin; Tarkastajan K1–K10 korjattu (08.4x).** Muutokset PR 7609:ssä (erätiedostot `pariisi-vanhat-nostot-uusiksi-era1…4-20261125.md`, jokaisen alussa KORJAUKSET-osio). Vain docs; dataan ei koskettu. Tour Saint-Jacques jätettiin pois (omistaja 01.44). Tämä raportti korvaa aiemman version (Wikipedia-vaihe on liitteessä W).
 
 ## Mitä tehtiin
 
@@ -15,7 +15,7 @@
 |---|---:|---:|---:|---:|---|
 | 1–2 (ilman Tour Saint-Jacquesia) | 18 | 10 | 6 | 2 | monumentum.fr, pop.culture.gouv.fr, notredamedeparis.fr KIELLETTY |
 | 3 | 13 | 4 | 1 | 8 | ratp.fr KIELLETTY; Tour Montparnasse ei haettu (ei ristiriitaa) |
-| 4 | 33 | 3 | 21 | 9 | 6 KIELLETTY, 4 VIRHE; Bukinistit ilman virallista lähdettä |
+| 4 | 33 | 3 | 11 (+ 10 Piaf ja Django ilman mitään lähdettä) | 9 | 6 KIELLETTY, 4 VIRHE; Bukinistit ilman virallista lähdettä |
 
 Hakuraja "enintään 2 hakua per väite" ylittyi erässä 1–2 (obeliski, Saint-Eustache, Notre-Dame) ja erässä 4 (P4, M1, M2, K14, N6, N11); estoja ei kierretty.
 
@@ -33,7 +33,7 @@ Hakuraja "enintään 2 hakua per väite" ylittyi erässä 1–2 (obeliski, Saint
 | 8 | Kirahvi: kävijöitä 600 000 / yli 100 000 | "yli 100 000" |
 | 9 | Bukinistit: kielto sillalla 1649 / 1756 | Vuosi pois; vuosirivi 1649 poistettu |
 | 10 | Bukinistit: sana sanakirjaan 1752 / 1762 | Vuosirivi vain jos "1762" |
-| 11 | Bukinistit: väri kuin junanvaunuissa | Väri "säädetty tummanvihreä" |
+| 11 | Bukinistit: väri kuin junanvaunuissa | Väri "säädetty vihreä väri" (tummanvihreä: ei lähdettä) |
 | 12 | Monet: Salon ei huolinut töitä (puolet) | "hylkäsi usein" |
 | 13 | Piiritys: kyyhky 18 / 20 filmiä | "jopa noin kaksikymmentä" |
 
@@ -58,7 +58,7 @@ Kaikissa nostoissa myös koukku (jakso 1, isoisä) on ilman kuvaa; sitä ei lask
 | 1 | Luxembourgin puisto | j2 (Maria de' Medici) |
 | 1 | Sacré-Cœur | j2 (häviö ja lupaus) |
 | 2 | Panthéon | j4 (Mirabeau) |
-| 2 | Notre-Dame | j3 (de Gaulle) |
+| 2 | Notre-Dame | j3 (Pariisin vapautumisen Te Deum 1944; de Gaulle poistettu tekstistä) |
 | 2 | Saint-Eustache | j3 (kaste / Ludvig XIV) |
 | 3 | Pompidou-keskus | j2–5 (kaikki) |
 | 3 | Place des Vosges | j2 (Henrik IV) |
@@ -572,6 +572,8 @@ B9, K2, K7, K12, K14, U5, U6, U8, U10, U13, U14, P1, P4, M1, M2, S11, N6, N11, D
 - Muut väitteet 1-2 hakua.
 
 # LIITE K: Commons-kuvaehdokkaat (ei pienoiskuvia, ei katsottu silmin)
+
+**Huom (Tarkastaja K11):** jaksotekstit muuttuivat lähdekorjauksissa ehdokashaun jälkeen: Pompidou j4 on nyt vain "Keskus avattiin vuonna 1977" (piazza ja tontti poistettu), joten piazza-ehdokas ei sovi jaksoon; Panthéon j4 Mirabeau-teksti muotoiltu uusiksi; Notre-Dame j3 on nyt Te Deum 1944 (de Gaulle poistettu). Ehdokkaat arvioidaan uusiksi silmin ennen käyttöä.
 
 
 Peruste: KK:n päätös 25.11.2026 klo 01.38 (Commons-kuvahaku ehdokaslistaksi; enintään 3 ehdokasta per nosto; vain CC0, PD, CC BY, CC BY-SA; lisenssi luettu rajapinnasta). Peliin ei ladattu mitään.
