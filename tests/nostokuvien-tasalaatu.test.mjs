@@ -50,6 +50,10 @@ test('tarkistus: hyvä sarja läpi, jokainen rike erikseen', () => {
   assert.deepEqual(kuvienRikkeet(hyva.slice(1)), [], '3 riittää');
   assert.deepEqual(kuvienRikkeet(hyva.slice(2)), ['vajaa']);
   assert.deepEqual(kuvienRikkeet([kuva('maalaus'), ...hyva]), ['liikaa']);
+  // nostokohtainen poikkeus vain sainte-chapellelle (KK 25.11.2026 klo 20.43, P-261122-61): 5 sallittu, 6 liikaa; muille 5 liikaa
+  assert.deepEqual(kuvienRikkeet([kuva('maalaus'), ...hyva], 'sainte-chapelle'), []);
+  assert.deepEqual(kuvienRikkeet([kuva('maalaus'), kuva('maalaus'), ...hyva], 'sainte-chapelle'), ['liikaa']);
+  assert.deepEqual(kuvienRikkeet([kuva('maalaus'), ...hyva], 'louvre'), ['liikaa']);
   assert.deepEqual(kuvienRikkeet([...hyva.slice(0, 3), kuva('maalaus')]), ['viimeinen']);
   assert.deepEqual(kuvienRikkeet([kuva('juliste'), ...hyva.slice(1)]), ['laji']);
   for (const k of ['lyhyt', 'lahde', 'tekija', 'lisenssi']) {
