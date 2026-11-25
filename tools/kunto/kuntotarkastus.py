@@ -386,7 +386,7 @@ NIMI_LYH = {
     "PÄÄTOIMITTAJA": "PT", "CHAT": "KK", "KESKUSTELUKANAVA": "KK", "Julkaisija": "JU", "Natiiviseppä": "NS",
     "Natiivi-UI": "NUI", "Pelikoodari": "PK", "Valoseppä": "VS", "Karttaseppä": "KS", "Lavastaja": "LAV",
     "Sisältökirjuri": "SK", "Äänittäjä": "ÄÄ", "TARKASTAJA": "TARK", "Postivahti": "PV", "KIRJURI": "KIR",
-    "Kirjuri": "KIR", "SUUNNITTELU": "SUUNNITTELU", "Linssiseppä": "LS", "Laitetestaaja": "LT",
+    "Kirjuri": "KIR", "SUUNNITTELU": "SUUNNITTELU", "Korttelirakentaja": "KR", "Nähtävyysrakentaja": "NR", "Linssiseppä": "LS", "Laitetestaaja": "LT",
 }
 TUNNETUT = set(NIMI_LYH.values()) | {"Codex"}
 ILMAN_SESSIOTA = {"Codex"}             # tekijä, jolla ei ole Claude-sessiota
