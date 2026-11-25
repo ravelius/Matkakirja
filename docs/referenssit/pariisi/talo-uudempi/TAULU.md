@@ -10,15 +10,15 @@ Suoja: vapaa (rakennustyyppi; valokuvien kohteet 1960–1991 asuin- ja toimistot
 - tasakatto, ylin kerros sisennetty tai kaide kattoreunassa (k1) (30 m)
 
 ## Mitat
-- kerroskorkeus: 2.6 m — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±25 %; kerrosväli 95 px / ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: ikkunaruutu ≈ k2:n ikkuna 1,5 m; kerrosväli 180 px = 2,6 m (k2: 2,4 m, k3 oikea reuna 2,5–2,9 m); ±25 %; 180 px
+- kerroskorkeus: 2.6 m — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 1,46 m = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; kerrosväli 95 px; ±25 % / k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: yksi kerros = 90 px (kuvan 180 px:n ruutu on KAKSI kerrosta: nauhaikkuna ylhäällä, parveke alhaalla) = 2,6 m → ≈ 35 px/m; kerrosväli 90 px; ±25 %
 - ikkunan leveys (neliöikkuna): 1.5 m — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±25 %; ikkuna 60 px
 - ikkunan korkeus (neliöikkuna): 1.25 m — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±25 %; ikkuna 50 px
 - ruudukon pystyjako (ikkunoiden akseliväli): 2.4 m — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±25 %; väli 96 px
-- betoniparvekelaatikko (k1): leveys: 1.2 m — ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: ikkunaruutu ≈ k2:n ikkuna 1,5 m; kerrosväli 180 px = 2,6 m (k2: 2,4 m, k3 oikea reuna 2,5–2,9 m); ±35 %; laatikko 80 px
-- betoniparvekelaatikko (k1): ulkonema: 0.6 m — ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: ikkunaruutu ≈ k2:n ikkuna 1,5 m; kerrosväli 180 px = 2,6 m (k2: 2,4 m, k3 oikea reuna 2,5–2,9 m); ±40 %; suuruusluokka; syvyys viistokuvassa 40 px
-- pilotis-kerros (k2): korkeus: 3.7 m — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±30 %; y 850–1000 = 150 px
-- pilotis-kerros: pylväsväli: 3.7 m — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±30 %; väli 150 px
-- kerroksia (k2): 8 krs — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); kerrokset laskettu kuvasta: 7 ikkunariviä ja pilotis-kerros; laskettu
+- betoniparvekelaatikko (k1): leveys: 2.3 m — ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: yksi kerros = 90 px (kuvan 180 px:n ruutu on KAKSI kerrosta: nauhaikkuna ylhäällä, parveke alhaalla) = 2,6 m → ≈ 35 px/m; laatikko 80 px; ±35 %
+- betoniparvekelaatikko (k1): ulkonema: 1.1 m — ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: yksi kerros = 90 px (kuvan 180 px:n ruutu on KAKSI kerrosta: nauhaikkuna ylhäällä, parveke alhaalla) = 2,6 m → ≈ 35 px/m; syvyys viistokuvassa 40 px; ±40 %; suuruusluokka
+- pilotis-kerros (k2): korkeus, alaraja (työmaa-aita peittää alareunan): 3.7 m — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 80 px = 1,46 m, julkisivu ≈ 40 px/m; y 850 → aidan yläreuna 1000 = 150 px, todellinen korkeus suurempi; alaraja; ±30 %
+- pilotis-kerros: pylväsväli: 5.7 m — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: ≈ 40 px/m (auto 1,46 m = 80 px edessä); pylväät x 155, 297, 435, 575, 718 (kuvan 1000 px:n mittakaavassa) → väli ≈ 226 px; ±30 %
+- kerroksia (k2): pilotis + 6 asuinkerrosta: 7 krs — ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); kerrokset laskettu kuvasta: 6 ikkunariviä ja pilotis-kerros; laskettu
 
 ## Värit
 - kivilaattaverhous (toimistotalo, k2): #bdbdbb — A: otos k2:sta x 100–160, y 300–360
@@ -42,6 +42,7 @@ Suoja: vapaa (rakennustyyppi; valokuvien kohteet 1960–1991 asuin- ja toimistot
 - syöksytorvi ja kattoikkuna: eivät näy kuvissa
 - tyypin 1945-luvun taloja on kuvattu vain kolme (1991, 1960-luvun toimistotalo, yksi oikea reuna): yleistys on karkea
 - kaikki ulkonemat ovat suuruusluokkia: viistokuva ilman mittakaavaa
+- pilotis-kerroksen todellinen korkeus: työmaa-aita peittää alareunan; luku on alaraja
 
 ## Pelipaikka
 pelipaikka puuttuu (taulu.json: pelipaikka {lat, lon, suunta, nousu, silma})

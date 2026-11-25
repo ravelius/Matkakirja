@@ -35,7 +35,7 @@
       "nimi": "kerroskorkeus",
       "arvo": 2.6,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±25 %; kerrosväli 95 px / ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: ikkunaruutu ≈ k2:n ikkuna 1,5 m; kerrosväli 180 px = 2,6 m (k2: 2,4 m, k3 oikea reuna 2,5–2,9 m); ±25 %; 180 px"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 1,46 m = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; kerrosväli 95 px; ±25 % / k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: yksi kerros = 90 px (kuvan 180 px:n ruutu on KAKSI kerrosta: nauhaikkuna ylhäällä, parveke alhaalla) = 2,6 m → ≈ 35 px/m; kerrosväli 90 px; ±25 %"
     },
     {
       "nimi": "ikkunan leveys (neliöikkuna)",
@@ -57,33 +57,33 @@
     },
     {
       "nimi": "betoniparvekelaatikko (k1): leveys",
-      "arvo": 1.2,
+      "arvo": 2.3,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: ikkunaruutu ≈ k2:n ikkuna 1,5 m; kerrosväli 180 px = 2,6 m (k2: 2,4 m, k3 oikea reuna 2,5–2,9 m); ±35 %; laatikko 80 px"
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: yksi kerros = 90 px (kuvan 180 px:n ruutu on KAKSI kerrosta: nauhaikkuna ylhäällä, parveke alhaalla) = 2,6 m → ≈ 35 px/m; laatikko 80 px; ±35 %"
     },
     {
       "nimi": "betoniparvekelaatikko (k1): ulkonema",
-      "arvo": 0.6,
+      "arvo": 1.1,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: ikkunaruutu ≈ k2:n ikkuna 1,5 m; kerrosväli 180 px = 2,6 m (k2: 2,4 m, k3 oikea reuna 2,5–2,9 m); ±40 %; suuruusluokka; syvyys viistokuvassa 40 px"
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k1-paris-75013-rue-charcot-no-002-immeuble-1991.jpg); mittakaava: yksi kerros = 90 px (kuvan 180 px:n ruutu on KAKSI kerrosta: nauhaikkuna ylhäällä, parveke alhaalla) = 2,6 m → ≈ 35 px/m; syvyys viistokuvassa 40 px; ±40 %; suuruusluokka"
     },
     {
-      "nimi": "pilotis-kerros (k2): korkeus",
+      "nimi": "pilotis-kerros (k2): korkeus, alaraja (työmaa-aita peittää alareunan)",
       "arvo": 3.7,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±30 %; y 850–1000 = 150 px"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 80 px = 1,46 m, julkisivu ≈ 40 px/m; y 850 → aidan yläreuna 1000 = 150 px, todellinen korkeus suurempi; alaraja; ±30 %"
     },
     {
       "nimi": "pilotis-kerros: pylväsväli",
-      "arvo": 3.7,
+      "arvo": 5.7,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: Peugeot 308 -auto 1,46 m korkea = 80 px edessä → 55 px/m, julkisivu kauempana ≈ 40 px/m; ±30 %; väli 150 px"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); mittakaava: ≈ 40 px/m (auto 1,46 m = 80 px edessä); pylväät x 155, 297, 435, 575, 718 (kuvan 1000 px:n mittakaavassa) → väli ≈ 226 px; ±30 %"
     },
     {
-      "nimi": "kerroksia (k2)",
-      "arvo": 8,
+      "nimi": "kerroksia (k2): pilotis + 6 asuinkerrosta",
+      "arvo": 7,
       "yksikko": "krs",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); kerrokset laskettu kuvasta: 7 ikkunariviä ja pilotis-kerros; laskettu"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-uudempi/k2-avenue-d-italie-2-12-paris.jpg); kerrokset laskettu kuvasta: 6 ikkunariviä ja pilotis-kerros; laskettu"
     }
   ],
   "varit": [
@@ -168,7 +168,8 @@
     "kaiteen korkeus ja parvekkeen leveys: k1:n parvekkeet ovat 1991-talon erikoismuoto, k3:n oikea reuna kuvattu vain osittain",
     "syöksytorvi ja kattoikkuna: eivät näy kuvissa",
     "tyypin 1945-luvun taloja on kuvattu vain kolme (1991, 1960-luvun toimistotalo, yksi oikea reuna): yleistys on karkea",
-    "kaikki ulkonemat ovat suuruusluokkia: viistokuva ilman mittakaavaa"
+    "kaikki ulkonemat ovat suuruusluokkia: viistokuva ilman mittakaavaa",
+    "pilotis-kerroksen todellinen korkeus: työmaa-aita peittää alareunan; luku on alaraja"
   ],
   "hyvaksytty": ""
 }

@@ -20,7 +20,7 @@
       "pakollinen": true
     },
     {
-      "teksti": "kulmatalo viistotulla kulmalla; ylimmät kerrokset sisennetty tai katto sinkkiä (k1, k2)",
+      "teksti": "kulmatalo viistotulla kulmalla; ylin kerros sisennetty vain k1:ssä, katto sinkkiä (k1, k2)",
       "etaisyys_m": 30,
       "pakollinen": false
     },
@@ -38,21 +38,21 @@
   "mitat": [
     {
       "nimi": "kerroskorkeus (asuinkerrokset)",
-      "arvo": 2.5,
+      "arvo": 2.4,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k1-boulevard-murat-rue-abel-ferry-paris-16e.jpg); mittakaava: valkoinen henkilöauto 3,95 m = 190 px edessä → 48 px/m, julkisivu kauempana ≈ 38 px/m; ±20 %; kerrosväli 97 px / ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: jalankulkija 1,65 m = 160 px edessä → 97 px/m, julkisivu hieman kauempana ≈ 80 px/m; ±20 %; kerrosväli 190 px"
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k1-boulevard-murat-rue-abel-ferry-paris-16e.jpg); mittakaava: valkoinen henkilöauto 3,95 m = 190 px edessä → 48 px/m, julkisivu kauempana ≈ 38 px/m; kerrosväli 97 px = 2,5 m; ±25 % / k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: ≈ 85 px/m (nauhaikkuna 150 px = 1,75 m ja jalankulkija 160 px = 1,65 m edessä; ristiintarkistus: oven korkeus 213 px = 2,5 m, odotus 2,2–2,5 m); kerrosväli 190–215 px = 2,2–2,5 m; ±25 %"
     },
     {
-      "nimi": "kerroksia (iso kulmatalo)",
-      "arvo": 8,
+      "nimi": "kerroksia (iso kulmatalo): kauppa + 7 asuinkerrosta + sisennetty ullakko",
+      "arvo": 9,
       "yksikko": "krs",
-      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k1-boulevard-murat-rue-abel-ferry-paris-16e.jpg); kerrokset laskettu kuvasta: kauppa, 7 asuinkerrosta ja sisennetty ullakko; laskettu"
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k1-boulevard-murat-rue-abel-ferry-paris-16e.jpg); kerrokset laskettu kuvasta: kauppa, 7 ikkunariviä ja sisennetty ullakko; laskettu"
     },
     {
-      "nimi": "kerroksia (pieni kulmatalo)",
+      "nimi": "kerroksia (pieni kulmatalo): 4 asuinkerrosta, ei sisennettyä kerrosta",
       "arvo": 4,
       "yksikko": "krs",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); kerrokset laskettu kuvasta: katutaso + 3 asuinkerrosta + ylin sisennetty; laskettu"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); kerrokset laskettu kuvasta: 4 ikkunariviä; laskettu"
     },
     {
       "nimi": "julkisivun korkeus katutasosta räystääseen (iso kulmatalo)",
@@ -88,19 +88,19 @@
       "nimi": "nauhaikkuna (kaksi puitetta, k2): leveys",
       "arvo": 1.75,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: jalankulkija 1,65 m = 160 px edessä → 97 px/m, julkisivu hieman kauempana ≈ 80 px/m; ±20 %; x 705–855 = 150 px"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: ≈ 85 px/m (nauhaikkuna 150 px = 1,75 m ja jalankulkija 160 px = 1,65 m edessä; ristiintarkistus: oven korkeus 213 px = 2,5 m, odotus 2,2–2,5 m); ±20 %; x 705–855 = 150 px"
     },
     {
       "nimi": "nauhaikkuna (kaksi puitetta, k2): korkeus",
       "arvo": 0.9,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: jalankulkija 1,65 m = 160 px edessä → 97 px/m, julkisivu hieman kauempana ≈ 80 px/m; ±20 %; y 232–308 = 76 px"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: ≈ 85 px/m (nauhaikkuna 150 px = 1,75 m ja jalankulkija 160 px = 1,65 m edessä; ristiintarkistus: oven korkeus 213 px = 2,5 m, odotus 2,2–2,5 m); ±20 %; y 232–308 = 76 px"
     },
     {
       "nimi": "vyölista (betoni, ikkunan ylä- ja alapuolella): korkeus",
       "arvo": 0.15,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: jalankulkija 1,65 m = 160 px edessä → 97 px/m, julkisivu hieman kauempana ≈ 80 px/m; ±30 %; lista 12 px"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: ≈ 85 px/m (nauhaikkuna 150 px = 1,75 m ja jalankulkija 160 px = 1,65 m edessä; ristiintarkistus: oven korkeus 213 px = 2,5 m, odotus 2,2–2,5 m); ±30 %; lista 12 px"
     },
     {
       "nimi": "vyölista: ulkonema",
@@ -112,7 +112,7 @@
       "nimi": "sokkeli (rapattu kivijalka, katutaso): korkeus",
       "arvo": 1.1,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: jalankulkija 1,65 m = 160 px edessä → 97 px/m, julkisivu hieman kauempana ≈ 80 px/m; ±25 %; sokkelivyöhyke y 940–1030 = 85 px; k3:ssa vastaava vaalea sokkeli ≈ 0,4 kerroskorkeutta"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: ≈ 85 px/m (nauhaikkuna 150 px = 1,75 m ja jalankulkija 160 px = 1,65 m edessä; ristiintarkistus: oven korkeus 213 px = 2,5 m, odotus 2,2–2,5 m); ±25 %; sokkelivyöhyke y 940–1030 = 85 px; k3:ssa vastaava vaalea sokkeli ≈ 0,4 kerroskorkeutta"
     },
     {
       "nimi": "sokkeli: ulkonema",
@@ -124,7 +124,7 @@
       "nimi": "syöksytorvi: halkaisija",
       "arvo": 0.15,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: jalankulkija 1,65 m = 160 px edessä → 97 px/m, julkisivu hieman kauempana ≈ 80 px/m; ±30 %; torvi 12 px"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k2-avenue-du-g-n-ral-michel-bizot-117.jpg); mittakaava: ≈ 85 px/m (nauhaikkuna 150 px = 1,75 m ja jalankulkija 160 px = 1,65 m edessä; ristiintarkistus: oven korkeus 213 px = 2,5 m, odotus 2,2–2,5 m); ±30 %; torvi 12 px"
     },
     {
       "nimi": "ullakkokerroksen nauhaikkuna: leveys",
@@ -151,16 +151,10 @@
       "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k1-boulevard-murat-rue-abel-ferry-paris-16e.jpg); mittakaava: valkoinen henkilöauto 3,95 m = 190 px edessä → 48 px/m, julkisivu kauempana ≈ 38 px/m; ±25 %; y 905–985 = 80 px"
     },
     {
-      "nimi": "pilasteri (vaalea pystykaista ikkunoiden välissä): leveys",
+      "nimi": "ikkunoiden välinen vaalea rintakenttä (ei pilasteri): leveys",
       "arvo": 1.2,
       "yksikko": "m",
       "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k1-boulevard-murat-rue-abel-ferry-paris-16e.jpg); mittakaava: valkoinen henkilöauto 3,95 m = 190 px edessä → 48 px/m, julkisivu kauempana ≈ 38 px/m; ±25 %; x 925–970 = 45 px"
-    },
-    {
-      "nimi": "pilasteri: ulkonema",
-      "arvo": 0.1,
-      "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-tiilikerrostalo/k1-boulevard-murat-rue-abel-ferry-paris-16e.jpg); viistokuva; varjo kaistan sivulla; ±50 %; suuruusluokka"
     }
   ],
   "varit": [
@@ -263,7 +257,8 @@
     "lukkokivi: tiilitaloissa ei ole lukkokiveä muualla kuin ajoportin kaaressa (k3); kaaren lukkokiveä ei mitattu",
     "tiilen koko ja sauman paksuus: kuvan tarkkuus ei riitä",
     "kaikki ulkonemat ovat suuruusluokkia: viistokuva ilman mittakaavaa",
-    "k3:n (108 boulevard Sérurier) ja k4:n (Charcot/Xaintrailles) mittoja ei mitattu kuvista: ne ovat värien ja tunnusmerkkien lähteitä; mittakaava puuttuu"
+    "k3:n (108 boulevard Sérurier) ja k4:n (Charcot/Xaintrailles) mittoja ei mitattu kuvista: ne ovat värien ja tunnusmerkkien lähteitä; mittakaava puuttuu",
+    "pilasteri: tyypillä ei pilastereita; k1:n vaaleat kaistat ovat ikkunoiden välisiä rintakenttiä, ei kantavia pilastereita"
   ],
   "hyvaksytty": ""
 }

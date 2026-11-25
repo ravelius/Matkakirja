@@ -15,7 +15,7 @@
       "pakollinen": true
     },
     {
-      "teksti": "katossa mansardi: kallistettu sinkki- tai liuskekatto (noin 45°) ja ullakkokerroksen ikkunat kattolyhdyissä",
+      "teksti": "katossa mansardi: jyrkkä alarinne (noin 70°, k1, k2) ja loivempi yläkatto, sinkki- tai liuskekatto ja ullakkokerroksen ikkunat kattolyhdyissä",
       "etaisyys_m": 30,
       "pakollinen": true
     },
@@ -42,7 +42,7 @@
   ],
   "mitat": [
     {
-      "nimi": "kerroskorkeus: katutaso (kauppa + välikerros)",
+      "nimi": "kerroskorkeus: katutaso (pelkkä kauppakerros, k5 ei näytä välikerrosta)",
       "arvo": 4.1,
       "yksikko": "m",
       "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±15 %; lattiaviiva y 800 – jalkakäytävä y 1145 = 345 px"
@@ -109,9 +109,9 @@
     },
     {
       "nimi": "räystään ulkonema (konsolilistan ulkoreuna seinästä)",
-      "arvo": 0.5,
+      "arvo": 0.35,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k2-haussmannian-building-28285608446.jpg); viistokuva ilman mittakaavaa, ulkonema ≈ räystäskonsolin korkeus 0,6 m (k5); ±30 %; suuruusluokka"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k2-haussmannian-building-28285608446.jpg); viistokuva; ulkonema ≈ räystäskonsolin korkeus 0,42 m × 0,8; ±40 %; suuruusluokka"
     },
     {
       "nimi": "mansardin alarinteen kaltevuus",
@@ -127,15 +127,15 @@
     },
     {
       "nimi": "konsolirivi (räystään alla): ulkonema",
-      "arvo": 0.4,
+      "arvo": 0.3,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k2-haussmannian-building-28285608446.jpg); viistokuva; ulkonema ≈ konsolin korkeus 0,6 m × 0,7; ±30 %; suuruusluokka"
+      "lahde": "ARVIO VALOKUVASTA: k2 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k2-haussmannian-building-28285608446.jpg); viistokuva; ulkonema ≈ konsolin korkeus 0,42 m × 0,7; ±40 %; suuruusluokka"
     },
     {
       "nimi": "konsolirivi (räystään alla): korkeus",
-      "arvo": 0.6,
+      "arvo": 0.42,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±20 %; konsoli y 10–60 = 50 px"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±20 %; räystäskonsoli ≈ 36 px (tarkastuksen mittaus; aiempi 50 px sisälsi listan)"
     },
     {
       "nimi": "konsolirivi (räystään alla): leveys",
@@ -181,9 +181,9 @@
     },
     {
       "nimi": "otsalista: korkeus",
-      "arvo": 0.3,
+      "arvo": 0.2,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±25 %; lista y 540–565 = 25 px"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±30 %; profiililista y ≈ 562–578 = 16 px (sileä seinäkaista y 540–565 parvekelaatan alla ei ole lista)"
     },
     {
       "nimi": "otsalista: ylitys ikkunan reunasta (kummallakin puolella)",
@@ -241,9 +241,9 @@
     },
     {
       "nimi": "lukkokivi (ajoportin kaari): leveys",
-      "arvo": 0.6,
+      "arvo": 0.7,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k4 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k4-porte-coch-re-boulevard-saint-germain.jpg); mittakaava: ajoportin kaariaukko 1400 px = 2,6 m (k5: portti 220 px = 2,6 m), ≈ 540 px/m; ±20 %; x 600–990 = 330 px yläosassa"
+      "lahde": "ARVIO VALOKUVASTA: k4 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k4-porte-coch-re-boulevard-saint-germain.jpg); mittakaava lainattu toisen talon portista (k5: portti 220 px = 2,6 m → k4:n kaariaukko 1400 px) ≈ 540 px/m; x 600–990 = 390 px; ±40 %"
     },
     {
       "nimi": "pilasteri (reunapilasteri, uurretut): ulkonema",
@@ -271,15 +271,21 @@
     },
     {
       "nimi": "sokkeli (kauppapilarin kivijalusta jalkakäytävän tasolla): korkeus",
-      "arvo": 0.25,
+      "arvo": 0.4,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±50 %; pilarin alaosan vaalea jalusta x 440–520, y 1105–1127 = 22 px; näkyy vain kapeana nauhana jalankulkijoiden ja auton takana, joten arvio on epävarma"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±35 %; pilarin jalusta näkyy selvästi auton oikealla puolella y ≈ 1107–1143 = 36 px"
     },
     {
       "nimi": "sokkeli (kauppapilarin kivijalusta): ulkonema",
       "arvo": 0.03,
       "yksikko": "m",
       "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px (jalkakäytävällä x 1065), ajoportti 280 px = 3,2 m, ≈ 85–88 px/m; ±60 %; suuruusluokka; jalustan reuna näkyy vain varjoviivana"
+    },
+    {
+      "nimi": "kerroskorkeus: kauppa + välikerros (k1), alaraja",
+      "arvo": 4.6,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m (k5) = 80 px, ≈ 67 px/m; kuvan alareuna leikkaa katutason, joten luku on alaraja; ±25 %"
     }
   ],
   "varit": [
