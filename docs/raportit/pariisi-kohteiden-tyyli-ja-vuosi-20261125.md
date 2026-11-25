@@ -11,40 +11,42 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 
 **Vertailupohja:** nykyinen data on `docs/kohteet-tyyli/pariisi.json` (main 24.11.2026, PR 7555, 7556, 7558, 7580, 7583; 32 kohdetta; KK 12.22, 12.26, 12.33, 12.47). Aiempi luonnos vertasi apulaisen arvioihin (suunnitelman liite `data/kohteet-luokiteltu.tsv`), mikä oli väärä pohja; sarakkeet on korjattu jsonin arvoihin. Dataan ei koskettu: "muutos jsoniin" on ehdotus, ja kirjaus tehdään omana PR:nä KK:n sanalla.
 
-**Luvut (31 kohdetta, Tour Saint-Jacques jätetty pois omistajan päätöksellä 01.44):** haettu 21, EI YRITETTY 9 (Grand Châtelet, Palais de l'Industrie, Galerie des Machines, Les Hallesin hallit, Bastilji, Grand Café, Lavoisierin, Pasteurin ja Curien kohteet: virallista osoitetta ei voitu päätellä eikä arvata), EI SOVELLU 1 (Luxembourgin puisto, ei haettu). Haetuista 21: VAHVISTUU 11 (tyyli ja/tai vuosi), EROAA JSONISTA 1 (Saint-Eustache, vuosi), EI LÄHDETTÄ 9 (haettu, ei löytynyt tai KIELLETTY: Palais d'Orsay, Eiffel-torni, Orsayn museo, Place des Vosges, Invalidit, Tour Montparnasse, Tuileries, Metro 1900, Concorden aukio). KORJATTAVA 0: Sacré-Cœurin tyyli on jsonissa jo romano-bysanttilainen samasta lähteestä, eikä sivu sano valmistumisvuotta (1919 on vihkiminen). Temple-torni (jsonissa, 1240–, purettu 1808) ei ole tässä tarkistuksessa: omistajan päätös 01.44 (Tour Saint-Jacques ja Temple-torni pois).
+**Luvut (31 kohdetta, Tour Saint-Jacques jätetty pois omistajan päätöksellä 01.44):** haettu 21, EI YRITETTY 9 (Grand Châtelet, Palais de l'Industrie, Galerie des Machines, Les Hallesin hallit, Bastilji, Grand Café, Lavoisierin, Pasteurin ja Curien kohteet: virallista osoitetta ei voitu päätellä eikä arvata), EI SOVELLU 1 (Luxembourgin puisto, ei haettu). Haetuista 21 (V6-korjauksen jälkeen, ks. Luvut V6): VAHVISTUU 1 (Notre-Dame), OSITTAIN 5 (Riemukaari, Louvre, Sacré-Cœur, Panthéon, Sainte-Chapelle), EI VAHVISTU 5 (avaus-, vihkimis- tai näyttelyvuosi: Trocadéro, Garnier, Grand Palais, Petit Palais, Pompidou) eli aiemmin VAHVISTUU 11 (tyyli ja/tai vuosi), EROAA JSONISTA 1 (Saint-Eustache, vuosi), EI LÄHDETTÄ 9 (haettu, ei löytynyt tai KIELLETTY: Palais d'Orsay, Eiffel-torni, Orsayn museo, Place des Vosges, Invalidit, Tour Montparnasse, Tuileries, Metro 1900, Concorden aukio). KORJATTAVA 0: Sacré-Cœurin tyyli on jsonissa jo romano-bysanttilainen samasta lähteestä, eikä sivu sano valmistumisvuotta (1919 on vihkiminen). Temple-torni (jsonissa, 1240–, purettu 1808) ei ole tässä tarkistuksessa: omistajan päätös 01.44 (Tour Saint-Jacques ja Temple-torni pois).
 
-**Tilan määrittely:** VAHVISTUU = kentän (tyyli tai vuosi) arvo vahvistuu virallisesta lähteestä sanatarkasti tästä kohteesta (ei viereisestä rakennuksesta, ei eri sanalla); EROAA = virallinen lähde sanoo toisin kuin json; EI LÄHDETTÄ = virallista lähdettä ei saatu tai sana/kohde ei vastaa. Vuosi on valmistumisvuosi vain jos sivu sanoo sen; avaus, vihkiminen ja näyttelyn vuosi on merkitty lajinsa mukaan.
+**Luvut V6 (Tarkastajan kierros 3 V6, KK 25.11.): VAHVISTUU-rivit ENNEN 11 (taulukon rivit; KK:n tehtäväteksti sanoi 12) | NYT 1.** Nimetyt kuusi: Garnier EI VAHVISTU (vihkimisvuosi 1875), Grand Palais EI VAHVISTU (avausvuosi 1900), Petit Palais EI VAHVISTU (näyttelyvuosi 1900), Pompidou EI VAHVISTU (avausvuosi 1977), Trocadéro EI VAHVISTU (näyttelyvuosi 1878), Riemukaari OSITTAIN (tyyli néo-classique lähteestä, vuosi 1836 on vihkimisvuosi; ”empire” ei lähdettä). Muut: Notre-Dame VAHVISTUU; Louvre, Sacré-Cœur, Sainte-Chapelle OSITTAIN (vain tyyli); Panthéon OSITTAIN (vain valmistumisvuosi). Json-kirjausta ei tehdä (vain KK:n sanalla).
+
+**Tilan määrittely (KK:N PÄÄTÖS 25.11.2026, B-linjaukset 7; korvaa aiemman):** VAHVISTUU = virallinen lähde antaa saman tyylin JA saman valmistumisvuoden tästä kohteesta (ei viereisestä rakennuksesta, ei eri sanalla). Jos lähteen vuosi on avaus-, vihkimis-, näyttely- tai aloitusvuosi, rivi kertoo vuoden lajin eikä ole VAHVISTUU (EI VAHVISTU). OSITTAIN = vain toinen kenttä (tyyli tai valmistumisvuosi) vahvistuu. Vanha määritelmä (kentän arvo vahvistuu kentittäin): EROAA = virallinen lähde sanoo toisin kuin json; EI LÄHDETTÄ = virallista lähdettä ei saatu tai sana/kohde ei vastaa. Vuosi on valmistumisvuosi vain jos sivu sanoo sen; avaus, vihkiminen ja näyttelyn vuosi on merkitty lajinsa mukaan.
 
 | kohde | nykyinen tyyli (docs/kohteet-tyyli/pariisi.json) | nykyinen vuosi (loppu, tarkkuus; json) | tulos tyyli | tulos vuosi | tila | muutos jsoniin (ehdotus) |
 |---|---|---|---|---|---|---|
 | Grand Châtelet | json: null | json: 1684 (väli); purettu 1810 | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Palais d'Orsay | json: null | json: 1838 (väli); purettu 1898 | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Palais de l'Industrie | json: eklektinen | json: 1855 (vuosi); purettu 1897 | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
-| Trocadéron palatsi | json: eklektinen | json: 1878 (väli); purettu 1935 | ei lähdettä | 1878 vahvistuu | VAHVISTUU (vain vuosi) | toinen itsenäinen lähde kentälle: vuosi |
+| Trocadéron palatsi | json: eklektinen | json: 1878 (väli); purettu 1935 | ei lähdettä | 1878 vahvistuu | EI VAHVISTU (vuosi 1878 on näyttelyvuosi, ei valmistumisvuosi) | toinen itsenäinen lähde kentälle: vuosi |
 | Galerie des Machines | json: null | json: 1889 (vuosi); purettu 1910 | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Les Hallesin hallit | json: null | json: 1874 (väli); purettu 1973 | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Eiffel-torni | json: null | json: 1889 (väli) | ei lähdettä | ei lähdettä | EI LÄHDETTÄ (toureiffel.paris KIELLETTY) | ei muutosta |
-| Riemukaari | json: uusklassismi | json: 1836 (väli) | uusklassismi (néo-classique) vahvistuu; "empire" ei lähdettä | 1836 vahvistuu | VAHVISTUU | toinen itsenäinen lähde kentälle: vuosi |
+| Riemukaari | json: uusklassismi | json: 1836 (väli) | uusklassismi (néo-classique) vahvistuu; "empire" ei lähdettä | 1836 vahvistuu | OSITTAIN: tyyli vahvistuu (néo-classique); vuosi 1836 on vihkimisvuosi (inauguré 29.7.1836), ei VAHVISTUU | toinen itsenäinen lähde kentälle: vuosi |
 | Concorden aukio | json: uusklassismi | json: 1775 (väli) | lähteen sana "classique" (lainaukset koskevat Hôtel de la Marinen loggiaa ja pohjoislaidan palatseja, ei aukiota) | ei lähdettä | EI LÄHDETTÄ (luokan sana eri; KK päättää) | ei muutosta |
-| Louvre | json: renessanssi | json: 1857 (väli) | renessanssi vahvistuu vain Lescot-siivelle (ei koko palatsille) | ei lähdettä (vain 1546 arkkitehdin nimitys; palatsin valmistuminen ei vahvistu) | VAHVISTUU (vain tyyli, Lescot-osa) | tyyli renessanssi: toinen itsenäinen lähde (vain osa) |
+| Louvre | json: renessanssi | json: 1857 (väli) | renessanssi vahvistuu vain Lescot-siivelle (ei koko palatsille) | ei lähdettä (vain 1546 arkkitehdin nimitys; palatsin valmistuminen ei vahvistu) | OSITTAIN: vain tyyli (Lescot-siipi) vahvistuu; vuosi ei | tyyli renessanssi: toinen itsenäinen lähde (vain osa) |
 | Luxembourgin puisto | ei jsonissa | ei jsonissa | ei sovellu | ei sovellu | EI SOVELLU | ei muutosta |
-| Sacré-Cœur | json: romano-bysanttilainen | json: 1914 (väli) | romano-byzantin vahvistuu (json jo romano-bysanttilainen, tarkistettu) | sivu ei sano valmistumista: kampanile valmis 6.4.1912, vihkiminen (consécration) 16.10.1919, suunniteltu 17.10.1914; jsonin huom (väli 1875–1914, vaihtoehdot 1919 ja 1923) pätee | VAHVISTUU (vain tyyli) | ei muutosta (tyyli jo tarkistettu; vuosi jää luonnokseksi) |
-| Panthéon | json: uusklassismi | json: 1790 (väli) | ei lähdettä (sivut eivät nimeä tyyliä) | 1790 vahvistuu | VAHVISTUU (vain vuosi) | toinen itsenäinen lähde kentälle: vuosi |
-| Notre-Dame | json: gotiikka | json: 1345 (väli) | gotiikka (gothique) vahvistuu | 1345 vahvistuu | VAHVISTUU | toinen itsenäinen lähde kentälle: vuosi, tyyli |
+| Sacré-Cœur | json: romano-bysanttilainen | json: 1914 (väli) | romano-byzantin vahvistuu (json jo romano-bysanttilainen, tarkistettu) | sivu ei sano valmistumista: kampanile valmis 6.4.1912, vihkiminen (consécration) 16.10.1919, suunniteltu 17.10.1914; jsonin huom (väli 1875–1914, vaihtoehdot 1919 ja 1923) pätee | OSITTAIN: vain tyyli vahvistuu; vuosi ei vahvistu (1919 on vihkimisvuosi) | ei muutosta (tyyli jo tarkistettu; vuosi jää luonnokseksi) |
+| Panthéon | json: uusklassismi | json: 1790 (väli) | ei lähdettä (sivut eivät nimeä tyyliä) | 1790 vahvistuu | OSITTAIN: vain valmistumisvuosi vahvistuu; tyyli ei | toinen itsenäinen lähde kentälle: vuosi |
+| Notre-Dame | json: gotiikka | json: 1345 (väli) | gotiikka (gothique) vahvistuu | 1345 vahvistuu | VAHVISTUU (tyyli gothique ja valmistumisvuosi 1345) | toinen itsenäinen lähde kentälle: vuosi, tyyli |
 | Orsayn taidemuseo | json: beaux-arts | json: 1900 (väli) | ei lähdettä | ei lähdettä | EI LÄHDETTÄ (musee-orsay.fr KIELLETTY) | ei muutosta |
-| Palais Garnier | json: eklektinen | json: 1875 (väli) | ei lähdettä (vain "Paris haussmannien", "Second Empire") | 1875 vahvistuu | VAHVISTUU (vain vuosi) | toinen itsenäinen lähde kentälle: vuosi |
+| Palais Garnier | json: eklektinen | json: 1875 (väli) | ei lähdettä (vain "Paris haussmannien", "Second Empire") | 1875 vahvistuu | EI VAHVISTU (vuosi 1875 on vihkimisvuosi, inauguré 5.1.1875) | toinen itsenäinen lähde kentälle: vuosi |
 | Place des Vosges | json: null | json: 1612 (väli) | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Invalidit | json: barokki | json: 1706 (väli) | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Grand Café | json: null | json: null | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Lavoisierin laboratorio | json: null | json: 1736 (väli) | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Pasteurin laboratorio | json: null | json: 1847 (väli) | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Curien vaja | json: null | json: null | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
-| Sainte-Chapelle | json: gotiikka | json: 1248 (väli) | gotiikka, tarkemmin säteilevä gotiikka (gothique rayonnant) vahvistuu | ei lähdettä (1241 päätös rakentaa; 1260-l pyhäinjäännöstribuuni) | VAHVISTUU (vain tyyli) | toinen itsenäinen lähde kentälle: tyyli |
-| Grand Palais | json: beaux-arts | json: 1900 (väli) | ei lähdettä (vain "acier, pierre et verre") | 1900 vahvistuu | VAHVISTUU (vain vuosi) | toinen itsenäinen lähde kentälle: vuosi |
-| Petit Palais | json: beaux-arts | json: 1900 (vuosi) | ei lähdettä | 1900 vahvistuu | VAHVISTUU (vain vuosi) | toinen itsenäinen lähde kentälle: vuosi |
+| Sainte-Chapelle | json: gotiikka | json: 1248 (väli) | gotiikka, tarkemmin säteilevä gotiikka (gothique rayonnant) vahvistuu | ei lähdettä (1241 päätös rakentaa; 1260-l pyhäinjäännöstribuuni) | OSITTAIN: vain tyyli vahvistuu; vuosi ei | toinen itsenäinen lähde kentälle: tyyli |
+| Grand Palais | json: beaux-arts | json: 1900 (väli) | ei lähdettä (vain "acier, pierre et verre") | 1900 vahvistuu | EI VAHVISTU (vuosi 1900 on avausvuosi yleisölle) | toinen itsenäinen lähde kentälle: vuosi |
+| Petit Palais | json: beaux-arts | json: 1900 (vuosi) | ei lähdettä | 1900 vahvistuu | EI VAHVISTU (vuosi 1900 on näyttelyvuosi, rakennettu näyttelyä varten) | toinen itsenäinen lähde kentälle: vuosi |
 | Tour Saint-Jacques | json: gotiikka | json: 1523 (vuosi) | EI HAETTU (omistajan päätös 01.44) | EI HAETTU | pois | ei muutosta |
 | Saint-Eustache | json: gotiikka | json: 1633 (vuosi) | ei lähdettä | vihkiminen 26.4.1637, peruskivi 1532 ("la construction a duré plus d'un siècle"); json loppu 1633 EI vahvistu | EROAA JSONISTA (vuosi) | KK päättää: loppu 1633 vai vihkiminen 1637 |
-| Pompidou-keskus | json: high-tech | json: 1977 (vuosi) | ei lähdettä | 1977 vahvistuu | VAHVISTUU (vain vuosi) | toinen itsenäinen lähde kentälle: vuosi |
+| Pompidou-keskus | json: high-tech | json: 1977 (vuosi) | ei lähdettä | 1977 vahvistuu | EI VAHVISTU (vuosi 1977 on avausvuosi) | toinen itsenäinen lähde kentälle: vuosi |
 | Tour Montparnasse | json: null | json: 1973 (vuosi) | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
 | Tuileries'n palatsi | json: null | json: alku 1564, loppu null; purettu 1883 | ei lähdettä | ei valmistumisvuotta (vain aloitus 1564 ja tuho 1871) | EI LÄHDETTÄ | ei muutosta |
 | Bastilji | json: null | json: 1383 (vuosi); purettu 1789 | ei lähdettä | ei lähdettä | EI LÄHDETTÄ | ei muutosta |
@@ -54,7 +56,7 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 
 ## Kohteittain
 
-### Riemukaari (VAHVISTUU)
+### Riemukaari (OSITTAIN: tyyli vahvistuu; 1836 on vihkimisvuosi)
 
 - Lähde: Centre des monuments nationaux (CMN), Riemukaaren virallinen sivusto. Haettu 25.11.2026.
 - URL: https://www.paris-arc-de-triomphe.fr/decouvrir/histoire-de-l-arc-de-triomphe (tallennettu `v/arc-histoire.txt`)
@@ -71,7 +73,7 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 - Lainaus (aikataulu): "Édifiée au XVIII e siècle comme un décor de théâtre pour orner l’ancienne place Louis XV" (koskee Hôtel de la Marinen julkisivua)
 - Huomio: lainaukset koskevat Hôtel de la Marinen loggiaa ja pohjoislaidan palatseja, eivät aukiota itseään; lähde sanoo "classique/classiques", ei "néoclassique" (json: uusklassismi). Tila EI LÄHDETTÄ; KK päättää, kelpaako sana. Valmistumisvuotta 1770 ei vahvisteta: sivulla ei ole aukion valmistumisvuotta (aukio suunniteltiin 1748-, Garde-Meuble sijoitettiin 1765, täysin 1767). Obeliskin pystytys 1836 ei ole virallisesti vahvistettu tässä (aiemman ajon päätelmä: `v/v12-tulos.md` C1a).
 
-### Louvre (VAHVISTUU, vain tyyli ja vain Lescot-siipi)
+### Louvre (OSITTAIN: vain tyyli, vain Lescot-siipi)
 
 - Lähde: Musée du Louvre. Haettu 25.11.2026.
 - URL: https://www.louvre.fr/decouvrir/le-palais/au-coeur-du-palais-de-la-renaissance (`t100/lv-renaissance.txt`); hakemisto https://www.louvre.fr/decouvrir/le-palais ei sisältänyt tyylitietoa
@@ -79,7 +81,7 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 - Lainaus (vuosi): "Il nomme l’architecte Pierre Lescot à la tête de ce chantier colossale en 1546."
 - Huomio: renessanssi vahvistuu (Lescot-siipi, Salle des Cariatides, valmistui Henri II:n aikana). Tyyli2 "barokki" ei lähdettä. "Valmistui 1500-l" vahvistuu vain osittain: palatsi on monivaiheinen (kirjaa vaiheet: 1528 vanhan tornin purku, 1546 Lescotin urakka alkaa; myöhemmät vaiheet eivät olleet tällä sivulla).
 
-### Sacré-Cœur (VAHVISTUU, vain tyyli; json jo oikein)
+### Sacré-Cœur (OSITTAIN: vain tyyli; json jo oikein)
 
 - Lähde: Basilique du Sacré-Cœur de Montmartre (virallinen sivusto). Haettu 25.11.2026.
 - URL: https://www.sacre-coeur-montmartre.com/decouvrir/notre-histoire/les-grandes-etapes-de-la-construction/ (`v/sacre-etapes.txt`)
@@ -88,7 +90,7 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 - Lainaus (vaiheet): "inauguration solennelle de la Basilique, à laquelle il manque encore le grand dôme" (5.6.1891); "initialement prévue le 17 octobre 1914"
 - Huomio: tyyli romaani-bysanttilainen (romano-byzantin) on jsonissa jo (tarkistettu); sivu ei sano valmistumisvuotta, joten "oikeaa vuotta" ei ole: 1919 on vihkiminen (consécration), ei valmistuminen, ja jsonin huom (väli 1875–1914, vaihtoehdot 1919 ja 1923) pätee. Vaiheet: peruskivi 1875, avajaiset 5.6.1891 (kupoli puuttui), kampanile valmis 6.4.1912, vihkiminen suunniteltu 17.10.1914 mutta lykkääntyi sodan takia, vihkiminen 16.10.1919. Mosaiikki vihittiin 1923 (`v/sacre-mosaique.txt`), ei rakennuksen vuosi.
 
-### Panthéon (VAHVISTUU, vain vuosi)
+### Panthéon (OSITTAIN: vain valmistumisvuosi)
 
 - Lähde: CMN, Panthéon (virallinen sivusto). Haettu 25.11.2026.
 - URL: https://www.paris-pantheon.fr/decouvrir/histoire-du-pantheon (`v/pantheon-historia.txt`); lisäksi hakemisto https://www.paris-pantheon.fr/decouvrir (`t100/pan-decouvrir.txt`, ei tyylitietoa)
@@ -103,7 +105,7 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 - Lainaus (vuosi): "La majeure partie de la construction débute en 1163 et s’achève en 1345."
 - Huomio: 1345 vahvistuu (vaiheet: 1163 alku, 1345 pääosa valmis; Viollet-le-Ducin restaurointi 1844-1865 ei ole rakennusvaihe).
 
-### Palais Garnier (VAHVISTUU, vain vuosi)
+### Palais Garnier (EI VAHVISTU: 1875 on vihkimisvuosi)
 
 - Lähde: Opéra national de Paris. Haettu 25.11.2026.
 - URL: https://www.operadeparis.fr/apropos/histoire/lopera-au-19e-siecle (`t100/op-19e.txt`)
@@ -111,7 +113,7 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 - Lainaus (konteksti): "qui doit s’inscrire dans le Paris haussmannien de la fin du Second Empire"
 - Huomio: vuosi 1875 vahvistuu. Tyylinimeä ("néo-baroque", "éclectique") ei sivulla: "uusbarokki" EI LÄHDETTÄ. Hakuja operadeparis.fr:ään 3 (ks. loppu).
 
-### Sainte-Chapelle (VAHVISTUU, vain tyyli)
+### Sainte-Chapelle (OSITTAIN: vain tyyli)
 
 - Lähde: CMN, Sainte-Chapelle (virallinen sivusto). Haettu 25.11.2026.
 - URL: https://www.sainte-chapelle.fr/decouvrir/histoire-de-la-sainte-chapelle (`t100/sc-histoire.txt`); etusivu https://www.sainte-chapelle.fr/ (`t100/sc-etusivu.txt`) sanoo "joyau du gothique rayonnant"
@@ -119,7 +121,7 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 - Lainaus (rakentamisen alku): "Louis IX décide alors d'édifier un monument digne de ce trésor." (tarkistettu: 1241 reliikkien hankinta)
 - Huomio: tyyli vahvistuu ja tarkentuu (gotiikka, alatyyppi säteilevä gotiikka). Vuotta 1248 ei sivulla: vain 1239 (kruunun osto), 1241 (päätös rakentaa) ja 1260-luku (reliikkitribuuni): vuosi EI LÄHDETTÄ.
 
-### Grand Palais (VAHVISTUU, vain vuosi)
+### Grand Palais (EI VAHVISTU: 1900 on avausvuosi)
 
 - Lähde: Grand Palais (GrandPalaisRmn). Haettu 25.11.2026.
 - URL: https://www.grandpalais.fr/fr/le-grand-palais (`t100/gp-palais.txt`)
@@ -127,7 +129,7 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 - Lainaus (materiaali): "Alliant l’acier, la pierre et le verre"
 - Huomio: 1900 = avaus yleisölle toukokuussa 1900 (näyttely), ei sanallinen valmistumisvuosi (työt alkoivat 1897). Tyylinimeä ("Beaux-Arts") ei sivulla; "rautarakenne" tukeutuu vain materiaalimaininnan. Datassa Grand Palais on merkitty kadonnut=1, mutta sivu kuvaa sen yhä käytössä olevaksi monumentiksi (tarkista tämä erikseen; ei virallisen lähteen tyyli/vuosi-asia).
 
-### Petit Palais (VAHVISTUU, vain vuosi)
+### Petit Palais (EI VAHVISTU: 1900 on näyttelyvuosi)
 
 - Lähde: Paris Musées, Petit Palais. Haettu 25.11.2026.
 - URL: https://www.petitpalais.paris.fr/explorer/le-petit-palais/lhistoire-du-petit-palais (`t100/pp-histoire.txt`)
@@ -143,14 +145,14 @@ Kansiolyhenteet: `t100/` = `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125
 - Lainaus (alku): "La première pierre de l’église actuelle est posée le 19 août 1532"
 - Huomio: vuosi 1637 on vihkiminen, ei valmistuminen; json loppu 1633 (tarkkuus vuosi) EI vahvistu: sivu sanoo vain "la construction a duré plus d'un siècle" (ero jäi aiemmin kertomatta). Kirjaa: peruskivi 1532, vihkiminen 1637, julkisivu aloitettu 1754 ja jäi keskeneräiseksi. Tyylinimiä (gotiikka/renessanssi) ei sivuilla: tyyli EI LÄHDETTÄ.
 
-### Pompidou-keskus (VAHVISTUU, vain vuosi)
+### Pompidou-keskus (EI VAHVISTU: 1977 on avausvuosi)
 
 - Lähde: Centre Pompidou. Haettu 25.11.2026.
 - URL: https://www.centrepompidou.fr/fr/collection/histoire-du-musee-national-dart-moderne-centre-de-creation-industrielle (`v3/pompidou-histoire.txt`). Toinen yritys (https://www.centrepompidou.fr/fr/le-centre-pompidou/le-batiment) antoi VIRHE HTTP 404.
 - Lainaus (vuosi): "En 1977, à l’ouverture du Centre, conçu par Renzo Piano et Richard Rogers"
 - Huomio: 1977 vahvistuu avauksen vuotena ("à l'ouverture"), ei valmistumisena. Tyylinimeä ("high-tech", "contemporain") ei sivulla: tyyli EI LÄHDETTÄ.
 
-### Trocadéron palatsi (VAHVISTUU, vain vuosi)
+### Trocadéron palatsi (EI VAHVISTU: 1878 on näyttelyvuosi)
 
 - Lähde: Cité de l’architecture et du patrimoine (kulttuuriministeriön alainen julkinen laitos). Haettu 25.11.2026.
 - URL: https://www.citedelarchitecture.fr/fr/article/le-palais-de-chaillot (`t100/cia-chaillot.txt`)
