@@ -13,6 +13,6 @@ Jokaiselle kuvalle yksi px/m-luku ja sen tarkistus toisella kohteella. Ero yli 2
 | k9 (uusi, katto ja piiput) | ei mittakaavaa (kaukokuva ylhäältä) | – | – | Ei tiedetä |
 | k11 (uusi, konsoli) | ei mittakaavaa (kuvassa vain konsoli) | – | – | Ei tiedetä |
 | k12 (uusi, oviaukko) | ovilehti (ilman yläikkunaa) 2,1 m = 482 px → 229,5 px/m | ikkuna-aukon leveys 257 px = 1,12 m (taulun 1,2 m) | 7 | käytössä |
-| k4 (vanha, kartussi) | portin aukko 2,5 m (k5:stä) = 1415 px | ei toista kohdetta | – | k4:stä ei oteta mittoja; kartussin mitat k5:stä |
+| k4 (vanha, toinen portti) | portin aukko 2,6 m (lainattu k5:n portista) = 1400 px ≈ 540 px/m | ei toista kohdetta | – | taulussa vain rivit nimellä "toinen portti (k4)" (±20–40 %, lainattu mittakaava); kartussin mitat k5:stä |
 
-Luvut: uusia kuvia 6 (k7–k12), tarkistettuja uusia 2 (k10 ero 22 % → vain suhdeluvut; k12 ero 7 % → käytössä), vanhoja käytössä 3 (k1, k3, k5, kaikki tarkistettu), Ei tiedetä -mittarivejä 13 (kuvat k7, k8, k9, k11 ilman mittakaavaa).
+Luvut: uusia kuvia 6 (k7–k12), tarkistettuja uusia 2 (k10 ero 22 % → vain suhdeluvut; k12 ero 7 % → käytössä), vanhoja käytössä 3 (k1, k3, k5, kaikki tarkistettu), Ei tiedetä -mittarivejä 12 (kuvat k7, k8, k9, k11 ilman mittakaavaa).
