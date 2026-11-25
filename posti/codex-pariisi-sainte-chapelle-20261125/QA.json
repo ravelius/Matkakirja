@@ -1,0 +1,28 @@
+{
+  "images": [
+    {
+      "id": 2822,
+      "file": "tarina-sainte-chapelle-2-kaulanauha-1200.jpg",
+      "attempt": 2,
+      "size": [
+        1200,
+        800
+      ],
+      "sourceIndex": 1,
+      "qa": "Kirkas kuutamo, iltaan sopiva valo ja vuoden 1784 asut. Täsmälleen kaksi anonyymiä hahmoa. Ensimmäisen oton kolmas taustahahmo poistui kokonaan uudessa otossa.",
+      "sha256": "e11c680b886b0dcd82590f1a06f700e3a586c379a8ad8569dc43cc8ba6e2f82d",
+      "bytes": 664773,
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "generationCalls": 2,
+      "sourceAttemptSHA256": "5fc2d115f8e2f14d385a3092e2a60edfc136ffa097d50ff8d65e7e67290dac1f"
+    }
+  ],
+  "sharedPath": "/Users/Shared/Claude/luovutukset/codex-pariisi-sainte-chapelle-20261125",
+  "receiptState": "awaiting-recipient",
+  "kkApproval": "awaiting",
+  "gameIntegrated": false,
+  "published": false
+}
