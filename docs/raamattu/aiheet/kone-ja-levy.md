@@ -14,8 +14,8 @@ SÄÄNNÖT:
 9. Kansion siirtää sen omistava rooli; käytössä olevaa käännöstä, jonon kohdetta tai toisen roolin appia ei siirretä. [R-12.19] [R-12.9]
 10. Toisen työkalun NAS-kansioon ei kirjoiteta. [R-12.19]
 11. Käännöskansiossa kaksi uusinta appia ja käytössä oleva; lokikansioon kuvat, konsoli, raportti ja uusin appi. [R-12.19]
-12. Natiivikoodi kopioidaan GitHub-peiliin tunneittain ja NAS:lle öisin; kuntotarkastus valvoo kopioiden ikää. Ajastuksia muutetaan vain KK:n sanalla; tiedostoja ei siirretä linkeiksi. [P-261112-14]
-13. KK suunnittelee koneajot ja yhdistää ne (yksi ajo laitetta kohden). Pelkät tarkistusajot yöllä, kehityksen vaatima päivällä. [P-261120-4]
+12. Natiivikoodi GitHub-peiliin tunneittain, NAS:lle öisin; kuntotarkastus valvoo ikää. Ajastuksia muuttaa vain KK; tiedostoja ei siirretä linkeiksi. [P-261112-14]
+13. KK suunnittelee ja yhdistää koneajot (yksi ajo laitetta kohden): tehtävässä KONETYÖ-rivi (laji, paino, arvio), raskaita kerrallaan yksi, kevyttä rinnalla; katsauksessa 'kone tyhjänä n min' ja 'ruuhkia n'. Tarkistusajot yöllä. [P-261125-32] [P-261120-4]
 
 EI VIKA:
 - Vapaan tilan nopea pudotus voi olla swapia.
@@ -24,4 +24,3 @@ EI VIKA:
 TEKOTAPA:
 - Siirrot tools/levy/ika_kartoitus.py, siirra_t7.py; yösiivous simu_yosiivous.py.
 - Ennen GPU-työtä tools/gpu-vapaa.sh. Sudo-lista /etc/sudoers.d/matkakirja-huolto.
-- Worktreet ja prosessit: agentit-ja-komennot. Simut: laitteet-ja-simulaattorit.
