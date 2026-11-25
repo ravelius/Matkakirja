@@ -1,6 +1,6 @@
 # Pariisin 21 noston lähteet ja puuttuvat kuvat (SK 25.11.2026; päivitetty klo 08.36, KK:N PÄÄTÖS 01.38)
 
-**Tila 25.11.2026 klo 10 (KK:N PÄÄTÖS 08.48): väite ilman lähdettä on poistettu; "yhteisymmärrys" jäi vain, jos tiedostossa on kaksi toisistaan riippumatonta luotettavaa lähdettä (Wikipedia ei kelpaa; en + fr = yksi).** Piaf ja Django poistettu kokonaan (ei lähdettä), joten nostoja on 20 (+ Tour Saint-Jacques koskematta). Muutokset PR 7609:ssä (erätiedostot `pariisi-vanhat-nostot-uusiksi-era1…4-20261125.md`, jokaisen alussa KORJAUKSET-osio ja "Lähdekierros"-kappale). Vain docs; dataan ei koskettu. Tour Saint-Jacques jätettiin pois (omistaja 01.44); sen vanhat "lähde Wikipedia, avattava" -rivit ovat edelleen tiedostossa, ja KK päättää poistetaanko ne.
+**Tila 25.11.2026 klo 10 (KK:N PÄÄTÖS 08.48): väite ilman lähdettä on poistettu; "yhteisymmärrys" jäi vain, jos tiedostossa on kaksi toisistaan riippumatonta luotettavaa lähdettä (Wikipedia ei kelpaa; en + fr = yksi).** Piaf ja Django poistettu kokonaan (ei lähdettä), joten käsiteltyjä nostoja on 19 (+ Tour Saint-Jacques koskematta = 20). Muutokset PR 7609:ssä (erätiedostot `pariisi-vanhat-nostot-uusiksi-era1…4-20261125.md`, jokaisen alussa KORJAUKSET-osio ja "Lähdekierros"-kappale). Vain docs; dataan ei koskettu. Tour Saint-Jacques jätettiin pois (omistaja 01.44); sen vanhat "lähde Wikipedia, avattava" -rivit ovat edelleen tiedostossa, ja KK päättää poistetaanko ne.
 
 ## Mitä tehtiin
 
@@ -15,12 +15,12 @@ Väiterivit erätiedostoissa 25.11.2026 klo 10 (Tila-sarake; Tour Saint-Jacques 
 
 | Erä | Nostot | OK, virallinen lähde | OK, kaksi riippumatonta lähdettä | Poistettu (ei kahta lähdettä) | Koukku (fiktio) | Huom |
 |---|---|---:|---:|---:|---:|---|
-| 1 | Riemukaari, Concorde, Luxembourg, Sacré-Cœur | 20 | 2 (Henrik IV 1610: Louvre + Sénat; obeliski: CMN + Louvre) | 8 | 4 | Concorde jäi ohueksi (389 merkkiä) |
+| 1 | Riemukaari, Concorde, Luxembourg, Sacré-Cœur | 22 | 0 | 8 | 4 | Concorde jäi ohueksi (389 merkkiä); Henrik IV 1610 (vain Louvre sanoo murhan) ja obeliskin pystytys (vain CMN) ovat yhden virallisen lähteen rivejä |
 | 2 | Panthéon, Notre-Dame, Saint-Eustache | 11 (+ 1 kuvan oma Commons-lähde) | 0 | 4 | 0 | Notre-Dame 421 merkkiä |
-| 3 | Pompidou, Place des Vosges, Invalidit, Tour Montparnasse, Metro 1900 | 7 | 0 | 36 | 5 | Invalidit, Montparnasse ja Metro: vain nimi ja koukku |
+| 3 | Pompidou, Place des Vosges, Invalidit, Tour Montparnasse, Metro 1900 | 11 | 0 | 32 | 5 | Montparnasse ja Metro: vain nimi ja koukku; Invalidit: neljä väitettä virallisella lähteellä takaisin (14.7.1789 vain videon otsikko, heikko) |
 | 4 | Bizet, Kirahvi, Bukinistit, Patonki, Monet, Piiritys, Notre-Dame 2019 | 10 | 0 | 27 | 0 | Kirahvi, Bukinistit, Patonki ja Piiritys: vain nimi ja koukku; Piaf ja Django poistettu |
 
-Kaksi riippumatonta lähdettä löytyi aineistoista vain kahdelle väitteelle; muut "yhteisymmärrys"-väitteet olivat Wikipedia-pohjaisia ja poistettiin tekstistä. Aiempi erittely (haettu virallisesti / muotoiltu yhteisymmärrykseen) on liitteissä V12, V3 ja V4 ja Wikipedia-vaiheen luvut liitteessä W.
+Kahta riippumatonta lähdettä ei löytynyt yhdellekään väitteelle; väitteet jäivät, jos yksi virallinen lähde sanoo ne, ja muut "yhteisymmärrys"-väitteet (Wikipedia-pohjaiset) poistettiin tekstistä. Aiempi erittely (haettu virallisesti / muotoiltu yhteisymmärrykseen) on liitteissä V12, V3 ja V4 ja Wikipedia-vaiheen luvut liitteessä W.
 
 
 Hakuraja "enintään 2 hakua per väite" ylittyi erässä 1–2 (obeliski, Saint-Eustache, Notre-Dame) ja erässä 4 (P4, M1, M2, K14, N6, N11); estoja ei kierretty.
@@ -33,23 +33,23 @@ Hakuraja "enintään 2 hakua per väite" ylittyi erässä 1–2 (obeliski, Saint
 | 2 | Concorde: obeliskin lahjoitus 1829/1830/1831 | Virallista ei saatu; vuosirivi poistettu |
 | 3 | Luxembourg: osto 1611/1612 | Virallinen (senat.fr): 1612 |
 | 4 | Invalidit: sarkofagin väri punainen/violetti | Värisana poistettu |
-| 5 | Metro: "valtaosa suojeltiin 1978" | "monet on suojeltu"; vuosirivi 1978 poistettu |
+| 5 | Metro: "valtaosa suojeltiin 1978" | poistettu (nosto jäi ilman väitteitä; aiempi ratkaisu: "monet on suojeltu"; vuosirivi 1978 poistettu) |
 | 6 | Bizet: kriitikko moitti "eleitä" | Lause poistettu |
-| 7 | Kirahvi: saapuminen 31.10. / 14.11.1826 | "syksyllä 1826" |
-| 8 | Kirahvi: kävijöitä 600 000 / yli 100 000 | "yli 100 000" |
-| 9 | Bukinistit: kielto sillalla 1649 / 1756 | Vuosi pois; vuosirivi 1649 poistettu |
-| 10 | Bukinistit: sana sanakirjaan 1752 / 1762 | Vuosirivi vain jos "1762" |
-| 11 | Bukinistit: väri kuin junanvaunuissa | Väri-väite poistettu kokonaan (ei lähdettä) |
+| 7 | Kirahvi: saapuminen 31.10. / 14.11.1826 | poistettu (nosto jäi ilman väitteitä; aiempi ratkaisu: "syksyllä 1826") |
+| 8 | Kirahvi: kävijöitä 600 000 / yli 100 000 | poistettu (nosto jäi ilman väitteitä; aiempi ratkaisu: "yli 100 000") |
+| 9 | Bukinistit: kielto sillalla 1649 / 1756 | poistettu (nosto jäi ilman väitteitä; aiempi ratkaisu: Vuosi pois; vuosirivi 1649 poistettu) |
+| 10 | Bukinistit: sana sanakirjaan 1752 / 1762 | poistettu (nosto jäi ilman väitteitä; aiempi ratkaisu: Vuosirivi vain jos "1762") |
+| 11 | Bukinistit: väri kuin junanvaunuissa | poistettu (nosto jäi ilman väitteitä; aiempi ratkaisu: Väri-väite poistettu kokonaan (ei lähdettä)) |
 | 12 | Monet: Salon ei huolinut töitä (puolet) | "hylkäsi usein" |
-| 13 | Piiritys: kyyhky 18 / 20 filmiä | "jopa noin kaksikymmentä" |
+| 13 | Piiritys: kyyhky 18 / 20 filmiä | poistettu (nosto jäi ilman väitteitä; aiempi ratkaisu: "jopa noin kaksikymmentä") |
 
 ## KK:n päätettäväksi
 
 **Piaf ja Django: poistettu** (KK 08.48 "väite ilman lähdettä pois"). Kaikille 11 väitteelle haettiin virallinen lähde 25.11. (BnF data/bnf.fr, Gallica, FranceArchives, Philharmonie, Hot Club de France, paris.fr, culture.gouv.fr): ei löytynyt, haku kielletty tai sivu vain JavaScriptiä; hakulokit `sk-lahteet-20261125/d/loki.txt`. Elvytys vaatii virallisen sivun osoitteen (esim. Archives de Paris syntymäkirjaus).
 
-**Nostot, joista jäi vain nimi ja koukku (kaikki väitteet poistettu, koska lähteet puuttuvat tai ovat vain Wikipediaa):** Kirahvi 1827, Bukinistit 1859, Patonki 1994, Piiritys 1870, Invalidit, Tour Montparnasse, Metro 1900. Ohuet: Concorde, Notre-Dame (2019 ja katedraali), Place des Vosges (1 jakso), Bizet, Monet. KK päättää: pidetäänkö nostot ohuina, haetaanko lähteet (Bukinistit: PCI-sivu culture.gouv.fr; Patonki: UNESCO ja Légifrance olivat estettyjä; tarvitaan sallittu osoite) vai pudotetaanko nostot. Otsikoiden vuodet poistettiin tai täsmennettiin tekstin mukaan.
+**Nostot, joista jäi vain nimi ja koukku (kaikki väitteet poistettu, koska lähteet puuttuvat tai ovat vain Wikipediaa):** Kirahvi 1827, Bukinistit 1859, Patonki 1994, Piiritys 1870, Tour Montparnasse, Metro 1900. Ohuet: Concorde, Notre-Dame (2019 ja katedraali), Place des Vosges (1 jakso), Bizet, Monet. KK päättää: pidetäänkö nostot ohuina, haetaanko lähteet (Bukinistit: PCI-sivu culture.gouv.fr; Patonki: UNESCO ja Légifrance olivat estettyjä; tarvitaan sallittu osoite) vai pudotetaanko nostot. Otsikoiden vuodet poistettiin tai täsmennettiin tekstin mukaan.
 
-**Visat:** jokaisella säilyneellä visalla on "Lähde:"-rivi (sama lähde kuin tekstin väitteellä). Uudet tai muuttuneet visaehdotukset (KK hyväksyy tekstien kanssa samassa listassa): Riemukaari (liekki), Concorde (Gabriel), Luxembourg (senaatti), Pompidou (suunnittelijat), Vosges (Place Royale), Panthéon (Mirabeau), Notre-Dame (kesto 1163–1345, virallinen), Saint-Eustache, Bizet (uusi talo samalle tontille), Monet (ryhmän nimi), Notre-Dame 2019 (patsaat). Visa poistettu (ei lähdettä): Invalidit, Tour Montparnasse, Metro 1900, Kirahvi, Bukinistit, Patonki, Piiritys. Tour Saint-Jacquesin visa koskematta.
+**Visat:** jokaisella säilyneellä visalla on "Lähde:"-rivi (sama lähde kuin tekstin väitteellä). Uudet tai muuttuneet visaehdotukset (KK hyväksyy tekstien kanssa samassa listassa): Riemukaari (liekki), Concorde (Gabriel), Luxembourg (senaatti), Pompidou (suunnittelijat), Vosges (Place Royale), Panthéon (Mirabeau), Notre-Dame (kesto 1163–1345, virallinen), Saint-Eustache, Bizet (uusi talo samalle tontille), Monet (ryhmän nimi), Notre-Dame 2019 (patsaat). Visa poistettu (ei lähdettä): Invalidit (vastaus oli kvartsiitti), Tour Montparnasse, Metro 1900, Kirahvi, Bukinistit, Patonki, Piiritys. Tour Saint-Jacquesin visa koskematta.
 
 **Isoisän koukut:** lähteettömät historiaväitteet koukuista neutraloitu (Bizet, Kirahvi, Bukinistit, Monet, Piiritys, Pompidou, Vosges, Invalidit, Montparnasse); fiktio itse ei vaadi lähdettä. Notre-Damen (2) koukku ("kaksi tornia") on edelleen ristiriidassa tekstin kanssa: KK päättää.
 
