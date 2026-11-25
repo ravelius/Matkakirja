@@ -1,6 +1,6 @@
 # TAULU: pariisi/talo-tiilikerrostalo — Tiilitalo 1900–1939 (kerrostalo, tiili punaruskea)
 
-Suoja: vapaa (rakennustyyppi; valokuvien kohteet 1900–1939 asuinkerrostaloja) · hyväksytty: EI VIELÄ
+Suoja: vapaa (rakennustyyppi; valokuvien kohteet 1900–1939 asuinkerrostaloja) · hyväksytty: KK 25.11.2026 klo 13.17: suuruusluokkana, ei tarkkana mittana
 
 ## Tuntomerkit
 - julkisivu punaruskeaa tai keltaoranssia tiiltä, vaakasauma näkyy (k1, k2, k3, k4) (30 m, pakollinen)

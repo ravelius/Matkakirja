@@ -1,6 +1,6 @@
 # TAULU: pariisi/talo-uudempi — Uudempi talo (yleispinta) 1945–
 
-Suoja: vapaa (rakennustyyppi; valokuvien kohteet 1960–1991 asuin- ja toimistotaloja) · hyväksytty: EI VIELÄ
+Suoja: vapaa (rakennustyyppi; valokuvien kohteet 1960–1991 asuin- ja toimistotaloja) · hyväksytty: KK 25.11.2026 klo 13.17: suuruusluokkana, ei tarkkana mittana
 
 ## Tuntomerkit
 - tasainen ruudukko: vaakasuora kerrosjako ja pystysuora pilarijako, julkisivu kivilaattoja tai rappausta (k1, k2) (30 m, pakollinen)
