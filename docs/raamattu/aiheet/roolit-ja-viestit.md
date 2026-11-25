@@ -3,9 +3,9 @@
 TAVOITE: Jokainen tietää, kuka päättää ja tekee ja minne tulos lähtee; työ ei seiso viestin, luvan tai jumin takia.
 
 SÄÄNNÖT:
-1. Pysyvät roolit: JU julkaisu, NS natiivi, NUI käyttöliittymä, PK pelilogiikka, KS kartat, VS valo, LAV kohtaukset, SK tekstit, ÄÄ äänet. SUUNNITTELU suunnittelee KK:n tehtävästä ja jonottaa roolien tehtävät, ei toteuta. [P-261116-18] TARKASTAJA tarkistaa palautukset: omistajan pyytämä ensin; työkaluista päivällä lupaus, kiertotiet kerran yössä. [P-261120-23] [P-261121-29] [P-261125-14] [R-7.4]
+1. Pysyvät roolit: JU julkaisu, NS natiivi, NUI käyttöliittymä, PK pelilogiikka, KS kartat, VS valo, LAV kohtaukset, SK tekstit, ÄÄ äänet. SUUNNITTELU suunnittelee KK:n tehtävästä ja jonottaa roolien tehtävät, ei toteuta. [P-261116-18] TARKASTAJA tarkistaa palautukset: omistajan pyytämä ensin; työkaluista lupaus, kiertotiet yössä. [P-261120-23] [P-261121-29] [P-261125-14] [R-7.4]
 2. Session nimi on Rooli (malli, taso); versaalilla vain PÄÄTOIMITTAJA ja CHAT (= KK). Nimi luonnissa, nollauksessa, mallinvaihdossa. Roolisessiot ylätasolla. [R-7.5] [P-261117-115] [P-261123-49]
-3. KK antaa tehtävän ja rajat; rooli päättää itse ja kirjaa VALINTA-rivit. KK:lle vain tehtävän AINA KK:LLE -lista. Erimielisyydestä KK ja PT sopivat. [P-261110-8] [P-261125-3]
+3. KK antaa tehtävän ja rajat; rooli päättää itse ja kirjaa VALINTA-rivit. Viasta uusi tehtävä, ei korjauskehotus. KK:lle vain tehtävän AINA KK:LLE -lista. Erimielisyydestä KK ja PT sopivat. [P-261110-8] [P-261125-3] [P-261125-18]
 4. Palautus ja Tarkastajan tulos komennolla (palautus.zsh); KELPAA vie junaan ohjelma (junaportti), ei junasanaa eikä viestiä. KORJATTAVA: Tarkastajalta viesti roolille; este: ohjelmalta rivi. Seuraava työ työlistasta kysymättä, tyhjä jono = lepo. KK:lle rivi tiedostoon (kk-rivi.zsh); HETI vain omistajan pyyntö tai seisova pala. PT päättää levyn, koneen ja Codexin vuorot. [P-261116-22] [P-261120-23] [P-261125-3] [P-261125-8]
 5. Viesti PT:lle ≤ 3 riviä, raportti repoon. [R-7.24] [P-261023-2]
 6. Tulos komennolla tiedostoon samassa vuorossa; viesti vain, kun vastaanottajan pitää herätä. [P-261125-3]
@@ -24,6 +24,6 @@ EI VIKA:
 
 TEKOTAPA:
 - Jako: docs/vastuukartta.md. Kierros: Matkakirja-posti/KIERROS.md.
-- Nollaus: nollaus-ja-luovutus. Apulaiset: agentit-ja-komennot.
+- Nollaus: nollaus-ja-luovutus.
 
 
