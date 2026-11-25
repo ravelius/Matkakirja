@@ -1,10 +1,10 @@
-# kone-ja-levy · vastuu PT · tarkistettu 22.11.2026
+# kone-ja-levy · vastuu PT · tarkistettu 25.11.2026
 
-TAVOITE: Omistaja työskentelee Macilla häiriöttä; ajot väistävät häntä. Levyllä on väljästi tilaa, eikä siivous hävitä mitään.
+TAVOITE: Kone on aina täydessä käytössä, ellei omistaja erikseen kiellä. Levyllä on väljästi tilaa, eikä siivous hävitä mitään.
 
 SÄÄNNÖT:
-1. Omistajan ollessa koneella testit, piirrot, laskennat, paistot ja apulaiset odottavat, vain verkkolataukset jatkuvat; ei GUI-automaatiota. Muulloin kone on roolien, myös päivällä; omistajan päiväkohtainen vapautus avaa ajot, kunnes hän sanoo toisin. [R-12.13] [R-7.46] [P-261125-25]
-2. Raskas ajo alennetulla prioriteetilla. Rinnakkain ≤ 2 Mac-savuketta ja 1 paisto; paisto vasta, kun muisti ja käännöslukko vapaina. [R-12.12]
+1. Ajot, paistot ja käännökset täydellä teholla kellosta riippumatta, myös omistajan ollessa koneella, kunnes hän erikseen kieltää. Ei GUI-automaatiota hänen näytölleen; ajot optimoituja. [P-261125-30] [P-261125-25] [R-12.13]
+2. Ei alennettua prioriteettia. Rinnakkaisten ajojen määrä vain koneen muistista ja mittauksen pätevyydestä (JU); paisto, kun muisti ja käännöslukko vapaina. [P-261125-30] [R-12.12]
 3. Mittausikkunassa ei pushata eikä ajeta savukkeita; commit odottaa paikallisena. [R-12.13]
 4. Toisen prosessia ei pysäytetä jumissakaan; prioriteetin saa laskea, pid sen omistajalle. [R-12.13]
 5. Salasanaton sudo kattaa vain neljä huoltokomentoa, ja uuden lisää vain omistaja. Komento ajetaan yksin sallintarivin muodossa. [R-12.11]
