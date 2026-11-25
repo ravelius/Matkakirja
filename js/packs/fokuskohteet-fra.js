@@ -815,7 +815,7 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-3-jakso3',
-        kuva: 'kaulanauha',   // sama kaiverrus kuin jaksossa 2: kuvaton jakso näyttäisi paikkamerkin (KK 24.11.2026 klo 09.3x)
+        kuva: 'yotapaaminen',   // Codexin valoisampi yökuva (KK:N PÄÄTÖS 25.11.2026 klo 20.39, ehdotus A); kaiverrus jää jaksoon 2
         teksti: 'Elokuussa 1784 kardinaali tapasi Versailles\'n puistossa naisen, jonka hän luuli kuningattareksi. '
           + 'Alkuvuodesta 1785 hän sai nauhan kauppiailta ja luovutti sen Jeannelle. Kun kauppiaat pyysivät '
           + 'maksua, kuningatar vaati selvitystä, ja kardinaali pidätettiin.',
@@ -864,6 +864,16 @@ export const FOKUSKOHTEET_FRA = [
         lahde: 'Nicolas-Antoine Taunay, noin 1786, Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), rajattu ja paperin väriselle pohjalle sijoitettu',
         tekija: 'Nicolas-Antoine Taunay (Musée Carnavalet / Paris Musées)',
         lisenssi: 'CC0',
+        leveys: 1200,
+        korkeus: 800,
+      },
+      yotapaaminen: {
+        osoite: 'https://media.matkakirja.app/kuvat/tarina-sainte-chapelle-3-yotapaaminen-1200.jpg',
+        laji: 'havainnekuva',
+        lyhyt: 'Kuutamoinen kuja Versailles\'n puistossa, kaukana kaksi hahmoa',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Kuja ja hahmot on havainnollistettu, ei pohjapiirroksen kopio; viitteinä Bosquet de la Reine (Wikimedia Commons, CC BY-SA 3.0) ja Château de Versailles',
+        tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
+        lisenssi: 'Matkakirjan oma',
         leveys: 1200,
         korkeus: 800,
       },
