@@ -38,7 +38,7 @@ for (const [id, k] of Object.entries(spec.kuvat)) {
   if (k.suhde) viiva(k.suhde.p1, k.suhde.p2, '#7CFC00', 'SUHDE-NIMITTÄJÄ: kattoikkunan leveys');
   mitat.forEach((m, i) => viiva(m.p1, m.p2, '#ff2a2a', k.suhde ? `${m.suhde} x ikkunan leveys` : `${m.m} m`, -6 + (i % 4) * 15));
   svg += '</svg>';
-  await sharp(spec.kansio + k.tiedosto).composite([{ input: Buffer.from(svg) }]).png().toFile(`${kansio}${id}-viivat.png`);
+  await sharp(spec.kansio + k.tiedosto).composite([{ input: Buffer.from(svg) }]).jpeg({ quality: 85 }).toFile(`${kansio}${id}-viivat.jpg`);
 }
 writeFileSync(kansio + 'mittataulukko.tsv', rivit.join('\n') + '\n');
 writeFileSync(kansio + 'tulos.json', JSON.stringify(tulos, null, 2) + '\n');

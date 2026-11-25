@@ -10,17 +10,17 @@
       "mitat": [
         {
           "id": "k1-paa-korkeus",
-          "nimi": "veistetty pää: korkeus",
+          "nimi": "veistetty pää päähineineen (5. kerros): korkeus",
           "p1": [
             300,
-            128
+            126
           ],
           "p2": [
             300,
-            150
+            152
           ],
-          "px": 22,
-          "m": 0.33
+          "px": 26,
+          "m": 0.39
         },
         {
           "id": "k1-paa-leveys",
@@ -66,23 +66,23 @@
         },
         {
           "id": "k1-varsi-leveys",
-          "nimi": "pilasterin varsi (uurretut): leveys kapiteelin alla",
+          "nimi": "pilasterin varsi (uurretut): leveys kapiteelin alla (y 400)",
           "p1": [
-            357,
-            375
+            356,
+            400
           ],
           "p2": [
-            397,
-            375
+            391,
+            400
           ],
-          "px": 40,
-          "m": 0.6
+          "px": 35,
+          "m": 0.52
         },
         {
           "id": "k1-konsoli-vali",
           "nimi": "kerroksen 2 parvekenauhan konsolit: akseliväli (5 väliä)",
           "p1": [
-            257,
+            251,
             880
           ],
           "p2": [
@@ -90,22 +90,108 @@
             880
           ],
           "jakaja": 5,
-          "px": 41.2,
-          "m": 0.62
+          "px": 42.4,
+          "m": 0.64
         },
         {
           "id": "k1-konsoli-korkeus",
-          "nimi": "kerroksen 2 parvekenauhan konsoli: korkeus",
+          "nimi": "kerroksen 2 parvekenauhan konsoli hattulistoineen: korkeus",
           "p1": [
-            257,
-            865
+            251,
+            862
           ],
           "p2": [
-            257,
-            915
+            251,
+            919
           ],
-          "px": 50,
-          "m": 0.75
+          "px": 57,
+          "m": 0.85
+        },
+        {
+          "id": "k1-lukkokivi-leveys",
+          "nimi": "5. kerroksen lukkokivi (ikkunan yläpalkin litteä kivi): leveys",
+          "p1": [
+            277,
+            138
+          ],
+          "p2": [
+            322,
+            138
+          ],
+          "px": 45,
+          "m": 0.67
+        },
+        {
+          "id": "k1-kartussi3-leveys",
+          "nimi": "3. asuinkerroksen kartussi (kasvo): leveys",
+          "p1": [
+            470,
+            466
+          ],
+          "p2": [
+            512,
+            466
+          ],
+          "px": 42,
+          "m": 0.63
+        },
+        {
+          "id": "k1-kartussi3-korkeus",
+          "nimi": "3. asuinkerroksen kartussi (kasvo): korkeus",
+          "p1": [
+            490,
+            452
+          ],
+          "p2": [
+            490,
+            478
+          ],
+          "px": 26,
+          "m": 0.39
+        },
+        {
+          "id": "k1-ura-vali",
+          "nimi": "katutason ja välikerroksen urat (portin pilari): uran väli (4 väliä)",
+          "p1": [
+            275,
+            957
+          ],
+          "p2": [
+            275,
+            1135
+          ],
+          "jakaja": 4,
+          "px": 44.5,
+          "m": 0.67
+        },
+        {
+          "id": "k1-ura-pilari",
+          "nimi": "katutason pilarin urat: pilarin leveys",
+          "p1": [
+            250,
+            999
+          ],
+          "p2": [
+            301,
+            999
+          ],
+          "px": 51,
+          "m": 0.76
+        },
+        {
+          "id": "k1-ura-valkoinen",
+          "nimi": "valkoisen pilarin urat: uran väli (4 väliä)",
+          "p1": [
+            760,
+            957
+          ],
+          "p2": [
+            760,
+            1133
+          ],
+          "jakaja": 4,
+          "px": 44,
+          "m": 0.66
         }
       ]
     },
@@ -148,17 +234,17 @@
         },
         {
           "id": "k3-hammas-korkeus",
-          "nimi": "hammaslista: hampaan korkeus",
+          "nimi": "hammaslista: hampaan korkeus (etupinta y 742–747, koko hammas y 733–747)",
           "p1": [
             195,
-            739
+            733
           ],
           "p2": [
             195,
-            749
+            747
           ],
-          "px": 10,
-          "m": 0.11
+          "px": 14,
+          "m": 0.15
         }
       ]
     },
@@ -228,7 +314,7 @@
         },
         {
           "id": "k5-ura-vali",
-          "nimi": "urat (refends) 1. asuinkerroksen seinäpinnalla: uran väli (3 väliä)",
+          "nimi": "urat (refends) 1. asuinkerroksessa: uran väli (3 väliä, kaksi kivikerrosta)",
           "p1": [
             1050,
             588
@@ -268,6 +354,36 @@
           ],
           "px": 103,
           "m": 1.17
+        },
+        {
+          "id": "k5-kivikerros1",
+          "nimi": "1. asuinkerros: kivikerros (uran ja sävyrajan väli, y 588–645 = 2 kerrosta)",
+          "p1": [
+            1030,
+            588
+          ],
+          "p2": [
+            1030,
+            645
+          ],
+          "jakaja": 2,
+          "px": 28.5,
+          "m": 0.32
+        },
+        {
+          "id": "k5-kivikerros2",
+          "nimi": "2. asuinkerros: kivikerros (vaakasaumat y 361, 411, 469; 2 kerrosta)",
+          "p1": [
+            745,
+            361
+          ],
+          "p2": [
+            745,
+            469
+          ],
+          "jakaja": 2,
+          "px": 54,
+          "m": 0.61
         }
       ]
     },
@@ -339,6 +455,87 @@
           "px": 205,
           "m": 1.85,
           "suhde": 1.519
+        }
+      ]
+    },
+    "k12": {
+      "px_per_m": 229.5,
+      "kohde1_px": 482,
+      "tarkistus_px": 257,
+      "tarkistus_m": 1.12,
+      "ero_prosenttia": -6.7,
+      "tarkistus_rajassa": true,
+      "mitat": [
+        {
+          "id": "k12-ura-vali",
+          "nimi": "1. asuinkerroksen urat ikkunan vieressä: uran väli (5 väliä y 271–583)",
+          "p1": [
+            100,
+            271
+          ],
+          "p2": [
+            100,
+            583
+          ],
+          "jakaja": 5,
+          "px": 62.4,
+          "m": 0.27
+        },
+        {
+          "id": "k12-lukkokonsoli-korkeus",
+          "nimi": "oven yllä lukkokonsoli: korkeus",
+          "p1": [
+            460,
+            772
+          ],
+          "p2": [
+            460,
+            910
+          ],
+          "px": 138,
+          "m": 0.6
+        },
+        {
+          "id": "k12-lukkokonsoli-leveys",
+          "nimi": "oven yllä lukkokonsoli: leveys",
+          "p1": [
+            427,
+            840
+          ],
+          "p2": [
+            495,
+            840
+          ],
+          "px": 68,
+          "m": 0.3
+        },
+        {
+          "id": "k12-kivijalka",
+          "nimi": "oven pielen kivijalka: korkeus",
+          "p1": [
+            300,
+            1377
+          ],
+          "p2": [
+            300,
+            1550
+          ],
+          "px": 173,
+          "m": 0.75
+        },
+        {
+          "id": "k12-ovi-leveys",
+          "nimi": "kaksoisovi: leveys",
+          "p1": [
+            337,
+            1300
+          ],
+          "p2": [
+            582,
+            1300
+          ],
+          "px": 245,
+          "m": 1.07
         }
       ]
     }
