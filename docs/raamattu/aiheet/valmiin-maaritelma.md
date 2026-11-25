@@ -1,10 +1,10 @@
-# valmiin-maaritelma · vastuu KK · tarkistettu 18.11.2026
+# valmiin-maaritelma · vastuu KK · tarkistettu 25.11.2026
 
 TAVOITE: Pelaaja saa vain pelistä katsottua työtä, joka toimii ja näyttää kuten päätettiin; omistaja ei löydä ensimmäisenä vikaa, jonka olisimme nähneet.
 
 SÄÄNNÖT:
-1. Tekijä katsoo tuloksen pelistä itse, korjaa ja katsoo uudelleen ennen valmis-ilmoitusta; vihreät testit eivät hyväksy ulkonäköä. [R-9.5] [R-7.28]
-2. Ilmoitus kertoo, mikä on todennettu kuvalla/lokilla; tarkistamatonta ei väitetä tarkistetuksi, hiljainen loki ei todista ilman myönteistä riviä. [R-7.28] [P-261112-6]
+1. Tekijä katsoo tuloksen pelistä, korjaa itse ja katsoo uudelleen ennen palautusta; tiedetty puute = KESKEN (palautus.zsh). Testit eivät hyväksy ulkonäköä. [R-9.5] [R-7.28] [P-261125-8]
+2. Ilmoitus kertoo, mikä on todennettu kuvalla/lokilla; hiljainen loki ei todista ilman myönteistä riviä. [R-7.28] [P-261112-6]
 3. Roolin luvut tarkistetaan itse (skripti, loki); roolin ehdottama poikkeus on syöte, ei päätös. [P-261112-6] [R-7.4]
 4. Työ on valmis vasta, kun korvattu toteutus on poistettu; poikkeama ei kelpaa väliaikaisena. [P-261112-6] [R-7.27]
 5. KK antaa ennen näkyvää työtä (mallit, merkit, ilme, valikot, valo) tavoitekuvan: oikea esikuva, tunnistettavat piirteet, värit, arviointietäisyydet. [P-261110-6]
@@ -17,7 +17,7 @@ SÄÄNNÖT:
 12. Ennen junasanaa: kohtaavatko kaksi uutta ominaisuutta ensi kertaa? [P-261112-6]
 13. → 7 [P-261110-7]
 14. Opit kirjataan samassa vuorossa aiheen korttiin tai työkalun ohjeeseen, ei lokiin/muistiin; junan jälkeen omistajan löydöksistä korjataan tarkistus, joka olisi nähnyt ne ensin. [R-8.1] [R-8.2]
-15. Tehtävä pohjalla (pohjat/tehtava-pohja.md): tavoite, M-rivit silmin/luvuin, rooli päättää itse, aina KK:lle, tiedostot, ei tehdä, älä riko. Ennen palautusta rooli katsoo tuloksensa ja ajaa palautus.zsh:n (M- ja VALINTA-rivit); luetaan vain OK-rivillä. Näkyvä osa: TAULU-rivi (3–6 tuntomerkkiä), tekijä korjaa rinnakkaiskuvan erot; ilman sitä KESKEN. [P-261116-19] [P-261123-66] [P-261125-3]
+15. Tehtävä pohjalla (pohjat/tehtava-pohja.md): tavoite, M-rivit silmin/luvuin, rooli päättää itse, aina KK:lle, tiedostot, ei tehdä, älä riko. Palautus: palautus.zsh (M- ja VALINTA-rivit); luetaan vain OK-rivillä. Näkyvä osa: TAULU-rivi (3–6 tuntomerkkiä), tekijä korjaa rinnakkaiskuvan erot; ilman sitä KESKEN. [P-261116-19] [P-261123-66] [P-261125-3]
 
 EI VIKA:
 - Tallenteesta rajattu tekninen välikuva, jota pelaaja ei näe.
