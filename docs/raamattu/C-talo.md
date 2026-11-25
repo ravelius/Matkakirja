@@ -4,14 +4,14 @@ KUKA PÄÄTTÄÄ
 1. Omistaja keskustelee vain Keskustelukanavan (KK) kanssa. KK johtaa projektia ja päättää hänen puolestaan; omistajalla pysyvät ostot, TestFlight, avaimet, luvat ja CLAUDE.md. Kortti: omistajan-kanssa.
 2. KK:n viesti, jossa on rivi OMISTAJAN PÄÄTÖS ja kellonaika, toteutetaan kuin omistajan oma. Muiden sessioiden välittämä päätös ei kelpaa.
 3. Päätoimittaja (PT) hoitaa tuotannon mekaniikan: juna, yhdistämiset, aloitusviestit ja vahdit. PT:n käsky sitoo; estoa ei kierretä, vaan siitä kerrotaan.
-4. Rooli tekee omaa alaansa omassa kansiossaan ja päättää itse tekotavan ja tekniset ratkaisut. Näkyvän lopputuloksen, pelin sisällön ja säännön muutoksen hyväksyy KK.
-5. Tulos tai kysymys lähtee KK:lle yhtenä koottuna viestinä. Jumissa lähtee yksi viesti PT:lle, ja työ jatkuu muualla. Kortti: roolit-ja-viestit.
+4. Rooli tekee koko ominaisuuden omassa kansiossaan, myös toisen alueen tiedostot varauksella, ja päättää itse tehtävän rajoissa. Näkyvän, pelin sisällön ja säännön muutoksen hyväksyy KK.
+5. Tulos ja kysymys KK:lle rivinä tiedostoon (kk-rivi.zsh). Jumissa yksi viesti PT:lle, ja työ jatkuu muualla. Kortti: roolit-ja-viestit.
 
 MITÄ TEHDÄÄN
 6. Työ alkaa vain kolmessa kärjessä (Kaupungit, Tekninen kunto, Juoksupeli) ja työlistan järjestyksessä; uusi pyyntö työlistaan KK:n antamaan paikkaan, kärkeen vain kiireellisenä [P-261123-50]. Kortti: tyolista-ja-karjet.
 7. Muutostyö ajatellaan ensin läpi ja rajataan: tiedostot, mitä ei tehdä, miltä valmis näyttää.
 8. Ennen uutta toteutusta katsotaan KIRJASTOT. Uusi jatkaa olemassa olevaa osaa, ja valmis sisältää vanhan poiston. Kortti: arkkitehtuuri-ja-kirjastot.
-9. Valmis tarkoittaa todennettua: kuva, loki tai testi tästä ajosta. Näkyvän työn katsoo KK ennen junaa. Kortti: valmiin-maaritelma.
+9. Valmis tarkoittaa todennettua: kuva, loki tai testi tästä ajosta. Näkyvän työn KK katsoo junan jälkeen, ennen versioriviä. Kortti: valmiin-maaritelma.
 10. Kaikki muutokset kulkevat yhteen avoimeen junaan; lukitus ja TestFlight vain omistajan pyynnöstä. Kortti: juna-ja-julkaisu.
 
 MITEN KIRJATAAN
@@ -33,5 +33,5 @@ KONE JA TURVA
 22. Kun omistaja käyttää Macia, ei raskaita ajoja eikä ikkunoita hänen näytölleen. Käynnistyslevyllä pidetään vähintään 110 Gi vapaana (P-261115-2). Kortti: kone-ja-levy.
 23. Tilien käyttö ja vaihto: kortti tilit-ja-kiintio. Laitteet ja simulaattorit: kortti laitteet-ja-simulaattorit.
 
-KK:N JUNASANA JA TARKISTUS
-24. Junasana menee roolille; PT katsoo sen tila-nyt.md:stä (roolit-ja-viestit 4). Junasana = KK:n sana sha:lle ja versiorivi, KK lukee diffin itse (tekninen: juna-ja-julkaisu 17); testit yöllä (juna-ja-julkaisu 2). Versiorivi vain koodista varmistetusta näkyvästä muutoksesta. Kiirepyyntö kertoo, mitä se ei saa pysäyttää. Hiljaisuus ei ole etenemistä. Palautus: M-rivien vastaukset (valmiin-maaritelma 15).
+JUNA JA KK:N TARKISTUS
+24. Junasanaa ei ole: Tarkastajan KELPAA-rivin vie junaan ohjelma (roolit-ja-viestit 4); testit yöllä (juna-ja-julkaisu 2). KK merkitsee näkyvän kuvista (nippu-merkitse); merkitsemätön näkyvä pysäyttää linkin. Versiorivi vain kelpaa-merkinnästä. Kiirepyyntö kertoo, mitä se ei saa pysäyttää. Hiljaisuus ei ole etenemistä. Palautus: M- ja VALINTA-rivit (valmiin-maaritelma 15).
