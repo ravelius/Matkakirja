@@ -1,4 +1,4 @@
-# Pariisin 21 noston lähteet ja puuttuvat kuvat (SK 25.11.2026; päivitetty klo 11, KK:N PÄÄTÖS 01.38)
+# Pariisin 21 noston lähteet ja puuttuvat kuvat (SK 25.11.2026; päivitetty klo 08.36, KK:N PÄÄTÖS 01.38)
 
 **Tila: ristiriitoja 0.** Kaikki 13 ristiriitaa on ratkaistu nostoteksteihin (PR 7609: erätiedostot `pariisi-vanhat-nostot-uusiksi-era1…4-20261125.md`, jokaisen alussa KORJAUKSET-osio). Vain docs; dataan ei koskettu. Tour Saint-Jacques jätettiin pois (omistaja 01.44). Tämä raportti korvaa aiemman version (Wikipedia-vaihe on liitteessä W).
 
