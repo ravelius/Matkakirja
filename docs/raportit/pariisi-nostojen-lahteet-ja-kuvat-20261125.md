@@ -49,11 +49,11 @@ Hakuraja "enintään 2 hakua per väite" ylittyi erässä 1–2 (obeliski, Saint
 
 **Nostot, joista jäi vain nimi ja koukku (kaikki väitteet poistettu, koska lähteet puuttuvat tai ovat vain Wikipediaa):** Kirahvi 1827, Bukinistit 1859, Patonki 1994, Piiritys 1870, Invalidit, Tour Montparnasse, Metro 1900. Ohuet: Concorde, Notre-Dame (2019 ja katedraali), Place des Vosges (1 jakso), Bizet, Monet. KK päättää: pidetäänkö nostot ohuina, haetaanko lähteet (Bukinistit: PCI-sivu culture.gouv.fr; Patonki: UNESCO ja Légifrance olivat estettyjä; tarvitaan sallittu osoite) vai pudotetaanko nostot. Otsikoiden vuodet poistettiin tai täsmennettiin tekstin mukaan.
 
-**Visat:** jokaisella säilyneellä visalla on "Lähde:"-rivi (sama lähde kuin tekstin väitteellä). Muuttuneet visaehdotukset (KK hyväksyy tekstien kanssa samassa listassa): Pompidou (suunnittelijat), Notre-Dame (kesto 1163–1345, virallinen), Panthéon, Bizet ja Monet (lähteelliseen väitteeseen); Vosges (Place Royale), Invalidit ja Montparnasse: visa poistui, koska nosto jäi ilman väitteitä; Kirahvi, Bukinistit, Patonki ja Metro: visa poistettu.
+**Visat:** jokaisella säilyneellä visalla on "Lähde:"-rivi (sama lähde kuin tekstin väitteellä). Uudet tai muuttuneet visaehdotukset (KK hyväksyy tekstien kanssa samassa listassa): Riemukaari (liekki), Concorde (Gabriel), Luxembourg (senaatti), Pompidou (suunnittelijat), Vosges (Place Royale), Panthéon (Mirabeau), Notre-Dame (kesto 1163–1345, virallinen), Saint-Eustache, Bizet (uusi talo samalle tontille), Monet (ryhmän nimi), Notre-Dame 2019 (patsaat). Visa poistettu (ei lähdettä): Invalidit, Tour Montparnasse, Metro 1900, Kirahvi, Bukinistit, Patonki, Piiritys. Tour Saint-Jacquesin visa koskematta.
 
 **Isoisän koukut:** lähteettömät historiaväitteet koukuista neutraloitu (Bizet, Kirahvi, Bukinistit, Monet, Piiritys, Pompidou, Vosges, Invalidit, Montparnasse); fiktio itse ei vaadi lähdettä. Notre-Damen (2) koukku ("kaksi tornia") on edelleen ristiriidassa tekstin kanssa: KK päättää.
 
-**Tarkennukset, joita ei sovellettu** (Tarkastajan V-kohdat): Notre-Damen otsikko "1163–1345" (virallinen 1345, ei tekstissä); Vosges-visan "1610 · kuninkaan kuolema" -vuosirivi poistui nostossa; Notre-Damen uuden visan otsikkovuodet paljastavat vastauksen, jos pelaajalle näytetään otsikon vuodet. Tour Saint-Jacques jätettiin koskematta (omistaja 01.44).
+**Tarkennukset, joita ei sovellettu** (Tarkastajan V-kohdat): Notre-Damen otsikko "1163–1345" (virallinen 1345, ei tekstissä); Notre-Damen uuden visan otsikkovuodet paljastavat vastauksen, jos pelaajalle näytetään otsikon vuodet. Tour Saint-Jacques jätettiin koskematta (omistaja 01.44).
 
 ## Kuvat
 
