@@ -1,0 +1,94 @@
+alue	osoite	seq	lat	lon	koodi	nimi_aineistossa	tila
+koekortteli	180 BD SAINT GERMAIN	1	48.854355	2.331600	CB107	Prêt-à-porter Mixte	toimiva
+koekortteli	176 BD SAINT GERMAIN	2	48.854278	2.331937	CB104	Prêt-à-porter Femme	toimiva
+koekortteli	153 BD SAINT GERMAIN	1	48.853798	2.332324	CI105	Hôtel de tourisme avec 4 étoiles	toimiva
+koekortteli	169 BD SAINT GERMAIN	1	48.854111	2.331095	CB304	Bijouterie fantaisie - Accessoire de mode	toimiva
+koekortteli	170 BD SAINT GERMAIN	2	48.854040	2.332965	CB101	Haute couture - Créateurs	toimiva
+koekortteli	174 BD SAINT GERMAIN	1	48.854182	2.332355	CE101	Librairie	toimiva
+koekortteli	176 BD SAINT GERMAIN	1	48.854278	2.331937	CB104	Prêt-à-porter Femme	toimiva
+koekortteli	169 BD SAINT GERMAIN	2	48.854111	2.331095	CB105	Prêt-à-porter Homme	toimiva
+koekortteli	155 BD SAINT GERMAIN	2	48.853838	2.332170	CH201	Brasserie - Restauration continue sans tabac	toimiva
+koekortteli	184 BD SAINT GERMAIN	1	48.854441	2.331225	CB301	Joaillerie	toimiva
+koekortteli	188 BD SAINT GERMAIN	1	48.854647	2.330356	CH201	Brasserie - Restauration continue sans tabac	toimiva
+koekortteli	177 BD SAINT GERMAIN	1	48.854391	2.330152	CB107	Prêt-à-porter Mixte	toimiva
+koekortteli	184 BD SAINT GERMAIN	2	48.854441	2.331225	SA513	Cours scolaires/parascolaires [tuotemerkki poistettu]	toimiva
+koekortteli	159 BD SAINT GERMAIN	2	48.853934	2.331791	CC202	Parfumerie - Produits de beauté	toimiva
+koekortteli	170 BD SAINT GERMAIN	0	48.854040	2.332965	CH302	Restauration rapide debout	toimiva
+koekortteli	174 BD SAINT GERMAIN	2	48.854182	2.332355	CB104	Prêt-à-porter Femme	toimiva
+koekortteli	159 BD SAINT GERMAIN	1	48.853934	2.331791	CB105	Prêt-à-porter Homme	toimiva
+koekortteli	161 BD SAINT GERMAIN	1	48.853968	2.331658	CB101	Haute couture - Créateurs	toimiva
+koekortteli	167 BD SAINT GERMAIN	2	48.854074	2.331238	CB303	Montres	toimiva
+koekortteli	151 BD SAINT GERMAIN	1	48.853771	2.332433	CH201	Brasserie - Restauration continue sans tabac	toimiva
+koekortteli	157 BD SAINT GERMAIN	1	48.853890	2.331966	CB107	Prêt-à-porter Mixte	toimiva
+koekortteli	28 RUE SAINT BENOIT	1	48.854206	2.332688	SA404	Discothèque et club privé	toimiva
+koekortteli	171 BD SAINT GERMAIN	1	48.854151	2.330939	CB111	Sport - Habillement et chaussures	toimiva
+koekortteli	170 BD SAINT GERMAIN	1	48.854040	2.332965	CH201	Brasserie - Restauration continue sans tabac	toimiva
+koekortteli	179 BD SAINT GERMAIN	1	48.854464	2.329904	CB107	Prêt-à-porter Mixte	toimiva
+koekortteli	153 BD SAINT GERMAIN	2	48.853798	2.332324	CA111	Commerce détail de boissons	toimiva
+koekortteli	179 BD SAINT GERMAIN	2	48.854464	2.329904	CB302	Horlogerie - Bijouterie	toimiva
+koekortteli	182 BD SAINT GERMAIN	2	48.854400	2.331406	CB104	Prêt-à-porter Femme	toimiva
+koekortteli	180 BD SAINT GERMAIN	2	48.854355	2.331600	CB301	Joaillerie	toimiva
+koekortteli	180 BD SAINT GERMAIN	3	48.854355	2.331600	SB204	Bureau de change	toimiva
+koekortteli	186 BD SAINT GERMAIN	0	48.854522	2.330871	CE104	Kiosque à journaux	toimiva (kioski)
+koekortteli	173 BD SAINT GERMAIN	1	48.854201	2.330741	CH101	Restaurant traditionnel français	toimiva
+koekortteli	174 BD SAINT GERMAIN	3	48.854182	2.332355	CB104	Prêt-à-porter Femme	toimiva
+koekortteli	171 BD SAINT GERMAIN	2	48.854151	2.330939	CB104	Prêt-à-porter Femme	toimiva
+koekortteli	167 BD SAINT GERMAIN	1	48.854074	2.331238	CC202	Parfumerie - Produits de beauté	toimiva
+koekortteli	172 BD SAINT GERMAIN	1	48.854135	2.332561	CH201	Brasserie - Restauration continue sans tabac	toimiva
+koekortteli	188 BD SAINT GERMAIN	2	48.854647	2.330356	CB108	Prêt-à-porter Lingerie	toimiva
+koekortteli	149 BD SAINT GERMAIN	2	48.853711	2.332667	CH201	Brasserie - Restauration continue sans tabac	toimiva
+koekortteli	175 BD SAINT GERMAIN	1	48.854256	2.330525	CB101	Haute couture - Créateurs	toimiva
+koekortteli	149 BD SAINT GERMAIN	1	48.853711	2.332667	CB107	Prêt-à-porter Mixte	toimiva
+koekortteli	155 BD SAINT GERMAIN	1	48.853838	2.332170	CB107	Prêt-à-porter Mixte	toimiva
+koekortteli	173 BD SAINT GERMAIN	1	48.854201	2.330741	CB105	Prêt-à-porter Homme	toimiva
+vertailu Rue Saint-Paul	21 RUE SAINT PAUL	1	48.853475	2.361611	CD401	Antiquités	toimiva
+vertailu Rue Saint-Paul	10 RUE SAINT PAUL	1	48.853147	2.361438	SA201	Coiffure	toimiva
+vertailu Rue Saint-Paul	21 RUE SAINT PAUL	4	48.853475	2.361611	CB304	Bijouterie fantaisie - Accessoire de mode	toimiva
+vertailu Rue Saint-Paul	42 RUE SAINT PAUL	1	48.854455	2.362632	SA201	Coiffure	toimiva
+vertailu Rue Saint-Paul	26 RUE SAINT PAUL	1	48.853735	2.362040	CH101	Restaurant traditionnel français	toimiva
+vertailu Rue Saint-Paul	19 RUE SAINT PAUL	1	48.853384	2.361465	CD401	Antiquités	toimiva
+vertailu Rue Saint-Paul	45 RUE SAINT PAUL	1	48.854333	2.362328	CA105	Chocolaterie - Confiserie	toimiva
+vertailu Rue Saint-Paul	8 RUE SAINT PAUL	1	48.853021	2.361306	CH101	Restaurant traditionnel français	toimiva
+vertailu Rue Saint-Paul	40 RUE SAINT PAUL	1	48.854388	2.362577	CH201	Brasserie - Restauration continue sans tabac	toimiva
+vertailu Rue Saint-Paul	5 RUE SAINT PAUL	2	48.852740	2.360716	CD401	Antiquités	toimiva
+vertailu Rue Saint-Paul	22 RUE SAINT PAUL	2	48.853595	2.361916	CB109	Friperie - Solderie - Dépôt-vente de vêtements	toimiva
+vertailu Rue Saint-Paul	6 RUE SAINT PAUL	1	48.852816	2.361094	SA202	Institut de beauté - Activités thermales et thalasso	toimiva
+vertailu Rue Saint-Paul	9 RUE SAINT PAUL	1	48.853026	2.361106	CH101	Restaurant traditionnel français	toimiva
+vertailu Rue Saint-Paul	33 RUE SAINT PAUL	1	48.853984	2.362040	CH303	Restauration rapide assise	toimiva
+vertailu Rue Saint-Paul	30 RUE SAINT PAUL	1	48.853904	2.362184	CB304	Bijouterie fantaisie - Accessoire de mode	toimiva
+vertailu Rue Saint-Paul	29 RUE SAINT PAUL	1	48.853826	2.361928	CE302	Galerie d'art	toimiva
+vertailu Rue Saint-Paul	8 RUE SAINT PAUL	3	48.853021	2.361306	CA111	Commerce détail de boissons	toimiva
+vertailu Rue Saint-Paul	18 RUE SAINT PAUL	1	48.853355	2.361660	CH106	Restaurant européen	toimiva
+vertailu Rue Saint-Paul	25 RUE SAINT PAUL	2	48.853637	2.361770	CB104	Prêt-à-porter Femme	toimiva
+vertailu Rue Saint-Paul	21 RUE SAINT PAUL	2	48.853475	2.361611	CD403	Brocante - Dépôt-vente - Biens d'occasion	toimiva
+vertailu Rue Saint-Paul	5 RUE SAINT PAUL	1	48.852740	2.360716	CB304	Bijouterie fantaisie - Accessoire de mode	toimiva
+vertailu Rue Saint-Paul	35 RUE SAINT PAUL	1	48.854047	2.362088	SA201	Coiffure	toimiva
+vertailu Rue Saint-Paul	8 RUE SAINT PAUL	2	48.853021	2.361306	CH401	Salon de thé	toimiva
+vertailu Rue Saint-Paul	17 RUE SAINT PAUL	2	48.853312	2.361391	SA201	Coiffure	toimiva
+vertailu Rue Saint-Paul	21 RUE SAINT PAUL	1	48.853475	2.361611	CD401	Antiquités	toimiva
+vertailu Rue Saint-Paul	25 RUE SAINT PAUL	1	48.853637	2.361770	CD401	Antiquités	toimiva
+vertailu Rue Saint-Paul	47 RUE SAINT PAUL	1	48.854370	2.362373	CD403	Brocante - Dépôt-vente - Biens d'occasion	toimiva
+vertailu Rue Saint-Paul	13 RUE SAINT PAUL	1	48.853169	2.361254	CH101	Restaurant traditionnel français	toimiva
+vertailu Rue Saint-Paul	15 RUE SAINT PAUL	2	48.853238	2.361318	CB304	Bijouterie fantaisie - Accessoire de mode	toimiva
+vertailu Rue Saint-Paul	49 RUE SAINT PAUL	1	48.854414	2.362413	CD403	Brocante - Dépôt-vente - Biens d'occasion	toimiva
+vertailu Rue Saint-Paul	22 RUE SAINT PAUL	1	48.853595	2.361916	CB107	Prêt-à-porter Mixte	toimiva
+vertailu Rue Saint-Paul	12 RUE SAINT PAUL	1	48.853214	2.361509	SA203	Onglerie	toimiva
+vertailu Rue Saint-Paul	17 RUE SAINT PAUL	1	48.853312	2.361391	CD401	Antiquités	toimiva
+vertailu Rue Saint-Paul	23 RUE SAINT PAUL	1	48.853576	2.361714	CF103	Revêtements sols et murs	toimiva
+vertailu Rue Saint-Paul	9 RUE SAINT PAUL	1	48.853026	2.361106	CD401	Antiquités	toimiva
+vertailu Rue Saint-Paul	40 RUE SAINT PAUL	2	48.854388	2.362577	SB101	Agence immobilière	toimiva
+vertailu Rue Saint-Paul	15 RUE SAINT PAUL	3	48.853238	2.361318	SA302	Artisanat de l'ameublement (tapissier, ébéniste…)	toimiva
+vertailu Rue Saint-Paul	7 RUE SAINT PAUL	2	48.852919	2.360984	CB104	Prêt-à-porter Femme	toimiva
+vertailu Rue Saint-Paul	10 RUE SAINT PAUL	2	48.853147	2.361438	CH302	Restauration rapide debout	toimiva
+vertailu Rue Saint-Paul	16 RUE SAINT PAUL	1	48.853294	2.361592	CB304	Bijouterie fantaisie - Accessoire de mode	toimiva
+vertailu Rue Saint-Paul	27 RUE SAINT PAUL	1	48.853719	2.361840	CD401	Antiquités	toimiva
+vertailu Rue Saint-Paul	19 RUE SAINT PAUL	1	48.853384	2.361465	CH106	Restaurant européen	toimiva
+vertailu Rue Saint-Paul	53 RUE SAINT PAUL	1	48.854491	2.362489	CE501	Tabac	toimiva
+vertailu Rue Saint-Paul	32 RUE SAINT PAUL	1	48.853981	2.362252	CH103	Restaurant asiatique	toimiva
+vertailu Rue Saint-Paul	11 RUE SAINT PAUL	2	48.853124	2.361212	CA301	Alimentation générale  <120m²	toimiva
+vertailu Rue Saint-Paul	25 RUE SAINT PAUL	2	48.853637	2.361770	CD401	Antiquités	toimiva
+vertailu Rue Saint-Paul	51 RUE SAINT PAUL	1	48.854455	2.362452	CH303	Restauration rapide assise	toimiva
+vertailu Rue Saint-Paul	13 RUE SAINT PAUL	1	48.853169	2.361254	CB109	Friperie - Solderie - Dépôt-vente de vêtements	toimiva
+vertailu Rue Saint-Paul	24 RUE SAINT PAUL	1	48.853685	2.361995	CA105	Chocolaterie - Confiserie	toimiva
+vertailu Rue Saint-Paul	21 RUE SAINT PAUL	3	48.853475	2.361611	CA101	Charcuterie - Traiteur - Epicerie fine	toimiva
+vertailu Rue Saint-Paul	20 RUE SAINT PAUL	2	48.853488	2.361822	CI105	Hôtel de tourisme avec 4 étoiles	toimiva
