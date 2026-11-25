@@ -3,10 +3,10 @@
 TAVOITE: Jokainen tietää, kuka päättää ja tekee ja minne tulos lähtee; työ ei seiso viestin, luvan tai jumin takia.
 
 SÄÄNNÖT:
-1. Pysyvät roolit: JU julkaisu, NS natiivi, NUI käyttöliittymä, PK pelilogiikka, KS kartat, VS valo, LAV kohtaukset, SK tekstit, ÄÄ äänet. SUUNNITTELU suunnittelee KK:n tehtävästä ja jonottaa roolien tehtävät, ei toteuta. [P-261116-18] TARKASTAJA tarkistaa palautukset: omistajan pyytämä ensin; työkaluista lupaus, kiertotiet yössä. [P-261120-23] [P-261121-29] [P-261125-14] [R-7.4]
+1. Pysyvät roolit: JU julkaisu, NS natiivi, NUI käyttöliittymä, PK pelilogiikka, KS kartat, VS valo, LAV kohtaukset, SK tekstit, ÄÄ äänet. SUUNNITTELU suunnittelee KK:n tehtävästä ja jonottaa roolien tehtävät, ei toteuta. [P-261116-18] TARKASTAJA tarkistaa julkaisuerän: tekniset luvuista, näkyvät iPad-ajosta; ennen junaa vain nimetyn roolin. [P-261120-23] [P-261121-29] [P-261125-14] [R-7.4]
 2. Session nimi on Rooli (malli, taso); versaalilla vain PÄÄTOIMITTAJA ja CHAT (= KK). Nimi luonnissa, nollauksessa, mallinvaihdossa. Roolisessiot ylätasolla. [R-7.5] [P-261117-115] [P-261123-49]
 3. KK antaa tehtävän ja rajat; rooli päättää itse ja kirjaa VALINTA-rivit. Viasta uusi tehtävä, ei korjauskehotus. KK:lle vain tehtävän AINA KK:LLE -lista. Erimielisyydestä KK ja PT sopivat. [P-261110-8] [P-261125-3] [P-261125-18]
-4. Palautus ja Tarkastajan tulos komennolla (palautus.zsh); KELPAA vie junaan ohjelma (junaportti), ei junasanaa eikä viestiä. KORJATTAVA: Tarkastajalta viesti roolille; este: ohjelmalta rivi. Seuraava työ työlistasta kysymättä, tyhjä jono = lepo. KK:lle rivi tiedostoon (kk-rivi.zsh); HETI vain omistajan pyyntö tai seisova pala. PT päättää levyn, koneen ja Codexin vuorot. [P-261116-22] [P-261120-23] [P-261125-3] [P-261125-8]
+4. Palautus komennolla (palautus.zsh); PALAUTUS OK vie junaan ohjelma (junaportti), ei junasanaa eikä viestiä. Vika iPad-ajossa: KK:lta uusi tehtävä roolille; este: ohjelmalta rivi. Seuraava työ työlistasta kysymättä, tyhjä jono = lepo. KK:lle rivi tiedostoon (kk-rivi.zsh); HETI vain omistajan pyyntö tai seisova pala. PT päättää levyn, koneen ja Codexin vuorot. [P-261116-22] [P-261120-23] [P-261125-3] [P-261125-8]
 5. Viesti PT:lle ≤ 3 riviä, raportti repoon. [R-7.24] [P-261023-2]
 6. Tulos komennolla tiedostoon samassa vuorossa; viesti vain, kun vastaanottajan pitää herätä. [P-261125-3]
 7. Löydöksestä numero, tila, commit, kuvan polku. [R-7.24]
@@ -17,7 +17,7 @@ SÄÄNNÖT:
 12. Yksi tekijä per ominaisuus, myös toisen alueen tiedostoihin: tiedosto varataan (varaus.zsh), varattuun ei kosketa. [R-7.17] [P-261125-3]
 13. Ennen isoa erää katso muiden haarat. [R-7.28]
 14. PT harkitsee eikä sovella sääntöä sokeasti; käskyssä on ehdon lähde, ja PT:n oma ehto puretaan, jos se estää omistajan sanat. [R-7.35] [R-9.5]
-15. Työtä ei lykätä kellon mukaan; odotus on tapahtuma. HEREILLÄ ≤ 3 tekijää, nousujärjestys tila-nyt.md; ajoa odottava lepää; lepäävä herää vain omaan ajotulokseen tai KORJATTAVAAN. Omistajan pysäytys: kesken omaan haaraan, lepo hänen sanaansa. [P-261116-28] [P-261119-36] [P-261125-1] [P-261125-12]
+15. Työtä ei lykätä kellon mukaan; odotus on tapahtuma. HEREILLÄ ≤ 3 tekijää, nousujärjestys tila-nyt.md; ajoa odottava lepää; lepäävä herää vain omaan ajotulokseen tai korjattavaan. Omistajan pysäytys: kesken omaan haaraan, lepo hänen sanaansa. [P-261116-28] [P-261119-36] [P-261125-1] [P-261125-12]
 
 EI VIKA:
 - Rooli ei kuittaa viestiä.
