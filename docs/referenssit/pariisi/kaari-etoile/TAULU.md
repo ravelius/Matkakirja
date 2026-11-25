@@ -1,6 +1,6 @@
 # TAULU: pariisi/kaari-etoile — Riemukaari (Arc de triomphe de l'Étoile)
 
-Suoja: vapaa (1806–36 rakennettu julkinen monumentti; arkkitehdit Chalgrin, Goust, Huyot ja Blouet sekä kuvanveistäjät Rude, Cortot, Étex, Pradier, Marochetti, Gechter ja Feuchère kuolleet yli 70 v sitten, viimeisenä Étex 1888); suojeltu historiallinen monumentti 1896 (fr.wikipedia, haettu 24.11.2026; Mérimée-tietuetta ei luettu) · hyväksytty: EI VIELÄ
+Suoja: vapaa (1806–36 rakennettu julkinen monumentti; arkkitehdit Chalgrin, Goust, Huyot ja Blouet sekä kuvanveistäjät Rude, Cortot, Étex, Pradier, Marochetti, Gechter ja Feuchère kuolleet yli 70 v sitten, viimeisenä Étex 1888); suojeltu historiallinen monumentti 1896 (fr.wikipedia, haettu 24.11.2026; Mérimée-tietuetta ei luettu) · hyväksytty: KK 25.11.2026
 
 ## Tuntomerkit
 - nelisivuinen yksiaukkoinen riemukaari (tetrapylon): suuri holvi molemmilla pääjulkisivuilla (Champs-Élysées / Grande Armée) ja pienempi holvi molemmilla kyljillä; ei pylväitä, kaikki pinta on tasaista kiveä ja kohokuvia (k1, k2, k3) (30 m, pakollinen)
