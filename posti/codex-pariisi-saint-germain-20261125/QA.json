@@ -1,0 +1,77 @@
+{
+  "images": [
+    {
+      "id": 2826,
+      "attempt": 1,
+      "file": "saint-germain-a1-katu.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sourceIndex": 3,
+      "commons": [
+        "A1-4",
+        "A1-5"
+      ],
+      "qa": "Pelin lähtökamera ja katugeometria, tuttu katulinja, risteys ja rakennusmassat. Kivipinnat, puut, ajoväylät ja kalusteet viimeistelty. Ei luettavaa tekstiä.",
+      "sha256": "e3dfb10afb2e82219ee45b40f667adfb9f0bee837d80c42be0adc861debefbe8",
+      "bytes": 1099225,
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "b41a58a16633e12e3e1bc2950a608cd5b84d09c39cb2afd57bd40d74796f41ab"
+    },
+    {
+      "id": 2827,
+      "attempt": 4,
+      "file": "saint-germain-a2-talo.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sourceIndex": 3,
+      "commons": [
+        "A2-1"
+      ],
+      "qa": "Koko vinottain nähty talo, jämerä mansardi, savupiiput ja seitsemän tasoa. Pitkät parvekkeet 2. ja 5. kerroksessa, niiden välissä kaksi erillistä ikkunakerrosta.",
+      "sha256": "346d699a997590093a4934b23169421022844a6fe638963b2f826358ebfcb48f",
+      "bytes": 1261647,
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "generationCalls": 4,
+      "sourceAttemptSHA256": "8bce6e9c7a4b3888687c1c22534b203143c87d1e37d7479fd666bd92591c5d78"
+    },
+    {
+      "id": 2828,
+      "attempt": 1,
+      "file": "saint-germain-a3-katutaso.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sourceIndex": 3,
+      "commons": [
+        "A3-6",
+        "A3-7"
+      ],
+      "qa": "A2:n punainen markiisi, salviavihreät puupuitteet, syvennysovi, tumma ajoportti, seinälyhty, tyhjä sininen kilpi ja graniittireunus.",
+      "sha256": "dcbe9b5b7e7a5fe872496b792f3477d343d0b9d2212f245bea1a3a7148a7a912",
+      "bytes": 1196461,
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "c9925bbdca1fcae3b07d6ab0684ced9f42f70e577b6ffd2d832a6040b190d85c"
+    }
+  ],
+  "sharedPath": "/Users/Shared/Claude/luovutukset/codex-pariisi-saint-germain-20261125",
+  "receiptState": "awaiting-recipient",
+  "kkApproval": "awaiting",
+  "gameIntegrated": false,
+  "published": false
+}
