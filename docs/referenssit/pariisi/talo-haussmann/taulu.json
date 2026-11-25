@@ -285,25 +285,25 @@
       "nimi": "kartussi (ajoportin yllä): korkeus",
       "arvo": 0.62,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.png; kartussi 55 px yläreunasta kärkeen"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; kartussi 55 px yläreunasta kärkeen"
     },
     {
       "nimi": "kartussi (ajoportin yllä): leveys köynnöksineen",
       "arvo": 1.13,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.png; 100 px, kartussin kilpiosa ja sivuköynnökset"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; 100 px, kartussin kilpiosa ja sivuköynnökset"
     },
     {
       "nimi": "kartussi: numerokilven kehys, leveys",
       "arvo": 0.4,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.png; 35 px"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; 35 px"
     },
     {
       "nimi": "kartussi: numerokilpi, leveys",
       "arvo": 0.25,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.png; 22 px sininen emalikilpi"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; 22 px sininen emalikilpi"
     },
     {
       "nimi": "kartussi: numerokilpi keskellä",
@@ -321,7 +321,7 @@
       "nimi": "pilasteri: uurteiden määrä",
       "arvo": 5,
       "yksikko": "kpl",
-      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); laskettu kuvasta varren yläosasta (±1); varren leveys 40 px, uurteen väli ≈ 7 px = 0,1 m; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k1-viivat.png"
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); laskettu kuvasta varren yläosasta (±1); varren leveys 40 px, uurteen väli ≈ 7 px = 0,1 m; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k1-viivat.jpg"
     },
     {
       "nimi": "pilasteri: uurteen syvyys",
@@ -361,9 +361,9 @@
     },
     {
       "nimi": "parvekenauhan konsolit (k1, 2. kerroksen jatkuva parveke): akseliväli",
-      "arvo": 0.64,
+      "arvo": 0.63,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m = 80 px, 66,7 px/m; tarkistus: kaksi kerrosta 411 px = 6,16 m (2 x 3,0 m: ero 3 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k1-viivat.jpg; 5 väliä = 212 px (x 251–463, ensimmäisen konsolin keskeltä), väli 42,4 px; ala- ja etuviisto, ±25 %"
+      "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m = 80 px, 66,7 px/m; tarkistus: kaksi kerrosta 411 px = 6,16 m (2 x 3,0 m: ero 3 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k1-viivat.jpg; 5 väliä = 211 px (x 251–462, ensimmäisen konsolin keskeltä), väli 42,2 px = 0,63 m (Tarkastajan mittaus 42,3 px); ala- ja etuviisto, ±25 %"
     },
     {
       "nimi": "parvekenauhan konsoli hattulistoineen (k1): korkeus",
@@ -393,13 +393,13 @@
       "nimi": "hammaslista (kerroslistan alla): hampaiden väli",
       "arvo": 0.31,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k3 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k3-immeuble-haussmannien-34321494015.jpg); mittakaava: ikkunan leveys 1,2 m = 111 px, 92,5 px/m; tarkistus: kerros 294 px = 3,18 m (3,0 m: ero 6 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k3-viivat.png; 7 väliä = 201 px, väli 28,7 px"
+      "lahde": "ARVIO VALOKUVASTA: k3 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k3-immeuble-haussmannien-34321494015.jpg); mittakaava: ikkunan leveys 1,2 m = 111 px, 92,5 px/m; tarkistus: kerros 294 px = 3,18 m (3,0 m: ero 6 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k3-viivat.jpg; 7 väliä = 201 px, väli 28,7 px"
     },
     {
       "nimi": "hammaslista: hampaan leveys",
       "arvo": 0.13,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k3 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k3-immeuble-haussmannien-34321494015.jpg); mittakaava: ikkunan leveys 1,2 m = 111 px, 92,5 px/m; tarkistus: kerros 294 px = 3,18 m (3,0 m: ero 6 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k3-viivat.png; 12 px"
+      "lahde": "ARVIO VALOKUVASTA: k3 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k3-immeuble-haussmannien-34321494015.jpg); mittakaava: ikkunan leveys 1,2 m = 111 px, 92,5 px/m; tarkistus: kerros 294 px = 3,18 m (3,0 m: ero 6 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k3-viivat.jpg; 12 px"
     },
     {
       "nimi": "hammaslista: hampaan korkeus",
@@ -417,13 +417,13 @@
       "nimi": "urat (refends) 1. asuinkerroksessa (k5): uran väli = kaksi kivikerrosta",
       "arvo": 0.65,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.png; 3 väliä = 173 px, väli 57,7 px; 1. asuinkerroksen pilarien välinen seinäpinta"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; 3 väliä = 173 px, väli 57,7 px; 1. asuinkerroksen pilarien välinen seinäpinta"
     },
     {
       "nimi": "ura: näkyvä korkeus (leveys pystysuunnassa)",
       "arvo": 0.05,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.png; 4 px, ±50 %"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; 4 px, ±50 %"
     },
     {
       "nimi": "ura: syvyys",
@@ -441,7 +441,7 @@
       "nimi": "uraseinäpinta (pilastereiden välinen paneeli): leveys",
       "arvo": 1.17,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.png; 103 px"
+      "lahde": "ARVIO VALOKUVASTA: k5 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k5-paris-75007-boulevard-saint-germain-no-226-facad.jpg); mittakaava: ihminen 1,7 m = 150 px, 88 px/m; tarkistus: kerros 295 px = 3,34 m (3,0 m: ero 11 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k5-viivat.jpg; 103 px"
     },
     {
       "nimi": "sauman leveys ja syvyys (kivien välinen sauma)",
@@ -459,25 +459,25 @@
       "nimi": "sinkkikatto: pystysauman (tasseau) väli",
       "arvo": 0.62,
       "yksikko": "x kattoikkunan leveys",
-      "lahde": "ARVIO VALOKUVASTA: k10 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k10-fameux-toits-en-zinc-de-paris.jpg); suhdeluku kuvan omaan kattoikkunaan (leveys 135 px); ei absoluuttista mittakaavaa, koska kahden kohteen ero 22 % > 20 % (kerros 2,8 m = 111 px/m, ikkuna 1,0 m = 135 px/m): metrit Ei tiedetä, suhde kelpaa; KR laskee kerroin x kattoikkunan leveys (taulun arvo 1,0 m, ±25 %); viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k10-viivat.png; tasseau-väli 83,5 px"
+      "lahde": "ARVIO VALOKUVASTA: k10 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k10-fameux-toits-en-zinc-de-paris.jpg); suhdeluku kuvan omaan kattoikkunaan (leveys 135 px); ei absoluuttista mittakaavaa, koska kahden kohteen ero 22 % > 20 % (kerros 2,8 m = 111 px/m, ikkuna 1,0 m = 135 px/m): metrit Ei tiedetä, suhde kelpaa; KR laskee kerroin x kattoikkunan leveys (taulun arvo 1,0 m, ±25 %); viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k10-viivat.jpg; tasseau-väli 83,5 px"
     },
     {
       "nimi": "sinkkikatto: tasseau-listan leveys",
       "arvo": 0.074,
       "yksikko": "x kattoikkunan leveys",
-      "lahde": "ARVIO VALOKUVASTA: k10 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k10-fameux-toits-en-zinc-de-paris.jpg); suhdeluku kuvan omaan kattoikkunaan (leveys 135 px); ei absoluuttista mittakaavaa, koska kahden kohteen ero 22 % > 20 % (kerros 2,8 m = 111 px/m, ikkuna 1,0 m = 135 px/m): metrit Ei tiedetä, suhde kelpaa; KR laskee kerroin x kattoikkunan leveys (taulun arvo 1,0 m, ±25 %); viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k10-viivat.png; 10 px"
+      "lahde": "ARVIO VALOKUVASTA: k10 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k10-fameux-toits-en-zinc-de-paris.jpg); suhdeluku kuvan omaan kattoikkunaan (leveys 135 px); ei absoluuttista mittakaavaa, koska kahden kohteen ero 22 % > 20 % (kerros 2,8 m = 111 px/m, ikkuna 1,0 m = 135 px/m): metrit Ei tiedetä, suhde kelpaa; KR laskee kerroin x kattoikkunan leveys (taulun arvo 1,0 m, ±25 %); viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k10-viivat.jpg; 10 px"
     },
     {
       "nimi": "sinkkikatto: poikkisaumasta alareunaan (levyn pituus)",
       "arvo": 1.75,
       "yksikko": "x kattoikkunan leveys",
-      "lahde": "ARVIO VALOKUVASTA: k10 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k10-fameux-toits-en-zinc-de-paris.jpg); suhdeluku kuvan omaan kattoikkunaan (leveys 135 px); ei absoluuttista mittakaavaa, koska kahden kohteen ero 22 % > 20 % (kerros 2,8 m = 111 px/m, ikkuna 1,0 m = 135 px/m): metrit Ei tiedetä, suhde kelpaa; KR laskee kerroin x kattoikkunan leveys (taulun arvo 1,0 m, ±25 %); viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k10-viivat.png; 236 px"
+      "lahde": "ARVIO VALOKUVASTA: k10 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k10-fameux-toits-en-zinc-de-paris.jpg); suhdeluku kuvan omaan kattoikkunaan (leveys 135 px); ei absoluuttista mittakaavaa, koska kahden kohteen ero 22 % > 20 % (kerros 2,8 m = 111 px/m, ikkuna 1,0 m = 135 px/m): metrit Ei tiedetä, suhde kelpaa; KR laskee kerroin x kattoikkunan leveys (taulun arvo 1,0 m, ±25 %); viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k10-viivat.jpg; 236 px"
     },
     {
       "nimi": "sinkkikatto: mansardin kattoikkunan korkeus",
       "arvo": 1.52,
       "yksikko": "x kattoikkunan leveys",
-      "lahde": "ARVIO VALOKUVASTA: k10 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k10-fameux-toits-en-zinc-de-paris.jpg); suhdeluku kuvan omaan kattoikkunaan (leveys 135 px); ei absoluuttista mittakaavaa, koska kahden kohteen ero 22 % > 20 % (kerros 2,8 m = 111 px/m, ikkuna 1,0 m = 135 px/m): metrit Ei tiedetä, suhde kelpaa; KR laskee kerroin x kattoikkunan leveys (taulun arvo 1,0 m, ±25 %); viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k10-viivat.png; ikkunapuitteet 205 px, uusi mittaus (vanha rivi \"mansardin kattoikkunan korkeus 1,0 m\" poistettu, koska oli sama osa)"
+      "lahde": "ARVIO VALOKUVASTA: k10 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k10-fameux-toits-en-zinc-de-paris.jpg); suhdeluku kuvan omaan kattoikkunaan (leveys 135 px); ei absoluuttista mittakaavaa, koska kahden kohteen ero 22 % > 20 % (kerros 2,8 m = 111 px/m, ikkuna 1,0 m = 135 px/m): metrit Ei tiedetä, suhde kelpaa; KR laskee kerroin x kattoikkunan leveys (taulun arvo 1,0 m, ±25 %); viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k10-viivat.jpg; ikkunapuitteet 205 px, uusi mittaus (vanha rivi \"mansardin kattoikkunan korkeus 1,0 m\" poistettu, koska oli sama osa)"
     },
     {
       "nimi": "sinkkikatto: tasseau-listan korkeus (ulkonema)",
@@ -552,7 +552,7 @@
       "lahde": "ARVIO VALOKUVASTA: k1 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k1-16-rue-etienne-marcel.jpg); mittakaava: ikkunan leveys 1,2 m = 80 px, 66,7 px/m; tarkistus: kaksi kerrosta 411 px = 6,16 m (2 x 3,0 m: ero 3 %); virheraja ±25 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k1-viivat.jpg; 51 px (x 250–301), ±30 %"
     },
     {
-      "nimi": "1. asuinkerroksen urat (k12): uran väli",
+      "nimi": "toinen talotyyppi: urien väli (k12, 1. asuinkerroksen urat)",
       "arvo": 0.27,
       "yksikko": "m",
       "lahde": "ARVIO VALOKUVASTA: k12 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k12-rue-de-malte-paris-num-ro-62-porte-01.jpg); mittakaava: ovilehti 2,1 m = 482 px, 229,5 px/m; tarkistus: ikkuna-aukon leveys 257 px = 1,12 m (1,2 m: ero 7 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k12-viivat.jpg; 5 väliä = 312 px (y 271–583), väli 62 px; eri talotyyppi kuin k5 (puolet k5:n 0,65 m:stä)"
@@ -570,10 +570,10 @@
       "lahde": "ARVIO VALOKUVASTA: k12 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k12-rue-de-malte-paris-num-ro-62-porte-01.jpg); mittakaava: ovilehti 2,1 m = 482 px, 229,5 px/m; tarkistus: ikkuna-aukon leveys 257 px = 1,12 m (1,2 m: ero 7 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k12-viivat.jpg; 68 px"
     },
     {
-      "nimi": "oven pielen kivijalka (k12): korkeus",
+      "nimi": "sokkelin korkeus (k12: oven pielen kivijalka)",
       "arvo": 0.75,
       "yksikko": "m",
-      "lahde": "ARVIO VALOKUVASTA: k12 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k12-rue-de-malte-paris-num-ro-62-porte-01.jpg); mittakaava: ovilehti 2,1 m = 482 px, 229,5 px/m; tarkistus: ikkuna-aukon leveys 257 px = 1,12 m (1,2 m: ero 7 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k12-viivat.jpg; 173 px (y 1377–1550); huom. sokkelirivi Ei tiedetä on KK:n päätös 13.16, tämä on k12:n oven pieli"
+      "lahde": "ARVIO VALOKUVASTA: k12 (/Users/Shared/Claude/referenssit/pariisi/talo-haussmann/k12-rue-de-malte-paris-num-ro-62-porte-01.jpg); mittakaava: ovilehti 2,1 m = 482 px, 229,5 px/m; tarkistus: ikkuna-aukon leveys 257 px = 1,12 m (1,2 m: ero 7 %); virheraja ±20 %; viivakuva docs/referenssit/pariisi/talo-haussmann/viivat/k12-viivat.jpg; 173 px (y 1377–1550; Tarkastaja y 1380–1550 = 170 px ≈ 0,74 m); KK:N PÄÄTÖS 25.11.2026 klo 13.46: sokkelin korkeus ARVIO VALOKUVASTA 0,75 m k12:n oven pielen kivijalasta"
     },
     {
       "nimi": "1. asuinkerros (k5): kivikerroksen korkeus",
@@ -845,10 +845,10 @@
     "yksikko": "m",
     "vari": {}
   },
-  "hyvaksytty": "KK 25.11.2026 klo 13.16: suuruusluokkana, ei tarkkana mittana; viivakuvat seuraavasta taulusta",
+  "hyvaksytty": "KK 25.11.2026 klo 13.17: suuruusluokkana, ei tarkkana mittana; 25.11. lisätyt rivit (pää, kartussi, pilasteri, konsolit, hammaslista, urat, katto) odottavat KK:n katsetta korjatuista viivakuvista",
   "ei_tiedeta": [
     "julkisivun enimmäiskorkeus (20 m) ja aiempi enimmäiskorkeus (17,55 m): tietosanakirjalähde ei kelpaa, virallista tekstiä (1859 asetus) ei haettu; kuvista ei mitattavissa (katto ja katutaso leikkautuvat)",
-    "sokkeli: Ei tiedetä (ei näy yhdessäkään kuvassa k1–k6); KR käyttää ulkonemaa alle 0,1 m, arvio; HUOM k12 (uusi) näyttää oven pielen kivijalan 0,75 m (rivi \"oven pielen kivijalka\"): KK päättää sokkelin arvosta",
+    "sokkelin ulkonema: Ei tiedetä (k1–k6 ja k12 ovat suoria tai alaviistoja kuvia, sivukuvaa sokkelista ei ole); KR käyttää ulkonemaa alle 0,1 m, arvio",
     "kiven ja sinkin todelliset sävyt: valokuvien sää vaihtelee",
     "kaikki ulkonemat ovat suuruusluokkia: kuvat ovat alaviistoja tai suoria, eikä tarkkaa syvyyttä voi mitata ilman sivukuvaa",
     "veistetyn pään, kartussin, konsolin ja hammaslistan ulkonemat sekä uurteen ja uran syvyydet: kaikki lähikuvat ovat etu- tai alaviistokuvia, sivukuvaa ei löytynyt sallituilla lisensseillä (haut: mascaron, console balcon, haussmannien détail, bossages, refends); KR käyttää taulun muita ulkonemarivejä arviona",

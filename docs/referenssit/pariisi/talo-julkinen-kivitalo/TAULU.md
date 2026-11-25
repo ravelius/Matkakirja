@@ -1,6 +1,6 @@
 # TAULU: pariisi/talo-julkinen-kivitalo — Julkinen kivitalo (1600–1900; esimerkkinä Sainte-Geneviève-kirjasto)
 
-Suoja: vapaa (rakennustyyppi; valokuvien kohde 1850-luvun julkinen rakennus, jonka julkisivut ovat esimerkkejä tyypin osista) · hyväksytty: KK 25.11.2026 klo 13.16: suuruusluokkana, ei tarkkana mittana; viivakuvat seuraavasta taulusta (vain osien mitat: kaari-ikkuna, vyölista, päälista)
+Suoja: vapaa (rakennustyyppi; valokuvien kohde 1850-luvun julkinen rakennus, jonka julkisivut ovat esimerkkejä tyypin osista) · hyväksytty: KK 25.11.2026 klo 13.17: suuruusluokkana, ei tarkkana mittana; vain osien mitat (kaari-ikkuna, vyölista, päälista)
 
 ## Tuntomerkit
 - yläkerroksessa korkea rivi kaari-ikkunoita, jotka on jaettu pienruutuihin (k1, k2, k3) (30 m, pakollinen)
