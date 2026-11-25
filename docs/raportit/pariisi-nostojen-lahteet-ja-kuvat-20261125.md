@@ -16,9 +16,9 @@ Väiterivit erätiedostoissa 25.11.2026 klo 10 (Tila-sarake; Tour Saint-Jacques 
 | Erä | Nostot | OK, virallinen lähde | OK, kaksi riippumatonta lähdettä | Poistettu (ei kahta lähdettä) | Koukku (fiktio) | Huom |
 |---|---|---:|---:|---:|---:|---|
 | 1 | Riemukaari, Concorde, Luxembourg, Sacré-Cœur | 22 | 0 | 8 | 4 | Concorde jäi ohueksi (389 merkkiä); Henrik IV 1610 (vain Louvre sanoo murhan) ja obeliskin pystytys (vain CMN) ovat yhden virallisen lähteen rivejä |
-| 2 | Panthéon, Notre-Dame, Saint-Eustache | 10 (+ 1 kuvan oma Commons-lähde) | 0 | 4 | 3 | Notre-Dame 421 merkkiä; koukkujen fiktiorivit lisätty (Tarkastajan kierros 4 V5); Notre-Damen otsikko ilman vuosia |
+| 2 | Panthéon, Notre-Dame, Saint-Eustache | 11 (+ 1 kuvan oma Commons-lähde) | 0 | 4 | 3 | Notre-Dame 421 merkkiä; koukkujen fiktiorivit lisätty (Tarkastajan kierros 4 V5); Notre-Damen otsikko ilman vuosia; Panthéon 4, Notre-Dame 3, Saint-Eustache 4 virallista riviä (Tarkastajan kierros 5 V2) |
 | 3 | Pompidou, Place des Vosges, Invalidit, Tour Montparnasse, Pariisin metro | 22 | 0 | 32 | 5 | Lähdehaku 25.11.2026 (KK 09.17): Invalidit 7 (14.7.1789 vain videon otsikko, heikko), Montparnasse 4 (operaattorin oma sivu), Pariisin metro 4 (nykytiedot, nimi ei enää ”Metro 1900”); Place des Vosges jää 1 väitteeseen: pois tästä erästä |
-| 4 | Bizet, Kirahvi, Bukinistit, Patonki, Monet, Piiritys, Notre-Dame 2019 | 18 | 0 | 27 | 7 | Lähdehaku 25.11.2026: Kirahvi 4 ja Piiritys 4 palautettu; Bukinistit ja Patonki 0: pois tästä erästä; nimet Bizet ja Monet ilman vuosia; Piaf ja Django poistettu |
+| 4 | Bizet, Kirahvi, Bukinistit, Patonki, Monet, Piiritys, Notre-Dame 2019 | 19 | 0 | 27 | 7 | Lähdehaku 25.11.2026: Kirahvi 5 ja Piiritys 4 palautettu; Bukinistit ja Patonki 0: pois tästä erästä; nimet Bizet ja Monet ilman vuosia; Piaf ja Django poistettu |
 
 Kahta riippumatonta lähdettä ei löytynyt yhdellekään väitteelle; väitteet jäivät, jos yksi virallinen lähde sanoo ne, ja muut "yhteisymmärrys"-väitteet (Wikipedia-pohjaiset) poistettiin tekstistä. Aiempi erittely (haettu virallisesti / muotoiltu yhteisymmärrykseen) on liitteissä V12, V3 ja V4 ja Wikipedia-vaiheen luvut liitteessä W.
 
