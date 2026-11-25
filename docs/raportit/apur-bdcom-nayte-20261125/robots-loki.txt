@@ -1,0 +1,64 @@
+13.41 https://www.apur.org/en/open-data-maps/open-data/bdcom-parisian-retail-database :: OK 95383 tavua; robots=sallii
+13.41 https://www.apur.org/open_data/resume_licence_ODbl.pdf :: OK 119146 tavua; robots=sallii
+13.42 https://opendata.apur.org/robots.txt :: OK 194 tavua; robots=sallii
+13.43 https://opendata.apur.org/datasets/Apur::bdcom-2023/about :: OK 29831 tavua; robots=sallii
+13.44 https://opendata.apur.org/api/search/v1/collections/dataset/items?q=bdcom%202023&limit=5 :: OK 3972 tavua; robots=sallii
+13.44 https://www.apur.org/open_data/BDCOM_2023_OD.xlsx :: OK 28672 tavua; robots=sallii
+13.45 https://carto2.apur.org/apur/rest/services/BDCOM/bdcom2023/MapServer/0?f=json :: OK 37256 tavua; robots=ei robots.txt
+13.45 https://carto2.apur.org/apur/rest/services/BDCOM/bdcom2023/MapServer/0/query?where=1%3D1&geometry=2.3290,48.8533,2.3342,48.8552&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=c_ord,num,let,typ_voie,lib_voie,seq,sit,type,codact,surf,niv47,niv18&outSR=4326&f=geojson&returnGeometry=true :: OK 36023 tavua; robots=ei robots.txt
+13.45 https://carto2.apur.org/apur/rest/services/BDCOM/bdcom2023/MapServer/0/query?where=lib_voie%3D%27SAINT+PAUL%27&outFields=c_ord,num,let,typ_voie,lib_voie,seq,sit,type,codact,surf,niv47,niv18&outSR=4326&f=geojson&returnGeometry=true :: OK 13905 tavua; robots=ei robots.txt
+13.45 https://opendata.apur.org/api/v3/datasets?q=bdcom&page%5Bsize%5D=10 :: OK 216059 tavua; robots=sallii
+13.45 https://carto2.apur.org/apur/rest/services/BDCOM/bdcom2023/MapServer/0/query?where=1%3D1&returnCountOnly=true&f=json :: OK 15 tavua; robots=ei robots.txt
+13.46 https://carto2.apur.org/apur/rest/services/BDCOM/bdcom2023/MapServer/0/query?where=1%3D1&groupByFieldsForStatistics=codact&outStatistics=%5B%7B%22statisticType%22%3A%22count%22%2C%22onStatisticField%22%3A%22OBJECTID%22%2C%22outStatisticFieldName%22%3A%22n%22%7D%5D&f=json :: OK 8329 tavua; robots=ei robots.txt
+13.48 https://www.cnrtl.fr/definition/antiquit%C3%A9 :: OK 93322 tavua; robots=sallii
+13.48 https://www.cnrtl.fr/definition/banque :: OK 125308 tavua; robots=sallii
+13.48 https://www.cnrtl.fr/definition/bijouterie :: OK 48448 tavua; robots=sallii
+13.48 https://www.cnrtl.fr/definition/boucherie :: OK 83297 tavua; robots=sallii
+13.49 https://www.cnrtl.fr/definition/boulangerie :: OK 45398 tavua; robots=sallii
+13.49 https://www.cnrtl.fr/definition/brasserie :: VIRHE HTTP 503; Retry-After 120; ei kierretä
+13.49 https://www.cnrtl.fr/definition/caf%C3%A9 :: VIRHE HTTP 503; Retry-After 120; ei kierretä
+13.50 https://www.cnrtl.fr/definition/caviste :: VIRHE HTTP 503; Retry-After 120; ei kierretä
+13.50 https://www.cnrtl.fr/definition/chaussure :: OK 58715 tavua; robots=sallii
+13.50 https://www.cnrtl.fr/definition/chocolaterie :: OK 22135 tavua; robots=sallii
+13.50 https://www.cnrtl.fr/definition/coiffeur :: OK 53107 tavua; robots=sallii
+13.51 https://www.cnrtl.fr/definition/cordonnerie :: OK 37222 tavua; robots=sallii
+13.51 https://www.cnrtl.fr/definition/couture :: OK 119617 tavua; robots=sallii
+13.51 https://www.cnrtl.fr/definition/cycle :: OK 113246 tavua; robots=sallii
+13.51 https://www.cnrtl.fr/definition/d%C3%A9coration :: OK 88578 tavua; robots=sallii
+13.52 https://www.cnrtl.fr/definition/fleuriste :: OK 51188 tavua; robots=sallii
+13.52 https://www.cnrtl.fr/definition/fromagerie :: OK 29598 tavua; robots=sallii
+13.52 https://www.cnrtl.fr/definition/galerie :: OK 173328 tavua; robots=sallii
+13.52 https://www.cnrtl.fr/definition/glacier :: OK 45004 tavua; robots=sallii
+13.53 https://www.cnrtl.fr/definition/h%C3%B4tel :: OK 199373 tavua; robots=sallii
+13.53 https://www.cnrtl.fr/definition/jouet :: OK 78822 tavua; robots=sallii
+13.53 https://www.cnrtl.fr/definition/journal :: OK 141808 tavua; robots=sallii
+13.53 https://www.cnrtl.fr/definition/librairie :: OK 74392 tavua; robots=sallii
+13.54 https://www.cnrtl.fr/definition/maroquinerie :: OK 33209 tavua; robots=sallii
+13.54 https://www.cnrtl.fr/definition/meuble :: OK 118907 tavua; robots=sallii
+13.54 https://www.cnrtl.fr/definition/opticien :: OK 37841 tavua; robots=sallii
+13.55 https://www.cnrtl.fr/definition/papeterie :: OK 52440 tavua; robots=sallii
+13.55 https://www.cnrtl.fr/definition/parfumerie :: OK 43362 tavua; robots=sallii
+13.55 https://www.cnrtl.fr/definition/pharmacie :: OK 98425 tavua; robots=sallii
+13.55 https://www.cnrtl.fr/definition/poissonnerie :: OK 35797 tavua; robots=sallii
+13.56 https://www.cnrtl.fr/definition/pressing :: OK 34073 tavua; robots=sallii
+13.56 https://www.cnrtl.fr/definition/primeur :: OK 85081 tavua; robots=sallii
+13.56 https://www.cnrtl.fr/definition/p%C3%A2tisserie :: OK 78416 tavua; robots=sallii
+13.56 https://www.cnrtl.fr/definition/quincaillerie :: OK 61097 tavua; robots=sallii
+13.57 https://www.cnrtl.fr/definition/restaurant :: OK 78631 tavua; robots=sallii
+13.57 https://www.cnrtl.fr/definition/sport :: OK 101803 tavua; robots=sallii
+13.57 https://www.cnrtl.fr/definition/tabac :: OK 132900 tavua; robots=sallii
+13.57 https://www.larousse.fr/dictionnaires/francais/caviste/ :: VIRHE HTTP 301 uudelleenohjaus: uudelleenohjaus -> https://www.larousse.fr/dictionnaires/francais/caviste/13921; hae kohde erikseen; ei kierretä
+13.58 https://www.larousse.fr/dictionnaires/francais/%C3%A9picerie/ :: VIRHE HTTP 301 uudelleenohjaus: uudelleenohjaus -> https://www.larousse.fr/dictionnaires/francais/%c3%a9picerie/30344; hae kohde erikseen; ei kierretä
+13.58 https://www.larousse.fr/dictionnaires/francais/caviste/13921 :: OK 51416 tavua; robots=sallii
+13.58 https://www.larousse.fr/dictionnaires/francais/%c3%a9picerie/30344 :: OK 51083 tavua; robots=sallii
+13.58 https://www.larousse.fr/dictionnaires/francais/brasserie/ :: VIRHE HTTP 301 uudelleenohjaus: uudelleenohjaus -> https://www.larousse.fr/dictionnaires/francais/brasserie/11009; hae kohde erikseen; ei kierretä
+13.59 https://www.larousse.fr/dictionnaires/francais/caf%C3%A9/ :: VIRHE HTTP 301 uudelleenohjaus: uudelleenohjaus -> https://www.larousse.fr/dictionnaires/francais/caf%c3%a9/12081; hae kohde erikseen; ei kierretä
+13.59 https://www.larousse.fr/dictionnaires/francais/traiteur/ :: VIRHE HTTP 301 uudelleenohjaus: uudelleenohjaus -> https://www.larousse.fr/dictionnaires/francais/traiteur/78983; hae kohde erikseen; ei kierretä
+13.59 https://www.larousse.fr/dictionnaires/francais/v%C3%AAtement/ :: VIRHE HTTP 301 uudelleenohjaus: uudelleenohjaus -> https://www.larousse.fr/dictionnaires/francais/v%c3%aatement/81742; hae kohde erikseen; ei kierretä
+13.59 https://www.larousse.fr/dictionnaires/francais/tabac/ :: VIRHE HTTP 301 uudelleenohjaus: uudelleenohjaus -> https://www.larousse.fr/dictionnaires/francais/tabac/76279; hae kohde erikseen; ei kierretä
+14.00 https://www.larousse.fr/dictionnaires/francais/brasserie/11009 :: OK 50998 tavua; robots=sallii
+14.00 https://www.larousse.fr/dictionnaires/francais/caf%c3%a9/12081 :: OK 70177 tavua; robots=sallii
+14.00 https://www.larousse.fr/dictionnaires/francais/traiteur/78983 :: OK 50391 tavua; robots=sallii
+14.01 https://www.larousse.fr/dictionnaires/francais/v%c3%aatement/81742 :: OK 55193 tavua; robots=sallii
+14.01 https://www.larousse.fr/dictionnaires/francais/tabac/76279 :: OK 61304 tavua; robots=sallii
+14.04 https://opendatacommons.org/licenses/odbl/1-0/ :: OK 51176 tavua; robots=sallii
