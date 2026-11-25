@@ -17,10 +17,10 @@ SÄÄNNÖT:
 12. Ennen junasanaa: kohtaavatko kaksi uutta ominaisuutta ensi kertaa? [P-261112-6]
 13. → 7 [P-261110-7]
 14. Opit kirjataan samassa vuorossa aiheen korttiin tai työkalun ohjeeseen, ei lokiin/muistiin; junan jälkeen omistajan löydöksistä korjataan tarkistus, joka olisi nähnyt ne ensin. [R-8.1] [R-8.2]
-15. Tehtävä pohjalla (pohjat/tehtava-pohja.md): tavoite, M-rivit silmin/luvuin, rooli päättää itse, aina KK:lle, tiedostot, ei tehdä, älä riko. Palautus: palautus.zsh (M- ja VALINTA-rivit); luetaan vain OK-rivillä. Näkyvä osa: TAULU-rivi (3–6 tuntomerkkiä), tekijä korjaa rinnakkaiskuvan erot; ilman sitä KESKEN. [P-261116-19] [P-261123-66] [P-261125-3]
+15. Tehtävä pohjalla (pohjat/tehtava-pohja.md): tavoite, M-rivit silmin/luvuin, OPITTU (edellisen palan viat ja esto), rooli päättää itse, aina KK:lle, tiedostot, ei tehdä, älä riko. Palautus: palautus.zsh (M- ja VALINTA-rivit); luetaan vain OK-rivillä. Näkyvä osa: TAULU-rivi (3–6 tuntomerkkiä), tekijä korjaa rinnakkaiskuvan erot; ilman sitä KESKEN. [P-261116-19] [P-261123-66] [P-261125-3] [P-261125-18]
 
 EI VIKA:
-- Tallenteesta rajattu tekninen välikuva, jota pelaaja ei näe.
+- Tallenteen tekninen välikuva, jota pelaaja ei näe.
 
 TEKOTAPA:
 - Vanhat versiot: juna-ja-julkaisu; laiteajot: laitteet-ja-simulaattorit; faktat: lahteet-ja-tarkistus; 4 suuntaa: nahtavyydet 10; omistajalle: omistajan-kanssa.
