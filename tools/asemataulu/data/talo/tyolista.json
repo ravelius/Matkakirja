@@ -2,6 +2,29 @@
  "kysymykset": [],
  "rivit": [
   {
+   "otsikko": "Näyteikkunan arkki talo-nayteikkuna-kauppa (LAV)",
+   "teksti": "Saint-Germainilla kävelevä näkee liikejulkisivun, jonka jako ja pielet ovat luettavat ja oikean devanturen mukaiset.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "LAV",
+   "jarj": 0,
+   "omistajalle": "Näyteikkunan arkki talo-nayteikkuna-kauppa",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1795567273472
+  },
+  {
+   "otsikko": "YÖ 25.11.: vain Pariisin 3D-grafiikka (omistaja 01.44)",
+   "teksti": "Omistaja 25.11. klo 01.44: \"kehitä yöllä pelkästään 3d grafiikkaa pariisiin, älä tee muuta. ei temple tornia.\" KK:n rajaus hbs (tila-nyt.md): klo 08.00 asti tai sanaan 'huomenta'. Hereillä KR, VS, LAV, KS, NUI (vain ihmiset); NR vain NRETOILE5:n tulokseen. Muut jatkuvat aamulla.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "PT",
+   "jarj": 100,
+   "ts": 1795564051553,
+   "tilanne": "25.11. 01.4x: Omistaja 01.47: \"kävely ja ihmiset myös sallittuja\" (hbt): Pariisin 3D-grafiikka + kävely + ihmiset; NS vain KV5:n korjattava; KS Pont Royalin LaskuA yöllä, wien.json aamulla."
+  },
+  {
    "otsikko": "Uuden kulun kortit ja aloitustiedostot valmiiksi (PT)",
    "teksti": "Suunnitelma 20261125-vahemman-viesteja luku 7a; ei käyttöön ennen KK:n vaihtohetkeä",
    "lisa": "",
@@ -228,14 +251,14 @@
    "teksti": "KK:N PÄÄTÖS 21.02 ja 21.05 (aiempi: P-261124-24): tehtävä tehtavat/20261124-ih4e-0-ihmiset-oletukseksi-kaduille-lav; IH4e-0 v3-glb oletukseksi (NUI: OletusJuuri).",
    "lisa": "",
    "edistys": 1,
-   "tila": "työn alla",
+   "tila": "jonossa",
    "tekija": "LAV",
    "karki": "Kaupungit",
-   "jarj": -1,
+   "jarj": 0,
    "omistajalle": "Kaduilla kävelee eri tavoin pukeutuneita ihmisiä kirkkaissa väreissä",
    "omistaja_vaihe": "ei aloitettu",
    "pyynto": "P-261124-24",
-   "ts": 1795547177889
+   "ts": 1795567273394
   },
   {
    "otsikko": "IH4b-0 K4 seuraava pala: R8-kartat, ensimmäinen osakartta, hylätyn asun kartta (NUI)",
@@ -22812,7 +22835,7 @@
    "ts": 1795451555081
   }
  ],
- "ts": 1795563289969,
+ "ts": 1795567273472,
  "vahti": "88 vanhaa riviä",
  "asiat": [
   {
