@@ -2,65 +2,93 @@
 
 Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä). **Erä 2: neljä C-nostoa** (Panthéon, Notre-Dame, Tour Saint-Jacques, Saint-Eustache). Lista: `/Users/Shared/Claude/luovutukset/aa-nostojen-palataulu-20261124/LISTA.md`. Erä 1: PR 7591.
 
+## KORJAUKSET 25.11.2026 (lähdetarkistus, KK 01.38)
+
+Lähde: virallisten lähteiden haku v12 (`/Users/Shared/Claude/luovutukset/sk-lahteet-20261125/v/v12-tulos.md`). Sääntö: väite, jolle virallista lähdettä ei saatu, muotoillaan siihen, mistä lähteet ovat yhtä mieltä, tai poistetaan. Tour Saint-Jacques jätettiin käsittelemättä (omistaja 01.44).
+
+**Panthéon** (puhetekstiä 878 → 947 merkkiä)
+- Jakso 2 korvattu v12:n muotoilulla (P1): Metzissä sodan aikana; lupaus paranemisen jälkeen; peruskivi 1764 ("sotaretkellä" ja "1750-luvulla" pois). Otsikon vuosi 1758 → 1764.
+- Jakso 4 korvattu v12:n muotoilulla (P2, P3): "kolme vuotta myöhemmin" ja "ensimmäisenä" pois; syy "salainen kirjeenvaihto kuninkaan kanssa". Vuosirivi 1794 poistettu; visan kysymys muotoiltu uusiksi (v12 P3).
+- Vuosirivi 1764 lisätty (teksti mainitsee vuoden); KK voi poistaa.
+- Jäi KK:lle: Foucaultin heiluri (1851, 67 m, kopio): virallista lähdettä ei haettu, merkitty yhteisymmärrykseksi.
+
+**Notre-Dame** (puhetekstiä 615 → 622 merkkiä)
+- Jakso 2 (N1): "aikansa insinööritaidon huippu" → "yksi Ranskan vanhimmista goottilaisista katedraaleista".
+- Jakso 3 (N3): de Gaulle pois; Te Deum -kiitosjumalanpalvelus (virallinen). Vuosirivi 1944 → "vapautumisen Te Deum". Jakson 3 de Gaulle -kuvan tarve lakkasi.
+- Jakso 4 (N2): "kruunannut itsensä ... alttarilla" → "kruunattu keisariksi tässä kirkossa". Vuosirivi 1804 pidetty. Visa muotoiltu uusiksi: ehdotus, KK hyväksyy (uudet väärät vaihtoehdot).
+- Kuvateksti "maaliskuussa 2025" (N4): ei muutosta; kuvan oma lähde (Commons).
+- Jäi KK:lle: lentävät tukipilarit ja "taas avoinna / uudelleen avattu" (ei virallista lähdettä; yhteisymmärrys); Commons-päiväyksen hyväksyminen kuvatekstin lähteeksi.
+
+**Saint-Eustache** (puhetekstiä 703 merkkiä, ei muutosta)
+- E1: vuosi 1754 vahvistui virallisesta lähteestä (peruskivi 22.5.1754); teksti ja vuosirivit ennallaan. Virallinen lähde kirjattu taulukkoon myös kappelille, 1532, 1637, kasteille, 1649 ja Maanviljelyksen temppelille.
+- Jäi KK:lle: "goottilainen rakenne, renessanssikoristeet" ja Rungis 1969 (ei virallista lähdettä; yhteisymmärrys).
+
+**Tour Saint-Jacques:** ei käsitelty (omistaja 01.44).
+
 **Vain docs:** jaksotekstit, vuosirivit, kuvat varastosta, visa. Ei dataa mainiin, ei uusia kuvia, ei jonorivejä, ei ääntä. Malli: `curie-nosto-teksti-20261118.md` ja erä 1 (`pariisi-vanhat-nostot-uusiksi-era1-20261125.md`). Tylsän tekstin lista: KK:n suunnitelma `suunnitelmat/20261117-nostot-tarinoiksi.md` luku 1.7 (Matkakirja-fablen scratchpad/keskustelukanava/).
 
-**Tila:** faktat vain nykyteksteistä (js/packs/nahtavyysjutut.js), ei uusia väitteitä eikä uusia lähteitä avattu; "lähde avattava" = virallinen lähde avataan ennen dataa (KK 00.11: lähteiden avaus ja puuttuvat kuvat yhtenä vaiheena kaikkien erien jälkeen). Riippumatonta tarkistajaa ei käytetty. Isoisän koukku on fiktiota (Pariisi 1873, oma kokemus); sen ainoat väitteet ovat paikan näkyvä perusasia.
+**Tila:** faktat vain nykyteksteistä (js/packs/nahtavyysjutut.js), ei uusia väitteitä; virallinen lähde haettu 25.11.2026 Panthéonille, Notre-Damelle ja Saint-Eustachelle (ks. KORJAUKSET; Tour Saint-Jacques ei käsitelty, omistaja 01.44); ilman virallista lähdettä jääneet väitteet on merkitty "yhteisymmärrys" (KK 00.11: puuttuvat kuvat yhtenä vaiheena kaikkien erien jälkeen). Riippumatonta tarkistajaa ei käytetty. Isoisän koukku on fiktiota (Pariisi 1873, oma kokemus); sen ainoat väitteet ovat paikan näkyvä perusasia.
 
-## 1. Panthéon (1758–1790)
+## 1. Panthéon (1764–1790)
 
-**Otsikko:** Panthéon. Puhetekstiä 878 merkkiä (katto 1 200).
+**Otsikko:** Panthéon. Puhetekstiä 947 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Panthéon. | 9 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Latinalaiskorttelissa, ja kukkulalla kohosi suuri kupolikirkko. | 93 | ei kuvaa |
-| 2 | tapahtuma | Kuningas Ludvig viidestoista sairastui vakavasti sotaretkellä ja lupasi, että jos hän toipuu, Pariisin suojeluspyhimys Geneviève saa uuden kirkon. Kuningas toipui, ja arkkitehti Soufflot'n suunnitteleman kirkon rakennustyöt alkoivat 1750-luvulla. | 246 | Sainte-Genevièven kirkon rakennustyömaa (piirros) |
+| 2 | tapahtuma | Kuningas Ludvig viidestoista sairastui vakavasti Metzissä sodan aikana ja pyysi apua Pariisin suojeluspyhimys Genevièveltä. Kun hän parani, hän lupasi rakennuttaa tälle uuden kirkon. Arkkitehti Soufflot'n suunnitteleman kirkon peruskiven kuningas laski vuonna 1764. | 265 | Sainte-Genevièven kirkon rakennustyömaa (piirros) |
 | 3 | tapahtuma | Soufflot kuoli kesken työn, ja hänen oppilaansa Jean-Baptiste Rondelet sai kirkon valmiiksi vasta vuonna 1790. Seuraavana vuonna kansalliskokous määräsi kirkon suurmiesten hautapaikaksi. | 186 | Panthéon suurmiesten temppelinä 1790-luvun piirroksessa |
-| 4 | käänne | Ensimmäisenä kryptaan kannettiin kreivi Mirabeau. Kolme vuotta myöhemmin hänet kannettiin ulos, kun hänen salaiset yhteytensä hoviin paljastuivat. | 146 | ei kuvaa varastossa |
+| 4 | käänne | Kreivi Mirabeaun kuoleman jälkeen kirkosta tuli kansakunnan hautapaikka, ja hänet haudattiin sinne. Myöhemmin hänet kannettiin ulos, kun hänen salainen kirjeenvaihtonsa kuninkaan kanssa paljastui. | 196 | ei kuvaa varastossa |
 | 5 | tänään | Vuonna 1851 fyysikko Léon Foucault ripusti kupolista 67 metriä pitkän heilurin ja näytti, että maa kääntyy sen alla. Nykyään holvin alla heiluu kopio. Kryptassa lepäävät Voltaire, Victor Hugo ja Marie Curie. | 207 | Foucaultin heiluri Panthéonin lattialla (valokuva) |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1790 · valmistui ("vasta vuonna 1790"); 1791 · suurmiesten hauta ("Seuraavana vuonna kansalliskokous"); 1794 · Mirabeau ulos ("Kolme vuotta myöhemmin"); 1851 · Foucaultin heiluri ("Vuonna 1851").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1764 · peruskivi ("vuonna 1764"); 1790 · valmistui ("vasta vuonna 1790"); 1791 · suurmiesten hauta ("Seuraavana vuonna kansalliskokous"); 1851 · Foucaultin heiluri ("Vuonna 1851"). (1794-rivi poistettu: virallista lähdettä ei saatu.)
 
-**Visa** (jakso 4, käänne): Mitä kreivi Mirabeaulle tapahtui kolme vuotta kryptaan viennin jälkeen? · Hänet kannettiin ulos kryptasta (oikea) · Hänet nimitettiin kryptan vartijaksi · Hänen hautansa siirrettiin kupolin alle. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä kreivi Mirabeaulle tapahtui hautaamisen jälkeen? · Hänet kannettiin ulos kryptasta (oikea) · Hänet nimitettiin kryptan vartijaksi · Hänen hautansa siirrettiin kupolin alle. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
-| Ludvig XV:n lupaus; Soufflot'n kirkko; työt 1750-luvulla | nykyteksti | OK; lähde Wikipedia, avattava |
-| Soufflot kuoli; Rondelet sai valmiiksi 1790; suurmiesten hautapaikka 1791 | nykyteksti (vuosirivit 1790, 1791) | OK; lähde avattava |
-| Mirabeau ensimmäisenä kryptaan, ulos 1794 (3 v myöhemmin) salaisten hoviyhteyksien vuoksi | nykyteksti; "kolme vuotta" laskettu 1791→1794 | OK; lähde avattava |
-| Foucault 1851: 67 m heiluri kupolista; kopio nykyään | nykyteksti | OK |
-| kryptassa Voltaire, Victor Hugo ja Marie Curie | nykyteksti (Curie 1995 jää rivien ulkopuolelle) | OK |
+| Ludvig XV sairastui Metzissä sodan aikana (1744), pyysi Pariisin suojeluspyhimys Genevièven apua, lupasi parannuttuaan uuden kirkon; Soufflot'n suunnittelema kirkko; peruskivi 6.9.1764 | Centre des monuments nationaux / Panthéon, https://www.paris-pantheon.fr/decouvrir/histoire-du-pantheon (haettu 25.11.2026) | OK, virallinen lähde (v12 P1; vanhat "sotaretkellä", lupaus ennen paranemista ja "1750-luvulla" korvattu) |
+| Soufflot kuoli kesken työn; oppilas Rondelet sai valmiiksi 1790; 1791 kirkosta suurmiesten hautapaikka | Centre des monuments nationaux / Panthéon, https://www.paris-pantheon.fr/decouvrir/histoire-du-pantheon (haettu 25.11.2026) | OK, virallinen lähde |
+| Mirabeau haudattiin Panthéoniin kuolemansa (1791) jälkeen; kannettiin myöhemmin ulos, kun salainen kirjeenvaihto kuninkaan kanssa paljastui | Centre des monuments nationaux / Panthéon, https://www.paris-pantheon.fr/decouvrir/quelles-sont-les-grandes-figures-du-pantheon ja https://www.paris-pantheon.fr/decouvrir/histoire-du-pantheon (haettu 25.11.2026) | OK, virallinen lähde (v12 P2, P3; ulossiirron vuosi, "kolme vuotta myöhemmin" ja "ensimmäisenä" poistettu, koska virallista lähdettä ei saatu) |
+| Foucault 1851: 67 m heiluri kupolista; kopio nykyään | ei virallista lähdettä haettu (heilurisivu https://www.paris-pantheon.fr/decouvrir/le-pendule-de-foucault hakematta) | yhteisymmärrys: Foucault, heiluri kupolista, 1851, 67 m, kopio nykyään (EN- ja FR-Wikipedia samaa mieltä); KK päättää haetaanko virallinen sivu vai poistetaanko "67 metriä" ja vuosi |
+| kryptassa Voltaire, Victor Hugo ja Marie Curie | Centre des monuments nationaux / Panthéon, https://www.paris-pantheon.fr/decouvrir/la-crypte ja https://www.paris-pantheon.fr/decouvrir/quelles-sont-les-grandes-figures-du-pantheon (haettu 25.11.2026); Curie 1995 jää rivien ulkopuolelle | OK, virallinen lähde |
 
-**Huom:** Pois nykytekstistä: Curien siirto 1995 ja "omien ansioidensa perusteella"; omistuskirjoitus on kuvatekstissä, ei puheessa. Puuttuva kuva: jakso 4 (Mirabeau).
+**Huom:** Pois nykytekstistä: Curien siirto 1995 ja "omien ansioidensa perusteella"; omistuskirjoitus on kuvatekstissä, ei puheessa. Lähdetarkistus 25.11.2026 (KK 01.38): "sotaretkellä", "1750-luvulla", "ensimmäisenä" ja Mirabeaun ulossiirron vuosi poistettu; virallinen lähde haettu (v12). Vuosirivi 1764 lisätty, koska teksti nyt mainitsee vuoden; KK voi poistaa. Puuttuva kuva: jakso 4 (Mirabeau).
 
 ## 2. Notre-Dame (1163–1345)
 
-**Otsikko:** Notre-Dame. Puhetekstiä 615 merkkiä (katto 1 200).
+**Otsikko:** Notre-Dame. Puhetekstiä 622 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Notre-Dame. | 11 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Seinen saarella, ja edessäni kohosi valtava kirkko kahdella tornilla. | 99 | ei kuvaa |
-| 2 | tapahtuma | Notre-Damen rakentaminen alkoi vuonna 1163, ja työ kesti yli sata vuotta. Kirkko oli aikansa insinööritaidon huippu, sillä sen kivikattoa kannattelivat ulkopuoliset tukikaaret eli lentävät tukipilarit. | 201 | Notre-Damen lentävät tukipilarit |
-| 3 | tapahtuma | Katedraalissa nähtiin historian suuria hetkiä. Pariisin vapautumisen kiitosjumalanpalvelukseen osallistui kenraali de Gaulle. | 125 | ei kuvaa varastossa |
-| 4 | käänne | Jo sitä ennen Napoleon oli kruunannut itsensä keisariksi kirkon alttarilla. | 75 | Napoleonin kruunajaiset Davidin maalauksessa |
+| 2 | tapahtuma | Notre-Damen rakentaminen alkoi vuonna 1163, ja työ kesti yli sata vuotta. Kirkko oli yksi Ranskan vanhimmista goottilaisista katedraaleista, ja sen kivikattoa kannattelivat ulkopuoliset tukikaaret eli lentävät tukipilarit. | 222 | Notre-Damen lentävät tukipilarit |
+| 3 | tapahtuma | Katedraalissa nähtiin historian suuria hetkiä. Pariisin vapautumista juhlittiin siellä Te Deum -kiitosjumalanpalveluksella. | 123 | ei kuvaa varastossa |
+| 4 | käänne | Jo sitä ennen Napoleon oli kruunattu keisariksi tässä kirkossa. | 63 | Napoleonin kruunajaiset Davidin maalauksessa |
 | 5 | tänään | Tulipalosta toipunut katedraali on nykyään taas avoinna yleisölle, ja sen kaksi tornia kohoavat Seinen saaren yllä. | 115 | Notre-Damen länsijulkisivu maaliskuussa 2025 |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1163 · rakennus alkoi ("vuonna 1163"); 1804 · Napoleonin kruunaus ("kruunannut itsensä keisariksi"); 1944 · de Gaulle kiitti ("vapautumisen kiitosjumalanpalvelukseen"). Palo ja avaus 2019/2024 kerrotaan vain nostossa Notre-Dame 2019 (KK 00.29).
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1163 · rakennus alkoi ("vuonna 1163"); 1804 · Napoleonin kruunaus ("kruunattu keisariksi"); 1944 · vapautumisen Te Deum ("Te Deum -kiitosjumalanpalveluksella"). Palo ja avaus 2019/2024 kerrotaan vain nostossa Notre-Dame 2019 (KK 00.29).
 
-**Visa** (jakso 4, käänne): Mitä Napoleon teki Notre-Damen alttarilla? · Kruunasi itsensä keisariksi (oikea) · Antoi kruunun paaville · Kruunasi veljensä kuninkaaksi. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 4, käänne): Mitä Napoleonille tapahtui Notre-Damessa vuonna 1804? · Hänet kruunattiin keisariksi (oikea) · Hänet haudattiin kirkon kryptaan · Hänet vihittiin papiksi. Kysymys ja oikea vastaus nojaavat virallisesti vahvistettuun kruunajaisiin 1804 (v12 N2), eivät "alttariin" eikä "itse kruunaamiseen"; väärät vaihtoehdot ovat uusia (vanhat "Antoi kruunun paaville" ja "Kruunasi veljensä kuninkaaksi" olivat aktiivimuotoa): ehdotus, KK hyväksyy. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|
-| rakennus alkoi 1163, kesti yli sata vuotta; lentävät tukipilarit | nykyteksti | OK; lähde Wikipedia, avattava |
-| Napoleon kruunasi itsensä (1804); de Gaulle kiitosjumalanpalvelus (1944) | nykyteksti; vuodet vain vuosiriveillä | OK; lähde avattava |
-| katedraali tulipalosta toipunut ja avoinna; kaksi tornia | nykyteksti (palo kerrotaan vain nostossa Notre-Dame 2019) | OK |
+| rakennus alkoi 1163, kesti yli sata vuotta (1163–1345); yksi Ranskan vanhimmista goottilaisista katedraaleista | Ranskan kulttuuriministeriö, Notre-Dame de Paris, https://notre-dame-de-paris.culture.gouv.fr/fr/le-monument (haettu 25.11.2026) | OK, virallinen lähde (v12 N1; "aikansa insinööritaidon huippu" poistettu) |
+| ulkopuoliset tukikaaret eli lentävät tukipilarit (jakso 2 ja kuvateksti) | virallista lähdettä ei saatu (sivu `/fr/structures` käsittelee vain palon jälkeistä rakennearviota) | yhteisymmärrys: kivikattoa kannattelevat ulkopuoliset tukikaaret eli lentävät tukipilarit (kaikki saatavilla olleet lähteet samaa mieltä); KK päättää jääkö |
+| Napoleonin kruunaus 1804 tässä kirkossa | Ranskan kulttuuriministeriö, https://notre-dame-de-paris.culture.gouv.fr/fr/le-monument (haettu 25.11.2026): "le sacre de Napoléon en 1804" | OK, virallinen lähde (v12 N2; "kruunannut itsensä" ja "alttarilla" poistettu); vuosi vain vuosirivillä |
+| Pariisin vapautumista juhlittiin Te Deum -kiitosjumalanpalveluksella 26.8.1944 | Ranskan kulttuuriministeriö, https://notre-dame-de-paris.culture.gouv.fr/fr/le-monument (haettu 25.11.2026): "la célébration d’un Te Deum lors de la libération de Paris le 26 août 1944" | OK, virallinen lähde (v12 N3; de Gaullen osallistuminen poistettu); vuosi vain vuosirivillä |
+| katedraali tulipalosta toipunut ja avoinna; kaksi tornia | virallinen sivusto ei vahvista uudelleenavausta (v12 N4); palo kerrotaan vain nostossa Notre-Dame 2019 | yhteisymmärrys: tulipalosta toipunut, uudelleen avattu 7.12.2024, kaksi tornia (EN-Wikipedia; virallista lähdettä ei saatu); KK päättää jääkö |
+| kuvateksti "länsijulkisivu maaliskuussa 2025" | Wikimedia Commons, Chabe01 (CC BY-SA 4.0), tiedosto "Cathédrale Notre Dame - Paris IV (FR75) - 2025-03-29 - 1.jpg"; tuotantodokumentti `docs/raportit/pariisi-nostojen-kuvat-era2-k4-20261120.md` | OK, kuvan oma lähde (ei virallinen; v12 N4); varmempi vaihtoehto ilman kuukautta: "Notre-Damen länsijulkisivu vuonna 2025" |
 
-**Huom:** Vuosia puheessa vain 1163 (koukun 1873 ei lasketa, KK 00.29); 1804 ja 1944 ovat vuosiriveillä. Käänne on Napoleonin ratkaisu (ei palo; KK 00.29). Puuttuva kuva: jakso 3 (de Gaulle).
+**Huom:** Vuosia puheessa vain 1163 (koukun 1873 ei lasketa, KK 00.29); 1804 ja 1944 ovat vuosiriveillä. Käänne on Napoleonin ratkaisu (ei palo; KK 00.29). Lähdetarkistus 25.11.2026 (KK 01.38): virallinen lähde haettu (v12). Puuttuva kuva: jakso 3 ei kuvaa varastossa; de Gaullen kuvan tarve lakkasi, kun de Gaulle poistui tekstistä.
 
 ## 3. Tour Saint-Jacques (1509–1523)
+
+**Huomio:** Ei käsitelty lähdetarkistuksessa (omistaja 01.44).
 
 **Otsikko:** Tour Saint-Jacques. Puhetekstiä 806 merkkiä (katto 1 200).
 
@@ -107,9 +135,10 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 
 | Väite | Lähde | Tila |
 |---|---|---|
-| 1200-luvun kappeli; rakennus alkoi 1532, vihittiin 1637; goottilainen rakenne, renessanssikoristeet | nykyteksti | OK; lähde Wikipedia, avattava |
-| Richelieu ja Molière kastettiin; Ludvig XIV ehtoollinen 1649 | nykyteksti | OK; lähde avattava |
-| länsijulkisivun uudelleenrakennus 1754 jäi kesken; vallankumouksessa Maanviljelyksen temppeli | nykyteksti ("1754" → "seuraavalla vuosisadalla" puheessa) | OK; lähde avattava |
-| Les Halles vieressä; tori Rungisiin 1969 | nykyteksti | OK |
+| 1200-luvun alun vaatimaton kappeli (1213); rakennus alkoi 1532 (peruskivi 19.8.1532), vihittiin 1637 (26.4.1637) | Saint-Eustachen seurakunta, https://www.saint-eustache.org/histoire-et-patrimoine/histoire-de-leglise/ (haettu 25.11.2026) | OK, virallinen lähde |
+| goottilainen rakenne, renessanssikoristeet | virallinen sivu ei sano | yhteisymmärrys: rakenne goottilaista, koristeet renessanssia (EN-Wikipedia: "Flamboyant Gothic", koristeet "Renaissance and classical"); KK päättää jääkö |
+| Richelieu ja Molière kastettiin; Ludvig XIV ensimmäinen ehtoollinen 1649 | Saint-Eustachen seurakunta, https://www.saint-eustache.org/histoire-et-patrimoine/histoire-de-leglise/ (haettu 25.11.2026) | OK, virallinen lähde |
+| länsijulkisivun uusi portaali: peruskivi 22.5.1754, julkisivu jäi kesken; vallankumouksessa (1793) Maanviljelyksen temppeli | Saint-Eustachen seurakunta, https://www.saint-eustache.org/histoire-et-patrimoine/histoire-de-leglise/ (haettu 25.11.2026); "1754" → "seuraavalla vuosisadalla" puheessa | OK, virallinen lähde (v12 E1; vuosirivi 1754 "julkisivutyö alkoi" = peruskivi, ei muutosta) |
+| Les Halles vieressä; tori Rungisiin 1969 | virallinen sivu mainitsee torin siirron Rungisiin (https://www.saint-eustache.org/histoire-et-patrimoine/histoire-de-leglise/, haettu 25.11.2026), mutta ei vuotta | yhteisymmärrys: tori siirrettiin Rungisiin vuonna 1969 (EN-Wikipedia; vuosi ei virallisella sivulla); KK päättää jääkö vuosi ja vuosirivi 1969 |
 
-**Huom:** Pois nykytekstistä: Baltardin korjaus 1800-luvulla. Puuttuva kuva: jakso 3 (kaste/Ludvig XIV).
+**Huom:** Pois nykytekstistä: Baltardin korjaus 1800-luvulla. Lähdetarkistus 25.11.2026 (KK 01.38): virallinen lähde haettu (v12), tekstiin ei muutoksia. Puuttuva kuva: jakso 3 (kaste/Ludvig XIV).
