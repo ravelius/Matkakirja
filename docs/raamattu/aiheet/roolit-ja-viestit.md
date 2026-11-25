@@ -17,7 +17,7 @@ SÄÄNNÖT:
 12. Yksi tekijä per ominaisuus, myös toisen alueen tiedostoihin: tiedosto varataan (varaus.zsh), varattuun ei kosketa. [R-7.17] [P-261125-3]
 13. Ennen isoa erää katso muiden haarat. [R-7.28]
 14. PT harkitsee eikä sovella sääntöä sokeasti; käskyssä on ehdon lähde, ja PT:n oma ehto puretaan, jos se estää omistajan sanat. [R-7.35] [R-9.5]
-15. Työtä ei lykätä kellon mukaan; odotus on tapahtuma (ajo, sana, tulos). HEREILLÄ ≤ 5 ajojonon roolia (tila-nyt.md); ajoa odottava lepää; lepäävä herää vain omaan ajotulokseen tai KORJATTAVAAN. Omistajan pysäytys: kesken omaan haaraan, lepo hänen sanaansa. [P-261116-28] [P-261119-36] [P-261125-1]
+15. Työtä ei lykätä kellon mukaan; odotus on tapahtuma (ajo, sana, tulos). HEREILLÄ ≤ 4 tekijää, nousujärjestys tila-nyt.md; ajoa odottava lepää; lepäävä herää vain omaan ajotulokseen tai KORJATTAVAAN. Omistajan pysäytys: kesken omaan haaraan, lepo hänen sanaansa. [P-261116-28] [P-261119-36] [P-261125-1] [P-261125-11]
 
 EI VIKA:
 - Rooli ei kuittaa viestiä.
