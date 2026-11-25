@@ -73,11 +73,11 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 **Huom:** Kuvatekstit eivät paljasta visan vastausta (Gabriel). Jaksot 1–4 kuvitettu varastosta. Lähdekierros 25.11.2026: obeliskin lahjoitus, ikä, laivakuljetus, väkijoukko, giljotiini, 1793, "yli tuhat" ja suihkulähteet/patsaat poistettu (vain Wikipedia, yksi lähde). Nostosta jää vain kaksi järkevää jaksoa (2 ja 3); jaksot 4 ja 5 ovat yhden lauseen mittaiset (31 ja 33 merkkiä). Kysymys KK:lle: haetaanko lisää virallista lähdettä (esim. obeliskin pystytys ja Hôtel de la Marinen nykypäivä) vai jätetäänkö nosto pois.
 
 ## 3. Luxembourgin puisto (kartano ostettiin 1612)
-**Otsikko:** Luxembourgin puisto. Puhetekstiä 467 merkkiä (katto 1 200).
+**Otsikko:** Luxembourgin puisto. Puhetekstiä 473 merkkiä (katto 1 200).
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 1 | tapahtuma | Luxembourgin palatsin tarina alkoi vuonna 1610, kun kuningas Henrik neljäs murhattiin ja hänen leskensä Maria de' Medici jäi hallitsemaan Ranskaa poikansa puolesta. Hän kaipasi omaa palatsia ja osti vuonna 1612 Luxembourgin kartanon. | 233 | ei kuvaa varastossa |
-| 2 | tapahtuma | Hän rakennutti italialaisen palatsin, sillä hän ikävöi synnyinmaansa tunnelmaa. | 79 | Luxembourgin palatsi puutarhan puolelta, vedos (Pérelle, CC0) |
+| 2 | tapahtuma | Hän rakennutti italialaistyylisen palatsin, sillä hän ikävöi synnyinmaansa tunnelmaa. | 85 | Luxembourgin palatsi puutarhan puolelta, vedos (Pérelle, CC0) |
 | 3 | käänne | Puisto kutistui, kun Haussmannin katutyöt veivät 1860-luvulla osan siitä. | 73 | Väkeä Luxembourgin puistossa, maalaus 1876 (Menzel, PD) |
 | 4 | nykyisyys | Nykyään puistossa on nukketeatteri ja purjeveneitä. Palatsissa kokoontuu senaatti. | 82 | Nukketeatteri Luxembourgin puistossa (Agence Rol, PD) tai allas (Dinkum, CC0) |
 

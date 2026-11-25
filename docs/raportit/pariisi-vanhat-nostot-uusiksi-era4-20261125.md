@@ -198,13 +198,13 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 6. Piiritys 1870 (1870)
 
-**Otsikko:** Piiritys 1870. Puhetekstiä 513 merkkiä (katto 1 200).
+**Otsikko:** Piiritys 1870. Puhetekstiä 518 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 1 | tapahtuma | Pariisin piirityksen taustalla oli sota, jonka keisari Napoleon kolmas julisti heinäkuussa 1870. Hän antautui jo 2. syyskuuta Sedanissa. | 136 | ei kuvaa |
 | 2 | tapahtuma | Saksalainen armeija saartoi Pariisin. Kaupunki oli yhteydessä muuhun maahan enää ilmapallojen ja kirjekyyhkyjen avulla. | 119 | ei kuvaa |
-| 3 | käänne | Pulaa tuntui pian. Köyhimmillä alueilla pariisilaiset olivat riippuvaisia kaupungin ruokaloista. | 96 | ei kuvaa |
+| 3 | käänne | Pula alkoi tuntua pian. Köyhimmillä alueilla pariisilaiset olivat riippuvaisia kaupungin ruokaloista. | 101 | ei kuvaa |
 | 4 | nykyisyys | Piiritys päättyi 28. tammikuuta 1871, kun Ranska allekirjoitti aselevon. Pariisin Carnavalet-museossa on esillä muun muassa kirjekyyhkyn sulka piirityksen ajalta. | 162 | ei kuvaa |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1870 · sota julistettiin (”heinäkuussa 1870”); 1871 · aselepo (”tammikuuta 1871”). Poistettu: 1859 · mikrokuvapatentti (ei lähdettä).
@@ -227,14 +227,14 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 7. Notre-Dame 2019 (2019)
 
-**Otsikko:** Notre-Dame 2019. Puhetekstiä 539 merkkiä (katto 1 200).
+**Otsikko:** Notre-Dame 2019. Puhetekstiä 542 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 1 | tapahtuma | Notre-Damen tornihuipun kuusitoista kuparipatsasta otettiin pois korjattavaksi 11. huhtikuuta 2019. Se oli onni, sillä tulipalo syttyi vain neljä päivää myöhemmin. | 163 | ei kuvaa |
 | 2 | käänne | Notre-Damen katolla syttyi tulipalo 15. huhtikuuta 2019, ja tornihuippu romahti vähän ennen kello kahtakymmentä. | 112 | Notre-Dame palaa 15. huhtikuuta 2019 |
 | 3 | tapahtuma | Katon alla paloi puinen kattotuolisto, joka oli peräisin 1200-luvun alkupuoliskolta. | 84 | ei kuvaa |
-| 4 | tapahtuma | Tornihuipun kärjessä seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala orjantappurakruunua. Se löytyi seuraavana päivänä, 16. huhtikuuta 2019, vääntyneenä. | 180 | Tornin kukko ennen paloa |
+| 4 | tapahtuma | Tornihuipun kärjessä seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala orjantappurakruunua. Kukko löytyi seuraavana päivänä, 16. huhtikuuta 2019, vääntyneenä. | 183 | Tornin kukko ennen paloa |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 2019 · ennen paloa ("11. huhtikuuta 2019"); 2019 · tulipalo ("15. huhtikuuta 2019"); 2019 · kukko löytyi ("16. huhtikuuta 2019").
 
