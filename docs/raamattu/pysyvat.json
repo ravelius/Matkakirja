@@ -774,6 +774,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-26",
+   "nimi": "Kone aina täydellä teholla",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "25.11.2026",
+     "klo": "22.01",
+     "lahde": "P-261125-30",
+     "sanat": "Konetta saa aina käyttää täydellä teholla ellen erikseen kiellä kun tarvitsen sitä",
+     "sha": "a6493ae38c5bff96",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-25T20:03:01.326Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
