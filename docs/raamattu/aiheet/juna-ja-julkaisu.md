@@ -1,10 +1,10 @@
-# juna-ja-julkaisu · vastuu JU · tarkistettu 18.11.2026
+# juna-ja-julkaisu · vastuu JU · tarkistettu 25.11.2026
 
 TAVOITE: Omistaja saa linkistä uusimman toimivan version, testaaja TF:stä kokonaisen, vanhaa asennusta rikkomatta.
 
 SÄÄNNÖT:
-1. Auki yksi juna; hyväksytty siihen heti, keskeneräinen odottaa. [R-10.2]
-2. Junaan heti Tarkastajan KELPAA-riviltä (junaportti); vain ristiriita, varaus tai kääntymättömyys pysäyttää. Näkyvä versioon vasta KK:n nippumerkinnällä; merkitsemätön pysäyttää linkin. [P-261111-6] [R-10.9] [P-261117-55] [P-261118-9] [P-261125-3]
+1. Yksi juna; hyväksytty siihen heti, keskeneräinen odottaa. [R-10.2]
+2. Junaan heti Tarkastajan KELPAA-riviltä (junaportti); vain ristiriita, varaus tai kääntymättömyys pysäyttää. Näkyvä versioon vasta KK:n nippumerkinnällä; merkitsemätön pysäyttää linkin. Muutos suunnitteilla. [P-261125-9] [P-261111-6] [R-10.9] [P-261117-55] [P-261118-9] [P-261125-3]
 3. KK:n ehto vain kokeille ja kuvina näytettävälle, kirjanpitoon EHTO lähteineen; numero pois linkistä ennen näyttöä. [P-261112-5]
 4. Ennen linkkiä: käännös virheetön (testit: 2), sisältö ja media palvelimella, Uutta-rivi selkeä. [P-261112-5]
 5. Linkistä rivi tekijälle ja PT:lle; KK:lle, jos se asetti ehdon tai asia omistajalle. Omistajalle kerran per versio, vain linkin sisältö. Linkin jälkeen KK katsoo Kesken, Jonossa. [P-261112-5] [P-261117-110]
@@ -28,6 +28,6 @@ EI VIKA:
 
 TEKOTAPA:
 - Junarivit: tools/asemataulu/juna.py.
-- Jono ja versiorivit: julkaisija-tyokalut/linkki-224-uutta/.
-- Uutta-tarkistus: jako-paketoi.zsh; vanhan sisällön esto: minSovellus.
-- Muutosloki: tools/vienti/muutosloki-natiivi.json; sisällön vienti: vie-sisalto.yml.
+- Jono: julkaisija-tyokalut/linkki-224-uutta/.
+- Uutta: jako-paketoi.zsh; vanhan sisällön esto: minSovellus.
+- Loki: tools/vienti/muutosloki-natiivi.json; sisällön vienti: vie-sisalto.yml.
