@@ -871,7 +871,7 @@ export const FOKUSKOHTEET_FRA = [
         osoite: 'https://media.matkakirja.app/kuvat/tarina-sainte-chapelle-3-yotapaaminen-1200.jpg',
         laji: 'havainnekuva',
         lyhyt: 'Kuutamoinen kuja Versailles\'n puistossa, kaukana kaksi hahmoa',
-        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Kuja ja hahmot on havainnollistettu, ei pohjapiirroksen kopio; viitteinä Bosquet de la Reine (Wikimedia Commons, CC BY-SA 3.0) ja Château de Versailles',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Kuja, hahmot ja kuutamo on havainnollistettu.',
         tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
         lisenssi: 'Matkakirjan oma',
         leveys: 1200,
