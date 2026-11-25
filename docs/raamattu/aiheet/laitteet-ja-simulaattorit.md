@@ -7,7 +7,7 @@ SÄÄNNÖT:
 2. iPhonella linssin otsikko, valikko ja säätimet ovat Dynamic Islandin kummallakin puolella kaarevat kulmat huomioiden, ja napit ovat linssin teemaväriä. [R-4.30]
 3. iPhonella Matkakirja-logo on avatun matkalaukun oikeassa yläkulmassa ja vie tekijätietoihin ja lähteisiin. [R-4.31]
 4. Kaikki katsotaan ensin Macilla iPadin ja iPhonen ruutukoossa. Mac-ajo on lyhyt: yksi nimetty kysymys, pieni kuvalista; ei ajoa, jos testi tai loki riittää. [R-12.26] [R-10.5]
-5. iPadilla tarkistetaan vain muisti, nopeus, kosketus ja koeversio. Iso iPad: KK:n nimeämä valmis kokonaisuus ja tarkistusajot jokaisen julkaisun jälkeen (testit 4); rooli ei tilaa iPad-ajoa itse. [R-12.26] [R-9.11] [P-261124-23]
+5. iPadilla tarkistetaan vain muisti, nopeus, kosketus ja koeversio. Iso iPad: KK:n nimeämä valmis kokonaisuus ja iPad-kierros jokaisen julkaisun jälkeen, Mac-kierros yöllä (testit 4); rooli ei tilaa itse. [R-12.26] [R-9.11] [P-261124-23]
 6. Koeversion löydös pysäyttää TestFlightin ulkoisen jaon; ulkoisilla pysyy edellinen käännös. [R-9.11]
 7. PT:n kuittaama junan kärki jaetaan asennussivulle. Pieni iPad vain kahteen rinnakkaiseen. [R-2.217] [R-9.11]
 8. Omistajan iPhonella ei ajeta, mitata eikä testata mitään; iPhone-kuvat Macilla iPhonen koossa. Iso iPad ajetaan vaakana, ellei kohde vaadi pystyä. [R-12.26] [R-9.11] [P-261117-51]
