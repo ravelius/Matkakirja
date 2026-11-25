@@ -1,0 +1,78 @@
+{
+  "images": [
+    {
+      "id": 2823,
+      "attempt": 2,
+      "file": "carrousel-b1-laskupaikalta.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sourceIndex": 2,
+      "commons": [
+        "B1-1",
+        "B1-2"
+      ],
+      "qa": "Aukio, kamerakorkeus, Louvren siivet ja etualan aita vastaavat syötettä. Kaari kauempana pihan keskellä, kolme aukkoa. Pyramidia ei näy.",
+      "sha256": "aeec13b3b30c86e891185366cfa5d7701d1e49f3340dcce999843a5b0be22c9c",
+      "bytes": 365626,
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "generationCalls": 2,
+      "sourceAttemptSHA256": "15a37d817e90b75f75d7c92198e8b49f8df620636d1f403d31aae6d4ad6ea8e0"
+    },
+    {
+      "id": 2824,
+      "attempt": 4,
+      "file": "carrousel-b2-koko-kaari.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sourceIndex": 2,
+      "commons": [
+        "B2-4"
+      ],
+      "qa": "Koko monumentti, kolme pitkän julkisivun kaariaukkoa, neljä etupuolen pylvästä ja sotilasta sekä neljä hevosta. Taustalla puut ja taivas. Attikan keskikenttä tyhjä.",
+      "sha256": "4282c8684c9303c9986c0007902be294dc5409754baa012a1a1a4c61ac204481",
+      "bytes": 928802,
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "generationCalls": 4,
+      "sourceAttemptSHA256": "38540f84da38f54e775d37a1823593ae56718913c17ac37f72ea999b6e32d43b"
+    },
+    {
+      "id": 2825,
+      "attempt": 1,
+      "file": "carrousel-b3-lahelta.jpg",
+      "size": [
+        1536,
+        1024
+      ],
+      "sourceIndex": 2,
+      "commons": [
+        "B2-4",
+        "B3-6",
+        "B3-7"
+      ],
+      "qa": "Sivuaukon holvi ja kasetit, ruusumarmorinen pylväs jalustasta kapiteeliin, ulkoneva palkisto ja sen sotilaspatsas. Vieressä kohokuva.",
+      "sha256": "5711f5841fdfeee343a6dadf9bce1143fe76dd65317740f5cac45bc90f72a5be",
+      "bytes": 922274,
+      "nativeSize": [
+        1536,
+        1024
+      ],
+      "generationCalls": 1,
+      "sourceAttemptSHA256": "5e5f582dbfaf6dd4cc79f1d997c56b00e3cb3d7b7bfcc0b583d4d75cf44882c0"
+    }
+  ],
+  "sharedPath": "/Users/Shared/Claude/luovutukset/codex-pariisi-carrousel-20261125",
+  "receiptState": "awaiting-recipient",
+  "kkApproval": "awaiting",
+  "gameIntegrated": false,
+  "published": false
+}
