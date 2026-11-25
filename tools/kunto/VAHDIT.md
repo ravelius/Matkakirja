@@ -19,6 +19,7 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - launchagent | fi.matkakirja.kunto | PT | kuntotarkastus.py --pika 10 min: _kunto/kunto-nyt.json, viat.tsv, kooste.tsv (PT-3; tools/kunto/fi.matkakirja.kunto.plist)
 - launchagent | fi.matkakirja.kunto-paiva | PT | kuntotarkastus.py --kirjaa klo 06.30: päivän luvut historia.csv:hen (PT-3; tools/kunto/fi.matkakirja.kunto-paiva.plist)
 - launchagent | fi.matkakirja.juna | JU | juna (pysyvällä tauolla, launchd ladattuna; JU 24.11.)
+- launchagent | fi.matkakirja.junaportti | JU | Tarkastajan tulos → juna 60 s (junaportti.zsh; P-261125-3)
 - launchagent | fi.matkakirja.juna-vahti | JU | junan vahti (tauolla junan mukana; JU 24.11.)
 
 ## Julkaisijan vahdit (/Users/Shared/Claude/julkaisija-tyokalut/)
@@ -31,6 +32,9 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 ## PT:n Monitorit (/Users/Shared/Claude/hooks/)
 - prosessi | odottajat-vahti.py | PT | odottajavahti 30 min
 - prosessi | codex-posti-vahti.sh | PT | Codex-posti 30 min
+
+## Postivahdin vahdit
+- prosessi | nollausvahti.zsh | Postivahti | nollaukset ja lähetin (uk.py nollausvahti; KIERROS.md)
 
 ## Hookit
 - tiedosto | /Users/Shared/Claude/hooks/pt-taulu-muistutus.py | PT | kontekstivahti ja työlistamuistutus (asennettu kopio tools/hooks/:sta)
