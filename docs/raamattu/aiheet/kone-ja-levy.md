@@ -3,7 +3,7 @@
 TAVOITE: Omistaja työskentelee Macilla häiriöttä; ajot väistävät häntä. Levyllä on väljästi tilaa, eikä siivous hävitä mitään.
 
 SÄÄNNÖT:
-1. Omistajan ollessa koneella testit, piirrot, laskennat, paistot ja apulaiset odottavat, vain verkkolataukset jatkuvat; ei GUI-automaatiota. Muulloin kone on roolien, myös päivällä; omistajan päiväkohtainen vapautus avaa täydet ajot sen päivän. [R-12.13] [R-7.46] [P-261123-51]
+1. Omistajan ollessa koneella testit, piirrot, laskennat, paistot ja apulaiset odottavat, vain verkkolataukset jatkuvat; ei GUI-automaatiota. Muulloin kone on roolien, myös päivällä; omistajan päiväkohtainen vapautus avaa ajot, kunnes hän sanoo toisin. [R-12.13] [R-7.46] [P-261125-22]
 2. Raskas ajo alennetulla prioriteetilla. Rinnakkain ≤ 2 Mac-savuketta ja 1 paisto; paisto vasta, kun muisti ja käännöslukko vapaina. [R-12.12]
 3. Mittausikkunassa ei pushata eikä ajeta savukkeita; commit odottaa paikallisena. [R-12.13]
 4. Toisen prosessia ei pysäytetä jumissakaan; prioriteetin saa laskea, pid sen omistajalle. [R-12.13]
