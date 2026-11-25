@@ -4,6 +4,8 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erä 2 heti, erät 3 ja 4 perään kysymättä)
 
 ## KORJAUKSET 25.11.2026 (lähdetarkistus, KK 01.38)
 
+**Tarkastajan korjaukset 25.11. 08.4x (K1, K7):** Notre-Dame: visa vaihdettu (Napoleon-visan vastaus näkyi vuosirivillä ja kuvatekstissä) → "Kuinka kauan rakentaminen kesti?" (ehdotus, KK hyväksyy); jakso 2 "oli" → "on yksi Ranskan vanhimmista" (lähde preesensissä). Varaus V1 (aikajärjestys jakso 3 → 4: 1944 ennen 1804) ja V2 (Panthéon jakso 3/4 toisto, "kryptasta") jäivät KK:n päätettäviksi.
+
 Lähde: virallisten lähteiden haku v12 (`/Users/Shared/Claude/luovutukset/sk-lahteet-20261125/v/v12-tulos.md`). Sääntö: väite, jolle virallista lähdettä ei saatu, muotoillaan siihen, mistä lähteet ovat yhtä mieltä, tai poistetaan. Tour Saint-Jacques jätettiin käsittelemättä (omistaja 01.44).
 
 **Panthéon** (puhetekstiä 878 → 947 merkkiä)
@@ -59,21 +61,21 @@ Lähde: virallisten lähteiden haku v12 (`/Users/Shared/Claude/luovutukset/sk-la
 
 ## 2. Notre-Dame (1163–1345)
 
-**Otsikko:** Notre-Dame. Puhetekstiä 622 merkkiä (katto 1 200).
+**Otsikko:** Notre-Dame. Puhetekstiä 621 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Notre-Dame. | 11 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Seinen saarella, ja edessäni kohosi valtava kirkko kahdella tornilla. | 99 | ei kuvaa |
-| 2 | tapahtuma | Notre-Damen rakentaminen alkoi vuonna 1163, ja työ kesti yli sata vuotta. Kirkko oli yksi Ranskan vanhimmista goottilaisista katedraaleista, ja sen kivikattoa kannattelivat ulkopuoliset tukikaaret eli lentävät tukipilarit. | 222 | Notre-Damen lentävät tukipilarit |
+| 2 | tapahtuma | Notre-Damen rakentaminen alkoi vuonna 1163, ja työ kesti yli sata vuotta. Kirkko on yksi Ranskan vanhimmista goottilaisista katedraaleista, ja sen kivikattoa kannattelivat ulkopuoliset tukikaaret eli lentävät tukipilarit. | 221 | Notre-Damen lentävät tukipilarit |
 | 3 | tapahtuma | Katedraalissa nähtiin historian suuria hetkiä. Pariisin vapautumista juhlittiin siellä Te Deum -kiitosjumalanpalveluksella. | 123 | ei kuvaa varastossa |
 | 4 | käänne | Jo sitä ennen Napoleon oli kruunattu keisariksi tässä kirkossa. | 63 | Napoleonin kruunajaiset Davidin maalauksessa |
 | 5 | tänään | Tulipalosta toipunut katedraali on nykyään taas avoinna yleisölle, ja sen kaksi tornia kohoavat Seinen saaren yllä. | 115 | Notre-Damen länsijulkisivu maaliskuussa 2025 |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1163 · rakennus alkoi ("vuonna 1163"); 1804 · Napoleonin kruunaus ("kruunattu keisariksi"); 1944 · vapautumisen Te Deum ("Te Deum -kiitosjumalanpalveluksella"). Palo ja avaus 2019/2024 kerrotaan vain nostossa Notre-Dame 2019 (KK 00.29).
 
-**Visa** (jakso 4, käänne): Mitä Napoleonille tapahtui Notre-Damessa vuonna 1804? · Hänet kruunattiin keisariksi (oikea) · Hänet haudattiin kirkon kryptaan · Hänet vihittiin papiksi. Kysymys ja oikea vastaus nojaavat virallisesti vahvistettuun kruunajaisiin 1804 (v12 N2), eivät "alttariin" eikä "itse kruunaamiseen"; väärät vaihtoehdot ovat uusia (vanhat "Antoi kruunun paaville" ja "Kruunasi veljensä kuninkaaksi" olivat aktiivimuotoa): ehdotus, KK hyväksyy. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
+**Visa** (jakso 2, tapahtuma): Kuinka kauan Notre-Damen rakentaminen kesti? · Alle kymmenen vuotta · Yli sata vuotta (oikea) · Yli viisisataa vuotta. Aiempi visa (Napoleonin kruunaus 1804) poistettu, koska vastaus näkyi vuosirivillä ja kuvatekstissä (Tarkastaja K1); uusi kysymys nojaa virallisesti vahvistettuun rakentamisen kestoon (v12 N1): ehdotus, KK hyväksyy. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 
 | Väite | Lähde | Tila |
 |---|---|---|

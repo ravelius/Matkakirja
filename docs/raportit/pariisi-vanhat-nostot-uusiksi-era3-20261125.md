@@ -2,6 +2,8 @@
 
 ## KORJAUKSET 25.11.2026 (lähdetarkistus, KK 01.38)
 
+**Tarkastajan korjaukset 25.11. 08.4x (K2, K6):** Place des Vosges: vuosirivi "1610 · Henrik IV murhattiin" → "1610 · kuninkaan kuolema" (visan vastaus vuoti); Pompidou jakso 3: "liukuportaat ja hissit punaisia" → "kulku- ja turvalaitteet punaisia" (Wikipedia: punainen = kulku- ja turvalaitteet), jakso 5 sulku/peruskorjaus/2030: tila alennettu "ei virallista lähdettä" (sivu: "De 2025 à 2030, retrouvez-nous ici"; KK päättää: pidetäänkö vai poistetaanko). Varaukset V3–V7 (tilojen vahvuus, otsikkovuodet, irralliset kuvatekstit, pilkut, "Graniitista"-vaihtoehto) jäivät KK:n päätettäviksi.
+
 Lähteet: virallisten lähteiden haku `sk-lahteet-20261125/v3/v3-tulos.md` (haettu 25.11.2026) ja Wikipedia-tarkistus `b-tulos.md`. Sääntö (KK 01.38): väite ilman virallista lähdettä muotoillaan siihen, mistä lähteet ovat yhtä mieltä, tai poistetaan. Merkkimäärät ja Puhetekstiä-luvut laskettu skriptillä (välilyönnit mukana). Alla olevat "Tila: lähde avattava" -merkinnät on korvattu taulukoissa lähdetarkistuksen tiloilla.
 
 **1. Pompidou-keskus** (7 muutosta)
@@ -50,7 +52,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 
 ## 1. Pompidou-keskus (1969–1977)
 
-**Otsikko:** Pompidou-keskus. Puhetekstiä 728 merkkiä (katto 1 200).
+**Otsikko:** Pompidou-keskus. Puhetekstiä 729 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -58,7 +60,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Beaubourgin kaupunginosassa, ja kadut olivat kapeita ja vanhoja. | 94 | ei kuvaa |
 | 2 | tapahtuma | Pariisiin päätettiin vuonna 1969 perustaa uusi taiteen ja kulttuurin keskus, joka nimettiin Ranskan presidentin Georges Pompidoun mukaan. Sen suunnittelivat Renzo Piano ja Richard Rogers. | 187 | ei kuvaa varastossa |
-| 3 | tapahtuma | Suunnittelijat veivät rakenteet ja kulkureitit ulkopuolelle, jotta sisälle jäisi vapaita tasoja. Putket maalattiin käyttönsä mukaan: ilma on sininen, vesi vihreä, sähkö keltainen ja liukuportaat ja hissit punaisia. | 214 | ei kuvaa varastossa |
+| 3 | tapahtuma | Suunnittelijat veivät rakenteet ja kulkureitit ulkopuolelle, jotta sisälle jäisi vapaita tasoja. Putket maalattiin käyttönsä mukaan: ilma on sininen, vesi vihreä, sähkö keltainen ja kulku- ja turvalaitteet punaisia. | 215 | ei kuvaa varastossa |
 | 4 | käänne | Keskus avattiin vuonna 1977. | 28 | ei kuvaa varastossa |
 | 5 | tänään | Talossa on nykytaiteen museo ja yleinen kirjasto. Ensimmäinen peruskorjaus päättyi vuosituhannen vaihteessa, ja nykyään talo on suljettu uuteen peruskorjaukseen. Sen on määrä avautua uudelleen vuonna 2030. | 205 | ei kuvaa varastossa |
 
@@ -71,10 +73,10 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 | keskuksesta päätettiin 1969 (presidentti Pompidou) | Centre Pompidou, Histoire du Mnam/Cci: https://www.centrepompidou.fr/fr/collection/histoire-du-musee-national-dart-moderne-centre-de-creation-industrielle , haettu 25.11.2026 | OK, virallinen lähde |
 | Renzo Piano ja Richard Rogers suunnittelivat keskuksen | sama sivu, haettu 25.11.2026 | OK, virallinen lähde |
 | nimetty presidentti Georges Pompidoun mukaan | Wikipedia (EN) | yhteisymmärrys: Wikipedia vahvistaa; virallista lähdettä ei haettu erikseen |
-| rakenteet ja kulkureitit ulkopuolelle, vapaita tasoja sisälle; putkien värit (ilma sininen, vesi vihreä, sähkö keltainen, liukuportaat ja hissit punaisia) | Wikipedia (EN) | yhteisymmärrys: Wikipedia vahvistaa värit ja rakenteiden sijainnin (punainen = kulku- ja turvalaitteet); virallista lähdettä ei saatu |
+| rakenteet ja kulkureitit ulkopuolelle, vapaita tasoja sisälle; putkien värit (ilma sininen, vesi vihreä, sähkö keltainen, kulku- ja turvalaitteet punaisia) | Wikipedia (EN) | yhteisymmärrys: Wikipedia vahvistaa värit ja rakenteiden sijainnin (punainen = kulku- ja turvalaitteet); virallista lähdettä ei saatu |
 | avattiin 1977 | Centre Pompidou, sama historiasivu, haettu 25.11.2026 | OK, virallinen lähde |
 | museo ja yleinen kirjasto; ensimmäinen peruskorjaus valmis 2000 (puheessa "vuosituhannen vaihteessa") | Wikipedia (EN) | yhteisymmärrys: Wikipedia vahvistaa; virallista lähdettä ei haettu |
-| suljettu uuteen peruskorjaukseen, avautuu uudelleen 2030 | Centre Pompidou, etusivu: https://www.centrepompidou.fr/fr , haettu 25.11.2026 ("De 2025 à 2030, retrouvez-nous ici") | OK, virallinen lähde (osittainen: sivu kertoo ohjelman olevan muualla 2025–2030; suoraa uudelleenavauslausetta ei; 2030 pysyy muodossa "määrä avautua") |
+| suljettu uuteen peruskorjaukseen, avautuu uudelleen 2030 | Centre Pompidou, etusivu: https://www.centrepompidou.fr/fr , haettu 25.11.2026 ("De 2025 à 2030, retrouvez-nous ici") | EI VIRALLISTA LÄHDETTÄ tälle väitteelle: sivu kertoo vain, että ohjelma on muualla 2025–2030; sulku, peruskorjaus ja uudelleenavaus 2030 ovat Wikipedia-yhteisymmärrystä (KK päättää: pidetäänkö vai poistetaanko) |
 
 **Huom:** Pois nykytekstistä: IRCAM viereisessä rakennuksessa. Pois lähdetarkistuksessa 25.11.2026 (ei virallista lähdettä): arkkitehtikilpailu ja sen vuodet 1970–1971, Pianon "italialainen" ja Rogersin "britti", rakennustöiden alku 1972 / "1970-luvun alussa", "vain puolet tontista" ja piazza (vuosirivit 1970–1971 ja 1972 pois, vuosirivi 1969 uusi). Kuvat: koko nosto ilman kuvaa (varastossa ei; KK 21.59 jo todennut). Puuttuvat kuvat KK:lle: kaikki jaksot (Commons-haku ennen dataa).
 
@@ -92,7 +94,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 3: v
 | 4 | tapahtuma | 1600-luvulla aukiolla järjestettiin turnajaisia. Korkeampina erottuvat kuninkaan ja kuningattaren paviljongit etelä- ja pohjoislaidalla. | 136 | Place des Vosges: punatiilitalot ja suihkulähde |
 | 5 | tänään | Aukio sai nykyisen nimensä vuonna 1800 Vosgesin departementin mukaan, ja sitä oli ennen kutsuttu nimellä Place Royale. Kirjailija Victor Hugo asui aukion laidalla kuusitoista vuotta. | 182 | Place des Vosges ja suihkulähde nykyään |
 
-**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1610 · Henrik IV murhattiin ("murhattiin"); 1612 · vihittiin ("vuonna 1612"); 1800 · nimi vaihtui ("vuonna 1800"); 1832 · Victor Hugo muutti ("asui aukion laidalla").
+**Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1610 · kuninkaan kuolema ("murhattiin"); 1612 · vihittiin ("vuonna 1612"); 1800 · nimi vaihtui ("vuonna 1800"); 1832 · Victor Hugo muutti ("asui aukion laidalla").
 
 **Visa** (jakso 2, käänne): Mitä Henrik IV:lle tapahtui ennen kuin Place des Vosges valmistui? · Hänet murhattiin (oikea) · Hän luopui kruunusta · Hän kuoli sairauteen. Vastaus ei ole kuvateksteissä eikä vuosiriveissä. Vanhat Pulun kysymykset ja tehtävät säilyvät (tarkistetaan datasta ennen dataa).
 

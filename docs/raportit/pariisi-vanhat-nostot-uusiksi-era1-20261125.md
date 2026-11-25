@@ -2,6 +2,8 @@
 Tehtävä: KK:N PÄÄTÖS 00.01 (aiempi P-261117-88, P-261122-1): SK luonnos erissä → KK lukee → omistajalle listana; ÄÄ äänittää vasta sen jälkeen. Lista: `luovutukset/aa-nostojen-palataulu-20261124/LISTA.md`: 21 nostoa (C 13, D 8, yhteensä 66 palaa); 12 F pysyy poissa. **Erä 1: neljä C-nostoa** (Riemukaari, Concorden aukio, Luxembourgin puisto, Sacré-Cœur). Seuraavat erät: Panthéon, Notre-Dame, Tour Saint-Jacques, Saint-Eustache · Pompidou, Place des Vosges, Invalidit, Tour Montparnasse, Metro 1900 · D-nostot (8).
 
 ## KORJAUKSET 25.11.2026 (lähdetarkistus, KK 01.38)
+
+**Tarkastajan korjaukset 25.11. 08.4x (K3, K8):** Sacré-Cœur jakso 3 "vihittiin käyttöön" → "vihittiin" (kirkko oli käytössä jo 1885/1891); Luxembourg jakso 4 "kasvoi ja kutistui vallanpitäjien mukana" → "kutistui, kun Haussmannin katutyöt veivät osan siitä". Merkkimäärät ja Puhetekstiä-luvut laskettu uusiksi.
 Lähde: virallisten lähteiden haku `luovutukset/sk-lahteet-20261125/v/v12-tulos.md` (haettu 25.11.2026) ja Wikipedia-tarkistus `a1-tulos.md` (vain yhteisymmärrysmuotoilun tueksi). Sääntö: väite, jolle virallista lähdettä ei saatu, muotoiltu siihen mistä lähteet ovat yhtä mieltä tai poistettu. Isoisän koukut eivät muuttuneet.
 - **Riemukaari** (ei tekstimuutoksia, Puhetekstiä pysyy 701): lähde löytyi, kirjattu taulukkoon: nimetön sotilas tuotiin 11.11.1920 (R1), "ei nähnyt valmiina" / valmistui 30 vuoden työn jälkeen (R2, epäsuora), Godefroyn lento 1919 ja liekin uudelleensytytys joka ilta (CMN:n sama sivu). Muut väitteet merkitty "yhteisymmärrys".
 - **Concorden aukio** (Puhetekstiä 745 → 741): vuosirivi "1830 · lahjoitettiin" poistettu (C1a; vuosirivejä 3 → 2); jakso 4 "tuotiin laivalla Niililtä asti" → "tuotiin laivalla Egyptistä" (C1b, v12:n teksti sellaisenaan, 178 → 174 merkkiä). Muut väitteet "yhteisymmärrys" (ei virallista lähdettä).
@@ -65,7 +67,7 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 **Huom:** Kuvatekstit eivät paljasta visan vastausta (obeliskin ikä). Koukku ilman kuvaa; jaksot 2–5 kuvitettu varastosta. Virallinen lähde haettu 25.11.2026: CMN löysi vain Gabrielin, Ludvig XV:n ja teloitusten maininnat; lahjoitusvuosi ja jokimaininta eivät saaneet virallista lähdettä ja on poistettu tai muotoiltu ("Egyptistä"). KK päättää, poistetaanko myös ikä, laivakuljetus ja väkijoukko (ks. KORJAUKSET).
 
 ## 3. Luxembourgin puisto (1612)
-**Otsikko:** Luxembourgin puisto. Puhetekstiä 699 merkkiä (katto 1 200).
+**Otsikko:** Luxembourgin puisto. Puhetekstiä 671 merkkiä (katto 1 200).
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Luxembourgin puisto. | 20 | – |
@@ -73,7 +75,7 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Luxembourgin puistossa, ja palatsi kohosi puiden takaa. | 85 | ei kuvaa |
 | 2 | tapahtuma | Kun kuningas Henrik neljäs murhattiin vuonna 1610, hänen leskensä Maria de' Medici jäi hallitsemaan Ranskaa poikansa puolesta. Hän kaipasi omaa palatsia ja osti vuonna 1612 Luxembourgin kartanon. | 195 | ei kuvaa varastossa |
 | 3 | tapahtuma | Hän rakennutti kartanon viereen palatsin, jonka esikuvana oli hänen kotikaupunkinsa Firenzen Palazzo Pitti. Puiston muotoilussa oli mukana firenzeläinen suihkulähdemestari Tommaso Francini. | 189 | Luxembourgin palatsi puutarhan puolelta, vedos (Pérelle, CC0) |
-| 4 | käänne | Puisto kasvoi ja kutistui vallanpitäjien mukana: Haussmannin katutyöt veivät 1860-luvulla osan siitä. | 101 | Väkeä Luxembourgin puistossa, maalaus 1876 (Menzel, PD) |
+| 4 | käänne | Puisto kutistui, kun Haussmannin katutyöt veivät 1860-luvulla osan siitä. | 73 | Väkeä Luxembourgin puistossa, maalaus 1876 (Menzel, PD) |
 | 5 | tänään | Nykyään puistossa on nukketeatteri, ja kahdeksankulmaisella altaalla lapset uittavat purjeveneitä. Palatsissa kokoontuu senaatti. | 129 | Nukketeatteri Luxembourgin puistossa (Agence Rol, PD) tai allas (Dinkum, CC0) |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1610 · Henrik IV murhattiin ("murhattiin"); 1612 · kartano ostettiin ("osti vuonna 1612").
@@ -91,14 +93,14 @@ Kohde (kun KK sanoo AJA): vanhan nostotekstin (nahtavyysjutut.js) korvaaminen ja
 **Huom:** Puuttuvat kuvat KK:lle: jakso 2 (Maria de' Medici, varastossa ei kuvaa; Commons-haku ennen dataa, ei generointia). Jaksoissa 3–5 kuvat jo pelissä. Virallinen lähde haettu 25.11.2026 (Sénat): osto 1612, katutyöt ja nukketeatteri vahvistuivat; Pitti/Francini vailla virallista lähdettä (KK päättää).
 
 ## 4. Sacré-Cœur (1875–1919)
-**Otsikko:** Sacré-Cœur. Puhetekstiä 869 merkkiä (katto 1 200).
+**Otsikko:** Sacré-Cœur. Puhetekstiä 860 merkkiä (katto 1 200).
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Sacré-Cœur. | 11 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Nousin tänään Montmartren kukkulalle, ja koko kaupunki levisi allani. | 84 | ei kuvaa |
 | 2 | tapahtuma | Ranska oli hävinnyt sodan Preussille, ja häviön jälkeen annettiin kansallinen lupaus rakentaa Jeesuksen sydämelle omistettu kirkko sovitukseksi. Kansalliskokous julisti hankkeen yleishyödylliseksi vuonna 1873. Arkkitehti Paul Abadie voitti suunnittelukilpailun. | 261 | ei kuvaa varastossa |
-| 3 | tapahtuma | Rakennustyöt alkoivat kukkulalla. Vihkiäiset oli määrä pitää vuonna 1914, mutta ensimmäinen maailmansota lykkäsi ne, ja kirkko vihittiin käyttöön vasta yli neljäkymmentä vuotta ensimmäisen kiven jälkeen. | 203 | Rakennustyömaa 1882 (Durandelle, PD) |
+| 3 | tapahtuma | Rakennustyöt alkoivat kukkulalla. Vihkiäiset oli määrä pitää vuonna 1914, mutta ensimmäinen maailmansota lykkäsi ne, ja kirkko vihittiin vasta yli neljäkymmentä vuotta ensimmäisen kiven jälkeen. | 194 | Rakennustyömaa 1882 (Durandelle, PD) |
 | 4 | käänne | Ulkoseinät on tehty Château-Landonin louhoksen kivestä, joka valkenee sateella. Siksi kirkko pysyy valkoisena, vaikka se on yli satavuotias. | 140 | Sacré-Cœur Montmartren huipulla (Giò Terra, CC BY-SA 4.0) |
 | 5 | tänään | Sisällä kuorin mosaiikki on yksi maailman suurimmista, 475 neliömetrin kokoinen. Tornissa riippuu Savoyarde, 19 tonnia painava kello, yksi maailman suurimmista heiluvista kelloista. | 181 | Kristus-mosaiikki (Jorge Láscar, CC BY 2.0) |
 

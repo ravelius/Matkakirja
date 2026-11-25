@@ -2,6 +2,8 @@
 
 ## KORJAUKSET 25.11.2026 (lähdetarkistus, KK 01.38)
 
+**Tarkastajan korjaukset 25.11. 08.4x (K4, K5, K9, K10):** Notre-Dame 2019: "ullakko" ja "keskitorni noin 19.50" → "katolla syttyi tulipalo" ja "tornihuippu romahti vähän ennen kello kahtakymmentä" (lähde: sur le toit, peu avant 20 heures, flèche); kukon löytöpaikka ("pohjoispuolelta") pois (virallinen: kulkukäytävä, ei "katedraalin pohjoispuoli"); Bukinistit: "sillalla annettiin määräys" → "annettiin määräys, joka kielsi kirjojen myynnin sillalla" ja "tummanvihreä" → "vihreä"; Piiritys: Hôtel de Ville -lause pois (kuvateksti "Pariisin Hôtel de Ville nykyään" jäi irralliseksi: KK päättää kuvan).
+
 Lähteet: virallisten lähteiden haku `/Users/Shared/Claude/luovutukset/sk-lahteet-20261125/v4/v4-tulos.md` (haettu 25.11.2026) ja taustaksi Wikipedia-tarkistus `.../c-tulos.md` (Wikipedia ei kelpaa uuden väitteen lähteeksi; sovellettu vain v4:n ratkaisut ja yhteisymmärrysmuotoilut). Sääntö (KK 25.11.2026 01.38): väite ilman virallista lähdettä muotoillaan siihen, mistä lähteet ovat yhtä mieltä, tai poistetaan. Virallinen lähde löytyi vain Notre-Damen väitteille (N4, N7, N9; lisäksi sivuhavaintoina N5 pyhäinjäännökset, kukon vääntymä, romahduksen ajankohta) sekä Monet'n väitteille "ryhmän nimi maalauksesta" ja "maalaus Marmottanissa" (v4:n sivuhavainto). Kaikilla muilla jäljellä olevilla väitteillä Tila on "yhteisymmärrys: …" (taulukoissa).
 
 **1. Bizet 1875** (1 tekstimuutos)
@@ -100,7 +102,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 3. Bukinistit 1859 (1606–1859)
 
-**Otsikko:** Bukinistit 1859. Puhetekstiä 876 merkkiä (katto 1 200).
+**Otsikko:** Bukinistit 1859. Puhetekstiä 870 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -108,9 +110,9 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Kävelin tänään Seinen rantaa, ja rantamuurilla oli kirjoja myytävänä laatikoissa. | 96 | ei kuvaa |
 | 2 | tapahtuma | Kulkukauppiaat myivät kirjoja Pariisin kaduilla jo 1500-luvulta, ja Pont Neufin valmistuttua he asettuivat sillalle. Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, sillä ranskan arkikielen sana bouquin tarkoittaa kirjaa. | 233 | Pont Neuf Pariisissa 1600-luvun maalauksessa |
-| 3 | tapahtuma | Ennen vallankumousta sillalla annettiin määräys, joka kielsi kirjojen myynnin. Sana bouquiniste kirjattiin sanakirjaan. | 119 | Pont Neuf 1700-luvun maalauksessa |
+| 3 | tapahtuma | Ennen vallankumousta annettiin määräys, joka kielsi kirjojen myynnin sillalla. Sana bouquiniste kirjattiin sanakirjaan. | 119 | Pont Neuf 1700-luvun maalauksessa |
 | 4 | käänne | Vuonna 1859 kaupunki antoi bukinisteille luvat kiinteille paikoille: myyjät saivat jäädä rannoille, mutta laatikot piti silti kantaa pois joka ilta. Laatikot sai jättää kaiteeseen vasta yli kolmekymmentä vuotta myöhemmin. | 221 | Bukinisteja Quai Voltairella 1898 |
-| 5 | tänään | Laatikoilla on säädetty tummanvihreä väri. Nyt yli 200 bukinistia myy vanhoja kirjoja kolmen kilometrin matkalla, ja vuonna 2019 heidän perinteensä lisättiin Ranskan aineettoman kulttuuriperinnön luetteloon. | 207 | Bukinistien laatikot Seinen rantamuurilla nykyään |
+| 5 | tänään | Laatikoilla on säädetty vihreä väri. Nyt yli 200 bukinistia myy vanhoja kirjoja kolmen kilometrin matkalla, ja vuonna 2019 heidän perinteensä lisättiin Ranskan aineettoman kulttuuriperinnön luetteloon. | 201 | Bukinistien laatikot Seinen rantamuurilla nykyään |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1606 · Pont Neuf valmistui ("Pont Neufin valmistuttua"); 1859 · luvat ("Vuonna 1859"); 1891 · laatikot kaiteeseen ("yli kolmekymmentä vuotta myöhemmin"); 2019 · perinne luetteloon ("vuonna 2019").
 
@@ -121,7 +123,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | kulkukauppiaat 1500-luvulta; Pont Neuf 1606; bouquin = kirja | nykyteksti; Wikipedia bouq_fr, bouq_en ja pontneuf_en (c-tulos), ei virallista | yhteisymmärrys: nykyteksti |
 | kielto sillalla "ennen vallankumousta" (FR 1649, EN 1756: vuosi ja vuosirivi 1649 pois); sana sanakirjaan (vuosi ei tekstissä; molemmat sivut 1762, vuosirivi ei käytössä); noin 300 myyjää pois (U6, ei tukea) | nykyteksti; Wikipedia bouq_fr ja bouq_en (c-tulos), ei virallista | yhteisymmärrys: "ennen vallankumousta" |
 | luvat kiinteille paikoille vuonna 1859 (päivä 10.10. pois); laatikot kannettiin pois joka ilta; laatikot kaiteeseen vasta 1891 (32 v myöhemmin) | nykyteksti; Wikipedia bouq_fr ja bouq_en (c-tulos): "En 1859 … concessions … points fixes", 1891 yöksi jättäminen; "kantaa pois joka ilta" vain epäsuora tuki; ei virallista | yhteisymmärrys: "vuonna 1859 toimiluvat kiinteille paikoille" (molemmat sivut) |
-| laatikoilla säädetty tummanvihreä väri (ajankohta ja junanvaunuvertaus pois: U13, U14); yli 200 bukinistia, 3 km; perinne Ranskan aineettoman kulttuuriperinnön luetteloon 2019 | nykyteksti; Wikipedia bouq_fr (c-tulos); virallinen PCI-sivu (culture.gouv.fr, uudelleenohjaus, HTTP 308) vahvistamatta | yhteisymmärrys: "säädetty tummanvihreä väri" |
+| laatikoilla säädetty vihreä väri (ajankohta ja junanvaunuvertaus pois: U13, U14); yli 200 bukinistia, 3 km; perinne Ranskan aineettoman kulttuuriperinnön luetteloon 2019 | nykyteksti; Wikipedia bouq_fr (c-tulos); virallinen PCI-sivu (culture.gouv.fr, uudelleenohjaus, HTTP 308) vahvistamatta | yhteisymmärrys: "säädetty tummanvihreä väri" |
 
 **Huom:** Vuosirivit 1649 (U5) ja 1752 jätetty pois (1752 oli virhe, molemmat sivut 1762; rivejä saa olla enintään 5). Nimi "vert wagon, vaunun vihreä" (U14) jätetty pois, koska vain yksi sivu tuki. Isoisän koukku: bukinistit olivat paikalla 1873 (nykyteksti: myyjiä jo vallankumouksen aikaan).
 
@@ -182,7 +184,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 ## 6. Piiritys 1870 (1870–1871)
 
-**Otsikko:** Piiritys 1870. Puhetekstiä 842 merkkiä (katto 1 200).
+**Otsikko:** Piiritys 1870. Puhetekstiä 788 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
@@ -192,7 +194,7 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | 2 | tapahtuma | Kun preussilaiset sulkivat Pariisin syyskuussa 1870, lennätinlangat ja Seinen pohjassa kulkenut salakaapeli katkaistiin. Lähes ainoa reitti kaupunkiin päin oli kirjekyyhky, ja kyyhkyt vietiin ulos ilmapalloilla. | 211 | Ilmapallot valmiina lähtöön Montmartrella, 1870 |
 | 3 | tapahtuma | Mahdollisuuden viestien kuljettamiseen oli antanut valokuvaaja René Dagron, joka oli patentoinut mikrovalokuvauksen. Sopimus hänen kanssaan allekirjoitettiin marraskuun alussa. | 176 | Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71 |
 | 4 | käänne | Dagron pienensi viestit mikrofilmeiksi. Yksi filmi painoi noin viisi sadasosagrammaa, ja yksi kyyhky jaksoi kantaa niitä jopa noin kaksikymmentä. | 145 | Dagronin valokuvaama viestilevy piirityksen ajalta |
-| 5 | tänään | Perillä filmi asetettiin kahden lasilevyn väliin ja heijastettiin taikalyhdyllä seinälle, josta viestit kirjoitettiin puhtaaksi. Piiritys päättyi tammikuussa 1871, ja Hôtel de Ville on yhä Pariisin kaupungin käytössä. | 217 | Pariisin Hôtel de Ville nykyään |
+| 5 | tänään | Perillä filmi asetettiin kahden lasilevyn väliin ja heijastettiin taikalyhdyllä seinälle, josta viestit kirjoitettiin puhtaaksi. Piiritys päättyi tammikuussa 1871. | 163 | Pariisin Hôtel de Ville nykyään |
 
 **Vuosirivit** (vuosi · selite ≤ 20 merkkiä · kohta tekstissä): 1859 · mikrokuvapatentti ("patentoinut mikrovalokuvauksen"); 1870 · Pariisi suljettiin ("syyskuussa 1870"); 1871 · piiritys päättyi ("tammikuussa 1871").
 
@@ -204,22 +206,22 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 | Dagron, mikrovalokuvapatentti 1859 (vuosirivi); sopimus marraskuun alussa | nykyteksti; Wikipedia dagron_en (c-tulos), ei virallista | yhteisymmärrys: nykyteksti |
 | mikrofilmi ~5 sadasosagrammaa; kyyhky jopa noin 20 (dagron_en: 20, pigeonpost_en: yksi putki 21; "18" pois: S11) | nykyteksti; Wikipedia dagron_en ja pigeonpost_en (c-tulos); virallista ei saatu (Musée de La Poste estetty) | yhteisymmärrys: "jopa noin kaksikymmentä" |
 | lasilevyt ja taikalyhty; piiritys päättyi tammikuussa 1871 | nykyteksti; Wikipedia pigeonpost_en ja siege_en (c-tulos), ei virallista | yhteisymmärrys: nykyteksti |
-| Hôtel de Ville on yhä Pariisin kaupungin käytössä ("näkyy yhä Seinen yli" pois: S14) | Mairie de Paris, https://www.paris.fr/ (haettu 25.11.2026): "Rendez-vous à l'Hôtel de Ville pour participer à la soirée « Paris je m'engage » le 3 décembre prochain" (tukee vain nykykäyttöä) | yhteisymmärrys: osittainen virallinen tuki; v4:n turvallisin vaihtoehto: poista lause |
+| (poistettu: Hôtel de Ville -lause, S14; Tarkastaja K10) | Mairie de Paris, https://www.paris.fr/ (haettu 25.11.2026): "Rendez-vous à l'Hôtel de Ville pour participer à la soirée « Paris je m'engage » le 3 décembre prochain" (tukee vain nykykäyttöä) | POISTETTU (ei virallista tukea) |
 | piirityksen lopetus "pari vuotta aiemmin" isoisän 1873 | 1871 → 1873 = 2 | OK (laskennallinen) |
 
 **Huom:** Pois nykytekstistä: saksalaisten haukat ("lehtitietojen mukaan"). Lähdetarkistuksessa 25.11.: "jopa kahdeksantoista" → "jopa noin kaksikymmentä" (S11); "näkyy yhä Seinen yli" → "on yhä Pariisin kaupungin käytössä" (S14, alkuperäinen Hôtel de Ville paloi v4:n mukaan 1871 ja rakennettiin uudelleen; ei virallisesti tarkistettu); kuvateksti lyhennetty. Puuttuva kuva: ei.
 
 ## 7. Notre-Dame 2019 (2019–2024)
 
-**Otsikko:** Notre-Dame 2019. Puhetekstiä 830 merkkiä (katto 1 200).
+**Otsikko:** Notre-Dame 2019. Puhetekstiä 827 merkkiä (katto 1 200).
 
 | # | Osa | Teksti | Merkkejä | Kuva |
 |---|---|---|---:|---|
 | 0a | nimi / kertoja | Notre-Dame 2019. | 16 | – |
 | 0b | esittely / kertoja | Isoisäsi kulki tästä matkallaan. | 32 | – |
 | 1 | koukku / isoisä | Pariisi, 1873. Katselin tänään Seinen saarella katedraalia, jonka tornit kohosivat kattojen yläpuolelle. | 104 | ei kuvaa |
-| 2 | tapahtuma | Notre-Damen ullakko syttyi 15. huhtikuuta 2019, ja keskitorni romahti noin kello 19.50. Katon alla paloi tammirungoista tehty kattotuolisto, joka oli peräisin 1200-luvun alkupuoliskolta. | 186 | Notre-Dame palaa 15. huhtikuuta 2019 |
-| 3 | tapahtuma | Tornin huipulla seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala orjantappurakruunua. Se löytyi seuraavana päivänä, 16. huhtikuuta 2019, katedraalin pohjoispuolelta vääntyneenä. | 203 | Tornin kukko ennen paloa, elokuu 2018 |
+| 2 | tapahtuma | Notre-Damen katolla syttyi tulipalo 15. huhtikuuta 2019, ja tornihuippu romahti vähän ennen kello kahtakymmentä. Katon alla paloi tammirungoista tehty kattotuolisto, joka oli peräisin 1200-luvun alkupuoliskolta. | 211 | Notre-Dame palaa 15. huhtikuuta 2019 |
+| 3 | tapahtuma | Tornin huipulla seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala orjantappurakruunua. Se löytyi seuraavana päivänä, 16. huhtikuuta 2019, vääntyneenä. | 175 | Tornin kukko ennen paloa, elokuu 2018 |
 | 4 | käänne | Onnea oli muutenkin: kuusitoista kuparipatsasta oli otettu pois katolta korjattavaksi 11. huhtikuuta 2019, vain neljä päivää ennen paloa. | 137 | ei kuvaa |
 | 5 | tänään | Joulukuussa 2023 tornin huipulle asennettiin uusi kullattu kukko, ja sen sisään pantiin samat pyhäinjäännökset sekä lähes 2 000 jälleenrakentajan nimet. Vuotta myöhemmin katedraali avattiin uudelleen. | 200 | Notre-Damen kuoriosa uudelleenavauksen jälkeen 2024 |
 
@@ -229,9 +231,9 @@ Tehtävä: KK:N PÄÄTÖS 00.11 (erät 3 ja 4 perään kysymättä). **Erä 4: k
 
 | Väite | Lähde | Tila |
 |---|---|---|
-| 15.4.2019 ullakko; keskitorni romahti n. 19.50 | nykyteksti; Wikipedia notre_en (c-tulos); Ministère de la Culture, Le récit en images, https://notre-dame-de-paris.culture.gouv.fr/fr/le-recit-en-images (haettu 25.11.2026): "Peu avant 20 heures, la flèche, dévorée par les flammes, s'effondre dans la nef." | OK, virallinen lähde (romahdus "juuri ennen kahdeksaa" sopii noin 19.50:een; sivun termi flèche = tornihuippu) |
+| 15.4.2019 tulipalo katolla; tornihuippu romahti vähän ennen klo 20 | nykyteksti; Wikipedia notre_en (c-tulos); Ministère de la Culture, Le récit en images, https://notre-dame-de-paris.culture.gouv.fr/fr/le-recit-en-images (haettu 25.11.2026): "Peu avant 20 heures, la flèche, dévorée par les flammes, s'effondre dans la nef." | OK, virallinen lähde ("sur le toit" ja "peu avant 20 heures", termi flèche = tornihuippu; "ullakko" ja "19.50" poistettu: Tarkastaja K5) |
 | kattotuolisto 1200-luvun alkupuoliskolta (N4); tammirungoista tehty | Ministère de la Culture, Les charpentes médiévales, https://notre-dame-de-paris.culture.gouv.fr/fr/les-charpentes-medievales (haettu 25.11.2026): "Mises en œuvre au cours de la première moitié du XIIIe siècle, les charpentes de la cathédrale Notre-Dame de Paris, remarquables par leur conception"; tammi: Wikipedia notre_en | OK, virallinen lähde (ajoitus); tammi: yhteisymmärrys (Wikipedia) |
-| kukko, pyhäinjäännökset, orjantappurakruunun pala; löytyi seuraavana päivänä 16.4.2019 pohjoispuolelta vääntyneenä (N7; "ensin luultiin tuhoutuneeksi" pois: N6, ei tukea) | Ministère de la Culture, Petite histoire de la flèche, https://notre-dame-de-paris.culture.gouv.fr/fr/petite-histoire-de-la-fleche (haettu 25.11.2026): "Il a été retrouvé le lendemain de l’incendie, le 16 avril 2019, par Philippe Villeneuve"; "(saint Denis, sainte Geneviève et un élément de la couronne d’épines)"; "Il est présenté avec les déformations subies alors" | OK, virallinen lähde |
+| kukko, pyhäinjäännökset, orjantappurakruunun pala; löytyi seuraavana päivänä 16.4.2019 vääntyneenä (löytöpaikkaa ei kirjata: virallinen "chemin de ronde") (N7; "ensin luultiin tuhoutuneeksi" pois: N6, ei tukea) | Ministère de la Culture, Petite histoire de la flèche, https://notre-dame-de-paris.culture.gouv.fr/fr/petite-histoire-de-la-fleche (haettu 25.11.2026): "Il a été retrouvé le lendemain de l’incendie, le 16 avril 2019, par Philippe Villeneuve"; "(saint Denis, sainte Geneviève et un élément de la couronne d’épines)"; "Il est présenté avec les déformations subies alors" | OK, virallinen lähde |
 | 16 kuparipatsasta otettu pois katolta 11.4.2019, 4 päivää ennen paloa (N9); ensimmäinen messu kesäkuussa 2019 kypärät päässä pois (N11, ei tukea) | Ministère de la Culture, Petite histoire de la flèche (yllä) ja Le chantier de restauration des statues de la flèche, https://notre-dame-de-paris.culture.gouv.fr/fr/le-chantier-de-restauration-des-statues-de-la-fleche (haettu 25.11.2026): "elle était agrémentée d’un étagement de seize statues en cuivre"; "Les statues en cuivre, douze apôtres, quatre évangélistes et le coq" | OK, virallinen lähde |
 | uusi kukko joulukuussa 2023; lähes 2 000 nimeä; avattiin joulukuussa 2024 (puheessa "vuotta myöhemmin") | nykyteksti; Wikipedia notre_en (c-tulos; sivu sanoo "kaksituhatta"), ei virallista | yhteisymmärrys: nykyteksti |
 
