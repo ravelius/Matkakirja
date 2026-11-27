@@ -5,8 +5,8 @@ TAVOITE: Jokainen tietää, kuka päättää ja tekee ja minne tulos lähtee; ty
 SÄÄNNÖT:
 1. Pysyvät roolit: JU julkaisu, NS natiivi, NUI käyttöliittymä, PK pelilogiikka, KS kartat, VS valo, LAV kohtaukset, SK tekstit, ÄÄ äänet. SUUNNITTELU suunnittelee ja jonottaa roolien tehtävät, ei toteuta. [P-261116-18] TARKASTAJA tarkistaa julkaisuerän: tekniset luvuista, näkyvät iPad-ajosta; ennen junaa vain nimetyn roolin. [P-261120-23] [P-261121-29] [P-261125-14] [R-7.4]
 2. Session nimi on Rooli (malli, taso); versaalilla vain PÄÄTOIMITTAJA ja CHAT (= KK). Nimi myös nollauksessa ja mallinvaihdossa. Roolisessiot ylätasolla. [R-7.5] [P-261117-115] [P-261123-49]
-3. KK antaa tehtävän ja rajat; rooli päättää itse ja kirjaa VALINTA-rivit (pohja: pieni ylitys, lisäajot, uusinnat ilman budjettia). Viasta uusi tehtävä. KK:lle vain AINA KK:LLE -lista. KK ja PT sopivat erimielisyydet. [P-261110-8] [P-261125-3] [P-261125-18]
-4. Palautus: palautus.zsh; PALAUTUS OK vie junaan junaportti (ei junasanaa, ei viestiä). iPad-ajon omasta haarasta rooli tilaa itse (ipad-haara.zsh; KK:lle ILMOITUS); vika: KK:lta uusi tehtävä; este: ohjelmalta rivi. Seuraava työ työlistasta kysymättä, tyhjä jono = lepo. KK:lle rivi tiedostoon (kk-rivi.zsh); HETI vain omistajan pyyntö tai seisova pala. PT päättää levyn, koneen ja Codexin vuorot. [P-261116-22] [P-261120-23] [P-261125-3] [P-261125-8]
+3. KK antaa tehtävän ja rajat; rooli päättää itse: kortti roolin-paatosvalta. Viasta uusi tehtävä. KK:lle vain AINA KK:LLE -lista. KK ja PT sopivat erimielisyydet. [P-261110-8] [P-261125-3] [P-261125-18]
+4. Palautus: palautus.zsh; PALAUTUS OK vie junaan junaportti (ei junasanaa, ei viestiä). Vika iPad-ajossa: KK:lta uusi tehtävä; este: ohjelmalta rivi. Seuraava työ työlistasta kysymättä, tyhjä jono = lepo. KK:lle rivi tiedostoon (kk-rivi.zsh); HETI vain omistajan pyyntö tai seisova pala. PT päättää levyn, koneen ja Codexin vuorot. [P-261116-22] [P-261120-23] [P-261125-3] [P-261125-8]
 5. Viesti PT:lle ≤ 3 riviä, raportti repoon. [R-7.24] [P-261023-2]
 6. Tulos komennolla tiedostoon samassa vuorossa; viesti vain herätettävälle. [P-261125-3]
 7. Löydöksestä numero, tila, commit, kuvan polku. [R-7.24]
