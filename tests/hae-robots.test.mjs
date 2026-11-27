@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const TYO = join(dirname(fileURLToPath(import.meta.url)), '..', 'tools', 'hae-robots.py');
 let robots = { status: 200, body: '' };
+let kohde = { status: 200, body: '' };
 let osumat = [];
 let srv; let port; let tmp;
 
@@ -17,7 +18,10 @@ before(async () => {
   tmp = mkdtempSync(join(tmpdir(), 'hae-robots-'));
   srv = http.createServer((q, s) => {
     osumat.push(q.url);
-    if (q.url === '/robots.txt') { s.statusCode = robots.status; return s.end(robots.body); }
+    if (q.url === '/robots.txt') { s.statusCode = robots.status; if (robots.location) s.setHeader('Location', robots.location); return s.end(robots.body); }
+    const m = q.url.match(/^\/ohjaus(\d+)$/);
+    if (m) { const n = +m[1]; s.statusCode = 301; s.setHeader('Location', n > 1 ? `/ohjaus${n - 1}` : '/oikea-robots.txt'); return s.end(); }
+    if (q.url === '/oikea-robots.txt') { s.statusCode = kohde.status; return s.end(kohde.body); }
     if (q.url === '/siirto') { s.statusCode = 302; s.setHeader('Location', 'http://127.0.0.1:1/x'); return s.end(); }
     s.statusCode = 200; s.end('sisalto:' + q.url);
   });
@@ -94,4 +98,24 @@ test('Wikimedian rajapinta-poikkeus vaatii lipun ja koskee vain Wikimedian palve
   robots = { status: 200, body: 'User-agent: *\nDisallow: /w/\n' };
   const r = await aja('--kuiva', U('/w/api.php?action=query'), '--wikimedia-rajapinta');
   assert.equal(r.code, 1); assert.match(r.out, /^KIELLETTY/);
+});
+
+test('robots.txt:n 3xx-ohjaus seurataan; kelpaa vain 200 + robots-muotoinen (KK 27.11. 13.35)', async () => {
+  robots = { status: 301, body: '', location: '/ohjaus2' };
+  kohde = { status: 200, body: 'User-agent: *\nDisallow: /yksityinen/\n' };
+  let r = await aja('--kuiva', U('/julkinen'));
+  assert.equal(r.code, 0, r.out); assert.deepEqual(osumat, ['/robots.txt', '/ohjaus2', '/ohjaus1', '/oikea-robots.txt']);
+  r = await aja('--kuiva', U('/yksityinen/x')); assert.equal(r.code, 1); assert.match(r.out, /^KIELLETTY robots.txt estää/);
+  kohde = { status: 200, body: '<html><body>Tervetuloa</body></html>' };
+  r = await aja('--kuiva', U('/julkinen')); assert.equal(r.code, 1); assert.match(r.out, /ei ole robots-muotoinen/);
+  for (const st of [404, 500, 503]) {
+    kohde = { status: st, body: '' };
+    r = await aja('--kuiva', U('/julkinen')); assert.equal(r.code, 1, `HTTP ${st}`); assert.match(r.out, new RegExp(`HTTP ${st} 3 ohjauksen`));
+  }
+  robots = { status: 302, body: '', location: '/ohjaus9' };
+  kohde = { status: 200, body: 'User-agent: *\nAllow: /\n' };
+  r = await aja('--kuiva', U('/julkinen')); assert.equal(r.code, 1); assert.match(r.out, /yli 5 uudelleenohjausta/);
+  robots = { status: 302, body: '', location: '/ohjaus4' };
+  r = await aja('--kuiva', U('/julkinen')); assert.equal(r.code, 0, r.out);
+  robots = { status: 200, body: '' }; kohde = { status: 200, body: '' };
 });
