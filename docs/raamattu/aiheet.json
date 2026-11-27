@@ -285,6 +285,16 @@
       "kehittajatila",
       "Kehittäjä- ja testaajatila",
       "NS"
+    ],
+    [
+      "kadun-ihmiset",
+      "Kadun ihmiset",
+      "NUI"
+    ],
+    [
+      "roolin-paatosvalta",
+      "Roolin päätösvalta",
+      "KK"
     ]
   ]
 }

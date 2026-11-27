@@ -1,6 +1,6 @@
 # AIHEET (generoitu: node tools/kirjaa.mjs; älä muokkaa käsin)
 
-Aiheita 57 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
+Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
@@ -61,3 +61,5 @@ Aiheita 57 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | ohjain | Ohjain | PK | 1.8 kt | 22.11.2026 |
 | referenssit | Referenssit | SK | 1.6 kt | 23.11.2026 |
 | kehittajatila | Kehittäjä- ja testaajatila | NS | 0.7 kt | 24.11.2026 |
+| kadun-ihmiset | Kadun ihmiset | NUI | – | – |
+| roolin-paatosvalta | Roolin päätösvalta | KK | – | – |
