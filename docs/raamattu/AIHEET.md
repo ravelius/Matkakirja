@@ -62,4 +62,4 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | referenssit | Referenssit | SK | 1.6 kt | 23.11.2026 |
 | kehittajatila | Kehittäjä- ja testaajatila | NS | 0.7 kt | 24.11.2026 |
 | kadun-ihmiset | Kadun ihmiset | NUI | 0.7 kt | 27.11.2026 |
-| roolin-paatosvalta | Roolin päätösvalta | KK | – | – |
+| roolin-paatosvalta | Roolin päätösvalta | KK | 1.6 kt | 27.11.2026 |
