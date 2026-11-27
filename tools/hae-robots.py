@@ -6,6 +6,7 @@
 # Tulostus: OK <tavut> | KIELLETTY <syy> | VIRHE <syy>; paluukoodi 0 OK, 1 kielletty tai virhe, 2 käyttövirhe.
 # Säännöt: robots.txt haetaan ja tulkitaan (Allow/Disallow, * ja $) KOLMELLE agenttinimelle: oma, ClaudeBot ja *;
 # jos yksikin kieltää polun, kieltäydytään. robots.txt 404 = ei rajoituksia; muu virhe (403, yhteys) = kieltäydytään.
+# robots.txt:n 3xx-ohjaus seurataan ≤ 5 hyppyä; ohjauksen jälkeen kelpaa vain 200 + robots-muotoinen (KK 27.11. 13.35). Sivun ohjausta ei seurata.
 # Väli samalle palvelimelle vähintään 8 s (tai Crawl-delay, jos suurempi). Enintään 200 Mt. Ei kiertoa: ei muuta UA:ta.
 # Ainoa nimetty poikkeus: Wikimedian rajapinta /w/api.php vain lipulla --wikimedia-rajapinta (kortti lisenssit-ja-lataukset: EI VIKA,
 # säännöt 5–6); lippu kirjataan tulokseen ja lokiin. Mikään muu kielletty polku ei avaudu millään lipulla.
@@ -63,6 +64,38 @@ def pyyda(url, host, viive=8):
     url = uri(url)
     req = urllib.request.Request(url, headers={"User-Agent": ua_hostille(url), "Accept": "*/*"})
     return _AVAA.open(req, timeout=60)
+
+ROBOTS_RIVI = re.compile(r'(?im)^\s*(user-agent|allow|disallow|sitemap|crawl-delay)\s*:')
+
+def robots_muotoinen(teksti):
+    t = teksti.lstrip('\ufeff \t\r\n')
+    return not t.startswith('<') and bool(ROBOTS_RIVI.search(t))
+
+def hae_robots(osoite):
+    # KK:N PÄÄTÖS 27.11.2026 klo 13.35 (LAV:n ESTO, PN7 osa 2): robots.txt:n 3xx-ohjaus seurataan (enintään 5 hyppyä, vain http/https);
+    # ohjauksen jälkeen päätös VAIN lopullisesta 200-vastauksesta, joka on robots-muotoinen. 5xx, 404 ohjauksen jälkeen ja kaikki muu = KIELLETTY.
+    # Suora 404 (ei ohjausta) = ei rajoituksia kuten ennen. Palauttaa (teksti, None) tai (None, KIELLETTY-syy).
+    hypyt = 0
+    while True:
+        h = urllib.parse.urlsplit(osoite).netloc
+        try:
+            with pyyda(osoite, h) as r:
+                teksti, koodi = r.read(2_000_000).decode('utf-8', 'replace'), r.status
+        except urllib.error.HTTPError as e:
+            kohde = e.headers.get('Location') if e.headers else None
+            if 300 <= e.code < 400 and kohde:
+                if hypyt >= 5: return None, "KIELLETTY robots.txt: yli 5 uudelleenohjausta; ei kierretä"
+                uusi = urllib.parse.urljoin(osoite, kohde)
+                if urllib.parse.urlsplit(uusi).scheme not in ('http', 'https'):
+                    return None, f"KIELLETTY robots.txt ohjautui muuhun kuin http(s)-osoitteeseen ({uusi}); ei kierretä"
+                osoite, hypyt = uusi, hypyt + 1; continue
+            if e.code == 404 and hypyt == 0: return '', None
+            return None, f"KIELLETTY robots.txt antoi HTTP {e.code}{f' {hypyt} ohjauksen jälkeen' if hypyt else ''}; ei kierretä"
+        except Exception as e:
+            return None, f"KIELLETTY robots.txt ei auennut ({type(e).__name__}); ei kierretä"
+        if hypyt and (koodi != 200 or not robots_muotoinen(teksti)):
+            return None, f"KIELLETTY robots.txt {hypyt} ohjauksen jälkeen ei ole robots-muotoinen 200-vastaus ({osoite}); ei kierretä"
+        return teksti, None
 
 def ryhmat(teksti):
     ryh, nyk, viive = {}, [], {}
@@ -131,14 +164,8 @@ def _aja(url, ulos, kuiva, wmf):
     polku = u.path or '/'
     if u.query: polku += '?' + u.query
     robots = f"{u.scheme}://{host}/robots.txt"
-    try:
-        with pyyda(robots, host) as r:
-            teksti = r.read(2_000_000).decode('utf-8', 'replace')
-    except urllib.error.HTTPError as e:
-        if e.code == 404: teksti = ''
-        else: return 1, f"KIELLETTY robots.txt antoi HTTP {e.code}; ei kierretä"
-    except Exception as e:
-        return 1, f"KIELLETTY robots.txt ei auennut ({type(e).__name__}); ei kierretä"
+    teksti, syy = hae_robots(robots)
+    if syy: return 1, syy
     poikkeus = ''
     ryh, viive = ryhmat(teksti)
     for nimi in NIMET:
