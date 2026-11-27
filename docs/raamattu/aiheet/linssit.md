@@ -4,10 +4,10 @@ TAVOITE: Linssi on kartalla avautuva animoitu katsaus, jossa vuosiluvut juokseva
 
 SÄÄNNÖT:
 1. Linssit sisältöineen kattavat koko maailman; maanosarajaukset koskevat vain karttaa. [R-2.60]
-2. Uusi linssi aloitetaan vain omistajan valinnalla linssikatalogista; idea: mittaaminen ja mittarit kartalla, digitaalinen hehkuva näkymä tai kartalle heijastettu. [R-2.59] [P-261127-8] [P-261127-9]
-3. Linssi avautuu, missä aihe merkitsee eniten. Aineisto käsin tarkistettu; kerralla enintään 2–3 kerrosta. [R-2.63] [R-2.59]
+2. Uusi linssi aloitetaan vain omistajan valinnalla linssikatalogista; idea: mittaus kartalla omassa tummassa hehkuvassa näkymässä, matka-aika 1873 vs. nyt. [R-2.59] [P-261127-8] [P-261127-9] [P-261127-10]
+3. Linssi avautuu, missä aihe merkitsee eniten. Aineisto käsin tarkistettu; kerralla ≤ 2–3 kerrosta. [R-2.63] [R-2.59]
 4. Linssi on oma näkymä: kartan korostukset, nostot ja muut äänet pysähtyvät; kehys palaa liukumalla, ei häivyttäen. Suljettu linssi ei kuluta resursseja. [R-2.71] [R-2.61]
-5. Avaus mustan tai aloitusnäkymän takana, nimikyltti noin 3 s. Poistu palauttaa kartalle samaan tilaan; vahvistus vain, jos keskeneräistä menetetään. [R-2.70]
+5. Avaus mustan tai aloitusnäkymän takana, nimikyltti ~3 s. Poistu palauttaa kartalle samaan tilaan; vahvistus vain, jos keskeneräistä menetetään. [R-2.70]
 6. Oikeassa yläkulmassa yksi nappiryhmä: ☰ (linssin rivit, alimpana Poistu) ja tarvittaessa ⚙ (säädöt, Tekstitys, äänitasot). [R-2.70]
 7. Esityksessä näkyvät vain toisto/tauko, kertoja ja tekstitys; tauko pysäyttää kerronnan, kameran ja ajan. Napit himmenevät ~5 s:ssa mutta toimivat. [R-2.70]
 8. Animaatiolinsseillä yhteinen kello: pelaaja käynnistää, ele keskeyttää. Moottorit: aikajana, alue (liukuvat värialueet), virta (hiukkasvirrat). [R-2.66] [R-2.111] [R-2.112]
