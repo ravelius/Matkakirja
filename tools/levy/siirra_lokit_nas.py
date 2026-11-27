@@ -71,9 +71,9 @@ def auki_olevat(juuri):
 def viittaukset(repo, ref, nimet):
     """{nimi: ensimmäinen viittaava tiedosto} docs/raportit- ja tools-kansioista. Nimi pitää olla kokonainen sana polkumerkkien välissä. None, jos haku ei onnistu."""
     osa = re.compile(r'[A-Za-z0-9._+-]+')
-    if any(not osa.fullmatch(n) for n in nimet): return None
+    ohita = {n: '(nimessä merkki, jota haku ei tunne: ei siirretä)' for n in nimet if not osa.fullmatch(n)}   # PT 27.11.: ä/ö-nimi ei kaada koko ajoa
     p = subprocess.Popen(['git', '-C', repo, 'grep', '-I', '-o', '-E', '[A-Za-z0-9._+-]+', ref, '--', 'docs/raportit', 'tools'], stdout=subprocess.PIPE, env={**os.environ, 'LC_ALL': 'C'})
-    tulos = {}; etsi = set(nimet)
+    tulos = dict(ohita); etsi = set(nimet) - set(ohita)
     for r in p.stdout:
         _, tiedosto, sana = r.decode('utf-8', 'replace').rstrip('\n').split(':', 2)
         if sana in etsi and sana not in tulos: tulos[sana] = tiedosto
