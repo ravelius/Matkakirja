@@ -6,3 +6,5 @@
 - 22.11.2026 ohjain "Ohjain": KK:N PÄÄTÖS 22.11. 12.06 (6): kortti kamera täynnä; sauvat ja ohjaimen käytös omaan korttiin (suunnitelma 20261122-kamera-aina-pehmeasti.md luku 5)
 - 23.11.2026 referenssit "Referenssit": KK:N PÄÄTÖS 23.11. 18.29 referenssityönkulku (suunnitelmat/20261123-referenssit-ja-tyonkulku.md liite D); nykyiset kortit täynnä; luonnos liitekansiossa kortti-referenssit.md, vastuu-ehdotus SK
 - 24.11.2026 kehittajatila "Kehittäjä- ja testaajatila": testit-kortti 3,0/3 kt: P-261124-19 (sääntö 15, T1–T4) ei mahdu. Siirto ennallaan: testit 11–12 (kehittäjäkoodi, testaajatila, kehittäjätilan sisältö, kävijälaskuri) uuteen korttiin; testit 13–15 → 11–13 (numeroihin ei viittauksia repossa).
+- 27.11.2026 kadun-ihmiset "Kadun ihmiset": KK 27.11. 16.52: valo-ja-materiaalit 3,0/3 kt; kulkijoiden varjo [P-261127-3], vaatteiden pinnat [P-261127-4] ja muut kulkijasäännöt omaan korttiin (vastuu NUI), sisältö sanatarkasti.
+- 27.11.2026 roolin-paatosvalta "Roolin päätösvalta": KK 27.11. 16.52: roolit-ja-viestit 3,0/3 kt; kohdan 3 säännöt (rooli päättää itse, lisäajot, uusinta-ajot, ipad-haara) omaan korttiin (vastuu KK), sisältö sanatarkasti.
