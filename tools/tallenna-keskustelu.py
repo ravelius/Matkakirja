@@ -99,6 +99,16 @@ def main():
     with open(f'{KANSIO}/{nimi}', 'w', encoding='utf-8') as ulos:
         ulos.write(otsikko + selite + runko)
     print(f'{KANSIO}/{nimi}')
+    # S-06 (omistaja 17.11.2026 klo 09.02, P-261117-18; JU 27.11. Muisti pala 8, PT kytki): tallennus ajetaan aina ennen
+    # nollausta → tarkistetaan, että viimeisessä omassa tekstissä on selkeä NOLLAUS-varoitus. Tulos stderriin, ei estä.
+    nv = '/Users/Shared/Claude/julkaisija-tyokalut/apu/nollausvaroitus.py'
+    if os.path.exists(nv):
+        import subprocess
+        try:
+            r = subprocess.run([sys.executable, '-I', nv, polku], capture_output=True, text=True, timeout=60)
+            print((r.stdout or r.stderr).strip(), file=sys.stderr)
+        except (OSError, subprocess.SubprocessError):
+            pass
 
 
 if __name__ == '__main__':
