@@ -1,0 +1,236 @@
+{
+  "order": "posti/pt-codex-sisatilat-koe-20261127.md",
+  "sourceCommit": "a6f31a63ed6b4bd20a5dde20e1497e0d70a3dc59",
+  "sourceBlobSha": "fae01ac30a14ff95b7c2cf1a2fb84731dd902153",
+  "cornerOrder": [
+    "ylävasen",
+    "yläoikea",
+    "alaoikea",
+    "alavasen"
+  ],
+  "coordinateOrigin": "ylävasen",
+  "cornerMeasurement": "Kulmat luettu 2×-suurennoksista. Listoituksen ja kalusteiden kohdalla rakenteen liitos on arvioitu näkyvistä reunoista.",
+  "images": [
+    {
+      "taskNumber": 2840,
+      "kind": "huone",
+      "item": "leipomo",
+      "attempt": 1,
+      "backWallCornersPx": [
+        [
+          366,
+          257
+        ],
+        [
+          1166,
+          257
+        ],
+        [
+          1165,
+          770
+        ],
+        [
+          365,
+          770
+        ]
+      ],
+      "visualQA": "Vitriini ja leipähylly takana, kaksi lamppua ja kuviollinen sementtilaatta. Keskikäytävä vapaa. Takaseinä noin 52,1 × 50,1 % kuvasta. Katsottu 2×.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 52.083,
+      "backWallHeightPercent": 50.098,
+      "backWallCenterPx": [
+        765.5,
+        513.5
+      ],
+      "maxCornerOffsetPercentOfImage": 1.237,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-leipomo-1.jpg",
+      "bytes": 828619,
+      "sha256": "a41f43bd6e884eb728ae1dadb9efa2513664d5f138741cfdf8a2a3faaeb8a940",
+      "attemptCount": 3
+    },
+    {
+      "taskNumber": 2841,
+      "kind": "huone",
+      "item": "kahvila",
+      "attempt": 3,
+      "backWallCornersPx": [
+        [
+          382,
+          258
+        ],
+        [
+          1152,
+          258
+        ],
+        [
+          1149,
+          764
+        ],
+        [
+          385,
+          763
+        ]
+      ],
+      "visualQA": "Sinkkitiski takana, marmori- ja taivupuutuoliryhmät seinustoilla ja mosaiikkilattia. Takaseinä noin 49,9 × 49,4 % kuvasta. Katsottu 2×.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 49.935,
+      "backWallHeightPercent": 49.365,
+      "backWallCenterPx": [
+        767.0,
+        510.8
+      ],
+      "maxCornerOffsetPercentOfImage": 0.488,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-kahvila-1.jpg",
+      "bytes": 720763,
+      "sha256": "ae3371ef9f3991d146216af2a4a5b359e40caab7eb140907b54c28e5406a9041",
+      "attemptCount": 3
+    },
+    {
+      "taskNumber": 2842,
+      "kind": "huone",
+      "item": "kirjakauppa",
+      "attempt": 3,
+      "backWallCornersPx": [
+        [
+          358,
+          249
+        ],
+        [
+          1178,
+          250
+        ],
+        [
+          1177,
+          774
+        ],
+        [
+          359,
+          772
+        ]
+      ],
+      "visualQA": "Hyllyt, tikkaat, vihreä lamppu ja kalanruotoparketti. Takaseinä noin 53,3 % leveä. Oikaisu Lavastajalle kolmen oton jälkeen. Katsottu 2×.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 53.32,
+      "backWallHeightPercent": 51.123,
+      "backWallCenterPx": [
+        768.0,
+        511.2
+      ],
+      "maxCornerOffsetPercentOfImage": 1.693,
+      "geometryStatus": "Lavastajan oikaisu",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-kirjakauppa-1.jpg",
+      "bytes": 934759,
+      "sha256": "3b2421a52a0e782dcc4c353c6743129b7a18056ccdcb2140b78951bdd23b9ff6",
+      "attemptCount": 3
+    },
+    {
+      "taskNumber": 2843,
+      "kind": "valikerros",
+      "item": "leipomo",
+      "attempt": 2,
+      "visualQA": "Leipäkorit, kaksi kakkutelinettä, lasikupu ja pitsiliina. Esineryhmien välit ja yläosa läpinäkyviä.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        62,
+        682,
+        1475,
+        1013
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 11,
+      "file": "valikerros-leipomo-1.png",
+      "bytes": 1305151,
+      "sha256": "2a6fd0ac67da8e325894793e32646023902b2364d7fd6f4e85209a4d53bf3d93",
+      "attemptCount": 2
+    },
+    {
+      "taskNumber": 2844,
+      "kind": "valikerros",
+      "item": "kahvila",
+      "attempt": 3,
+      "laceInteriorSamplePx": [
+        530,
+        655,
+        960,
+        945
+      ],
+      "laceTransparentPercent": 15.66,
+      "lacePartialAlphaPercent": 59.88,
+      "rodHeightMetersApprox": 1.34,
+      "visualQA": "Koko leveydelle ulottuva messinkitanko, aidosti läpikuultava pitsi ja kaksi pientä ruukkukasvia. Tangon kuvakorkeus vastaa noin 1,34 m.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        0,
+        554,
+        1536,
+        1024
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        2
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 0,
+      "file": "valikerros-kahvila-1.png",
+      "bytes": 2277064,
+      "sha256": "d0909559a796564881bdc562629e45c5e419e7fd698b8b6821fff2e58fa4f652",
+      "attemptCount": 3
+    },
+    {
+      "taskNumber": 2845,
+      "kind": "valikerros",
+      "item": "kirjakauppa",
+      "attempt": 1,
+      "visualQA": "Kolme kirjapinoa, kaksi kirjatukea, maapallo ja messinkilamppu. Kirjojen kannet ja sivut vailla tekstiä.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        25,
+        547,
+        1520,
+        1010
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 14,
+      "file": "valikerros-kirjakauppa-1.png",
+      "bytes": 1399897,
+      "sha256": "db8485724eb1ea2993338bb4d6251b6b5dcf2ed32942b139b850f31f4f7a0b26",
+      "attemptCount": 1
+    }
+  ],
+  "engineTest": "Lavastajan tarkistus odottaa",
+  "kkApproval": "odottaa"
+}
