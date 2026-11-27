@@ -1,0 +1,360 @@
+{
+  "order": "posti/pt-codex-sisatilat-koe-uusinnat-20261127.md",
+  "sourceCommit": "18612025743dc61f331ea0006a230fe9c6fd0749",
+  "sourceBlobSha": "8d86c0fb7e0169a444240944ecc1f8258c181d33",
+  "cornerOrder": [
+    "ylävasen",
+    "yläoikea",
+    "alaoikea",
+    "alavasen"
+  ],
+  "coordinateOrigin": "ylävasen",
+  "cornerMeasurement": "Kulmat luettu 2×-suurennoksista. Listoituksen ja kalusteiden kohdalla rakenteen liitos on arvioitu näkyvistä reunoista.",
+  "lavFeedbackSha256": "0795aaf8e81e94851a11ea86f0825fedcce2830ac9d4a5bf80310b0af7911a80",
+  "images": [
+    {
+      "taskNumber": 2847,
+      "kind": "huone",
+      "item": "kahvila",
+      "attempt": 1,
+      "backWallCornersPx": [
+        [
+          383,
+          263
+        ],
+        [
+          1152,
+          263
+        ],
+        [
+          1149,
+          762
+        ],
+        [
+          387,
+          762
+        ]
+      ],
+      "visualQA": "Etummainen riippupallo poistui uudessa otossa. Kaksi taemman alueen pallovalaisinta, seinävalot, sinkkitiski, hyllyt ja sivupöydät näkyvät. Keskilattia tyhjä.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 49.837,
+      "backWallHeightPercent": 48.73,
+      "backWallCenterPx": [
+        767.8,
+        512.5
+      ],
+      "maxCornerOffsetPercentOfImage": 0.684,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-kahvila-2.jpg",
+      "bytes": 679277,
+      "sha256": "ad304e3cbc4ff946c86f9a392d1d553a17c6182c9ea12f69f9ede3995224c5fc",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2851,
+      "kind": "huone",
+      "item": "leipomo",
+      "attempt": 1,
+      "backWallCornersPx": [
+        [
+          361,
+          257
+        ],
+        [
+          1172,
+          257
+        ],
+        [
+          1171,
+          769
+        ],
+        [
+          360,
+          769
+        ]
+      ],
+      "visualQA": "Kaakelit mattapintaiset ja yleisvalon voimakas oranssi sävy poistunut. Kaksi lämmintä riippuvalaisinta sekä vitriini ja leipähyllyt. Takaseinän leveys noin 52,8 % kuvasta.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 52.799,
+      "backWallHeightPercent": 50.0,
+      "backWallCenterPx": [
+        766.0,
+        513.0
+      ],
+      "maxCornerOffsetPercentOfImage": 1.562,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-leipomo-2.jpg",
+      "bytes": 910312,
+      "sha256": "2daeb6b3f07a0bd0b778eec201eec22d5f02f67d0e8b5eb43823badc344090d9",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2850,
+      "kind": "huone",
+      "item": "kirjakauppa",
+      "attempt": 1,
+      "backWallCornersPx": [
+        [
+          369,
+          261
+        ],
+        [
+          1165,
+          261
+        ],
+        [
+          1163,
+          764
+        ],
+        [
+          370,
+          764
+        ]
+      ],
+      "visualQA": "Vaalea puu ja rappaus, vaaleakantisia nidottuja kirjoja sekä matalat pöydät seinustoilla. Kirjojen selät ja kannet tyhjät. Keskilattia tyhjä.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 51.725,
+      "backWallHeightPercent": 49.121,
+      "backWallCenterPx": [
+        766.8,
+        512.5
+      ],
+      "maxCornerOffsetPercentOfImage": 0.977,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-kirjakauppa-2.jpg",
+      "bytes": 612667,
+      "sha256": "249c96121027a844ef8ed7cad8bcef23b9b99aaed1cb8a0ad0cac23798cf7be3",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2848,
+      "kind": "valikerros",
+      "item": "leipomo",
+      "attempt": 2,
+      "objectMeasurementsPx": [
+        {
+          "object": "patonki korin pohjaan arvioituna",
+          "axis": "height",
+          "boundsPx": [
+            163,
+            803,
+            188,
+            1018
+          ],
+          "targetCmApprox": [
+            65,
+            65
+          ],
+          "note": "Korin reuna peittää alapään.",
+          "measuredCmApprox": 63.0
+        },
+        {
+          "object": "kakkuteline",
+          "axis": "height",
+          "boundsPx": [
+            397,
+            913,
+            513,
+            1018
+          ],
+          "targetCmApprox": [
+            30,
+            35
+          ],
+          "measuredCmApprox": 30.8
+        },
+        {
+          "object": "macaron",
+          "axis": "width",
+          "boundsPx": [
+            425,
+            930,
+            443,
+            944
+          ],
+          "targetCmApprox": [
+            4,
+            5
+          ],
+          "measuredCmApprox": 5.3
+        },
+        {
+          "object": "leivos",
+          "axis": "width",
+          "boundsPx": [
+            444,
+            948,
+            469,
+            969
+          ],
+          "targetCmApprox": [
+            7,
+            8
+          ],
+          "measuredCmApprox": 7.3
+        },
+        {
+          "object": "kakku kuvun alla",
+          "axis": "width",
+          "boundsPx": [
+            887,
+            975,
+            957,
+            1008
+          ],
+          "targetCmApprox": [
+            22,
+            25
+          ],
+          "measuredCmApprox": 20.5
+        }
+      ],
+      "visualQA": "Patongit noin 63 cm, kakkuteline noin 31 cm, macaron noin 5 cm ja leivos noin 7 cm. Kakku noin 20,5 cm ja jää hieman 22–25 cm:n tavoitteesta. Esineryhmien välissä läpinäkyvää tilaa.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        120,
+        802,
+        1381,
+        1024
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 0,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-leipomo-2.png",
+      "bytes": 855338,
+      "sha256": "9fbec513245fd9d0b5200a6b9616586cd4dbf5e82aae1a6acbc7a98c80d47ada",
+      "attemptCount": 3
+    },
+    {
+      "taskNumber": 2849,
+      "kind": "valikerros",
+      "item": "kirjakauppa",
+      "attempt": 1,
+      "objectMeasurementsPx": [
+        {
+          "object": "suljettu kirja telineessä",
+          "axis": "height",
+          "boundsPx": [
+            867,
+            904,
+            980,
+            987
+          ],
+          "targetCmApprox": [
+            20,
+            25
+          ],
+          "measuredCmApprox": 24.3
+        },
+        {
+          "object": "avoin kirja telineessä",
+          "axis": "height",
+          "boundsPx": [
+            313,
+            907,
+            441,
+            989
+          ],
+          "targetCmApprox": [
+            20,
+            25
+          ],
+          "measuredCmApprox": 24.0
+        },
+        {
+          "object": "kirjapino",
+          "axis": "height",
+          "boundsPx": [
+            71,
+            934,
+            190,
+            1021
+          ],
+          "targetCmMax": 30,
+          "measuredCmApprox": 25.5
+        },
+        {
+          "object": "maapallo jalustoineen",
+          "axis": "height",
+          "boundsPx": [
+            481,
+            895,
+            560,
+            1020
+          ],
+          "targetCmApprox": [
+            30,
+            35
+          ],
+          "measuredCmApprox": 36.6
+        },
+        {
+          "object": "messinkilamppu",
+          "axis": "height",
+          "boundsPx": [
+            1308,
+            846,
+            1424,
+            1020
+          ],
+          "targetCmApprox": [
+            45,
+            50
+          ],
+          "measuredCmApprox": 51.0
+        }
+      ],
+      "visualQA": "Kirjat noin 24 cm ja pinot noin 25 cm. Maapallo noin 37 cm ja lamppu noin 51 cm. Ylempi puolisko visuaalisesti tyhjä, esineryhmien välissä läpinäkyvää tilaa.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        70,
+        845,
+        1425,
+        1024
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 0,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-kirjakauppa-2.png",
+      "bytes": 1102114,
+      "sha256": "8bad7a0b740513c44887c6f92bbf2b465485a0bc02d18d9efd6c2ccfa088d4ef",
+      "attemptCount": 2
+    }
+  ],
+  "engineTest": "Lavastajan tarkistus odottaa",
+  "kkApproval": "odottaa"
+}
