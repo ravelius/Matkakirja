@@ -16,6 +16,7 @@ SÄÄNNÖT:
 11. Peli ei ole kaupallista kuvaamista: kulttuuriperintölakien kuvaus- ja maksuehdot (esimerkiksi Italia, Espanja, Portugali, Slovenia) eivät estä omia kohdemalleja eivätkä kameran suuntaa. Kreikka on poikkeus: valtion muistomerkeistä ja museoesineistä ei lisätä uusia valokuvia, ja myymäläalueen rajaus on kortissa lisenssit-ja-lataukset. [R-11.8] [R-11.10]
 12. App Storen ja somen mainoskuvissa ei ole Kreikan valtion muistomerkkejä, Ranskan kansallisia domaaneja eikä Eiffelin yövaloa. [R-11.10]
 13. Ennen App Store -julkaisua juristi arvioi Kreikan maksun ja Ranskan domaanien opetusvapautuksen; siihen asti nykyisiä kuvia ei poisteta. Juristin tilaa omistaja. [R-11.10]
+14. Pinnat generoidaan vain kaupallisen käytön sallivilla malleilla. [R-2.95]
 
 EI VIKA:
 - Suojatun rakennuksen paikalla on laatikko tai neutraali massa.
