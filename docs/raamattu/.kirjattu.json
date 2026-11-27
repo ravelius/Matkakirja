@@ -4,8 +4,8 @@
   "aika": "2026-11-27T14:53:28.070Z"
  },
  "AIHEET.md": {
-  "sha": "cf7142fcdd1f36e6",
-  "aika": "2026-11-27T14:54:56.478Z"
+  "sha": "3365d38f366cbe52",
+  "aika": "2026-11-27T14:55:00.881Z"
  },
  "KIRJASTOT.md": {
   "sha": "f5cc864052d0d685",
@@ -274,5 +274,9 @@
  "aiheet/kehittajatila.md": {
   "sha": "012e5512484c6c3a",
   "aika": "2026-11-24T10:19:48.280Z"
+ },
+ "aiheet/kadun-ihmiset.md": {
+  "sha": "841b31a9da7b555e",
+  "aika": "2026-11-27T14:55:00.881Z"
  }
 }
