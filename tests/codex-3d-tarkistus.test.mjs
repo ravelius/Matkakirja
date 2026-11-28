@@ -223,3 +223,16 @@ test('ELÄIN toimituksessa: .md-rivi, MANIFEST.json tyyppi "eläin" tai koko toi
   assert.ok(r.huomiot.some((x) => /livia\.glb: tunnettu eläinmalli \(lintu\)/.test(x)));
   sisaltaa(T['c.glb'].virheet, 'korkeus');                                                        // muut ennallaan
 });
+
+test('lähde-.blend: toimitus/-kansion ulkopuolella HUOM, sisällä VIRHE (KK 28.11. 13.42)', () => {
+  const d = mkdtempSync(join(tmpdir(), 'codex3d-blend-'));
+  mkdirSync(join(d, 'toimitus'));
+  writeFileSync(join(d, 'livia.blend'), 'x'); writeFileSync(join(d, 'toimitus', 'KAYTTO.md'), '# k\n');
+  let r = tarkistaToimitus(d);
+  assert.ok(!r.virheet.some((v) => /livia\.blend/.test(v)), r.virheet.join('; '));
+  assert.ok(r.huomiot.some((h) => /livia\.blend: lähde-\.blend/.test(h)));
+  writeFileSync(join(d, 'toimitus', 'sisalla.blend'), 'x');
+  r = tarkistaToimitus(d); sisaltaa(r.virheet, 'toimitus/sisalla.blend');
+  const e = mkdtempSync(join(tmpdir(), 'codex3d-blend2-')); writeFileSync(join(e, 'malli.blend'), 'x');   // ei toimitus/-kansiota: ennallaan
+  sisaltaa(tarkistaToimitus(e).virheet, 'malli.blend');
+});
