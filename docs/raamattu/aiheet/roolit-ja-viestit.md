@@ -18,7 +18,7 @@ SÄÄNNÖT:
 13. Ennen isoa erää katso muiden haarat. [R-7.28]
 14. PT harkitsee, ei sovella sokeasti; käskyssä ehdon lähde; PT:n oma ehto puretaan, jos se estää omistajan sanat. [R-7.35] [R-9.5]
 15. Työtä ei lykätä kellon mukaan; odotus on tapahtuma. HEREILLÄ ≤ 3 tekijää, nousujärjestys tila-nyt.md; ajoa odottava lepää ja herää vain omaan tulokseen tai korjattavaan. Omistajan pysäytys: kesken omaan haaraan, lepo hänen sanaansa. [P-261116-28] [P-261119-36] [P-261125-1] [P-261125-12]
-16. Kehitys pysyy tässä systeemissä, siirrosta päättää omistaja: päivän projektikokeilu vaihdon jälkeen, paluu aina auki. [P-261128-22] [P-261128-23] [P-261128-24]
+16. Kehitys pysyy tässä systeemissä, siirrosta päättää omistaja; projektikokeilu peruttu, vanha jatkaa. [P-261128-22] [P-261128-23] [P-261128-24] [P-261128-29]
 
 EI VIKA:
 - Rooli ei kuittaa viestiä.
