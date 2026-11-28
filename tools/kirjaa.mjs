@@ -65,6 +65,10 @@ const git = (...a) => execFileSync('git', ['-C', JUURI, ...a], { encoding: 'utf8
 const nyt = new Date();
 const pvm = (d) => `${d.getDate()}.${d.getMonth() + 1}.${d.getFullYear()}`;
 const kuolema = (viesti) => { console.error(viesti); process.exit(2); };
+// Työkalut ajetaan mainin versiosta (KK:N PÄÄTÖS 22.11. 23.50): kotikansio kelataan origin/mainiin (enintään 5 min välein,
+// ei koskaan kaada kirjaa-komentoa; este → PT:n ketjulokiin "PT-nippu MAIN-FF virhe").
+const KELAUS = join(KOTI, 'tools/main-ajan-tasalle.sh');
+if (existsSync(KELAUS)) try { execFileSync('zsh', [KELAUS, '--hiljaa', '--vali', '5'], { stdio: ['ignore', 'ignore', 'inherit'], timeout: 20000 }); } catch {}
 
 function luettelo() {
   const j = JSON.parse(lue(join(R, 'aiheet.json')) || '{"aiheet":[]}');
