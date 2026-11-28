@@ -20,7 +20,12 @@ POSTIVAHTI HILJAA (KK 22.11. 06.48; yö 01.51–06.45 seisoi, kun Postivahti ei 
 kun Postivahdin sessio puuttuu, on ollut levossa vähintään PV_HILJAA_MIN minuuttia tai ei ole noussut
 PV_NOLLAUS_MIN minuutissa nollauksesta (sessionId vaihtui). Toistuu enintään PV_VALI välein. PT herättää Postivahdin.
 
-Käyttö: python3 -u /Users/Shared/Claude/hooks/odottajat-vahti.py [--kerran | --tyhjat]
+KESKEN-TEHTÄVÄ (KK 28.11. 02.04; LAV ja NUI seisoivat 3 h tehtävä kesken): rooli levossa >= KESKEN_TEHTAVA_MIN minuuttia ja sen
+uusimmasta tehtäväkansiosta (tehtavat/*-<pääte>, TEHTAVA.md:n aika) puuttuu PALAUTUS.md → rivi KESKEN-TEHTAVA|<rooli>|<min>|<kansio>
+ja ILMOITUS KK:n postiin (kk-rivi.zsh PT ILMOITUS … --polku TEHTAVA.md), kerran samaa lepoa ja tehtävää kohden.
+
+Käyttö: python3 -u /Users/Shared/Claude/hooks/odottajat-vahti.py [--kerran | --tyhjat | --kesken]
+  --kesken: tulosta nyt kesken jääneet (kuiva ajo, ei kk-riviä) ja lopeta
   --tyhjat: tulosta nyt tyhjäkäynnillä olevat roolit kerran (ei tilamuutosta) ja lopeta
 """
 import glob
@@ -162,7 +167,93 @@ def ilmoita_postivahti(nyt, hetki):
     kirjoita_json(PV_TILA, tila)
 
 
+ETA = "/Users/Shared/Claude/julkaisija-tyokalut/apu/etaohjaus-tila.py"   # S-03 (JU 27.11. Muisti pala 8; PT kytki)
+
+
+def ilmoita_etaohjaus(nahty):
+    import subprocess
+    try:
+        o = subprocess.run([sys.executable, "-I", ETA], capture_output=True, text=True, timeout=60).stdout
+    except Exception:
+        return
+    tp = "/Users/Shared/Claude/hooks/.etaohjaus-nahty.json"   # sama rivi enintään kerran 6 h:ssa, myös vahdin uudelleenkäynnistyksen yli
+    vanha = lue_json(tp) or {}
+    nyt = time.time()
+    vanha = {k: v for k, v in vanha.items() if nyt - v < 6 * 3600}
+    for r in o.splitlines():
+        if r.startswith("ETÄOHJAUS POIS, ") and r not in nahty and r not in vanha:
+            nahty.add(r); vanha[r] = nyt
+            print("ETÄOHJAUS-POIS|" + r[len("ETÄOHJAUS POIS, "):], flush=True)
+    kirjoita_json(tp, vanha)
+
+
+KESKEN_TEHTAVA_MIN = 60   # KK 28.11. 02.04: LAV 22.57–02.03 ja NUI 22.25–02.03 seisoivat TEHTAVA.md ilman PALAUTUS.md:tä
+KESKEN_TILA = "/Users/Shared/Claude/hooks/.kesken-tehtava-tila.json"
+TEHTAVAT = "/Users/Shared/Claude/Matkakirja-fable/scratchpad/keskustelukanava/tehtavat"
+KK_RIVI = "/Users/Shared/Claude/julkaisija-tyokalut/kk-rivi.zsh"
+ROOLIN_PAATE = {"Karttaseppä": "ks", "Lavastaja": "lav", "Natiivi-UI": "nui", "Pelikoodari": "pk", "Valoseppä": "vs",
+                "Natiiviseppä": "ns", "Sisältökirjuri": "sk", "Julkaisija": "ju", "Korttelirakentaja": "kr",
+                "Äänittäjä": "aa", "Nähtävyysrakentaja": "nr"}
+
+
+def uusin_tehtava(paate):
+    """Roolin uusin tehtäväkansio (TEHTAVA.md:n muokkausaika) tai None."""
+    paras = None
+    for k in glob.glob(os.path.join(TEHTAVAT, "*-" + paate)):
+        t = os.path.join(k, "TEHTAVA.md")
+        try:
+            m = os.path.getmtime(t)
+        except OSError:
+            continue
+        if paras is None or m > paras[0]:
+            paras = (m, k)
+    return paras[1] if paras else None
+
+
+def keskeneraiset(nyt, hetki):
+    """[(rooli, minuutit, alkoi HH.MM, kansio, idle-alku)]: levossa >= KESKEN_TEHTAVA_MIN ja uusimmasta tehtävästä puuttuu PALAUTUS.md."""
+    tulos = []
+    for d in nyt.values():
+        r = rooli(d.get("name"))
+        paate = ROOLIN_PAATE.get(r)
+        if not paate or str(d.get("status", "")) != "idle":
+            continue
+        alku = (d.get("statusUpdatedAt") or 0) / 1000.0
+        minuutit = int((hetki - alku) / 60) if alku else 0
+        if minuutit < KESKEN_TEHTAVA_MIN:
+            continue
+        k = uusin_tehtava(paate)
+        if k and not os.path.exists(os.path.join(k, "PALAUTUS.md")):
+            tulos.append((r, minuutit, time.strftime("%H.%M", time.localtime(alku)), k, alku))
+    return tulos
+
+
+def ilmoita_kesken(nyt, hetki, laheta=True):
+    import subprocess
+    tila = lue_json(KESKEN_TILA)
+    muuttui = False
+    for r, minuutit, alkoi, k, alku in keskeneraiset(nyt, hetki):
+        avain = r + "|" + os.path.basename(k)
+        if tila.get(avain) == alku:   # sama lepo, sama tehtävä: kerran
+            continue
+        teksti = "%s levossa %d min (klo %s alkaen), uusin tehtävä %s ilman PALAUTUS.md:tä" % (r, minuutit, alkoi, os.path.basename(k))
+        print("KESKEN-TEHTAVA|%s|%d min|%s" % (r, minuutit, os.path.basename(k)), flush=True)
+        if laheta:
+            try:
+                subprocess.run(["zsh", KK_RIVI, "PT", "ILMOITUS", teksti, "--polku", os.path.join(k, "TEHTAVA.md")],
+                               capture_output=True, text=True, timeout=60)
+            except Exception:
+                continue
+            tila[avain] = alku
+            muuttui = True
+    if muuttui:
+        kirjoita_json(KESKEN_TILA, tila)
+
+
 def main():
+    if "--kesken" in sys.argv:   # kuiva ajo: tulostaa, ei lähetä kk-riviä
+        ilmoita_kesken(lue(), time.time(), laheta=False)
+        return
     if "--tyhjat" in sys.argv:
         for r, minuutit, alkoi in tyhjat(lue(), time.time()):
             print("TYHJÄKÄYNTI|%s|%d min|levossa klo %s" % (r, minuutit, alkoi))
@@ -175,13 +266,18 @@ def main():
     if kerran:
         return
     seuraava_tyhja = 0.0
+    seuraava_eta, eta_nahty = 0.0, set()
     while True:
         nyt = lue()
         hetki = time.time()
         if hetki >= seuraava_tyhja:
             ilmoita_tyhjat(nyt, hetki)
             ilmoita_postivahti(nyt, hetki)
+            ilmoita_kesken(nyt, hetki)
             seuraava_tyhja = hetki + 60
+        if hetki >= seuraava_eta:
+            ilmoita_etaohjaus(eta_nahty)
+            seuraava_eta = hetki + 600
         for sid, d in nyt.items():
             if not odottaa(d) or sid in ilmoitetut:
                 continue

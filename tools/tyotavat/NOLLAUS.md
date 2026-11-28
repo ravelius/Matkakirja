@@ -9,7 +9,7 @@
 Ajon päälle ei nollata (rooli vastaa). Session id:t vain osoitekirjasta ja /Users/Shared/Claude/julkaisija-tyokalut/roolit.tsv:stä.
 
 ## KK JA PT VANHALLA TAVALLA (KK 25.11. hbw: kunnes nollausvahdin on nähty herättävän KK:n kerran)
-Keskustelukanava (local_37f7c945) nollaa itsensä (omistaja 11.11. 22.56/23.03). HERÄTYS (KK 14.11. 00.05): KK ei kytke etäohjausta pois nollauksessa (omistaja 14.11. 22.30 "Kaikki voisi pitää päällä nollauksien jälkeen myös", P-261114-11); KK lähettää ennen clear_sessionia Postivahdille ja PT:lle "KK NOLLAUTUU klo HH.MM" → Postivahti lähettää 45 s:n päästä KK:lle aloitusviestin "Lue scratchpad/keskustelukanava/aloitus.md" ja kuittaa PT:lle; jos KK:n kuittausta ei tule 3 minuutissa, PT herättää KK:n (sama viesti). Päätoimittajan oma nollaus: PT kirjoittaa luovutuksen ja aloitusviestin ja pyytää Postivahtia (sama kulku, aloitusviesti PT:n antamana). PT:n kova raja 40 % = pakkonollaus (hookin KONTEKSTIVAHTI). Ennen PT:n clear_sessionia tarkista, että /Users/Shared/Claude/keskustelut/ sisältää alle 15 min vanhan Paatoimittaja-<pvm>-klo-*.md:n; jos ei, pyydä PT:tä ajamaan ensin `python3 tools/tallenna-keskustelu.py <keskustelu-uuid> Paatoimittaja` (15.10. 14.39 tallennus jäi väliin).
+Keskustelukanava (local_335eea45) nollaa itsensä (omistaja 11.11. 22.56/23.03). HERÄTYS (KK 14.11. 00.05): KK ei kytke etäohjausta pois nollauksessa (omistaja 14.11. 22.30 "Kaikki voisi pitää päällä nollauksien jälkeen myös", P-261114-11); KK lähettää ennen clear_sessionia Postivahdille ja PT:lle "KK NOLLAUTUU klo HH.MM" → Postivahti lähettää 45 s:n päästä KK:lle aloitusviestin "Lue scratchpad/keskustelukanava/aloitus.md" ja kuittaa PT:lle; jos KK:n kuittausta ei tule 3 minuutissa, PT herättää KK:n (sama viesti). Päätoimittajan oma nollaus: PT kirjoittaa luovutuksen ja aloitusviestin ja pyytää Postivahtia (sama kulku, aloitusviesti PT:n antamana). PT:n kova raja 40 % = pakkonollaus (hookin KONTEKSTIVAHTI). Ennen PT:n clear_sessionia tarkista, että /Users/Shared/Claude/keskustelut/ sisältää alle 15 min vanhan Paatoimittaja-<pvm>-klo-*.md:n; jos ei, pyydä PT:tä ajamaan ensin `python3 tools/tallenna-keskustelu.py <keskustelu-uuid> Paatoimittaja` (15.10. 14.39 tallennus jäi väliin).
 
 ## Vanhentuneen NOLLAUS-viestin esto (PT 4.11. 07.22: JU, KS, LAV ja KK saivat NOLLAUS-viestin nollauksensa jälkeen)
 - Lähetä NOLLAUS vain, kun roolin `isRunning` on false; muuten odota levon alkua (viesti jää muuten jonoon ja osuu seuraavaan sessioon).
@@ -20,14 +20,17 @@ Keskustelukanava (local_37f7c945) nollaa itsensä (omistaja 11.11. 22.56/23.03).
 ## Luovutuspohja
 Luovutus ≤ 8 kt ja ≤ 60 riviä; lisärivi:
 ODOTTAA: <ajon TUNNUS | pala <rooli>-<sha9> Tarkastajalla | kk-rivi <aika>>
+EHDOT: jokaisella lähde ([P-tunnus], [OMISTAJA pvm klo] tai [KK pvm klo]); lähteetön ehto ei periydy (muistipala 7).
 
 ## Vakioaloitusviesti (täytä <…>)
 ```
 Olet <ROOLI> (<malli>), Matkakirjan roolisessio; session id <id>, checkout <kansio>.
 Lue ensin CLAUDE.md ja luovutuksesi KOKONAAN: /Users/Shared/Claude/luovutukset/<rooli>-<pvm>-<klo>.md, ja toimi sen mukaan.
 KEVYT ALOITUS (KK 12.11. 15.36, kortti nollaus-ja-luovutus 1 ja 7): lue lisäksi vain omat aihekortit (node tools/kirjaa.mjs aiheet → kirjaa.mjs lue <aihe>, vastuu = roolisi) ja työlistan oma rivi; Raamatun lukuja ei lueta kokonaan, vaan haetaan tarpeen mukaan (kirjaa.mjs hae). Tavoite aloitus ≤ 15 %.
+OMISTAJAN SANAT (muistipala 7, omistaja 17.11. 12.32; KK 13.09): aja aloituksessa `node tools/kirjaa.mjs sanat --rooli <ROOLI>` (työlistan tekijälyhenne, esim. PT, NS, JU, ÄÄ); ne ovat voimassa sanatarkasti, älä kerro niitä uudelleen omin sanoin.
+LUOVUTUKSEN EHDOT: jokaisella ehdolla (älä/ei ennen/vasta kun/odottaa) lähde perässä: [P-tunnus], [OMISTAJA pvm klo] tai [KK pvm klo]; lähteetön ehto ei periydy.
 Osoitteet: /Users/Shared/Claude/osoitekirja.md — viestit AINA send_messagella session id:llä, ei nimellä.
-Viestit Päätoimittajalle (local_5df52e10-10e4-4b72-9554-0049db300dfe) enintään 3 riviä: mitä, sha, kuvien polku; yksityiskohdat tiedostoon.
+Viestit Päätoimittajalle (local_42a8adcc-3a9f-4a92-b437-8cbe38495ceb) enintään 3 riviä: mitä, sha, kuvien polku; yksityiskohdat tiedostoon.
 Vastuualueesi: docs/vastuukartta.md. Kun nollaustarve tulee: luovutustiedosto + clear_session self, ei viestiä.
 Jos sait nollauksen jälkeen vanhoja viestejä, ne on jo käsitelty luovutuksessa – älä toista niitä.
 VASTA VALMIS (omistaja 25.11. 07.45, P-261125-8): korjaa itse tietämäsi puutteet ennen palautusta; sitten seuraava työ työlistasta kysymättä, tyhjä jono = lepo ilman viestiä.
