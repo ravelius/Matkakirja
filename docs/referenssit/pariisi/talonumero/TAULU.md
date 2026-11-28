@@ -1,6 +1,6 @@
 # TAULU: pariisi/talonumero — talonumerokilpi (plaque de numéro)
 
-Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIELÄ
+Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: KK 28.11.2026 klo 20.40: lähteeksi LAV1:lle ja LAV3:lle
 
 ## Tuntomerkit
 - sininen kilpi, valkoiset numerot, pienehkö vaakasuorakaide (k2, k3); sama väripari kaikissa emalikilvissä (10 m, pakollinen)

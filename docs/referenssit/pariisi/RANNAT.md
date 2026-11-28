@@ -1,6 +1,6 @@
 # Pariisin Seinen rannat: referenssitaulut (SK2, 28.11.2026)
 
-Tilaajat: KS1 (ranta kokonaiseksi), LAV2 (rantakirjaston osa-arkit). Taulut odottavat KK:n hyväksyntää (`hyvaksytty: null`).
+Tilaajat: KS1 (ranta kokonaiseksi), LAV2 (rantakirjaston osa-arkit). KK hyväksyi viisi taulua 28.11.2026 klo 20.55; `ranta-portaat`: tavoite on vain k1, terävä portaiden lähikuva (rajaus vähintään 800 px) lisätään latausajon jälkeen.
 
 ## Kolme jaksoa
 

@@ -1,6 +1,6 @@
 # TAULU: pariisi/ikkunakalteri — alakerran ikkunakalteri ja -kaide
 
-Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIELÄ
+Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: KK 28.11.2026 klo 20.40: lähteeksi LAV1:lle ja LAV3:lle
 
 ## Tuntomerkit
 - musta tai tummanvihreä rautaristikko ikkuna-aukon edessä (k1, k2) (10 m, pakollinen)

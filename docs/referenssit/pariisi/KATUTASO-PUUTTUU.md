@@ -25,6 +25,11 @@ Kilvet: `Kadunnimikyltti` ja `Talonnumero` ovat pelissä tyhjiä levyjä; taulut
 Kesken: `kaivonkansi`, `ulkomyyntihylly` ja `rullakaihdin` ovat alle 3 kuvaa. Lisäkuvien ja kilpien lähikuvien lataus keskeytyi 28.11.
 klo 20.30 (HTTP 429); jatko aikaisintaan 29.11. klo 08.
 
+## Hyväksyntä (KK 28.11.2026 klo 20.40)
+
+Vähintään 3 kuvan taulut on hyväksytty LAV1:n ja LAV3:n lähteiksi. `kaivonkansi`, `ulkomyyntihylly`, `rullakaihdin` ja ilmajohdot eivät mene
+tehtäviin ennen kuin jokaisessa on vähintään 3 kuvaa.
+
 ## Kilpien kirjasin (hyväksytty: KK 28.11.2026 klo 20.34; ei vielä ladattu)
 
 Lisenssi SIL OFL 1.1 (pysyvä latauslupa, kortti lisenssit-ja-lataukset 1). Lähde github.com/google/fonts, kansiot `ofl/barlowcondensed` ja

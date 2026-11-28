@@ -1,6 +1,6 @@
 # TAULU: pariisi/ranta-portaat — portaat rantakadulta alalaiturille
 
-Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: EI VIELÄ
+Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: KK 28.11.2026 klo 20.55: KS1:n ja LAV2:n tavoitekuva; mitat arvioina merkittyinä; TAVOITE VAIN k1 (k2 ja k3 eivät, kunnes terävä lähikuva on lisätty)
 
 ## Tuntomerkit
 - suora kiviporras muurin suuntaisesti: nousee muurin kylkeä pitkin yhtenä juoksuna (k1 rajaus, k3) (30 m, pakollinen)

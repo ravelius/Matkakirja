@@ -1,6 +1,6 @@
 # TAULU: pariisi/ranta-puurivi — laiturin ja rantakadun puurivi
 
-Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: EI VIELÄ
+Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: KK 28.11.2026 klo 20.55: KS1:n ja LAV2:n tavoitekuva; mitat arvioina merkittyinä
 
 ## Tuntomerkit
 - korkeat kapeat pylväspoppelit tasavälisenä rivinä alalaiturilla muurin edessä, latvat yltävät yli kaiteen (k1) (30 m, pakollinen)
