@@ -13,7 +13,7 @@ RAJA_S = 12 * 3600
 BOTTI_RAJA_S = 2 * 3600          # linnan botin ajot (linna tauolla 17.05): koskematon 2 h
 MIN_TAVUT = 5 * 2**20            # alle 5 Mt jää paikalleen
 EI_KOSKAAN = ('venv-', 'kaannospalvelu', '/tyokalut', 'Matkakirja-proto', 'natiiviseppa-tyokalut',
-              'SIIRRETTY.txt', 'ALA-POISTA', '.DS_Store')
+              'SIIRRETTY.txt', 'ALA-POISTA', '.DS_Store', 'unity-b')
 APP_MERKIT = ('-app', 'app-', 'juna-', '-mac-tf-', '.app')
 nyt = time.time()
 
@@ -57,10 +57,24 @@ def laske(polku):
     return n, koko
 
 
+# PT 28.11. 14.34: unity-b11 siirtyi T7:lle ja juna 224 punaiseksi (CS0006): kääntäjä ei lue T7:ää. Kansiota, johon
+# /Users/Shared/Claude/unity/-kansion linkki osoittaa (Unity-kirjastot, editorit), ei siirretä.
+def suojatut(kansio='/Users/Shared/Claude/unity'):
+    s = []
+    for n in os.listdir(kansio) if os.path.isdir(kansio) else []:
+        l = os.path.join(kansio, n)
+        if os.path.islink(l):
+            s.append(os.path.normpath(os.path.join(kansio, os.readlink(l))))
+    return s
+
+
 def valitse():
+    suoja = suojatut()
     for x in json.load(open(KARTOITUS)):
         p, r, botti = x['polku'], x['ryhma'], 'botti-pelaa' in x['polku']
         if x['linkki'] or any(e in p for e in EI_KOSKAAN) or x['gt'] * 2**30 < MIN_TAVUT:
+            continue
+        if any(t == p or t.startswith(p.rstrip('/') + '/') or p.startswith(t.rstrip('/') + '/') for t in suoja):
             continue
         if r == 'checkout' and not p.endswith('Matkakirja-mallinseppa'):
             continue
