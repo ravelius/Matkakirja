@@ -2,7 +2,7 @@
 Omistajan kortti KK:ssa 19.10.2026 klo 18.5x: "Kyllä, nyt ja joka yö (Suositus)".
 Käyttö: python3 -I siirra_t7.py --koe | --aja
 Ei koske linkkeihin (rmtree ei koskaan linkin läpi), muiden käyttäjien kansioihin, venveihin,
-käännöspalveluun, työkaluihin eikä Unity-projekteihin. Appikopiot siirretään ilman linkkiä."""
+käännöspalveluun, työkaluihin, Unity-projekteihin eikä testien lukemiin _tyo-polkuihin. Appikopiot siirretään ilman linkkiä."""
 import os, sys, json, time, shutil, subprocess
 
 TAALLA = '/Users/Shared/Claude/_levy'; os.makedirs(TAALLA, exist_ok=True)
@@ -68,8 +68,29 @@ def suojatut(kansio='/Users/Shared/Claude/unity'):
     return s
 
 
+# PT 28.11. 15.52: puut-20261010 siirtyi T7:lle ja Linssit-testit ohittivat sen (UnauthorizedAccessException; testit eivät lue
+# T7:ää, TCC). Testien ja pelikoodin lähteissä kirjaimellisesti mainittua proto-3d/_tyo/<rooli>/<kansio>-polkua ei siirretä.
+LUETTAVAT_LAHTEET = (P + '/Matkakirja-proto/Linssit-testit', P + '/Matkakirja-proto/Assets/Matkakirja')
+
+
+def testien_polut(lahteet=LUETTAVAT_LAHTEET):
+    import re
+    malli = re.compile(r'_tyo/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+')
+    s = set()
+    for juuri in lahteet:
+        for kansio, _, tiedostot in os.walk(juuri):
+            for t in tiedostot:
+                if t.endswith(('.cs', '.json', '.sh', '.py')):
+                    try:
+                        with open(os.path.join(kansio, t), encoding='utf-8', errors='ignore') as f:
+                            s.update(P + '/' + m for m in malli.findall(f.read()))
+                    except OSError:
+                        pass
+    return sorted(s)
+
+
 def valitse():
-    suoja = suojatut()
+    suoja = suojatut() + testien_polut()
     for x in json.load(open(KARTOITUS)):
         p, r, botti = x['polku'], x['ryhma'], 'botti-pelaa' in x['polku']
         if x['linkki'] or any(e in p for e in EI_KOSKAAN) or x['gt'] * 2**30 < MIN_TAVUT:
