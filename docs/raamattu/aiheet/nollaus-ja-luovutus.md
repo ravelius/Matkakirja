@@ -13,9 +13,9 @@ SÄÄNNÖT:
 8. Luovutus ≤ 8 kt: haara, commit, ajot, odottavat päätökset, seuraava askel; ei valmista, peruttua eikä historiaa. [P-261112-9] [R-7.24]
 9. MEMORY.md ≤ 3 kt; Postivahti mittaa, ylitys arkistoon samana päivänä (PT). [P-261112-9] [R-7.22]
 10. Kontekstivahdin muistutus on käsky. Postivahti käskee kovan rajan ylittäneen nollautumaan; PT:llä 40 % on pakkonollaus, ja 20 min ilman luovutusta asian ottaa KK. [R-7.37]
-11. Ei tiivistystä eikä edellisen session jatkamista. [R-7.37]
-12. Raskas lukeminen apulaisella, kuvat ≤ 1000 px. PT nollautuu heti raskaan kertatyön jälkeen. [R-7.37] [P-261109-5]
-13. Puuttuvan roolisession PT luo itse ja irrottaa sen omaksi istunnokseen. [R-12.22]
+11. Ei tiivistystä eikä edellisen jatkamista. [R-7.37]
+12. Lukukomennon tuloste ≤ 4000 merkkiä (| cut -c 1-300 | head); laaja luku Sonnet-apulaiselle, joka palauttaa enintään 25 riviä. Kuvat ≤ 1000 px. PT nollautuu heti raskaan kertatyön jälkeen. [R-7.37] [P-261109-5]
+13. Puuttuvan roolisession PT luo itse ja irrottaa omaksi istunnokseen. [R-12.22]
 
 EI VIKA:
 - Postivahti ei nollaa muita sessioita.
