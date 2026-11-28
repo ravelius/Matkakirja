@@ -87,7 +87,7 @@ Tilauksessa on:
 | Asia | Vaatimus |
 |---|---|
 | Muoto | **GLB (glTF 2.0, binääri)**, kaikki upotettuna: puskurit ja tekstuurit glb:n sisällä, ei ulkoisia tiedostoja **[portti]** |
-| Ei kelpaa | FBX, OBJ, BLEND, erillinen .gltf + .bin, DAE, USDZ **[portti]**; Draco- tai meshopt-pakkaus (pura ennen vientiä) **[portti]** |
+| Ei kelpaa | FBX, OBJ, BLEND (lähde-.blend toimitus/-kansion ulkopuolella = HUOM, KK 28.11. 13.42), erillinen .gltf + .bin, DAE, USDZ **[portti]**; Draco- tai meshopt-pakkaus (pura ennen vientiä) **[portti]** |
 | Nimi | pienet kirjaimet `a–z`, numerot, `-` ja `_`, enintään 48 merkkiä + `.glb`; ei välilyöntejä, ääkkösiä eikä versionumeroa nimessä (versio on kansiossa) **[portti]** |
 | Koko | yksi glb enintään 15 Mt **[portti]** |
 | Vienti Blenderistä | glTF 2.0 -vienti, +Y ylös (oletus), "Apply Modifiers", vain näkyvä kohde; ennen vientiä Ctrl+A → All Transforms |

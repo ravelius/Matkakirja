@@ -249,7 +249,12 @@ export function tarkistaToimitus(kansio, oletus = {}) {
   const glbeja = polut.some((x) => extname(x).toLowerCase() === '.glb');
   if (!mf && glbeja) tulos.virheet.push('SHA256SUMS(.txt) tai MANIFEST.json (files[].sha256) puuttuu');
   else if (!mf) (tulos.huomiot ||= []).push('ei manifestia (SHA256SUMS tai MANIFEST.json): kuvien tiivisteitä ei tarkistettu');
-  for (const p of polut) if (MUUT_3D.has(extname(p).toLowerCase())) tulos.virheet.push(`${p}: muoto ${extname(p)} ei kelpaa, vain .glb`);
+  // KK:N PÄÄTÖS 28.11. 13.42 (Pulu-portti A): Codexin lähde-.blend toimitus/-kansion ulkopuolella = HUOM; toimitus/:n sisällä ennallaan.
+  const toimitusKansio = polut.some((x) => x.startsWith('toimitus/'));
+  for (const p of polut) if (MUUT_3D.has(extname(p).toLowerCase())) {
+    if (toimitusKansio && !p.startsWith('toimitus/') && extname(p).toLowerCase() === '.blend') (tulos.huomiot ||= []).push(`${p}: lähde-.blend toimitus/-kansion ulkopuolella (ei peliin, ei tarkisteta)`);
+    else tulos.virheet.push(`${p}: muoto ${extname(p)} ei kelpaa, vain .glb`);
+  }
   for (const p of polut.filter((x) => extname(x).toLowerCase() === '.glb')) {
     const buf = readFileSync(join(kansio, p)); const o = liike(p); if (oletus.elain && !o.elain) Object.assign(o, { elain: oletus.elain, hahmo: true });
     const tunnettu = RAJAT.tunnetutElaimet[basename(p).toLowerCase()];
