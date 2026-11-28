@@ -1,0 +1,148 @@
+{
+  "taso": "pariisi",
+  "laji": "ranta-puurivi",
+  "nimi": "laiturin ja rantakadun puurivi",
+  "suoja": "vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine",
+  "tuntomerkit": [
+    {
+      "teksti": "korkeat kapeat pylväspoppelit tasavälisenä rivinä alalaiturilla muurin edessä, latvat yltävät yli kaiteen (k1)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "leveälatvaiset isot puut harvemmassa, osa rungoista kallistuu joelle päin (k2); lajia ei erota kuvasta",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "riippapaju yksittäin laiturin kärjessä tai sillan vieressä (k3)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "puun juurella kivireunus tai pyöreä kivikehä laiturissa (k2)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "pylväspoppelin korkeus",
+      "arvo": 20,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava muuri 6,5 m (johdettu); ±35 %; suuruusluokka"
+    },
+    {
+      "nimi": "poppeleiden runkoväli",
+      "arvo": 5.5,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; sama mittakaava; ±40 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "poppelin keltainen lehti, ilta",
+      "srgb": "#624a37",
+      "lahde": "A: otos k1:sta, ruutu x 224, y 534, w 8, h 14; keskiarvo"
+    },
+    {
+      "nimi": "kesälehvästö, ilta",
+      "srgb": "#31443b",
+      "lahde": "A: otos k3:sta, ruutu x 40, y 455, w 26, h 26; keskiarvo"
+    }
+  ],
+  "kuluma": [
+    "syksyllä keltainen tai ruskea lehti, osa oksista paljaina (k1, k2)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "lajit rannoilla pääosin plataani, pylväspoppeli, haapa ja joitakin pajuja",
+      "lahde": "fr.wikipedia \"Rives de la Seine à Paris\" (revid 241120505, haettu 28.11.2026)"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-paris-75001-port-du-louvre-pont-royal-ponton-bat.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Paris 75001 Port du Louvre Pont Royal ponton Batobus 20171112.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_75001_Port_du_Louvre_Pont_Royal_ponton_Batobus_20171112.jpg",
+      "tekija": "Yellowst0ner",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "002b750e3af94169b56511a36620eae84a0ea000dc0d3cea412801318d1a55ef",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 420,
+        "w": 820,
+        "h": 270
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-seine-et-mus-e-du-louvre-paris.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Seine et Musée du Louvre Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Seine_et_Mus%C3%A9e_du_Louvre_Paris.jpg",
+      "tekija": "Wolfgang Moroder",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-28",
+      "sha256": "26db5c44dfffaade6626141744d696b5bf800e82bb9ec95d5c614ada2c64268f",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 330,
+        "y": 270,
+        "w": 620,
+        "h": 230
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 764
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-pont-royal-and-mus-e-d-orsay-paris-10-july-2020.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Pont Royal and Musée d'Orsay, Paris 10 July 2020.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal_and_Mus%C3%A9e_d%27Orsay,_Paris_10_July_2020.jpg",
+      "tekija": "Pierre Blaché from Paris, France",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-28",
+      "sha256": "c3b1e8dfb8b45a9095e7f9cab3e86c0d5070cb0240b2000aaf0b3249700822f2",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 320,
+        "w": 400,
+        "h": 390
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 903
+    }
+  ],
+  "pelipaikka": {
+    "lat": 48.860438,
+    "lon": 2.326945,
+    "suunta": 110,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "jakso A (Port d'Orsay – Pont Royal): piste kortin porraspisteistä, suunta arvio ylävirtaan; tekijä siirtää kameran"
+  },
+  "kortti": {
+    "laji": "ranta-puurivi",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "istutusvälit virallisesta lähteestä"
+  ],
+  "hyvaksytty": null
+}

@@ -1,0 +1,183 @@
+{
+  "taso": "pariisi",
+  "laji": "ranta-rintamuuri",
+  "nimi": "rantamuuri ja rantakadun kaide",
+  "suoja": "vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine",
+  "tuntomerkit": [
+    {
+      "teksti": "korkea, lähes pystysuora vaalea kalkkikivimuuri alalaiturin takana, yhtenäisenä koko jakson (k1, k2, k3)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "ylhäällä paksu umpikaide ulkonevan listan (kordonin) päällä; kaiteen laki on tasainen (k1)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "muuri on vaakakerroksiin ladottu, kivet eri sävyisiä (k1 rajaus)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "muurissa toistuvat suorakaidesyvennykset, joiden alla ulkoneva kivihylly (k1 rajaus; Port d'Orsay)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "juuressa tumma vihertävä kosteus- ja likaraita (k1)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "muunnos: sileä muuri, jossa pieniä ristikkoluukkuja (k2, Louvren puoli)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "rantakadun korkeus Seinen pinnasta",
+      "arvo": 8.0,
+      "yksikko": "m",
+      "lahde": "pelin kortti tyyliperheet/kohteet/pariisi.json rannat.joki_alas (KS 23.–24.11.2026): IGN LiDAR HD 7,5–8,1 m keskustan silloilla (KS 24.11.2026)"
+    },
+    {
+      "nimi": "muurin korkeus alalaiturilta rantakadulle",
+      "arvo": 6.5,
+      "yksikko": "m",
+      "lahde": "JOHDETTU: pelin kortti tyyliperheet/kohteet/pariisi.json rannat.joki_alas (KS 23.–24.11.2026): taso_m 8,0 (IGN LiDAR HD, rantakatu − Seine 7,5–8,1 m) miinus laituri_nosto_m 1,5 (kortin lähtöarvo, ei mittaus); ±1 m"
+    },
+    {
+      "nimi": "kaiteen korkeus listan yläpuolella",
+      "arvo": 0.9,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava jäteastia noin 1,05 m muurin edessä; ±35 %"
+    },
+    {
+      "nimi": "kivikerroksen korkeus",
+      "arvo": 0.45,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; sama mittakaava; ±35 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "muurikivi, ilta-auringon varjossa",
+      "srgb": "#ab9684",
+      "lahde": "A: otos k1:sta, ruutu x 1465, y 355, w 28, h 9; keskiarvo"
+    },
+    {
+      "nimi": "kaide ja lista",
+      "srgb": "#524638",
+      "lahde": "A: otos k1:sta, ruutu x 1503, y 307, w 20, h 8; keskiarvo"
+    },
+    {
+      "nimi": "kosteusraita juuressa",
+      "srgb": "#655a48",
+      "lahde": "A: otos k1:sta, ruutu x 1440, y 366, w 24, h 4; keskiarvo"
+    },
+    {
+      "nimi": "muurikivi matalassa auringossa (Louvren puoli)",
+      "srgb": "#a18753",
+      "lahde": "A: otos k2:sta, ruutu x 290, y 462, w 18, h 10; keskiarvo"
+    }
+  ],
+  "kuluma": [
+    "tummat valumajäljet listan alta",
+    "sammal ja kosteus juuressa (k1)",
+    "paikattuja eri sävyisiä kiviä"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "alalaiturin sisäreunassa koko rantajakson; ylhäällä rantakadun jalkakäytävän reunassa",
+      "lahde": "A: k1–k3"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-musee-d-orsay-and-pont-royal-north-west-view-140.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Musee d'Orsay and Pont Royal, North-West view 140402 1.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Musee_d%27Orsay_and_Pont_Royal,_North-West_view_140402_1.jpg",
+      "tekija": "DXR",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-28",
+      "sha256": "97bd616c51c8532d6bc4bdff9f0f2ddfe8d4e14c97ba537872ac37bc2ac364ab",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 1180,
+        "y": 270,
+        "w": 420,
+        "h": 130
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 464
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-seine-et-mus-e-du-louvre-paris.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Seine et Musée du Louvre Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Seine_et_Mus%C3%A9e_du_Louvre_Paris.jpg",
+      "tekija": "Wolfgang Moroder",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-28",
+      "sha256": "26db5c44dfffaade6626141744d696b5bf800e82bb9ec95d5c614ada2c64268f",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 200,
+        "y": 420,
+        "w": 700,
+        "h": 110
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 764
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-paris-75001-port-du-louvre-pont-royal-ponton-bat.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Paris 75001 Port du Louvre Pont Royal ponton Batobus 20171112.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_75001_Port_du_Louvre_Pont_Royal_ponton_Batobus_20171112.jpg",
+      "tekija": "Yellowst0ner",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "002b750e3af94169b56511a36620eae84a0ea000dc0d3cea412801318d1a55ef",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 430,
+        "w": 820,
+        "h": 270
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    }
+  ],
+  "pelipaikka": {
+    "lat": 48.860438,
+    "lon": 2.326945,
+    "suunta": 110,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "jakso A (Port d'Orsay – Pont Royal): piste kortin porraspisteistä, suunta arvio ylävirtaan; tekijä siirtää kameran"
+  },
+  "kortti": {
+    "laji": "ranta-rintamuuri",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "kaiteen paksuus",
+    "syvennysten väli ja yleisyys muilla jaksoilla"
+  ],
+  "hyvaksytty": null
+}
