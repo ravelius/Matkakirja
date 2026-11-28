@@ -99,6 +99,10 @@ Tilauksessa on:
   kun hahmo katsoo Blenderissä −Y-suuntaan (eteen).
 - **Hahmon pivot jalkojen välissä lattiatasossa:** alin piste y = 0 ± 3 cm, pohjan keskikohta enintään 20 cm origosta **[portti]**.
   Korkeus 0,5–2,5 m **[portti]**. Lepoasento T- tai A-asento.
+- **Eläinhahmo** (PT 28.11.2026 klo 13.17, Pulu-koemalli): todellinen mittakaava lajin pisimmästä sivusta **[portti]**, lintu
+  0,15–0,6 m, muu eläin 0,05–3 m; Mixamo-luita ei vaadita (oma luuranko), luut, leikkeet (idle), kolmiot, jalat ja keskikohta kuten
+  hahmolla. Merkintä: MANIFEST.json `files[].tyyppi "eläin"` (+ `laji`), .md-rivi "ELÄIN <tiedosto.glb>: lintu" tai portin
+  `--elain=lintu`. Eläintä ei kytketä peliin ennen Pariisin grafiikkaa (PT 28.11.).
 - **Esineen pivot** pohjan keskellä lattiatasossa (y = 0), ellei tilaus sano muuta. **Maailman osat** (rata, salit) maailman
   koordinaateissa yhteisellä origolla, kuten juoksupelin maailma v4: kaikki saman toimituksen osat asettuvat paikoilleen ilman siirtoa.
 - **Skaala sovellettuna:** juurisolmun skaala 1. Soveltamaton skaala (esim. `MatkakirjaScaleRoot` 1,37) on HUOM **[portti]**: malli

@@ -184,3 +184,35 @@ test('LIIKE toimituksessa: .md-rivi tai MANIFEST.json merkitsee hahmon ja liikke
   assert.deepEqual(T['k4.glb'].virheet, []); assert.equal(T['k4.glb'].tiedot.liike, 'ei liikettä');
   sisaltaa(t.huomiot, 'LIIKE luettu');
 });
+
+test('ELÄIN (PT 28.11. 13.17, Pulu): eläinhahmo todellisessa mittakaavassa lajin pisimmästä sivusta, ei Mixamo-luita', () => {
+  const omat = ['Hips', 'Spine', 'Neck', 'Head', 'beak_upper', 'beak_lower'];
+  const pulu = hahmo({ korkeus: 0.24, luut: omat, animaatiot: ['idle', 'flap'] });            // 0,5 × 0,24 × 0,3 m
+  let r = tarkistaGlb(pulu, 'livia.glb', { elain: 'lintu' });
+  assert.deepEqual(r.virheet, []); assert.equal(r.tiedot.laji, 'lintu'); assert.equal(r.tiedot.luut, omat.length);
+  assert.ok(!r.huomiot.some((h) => h.includes('leveämpi')));
+  sisaltaa(virheet(pulu, 'livia.glb'), 'korkeus');                                                // ilman lippua ihmisen raja
+  sisaltaa(tarkistaGlb(hahmo({ korkeus: 24, luut: omat }), 'livia.glb', { elain: 'lintu' }).virheet, 'pisin sivu');   // senttimetreinä
+  sisaltaa(tarkistaGlb(hahmo({ korkeus: 0.24, y0: -0.12, luut: omat }), 'livia.glb', { elain: 'lintu' }).virheet, 'jalat');
+  sisaltaa(tarkistaGlb(hahmo({ korkeus: 0.24, luut: omat, animaatiot: ['flap'] }), 'livia.glb', { elain: 'lintu' }).virheet, 'idle');
+  r = tarkistaGlb(hahmo({ korkeus: 1.2, luut: omat }), 'hevonen.glb', { elain: 'hirvi' });        // tuntematon laji: yleinen raja + HUOM
+  assert.deepEqual(r.virheet, []); assert.equal(r.tiedot.laji, 'eläin'); sisaltaa(r.huomiot, 'tuntematon');
+  sisaltaa(tarkistaGlb(hahmo({ korkeus: 1.2, luut: omat }), 'iso.glb', { elain: 'lintu' }).virheet, '0.15–0.6');
+});
+
+test('ELÄIN toimituksessa: .md-rivi, MANIFEST.json tyyppi "eläin" tai koko toimituksen oletus', () => {
+  const d = mkdtempSync(join(tmpdir(), 'codex3d-elain-'));
+  const omat = ['Hips', 'Spine', 'Head'];
+  const a = hahmo({ korkeus: 0.24, luut: omat }); const b = hahmo({ korkeus: 0.3, luut: omat }); const c = hahmo({ korkeus: 0.2, luut: omat });
+  for (const [n, x] of [['a.glb', a], ['b.glb', b], ['c.glb', c]]) writeFileSync(join(d, n), x);
+  const h = (x) => createHash('sha256').update(x).digest('hex');
+  writeFileSync(join(d, 'SHA256SUMS'), `${h(a)}  a.glb\n${h(b)}  b.glb\n${h(c)}  c.glb\n`);
+  writeFileSync(join(d, 'KAYTTO.md'), '# Pulu\n- ELÄIN a.glb: lintu\n');
+  writeFileSync(join(d, 'MANIFEST.json'), JSON.stringify({ files: [{ path: 'b.glb', sha256: h(b), tyyppi: 'eläin', laji: 'lintu' }] }));
+  let T = Object.fromEntries(tarkistaToimitus(d).tiedostot.map((x) => [x.nimi, x]));
+  assert.deepEqual(T['a.glb'].virheet, []); assert.equal(T['a.glb'].tiedot.laji, 'lintu');
+  assert.deepEqual(T['b.glb'].virheet, []); assert.equal(T['b.glb'].tiedot.laji, 'lintu');
+  sisaltaa(T['c.glb'].virheet, 'korkeus');                                                        // merkitsemätön: ihmisen raja
+  T = Object.fromEntries(tarkistaToimitus(d, { elain: 'lintu' }).tiedostot.map((x) => [x.nimi, x]));   // --elain=lintu
+  assert.deepEqual(T['c.glb'].virheet, []);
+});
