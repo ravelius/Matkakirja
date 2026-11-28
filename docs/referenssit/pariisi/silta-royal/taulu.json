@@ -1,0 +1,363 @@
+{
+  "taso": "pariisi",
+  "laji": "silta-royal",
+  "nimi": "Pont Royal (Pariisi)",
+  "suoja": "vapaa (1685–89 rakennettu julkinen silta, tekijät Hardouin-Mansart, François Romain ja Jacques Gabriel kuolleet yli 70 v sitten); suojeltu: classé MH 1.5.1939 \"y compris les parapets\" (2 lähdettä: POP/Mérimée PA00086000, haettu 28.11.2026, ja fr.wikipedia-infobox); site inscrit 1975, UNESCO Berges de la Seine (POP)",
+  "tuntomerkit": [
+    {
+      "teksti": "viisi matalaa kaarta, keskeltä kasvaen: keskikaari leveimmin (23,40 m), sen viereiset 22,42 m ja rantakaaret 20,80 m; kaaret ovat litteitä korikaaria, joiden nousu on noin kolmannes jänteestä, ei puoliympyröitä (k1, k2, k5) (PS2 rakenne)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kansi on vaakasuora koko matkalta, kaaret eivät kyhmytä sitä: siluetti on pitkä matala vaakaviiva, jonka alla kaaret ja pilarit toistuvat (k1, k5) (PS2 rakenne)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "umpikaide: yhtenäinen kiviparapetti ilman aukkoja tai palkkeja, leveä tasainen laki; kaiteen linjalla kannen puolella pylväslyhtyjä jonossa (k1, k2) (PS3 pinta ja arkki)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "neljä pilaria nousee vedestä kaarten väliin, ja jokaisen päällä on matala pyramidihattu; kaarten välissä siluetti toistaa kolmiota (k2, k5) (PS2 rakenne)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "vaalea harmaanbeige kalkkikivi, pilarin hattu harmaampi; nokinen tummuminen reunalistan alla ja vedenjuovia kaarten kasvoissa (k2, k4) (PS3 pinta ja arkki)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "pilarin kärki ja hattu: pilarin runko on suorakulmainen laatikko vesirajasta ylös, sen päällä erillinen portaikkomainen pyramidihattu (k4:ssä noin seitsemän kivikerrosta) ja hatun alareunassa ulkoneva lista; hatun huippu tulee reunalistan alareunan tasolle (k2, k4) (PS2 rakenne)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "reunalista (cordon de couronnement): kannen alapuolella koko sillan pituudelta kulkeva ulkoneva kivinauha, jonka yläosa on pyöristetty ja alla pienempi kaulus; erottaa kaarten kasvot parapetista (k2, k4) (PS2 rakenne)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "rengaskivet: kunkin kaaren otsassa kaarta seuraava kivikehä (säteittäin asetetut kiilakivet), jonka saumat erottuvat tympanonin vaakasaumoista; kehän reunalla tummia rautapidikkeitä (k3, k4) (PS2 rakenne)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "avainkivi: ei erotu omana ulkonevana tai koristeltuna kivenä kuvissa k2–k4, vaan kuuluu rengaskivien kehään; avainkiven paksuutta pienennettiin 1852 (fr.wp, mitta ei_tiedeta) (PS2 rakenne)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "tympanonit ja pilarien kasvot: tasaista vaaleaa kalkkikiveä vaakasaumoin, ei koristeita (k3, k4) (PS3 pinta ja arkki)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "pylväslyhty: tumma ohut pylväs ja lasilyhty, jonka päällä on kruunattu päätyosa; seisoo kannen puolella kaiteen linjalla; mallia, väliä ja määrää ei tiedetä (k2) (PS3 pinta ja arkki)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "vaakuna keskikaaren laessa: Ranskan vaakuna (fr.wp: veistetty 1687); ei näy kuvissa k1–k5 (katsottu), joten ulkonäköä ei kuvata (PS4 käsin)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "tulva-asteikko rannan viimeisessä pilarissa: kapea pystyasteikko mustavalkoisin jaoin pilarin kasvoissa vesirajasta ylös, vieressä kaiverrettuja korkeusmerkkejä ja numeroita (k4) (PS4 käsin)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "holvin ladonta alta: tumma, karkea ja kostea alapinta, alareunassa erottuu vaakasaumaisia kivikerroksia; saumauksen tarkkaa kuviota ei erota kuvasta; ei koristeita (k3) (PS3 pinta ja arkki)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "vesirajan kosteusraita: pilarin ja holvin jalassa tumma ruskeanvihreä levä- ja kosteuskaista, jonka yläreuna on epätasainen (k2, k3, k4); raidan korkeutta ei mitata (PS3 pinta ja arkki)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "rautarenkaat: pilarin kasvoissa neljä ruosteista kiinnitysrengasta ja musta nokitahra hatun alla (k4) (PS4 käsin)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "keskikaaren jänne (72 pied)",
+      "arvo": 23.4,
+      "yksikko": "m",
+      "lahde": "1 lähde: fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json): devis 1685, \"5 travées avec une arche centrale de {{unité|72|pieds}} ({{unité|23.40|m}}), arches intermédiaires de {{unité|69|pieds}} ({{unité|22.42|m}}), et arches de rive de {{unité|64|pieds}} ({{unité|20.80|m}})\"; en.wikipedia ei ole toinen lähde; toteutuneissa mitoissa ero voi olla jopa 0,27 m (fr.wp: \"différences qui peuvent atteindre {{unité|0.27|m}}\")",
+      "lahteita": 1
+    },
+    {
+      "nimi": "välikaarten jänne (69 pied, kaksi kaarta)",
+      "arvo": 22.42,
+      "yksikko": "m",
+      "lahde": "1 lähde: fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json): sama lainaus kuin keskikaarella (\"arches intermédiaires de {{unité|69|pieds}} ({{unité|22.42|m}})\")",
+      "lahteita": 1
+    },
+    {
+      "nimi": "rantakaarten jänne (64 pied, kaksi kaarta)",
+      "arvo": 20.8,
+      "yksikko": "m",
+      "lahde": "1 lähde: fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json): sama lainaus kuin keskikaarella (\"arches de rive de {{unité|64|pieds}} ({{unité|20.80|m}})\")",
+      "lahteita": 1
+    },
+    {
+      "nimi": "keskikaaren nousu (24 pied = kolmannes jänteestä)",
+      "arvo": 7.8,
+      "yksikko": "m",
+      "lahde": "1 lähde: fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json): \"Les voûtes sont surbaissées au tiers, soit {{unité|24|pieds}} pour une ouverture de {{unité|72|pieds}}\"; 24 pied = 7,80 m on SK:n muunnos lähteen oman suhteen 72 pied = 23,40 m mukaan (1 pied = 0,325 m); 23,40 / 3 = 7,80",
+      "lahteita": 1
+    },
+    {
+      "nimi": "välikaarten nousu (laskettu jänne / 3)",
+      "arvo": 7.47,
+      "yksikko": "m",
+      "lahde": "1 lähde: laskettu: 22,42 / 3 = 7,47; fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json) sanoo \"surbaissées au tiers\" yleisesti mutta antaa jalkaluvun (24 pied) vain keskikaarelle, joten muiden kaarten nousu on SK:n lasku, ei lähteen luku",
+      "lahteita": 1
+    },
+    {
+      "nimi": "rantakaarten nousu (laskettu jänne / 3)",
+      "arvo": 6.93,
+      "yksikko": "m",
+      "lahde": "1 lähde: laskettu: 20,80 / 3 = 6,93; sama varaus kuin välikaarilla (lähde antaa jalkaluvun vain keskikaarelle)",
+      "lahteita": 1
+    },
+    {
+      "nimi": "pilarin paksuus (14 pied, kaikki neljä pilaria)",
+      "arvo": 4.55,
+      "yksikko": "m",
+      "lahde": "1 lähde: fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json): \"L'épaisseur de toutes les piles est de {{unité|14|pieds}} ({{unité|4.55|m}})\"; lähde sanoo épaisseur ja pilarin/aukon suhteeksi 5, mikä viittaa sillan suuntaiseen paksuuteen (SK:n tulkinta: 22,42 / 4,55 = 4,9 ja 23,40 / 4,55 = 5,1)",
+      "lahteita": 1
+    },
+    {
+      "nimi": "leveys",
+      "arvo": 17,
+      "yksikko": "m",
+      "lahde": "1 lähde: fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json): infobox \" | largeur           = 17\"; en.wikipedia-infobox sanoo myös 17 m (Structurae-viite), mutta Structurae estää haun robots.txt:llä 28.11.2026 eikä Wikipedia ole toinen lähde",
+      "lahteita": 1
+    },
+    {
+      "nimi": "pituus (lähteen ilmoittama; = aukkojen summa, ei koko silta)",
+      "arvo": 110,
+      "yksikko": "m",
+      "lahde": "1 lähde: fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json): infobox \" | longueur          = 110\"; lähde ei kerro mistä kohdasta pituus on mitattu; SK:n lasku: 2 × 20,80 + 2 × 22,42 + 23,40 = 109,84 m, joten 110 m on aukkojen summa pyöristettynä; neljä pilaria 4 × 4,55 = 18,20 m lisäksi antaa 128,04 m (maatukien osuus puuttuu), ks. suunnitelma 28.11.2026 luku 2",
+      "lahteita": 1,
+      "kortti_avain": "pituus_m"
+    },
+    {
+      "nimi": "aukkojen yhteenlaskettu leveys (laskettu)",
+      "arvo": 109.84,
+      "yksikko": "m",
+      "lahde": "1 lähde: laskettu SK:n toimesta kolmesta jänneluvusta (20,80 + 22,42 + 23,40 + 22,42 + 20,80); sama lähde kuin jänteet (fr.wikipedia, haettu 28.11.2026)",
+      "lahteita": 1
+    },
+    {
+      "nimi": "aukkojen lukumäärä",
+      "arvo": 5,
+      "yksikko": "kpl",
+      "lahde": "1 lähde: fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json): \"5 travées avec une arche centrale\"; kuvasta k1 erottuu viisi kaarta (reunimmaiset osin kehyksen leikkaamia), mutta kuvasta laskettu määrä ei ole toinen lähde",
+      "lahteita": 1
+    },
+    {
+      "nimi": "laki veden yllä",
+      "arvo": 10.9,
+      "yksikko": "m",
+      "lahde": "1 lähde: suunnitelma 28.11.2026 taulukko 1 (IGN LiDAR HD; IGN-lukema 11,0 m, suunnitelman arvo 10,9 m); SK ei hakenut IGN:n aineistoa tässä tehtävässä, luku on luettu suunnitelmasta",
+      "lahteita": 1
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "kivi suorassa auringossa (parapetin yläpinta etualalla)",
+      "srgb": "#b1aead",
+      "lahde": "A: otos k2:sta, ruutu x 144, y 864, w 160, h 80 (k2-tiedoston px, 1600 leveä); keskiarvo"
+    },
+    {
+      "nimi": "parapetin laki ja kaiteen kasvo (valaistu)",
+      "srgb": "#dddad9",
+      "lahde": "A: otos k2:sta, ruutu x 64, y 429, w 256, h 29 (vasen etualan parapetti); kirkkain kivipinta kuvassa"
+    },
+    {
+      "nimi": "kivi varjossa (kaarten kasvot ja tympanoni)",
+      "srgb": "#5f6161",
+      "lahde": "A: otos k2:sta, ruutu x 528, y 469, w 176, h 35 (vasemman pilarin ja kaaren yläpuolinen kasvo, ei suoraa aurinkoa)"
+    },
+    {
+      "nimi": "holvin alapinta (syvä varjo)",
+      "srgb": "#2d322f",
+      "lahde": "A: otos k2:sta, ruutu x 419, y 595, w 96, h 56 (vasemman kaaren holvin alapinta)"
+    },
+    {
+      "nimi": "kostea vesiraja (pilarin jalka, kirkas päivä)",
+      "srgb": "#36332d",
+      "lahde": "A: otos k2:sta, ruutu x 784, y 760, w 128, h 29"
+    },
+    {
+      "nimi": "kostea vesiraja (ruskea lieju- ja levävyöhyke, tulvavesi)",
+      "srgb": "#90836b",
+      "lahde": "A: otos k4:stä, ruutu x 320, y 1187, w 480, h 35"
+    },
+    {
+      "nimi": "pilarin runko (tasainen pilvinen valo)",
+      "srgb": "#c4c3c1",
+      "lahde": "A: otos k4:stä, ruutu x 624, y 896, w 176, h 96"
+    },
+    {
+      "nimi": "kaaren otsa ja tympanoni (tasainen pilvinen valo)",
+      "srgb": "#bfbcbe",
+      "lahde": "A: otos k4:stä, ruutu x 896, y 320, w 144, h 128; vertailuksi k2:n varjopuoli #5f6161"
+    },
+    {
+      "nimi": "pilarin hattu (askelmat)",
+      "srgb": "#7f8286",
+      "lahde": "A: otos k4:stä, ruutu x 400, y 419, w 320, h 58; harmaampi kuin pilarin runko"
+    },
+    {
+      "nimi": "lyhdyn pylväs",
+      "srgb": "#3c404a",
+      "lahde": "A: otos k2:sta, ruutu x 654, y 336, w 3, h 56; ohut pylväs sekoittuu taustaan, todellinen väri on tummempi ja tasainen; suuntaa antava"
+    }
+  ],
+  "kuluma": [
+    "nokinen tummuminen reunalistan alla ja vedenjuovia kaarten kasvoissa (k2, k3, k4)",
+    "pilarin yläosassa mustia nokilaikkuja hatun alla (k4)",
+    "vesirajassa tumma ruskeanvihreä levä- ja kosteuskaista (k2, k3, k4)",
+    "hatun askelmilla levää tai sammalta ja värieroja kivien välillä (k4)",
+    "ruosteisia rautarenkaita pilarin kasvoissa (k4: neljä) ja rautapidikkeitä kaarten reunalla (k3, k4)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "Seinen yli Pavillon de Flore -päädyn (Louvre, pohjoisranta) ja rue du Bacin pään (eteläranta) välillä; ylävirrassa Pont du Carrousel, alavirrassa Passerelle Senghor",
+      "lahde": "1 lähde: fr.wikipedia Pont Royal (Paris), kohta Situation et accès; POP/Mérimée antaa vain kunnan (Paris 1er) ja koordinaatin 48.860167, 2.329994 (haettu 28.11.2026)"
+    },
+    {
+      "saanto": "neljä pilaria kaarten välissä vedessä; tulva-asteikko rannan viimeisessä pilarissa kummallakin rannalla",
+      "lahde": "1 lähde: fr.wikipedia (\"une échelle hydrographique … est visible sur la dernière pile de chaque rive\"); k4 näyttää yhden asteikon"
+    },
+    {
+      "saanto": "ylävirta on itä (Seine virtaa idästä länteen; fr.wp: ylävirrassa Pont du Carrousel); k1 on kuvattu alavirran puolelta katse itään (taustalla kupoli (Institut de France, SK:n tulkinta) ja Notre-Damen tornit), ylävirran puolen sivukuvaa ei valittu",
+      "lahde": "A: k1 (Commons-nimi Pont Royal at dawn; tunnistus: viisi matalaa kivikaarta ja pyramidihattuiset pilarit); fr.wp:n sivu on 1 lähde"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-pont-royal-at-dawn.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Pont Royal at dawn.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal_at_dawn.jpg",
+      "tekija": "Ivo Kruusamägi",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "b2d00fd8b06dc99fe5c60ca09b76251954c37ada56956395038cc9eceb140ce2",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": "alavirran puolelta, katse itään (kupoli ja Notre-Damen tornit taustalla)",
+      "leveys": 1600,
+      "korkeus": 1064
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-pont-royal-paris-2-august-2015.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Pont Royal, Paris 2 August 2015.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal,_Paris_2_August_2015.jpg",
+      "tekija": "Norio NAKAYAMA from saitama, japan",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "4a7bb5a1d99fb94e18f8d90c1dd50c9f468bc3736a119c8e47c9e80080c9e22d",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": "pohjoisrannan kannelta, kulma sillan reunaa pitkin; pilarin hatut, reunalista, umpikaide, lyhty",
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-pont-royal-48219613531.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Pont Royal (48219613531).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal_(48219613531).jpg",
+      "tekija": "S. Faric from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "d3c758220c83034227cfd71409c22cf2ebb919708009c9bc8da9e49db8ce9d7e",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": "vesirajan tasolta rannan laiturilta, holvit ja pilarit, mustavalkoinen",
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k4",
+      "tiedosto": "k4-echelles-hydrographiques-pont-royal-paris.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Echelles hydrographiques Pont Royal Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Echelles_hydrographiques_Pont_Royal_Paris.jpg",
+      "tekija": "Jebulon",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-28",
+      "sha256": "2290dc9e0e3a42fa96e583aec34ee7095c41fbd3a7a63ac9191b5c82287dc570",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": "vesirajalta tulva-asteikon pilari, hattu, reunalista, rautarenkaat",
+      "leveys": 1065,
+      "korkeus": 1600
+    },
+    {
+      "id": "k5",
+      "tiedosto": "k5-pont-royal-and-mus-e-d-orsay-paris-10-july-2020.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Pont Royal and Musée d'Orsay, Paris 10 July 2020.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal_and_Mus%C3%A9e_d%27Orsay,_Paris_10_July_2020.jpg",
+      "tekija": "Pierre Blaché from Paris, France",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-28",
+      "sha256": "c3b1e8dfb8b45a9095e7f9cab3e86c0d5070cb0240b2000aaf0b3249700822f2",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": "rannalta illalla, Orsay taustalla, kolme kaarta ja pyramidihatut",
+      "leveys": 1600,
+      "korkeus": 903
+    }
+  ],
+  "pelipaikka": {
+    "lat": 48.860124,
+    "lon": 2.32992,
+    "suunta": 270,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "lat ja lon = sillan keskipiste (KK 28.11.2026 klo 09.01); kuvakulma ylävirran (itäisen) rantalaiturin puolelta, katse länteen (suunta 270) siltaa kohti; laiturin koordinaattia ei lähteessä, tekijä siirtää kameran"
+  },
+  "kortti": null,
+  "ei_tiedeta": [
+    "pituus 110 m: lähde ei sano mitä se mittaa; SK:n lasku antaa aukkojen summaksi 109,84 m ja aukot+neljä pilaria 128,04 m; maatukien pituus ei lähteessä",
+    "kaaren muoto: fr.wikipedia \"voûte en anse de panier à 3 centres\" vs en.wikipedia \"elliptical … en plein cintre\" (ristiriita, en.wp:n sisäinen; faktat-20-siltaa.md luku 4); POP ei kerro muotoa; molemmat nimet jäävät tähän, taulun mitta on nousu kolmannes jänteestä (fr.wp) ja kuvat k1, k2, k5 näyttävät litteät kaaret",
+    "toinen itsenäinen lähde jänteille, pilarille, leveydelle, pituudelle ja nousulle puuttuu: POP/Mérimée PA00086000 (haettu 28.11.2026) ei sisällä mittoja (DIMS ja DESC tyhjiä); Structurae estää ClaudeBotin, Gallica antoi 403, Persée estää polun, monumentum.fr antoi 503, ja paris.fr:n sivut (paris-et-ses-ponts, ponts-romantiques) eivät mainitse Pont Royalia (kielto jätettiin, ei kierretä); kaikki mitat ovat \"1 lähde\", kelpaavat mallin mitaksi eivätkä pelaajalle näkyvään tekstiin (KK 28.11. 09.01)",
+    "kuvasta mitattuja lukuja ei ole: pilarin hatun huipun korkeus, reunalistan korkeus ja kaiteen korkeus puuttuvat lähteestä; viivakuvaa ja px/m-tarkistusta toisella kohteella ei tehty (OPITTU 2), joten ne jäävät ei_tiedeta",
+    "avainkiven ja vaakunan ulkonäkö: kumpaakaan ei erotu kuvissa k1–k5 (katsottu); vaakunan olemassaolo vain fr.wp:ssä (\"on sculpte les armes de France sur l'arche centrale du pont\", 1687); Commons-kuvaa vaakunasta ei löytynyt hauilla \"coat of arms\" ja \"armoiries\"",
+    "lyhdyn malli, väli ja määrä: lähde puuttuu (faktat luku 4 g); kuva k2 näyttää yhden pylväslyhdyn, k1 pieniä pylväitä jonossa",
+    "kaaren alun korkeus veden yllä: ei lähteessä (suunnitelman arvio 1,7–2,2 m on P-luku, ei mitta)",
+    "pelin kalkkikiven väri: aineet/kalkkikivi.png (natiivi, juna-221) on pakattu tekstuuri (kanavien keskiarvot 85/148/128 ja alfa 127), ei suoraa sRGB-väriä, joten rinnakkaisväriä ei annettu; KS/LAV vertaa PS3:ssa pelikuvasta",
+    "värit vain kuvista k2 (kirkas päivä) ja k4 (pilvinen, tulvavesi); k1 usvainen, k3 mustavalkoinen ja k5 iltavalo eivät kelpaa värinäytteeksi",
+    "ylävirran puolen sivukuvaa ei valittu: Wikimedian 429-rajoitus ja pyyntöbudjetti estivät kaikkien ehdokkaiden latauksen (ehdokaslistasta nähtiin 7 kuvaa 50:stä)",
+    "tarkka laiturikoordinaatti ylävirran rantalaiturille (pelaajan paikka): ei lähteessä eikä mitattu; pelipaikka on sillan keskipiste (KK 28.11. 09.01), kameran siirto laiturille tekijän vaihe",
+    "erot, joita PS4 korjaa käsin (K9): vaakuna keskikaaren laessa; tulva-asteikko rannan viimeisessä pilarissa (sekä pilarin rautarenkaat)"
+  ],
+  "hyvaksytty": null,
+  "k9_erot_ps4": [
+    "vaakuna keskikaaren laessa",
+    "tulva-asteikko rannan viimeisessä pilarissa"
+  ]
+}
