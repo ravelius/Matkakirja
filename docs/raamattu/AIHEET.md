@@ -5,7 +5,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
 | maailma-ja-rajaukset | Maailma ja rajaukset | KK | 2.8 kt | 24.11.2026 |
-| aika-ja-ulkoasu | Aika ja ulkoasu | KK | 2.4 kt | 24.11.2026 |
+| aika-ja-ulkoasu | Aika ja ulkoasu | KK | 2.5 kt | 24.11.2026 |
 | kartta-ja-pallo | Kartta ja pallo | KS | 3.0 kt | 12.11.2026 |
 | kartan-merkit-ja-nimet | Kartan merkit ja nimet | KS | 3.0 kt | 18.11.2026 |
 | kaupungit | Kaupungit | KS | 3.0 kt | 24.11.2026 |
