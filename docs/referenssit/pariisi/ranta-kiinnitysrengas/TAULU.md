@@ -1,6 +1,6 @@
 # TAULU: pariisi/ranta-kiinnitysrengas — kiinnitysrengas (anneau d'amarrage)
 
-Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: EI VIELÄ
+Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: KK 28.11.2026 klo 20.55: KS1:n ja LAV2:n tavoitekuva; mitat arvioina merkittyinä
 
 ## Tuntomerkit
 - tumma, paksu rautarengas riippuu muurista yhden silmukkatapin varassa (k1, k2) (3 m, pakollinen)

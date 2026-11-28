@@ -1,6 +1,6 @@
 # TAULU: pariisi/ranta-laituri — alalaituri ja sen reuna
 
-Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: EI VIELÄ
+Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: KK 28.11.2026 klo 20.55: KS1:n ja LAV2:n tavoitekuva; mitat arvioina merkittyinä
 
 ## Tuntomerkit
 - tasainen leveä laituri vesirajan ja muurin välissä (k1, k2, k3) (30 m, pakollinen)

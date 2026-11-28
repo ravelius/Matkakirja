@@ -1,6 +1,6 @@
 # TAULU: pariisi/ranta-rintamuuri — rantamuuri ja rantakadun kaide
 
-Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: EI VIELÄ
+Suoja: vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine · hyväksytty: KK 28.11.2026 klo 20.55: KS1:n ja LAV2:n tavoitekuva; mitat arvioina merkittyinä
 
 ## Tuntomerkit
 - korkea, lähes pystysuora vaalea kalkkikivimuuri alalaiturin takana, yhtenäisenä koko jakson (k1, k2, k3) (30 m, pakollinen)
