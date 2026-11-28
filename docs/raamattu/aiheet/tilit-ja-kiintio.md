@@ -3,9 +3,9 @@
 TAVOITE: Peli etenee täyttä vauhtia joka päivä: kiintiö ei hidasta työtä, eikä tilin vaihto katkaise sitä. Jokainen rooli tekee työnsä kevyimmällä riittävällä mallilla, joten kiintiö riittää pidemmälle.
 
 SÄÄNNÖT:
-1. Omistajalla on kolme Claude-tiliä, joita käytetään vuorotellen; yksi tili kestää noin kolme päivää. Päätilillä on myös omistajan muuta käyttöä. [P-261110-10]
+1. Omistajalla on kolme Claude-tiliä, joita käytetään vuorotellen; yksi tili kestää noin kolme päivää. Päätilillä on myös omistajan muuta käyttöä. [P-261110-10] Neljäs tili samireivinen@me.com: vaihto sinne viikon 99 %:ssa, julkaisu ennen vaihtoa. [P-261128-21]
 2. Viikko- tai viiden tunnin raja ei ole syy hidastaa, laskea tasoa tai rajata työtä. Kulutusta pienennetään tehostamalla: ei tiedoksi-kopioita, ei välitysviestejä. [P-261111-11] [P-261125-12]
-3. Tili käytetään 100 %:iin, kun omistajalla on sille reset; vaihtoa ei valmistella eikä rooleja luovuteta 90 %:ssa, vaan 99 %:ssa KK antaa omistajalle yhden rivin. [P-261113-15] Päätili 25.–27.11. enintään 90 %, tekijät lepoon 89 %:ssa; hereillä VS ja JU. [P-261125-27] [P-261125-33] Kun omistaja tekee päätilille resetin, raja 92 % ei pysäytä: roolit jatkavat samalla tilillä ilman tilinvaihtoa, ja 99 %:ssa KK saa rivin, jos reset ei vielä näy. [P-261118-1] [P-261118-3]
+3. Tili käytetään 100 %:iin, kun omistajalla on sille reset; vaihtoa ei valmistella eikä rooleja luovuteta 90 %:ssa, vaan 99 %:ssa KK antaa omistajalle yhden rivin. [P-261113-15] Kun omistaja tekee päätilille resetin, raja 92 % ei pysäytä: roolit jatkavat samalla tilillä ilman tilinvaihtoa, ja 99 %:ssa KK saa rivin, jos reset ei vielä näy. [P-261118-1] [P-261118-3]
 4. Tilin vaihtaa omistaja antamalla uuden tilin PT:lle siirtopromptin. Kirjautumisohjeita ei anneta, eikä komentorivin kirjautumista pyydetä. [R-12.23]
 5. Uuden tilin käyttöraja kysytään vain tilinvaihdossa, ei nollauksen tai tiedon korjauksen takia. [R-12.21]
 6. Vanhat sessiot jatkavat nollattuina samoilla tunnuksilla. Jos se ei onnistu, luodaan uudet ja vanhat arkistoidaan kysymättä. [R-12.23]
