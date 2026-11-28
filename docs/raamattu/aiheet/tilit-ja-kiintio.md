@@ -3,11 +3,11 @@
 TAVOITE: Peli etenee täyttä vauhtia joka päivä: kiintiö ei hidasta työtä, eikä tilin vaihto katkaise sitä. Jokainen rooli tekee työnsä kevyimmällä riittävällä mallilla, joten kiintiö riittää pidemmälle.
 
 SÄÄNNÖT:
-1. Omistajalla on kolme Claude-tiliä, joita käytetään vuorotellen; yksi tili kestää noin kolme päivää. Päätilillä on myös omistajan muuta käyttöä. [P-261110-10] Neljäs tili samireivinen@me.com: julkaisu ennen vaihtoa; vaihto tehtiin 28.11. omistajan sanalla 97 %:ssa. [P-261128-21] [P-261128-25]
-2. Viikko- tai viiden tunnin raja ei ole syy hidastaa, laskea tasoa tai rajata työtä. Kulutusta pienennetään tehostamalla: ei tiedoksi-kopioita, ei välitysviestejä. [P-261111-11] [P-261125-12]
-3. Tili käytetään 100 %:iin, kun omistajalla on sille reset; vaihtoa ei valmistella eikä rooleja luovuteta 90 %:ssa, vaan 99 %:ssa KK antaa omistajalle yhden rivin. [P-261113-15] Kun omistaja tekee päätilille resetin, raja 92 % ei pysäytä: roolit jatkavat samalla tilillä ilman tilinvaihtoa, ja 99 %:ssa KK saa rivin, jos reset ei vielä näy. [P-261118-1] [P-261118-3]
-4. Tilin vaihtaa omistaja antamalla uuden tilin PT:lle siirtopromptin. Kirjautumisohjeita ei anneta eikä komentorivin kirjautumista pyydetä. [R-12.23]
-5. Uuden tilin käyttöraja kysytään vain tilinvaihdossa, ei nollauksen tai tiedon korjauksen takia. [R-12.21]
+1. Omistajalla on kolme Claude-tiliä, joita käytetään vuorotellen; yksi tili kestää noin kolme päivää. Päätilillä on myös omistajan muuta käyttöä. [P-261110-10] Neljäs tili samireivinen@me.com: julkaisu ensin, vaihto 28.11. omistajan sanalla 97 %:ssa. [P-261128-21] [P-261128-25]
+2. Viikko- tai 5 h raja ei ole syy hidastaa, laskea tasoa tai rajata työtä. Kulutusta pienennetään tehostamalla: ei tiedoksi-kopioita, ei välitysviestejä. [P-261111-11] [P-261125-12]
+3. Tili käytetään 100 %:iin, kun omistajalla on sille reset; vaihtoa ei valmistella eikä rooleja luovuteta 90 %:ssa, vaan 99 %:ssa KK antaa omistajalle yhden rivin. [P-261113-15] Kun omistaja tekee päätilille resetin, raja 92 % ei pysäytä: roolit jatkavat samalla tilillä, ja 99 %:ssa KK saa rivin, jos reset ei vielä näy. [P-261118-1] [P-261118-3]
+4. Tilin vaihtaa omistaja antamalla uuden tilin PT:lle siirtopromptin. Ei kirjautumisohjeita eikä komentorivin kirjautumispyyntöä. Valmis PT antaa projektin aloitusohjeen. [R-12.23] [P-261128-26]
+5. Uuden tilin käyttöraja kysytään vain tilinvaihdossa, ei nollauksessa eikä tiedon korjauksessa. [R-12.21]
 6. Vanhat sessiot jatkavat nollattuina samoilla tunnuksilla; muuten uudet luodaan ja vanhat arkistoidaan kysymättä. [R-12.23]
 7. Vaihdossa sallinnat ja hookit palautetaan, avaimia ei kysytä omistajalta, ja tilin yli siirtyvät vain Raamattuun kirjatut luvat. Vaihto kirjataan lokiin. [R-12.23] [P-261117-59]
 8. Vaihto on valmis vasta, kun tarkistus on puhdas ja ohjeiden koe läpi; silloin KK saa yhden rivin. [R-12.23]
