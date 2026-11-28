@@ -208,7 +208,8 @@ testiSharpilla('kattavuus laskee hyväksytyt taulut kortin lajeja vasten', () =>
   assert.deepEqual(kattavuus(ctx, 'pariisi', { kortti }), { kaikki: 2, katettu: 1, puuttuu: ['penkki'] });
 });
 
-test('M4: yhteysosoite menee vain https-pyynnöille Wikimedian hosteihin (hostname, ei netloc)', () => {
+// KK:N PÄÄTÖS 28.11.2026 klo 02.37 (kortti lisenssit-ja-lataukset 6): yhteysosoitetta ei lähetetä millekään palvelimelle.
+test('M4: yhteysosoitetta ei lähetetä millekään palvelimelle (myös Wikimedia)', () => {
   const koodi = `
 import sys
 src = open(sys.argv[1]).read().split('def main')[0].replace('sys.exit(main())', '')
@@ -218,9 +219,9 @@ for u in sys.argv[2:]:
     print(u, '@' in ns['ua_hostille'](u))
 `;
   const osoitteet = {
-    'https://upload.wikimedia.org/a.jpg': true,
-    'https://commons.wikimedia.org/w/api.php?x=1': true,
-    'https://wikimedia.org/robots.txt': true,
+    'https://upload.wikimedia.org/a.jpg': false,
+    'https://commons.wikimedia.org/w/api.php?x=1': false,
+    'https://wikimedia.org/robots.txt': false,
     'http://upload.wikimedia.org/a.jpg': false,
     'https://upload.wikimedia.org:80@evil.example/': false,
     'https://upload.wikimedia.org@evil.example/': false,

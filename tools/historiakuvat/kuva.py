@@ -8,7 +8,7 @@ Vain PD / CC0 / CC BY / CC BY-SA (omistaja 19.10.2026, Raamattu 11.1: BY-SA teki
 import sys, os, re, json, time, hashlib, io, urllib.request, urllib.parse
 from PIL import Image
 W = os.path.dirname(os.path.abspath(__file__))
-UA = 'MatkakirjaSisaltokirjuri/1.0 (sami@valokuvaamoklik.fi)'
+UA = 'lisenssitarkistus-tyokalu/1.0'   # KK:N PÄÄTÖS 28.11. 02.37 (kortti lisenssit-ja-lataukset 6): ei osoitetta, URL:ää eikä nimeä
 API = 'https://commons.wikimedia.org/w/api.php'
 
 def get(url, binary=False):
