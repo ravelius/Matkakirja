@@ -796,6 +796,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-27",
+   "nimi": "KK:LLE EI YHTÄÄN YLIMÄÄRÄISTÄ VIESTIÄ",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "28.11.2026",
+     "klo": "21.53",
+     "lahde": "P-261128-33",
+     "sanat": "Niin, ja ennen kaikkea se tuhlaisi tokeneita. Sinä olet raskain malli ja sinulle ei saa tulla yhtään ylimääräistä viestiä kuluttamaan viikkokiintiötä.",
+     "sha": "4d257533cf9f6a8c",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-28T19:53:38.648Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
