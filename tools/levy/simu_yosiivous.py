@@ -14,7 +14,7 @@ Loki: /Users/Shared/Claude/_levy/simu-yosiivous-<vvvvkkpp>.log (lisäys).
 """
 import json, os, shutil, subprocess, sys, time
 
-SARJA = '/Volumes/T7 4TB/Simulaattorit/Sarja'
+SARJA = '/Volumes/T7 4TB/koodaus/Simulaattorit/Sarja'
 IPAD_VALIMUISTI = os.path.expanduser('~/Library/Containers/com.apple.CoreDevice.CoreDeviceService/Data/Library/Caches/'
                                      'AppInstallationBinaryDeltas/fi.matkakirja.peli.kehitys')
 IPAD_LUKKO = '/tmp/matkakirja-ipad.lukko'

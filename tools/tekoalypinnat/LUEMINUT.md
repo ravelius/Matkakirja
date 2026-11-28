@@ -2,7 +2,7 @@
 
 Komento (mikä tahansa python3; ComfyUI käynnistyy tarvittaessa taustalle 127.0.0.1:8189, loki comfyui.log):
 
-    python3 "/Volumes/T7 4TB/Matkakirja-karttaseppa/tekoalypinnat/pinta.py" \
+    python3 "/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/tekoalypinnat/pinta.py" \
       --syvyys syvyys16.png --reunat-kuvasta renderi.png [--reunat viivat.png] [--viite tyyli.jpg] \
       --kehote "aerial photograph of …, photorealistic" --ulos tulos.png --leveys 1360 --korkeus 768 \
       [--syvyys-voima 0.8 --reunat-voima 0.8 --siemen 2 --askeleet 28 --cfg 6 --viite-voima 0.6 --viite-tapa "style transfer"]

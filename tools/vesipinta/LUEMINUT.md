@@ -6,7 +6,7 @@ ehdot: docs/raportit/vesimaski-google-ehdot-20261008.md). Varjostin: Linssisepp�
 ## Ajo
 
 Riippuvuudet `geotiff` ja `pngjs` (eivät repon package.jsonissa; peli on riippuvuudeton).
-Aja kansiossa, jossa ne ovat (Mac Studiolla T7:llä `/Volumes/T7 4TB/Matkakirja-karttaseppa/vesimaski/`,
+Aja kansiossa, jossa ne ovat (Mac Studiolla T7:llä `/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/vesimaski/`,
 node_modules linkkinä kausimosaiikin kansioon), tai `npm i --no-save geotiff pngjs`.
 
     node --max-old-space-size=8000 vesipinta.mjs tukholma 59.3293 18.0686 15 6 \

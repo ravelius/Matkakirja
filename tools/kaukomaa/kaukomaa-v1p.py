@@ -2,7 +2,7 @@
 L = z − 11, i = x − x0·2^L, j = y − y0·2^L (y pohjoisesta), x0/y0 = z11:n minimit. Sisältö tavulleen sama.
 Käyttö: python3 kaukomaa-v1p.py <paketti> <lähde: laatat-v | yo> <polku: v1p | yo-v1p> <id1,id2>"""
 import os, sys, json, shutil, hashlib
-K = '/Volumes/T7 4TB/Matkakirja-karttaseppa/iss-kuvauspaikat/kaukomaa'
+K = '/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/iss-kuvauspaikat/kaukomaa'
 P, LAH, POL, ids = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4].split(',')
 assert not os.path.exists(P), P
 ix = {'versio': POL, 'osoite': f'kaukomaa/{POL}/{{id}}/{{L}}/{{i}}/{{j}}.jpg', 'jako': 'L = z − 11 (0–2), i = x − x0·2^L, j = y − y0·2^L (y pohjoisesta); juuri = kaupungin z11-ruudukko (x0, y0, nx, ny), Web Mercator',

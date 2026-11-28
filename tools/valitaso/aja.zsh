@@ -1,8 +1,8 @@
 #!/bin/zsh
 # Välitaso Z9–Z10 koko ketju (KS 3.11.2026): odottaa planeetan latauksen, tarkistaa md5:n, suodattaa, purkaa ja piirtää.
-O="/Volumes/T7 4TB/Matkakirja-karttaseppa/valitaso-osm"
+O="/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/valitaso-osm"
 V=/Users/Shared/Claude/proto-3d/_tyo/karttaseppa/valitaso-20261103
-PY="/Volumes/T7 4TB/Matkakirja-karttaseppa/venv-kartta/bin/python"
+PY="/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/venv-kartta/bin/python"
 P=/Users/Shared/Claude/proto-3d/_tyo/karttaseppa/tasangot-poltto-20261027/delta/lavastus
 Z10=/Users/Shared/Claude/proto-3d/_tyo/karttaseppa/valitaso-20261103/pallo-z10.json
 until [ -s "$O/planet.osm.pbf" ]; do pgrep -f "planet.osm.pbf.osa" >/dev/null || { sleep 5; [ -s "$O/planet.osm.pbf" ] && break; pgrep -f "lataa.zsh" >/dev/null && continue; echo "VIRHE lataus loppui ilman tiedostoa"; exit 1; }; sleep 20; done

@@ -9,7 +9,7 @@ import osmium
 RAJA = (-32.0, 25.0, 50.0, 72.0)  # lon0, lat0, lon1, lat1: pelialue Eurooppa (kaupunkien Z10-laatikot mahtuvat)
 TIET = ('motorway', 'trunk', 'primary')
 # Solmuindeksi levylle (T7): flex_mem kasvoi planeetan suodatuksella 10 Gt:hen ja ajoi koneen swapille 3.11. 04.4x.
-SOLMUT = 'sparse_file_array,/Volumes/T7 4TB/Matkakirja-karttaseppa/valitaso-osm/solmut.idx'
+SOLMUT = 'sparse_file_array,/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/valitaso-osm/solmut.idx'
 
 
 class Kerays:
