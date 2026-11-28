@@ -1,0 +1,1646 @@
+{
+  "order": "posti/pt-codex-sisatilat-sarja-20261128.md",
+  "sourceCommit": "6bb3ca63fd9085afe64b0952d9afd84c502c3b62",
+  "sourceBlobSha": "463ebe636aa04662a83d4c92ebfdcafd4faa8170",
+  "cornerOrder": [
+    "ylävasen",
+    "yläoikea",
+    "alaoikea",
+    "alavasen"
+  ],
+  "coordinateOrigin": "ylävasen",
+  "cornerMeasurement": "Kulmat luettu 2×-suurennoksista. Listoituksen ja kalusteiden kohdalla rakenteen liitos on arvioitu näkyvistä reunoista.",
+  "lavFeedbackSha256": "0795aaf8e81e94851a11ea86f0825fedcce2830ac9d4a5bf80310b0af7911a80",
+  "alphaMeasurementThreshold": 128,
+  "textQA": "Vision koko kuvasta ja 2×-osarajauksista. Käsin tarkistettujen osumien kuvaselitteet ovat alla.",
+  "images": [
+    {
+      "taskNumber": 2853,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          381,
+          262
+        ],
+        [
+          1153,
+          261
+        ],
+        [
+          1153,
+          767
+        ],
+        [
+          382,
+          768
+        ]
+      ],
+      "visualQA": "Vaalea puu, kaakelit, kahvikone ja seinäpenkki. Kalusteiden osittain peittämät alakulmat arvioitu. Visionin osumat olivat pullojen ja kuppien muotoja.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 50.228,
+      "backWallHeightPercent": 49.414,
+      "backWallCenterPx": [
+        767.2,
+        514.5
+      ],
+      "maxCornerOffsetPercentOfImage": 0.586,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-kahvila-3.jpg",
+      "bytes": 674119,
+      "sha256": "040022fb36470499120e4a2a6360f774a66d2040b0383d5a02b342abbd4aa6ef",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2854,
+      "attempt": 2,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          386,
+          265
+        ],
+        [
+          1149,
+          266
+        ],
+        [
+          1155,
+          768
+        ],
+        [
+          384,
+          769
+        ]
+      ],
+      "visualQA": "Pastellisävyinen pâtisserie, pitkä vitriini ja takahyllyt. Uusinta toi takaseinän leveystoleranssiin. Visionin osuma oli vadelmatortun reunassa.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 49.935,
+      "backWallHeightPercent": 49.121,
+      "backWallCenterPx": [
+        768.5,
+        517.0
+      ],
+      "maxCornerOffsetPercentOfImage": 0.977,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-leipomo-3.jpg",
+      "bytes": 586638,
+      "sha256": "cd9b60b51b8b6a3ad5e129f42c13bcace6b4d9305b1f6fd54048d10a73393b43",
+      "attemptCount": 2
+    },
+    {
+      "taskNumber": 2855,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          366,
+          264
+        ],
+        [
+          1167,
+          262
+        ],
+        [
+          1165,
+          768
+        ],
+        [
+          367,
+          767
+        ]
+      ],
+      "visualQA": "Vaaleat hyllyt ja yksiväriset kirjat. Seinänvieruspöydät jättävät keskilattian vapaaksi.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 52.051,
+      "backWallHeightPercent": 49.268,
+      "backWallCenterPx": [
+        766.2,
+        515.2
+      ],
+      "maxCornerOffsetPercentOfImage": 1.172,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-kirjakauppa-3.jpg",
+      "bytes": 608166,
+      "sha256": "b1e45bb9da6a6878d3dfb8790e47420d0b468f3ff2ef86b585ac5ef16af2307e",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2856,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          389,
+          258
+        ],
+        [
+          1143,
+          259
+        ],
+        [
+          1141,
+          751
+        ],
+        [
+          391,
+          750
+        ]
+      ],
+      "visualQA": "Naisten putiikki, kaksi päätöntä mallinukkea seinustalla. Lattiapinta jää keskeltä tyhjäksi.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 48.958,
+      "backWallHeightPercent": 48.047,
+      "backWallCenterPx": [
+        766.0,
+        504.5
+      ],
+      "maxCornerOffsetPercentOfImage": 1.758,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-vaateliike-1.jpg",
+      "bytes": 616013,
+      "sha256": "cb88ed5322753746f254e78cb41c83a1fac88cea53142bba907fc7f89324f260",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2857,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          387,
+          257
+        ],
+        [
+          1150,
+          257
+        ],
+        [
+          1148,
+          752
+        ],
+        [
+          386,
+          752
+        ]
+      ],
+      "visualQA": "Miesten vaateliike, tumma puu, takkeja ja kenkiä. Alakulmat arvioitu hyllyjen viereisestä jalkalistasta.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 49.642,
+      "backWallHeightPercent": 48.34,
+      "backWallCenterPx": [
+        767.8,
+        504.5
+      ],
+      "maxCornerOffsetPercentOfImage": 1.562,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-vaateliike-2.jpg",
+      "bytes": 618550,
+      "sha256": "741bf7f1ecf9788f5c75e009bfb9c4f9c9f9447e7b25ac00746b0fb4e8261521",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2858,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          389,
+          260
+        ],
+        [
+          1150,
+          265
+        ],
+        [
+          1149,
+          761
+        ],
+        [
+          388,
+          761
+        ]
+      ],
+      "visualQA": "Kukkia sinkkisangoissa, porrastelineet ja sidontapöytä. Alakulmat arvioitu näkyvistä seinälinjoista.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 49.544,
+      "backWallHeightPercent": 48.682,
+      "backWallCenterPx": [
+        769.0,
+        511.8
+      ],
+      "maxCornerOffsetPercentOfImage": 0.879,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-kukkakauppa-1.jpg",
+      "bytes": 846070,
+      "sha256": "9aafbbd797bde2ca09829e80bbef2f62a7f21fd344ea2e5bdbd848565ffb9dce",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2859,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          382,
+          259
+        ],
+        [
+          1155,
+          260
+        ],
+        [
+          1156,
+          762
+        ],
+        [
+          384,
+          760
+        ]
+      ],
+      "visualQA": "Betonilattia ja vihreä seinä. Alakulmat osittain peitossa. Visionin 00-osuma on saksien kädensija.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 50.293,
+      "backWallHeightPercent": 48.975,
+      "backWallCenterPx": [
+        769.2,
+        510.2
+      ],
+      "maxCornerOffsetPercentOfImage": 0.781,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-kukkakauppa-2.jpg",
+      "bytes": 710405,
+      "sha256": "6916a729d0c9686b98c0fc1de8a4c4fbcf0e049faca1d86e5c9371ebb4c410ea",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2860,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          386,
+          260
+        ],
+        [
+          1151,
+          261
+        ],
+        [
+          1154,
+          778
+        ],
+        [
+          380,
+          777
+        ]
+      ],
+      "visualQA": "Vanha pharmacie, puukaapit, posliinipurkit ja tiski.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 50.098,
+      "backWallHeightPercent": 50.488,
+      "backWallCenterPx": [
+        767.8,
+        519.0
+      ],
+      "maxCornerOffsetPercentOfImage": 0.977,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-apteekki-1.jpg",
+      "bytes": 752197,
+      "sha256": "d57af8c32f01081f242fa30ab21cc68eee50034c9745a771ee1e5db5c6bec015",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2861,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          387,
+          259
+        ],
+        [
+          1152,
+          258
+        ],
+        [
+          1157,
+          768
+        ],
+        [
+          380,
+          767
+        ]
+      ],
+      "visualQA": "Vaaleat hyllyt ja puutiski vanhassa liiketilassa. Pakkauksissa ei näkyviä etikettejä.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 50.195,
+      "backWallHeightPercent": 49.707,
+      "backWallCenterPx": [
+        769.0,
+        513.0
+      ],
+      "maxCornerOffsetPercentOfImage": 0.326,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-apteekki-2.jpg",
+      "bytes": 587970,
+      "sha256": "c673f6eb5eab4caa9c253991d545655aab158fcfde9726b02b1fbf412e63fb07",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2862,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          386,
+          263
+        ],
+        [
+          1152,
+          262
+        ],
+        [
+          1161,
+          768
+        ],
+        [
+          380,
+          768
+        ]
+      ],
+      "visualQA": "Épicerien seinänvarsilaatikot ja etiketittömät purkit, vapaa keskikäytävä.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 50.358,
+      "backWallHeightPercent": 49.365,
+      "backWallCenterPx": [
+        769.8,
+        515.2
+      ],
+      "maxCornerOffsetPercentOfImage": 0.684,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-ruokakauppa-1.jpg",
+      "bytes": 693217,
+      "sha256": "efe1c6722b3e404b35a356375e7a84581c958be855380737a0a122e1f9dbbbb0",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2863,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          378,
+          260
+        ],
+        [
+          1157,
+          262
+        ],
+        [
+          1156,
+          766
+        ],
+        [
+          380,
+          766
+        ]
+      ],
+      "visualQA": "Fromagerien matala juustovitriini ja puuhyllyt.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 50.618,
+      "backWallHeightPercent": 49.316,
+      "backWallCenterPx": [
+        767.8,
+        513.5
+      ],
+      "maxCornerOffsetPercentOfImage": 0.586,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-ruokakauppa-2.jpg",
+      "bytes": 649382,
+      "sha256": "3d091faa1da14f926402823ce73dd527a9fbadd04a29bc2613235c3d98afb839",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2864,
+      "attempt": 1,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          384,
+          259
+        ],
+        [
+          1148,
+          260
+        ],
+        [
+          1149,
+          768
+        ],
+        [
+          382,
+          768
+        ]
+      ],
+      "visualQA": "Valkoinen galleria, signeeraamattomat kehystetyt maisemat ja pieni pöytä perällä.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 49.837,
+      "backWallHeightPercent": 49.658,
+      "backWallCenterPx": [
+        765.8,
+        513.8
+      ],
+      "maxCornerOffsetPercentOfImage": 0.391,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-galleria-1.jpg",
+      "bytes": 587659,
+      "sha256": "87ffc1b59bea433163dbb91d6da938beab4c84c0b4d6e9db01199f7db9a21dbc",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2865,
+      "attempt": 2,
+      "kind": "huone",
+      "backWallCornersPx": [
+        [
+          381,
+          258
+        ],
+        [
+          1150,
+          258
+        ],
+        [
+          1152,
+          773
+        ],
+        [
+          381,
+          774
+        ]
+      ],
+      "visualQA": "Antiikkiliikkeen lipasto, tuolit, kehykset ja kattokruunu. Uusinnassa ei ole henkilöitä tai kasvokuvia.",
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "backWallWidthPercent": 50.13,
+      "backWallHeightPercent": 50.342,
+      "backWallCenterPx": [
+        766.0,
+        515.8
+      ],
+      "maxCornerOffsetPercentOfImage": 0.586,
+      "geometryStatus": "pass",
+      "geometryTolerance": "3 prosenttiyksikköä kuvan leveydestä ja korkeudesta",
+      "file": "sisatila-galleria-2.jpg",
+      "bytes": 660837,
+      "sha256": "f5959516a145bb2c8f764c46bea58a73a0950c50ce4f63d71547e6447ad3ece0",
+      "attemptCount": 2
+    },
+    {
+      "taskNumber": 2866,
+      "attempt": 1,
+      "kind": "valikerros",
+      "visualQA": "Kaksi pikkupöytää, tuolit ja ruukkukasvi. Visionin osuma muodostui pöytä- ja tuolirivistä.",
+      "objectMeasurementsPx": [
+        {
+          "object": "pöytä vasen",
+          "axis": "height",
+          "boundsPx": [
+            192,
+            769,
+            380,
+            1003
+          ],
+          "targetMeters": [
+            0.72,
+            0.72
+          ],
+          "measuredMetersApprox": 0.686,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "pöytä oikea",
+          "axis": "height",
+          "boundsPx": [
+            1119,
+            769,
+            1306,
+            1003
+          ],
+          "targetMeters": [
+            0.72,
+            0.72
+          ],
+          "measuredMetersApprox": 0.686,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "ruukkukasvi",
+          "axis": "height",
+          "boundsPx": [
+            684,
+            835,
+            823,
+            1011
+          ],
+          "targetMeters": null,
+          "measuredMetersApprox": 0.516
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        61,
+        727,
+        1437,
+        1011
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 13,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-kahvila-2.png",
+      "bytes": 1127726,
+      "sha256": "5d8524d2046d7ef31e2e30148352157d07e85b59d163f16404944a2af1f8acdc",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2867,
+      "attempt": 2,
+      "kind": "valikerros",
+      "visualQA": "Kaksi leivostelinettä ja kakkukupu. Kakku mitattu kuvun alareunan sisältä, ilman lautasta.",
+      "objectMeasurementsPx": [
+        {
+          "object": "teline vasen",
+          "axis": "height",
+          "boundsPx": [
+            276,
+            916,
+            370,
+            1022
+          ],
+          "targetMeters": null,
+          "measuredMetersApprox": 0.311
+        },
+        {
+          "object": "teline oikea",
+          "axis": "height",
+          "boundsPx": [
+            1166,
+            917,
+            1260,
+            1022
+          ],
+          "targetMeters": null,
+          "measuredMetersApprox": 0.308
+        },
+        {
+          "object": "kakku",
+          "axis": "width",
+          "boundsPx": [
+            719,
+            963,
+            797,
+            1012
+          ],
+          "targetMeters": [
+            0.22,
+            0.25
+          ],
+          "measuredMetersApprox": 0.229,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "kupu jalustoineen",
+          "axis": "height",
+          "boundsPx": [
+            701,
+            909,
+            815,
+            1020
+          ],
+          "targetMeters": null,
+          "measuredMetersApprox": 0.325
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        276,
+        909,
+        1261,
+        1022
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        2
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 2,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-leipomo-3.png",
+      "bytes": 804407,
+      "sha256": "7c60cd0dd1a6525aab1eebb2671456f11807b675c1c7b8550ebdc28948915e0f",
+      "attemptCount": 2
+    },
+    {
+      "taskNumber": 2868,
+      "attempt": 2,
+      "kind": "valikerros",
+      "visualQA": "Kolme kirjapinoa ja kaksi kirjaa. Pinot alittavat 0,30 m. Kaksi pystyssä olevaa kirjaa ovat hieman nimellismittaa korkeampia, Lavastajan mittatoleranssissa.",
+      "objectMeasurementsPx": [
+        {
+          "object": "korkein kirjapino",
+          "axis": "height",
+          "boundsPx": [
+            676,
+            923,
+            771,
+            1011
+          ],
+          "targetMeters": [
+            0,
+            0.3
+          ],
+          "measuredMetersApprox": 0.258,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "levein pinokirja",
+          "axis": "width",
+          "boundsPx": [
+            676,
+            989,
+            771,
+            1011
+          ],
+          "targetMeters": [
+            0.2,
+            0.25
+          ],
+          "measuredMetersApprox": 0.278,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "pystykirja vasen",
+          "axis": "height",
+          "boundsPx": [
+            374,
+            914,
+            437,
+            1012
+          ],
+          "targetMeters": [
+            0.2,
+            0.25
+          ],
+          "measuredMetersApprox": 0.287,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "pystykirja oikea",
+          "axis": "height",
+          "boundsPx": [
+            972,
+            917,
+            1037,
+            1012
+          ],
+          "targetMeters": [
+            0.2,
+            0.25
+          ],
+          "measuredMetersApprox": 0.278,
+          "withinLAVTolerance": true
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        128,
+        914,
+        1324,
+        1012
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 12,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-kirjakauppa-3.png",
+      "bytes": 678841,
+      "sha256": "d990ca226f424674cd256491c7a07cb3c0c9a450562cb1bfdac486dac9306959",
+      "attemptCount": 2
+    },
+    {
+      "taskNumber": 2869,
+      "attempt": 2,
+      "kind": "valikerros",
+      "visualQA": "Päätön mallinukke, käsilaukku ja taiteltuja neuleita. Laukun ja nuken väli on läpinäkyvä.",
+      "objectMeasurementsPx": [
+        {
+          "object": "mallinukke jalustoineen",
+          "axis": "height",
+          "boundsPx": [
+            451,
+            556,
+            620,
+            1019
+          ],
+          "targetMeters": [
+            1.3,
+            1.4
+          ],
+          "measuredMetersApprox": 1.356,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "laukku kahvoineen",
+          "axis": "height",
+          "boundsPx": [
+            838,
+            909,
+            931,
+            1018
+          ],
+          "targetMeters": [
+            0.3,
+            0.3
+          ],
+          "measuredMetersApprox": 0.319,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "neulepino",
+          "axis": "height",
+          "boundsPx": [
+            1032,
+            960,
+            1143,
+            1018
+          ],
+          "targetMeters": null,
+          "measuredMetersApprox": 0.17
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        451,
+        556,
+        1143,
+        1019
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 5,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-vaateliike-1.png",
+      "bytes": 808257,
+      "sha256": "53d526a8f85bb3822c7b4a37f0b3eaf6fb01527a6d9cc513db0650bc5282dac1",
+      "attemptCount": 2
+    },
+    {
+      "taskNumber": 2870,
+      "attempt": 1,
+      "kind": "valikerros",
+      "visualQA": "Päätön miesmallinukke, laukku ja kengät väljästi erillisinä ryhminä.",
+      "objectMeasurementsPx": [
+        {
+          "object": "mallinukke jalustoineen",
+          "axis": "height",
+          "boundsPx": [
+            655,
+            568,
+            815,
+            1017
+          ],
+          "targetMeters": [
+            1.3,
+            1.4
+          ],
+          "measuredMetersApprox": 1.315,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "laukku kahvoineen",
+          "axis": "height",
+          "boundsPx": [
+            1012,
+            912,
+            1142,
+            1018
+          ],
+          "targetMeters": [
+            0.3,
+            0.3
+          ],
+          "measuredMetersApprox": 0.311,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "kenkäpari",
+          "axis": "width",
+          "boundsPx": [
+            1228,
+            966,
+            1325,
+            1018
+          ],
+          "targetMeters": null,
+          "measuredMetersApprox": 0.284
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        258,
+        568,
+        1325,
+        1018
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 6,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-vaateliike-2.png",
+      "bytes": 861628,
+      "sha256": "9ef9ab6eaef79094429506b80a9b4078791c17608feabf593a218b362542e87f",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2871,
+      "attempt": 1,
+      "kind": "valikerros",
+      "visualQA": "Vaaleat leikkokukat sinkkisangoissa ja kaksi ruukkukasvia. Kimppu ja sanko mitattu erikseen näkyvästä reunasta.",
+      "objectMeasurementsPx": [
+        {
+          "object": "vasen sinkkisanko",
+          "axis": "height",
+          "boundsPx": [
+            167,
+            907,
+            305,
+            1018
+          ],
+          "targetMeters": [
+            0.3,
+            0.35
+          ],
+          "measuredMetersApprox": 0.325,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "vasen kimppu sangon reunaan asti",
+          "axis": "height",
+          "boundsPx": [
+            131,
+            708,
+            346,
+            907
+          ],
+          "targetMeters": [
+            0.6,
+            0.8
+          ],
+          "measuredMetersApprox": 0.583,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "ruukkukasvi vasen",
+          "axis": "height",
+          "boundsPx": [
+            477,
+            843,
+            633,
+            1018
+          ],
+          "targetMeters": [
+            0.5,
+            0.5
+          ],
+          "measuredMetersApprox": 0.513,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "ruukkukasvi oikea",
+          "axis": "height",
+          "boundsPx": [
+            1172,
+            845,
+            1341,
+            1018
+          ],
+          "targetMeters": [
+            0.5,
+            0.5
+          ],
+          "measuredMetersApprox": 0.507,
+          "withinLAVTolerance": true
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        131,
+        708,
+        1341,
+        1018
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 6,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-kukkakauppa-1.png",
+      "bytes": 1180869,
+      "sha256": "22cd07025d8bf08848ffa85ee7e3d6fb19790dccd83b376dbf935e7bf3fa8cfe",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2872,
+      "attempt": 2,
+      "kind": "valikerros",
+      "visualQA": "Valkoiset ja tummat kimput, harmaat sangot sekä kaksi erilaista ruukkukasvia. Kimppu ja sanko mitattu erikseen näkyvästä reunasta.",
+      "objectMeasurementsPx": [
+        {
+          "object": "vasen sinkkisanko",
+          "axis": "height",
+          "boundsPx": [
+            170,
+            897,
+            282,
+            1017
+          ],
+          "targetMeters": [
+            0.3,
+            0.35
+          ],
+          "measuredMetersApprox": 0.352,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "vasen kimppu sangon reunaan asti",
+          "axis": "height",
+          "boundsPx": [
+            106,
+            696,
+            354,
+            897
+          ],
+          "targetMeters": [
+            0.6,
+            0.8
+          ],
+          "measuredMetersApprox": 0.589,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "ruukkukasvi vasen",
+          "axis": "height",
+          "boundsPx": [
+            465,
+            863,
+            625,
+            1018
+          ],
+          "targetMeters": [
+            0.5,
+            0.5
+          ],
+          "measuredMetersApprox": 0.454,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "ruukkukasvi oikea",
+          "axis": "height",
+          "boundsPx": [
+            1175,
+            851,
+            1349,
+            1017
+          ],
+          "targetMeters": [
+            0.5,
+            0.5
+          ],
+          "measuredMetersApprox": 0.486,
+          "withinLAVTolerance": true
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        105,
+        696,
+        1351,
+        1018
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 6,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-kukkakauppa-2.png",
+      "bytes": 1120358,
+      "sha256": "b1917ad88ae9a4a776d0d348b1938f8f26780ce46db28631fd5a363f471355f6",
+      "attemptCount": 2
+    },
+    {
+      "taskNumber": 2873,
+      "attempt": 2,
+      "kind": "valikerros",
+      "visualQA": "Posliinipurkit, messinkivaaka ja etiketittömät pullot. Purkit noin 0,28 m ja korkein pullo 0,21 m, mittatoleranssissa.",
+      "objectMeasurementsPx": [
+        {
+          "object": "posliinipurkki",
+          "axis": "height",
+          "boundsPx": [
+            97,
+            926,
+            159,
+            1022
+          ],
+          "targetMeters": [
+            0.25,
+            0.25
+          ],
+          "measuredMetersApprox": 0.281,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "vaaka",
+          "axis": "height",
+          "boundsPx": [
+            652,
+            913,
+            808,
+            1022
+          ],
+          "targetMeters": [
+            0.35,
+            0.35
+          ],
+          "measuredMetersApprox": 0.319,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "matala pullo",
+          "axis": "height",
+          "boundsPx": [
+            343,
+            955,
+            376,
+            1021
+          ],
+          "targetMeters": [
+            0.15,
+            0.2
+          ],
+          "measuredMetersApprox": 0.193,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "korkein pullo",
+          "axis": "height",
+          "boundsPx": [
+            408,
+            949,
+            442,
+            1021
+          ],
+          "targetMeters": [
+            0.15,
+            0.2
+          ],
+          "measuredMetersApprox": 0.211,
+          "withinLAVTolerance": true
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        97,
+        913,
+        1413,
+        1022
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 2,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-apteekki-1.png",
+      "bytes": 934547,
+      "sha256": "5e51df1e820747d28a8c10a94358fc98513c251c217f075b57a7e56da568c824",
+      "attemptCount": 2
+    },
+    {
+      "taskNumber": 2874,
+      "attempt": 1,
+      "kind": "valikerros",
+      "visualQA": "Pienet vaaleat purkit ja ruskeat etiketittömät pullot, vaaka keskellä. Isompi purkki on mittatoleranssissa.",
+      "objectMeasurementsPx": [
+        {
+          "object": "posliinipurkki",
+          "axis": "height",
+          "boundsPx": [
+            97,
+            929,
+            161,
+            1023
+          ],
+          "targetMeters": [
+            0.25,
+            0.25
+          ],
+          "measuredMetersApprox": 0.275,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "vaaka",
+          "axis": "height",
+          "boundsPx": [
+            657,
+            899,
+            797,
+            1023
+          ],
+          "targetMeters": [
+            0.35,
+            0.35
+          ],
+          "measuredMetersApprox": 0.363,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "pienempi pullo",
+          "axis": "height",
+          "boundsPx": [
+            337,
+            963,
+            370,
+            1023
+          ],
+          "targetMeters": [
+            0.15,
+            0.2
+          ],
+          "measuredMetersApprox": 0.176,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "suurempi pullo",
+          "axis": "height",
+          "boundsPx": [
+            410,
+            952,
+            444,
+            1023
+          ],
+          "targetMeters": [
+            0.15,
+            0.2
+          ],
+          "measuredMetersApprox": 0.208,
+          "withinLAVTolerance": true
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        97,
+        899,
+        1415,
+        1023
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 1,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-apteekki-2.png",
+      "bytes": 748600,
+      "sha256": "cefc760320b904ba4912d2e80c3c87434d796c08e1eed277c70edd1b56f34e0a",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2875,
+      "attempt": 1,
+      "kind": "valikerros",
+      "visualQA": "Puulaatikot hedelmineen ja kaksi etiketitöntä pulloa. Laatikon korkeus mitattu ilman hedelmiä.",
+      "objectMeasurementsPx": [
+        {
+          "object": "hedelmälaatikko",
+          "axis": "width",
+          "boundsPx": [
+            107,
+            926,
+            294,
+            1020
+          ],
+          "targetMeters": [
+            0.5,
+            0.5
+          ],
+          "measuredMetersApprox": 0.548,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "hedelmälaatikko",
+          "axis": "height",
+          "boundsPx": [
+            107,
+            926,
+            294,
+            1020
+          ],
+          "targetMeters": [
+            0.3,
+            0.3
+          ],
+          "measuredMetersApprox": 0.275,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "pullo",
+          "axis": "height",
+          "boundsPx": [
+            801,
+            919,
+            842,
+            1020
+          ],
+          "targetMeters": [
+            0.3,
+            0.3
+          ],
+          "measuredMetersApprox": 0.296,
+          "withinLAVTolerance": true
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        107,
+        899,
+        1322,
+        1020
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 4,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-ruokakauppa-1.png",
+      "bytes": 828825,
+      "sha256": "7922bd3cc4962cce237e986a087021a09eecbff9764511fc7ac56d1fd8a6bb47",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2876,
+      "attempt": 1,
+      "kind": "valikerros",
+      "visualQA": "Juustokiekkoja ja paloja, kaksi etiketitöntä pulloa. Kiekot ovat hieman nimellismittaa pienempiä, mittatoleranssissa.",
+      "objectMeasurementsPx": [
+        {
+          "object": "pienin juustokiekko",
+          "axis": "width",
+          "boundsPx": [
+            299,
+            969,
+            387,
+            1020
+          ],
+          "targetMeters": [
+            0.3,
+            0.35
+          ],
+          "measuredMetersApprox": 0.258,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "suurin juustokiekko",
+          "axis": "width",
+          "boundsPx": [
+            991,
+            965,
+            1091,
+            1020
+          ],
+          "targetMeters": [
+            0.3,
+            0.35
+          ],
+          "measuredMetersApprox": 0.293,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "pullo",
+          "axis": "height",
+          "boundsPx": [
+            660,
+            915,
+            699,
+            1019
+          ],
+          "targetMeters": [
+            0.3,
+            0.3
+          ],
+          "measuredMetersApprox": 0.305,
+          "withinLAVTolerance": true
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        125,
+        915,
+        1349,
+        1020
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 4,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-ruokakauppa-2.png",
+      "bytes": 678223,
+      "sha256": "6742e12ca7e35a61535afcebe81af126b625fc7d39170316d9a1e0a42c32cc53",
+      "attemptCount": 1
+    },
+    {
+      "taskNumber": 2877,
+      "attempt": 2,
+      "kind": "valikerros",
+      "visualQA": "Signeeraamaton maisemamaalaus jalustalla. Jalustoineen alle 1,40 m.",
+      "objectMeasurementsPx": [
+        {
+          "object": "maalaus jalustoineen",
+          "axis": "height",
+          "boundsPx": [
+            577,
+            602,
+            957,
+            1023
+          ],
+          "targetMeters": [
+            0,
+            1.4
+          ],
+          "measuredMetersApprox": 1.233,
+          "withinLAVTolerance": true
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        577,
+        602,
+        957,
+        1023
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 1,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-galleria-1.png",
+      "bytes": 893892,
+      "sha256": "901dd860be86a6e047ba053dd6ccc9851b3b1330b3e194c16e7d778f30e09de3",
+      "attemptCount": 2
+    },
+    {
+      "taskNumber": 2878,
+      "attempt": 2,
+      "kind": "valikerros",
+      "visualQA": "Antiikkituoli, kynttilänjalka ja pöytäkello. Kellotaulussa on pienet pisteet ilman numeroita.",
+      "objectMeasurementsPx": [
+        {
+          "object": "tuoli",
+          "axis": "height",
+          "boundsPx": [
+            405,
+            747,
+            567,
+            1024
+          ],
+          "targetMeters": [
+            0.9,
+            0.9
+          ],
+          "measuredMetersApprox": 0.812,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "kynttilänjalka kynttilöineen",
+          "axis": "height",
+          "boundsPx": [
+            838,
+            922,
+            905,
+            1023
+          ],
+          "targetMeters": [
+            0.35,
+            0.35
+          ],
+          "measuredMetersApprox": 0.296,
+          "withinLAVTolerance": true
+        },
+        {
+          "object": "pöytäkello",
+          "axis": "height",
+          "boundsPx": [
+            1084,
+            923,
+            1182,
+            1024
+          ],
+          "targetMeters": [
+            0.3,
+            0.3
+          ],
+          "measuredMetersApprox": 0.296,
+          "withinLAVTolerance": true
+        }
+      ],
+      "pixelSize": [
+        1536,
+        1024
+      ],
+      "alpha": true,
+      "alphaBoundsPx": [
+        405,
+        747,
+        1182,
+        1024
+      ],
+      "upperHalfAlphaRange": [
+        0,
+        1
+      ],
+      "emptyUpperHalf": true,
+      "bottomClearancePx": 0,
+      "planeMeters": [
+        4.5,
+        3.0
+      ],
+      "file": "valikerros-galleria-2.png",
+      "bytes": 745903,
+      "sha256": "812aec4ffb37c4ec36313765a01706b56508f2162213980d550dd3618d0060f1",
+      "attemptCount": 2
+    }
+  ],
+  "engineTest": "Lavastajan tarkistus odottaa",
+  "kkApproval": "odottaa"
+}
