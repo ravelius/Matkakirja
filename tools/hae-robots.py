@@ -11,17 +11,13 @@
 # Ainoa nimetty poikkeus: Wikimedian rajapinta /w/api.php vain lipulla --wikimedia-rajapinta (kortti lisenssit-ja-lataukset: EI VIKA,
 # säännöt 5–6); lippu kirjataan tulokseen ja lokiin. Mikään muu kielletty polku ei avaudu millään lipulla.
 import sys, os, re, time, json, urllib.request, urllib.error, urllib.parse
-UA = "Matkakirja-haku/1.0 (Claude Code; avoimen datan lisenssi- ja lahdetarkistus)"
+UA = "Matkakirja-tyokalu/1.0"
 NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
-# OMISTAJAN PÄÄTÖS 23.11.2026 klo 20.48 (KK 20.49): yhteysosoite VAIN Wikimedian palvelimille menevissä pyynnöissä (Wikimedian UA-ohje);
-# ei lokiin, ei muualle. Tuote- ja robots-nimi ei muutu ("Matkakirja-haku").
-UA_WIKIMEDIA = UA[:-1] + "; vvi@vvi.fi)"
+# KK:N PÄÄTÖS 28.11.2026 klo 02.35: yleinen asiakasnimi ilman yhteysosoitetta KAIKILLE palvelimille (myös Wikimedia; korvaa
+# 23.11. 20.48 yhteysosoitteen). Jos sivusto hylkää yleisen nimen → rivi KK:lle (omistaja päättää, mitä yhteystietoa saa käyttää).
+UA_WIKIMEDIA = UA
 def ua_hostille(url):
-    # Yhteysosoite vain https-pyynnölle, jonka hostname (ei netloc) on wikimedia.org tai sen alidomain; käyttäjätieto-osa (@) hylätään.
-    u = urllib.parse.urlsplit(url)
-    if u.scheme != 'https' or '@' in u.netloc: return UA
-    h = (u.hostname or '').lower()
-    return UA_WIKIMEDIA if h == 'wikimedia.org' or h.endswith('.wikimedia.org') else UA
+    return UA
 import tempfile
 TILA = os.environ.get("HAE_TILA") or os.path.join(tempfile.gettempdir(), "hae-robots-tila.json")
 MAX = 200 * 1024 * 1024
