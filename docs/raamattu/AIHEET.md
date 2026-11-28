@@ -5,7 +5,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
 | maailma-ja-rajaukset | Maailma ja rajaukset | KK | 2.8 kt | 24.11.2026 |
-| aika-ja-ulkoasu | Aika ja ulkoasu | KK | 2.4 kt | 24.11.2026 |
+| aika-ja-ulkoasu | Aika ja ulkoasu | KK | 2.5 kt | 24.11.2026 |
 | kartta-ja-pallo | Kartta ja pallo | KS | 3.0 kt | 12.11.2026 |
 | kartan-merkit-ja-nimet | Kartan merkit ja nimet | KS | 3.0 kt | 18.11.2026 |
 | kaupungit | Kaupungit | KS | 3.0 kt | 24.11.2026 |
@@ -57,7 +57,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | latausruutu | Latausruutu | NUI | 2.3 kt | 18.11.2026 |
 | kaupungin-pohja | Kaupungin pohja | KS | 2.3 kt | 21.11.2026 |
 | pallo-google-versio | Pallon Google-versio | KS | 0.8 kt | 18.11.2026 |
-| noston-kuvat | Noston kuvat | NUI | 1.8 kt | 18.11.2026 |
+| noston-kuvat | Noston kuvat | NUI | 2.0 kt | 18.11.2026 |
 | ohjain | Ohjain | PK | 1.9 kt | 22.11.2026 |
 | referenssit | Referenssit | SK | 1.6 kt | 23.11.2026 |
 | kehittajatila | Kehittäjä- ja testaajatila | NS | 0.7 kt | 24.11.2026 |
