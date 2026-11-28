@@ -1,6 +1,6 @@
 # TAULU: pariisi/parvekekukat — julkisivun ja parvekkeen kasvit
 
-Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIELÄ
+Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: KK 28.11.2026 klo 20.40: lähteeksi LAV1:lle ja LAV3:lle
 
 ## Tuntomerkit
 - vihreä kasvimassa parvekekaiteen takana tai markiisin yläpuolella (k1, k2) (30 m, pakollinen)

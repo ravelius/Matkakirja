@@ -1,6 +1,6 @@
 # TAULU: pariisi/ruokalistakotelo — ruokalistakotelo ja -teline oven pielessä
 
-Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIELÄ
+Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: KK 28.11.2026 klo 20.40: lähteeksi LAV1:lle ja LAV3:lle
 
 ## Tuntomerkit
 - lasikantinen kehystetty kotelo, jossa vaalea paperi, oven vieressä seinässä rinnan korkeudella (k1) (3 m, pakollinen)
