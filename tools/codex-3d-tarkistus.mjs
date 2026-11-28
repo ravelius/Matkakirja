@@ -36,6 +36,9 @@ export const RAJAT = {
   luita: 150,
   hahmoKorkeus: [0.5, 2.5],       // m (ihminen)
   elainMitta: { lintu: [0.15, 0.6], 'eläin': [0.05, 3.0] },   // eläimen pisin sivu m lajeittain; tuntematon laji = 'eläin'
+  // Tunnetut eläinmallit (KK 28.11. 13.37, P-261128-18: omistaja jatkaa Pulua itse Codexin kanssa): tiedostonimi → laji,
+  // jotta toimitus ilman ELÄIN-merkintää ei kaadu ihmisen korkeusrajaan. Merkintä toimituksessa voittaa.
+  tunnetutElaimet: { 'livia.glb': 'lintu', 'pulu.glb': 'lintu' },
   jalatOrigossa: 0.03,            // hahmon alin piste |y| ≤ 3 cm
   keskiOrigossa: 0.2,             // hahmon pohjan keskipiste x, z ≤ 20 cm origosta
   esineMitta: [0.01, 1000],       // pisin sivu metreinä (alle = mm/cm-virhe, yli = väärä yksikkö)
@@ -249,6 +252,8 @@ export function tarkistaToimitus(kansio, oletus = {}) {
   for (const p of polut) if (MUUT_3D.has(extname(p).toLowerCase())) tulos.virheet.push(`${p}: muoto ${extname(p)} ei kelpaa, vain .glb`);
   for (const p of polut.filter((x) => extname(x).toLowerCase() === '.glb')) {
     const buf = readFileSync(join(kansio, p)); const o = liike(p); if (oletus.elain && !o.elain) Object.assign(o, { elain: oletus.elain, hahmo: true });
+    const tunnettu = RAJAT.tunnetutElaimet[basename(p).toLowerCase()];
+    if (tunnettu && !o.elain) { Object.assign(o, { elain: tunnettu, hahmo: true }); (tulos.huomiot ||= []).push(`${basename(p)}: tunnettu eläinmalli (${tunnettu}) ilman ELÄIN-merkintää`); }
     const r = tarkistaGlb(buf, basename(p), o); r.polku = p;
     const h = createHash('sha256').update(buf).digest('hex');
     if (mf && !M.has(p)) r.virheet.push('ei SHA256SUMS-listassa');
