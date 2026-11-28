@@ -1,6 +1,6 @@
 # TAULU: pariisi/silta-royal — Pont Royal (Pariisi)
 
-Suoja: vapaa (1685–89 rakennettu julkinen silta, tekijät Hardouin-Mansart, François Romain ja Jacques Gabriel kuolleet yli 70 v sitten); suojeltu: classé MH 1.5.1939 "y compris les parapets" (2 lähdettä: POP/Mérimée PA00086000, haettu 28.11.2026, ja fr.wikipedia-infobox); site inscrit 1975, UNESCO Berges de la Seine (POP) · hyväksytty: EI VIELÄ
+Suoja: vapaa (1685–89 rakennettu julkinen silta, tekijät Hardouin-Mansart, François Romain ja Jacques Gabriel kuolleet yli 70 v sitten); suojeltu: classé MH 1.5.1939 "y compris les parapets" (2 lähdettä: POP/Mérimée PA00086000, haettu 28.11.2026, ja fr.wikipedia-infobox); site inscrit 1975, UNESCO Berges de la Seine (POP) · hyväksytty: KK 28.11.2026 klo 10.08
 
 ## Tuntomerkit
 - viisi matalaa kaarta, keskeltä kasvaen: keskikaari leveimmin (23,40 m), sen viereiset 22,42 m ja rantakaaret 20,80 m; kaaret ovat litteitä korikaaria, joiden nousu on noin kolmannes jänteestä, ei puoliympyröitä (k1, k2, k5) (PS2 rakenne) (30 m, pakollinen)
