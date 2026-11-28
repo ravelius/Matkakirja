@@ -5580,8 +5580,10 @@ export const KAUPUNKIKARTAT = {
       // Notre-Damen kukko: Notre-Damen nosto (KK 10.11.2026 12.24), ei omaa kohdetta.
       // Élysée-palatsi: kortin oma teksti nimeää presidentinpalatsin
       // leivät patonkikilpailun palkinnoksi (48,8703 N / 2,3167 E).
+      // KK:N PÄÄTÖS 28.11.2026 12.42 (omistajan kysymys 12.37): ei tarinapaikka, koska paikka ei ole selkeä; juttu vain lehdessä
+      // (kortti lehti-ja-nostot 1; tools/vienti/lehdet.mjs: tarinapaikka puuttuu → ei kartan merkkiä).
       {
-        nimi: 'Patonki 1994', tarinapaikka: true, merkki: 'lyyra', tyyppi: 'ilmio', lat: 48.8703, lon: 2.3167,
+        nimi: 'Patonki 1994', merkki: 'lyyra', tyyppi: 'ilmio', lat: 48.8703, lon: 2.3167,
         nosto: 'nosto-pariisin-patonki',
       },
     ],
