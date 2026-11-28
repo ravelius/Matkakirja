@@ -2,10 +2,8 @@
 
 Käynnistä zsh /Users/Shared/Claude/julkaisija-tyokalut/nollausvahti.zsh AINA Bash-työkalun run_in_background: true -asetuksella (ei &, nohup eikä disown), jolloin sen loppu herättää sinut (PT 25.11. 05.58). Kun se päättyy: zsh /Users/Shared/Claude/julkaisija-tyokalut/lahetin.zsh seuraava → jokaisesta rivistä yksi send_message → zsh /Users/Shared/Claude/julkaisija-tyokalut/lahetin.zsh lahetetty <epoch> → ALOITA-rivin yhteydessä get_session: jos etäohjaus pois, kytke → käynnistä nollausvahti uudelleen → lopeta vuoro. ScheduleWakeup vain tunnin herätys (alla), muuten ei list_events-, get_usage- eikä list_sessions-kierrosta.
 
-## TYÖ SEIS (OMISTAJAN PÄÄTÖS 26.11. 07.04, P-261126-2; PT 07.48)
-Kaikki roolit lepäävät linkin 224.250 julkaisun (07.47) jälkeen: EI Jatka- eikä KATSAUS-kehotuksia, ei herätyksiä rooleille, ei yöajoja (simutyhjennys, BUNDLE, äänimasterit) ennen omistajan uutta sanaa. Nollausvahti (ALOITA-rivit) ja kiintiörivit PT:lle jatkuvat; tunnin herätyksessä vain levy, kiintiö ja peili.
-
-## TUNNIN HERÄTYS SEIS (PT 26.11. 12.0x, P-261125-33, kiintiö 89 %): ei ScheduleWakeupia; vain nollausvahti ja ALOITA-viestit, muuten lepo omistajan tai KK:n sanaan asti.
+## PYSÄYTYS PURETTU (OMISTAJAN PÄÄTÖS 27.11. 07.22 "Jatka töitä", P-261127-1; PT 27.11. 09.5x)
+Työ jatkuu: Jatka- ja KATSAUS-kehotukset, yöajot ja tunnin herätys normaalisti (luku Tunnin herätys alla). Aiemmat TYÖ SEIS (P-261126-2) ja TUNNIN HERÄTYS SEIS (P-261125-33) eivät ole voimassa.
 
 ## Tunnin herätys (KK 25.11. 01.53 ja 01.58, hbv ja hbx; pysyvä)
 YKSI ScheduleWakeup 3600 s, prompt: "Lue /Users/Shared/Claude/Matkakirja-posti/KIERROS.md ja aja tunnin herätys". Herätys tekee vain tämän luvun työt, ajastaa itsensä uudelleen ja varmistaa, että nollausvahti on käynnissä. Uusi sessio ajastaa herätyksen heti alussa.
@@ -26,4 +24,4 @@ YKSI ScheduleWakeup 3600 s, prompt: "Lue /Users/Shared/Claude/Matkakirja-posti/K
 ## Varmuuskopiot (launchd ei aja näitä; KK 12.11. 12.04, omistajan ehtoja ei muutettu) — tunnin herätyksessä
 - PEILI kerran tunnissa: jos /Users/Shared/Claude/proto-3d/lokit/varmuuskopio-viimeisin.txt on yli 60 min vanha → aja `zsh /Users/Shared/Claude/proto-3d/tyokalut/varmuuskopioi-natiivi.sh` (taustalle). "Varmuuskopiointi valmis" = ok; VARMUUSKOPIO-rivi (varmuuskopio-VIKA.txt) → rivi PT:lle.
 - BUNDLE kerran yössä klo 02–05 (ei hiljaisella tunnilla): `zsh /Users/Shared/Claude/proto-3d/tyokalut/bundle-natiivi-nas.sh` (taustalle; NAS liitettynä). OK-rivi = ok; VIKA tai NAS puuttuu → rivi PT:lle. Ei launchctl-komentoja eikä plist-muutoksia.
-- ÄÄNIMASTERIT NAS:LLE (KK 12.11. 15.45, aaniluvat sääntö 8: raaka-PCM vain T7:llä; PT teki ensikopion 12.11. 15.5x, 9825 tdst / 24 Gt): yökierroksella kerran vuorokaudessa (klo 02–05, ei hiljaisella tunnilla), kun T7 ja NAS ovat liitettyinä: `rsync -a "/Volumes/T7 4TB/koodaus/Matkakirja-aanimasterit/" /Volumes/NAS-Homes/samireivinen/Matkakirja-arkisto/aanimasterit/` (EI --deleteä). Rivi PT:lle vain virheestä tai jos levy puuttuu.
+- ÄÄNIMASTERIT NAS:LLE (KK 12.11. 15.45, aaniluvat sääntö 8: raaka-PCM vain T7:llä; PT teki ensikopion 12.11. 15.5x, 9825 tdst / 24 Gt): yökierroksella kerran vuorokaudessa (klo 02–05, ei hiljaisella tunnilla), kun T7 ja NAS ovat liitettyinä: `rsync -a "/Volumes/T7 4TB/Matkakirja-aanimasterit/" /Volumes/NAS-Homes/samireivinen/Matkakirja-arkisto/aanimasterit/` (EI --deleteä). Rivi PT:lle vain virheestä tai jos levy puuttuu.
