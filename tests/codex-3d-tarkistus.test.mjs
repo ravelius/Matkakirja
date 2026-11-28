@@ -215,4 +215,11 @@ test('ELÄIN toimituksessa: .md-rivi, MANIFEST.json tyyppi "eläin" tai koko toi
   sisaltaa(T['c.glb'].virheet, 'korkeus');                                                        // merkitsemätön: ihmisen raja
   T = Object.fromEntries(tarkistaToimitus(d, { elain: 'lintu' }).tiedostot.map((x) => [x.nimi, x]));   // --elain=lintu
   assert.deepEqual(T['c.glb'].virheet, []);
+  // tunnettu eläinmalli (KK 28.11. 13.37): livia.glb ilman ELÄIN-merkintää → lintu, ei ihmisen korkeusrajaa
+  writeFileSync(join(d, 'livia.glb'), c);
+  writeFileSync(join(d, 'SHA256SUMS'), `${h(a)}  a.glb\n${h(b)}  b.glb\n${h(c)}  c.glb\n${h(c)}  livia.glb\n`);
+  const r = tarkistaToimitus(d); T = Object.fromEntries(r.tiedostot.map((x) => [x.nimi, x]));
+  assert.deepEqual(T['livia.glb'].virheet, []); assert.equal(T['livia.glb'].tiedot.laji, 'lintu');
+  assert.ok(r.huomiot.some((x) => /livia\.glb: tunnettu eläinmalli \(lintu\)/.test(x)));
+  sisaltaa(T['c.glb'].virheet, 'korkeus');                                                        // muut ennallaan
 });
