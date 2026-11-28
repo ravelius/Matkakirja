@@ -35,7 +35,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | musiikki-ja-tehosteet | Musiikki ja tehosteet | ÄÄ | 3.0 kt | 12.11.2026 |
 | grafiikan-tuotanto | Grafiikan tuotanto | PT | 3.0 kt | 12.11.2026 |
 | mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 12.11.2026 |
-| valo-ja-materiaalit | Valo ja materiaalit | VS | 3.0 kt | 20.11.2026 |
+| valo-ja-materiaalit | Valo ja materiaalit | VS | 3.0 kt | 28.11.2026 |
 | suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 12.11.2026 |
 | lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 2.9 kt | 12.11.2026 |
 | media-ja-ampari | Media ja ämpäri | JU | 3.0 kt | 12.11.2026 |
@@ -49,7 +49,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kone-ja-levy | Kone ja levy | PT | 3.0 kt | 27.11.2026 |
 | tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 25.11.2026 |
 | avaimet-ja-luvat | Avaimet ja luvat | PT | 2.8 kt | 12.11.2026 |
-| roolit-ja-viestit | Roolit ja viestit | PT | 2.9 kt | 25.11.2026 |
+| roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 25.11.2026 |
 | omistajan-kanssa | Omistajan kanssa | KK | 3.0 kt | 18.11.2026 |
 | nollaus-ja-luovutus | Nollaus ja luovutus | PT | 2.9 kt | 22.11.2026 |
 | tyolista-ja-karjet | Työlista ja kärjet | KK | 3.0 kt | 12.11.2026 |
