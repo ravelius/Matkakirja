@@ -6,20 +6,30 @@ Pelikuvaa ei ole verrattu; julkisivun varjostin voi piirtää jotain samannäkö
 
 | # | osa | taulu | näkyy valokuvissa | huomio |
 |---|-----|-------|-------------------|--------|
-| 1 | kaivonkansi ja huoltoluukku | `kaivonkansi` | jalkakäytävä ja ajorata | litteä pinta, ei 3D-osa (LAV 24.11. rivi 11, ei toteutettu) |
-| 2 | kaupan ulkomyyntihylly | `ulkomyyntihylly` | hedelmäkauppa markiisin alla | |
-| 3 | alakerran ikkunakalteri ja -kaide | `ikkunakalteri` | katutason ja 1. kerroksen ikkunat | `Ristikaide` ja `Kaide` ovat irrallisia kaiteita |
-| 4 | julkisivun ja parvekkeen kasvit | `parvekekukat` | kahvilat, ikkunalaudat | maassa seisovat ruukut ovat pelissä (`RuukkuPuulaatikko`, `RuukkuKivi`) |
-| 5 | markiisin lamppurivi | `markiisivalot` | kahvilaterassit | |
-| 6 | kaupan rullaristikko ja -kaihdin | `rullakaihdin` | suljetut liiketilat | |
-| 7 | seinälippu | `seinalippu` | virastot, ravintolat | pelissä vain vapaasti seisova `Lipputanko` |
-| 8 | kattoantenni | `kattoantenni` | savupiiput ja katot | piipunhatut ovat jo pelissä |
-| 9 | ruokalistakotelo oven pielessä | `ruokalistakotelo` | ravintoloiden sisäänkäynnit | A-teline (`KatuKyltti`) on jo pelissä |
+| 1 | kaivonkansi ja huoltoluukku | `kaivonkansi` (2 kuvaa) | jalkakäytävä ja ajorata | litteä pinta, ei 3D-osa (LAV 24.11. rivi 11, ei toteutettu) |
+| 2 | kaupan ulkomyyntihylly | `ulkomyyntihylly` (1 kuva) | hedelmäkauppa markiisin alla | |
+| 3 | alakerran ikkunakalteri ja -kaide | `ikkunakalteri` (3 kuvaa) | katutason ja 1. kerroksen ikkunat | `Ristikaide` ja `Kaide` ovat irrallisia kaiteita |
+| 4 | julkisivun ja parvekkeen kasvit | `parvekekukat` (4 kuvaa) | kahvilat, ikkunalaudat | maassa seisovat ruukut ovat pelissä (`RuukkuPuulaatikko`, `RuukkuKivi`) |
+| 5 | markiisin lamppurivi | `markiisivalot` (3 kuvaa) | kahvilaterassit | |
+| 6 | kaupan rullaristikko ja -kaihdin | `rullakaihdin` (1 kuva) | suljetut liiketilat | |
+| 7 | seinälippu | `seinalippu` (3 kuvaa) | virastot, ravintolat | pelissä vain vapaasti seisova `Lipputanko` |
+| 8 | kattoantenni | `kattoantenni` (3 kuvaa) | savupiiput ja katot | piipunhatut ovat jo pelissä |
+| 9 | ruokalistakotelo oven pielessä | `ruokalistakotelo` (3 kuvaa) | ravintoloiden sisäänkäynnit | A-teline (`KatuKyltti`) on jo pelissä |
 | 10 | ilmajohdot (julkisivujen välissä) | ei taulua (vain 1 kuva: `apteekin-risti` k3) | harvinainen | ei suositella ennen lisäkuvia |
 
 Jo pelissä, ei listalla: A-teline, Mupi, jäteastia, puun kuoppa, talonnumeron levy, liikekyltti, seinälyhty, muistolaatta, Wallace, Morris,
 metro, skootteri, aurinkovarjo, terassin lämmitin.
 
-Kilvet: `Kadunnimikyltti` ja `Talonnumero` ovat pelissä tyhjiä levyjä; taulut `katukilpi` ja `talonumero`.
+Kilvet: `Kadunnimikyltti` ja `Talonnumero` ovat pelissä tyhjiä levyjä; taulut `katukilpi` (4 kuvaa) ja `talonumero` (5 kuvaa).
+
+Kesken: `kaivonkansi`, `ulkomyyntihylly` ja `rullakaihdin` ovat alle 3 kuvaa. Lisäkuvien ja kilpien lähikuvien lataus keskeytyi 28.11.
+klo 20.30 (HTTP 429); jatko aikaisintaan 29.11. klo 08.
+
+## Kilpien kirjasin (ehdotus, odottaa KK:ta; ei ladattu)
+
+| käyttö | ehdotus | lisenssi (luettu google/fonts OFL.txt 28.11.) | vastaavuus |
+|---|---|---|---|
+| kadunnimi, nykymalli (kapeat groteskit versaalit) | Barlow Condensed SemiBold | SIL OFL 1.1, Copyright 2017 The Barlow Project Authors | silmämääräinen arvio, ei vertailtu piirrettynä |
+| talonumero ja vanha kilpi (antiikva, suuri paksu–ohut-vaihtelu) | Libre Bodoni Bold | SIL OFL 1.1, Copyright 2012 The Libre Bodoni Project Authors | sama varaus |
 
 Mitat ovat tauluissa arvioita valokuvasta (merkitty `ARVIO VALOKUVASTA` mittakaavoineen ja virherajoineen), eivät virallisia mittoja.

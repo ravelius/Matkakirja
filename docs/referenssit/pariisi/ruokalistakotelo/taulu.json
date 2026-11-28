@@ -15,6 +15,11 @@
       "pakollinen": true
     },
     {
+      "teksti": "muunnos: puukehyksinen liitutaulu seinässä oven pielessä (k3)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
       "teksti": "kehys tumma tai messinki, sisältö vaalea suorakaide",
       "etaisyys_m": 10,
       "pakollinen": true
@@ -103,6 +108,28 @@
       "suunta": null,
       "leveys": 1280,
       "korkeus": 1600
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-le-caf-62-rue-tiquetonne-paris.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Le Café, 62 Rue Tiquetonne (Paris).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Le_Caf%C3%A9,_62_Rue_Tiquetonne_(Paris).jpg",
+      "tekija": "Sali Sasaki",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "63b86a764e9a678d768eb924eca2f0648e8a4ab2bc2f80db2752ada5ac8e6754",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 833,
+        "y": 443,
+        "w": 81,
+        "h": 210
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1063
     }
   ],
   "pelipaikka": null,

@@ -18,6 +18,11 @@
       "teksti": "palaa myös päivällä (k1, k2)",
       "etaisyys_m": 30,
       "pakollinen": true
+    },
+    {
+      "teksti": "muunnos: tiheä pienten lamppujen ketju raidallisen markiisin reunassa (k3)",
+      "etaisyys_m": 10,
+      "pakollinen": false
     }
   ],
   "mitat": [
@@ -102,6 +107,28 @@
       "suunta": null,
       "leveys": 1600,
       "korkeus": 1067
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-fa-ade-et-terrasse-d-angle-de-la-brasserie-le-ch.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Façade et terrasse d'angle de la brasserie Le Choupinet, boulevard Saint-Michel, Paris 6e.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_et_terrasse_d%27angle_de_la_brasserie_Le_Choupinet,_boulevard_Saint-Michel,_Paris_6e.jpg",
+      "tekija": "Artisbenjamin",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "2b17ac3ec0d9e27b14b5fa89593847ec4635f1168475542c2e275434bdee85af",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 217,
+        "y": 825,
+        "w": 254,
+        "h": 50
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1280,
+      "korkeus": 1600
     }
   ],
   "pelipaikka": null,
@@ -111,7 +138,7 @@
     "vari": {}
   },
   "ei_tiedeta": [
-    "yleisyys muissa kahviloissa: kaikki taulun kuvat tästä kohdasta on syytä tarkistaa, ettei malli toistu vain yhdestä kahvilasta"
+    "yleisyys: k1 ja k2 samasta kahvilasta (Café de Flore)"
   ],
   "hyvaksytty": null
 }

@@ -10,7 +10,7 @@
       "pakollinen": true
     },
     {
-      "teksti": "pinnassa toistuva nystyrä- tai ruutukuvio (k1)",
+      "teksti": "pinnassa toistuva nystyrä- tai kirjainmainen kohokuvio (k1, k2)",
       "etaisyys_m": 3,
       "pakollinen": true
     },
@@ -78,6 +78,28 @@
       "suunta": null,
       "leveys": 1600,
       "korkeus": 1309
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-station-rocher-laborde-v-lib-m-tropole-rue-roche.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Station Rocher Laborde Vélib' Métropole Rue Rocher - Paris VIII (FR75) - 2026-04-06 - 5.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Station_Rocher_Laborde_V%C3%A9lib%27_M%C3%A9tropole_Rue_Rocher_-_Paris_VIII_(FR75)_-_2026-04-06_-_5.jpg",
+      "tekija": "Chabe01",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "24dd0e23ff0e6fc52f2fdc1656adfaeb3bfe56a5685bdad78ff584878b290c34",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 87,
+        "y": 942,
+        "w": 233,
+        "h": 113
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
     }
   ],
   "pelipaikka": null,
