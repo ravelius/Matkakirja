@@ -70,7 +70,10 @@ def suojatut(kansio='/Users/Shared/Claude/unity'):
 
 # PT 28.11. 15.52: puut-20261010 siirtyi T7:lle ja Linssit-testit ohittivat sen (UnauthorizedAccessException; testit eivät lue
 # T7:ää, TCC). Testien ja pelikoodin lähteissä kirjaimellisesti mainittua proto-3d/_tyo/<rooli>/<kansio>-polkua ei siirretä.
-LUETTAVAT_LAHTEET = (P + '/Matkakirja-proto/Linssit-testit', P + '/Matkakirja-proto/Assets/Matkakirja')
+LUETTAVAT_LAHTEET = tuple(P + '/Matkakirja-proto/' + k for k in
+                          ('Linssit-testit', 'Kartta-testit', 'Peli-testit', 'UI-testit', 'Assets/Matkakirja'))
+# PT 28.11. 16.28: Kartta-testit ohitti _tyo/aineet-tekstuurit (polku kootaan koodissa, ei kirjaimellisesti; T7:llä 24.11. alkaen).
+TESTIEN_KANSIOT = [P + '/_tyo/aineet']
 
 
 def testien_polut(lahteet=LUETTAVAT_LAHTEET):
@@ -90,7 +93,7 @@ def testien_polut(lahteet=LUETTAVAT_LAHTEET):
 
 
 def valitse():
-    suoja = suojatut() + testien_polut()
+    suoja = suojatut() + testien_polut() + TESTIEN_KANSIOT
     for x in json.load(open(KARTOITUS)):
         p, r, botti = x['polku'], x['ryhma'], 'botti-pelaa' in x['polku']
         if x['linkki'] or any(e in p for e in EI_KOSKAAN) or x['gt'] * 2**30 < MIN_TAVUT:
