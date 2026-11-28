@@ -11,10 +11,10 @@
 # Ainoa nimetty poikkeus: Wikimedian rajapinta /w/api.php vain lipulla --wikimedia-rajapinta (kortti lisenssit-ja-lataukset: EI VIKA,
 # säännöt 5–6); lippu kirjataan tulokseen ja lokiin. Mikään muu kielletty polku ei avaudu millään lipulla.
 import sys, os, re, time, json, urllib.request, urllib.error, urllib.parse
-UA = "Matkakirja-tyokalu/1.0"
+UA = "lisenssitarkistus-tyokalu/1.0"
 NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
-# KK:N PÄÄTÖS 28.11.2026 klo 02.35: yleinen asiakasnimi ilman yhteysosoitetta KAIKILLE palvelimille (myös Wikimedia; korvaa
-# 23.11. 20.48 yhteysosoitteen). Jos sivusto hylkää yleisen nimen → rivi KK:lle (omistaja päättää, mitä yhteystietoa saa käyttää).
+# KK:N PÄÄTÖS 28.11.2026 klo 02.37 (kortti lisenssit-ja-lataukset 6 [R-2.183]: kuvaava tunniste ilman omistajan sähköpostia; kortti
+# voittaa 23.11. 20.48): sama tunniste KAIKILLE palvelimille, ei osoitetta, ei projektin URL:ää eikä nimeä. Hylkäys → rivi KK:lle.
 UA_WIKIMEDIA = UA
 def ua_hostille(url):
     return UA
