@@ -1,0 +1,116 @@
+{
+  "taso": "pariisi",
+  "laji": "ruokalistakotelo",
+  "nimi": "ruokalistakotelo ja -teline oven pielessä",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "lasikantinen kehystetty kotelo, jossa vaalea paperi, oven vieressä seinässä rinnan korkeudella (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "muunnos: kotelo omalla jalalla sisäänkäynnin vieressä (k2)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kehys tumma tai messinki, sisältö vaalea suorakaide",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "seinäkotelon leveys",
+      "arvo": 0.45,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava oven leveys oletuksella 1,4 m; ±35 %; suuruusluokka"
+    },
+    {
+      "nimi": "seinäkotelon korkeus",
+      "arvo": 0.65,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; sama mittakaava; ±35 %"
+    },
+    {
+      "nimi": "jalallisen telineen korkeus",
+      "arvo": 1.4,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; mittakaava viereiset ihmiset; ±25 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "kehyksen tausta",
+      "srgb": "#141515",
+      "lahde": "A: otos k1"
+    },
+    {
+      "nimi": "paperi",
+      "srgb": "#c5c8c0",
+      "lahde": "A: otos k1"
+    }
+  ],
+  "kuluma": [],
+  "sijoitus": [
+    {
+      "saanto": "ravintolan sisäänkäynnin vieressä",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-rue-de-malte-paris-num-ro-62-porte-01.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Rue de Malte (Paris), numéro 62, porte 01.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Rue_de_Malte_(Paris),_num%C3%A9ro_62,_porte_01.jpg",
+      "tekija": "Coyau",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-28",
+      "sha256": "897005d67a666cdd79ee09f21ae59b1ce3d3af03a364904f42a8c870d323ab91",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 697,
+        "y": 1174,
+        "w": 109,
+        "h": 176
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 922,
+      "korkeus": 1600
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-fa-ade-et-terrasse-d-angle-de-la-brasserie-le-ch.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Façade et terrasse d'angle de la brasserie Le Choupinet, boulevard Saint-Michel, Paris 6e.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_et_terrasse_d%27angle_de_la_brasserie_Le_Choupinet,_boulevard_Saint-Michel,_Paris_6e.jpg",
+      "tekija": "Artisbenjamin",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "2b17ac3ec0d9e27b14b5fa89593847ec4635f1168475542c2e275434bdee85af",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 470,
+        "y": 990,
+        "w": 100,
+        "h": 210
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1280,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "ruokalistakotelo",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [],
+  "hyvaksytty": null
+}

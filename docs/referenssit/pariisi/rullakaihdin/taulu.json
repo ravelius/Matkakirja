@@ -1,0 +1,90 @@
+{
+  "taso": "pariisi",
+  "laji": "rullakaihdin",
+  "nimi": "kaupan rullaristikko ja -kaihdin",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "timanttiverkkoinen metalliristikko näyteikkunan tai lasioven takana (k1)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "suljettu kauppa: tasainen vaakaraidallinen metallipinta koko aukon leveydellä",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kotelo aukon yläreunassa",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "ristikko-oven aukon korkeus",
+      "arvo": 2.4,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava oven korkeus; ±25 %; suuruusluokka"
+    },
+    {
+      "nimi": "timanttiverkon silmäkoko",
+      "arvo": 0.12,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; sama mittakaava; ±40 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "ristikko lasin takana",
+      "srgb": "#575253",
+      "lahde": "A: otos k1"
+    },
+    {
+      "nimi": "tumma taustalasi",
+      "srgb": "#1f2326",
+      "lahde": "A: otos k1"
+    }
+  ],
+  "kuluma": [
+    "graffitit ja tarrat suljetuissa kaihtimissa"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "katutason liiketilan aukossa julkisivun tasossa tai sen takana",
+      "lahde": "A: k1"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-cremerie-du-panth-on-paris-23-july-2015.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Cremerie du Panthéon, Paris 23 July 2015.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Cremerie_du_Panth%C3%A9on,_Paris_23_July_2015.jpg",
+      "tekija": "Daniel X. O'Neil from USA",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "5bf69b2000c3a366b7be95e57eadf9b63b1846af7b17ea9b14fe41ce00c73349",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 48,
+        "y": 614,
+        "w": 272,
+        "h": 240
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1098
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "rullakaihdin",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [],
+  "hyvaksytty": null
+}

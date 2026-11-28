@@ -1,0 +1,93 @@
+{
+  "taso": "pariisi",
+  "laji": "kaivonkansi",
+  "nimi": "kaivonkansi ja huoltoluukku",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "harmaa, jalkakäytävän tasoon upotettu metallikansi",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pinnassa toistuva nystyrä- tai ruutukuvio (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kehys erottuu kiveyksestä; kiveys kiertää luukun (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "suorakaideluukun leveys (k1)",
+      "arvo": 0.9,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava polkupyörän rengas Ø 0,65 m; viisto katse, ±35 %; suuruusluokka"
+    },
+    {
+      "nimi": "suorakaideluukun syvyys (k1)",
+      "arvo": 0.7,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; sama mittakaava, perspektiivi; ±40 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "valurauta, kuiva",
+      "srgb": "#697880",
+      "lahde": "A: otos k1"
+    },
+    {
+      "nimi": "valurauta, märkä tai varjo",
+      "srgb": "#444b4c",
+      "lahde": "A: otos k1"
+    }
+  ],
+  "kuluma": [
+    "kulunut kiiltävä pinta kuvion huipuilla",
+    "urissa likaa ja sammalta (k1)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "jalkakäytävällä ja ajoradalla; k1:ssä mukulakivijalkakäytävällä kaupunkipyöräaseman vieressä",
+      "lahde": "A: k1"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-v-lib-paris.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Vélib Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:V%C3%A9lib_Paris.jpg",
+      "tekija": "Jebulon",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-28",
+      "sha256": "4494c21b772abe761f08bdd2058e96c62ef8afa8e36c2e86f897e255683252db",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 464,
+        "y": 982,
+        "w": 608,
+        "h": 224
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1309
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "kaivonkansi",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "kansien vakiokoot ja merkinnät (ei virallista lähdettä haettu)"
+  ],
+  "hyvaksytty": null
+}
