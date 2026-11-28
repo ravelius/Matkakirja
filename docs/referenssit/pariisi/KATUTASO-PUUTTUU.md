@@ -25,9 +25,13 @@ Kilvet: `Kadunnimikyltti` ja `Talonnumero` ovat pelissä tyhjiä levyjä; taulut
 Kesken: `kaivonkansi`, `ulkomyyntihylly` ja `rullakaihdin` ovat alle 3 kuvaa. Lisäkuvien ja kilpien lähikuvien lataus keskeytyi 28.11.
 klo 20.30 (HTTP 429); jatko aikaisintaan 29.11. klo 08.
 
-## Kilpien kirjasin (ehdotus, odottaa KK:ta; ei ladattu)
+## Kilpien kirjasin (hyväksytty: KK 28.11.2026 klo 20.34; ei vielä ladattu)
 
-| käyttö | ehdotus | lisenssi (luettu google/fonts OFL.txt 28.11.) | vastaavuus |
+Lisenssi SIL OFL 1.1 (pysyvä latauslupa, kortti lisenssit-ja-lataukset 1). Lähde github.com/google/fonts, kansiot `ofl/barlowcondensed` ja
+`ofl/librebodoni`, lisenssiteksti luettu 28.11.2026. Valinta on silmämääräinen: se verrataan piirrettynä katukilven lähikuvaan, kun
+kuvalataus onnistuu (aikaisintaan 29.11. klo 08), ja KK:lle ILMOITUS, jos kirjainmuoto ei vastaa.
+
+| käyttö | kirjasin | lisenssi (luettu google/fonts OFL.txt 28.11.) | vastaavuus |
 |---|---|---|---|
 | kadunnimi, nykymalli (kapeat groteskit versaalit) | Barlow Condensed SemiBold | SIL OFL 1.1, Copyright 2017 The Barlow Project Authors | silmämääräinen arvio, ei vertailtu piirrettynä |
 | talonumero ja vanha kilpi (antiikva, suuri paksu–ohut-vaihtelu) | Libre Bodoni Bold | SIL OFL 1.1, Copyright 2012 The Libre Bodoni Project Authors | sama varaus |
