@@ -1,7 +1,7 @@
 """Kaukomaan yövalojen vientipaketti (Karttaseppä 9.10.2026): kaukomaa/yo-v1/<id>/{z}/{x}/{y}.jpg + index.json + LAHTEET.md + SHA256SUMS.
 Käyttö: python3 kaukomaa-yo-paketti.py <paketti> <id1,id2,…>"""
 import os, sys, json, shutil, hashlib
-K = '/Volumes/T7 4TB/Matkakirja-karttaseppa/iss-kuvauspaikat/kaukomaa'
+K = '/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/iss-kuvauspaikat/kaukomaa'
 P, ids = sys.argv[1], sys.argv[2].split(',')
 assert not os.path.exists(P), P
 ix = {'versio': 'yo-v1', 'osoite': 'kaukomaa/yo-v1/{id}/{z}/{x}/{y}.jpg', 'jako': 'sama kuin kaukomaa/v1 (XYZ Web Mercator, y pohjoisesta, 256 px)',

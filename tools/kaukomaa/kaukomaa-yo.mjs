@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import jpeg from 'jpeg-js';
 import { PNG } from 'pngjs';
 import { fromUrl } from 'geotiff';
-const ID = process.argv[2], K = `/Volumes/T7 4TB/Matkakirja-karttaseppa/iss-kuvauspaikat/kaukomaa/${ID}`;
+const ID = process.argv[2], K = `/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/iss-kuvauspaikat/kaukomaa/${ID}`;
 const T = JSON.parse(fs.readFileSync(`${K}/paikka.json`, 'utf8'));
 const t0 = Date.now(), loki = (...a) => console.log(((Date.now() - t0) / 1000).toFixed(0).padStart(5) + 's', ...a);
 const xLon = (x, z) => (x / 2 ** z) * 360 - 180, yLat = (y, z) => (Math.atan(Math.sinh(Math.PI * (1 - (2 * y) / 2 ** z))) * 180) / Math.PI;

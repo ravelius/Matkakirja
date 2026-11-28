@@ -1,6 +1,6 @@
 # Tekoälypinnat: työkalut ja mallit (Karttaseppä 9.10.2026)
 
-Omistaja hyväksyi tekoälypintojen kokeen (PT 9.10.). Kaikki on T7:llä (`/Volumes/T7 4TB/Matkakirja-karttaseppa/tekoalypinnat/`), ei käynnistyslevyllä. Mallit on ladattu vain safetensors-muodossa, ja lisenssi on tarkistettu mallisivulta ennen latausta.
+Omistaja hyväksyi tekoälypintojen kokeen (PT 9.10.). Kaikki on T7:llä (`/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/tekoalypinnat/`), ei käynnistyslevyllä. Mallit on ladattu vain safetensors-muodossa, ja lisenssi on tarkistettu mallisivulta ennen latausta.
 
 | Tiedosto (ComfyUI/models/…) | Lähde | Lisenssi | Kaupallinen käyttö |
 |---|---|---|---|

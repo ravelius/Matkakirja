@@ -331,8 +331,8 @@ function yhdista(N, A, T) {
 
 // ===================== Kuvauspaikka: lohkot, laatat, DEM, luettelo =====================
 const KAUKOMAA = process.env.KAUKOMAA === '1';
-const ULOS = process.env.ULOS || (KAUKOMAA ? '/Volumes/T7 4TB/Matkakirja-karttaseppa/iss-kuvauspaikat/kaukomaa' : '/Volumes/T7 4TB/Matkakirja-karttaseppa/iss-kuvauspaikat/v2');
-const V1_TILA = '/Volumes/T7 4TB/Matkakirja-karttaseppa/iss-eurooppa-s2/2026-10-01b/tila.json';
+const ULOS = process.env.ULOS || (KAUKOMAA ? '/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/iss-kuvauspaikat/kaukomaa' : '/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/iss-kuvauspaikat/v2');
+const V1_TILA = '/Volumes/T7 4TB/koodaus/Matkakirja-karttaseppa/iss-eurooppa-s2/2026-10-01b/tila.json';
 const JUURI_Z = 11, LOHKO_N = 8, ETUKATEEN = 2;
 const O12 = { ovB: 1, ovS: 0 }, O13 = { ovB: 0, ovS: 0 };
 // Linssiseppä 2:n alustava lista 1.10.2026 (tunniste: lat, lon)
