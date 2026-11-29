@@ -7,6 +7,7 @@ SÄÄNNÖT:
 2. Vaatteissa harmaa kartta: laskokset ja raidat, vaatteen oma väri säilyy; farkuissa valokuvan kulumat. [P-261127-4]
 3. Pysähtynyt ihminen seisoo: jalat eivät jatka kävelyliikettä, kun ihminen pysyy paikallaan. [P-261128-36] [P-261128-37]
 4. Ihmisten kengät ja varjo ovat maan näkyvällä pinnalla myös pihoilla ja rinteissä: kukaan ei uppoa maahan. [P-261129-1]
+5. Kävely: vilkas ajorata vain suojatieltä tai lasketusta ylityspaikasta, hiljainen katu vapaa; näkyvä este pysäyttää, näkymätön ei koskaan; lähellä kävely, kaukana kevyt juoksu. Vilkas = pelin autojen tieluokat trunk–tertiary, ei paikkaluokka bulevardi; testi vertaa luokat. [P-261124-15] [P-261124-16]
 
 EI VIKA:
 - Ei vielä merkittyjä.
