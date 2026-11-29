@@ -1,0 +1,53 @@
+{
+  "taso": "pariisi",
+  "laji": "kirkko-romaaninen-torni",
+  "nimi": "kirkko-romaaninen-torni",
+  "suoja": "",
+  "tuntomerkit": [
+    {
+      "teksti": "vastaava natiivin osa-arkki (tyyliperheet/osat, julkaisija/juna-224, luettu 30.11.2026): kirkko-huippu-pyramidi, kirkko-huippu-satulakatto, kirkko-kellokerros",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "Saint-Germain-des-Prés: länsitornin (clocher-porche) korkeus",
+      "arvo": 64,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: https://www.patrimoine-histoire.fr/Patrimoine/Paris/Paris-Saint-Germain-des-Pres.htm \"(d'une hauteur de 64 mètres)\" (29.11.2026). Ristiriita: https://www.cityzeum.com/eglise-saint-germain-des-pres \"près de 70 mètres de haut\". Toista 64 m:n lähdettä ei löytynyt."
+    },
+    {
+      "nimi": "Saint-Germain-des-Prés: kirkon kokonaispituus",
+      "arvo": 75,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: https://www.patrimoine-histoire.fr/Patrimoine/Paris/Paris-Saint-Germain-des-Pres.htm \"étale ses 75 mètres (hors tout)\" (29.11.2026)"
+    },
+    {
+      "nimi": "Saint-Germain-des-Prés: kuorin leveys",
+      "arvo": 30,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: https://fr.wikipedia.org/wiki/Abbaye_de_Saint-Germain-des-Prés \"La largeur de l'édifice atteint {{unité|30|m}} au niveau du chœur\" (29.11.2026). Lähde tallennettu aiemmin (taulu1/frwiki.json), ei uutta hakua."
+    },
+    {
+      "nimi": "Saint-Germain-des-Prés: kuorin keskilaivan holvin korkeus",
+      "arvo": 20,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: https://fr.wikipedia.org/wiki/Abbaye_de_Saint-Germain-des-Prés \"la hauteur sous les sommets des voûtes du vaisseau central du chœur est {{unité|20|m}}\" (29.11.2026). Lähde tallennettu aiemmin (taulu1/frwiki.json)."
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [],
+  "kuvat": [],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [
+    "Saint-Germain-des-Prés, torni: toista lähdettä 64 m:lle ei löytynyt (cityzeum n. 70 m)."
+  ],
+  "hyvaksytty": null
+}

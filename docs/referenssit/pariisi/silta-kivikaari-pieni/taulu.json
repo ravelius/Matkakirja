@@ -1,0 +1,111 @@
+{
+  "taso": "pariisi",
+  "laji": "silta-kivikaari-pieni",
+  "nimi": "silta-kivikaari-pieni",
+  "suoja": "",
+  "tuntomerkit": [],
+  "mitat": [
+    {
+      "nimi": "Petit-Pont (1853): pituus",
+      "arvo": 32,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: AFGC, https://www.afgc.asso.fr/history-heritage/petit-pont-a-paris/ : \"Longueur totale : 32 m\" (haettu 29.11.2026). Ristiriidat: paris1900 31 m; fr.wikipedia infolaatikko 32, leipäteksti 38 (yksi lähde)."
+    },
+    {
+      "nimi": "Petit-Pont: leveys",
+      "arvo": 20,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/petit-pont-a-paris/ : \"Largeur utile : 20 m\" | paris1900, https://paris1900.lartnouveau.com/ponts/petit_pont.htm : \"pour une largeur de 20 m\" (haettu 29.11.2026). paris1900 ja AFGC voivat nojata samaan alkuperäisaineistoon; riippumattomuutta ei voi osoittaa."
+    },
+    {
+      "nimi": "Petit-Pont: yhden kaaren jänneväli",
+      "arvo": 31,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/petit-pont-a-paris/ : \"dont la portée, de trente et un mètres\" | fr.wikipedia, https://fr.wikipedia.org/wiki/Petit_pont_Cardinal-Lustiger : \"voûte en arc de cercle]] de 31 à {{unité|32.5|m}}\" (haettu 29.11.2026). Ristiriita: sama AFGC-sivu myös '32 m d'ouverture et surbaissée au 1/10'; fr.wikipedia 31-32,5 m."
+    },
+    {
+      "nimi": "Pont de l'Archevêché (1828): pituus",
+      "arvo": 67.2,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-de-larcheveche-a-paris/ : \"Longueur totale : 67,20 m\" | paris1900, https://paris1900.lartnouveau.com/ponts/pont_de_l_archeveche.htm : \"d'une longueur de 67 mètres\" (haettu 29.11.2026). Ristiriidat: fr.wikipedia 68; art-et-histoire 47 m. paris1900 ja AFGC voivat nojata samaan alkuperäisaineistoon; riippumattomuutta ei voi osoittaa."
+    },
+    {
+      "nimi": "Pont de l'Archevêché: leveys otsapintojen välillä",
+      "arvo": 11,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/ville/Paris_archeveche.php : \"La largeur entre les têtes est de 11 mètres\" | AFGC, https://www.afgc.asso.fr/history-heritage/pont-de-larcheveche-a-paris/ : \"Largeur utile : 11 m\" (haettu 29.11.2026). Ajorata 7,20 ja jalkakäytävät 1,80 (art-et-histoire); AFGC 7 ja 2."
+    },
+    {
+      "nimi": "Pont de l'Archevêché: kaarien määrä",
+      "arvo": 3,
+      "yksikko": "kpl",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-de-larcheveche-a-paris/ : \"Trois arches en maçonnerie de 15 m, 17 m et 15 m\" | Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/A : \"composé de trois arches en arc de cercle\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Pont de l'Archevêché: keskikaaren jänneväli",
+      "arvo": 17,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-de-larcheveche-a-paris/ : \"de 15 m, 17 m et 15 m d'ouverture\" | Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/A : \"celle du milieu 17 m. et les deux autres 15 m. d'ouverture\" (haettu 29.11.2026). Ristiriita: art-et-histoire ja Prade 1982 (https://www.afgc.asso.fr/app/uploads/2023/06/HistoireAdminPontsParis_Prade-1982b.pdf : \"trois arches de 17 m 10 d'ouver-\" [rivinvaihto]) antavat 17,10."
+    },
+    {
+      "nimi": "Pont de l'Archevêché: sivukaarien jänneväli",
+      "arvo": 15,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-de-larcheveche-a-paris/ : \"de 15 m, 17 m et 15 m d'ouverture\" | Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/A : \"celle du milieu 17 m. et les deux autres 15 m. d'ouverture\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Pont de l'Archevêché: välipilarin paksuus holvin kannassa",
+      "arvo": 2.3,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/ville/Paris_archeveche.php : \"L'épaisseur des piles mesurée à la naissance des voûtes est de 2,30m\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Pont de l'Archevêché: maatuen paksuus",
+      "arvo": 9,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/ville/Paris_archeveche.php : \"celle des culées de 9 mètres\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Pont de l'Archevêché: keskikaaren nousu (flèche)",
+      "arvo": 2.4,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/ville/Paris_archeveche.php : \"Celle du milieu a 17,10m de largeur sur 2,40m de flèche\" (haettu 29.11.2026). Sivukaaret 2 m."
+    },
+    {
+      "nimi": "Vanha Petit-Pont (1719-1853): pienin jänneväli (3 kaarta)",
+      "arvo": 6.4,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/Pont_(Petit) : \"trois arches à plein ceintre, de 6 m. 40 c. à 9 m. 70 c. d'ouverture\" (haettu 29.11.2026). Purettu 1850-luvulla."
+    },
+    {
+      "nimi": "Vanha Petit-Pont (1719-1853): suurin jänneväli",
+      "arvo": 9.7,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/Pont_(Petit) : \"trois arches à plein ceintre, de 6 m. 40 c. à 9 m. 70 c. d'ouverture\" (haettu 29.11.2026). Purettu 1850-luvulla."
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [],
+  "kuvat": [],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [
+    "Petit-Pont: kaaren nousu suorana metrilukuna (vain suhde 1/10) ja laen korkeus",
+    "kaiteen korkeus kummallakin sillalla"
+  ],
+  "hyvaksytty": null
+}
