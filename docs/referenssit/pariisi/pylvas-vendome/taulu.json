@@ -73,7 +73,14 @@
   "kuluma": [],
   "sijoitus": [],
   "kuvat": [],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.86747,
+    "lon": 2.32944,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "2 lähdettä: fr.wikipedia Colonne Vendôme, tietolaatikko 48.867470, 2.329440; https://www.cityzeum.com/colonne-vendome karttamerkki 48.867510, 2.329702 (29.11.2026). lat ja lon = maamerkin keskipiste aukion keskellä; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
   "kortti": null,
   "ei_tiedeta": [
     "nykyisen (Dumont) patsaan korkeus varmasti: ainoa tallennettu luku 3,50 m ei yksilöi patsasta",

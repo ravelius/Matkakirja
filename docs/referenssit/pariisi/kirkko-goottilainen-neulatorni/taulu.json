@@ -3,7 +3,13 @@
   "laji": "kirkko-goottilainen-neulatorni",
   "nimi": "kirkko-goottilainen-neulatorni",
   "suoja": "",
-  "tuntomerkit": [],
+  "tuntomerkit": [
+    {
+      "teksti": "vastaava natiivin osa-arkki (tyyliperheet/osat, julkaisija/juna-224, luettu 30.11.2026): kirkko-huippu-sarmaneula, kirkko-kellokerros",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
   "mitat": [
     {
       "nimi": "Sainte-Clotilde: julkisivun huippujen (flèches) korkeus",

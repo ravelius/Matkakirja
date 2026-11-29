@@ -59,7 +59,14 @@
   "kuluma": [],
   "sijoitus": [],
   "kuvat": [],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.853165,
+    "lon": 2.369139,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Colonne de Juillet, tietolaatikko 48.853165, 2.369139 (29.11.2026). lat ja lon = maamerkin keskipiste aukion keskellä; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
   "kortti": null,
   "ei_tiedeta": [
     "pronssisen jalustan (piédestal) korkeus ja leveys",

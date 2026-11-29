@@ -3,7 +3,13 @@
   "laji": "kirkko-barokki-julkisivu",
   "nimi": "kirkko-barokki-julkisivu",
   "suoja": "",
-  "tuntomerkit": [],
+  "tuntomerkit": [
+    {
+      "teksti": "vastaava natiivin osa-arkki (tyyliperheet/osat, julkaisija/juna-224, luettu 30.11.2026): kirkko-huippu-barokki",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
   "mitat": [
     {
       "nimi": "Saint-Roch: portaalijulkisivun leveys",

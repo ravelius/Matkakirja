@@ -3,7 +3,13 @@
   "laji": "liike-apteekki",
   "nimi": "liike-apteekki",
   "suoja": "",
-  "tuntomerkit": [],
+  "tuntomerkit": [
+    {
+      "teksti": "julkisivun osat omissa tauluissaan (ei muuteta): apteekin-risti, markiisi, rullakaihdin",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
   "mitat": [
     {
       "nimi": "Kylttivyön (bandeau) korkeus, sääntömääräinen enimmäisarvo",

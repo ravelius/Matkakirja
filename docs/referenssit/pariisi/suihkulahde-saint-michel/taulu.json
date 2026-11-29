@@ -29,7 +29,8 @@
   "ei_tiedeta": [
     "Pyhän Mikaelin patsaan korkeus (sallitusta, tallennetusta lähteestä ei löytynyt)",
     "altaiden mitat (leveys, syvyys, korkeus)",
-    "keskussyvennyksen ja pylväiden mitat"
+    "keskussyvennyksen ja pylväiden mitat",
+    "pelipaikka: suihkulähteen koordinaattia ei ole haetuissa lähteissä (fr.wikipedia-sivuilla kenttä tyhjä, 29.11.2026)"
   ],
   "hyvaksytty": null
 }

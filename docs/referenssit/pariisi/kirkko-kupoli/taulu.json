@@ -3,7 +3,13 @@
   "laji": "kirkko-kupoli",
   "nimi": "kirkko-kupoli",
   "suoja": "",
-  "tuntomerkit": [],
+  "tuntomerkit": [
+    {
+      "teksti": "vastaava natiivin osa-arkki (tyyliperheet/osat, julkaisija/juna-224, luettu 30.11.2026): kirkko-huippu-kupoli",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
   "mitat": [
     {
       "nimi": "Saint-Paul-Saint-Louis: kupolin korkeus",

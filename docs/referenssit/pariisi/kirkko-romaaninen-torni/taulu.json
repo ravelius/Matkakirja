@@ -3,7 +3,13 @@
   "laji": "kirkko-romaaninen-torni",
   "nimi": "kirkko-romaaninen-torni",
   "suoja": "",
-  "tuntomerkit": [],
+  "tuntomerkit": [
+    {
+      "teksti": "vastaava natiivin osa-arkki (tyyliperheet/osat, julkaisija/juna-224, luettu 30.11.2026): kirkko-huippu-pyramidi, kirkko-huippu-satulakatto, kirkko-kellokerros",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
   "mitat": [
     {
       "nimi": "Saint-Germain-des-Prés: länsitornin (clocher-porche) korkeus",

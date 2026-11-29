@@ -3,7 +3,13 @@
   "laji": "liike-kahvila",
   "nimi": "liike-kahvila",
   "suoja": "",
-  "tuntomerkit": [],
+  "tuntomerkit": [
+    {
+      "teksti": "julkisivun osat omissa tauluissaan (ei muuteta): markiisi, terassi, rullakaihdin",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
   "mitat": [
     {
       "nimi": "Kylttivyön (bandeau) korkeus, sääntömääräinen enimmäisarvo",

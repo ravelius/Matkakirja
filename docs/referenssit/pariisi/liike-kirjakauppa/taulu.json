@@ -3,7 +3,13 @@
   "laji": "liike-kirjakauppa",
   "nimi": "liike-kirjakauppa",
   "suoja": "",
-  "tuntomerkit": [],
+  "tuntomerkit": [
+    {
+      "teksti": "julkisivun osat omissa tauluissaan (ei muuteta): markiisi, ulkomyyntihylly, rullakaihdin",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
   "mitat": [
     {
       "nimi": "Kylttivyön (bandeau) korkeus, sääntömääräinen enimmäisarvo",
