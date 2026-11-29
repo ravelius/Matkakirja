@@ -37,7 +37,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 12.11.2026 |
 | valo-ja-materiaalit | Valo ja materiaalit | VS | 3.0 kt | 28.11.2026 |
 | suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 29.11.2026 |
-| lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 2.9 kt | 12.11.2026 |
+| lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 3.0 kt | 12.11.2026 |
 | media-ja-ampari | Media ja ämpäri | JU | 3.0 kt | 12.11.2026 |
 | arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 3.0 kt | 29.11.2026 |
 | lisenssit-ja-lataukset | Lisenssit ja lataukset | PT | 3.0 kt | 14.11.2026 |
