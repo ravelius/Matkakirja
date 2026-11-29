@@ -3,10 +3,10 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 
-test('kirjaa.mjs: kahdeksan hyväksymiskoetta väliaikaisessa repossa', () => {
+test('kirjaa.mjs: hyväksymiskokeet (14) väliaikaisessa repossa', () => {
   const r = spawnSync('node', ['tools/kirjaa-kokeet.mjs'], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stdout + r.stderr);
-  assert.match(r.stdout, /KAIKKI 8 KOETTA ODOTETUSTI/);
+  assert.match(r.stdout, /KAIKKI 14 KOETTA ODOTETUSTI/);
 });
 
 // OHJEET-osio (KK 12.11.2026, 20261112-kirjaa-hae-ohjeet.md): hae löytää elävät ohjeet nimestä tai alusta, nimiosumat ensin.
