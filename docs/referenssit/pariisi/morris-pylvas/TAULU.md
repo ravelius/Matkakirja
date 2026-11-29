@@ -1,6 +1,6 @@
 # TAULU: pariisi/morris-pylvas — morris-pylvas
 
-Suoja: vapaa (katukaluste); pelimallissa ei julisteiden sisältöä eikä logoja · hyväksytty: EI VIELÄ
+Suoja: vapaa (katukaluste); pelimallissa ei julisteiden sisältöä eikä logoja · hyväksytty: KK 29.11.2026 klo 21.14
 
 ## Tuntomerkit
 - korkea tummanvihreä lieriö, päällä sipulin muotoinen kupoli ja kapea huippukoriste (k1) (30 m, pakollinen)

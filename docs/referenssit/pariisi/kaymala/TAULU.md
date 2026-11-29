@@ -1,6 +1,6 @@
 # TAULU: pariisi/kaymala — kaymala
 
-Suoja: vapaa (kaupungin automaattikäymälä); pelimallissa ei kyltin tekstiä eikä näytön karttaa · hyväksytty: EI VIELÄ
+Suoja: vapaa (kaupungin automaattikäymälä); pelimallissa ei kyltin tekstiä eikä näytön karttaa · hyväksytty: KK 29.11.2026 klo 21.14
 
 ## Tuntomerkit
 - pyöristetty, lieriömäinen runko (ei laatikko) (10 m, pakollinen)

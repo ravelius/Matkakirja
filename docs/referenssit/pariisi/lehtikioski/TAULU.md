@@ -1,6 +1,6 @@
 # TAULU: pariisi/lehtikioski — lehtikioski
 
-Suoja: vapaa (katukaluste; ei logoja pelimallissa, valokuvan 'Le Kiosque de Paris' -teksti jätetään pois); k1 nykymalli (vihreä, taittuvat sivuseinät), k2 vanha teräsmalli · hyväksytty: EI VIELÄ
+Suoja: vapaa (katukaluste; ei logoja pelimallissa, valokuvan 'Le Kiosque de Paris' -teksti jätetään pois); k1 nykymalli (vihreä, taittuvat sivuseinät), k2 vanha teräsmalli · hyväksytty: KK 29.11.2026 klo 21.14
 
 ## Tuntomerkit
 - tumma, lähes musta metsänvihreä runko ja katto (30 m, pakollinen)
