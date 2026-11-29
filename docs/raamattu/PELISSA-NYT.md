@@ -182,9 +182,9 @@
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
-| Autoja ajaa kaduilla läheltä katsottaessa (kaukaa ei pisteitä) | PÄÄLLÄ | Paikka ajasta katuaineistosta, vain kameran lähellä ja vähintään MinPt pistettä, yksi instansoitu kutsu; KartanElama.Autot.cs r. 1–9 | ui kartanelama autot 1\|0, oletus 1 (r. 24) | 224.199 | NS, NUI | elama |
-| Autojen muoto ja värit: yksi viistoperämalli, kori eri värein, lasit, renkaat ja valot omin värein | PÄÄLLÄ | Yksi verkko, korin kärjet saavat instanssin sävyn (_ElavaSavy); KartanElama.Autot.cs r. 5–6 | – | TARKISTAMATTA | NUI | elama |
-| Autot oikean auton muotoisiksi: renkaat, kaltevat lasit, valot, peilit, useita malleja, taksit ja bussit, enemmän autoja | TYÖN ALLA | 20261129-autot-oikean-auton-muotoisiksi-pk palautettu sha 90b94fa185, EI junassa (merge-base ≠ 0) | – | 90b94fa185 (ei junassa) | PK | elama |
+| Autoja ajaa kaduilla läheltä katsottaessa (kaukaa ei pisteitä) | PÄÄLLÄ | Paikka ajasta, vain kameran lähellä; enintään 64 autoa, 0,30 ms, raja ei alle 16; AutoAikaraja.cs, KartanElama.Autot.cs | ui kartanelama autot 1\|0, oletus 1 | 224.199 | NS, NUI, PK | elama |
+| Autojen muoto ja värit: yksi viistoperämalli, kori eri värein, lasit, renkaat ja valot omin värein | POIS | Korvattu viidellä ajoneuvolla yhdestä mittataulusta (P-261129-17); vanha laatikkoprofiili poistettu VeneMallit.cs:stä | – | – | PK | elama |
+| Autot oikean auton muotoisiksi: renkaat, kaltevat lasit, valot, peilit, useita malleja, taksit ja bussit, enemmän autoja | PÄÄLLÄ | 5 mallia: AutoMittataulu.cs, AutoRakentaja.cs; tarkka alle 45 m (8 autoa); bussi loivilla pääkaduilla | – | 570bdeb02e | PK | elama |
 | Autojen renkaat tiellä (ei ilmassa), myös mäissä ja Roomassa | PÄÄLLÄ | Renkaan alareuna mallin origossa, nosto vain vilkunnan vara (ennen 0,3 m); KartanElama.Autot.cs r. 27–28 | – | 224.266 | PK | elama, maan-korkeus |
 | Autot kallistuvat mäessä tien mukaan | PÄÄLLÄ | Korkeus, nousu ja sivukallistus neljän pyörän maasta (sillalla kansi); KartanElama.Autot.cs r. 191; sha c99dfb53a3 junassa | – (ei kytkintä) | 224.265 | PK | elama, maan-korkeus |
 | Autot ajavat sillan kannella eivätkä veden pinnassa | PÄÄLLÄ | Versiorivit; katujen korkeudet kartan pinnalle latauksen jälkeen (KartanElama.Autot.cs r. 58) | TARKISTAMATTA | 224.225; Seinen sillat 224.244 | NS, KS | elama, sillat |
