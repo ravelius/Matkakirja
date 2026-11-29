@@ -906,6 +906,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-32",
+   "nimi": "PELISSÄ NYT -LUETTELO KIRJASTOON",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "29.11.2026",
+     "klo": "16.39",
+     "lahde": "P-261129-24",
+     "sanat": "Kirjastoon pitäisi merkitä kaikki asiat lyhyessä muodossa, mitä on jo tehty ja millä tavalla ne on jo tehty, koska nyt joudut tarkistamaan monta asiaa koodista ennen kuin pystyt vastaamaan minulle, koska et voi tietää asioita, mutta kannattaisiko ne kirjata lyhyessä muodossa kirjastoon, jotta välttyisit siltä, että sinun pitää tarkistaa asioita koodista. Mitä olet mieltä?",
+     "sha": "f06d58701cc80594",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-29T14:41:19.690Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }

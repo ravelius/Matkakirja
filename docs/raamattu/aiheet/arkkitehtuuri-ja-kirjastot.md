@@ -1,12 +1,12 @@
 # arkkitehtuuri-ja-kirjastot · vastuu NS · tarkistettu 29.11.2026
 
-TAVOITE: Natiivi iOS-peli yhteisistä osista: sama osa kartalla, kaupungeissa, museoissa ja peleissä; uusi peli valmiista osista.
+TAVOITE: Natiivi iOS-peli yhteisistä osista: sama osa kartalla, kaupungeissa, museoissa ja peleissä; uusi peli niistä.
 
 SÄÄNNÖT:
 1. Unity ja Cesium omin laatoin. Selain ylläpidossa (media-ja-ampari). [R-6.3]
 2. Unity LTS:ään ilmestyessä, sitä ennen uusin beeta heti; App Storeen vain lopullisella, edellinen ketju säilyy. [R-6.3] [P-261122-45]
 3. Osa kerran yhteiseksi erityylisiin peleihin: tyyli asetuksista, ei kopiosta. Ero yhteiseen osaan. [P-261112-1] [R-2.201]
-4. Kaikki rakentuu kirjaston kautta; uusi tarve kasvattaa sitä. Luettelo syntyy koodista (osan otsake), 7 tasoa; sessio löytää osan yhdellä haulla, lukee hakemistorivin ja kortin. Siihen asti KIRJASTOT-rivi muutoksessa. Portti: kirjasto-portti.py; hakuohje .claude. [P-261112-1] [P-261129-8] [P-261129-9] [P-261129-10] [P-261129-11] [P-261129-13] [P-261129-14]
+4. Kaikki rakentuu kirjaston kautta; uusi tarve kasvattaa sitä. Luettelo syntyy koodista (osan otsake), 7 tasoa; sessio löytää osan yhdellä haulla. Siihen asti KIRJASTOT-rivi muutoksessa. Portti: kirjasto-portti.py. Mitä pelissä on ja miten se on tehty: PELISSA-NYT.md, rivi per asia. [P-261129-24] [P-261112-1] [P-261129-8] [P-261129-9] [P-261129-11] [P-261129-13] [P-261129-14]
 5. Tiedolla ja suureella yksi paikka ja yksi kirjoittaja; muut lukevat. [P-261112-18] [P-261111-3]
 6. Moduulilla yksi vastuu, kirjattu rajapinta ja hyväksymistesti; riippuvuus yhteen suuntaan: säännöt eivät tunne näkymää, näkymä piirtää tilan, sisältö dataa. [R-6.18] [P-261111-3]
 7. Asetukset osalle luonnissa; ei muuttuvia staattisia kytkimiä. Kuvaparin toinen haarassa tai testikomennolla; hylätty pois. [P-261112-20]
@@ -19,7 +19,7 @@ SÄÄNNÖT:
 14. Yksi kokonaissuunnitelma. Parannettu osa kaikkiin kaupunkeihin; hyväksytyistä yöllä vertailu, selvä muutos omistajalle. Vartija: valintataulujen kultaiset testit. [P-261121-24] [P-261121-26] [P-261121-30] [P-261122-20]
 15. Järjestys: talot ja katot maittain, puut ja puistot, äänimaisema. UI:n osat myöhemmin (nyt huononemisen esto); pelien runko Juoksupelissä. [P-261121-31] [P-261121-32]
 16. → aika-ja-ulkoasu 9 [P-261123-12]
-17. Osan tunnus = rakennusosa ja muoto; tyylilaji (muotokielen alla), aikakausi, termi arkin kentät, tyylilaji tiedostona tyyliperheet/tyylilajit/. Monistus S | L | J (johdettu_osasta, yksi porras) | U; ensin yksi malli, lisää vain tunnusosaan. Testein; uudelleenkäytön koe on seuraavan kohteen valmiin ehto. [P-261124-13] [P-261124-14] [P-261124-17]
+17. Osan tunnus = rakennusosa ja muoto; tyylilaji (muotokielen alla), aikakausi, termi arkin kentät, tyylilaji tiedostona tyyliperheet/tyylilajit/. Monistus S | L | J (johdettu_osasta, yksi porras) | U; ensin yksi malli, lisää vain tunnusosaan. Uudelleenkäytön koe on seuraavan kohteen valmiin ehto. [P-261124-13] [P-261124-14] [P-261124-17]
 18. Ennen yhden lajin tai kaupungin korjausta tarkistetaan, onko asia yleinen; yleinen kerralla yhteiseksi osaksi. [P-261129-7]
 
 EI VIKA:
