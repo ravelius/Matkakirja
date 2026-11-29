@@ -124,7 +124,7 @@
 | Alalaiturien kiveys, reunakivirivi, kivipollarit ja kiinnitysrenkaat | PÄÄLLÄ | JokiAlasLaituri.cs lukee arkit ranta-laituri-reunakivi, -kiinnitysrengas (pyöreä levy, tappi, silmukka), -pollari-kivi | joki alas | 879f6e778c | KS, LAV | rannat |
 | Puurivi alalaiturilla muurin edessä | PÄÄLLÄ | KartanElama.Puut.cs r. 661 RANTAPUUT joki alas -tilassa | joki alas | 224.264 | KS | rannat |
 | Laiturin hiekkakaista | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | joki alas | 224.260 | KS | rannat |
-| Seinen vesi: pehmeä väreily ja auringonvälke | PÄÄLLÄ | StriimiVesi, aurinko kameran katseesta (StriimiVesiKerros.shader r. 110–115) | – | 224.226 | KS | rannat |
+| Seinen vesi: pehmeä väreily ja auringonvälke | PÄÄLLÄ | StriimiVesi, välke yhteisen auringon suunnasta (Valopohja, StriimiVesiKerros.shader) | – | 224.226, suunta b0c31b4a7f | KS, VS | rannat |
 | Vesi jatkuu siltojen kaarien alta | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | – | 224.245 | KS | sillat |
 | Kivinen rantareuna saumoineen ja musteviivoineen kaikilla vesillä | PÄÄLLÄ | maan varjostin EmaRanta (ElavaMaa.cs r. 79 Ranta = true) | valo maa ranta 0\|1\|2, oletus 2 | ennen 224.226 | VS | maa, rannat |
 | Vastarannan muurin kylki maalattuna kauempaa | PÄÄLLÄ | veden pikseli kivimuurin kyljeksi (ElavaMaa.cs r. 89 RantaMuuri = true) | valo maa ranta 2 | 224.229 | VS | maa |
