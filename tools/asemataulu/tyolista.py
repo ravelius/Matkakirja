@@ -422,6 +422,10 @@ def jarj_avain(r):
     return (j if isinstance(j, (int, float)) and not isinstance(j, bool) else 9999, -(r.get("ts") or 0))
 
 
+def suljettu(rivi):
+    return str(rivi.get("tila", "")).lower().startswith(("valmis", "tehty"))
+
+
 def seuraava_tyon_alle(tl, tekija, nyt):
     """Nostaa tekijän pienimmän jarj:n jonossa-rivin työn alle (jos tekijällä ei jo ole). Palauttaa rivin tai None."""
     if not tekija:
@@ -618,6 +622,8 @@ def toiminta(args):
                 rivi["tila"] = "jonossa" if muu else "työn alla"
                 rivi.pop("este", None)
         elif args.komento in ("tehty", "este"):
+            if args.komento == "este" and suljettu(rivi):  # P-261129-38: junan sulkema rivi avautui käsin kirjatulla esteellä ja jäi auki
+                raise Virhe("rivi '%s' on jo suljettu (%s); viasta uusi rivi, tai avaa: jono --tila jonossa" % (nimi, rivi.get("tila")))
             oli_tyossa = str(rivi.get("tila", "")) == "työn alla"
             rivi["tilanne"] = uusi_tilanne(rivi, args.teksti, nyt_s)
             if args.komento == "tehty":
@@ -662,6 +668,8 @@ def toiminta(args):
                 rivi["karki"] = args.karki
             if args.este is not None:
                 rivi["este"] = args.este
+            if args.tila in ("odottaa", "myöhemmin") and suljettu(rivi):
+                raise Virhe("rivi '%s' on jo suljettu (%s); viasta uusi rivi, tai avaa: jono --tila jonossa" % (nimi, rivi.get("tila")))
             if args.tila is not None:
                 rivi["tila"] = args.tila
             aseta_pyynto(rivi, args)
