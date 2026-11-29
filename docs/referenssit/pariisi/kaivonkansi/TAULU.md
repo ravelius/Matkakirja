@@ -1,6 +1,6 @@
 # TAULU: pariisi/kaivonkansi — kaivonkansi ja huoltoluukku
 
-Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIELÄ
+Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: KK 29.11.2026 klo 08.10: k3 LAV1:n ja LAV3:n lähteeksi vain muodolle ja tuntomerkeille (pyöreä valurautakansi asfaltissa); pintakuvion yksityiskohta EI näistä, lähikuva puuttuu
 
 ## Tuntomerkit
 - harmaa, kulkupinnan tasoon upotettu metallikansi (k1, k3) (10 m, pakollinen)
