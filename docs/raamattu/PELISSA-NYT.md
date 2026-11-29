@@ -128,3 +128,142 @@
 | Vesi jatkuu siltojen kaarien alta | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | – | 224.245 | KS | sillat |
 | Kivinen rantareuna saumoineen ja musteviivoineen kaikilla vesillä | PÄÄLLÄ | maan varjostin EmaRanta (ElavaMaa.cs r. 79 Ranta = true) | valo maa ranta 0\|1\|2, oletus 2 | ennen 224.226 | VS | maa, rannat |
 | Vastarannan muurin kylki maalattuna kauempaa | PÄÄLLÄ | veden pikseli kivimuurin kyljeksi (ElavaMaa.cs r. 89 RantaMuuri = true) | valo maa ranta 2 | 224.229 | VS | maa |
+
+## Kalusteet, kilvet ja liikkeet
+
+| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
+|---|---|---|---|---|---|---|
+| Katulyhdyt, penkit ja pollarit kadun varrella | PÄÄLLÄ | Kalustepaketin pisteet lähikehässä, L1-osat kaupungin kortista (Pariisi vihreä lyhty ja penkki); KartanElama.Kalusteet.cs r. 1–33 | ui kartanelama kalusteet 1\|0, oletus 1 (r. 33) | 224.206; Pariisi 224.209 | NUI, KS, LAV | kalusteet |
+| Liikennevalot risteyksissä | PÄÄLLÄ | Sama kalustekerros, L1 Liikennevalo (kolme valoa lippoineen), pariisilainen malli; KartanKalusteet.cs laji Valo (r. 36) | ui kartanelama kalusteet, oletus 1 | 224.206; pariisilainen malli 224.210 | NUI, LAV | kalusteet |
+| Valurauta ja puu lyhdyissä, penkeissä ja mainostolpissa läheltä | PÄÄLLÄ | Kirjaston kuvapinnat, raudassa kuluma; KalustePinnat.cs r. 1–3; Pariisin rivillä "pinnat" (kaupungit.json r. 14) | pinnat kalusteet 0\|1\|loki, oletus 1 "pinnat"-kaupungissa | 224.249 | VS | kalusteet, ainekirjasto |
+| Morris-pylväät (kerma julistepinta, tummanvihreä kupu) | PÄÄLLÄ | KAL1-koodi 7 → MorrisPylvas; paketin pisteet + tiheyssääntö (bulevardi 80 m, pääkatu 120 m); tyyliperheet/kalusteet/pariisi.json | ui kartanelama kalusteet (osat), oletus 1 | 224.211; nykyasu 224.241 | KS, LAV, NUI | kalusteet |
+| Julisteet mainostolpissa (Carmen, Le Chat Noir ym. 10 kpl) | PÄÄLLÄ | Julistearkki ladataan kerran, kun kalustepinnat ovat päällä (StreamingAssets/julisteet); KalustePinnat.cs r. 3 | pinnat kalusteet, oletus 1 Pariisissa | 224.249 | NUI, SK | kalusteet |
+| Mupi-mainostaulut | PÄÄLLÄ | KAL1-koodi 35 muunnelma 1 → Mupi (KartanKalusteet.cs r. 86–89), julisteet samasta arkista | kalusteet, oletus 1 | TARKISTAMATTA | KS, NUI | kalusteet |
+| Metron sisäänkäynnit ja metron merkit | PÄÄLLÄ | Koodi 9 → MetroSisaankaynti, MetroMasto kortista (pariisi.json) | kalusteet, oletus 1 | 224.211 (merkit 224.240) | KS, LAV | kalusteet |
+| Kävelijä kiertää metron sisäänkäynnin kaiteet | PÄÄLLÄ | Kalusteiden estekoodit kulkukarttaan (KulkuKarttaKomento.cs r. 126–151); sha dbaf8a166b junassa | – | 224.267 | PK | kävely |
+| Lehtikioskit | PÄÄLLÄ | Koodi 8 → Lehtikioski, tiheyssääntö (bulevardi 150 m, pääkatu 250 m; pariisi.json) | kalusteet, oletus 1 | 224.241 | LAV, KS | kalusteet |
+| Kahvilaterassit, aurinkovarjot, lasiseinät, vihreät jäteastiat | PÄÄLLÄ | Koodit 12 KahvilaTerassi (tuolit vastakkain tai kolme), 50 TerassiVarjo, 47 TerassiLasiseina, 49 Jateastia; pariisi.json | kalusteet, oletus 1 | 224.211; varjot ja astiat 224.244; lasi 224.245 | KS, LAV, NUI | kalusteet |
+| Wallace-lähteet, postilaatikot, bussikatokset ja -pysäkit, roska-astiat, bukinistit | PÄÄLLÄ | Koodit 10/1, 13, 14, 29, 22, 27 (pariisi.json); tiheyssääntö lisää puuttuvia (roska-astia 20–30 m, bukinisti 14 m) | kalusteet, oletus 1 | 224.211 (lajeittain TARKISTAMATTA) | KS, LAV | kalusteet |
+| Pyöräasemat, apteekin ristit, latauspylväät, historia- ja opastekilvet, seinäkellot, puun kuopat | PÄÄLLÄ | Koodit 36, 41, 42, 43, 44, 45 ja ApteekinRisti kortista (pariisi.json) | kalusteet, oletus 1 | 224.240 (pyörät, ristit); kellot 224.245; muut TARKISTAMATTA | KS, LAV | kalusteet |
+| Suihkulähteet (pieni tai iso, vesi nousee ja laskee) | PÄÄLLÄ | Paketin pisteet (Pariisi 689) L1-osista, koko YMP1-aineistosta; Linssit/Unity/KartanElama.Suihkut.cs r. 1–9 | ui kartanelama suihkut 1\|0, oletus 1 (Piirtoluokat.cs r. 132) | TARKISTAMATTA | NUI, LAV, KS | lahikeha |
+| Patsaat (seisova, ratsastaja, rintakuva) ja ulkoportaat | PÄÄLLÄ | YMP1-viivoista; muunnelma paikasta tai tyypistä, ei tunnistettavaa teosta; KartanElama.Patsaat.cs r. 1–8 | ui kartanelama patsaat/portaat, oletus 1 (r. 34) | portaat 224.211; patsaat TARKISTAMATTA | NUI, LAV, KS | lahikeha |
+| Pollarit suojateiden pielissä, yksisuuntaisen kadun merkit, kadunnimikyltit kulmissa (ilman tekstiä) | PÄÄLLÄ | Sääntöosat katunauhoista taustatehtävänä; KartanElama.Saannot.cs r. 1–12 | ui kartanelama saannot, oletus 1 KOKEILUVERSIO (r. 33) | TARKISTAMATTA | PK, KS | kalusteet |
+| Katulyhdyt pyörätien vieressä, eivät pyörätien päällä | PÄÄLLÄ | Tolpat siirretään pyörätien reunaviivojen ulkopuolelle paketin paistossa (pyoratie_tolpat.py), laskuri PyoratieTolpat.cs; sha 1f85311660 junassa | – | 224.266 | KS | kalusteet, katunauhat |
+| Muut kadun osat (roska-astiat, penkit, pollarit, valot, merkit) pois pyörätieltä ja ajoradalta | TYÖN ALLA | 20261129-sijoittelun-lajitaulu-ks: kaikki kadun osat yhden lajitaulun kautta; omistaja P-261129-19 "Liikenne merkki ei voi olla kadulla" | – | – | KS | kalusteet |
+| Lyhtyjen lasi hehkuu illalla ja valoläikkä kadulla | PÄÄLLÄ | Lyhdyn lasin kärjet merkitään, ElavaKohde hohtaa illalla, Valolaikat lasin keskeltä; KartanElama.Kalusteet.cs r. 15–17; Kartta/Valolaikat.cs r. 158 | Valolaikat.Kaytossa oletus true | TARKISTAMATTA | VS | kaupungin-valo |
+| Liikkeiden ikkunat, ovet, kylttinauhat ja markiisit katutasossa (maalattu, kauempana) | PÄÄLLÄ | Talon varjostin maalaa katutason liikkeen kortin "liikkeet"-kaupungissa (Resources/TaloKerros.shader r. 607) | – | 224.240 | VS | talojen-tyyliperheet |
+| Liikkeet, ovet, porttikäytävät ja ikkunat kolmiulotteisina kävellessä | PÄÄLLÄ | Katutason seinät talopalasta, osat arkista taustalla, keskus seuraa silmää 45 m; LahiLiikkeet.cs r. 1–3, 27 | liikkeet 0\|oletus\|1, oletus päällä Pariisissa | 224.245; 224.247 | KS | talojen-tyyliperheet |
+| Raudan ja puun pinta liikkeiden julkisivuissa, ovissa ja kaiteissa läheltä | PÄÄLLÄ | Kuvapinnat lähitalon osiin; Kartta/TalonOsaPinnat.cs r. 2 (A-luvun9-tila PN4b osa 2) | pinnat talonosat 0\|1\|loki, oletus 1 Pariisissa | 224.249 | VS | ainekirjasto |
+| Liike oikealla paikallaan (kahvilan kohdalla kahvila, kirjakaupan kohdalla kirjakauppa) | PÄÄLLÄ | Paikat ja tyypit OpenStreetMap-paketista, ilman pakettia arpa; LahiLiikkeet.cs r. 658–660; sha 07f8b71e44 junassa | liikkeet paikat 0\|1, oletus 1 | 224.267 | KS | talojen-tyyliperheet |
+| Kadunnimet ja talonumerot kilpiin (teksti näkyy) | TYÖN ALLA | Arkki, kokoaja ja sääntö junassa (LAV1 2c1267fdec), mutta peli ei lue arkkia; kytkentä 20261129-kilvet-ja-katuosat-peliin-asti-lav | – | 2c1267fdec (ei näy) | LAV | kalusteet |
+| Erän 7 katuosat ja rantojen uudet osat Pariisin kaduille | TYÖN ALLA | Osa-arkit junassa (LAV3 9337be191b, 57 arkkia), peliin kytkentä 20261129-kilvet-ja-katuosat-peliin-asti-lav | – | 9337be191b (ei näy) | LAV | kalusteet, rannat |
+| Pehmeä viileä varjo kalusteiden alla maan tasalla | PÄÄLLÄ | Kosketusvarjo: ellipsi jalan alle yhdellä piirrolla, vain silmä alle 10 m, täysi 25 m, häipyy 60 m:iin; Kartta/Kosketusvarjot.cs r. 1–6, 17 | Kosketusvarjot.Kaytossa oletus true (r. 26) | TARKISTAMATTA | VS | kaupungin-valo |
+
+## Ihmiset
+
+| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
+|---|---|---|---|---|---|---|
+| Ihmisiä kävelee kadulla ympärilläsi (24 uudella, 6 vanhalla laitteella) | PÄÄLLÄ | MakeHuman-kulkijat kaikilla kaduilla, joilla on kulkukartta; syntyvät 28–45 m:n päähän, poistuvat 50–70 m:ssä; KadunKulkijat.cs r. 85–91, 139 | ihmiset koe 0\|1\|2, oletus 2 (r. 85) | 224.245 | NUI, LAV | ihmiset |
+| Neljäkymmentä ihmistä kadulla (lähellä nykyiset hahmot, kauempana kevyet leivotut) | TYÖN ALLA | 20261129-ih3-neljakymmenta-ihmista-kadulla-nui (vain TEHTAVA.md); nyt 24 (KadunKulkijat.cs r. 91) | – | – | NUI | ihmiset |
+| Pehmeä pysähtyminen ilman jarrutusliukua | TYÖN ALLA | IH3:n M14 samassa kansiossa; nyt kiihtyvyys 1,4 ja jarrutus 2,2 m/s² (KadunKulkijat.cs r. 138) | – | – | NUI | ihmiset |
+| Ihmisillä eriväriset asut, istuvat vaatteet, farkkujen kulumat läheltä | PÄÄLLÄ | LAV:n 24 ohikulkija-asua (IhmisAsut), muotokartta sävyttää vaatteen; KartanElama.Kulkijat.cs r. 11–14 | ihmiset koe kartta 0\|1, oletus 1 (KadunKulkijat.cs r. 106) | 224.245; 224.253; 224.257 | LAV, NUI | ihmiset |
+| Ihmiset kävelevät usealla eri tavalla, vauhti vaihtelee | PÄÄLLÄ | Kävelyliikkeet asukirjastosta (liikkeet/), vauhti keskim. 1,25 m/s (0,8–1,8); KadunKulkijat.cs r. 127; KartanElama.Kulkijat.cs r. 12 | – | 224.254 | NUI, LAV | ihmiset |
+| Osa ihmisistä pysähtyy odottamaan, katselemaan tai juttelemaan ja lähtee taas | PÄÄLLÄ | Pysähdyslajit odottaa, katselee, juttelee; kesto 4–15 s, väli 12–34 s, kuvassa vähintään 2 seisojaa; KadunKulkijat.cs r. 466–476 | – | 224.255 | NUI | ihmiset |
+| Ihmiset väistävät toisiaan ja pelaajaa, kulkevat pareittain | PÄÄLLÄ | Kaista, väistö ja parit ytimessä: väli toisiin 0,9 m, pelaajaan 1,4 m, pari 0,7 m; KadunKulkijat.cs r. 128–129 | – | 224.245 (TARKISTAMATTA erikseen) | NUI | ihmiset |
+| Ihmisen varjo kadulla (haalenee päätä kohti, tulee esiin pehmeästi) | PÄÄLLÄ | Toinen aine kulkijaan (KulkijaVarjo), enintään 5 lähintä 25 m:n sisällä; KartanElama.Kulkijat.cs r. 58–80 | ihmiset.varjo: koodissa 0, kuva-oletukset.json r. 2: 1 | 224.255; 224.263 | VS, NUI | ihmiset |
+| Ihmiset kävelevät maan päällä myös pihoilla ja rinteillä, kengät näkyvissä | PÄÄLLÄ | Kaltevuus kulkusuuntaan ja pihan nosto (KartanElama.Kulkijat.cs r. 42–43), yhteinen maan asento; sha 66e3dc90cd ja 16418f6557 junassa | – | 224.264; mäki 224.267 | NUI, PK | ihmiset, maan-korkeus |
+| Paikallaan pysyvä ihminen seisoo (ei kävele paikallaan) | PÄÄLLÄ | Versiorivi; koodikohtaa ei luettu | TARKISTAMATTA | 224.263 | NUI | ihmiset |
+| Pienet ihmiset kartalla lähelle zoomatessa ja lennokilla | PÄÄLLÄ | Lähikehä: L2-hahmot, lähimmät 12 tarkempina L3-hahmoina, vain kun linnut poissa; KartanElama.Ihmiset.cs r. 1–17 | ui kartanelama ihmiset 1\|0, oletus 1 (r. 32) | 224.206; 224.210 | NUI, LAV | ihmiset, lahikeha |
+| Kartan pienet ihmiset väistyvät kävelijän lähellä uusien tieltä | PÄÄLLÄ | Kartan ihmiset pois 60 m:n säteeltä, kun kadun kulkijat ovat voimassa; KadunKulkijat.cs r. 93; KartanElama.Kulkijat.cs r. 6–7 | – | TARKISTAMATTA | NUI | ihmiset |
+| Ihmisiä 40 kpl myös kauempana (kevyet leivotut hahmot) ja reitit suojateiden kautta | TEKEMÄTTÄ | Kevyet kaukohahmot tulevat IH3:ssa; katuväen reitinhaku sääntötaululla (IH1) odottaa KV11–KV12:ta (suunnitelma 20261124-kavely-vapaasti-ja-reitit.md r. 246, 270) | – | – | NUI, PK | ihmiset |
+
+## Autot ja liikenne
+
+| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
+|---|---|---|---|---|---|---|
+| Autoja ajaa kaduilla läheltä katsottaessa (kaukaa ei pisteitä) | PÄÄLLÄ | Paikka ajasta katuaineistosta, vain kameran lähellä ja vähintään MinPt pistettä, yksi instansoitu kutsu; KartanElama.Autot.cs r. 1–9 | ui kartanelama autot 1\|0, oletus 1 (r. 24) | 224.199 | NS, NUI | elama |
+| Autojen muoto ja värit: yksi viistoperämalli, kori eri värein, lasit, renkaat ja valot omin värein | PÄÄLLÄ | Yksi verkko, korin kärjet saavat instanssin sävyn (_ElavaSavy); KartanElama.Autot.cs r. 5–6 | – | TARKISTAMATTA | NUI | elama |
+| Autot oikean auton muotoisiksi: renkaat, kaltevat lasit, valot, peilit, useita malleja, taksit ja bussit, enemmän autoja | TYÖN ALLA | 20261129-autot-oikean-auton-muotoisiksi-pk palautettu sha 90b94fa185, EI junassa (merge-base ≠ 0) | – | 90b94fa185 (ei junassa) | PK | elama |
+| Autojen renkaat tiellä (ei ilmassa), myös mäissä ja Roomassa | PÄÄLLÄ | Renkaan alareuna mallin origossa, nosto vain vilkunnan vara (ennen 0,3 m); KartanElama.Autot.cs r. 27–28 | – | 224.266 | PK | elama, maan-korkeus |
+| Autot kallistuvat mäessä tien mukaan | PÄÄLLÄ | Korkeus, nousu ja sivukallistus neljän pyörän maasta (sillalla kansi); KartanElama.Autot.cs r. 191; sha c99dfb53a3 junassa | – (ei kytkintä) | 224.265 | PK | elama, maan-korkeus |
+| Autot ajavat sillan kannella eivätkä veden pinnassa | PÄÄLLÄ | Versiorivit; katujen korkeudet kartan pinnalle latauksen jälkeen (KartanElama.Autot.cs r. 58) | TARKISTAMATTA | 224.225; Seinen sillat 224.244 | NS, KS | elama, sillat |
+| Autot väistyvät kadonneen rakennuksen jalanjäljeltä ja nimen tai merkin alta | PÄÄLLÄ | Lisävara jalanjäljen ympärillä puoli auton pituutta, nimen tai 3D-merkin ruutulaatikkoon osuva auto pois; KartanElama.Autot.cs r. 8, 30 | – | TARKISTAMATTA | NUI | elama |
+| Taivas ja katu heijastuvat autojen maalissa ja laseissa | PÄÄLLÄ (versiorivi "Kesken") | Pieni heijastuskuutio silmän korkeudelta (taivas ja talot), vain kävellessä; Kartta/KatuHeijastus.cs r. 1–6 | kytkin oletus 1 (KatuHeijastus.cs r. 72; 0 = ei piirtoa) | 224.265 | VS | kaupungin-valo |
+| Auton heijastus läheltä puhtaaksi | TYÖN ALLA | 20261129-auton-heijastus-lahelta-puhtaaksi-vs palautettu sha 13d91314b5 (haara valoseppa/vs2), EI junassa (merge-base ≠ 0) | heijastus 0\|1\|tila, oletus 1 (PALAUTUS.md) | 13d91314b5 (ei junassa) | VS | kaupungin-valo |
+| Pysäköidyt autot kadun varrella | TEKEMÄTTÄ | git grep "pysäköi\|parkki" KartanAutot*.cs = 0; pysäköintikaistat näkyvät vain maalauksena (OSA 1) | – | – | – | elama |
+| Raitiovaunut | POIS | Poistettu omistajan sanalla 7.11.2026 klo 16.43 (KartanElama.Autot.cs r. 3); P-tunnusta ei rivillä | – | – | NS | elama |
+| Kaksipyöräiset liikenteessä (pyöräilijät, skootterit ajossa) | TEKEMÄTTÄ | Koodissa vain seisovat pyörät telineissä ja skootteririvit kalusteina (OhjelmaKohdeKalusteKoodit.cs r. 4, 95–100) | – | – | – | kalusteet |
+| Seisovat kaupunkipyörät ja skootterit kallistuvat rinteen mukaan | PÄÄLLÄ | Yhteinen maan asento kaikelle maassa olevalle; sha 16418f6557 junassa | – | 224.267 | PK | kalusteet, maan-korkeus |
+
+## Puut ja kasvit
+
+| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
+|---|---|---|---|---|---|---|
+| Pariisin katu- ja puistopuut kartalla (noin 261 500 puuta) | PÄÄLLÄ | KS:n puupaketti (puistot ja puurivit) kameraan kääntyvinä latvuskortteina, maa korkeusmallista; KartanElama.Puut.cs r. 1–5 | ei pelaajan kytkintä (QA pohjakoe luokka puut) | TARKISTAMATTA (koodi 8.11.2026) | KS, NUI | puut |
+| Puut kaikissa kaupungeissa (myös ilman omaa puuaineistoa) | PÄÄLLÄ | Laattapuut kartan vektorilaatasta (puistot, puurivit, metsät), enintään 70 000 lähintä, yksi kutsu; KartanElama.Laatat.Puut.cs r. 1–12, 94 | Laatat.PuutPaalla oletus true (r. 94) | 224.227 | NUI | puut |
+| Puilla eri muotoja (pyöreä, kartio, sateenvarjo, matala ym.) ja lehti- tai havupuu | PÄÄLLÄ (kartan elämässä) | Muotoperhe arvotaan maan kortin jakaumasta puun koodiin, havupuu vain havuperheistä; Kartta/PuuPerheet.cs r. 1–10 | – | TARKISTAMATTA | NUI, LAV | puut |
+| Lähipuut verkkopuina kävellessä (oikea koko, ihminen mahtuu latvuksen alle) | PÄÄLLÄ | Kehällä korttipuut vaihdetaan verkkopuihin (täysi 1000, kevyt 250 kolmiota), enintään 60 000 kolmiota, kaksi kutsua; KartanElama.Lahikeha.cs r. 1–7 | – | TARKISTAMATTA | NUI | lahikeha, puut |
+| Katupuissa kaarna ja yksittäiset lehdet läheltä, lehdissä vastavalon kuulto | PÄÄLLÄ | Lähimmille täysille puille lehtikimppukortit, kaarnakohouma ja kuulto; KartanElama.Lahikeha.cs r. 11–14 | ui kartanelama puut lahi, oletus kortin "pinnat" (Pariisi 1) | 224.252 | NUI | lahikeha, puut |
+| Tuileries'n tiheässä puistossa lähimmät puut täysinä | PÄÄLLÄ | Verkkopuiden piiri renkaana ja näkökentän sektorina, loput korttipuina, piiri seuraa kameraa; KartanElama.Lahikeha.cs r. 15–21 | – | 224.257 | NUI | lahikeha |
+| Latvuksessa lehtikimppuja ja valoaukkoja, kun katsoo puun alta ylös | PÄÄLLÄ | Samalla paikalla oleva nähtävyysalueen puu jää piirtämättä, ettei sileä latvus peitä lehvästöä; KartanElama.Lahikeha.cs r. 62–63 | – | 224.259 | NUI | lahikeha |
+| Lähimmät puut heti paikoillaan laskeuduttaessa kävelemään | PÄÄLLÄ | sha 0bb6460b87 junassa (20261129-lahipuut-nakyvat-laskun-jalkeen-nui) | – | 224.264 | NUI | lahikeha |
+| Pehmeä varjo puiden juurella maan tasalla | PÄÄLLÄ | Kosketusvarjon lähteinä kartan puut ja nähtävyysalueen puut; Kartta/Kosketusvarjot.cs r. 3–4 | Kosketusvarjot.Kaytossa oletus true (r. 26) | TARKISTAMATTA | VS | kaupungin-valo |
+| Puiden vuodenaika (syksyllä ruska, talvella harvat, keväällä vaaleat) | KYTKIN | Vain LIVE-tilassa: kuukausi ja leveyspiiri, havupuu aina vihreä; PuidenKausi.cs r. 1–10; LIVE oletus pois (Saatila.cs r. 21), pelaajan ☾-valinta TARKISTAMATTA | puut kausi 1–12\|live (QA) | TARKISTAMATTA | VS | puut |
+| Seinen alalaitureilla puurivi muurin edessä, latvat näkyvät kadulle | PÄÄLLÄ | Versiorivi (20261129-seinen-laiturin-puurivi-ks); koodikohtaa ei luettu | TARKISTAMATTA | 224.264 | KS | puut, rannat |
+| Pensasaidat, aidat ja muurit (Tuileries, Louvre, koko Pariisi) | PÄÄLLÄ | YMP1-viivat kartan elämän viivakerroksena (Pensasaita, Aita, Muuri; KartanViivat.cs r. 26) | ViivatPaalla oletus true (KartanElama.Viivat.cs r. 20) | 224.210; koko Pariisi 224.211 | KS, NUI | lahikeha |
+| Kukkapenkit ja istutukset aukioilla, puistoissa ja pihoilla | PÄÄLLÄ | Versiorivit; maan lajina (ks. luonnos 1, Maa ja kadun pinta) | TARKISTAMATTA | 224.209; koko Pariisi 224.211 | KS, VS | maa |
+| Ruukkupuut ja kiviruukut kadulla | PÄÄLLÄ | Kalustekoodi 23 (0 puulaatikko, 1 kivi; pariisi.json) | kalusteet, oletus 1 | 224.233 (Amsterdam, Rooma, Wien); Pariisi TARKISTAMATTA | KS, LAV | kalusteet |
+| Puut väistyvät kadonneen rakennuksen hologrammin tieltä ja palaavat | PÄÄLLÄ | Versiorivit; latvussääntö OhjelmaKohteet.Latvussaanto (Komennot.cs r. 1109–1112) | puut latvus 0\|1 (QA); oletus TARKISTAMATTA | 224.175 | NS | kadonnut-ihme |
+| Puut eivät kasva merkkirakennusten pohjien sisällä eivätkä liu'u niiden alle | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.201; Sacré-Cœur 224.242 | KS | puut |
+
+## Kävely ja kamera
+
+| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
+|---|---|---|---|---|---|---|
+| Kävele-nappi laskee kävelemään ja Lentoon-nappi nostaa takaisin (Pariisi) | PÄÄLLÄ | Vierailu maan pinnalla: kamera laskee kattojen yli kävelijän silmään; Kartta/PalloKierto.Kavely.cs r. 1–9, Linssit/Ydin/Kavely/Vierailu.cs | – | 224.240 | PK, NUI | kävely, kamera |
+| Kävele-nappi harmaa, jos 40 m:n sisällä ei ole kuljettavaa maata | PÄÄLLÄ | Esitarkistus taustalla, kun katsepiste on levossa; Kartta/PalloKierto.Kavele.cs r. 1–10 | Lahikeha.Koe oletus true (Linssit/Ydin/Lahikeha/Lahikeha.cs r. 37) | TARKISTAMATTA | PK | kävely |
+| Laskupaikan valinta napauttamalla karttaa: kamera lähestyy ja laskee 4–7 s:ssa | PÄÄLLÄ | Napautus → maan piste → merkki; estetty → lähin kuljettava 150 m:n sisällä, muuten harmaa merkki; PalloKierto.Kavele.cs r. 15–25 | – | TARKISTAMATTA (peruuttamaton lähtö 224.260) | PK, NUI | kävely, kamera |
+| Esittelylennon jälkeen lasku kävelemään Tuileries'n kadonneen palatsin eteen avoimelle hiekalle | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.241; hiekalle 224.242 | NS, PK | kävely |
+| Käy paikan päällä: lasku kohteen ulkopuolelle katselupaikalle, kohde edessä | PÄÄLLÄ | Katselupaikka kohteen säteen ja keskipisteen mukaan; Kartta/PalloKierto.Vierailu.cs r. 50, 307–339 | – | 224.260; Louvren nappi aina näkyvissä 224.265 | PK, NUI | kävely |
+| Silmän korkeus 1,70 m, katse alas −35° ja ylös 80° | PÄÄLLÄ | Kävelijä on näkymätön piste + katse; Linssit/Ydin/Kavely/Kavelija.cs r. 69 | – | 224.240 (TARKISTAMATTA arvon aika) | PK | kävely |
+| Kameran pehmeys kävellessä (ei nykäyksiä, rinteessä ei pystyviivettä) | PÄÄLLÄ | Kameralaite tasoittaa kävelijän tavoitteen käsialaprofiililla Katu (kortti kamera 2, 6, 7); Linssit/Ydin/Kavely/MaassaKavely.cs r. 1–5, 52 | – | TARKISTAMATTA | PK, NS | kamera |
+| Sormiveto kääntää katsetta sormen tahdissa, nopea pyyhkäisy kääntää kauemmas | PÄÄLLÄ | Asteet pikseliltä ruudun kuvakulmasta 1:1, kerroin vedon nopeudesta (ohjain.json kavely.KatseVeto); PalloKierto.Kavely.cs r. 49, 81–82 | – | 224.245; 1:1 224.259 | PK | kamera |
+| Kiikari nipistyksellä (kuvakulma 58° → 15°) | PÄÄLLÄ | Fov kapenee nipistyksellä, rullalla ja + / −; MaassaKavely.cs r. 5, 14 | – | TARKISTAMATTA | PK | kamera |
+| Liike- ja kameratappi sekä näppäimet (vauhti 1,4 m/s, reipas 2,8 m/s) | PÄÄLLÄ | Vasen tappi liike, oikea katse 67,5°/s, nuolet ja WASD (shift reipas); Kavelija.cs r. 69–72; PalloKierto.Kavely.cs r. 7 | – | TARKISTAMATTA | PK, NUI | kävely |
+| Napautuskävely: napauta katua tai seinää, kävelijä kulkee reittiä pitkin (enintään 150 m) | PÄÄLLÄ | Reitinhaku kulkukartalla (0,5 m:n ruutu, irti seinistä, suosii väljää), yli 100 m:n reitillä vauhti enintään 5,6 m/s; KavelyReitinhaku.cs r. 1–17; Kavelija.cs r. 81 | – | 224.242 | PK | kävely |
+| Kohdepiste ja kevyt katkoviiva maassa reitistä | PÄÄLLÄ | Musteen täplä paperireunalla reitin päähän, katkoviiva lyhenee kävellessä, katoaa perillä; Kartta/PalloKierto.KavelyViiva.cs r. 1–9 | – | 224.245 | PK | kävely |
+| Reitti suojateiden kautta, vilkas ajorata vain ylityksenä | KYTKIN | Kulkusääntö (kulkusaanto.json: jalkakäytävä 1, hiljainen 2, vilkas 40); KavelyReitinhaku.cs r. 18–25 | kulkukartta saanto 0\|1, oletus 0 (KulkuSaanto.cs r. 31; KulkuKarttaKomento.cs r. 55) | – | PK, NS | kävely |
+| Kävely ilman näkymättömiä seiniä (kartta seuraa kävelijää) | PÄÄLLÄ | Liukuva kehä: uusi ±150 m:n kulkukartta taustalla reunan lähestyessä; Linssit/Ydin/Kulku/LiukuvaKeha.cs r. 23 | LiukuvaKeha.Paalla oletus true (r. 23) | 224.242 | NS, PK | kävely |
+| Siltojen yli kävellen kantta pitkin, kaide pysäyttää, silloilta suoraan kadulle | PÄÄLLÄ | Kulkupinnat (kansi, rantamuurin harja) vain kävelijälle; KIRJASTOT-peli rivi kävely | – | 224.240; kaide 224.243; kadulle 224.245 | PK, KS | kävely, sillat |
+| Montmartrella maa ei nouse näkymän eteen | PÄÄLLÄ | Versiorivi; silmä tasoitetun maan yllä (MaassaKavely.cs r. 52) | TARKISTAMATTA | 224.245 | PK | kävely |
+| Kävelyn merkit eivät näy puiden runkojen päällä | PÄÄLLÄ | Versiorivi | TARKISTAMATTA | 224.241 | NUI | – |
+| Pulu lentää 3D-hahmona viereesi kävelyvierailulla ja elehtii puheen tahdissa | PÄÄLLÄ | UI/Pulu/KavelyPulu.cs (koodia ei luettu) | TARKISTAMATTA | 224.262 | NUI | – |
+| Kävelyn kevyt piirto (kävelyn oma kevennetty kuva) | PÄÄLLÄ | Saapumisrauha.KevytPiirto = true (Kartta/Saapumisrauha.cs r. 89); KK:n päätös 25.11. "pidetään" | – | TARKISTAMATTA | NS | – |
+| Kävelyn kohde ei katoa: reunalappu metreineen ruudun reunalla ja ei pääsyä -värähdys | TYÖN ALLA | 20261129-kavelyn-kohde-reunalappu-ja-ei-paasya-nui (vain TEHTAVA.md; alkaa IH3:n jälkeen) | – | – | NUI | kävely |
+| Pitkä matka katuverkkoa pitkin ja Lentoon-nappi välähtää yli 300 m:n matkalla | TEKEMÄTTÄ | KV12 (PK + NS) suunnitelmassa 20261124-kavely-vapaasti-ja-reitit.md r. 17, 208, 298; git grep "KV12" koodissa 0 | – | – | PK, NS | kävely |
+| Kävelykunto-raportti kaupungeittain | TEKEMÄTTÄ | KV14 (KS + JU) suunnitelmassa r. 223, 310 | – | – | KS, JU | – |
+
+## Lento ja saapuminen
+
+| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
+|---|---|---|---|---|---|---|
+| Latausruutu: nimi, iskulause (William lukee), palkki ja isot kuvat; lento alkaa vasta valmiista kaupungista | PÄÄLLÄ | Sama latausruutu kaikille saapumisille: lukko → nimi → kuvat ja lataus → avaus; PeliOhjain.Latausruutu.cs r. 1–8 | TARKISTAMATTA | 224.207; 224.240; 224.243 | PK, NUI | – |
+| Latausruudun alla muisti siivotaan, lennon aikana keruu odottaa | PÄÄLLÄ | Roskien keruu pois lennon ja alkulennon odotuksen ajaksi, pakotettu keruu lukitun latauskuvan alla; Kartta/LentoKeruu.cs r. 1–8 | TARKISTAMATTA | 224.208 | NS | muistin-siivous |
+| Kaupungin nimi ja iskulause jäävät näkyviin, kun lento alkaa, kamera lentää kirjainten läpi | PÄÄLLÄ | Versiorivit (3D-kirjaimet portiksi 224.206) | TARKISTAMATTA | 224.262 | NUI | – |
+| Saapumislento: matala esittelykierros nähtävyyksien yli (Pariisi, Lontoo, Amsterdam, Wien, Rooma) | PÄÄLLÄ | Versiorivit; yksi sulava rata ja looginen kallistus | TARKISTAMATTA | 224.206; sulava rata 224.222–224.223 | NS | kamera |
+| Esittelylennon kohdetekstit (nimi ja valmistumisvuosi) kohteen yllä, kuvat oikeassa reunassa | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.201; vuosi 224.239; kuvat 224.240; nimet pysyvät 224.259 | NUI | – |
+| Pariisin esittelylento päättyy poltetun palatsin paikalle Louvren viereen ja laskeutuu kävelemään | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.239; lasku 224.241 | NS, PK | kävely |
+| Isoisän tarina alkaa heti kierroksen jälkeen ja kulkee lähestymisen ja laskun ajan | PÄÄLLÄ | Versiorivit; UI/Pulu/Saapumisesitys.cs r. 1–8 | TARKISTAMATTA | 224.240; Pariisi 224.260 | NUI | – |
+| Musiikki alkaa jo nimen ja latausruudun kanssa | PÄÄLLÄ | Versiorivi | TARKISTAMATTA | 224.232 | NUI | – |
+| Saapuessa nähtävyyksien havainnekuvat liukuvat esiin, alareunassa nimi ja vuosi | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.246 | NUI | – |
+| Automaattilennoilla ruudulla vain Ohita-nappi ja luennan teksti, Pulu ja napit palaavat maassa | PÄÄLLÄ | Versiorivi | TARKISTAMATTA | 224.261 | NUI | – |
+| Raskas työ odottaa saapumislennon loppuun ja tulee näkyviin häivyttäen | PÄÄLLÄ | Saapumisrauha: työ alkaa, kun saapumisajo on ohi ja kamera levossa; Kartta/Saapumisrauha.cs r. 8–13 | TARKISTAMATTA | 224.208–224.209 | NS | – |
+| Pelin alkulento Louvrelle ilman nytkähdystä | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.227; 224.243 | NS | kamera |
+| Lento toiseen kaupunkiin ja paluu (matkalento) | PÄÄLLÄ | PalloKierto.AjaMatka mitoittaa keston ja huipun (Kartta/Komennot.cs r. 1002–1015, QA-komento matkalento) | TARKISTAMATTA | TARKISTAMATTA | NS | kamera |
+| Kamera kallistuu kevyesti kaarteissa kaikissa lennoissa, perillä horisontti suorassa | PÄÄLLÄ | PalloKierto.KallistusSallittu = true (Kartta/PalloKierto.cs r. 1606) | TARKISTAMATTA (KallistusSallittu oletus true) | 224.209–224.210 | NS | kamera |
+| Kamera lähtee pehmeästi levosta, iso käännös pehmeä, kartta kääntyy pohjoiseen pehmeästi | PÄÄLLÄ | Versiorivit; kameran runko ja pehmennykset KIRJASTOT-peli rivi kamera | TARKISTAMATTA | 224.231; 224.238 | NS | kamera |
+| Kamera ei nytkähdä, kun tartut karttaan tai vaihdat kohdetta kesken lennon | PÄÄLLÄ | Versiorivi | TARKISTAMATTA | 224.236 | NS | kamera |
+| Vapaa lento ohjaimella (huippunopeus, kääntö, kameran kulma) | PÄÄLLÄ | Lentoydin kuin drone, kulma pystyvedolla, vauhtivipu; KIRJASTOT-peli rivi lento-ohjaus (koodia ei luettu) | TARKISTAMATTA | 224.227 | PK, NUI | lento-ohjaus |
+| Saapumislennon nykäykset: vaihemittari, nimien poiminta perille, keruun raja lennon mittaiseksi | PÄÄLLÄ (tekninen, ei näkyvää muutosta) | sha 1e1860924f junassa (20261129-saapumislennon-nykaykset-ns; VERSIORIVI ei) | – | 1e1860924f | NS | muistin-siivous |
+| Saapumislennon pitkät nykäykset pois: keruu palasina ja vähemmän roskaa | TYÖN ALLA | 20261129-lennon-keruu-palasina-ja-vahemman-roskaa-ns (TEHTAVA.md ja päätettävät, ei PALAUTUS.md); omistaja 28.11. 22.44 P-261128-35 | – | – | NS | muistin-siivous |
+| iPadin kadun ruutuaika takaisin (13–18 kuvaa/s kadulla) | TYÖN ALLA | 20261129-ipadin-ruutuaika-takaisin-ks: mittari ja erittely laatutason kanssa (vain TEHTAVA.md) | – | – | KS | – |
