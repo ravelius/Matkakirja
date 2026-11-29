@@ -4,7 +4,7 @@ TAVOITE: Pelaaja kuulee tasaista, selvää ja säröttömää ääntä. Jokainen
 
 SÄÄNNÖT:
 1. Puheäänityksen ajon alle 3 % kuukauden kiintiöstä luvittaa ja tarkastaa KK, myös uusinnan, koeoton ja uuden äänen. Iso lista ajetaan osissa portti kerrallaan; portin hylkäämän palan uusinta kuuluu samaan ajoon, muuta rooli ei hyväksy itse; kulutus KK:lle jälkikäteen. [R-5.1] [R-5.2] [P-261112-17]
-2. Yli 3 %:n puheajoon sekä generoituun musiikkiin ja tekoälyn tehosteisiin tarvitaan omistajan lupa kortilla määrineen ja hintoineen, ajo kerrallaan. Lisäys tai uusinta vaatii uuden luvan; lupa ei siirry toiselle tilille. [R-5.1] [R-5.2]
+2. Yli 3 %:n puheajoon sekä generoituun musiikkiin ja tekoälyn tehosteisiin tarvitaan omistajan lupa kortilla määrineen ja hintoineen, ajo kerrallaan. Lisäys tai uusinta vaatii uuden luvan; lupa ei siirry toiselle tilille. [R-5.1] [R-5.2] [P-261129-31]
 3. Kokonaan uudet luettavat tekstit hyväksyy KK listana ennen äänitystä. Näyte omistajalle vain hänen pyynnöstään, mukana koko prompti tunnetageineen. [R-5.1] [P-261111-5]
 4. Pelin hyväksytyt ajonaikaiset puhetoiminnot (luenta, Pulun chat, museon ympyrät) eivät tarvitse ajolupaa. [R-5.3]
 5. Testit eivät tuota striimiääntä; ohitus vain omistajan luvalla. Vapaa valmis äänite tai hyväksytyn äänen uudelleenkoodaus ei ole generointia. [R-5.2]
@@ -20,7 +20,7 @@ EI VIKA:
 - Omistaja ei ole kuullut puheäänitystä, eikä kukaan ole kuunnellut sitä.
 
 TEKOTAPA:
-- Portti proto-3d/tyokalut/aaniportti.py, pakollisena vaiheena julkaisijan vie-paketti.sh.
+- Portti proto-3d/tyokalut/aaniportti.py, pakollinen vaihe: vie-paketti.sh.
 - Pyyntötie: pyynto-funktio, tools/elevenlabs_kieli.py.
 - Luentaputki (kuiva-ajo, avain, ääntämisasu, esiteksti): proto-3d/tyokalut/pelikoodari-ajot/esigeneroi-luennat.py.
 - Musiikin ja tehosteiden sisältö: musiikki-ja-tehosteet. Mitä luetaan: kertojaaanet.
