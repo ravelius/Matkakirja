@@ -818,6 +818,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-28",
+   "nimi": "KIRJASTO ENSIN, PORTTI ESTÄÄ",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "palautus.zsh: KIRJASTO-rivi tehtävässä ja palautuksessa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "29.11.2026",
+     "klo": "09.00",
+     "lahde": "P-261129-9",
+     "sanat": "lopputuloksena olisi hyvä, että tulisi joku sääntö, että aina kun sessio aloittaa työn, niin se ottaisi heti kirjastoajattelun huomioon ja rakentaisi uuden palikan nykyisen pohjalle tai tekisi kirjastoon uuden toiminnon tai kehittäisi nykyistä, mikä vain olisi järkevää. Mutta pitäisi olla joku systeemi, mikä estäisi, että periaatteessa mitään asiaa ei tehtäisi peliin enää ilman, että kirjastoa on otettu huomioon.",
+     "sha": "08c355ea40f42f7c",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-29T07:00:30.497Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
