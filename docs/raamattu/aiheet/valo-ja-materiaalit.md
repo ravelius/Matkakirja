@@ -12,11 +12,11 @@ SÄÄNNÖT:
 7. Museon kohdevalon keila tasainen, ilman kuumaa kohtaa, ei heijastu teoksesta; seinä terävä pysähdysetäisyydeltä. Kehysten, patsaiden ja nurkkien varjot pehmeät. [R-2.132] [R-2.133]
 8. Sää: oletus selkeä, harvoin lyhyt kuuro pilvien tummuessa, joskus ukkonen ja märät kiiltävät kadut. Hosteet kevyitä. [R-2.99]
 9. Taivas (Pariisin maalattu kaikkialla) ja kaupunki elävät kevyesti: pilvet, usva, liput, savu, välke, linnut. Kaupungissa selvä valon suunta, talojen varjot, pilvien lomasta isot valo- ja varjoläikät; pallokierroksen pysäkillä kohdevalo kuin nostossa. [R-2.100] [P-261118-29] [P-261118-30] [P-261118-35] [P-261120-7]
-10. Yö = loppuilta: taivaanrannassa purppuraa, katu-, mainos- ja ikkunavalot; julkisivuvalo pohjapiirroksen mukaan. Kuuron jälkeen ehkä sateenkaari. Pariisin 3D-ilta tekeillä, vain kehittäjällä. [R-2.101] [P-261128-8] [P-261129-26]
+10. Yö = loppuilta: taivaanrannassa purppuraa, katu-, mainos- ja ikkunavalot; julkisivuvalo pohjapiirroksen mukaan. Kuuron jälkeen ehkä sateenkaari. Pariisin 3D-ilta tekeillä, vain kehittäjälle: aurinko juuri laskenut, kajo taivaanrannassa, taivas valoisa. [R-2.101] [P-261129-26] [P-261129-27]
 
 EI VIKA:
 - Eiffelissä ei omaa kultaista valoa eikä kimallusta.
 
 TEKOTAPA:
-- Pohja: docs/moduulit/yhteiset-pohjat.md. Ortokuvaportti, havainnemittari: mallit-ja-3d; pinnat: grafiikan-tuotanto; kevennys: suorituskyky-ja-muisti.
+- Pohja: docs/moduulit/yhteiset-pohjat.md. Ortokuvaportti, havainnemittari: mallit-ja-3d.
 - Sävy pelikuvasta, todetaan laitekuvasta.
