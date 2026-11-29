@@ -121,7 +121,7 @@
 | Rantamuuri ja alalaituri | PÄÄLLÄ | yhteinen rakentaja RantaMuuri striimikartan vesikentästä, mitat arkista ranta-muuri-kivi-pysty (JokiAlasMuuri.cs r. 1–3) | joki alas | 224.258 | KS, LAV | rannat |
 | Rintamuuri ylärannalla, aukot rantaportaille | PÄÄLLÄ | JokiAlasRintamuuri.cs r. 1–3 (RantaRintamuuri, arkki ranta-rintamuuri-kivi) | joki alas | 224.261 | KS | rannat |
 | Rantaportaat kadulta laiturille | PÄÄLLÄ | OhjelmaKohdeRantaPortaat.cs | joki alas | 224.258, 224.260 | KS | rannat |
-| Alalaiturien kiveys, reunakivirivi, kivipollarit ja kiinnitysrenkaat | PÄÄLLÄ | JokiAlasLaituri.cs r. 1–3 (RantaLaituri, arkit ranta-reunakivi, -kiinnitysrengas, -pollari-kivi) | joki alas | 224.263, renkaat 224.267 | KS, LAV | rannat |
+| Alalaiturien kiveys, reunakivirivi, kivipollarit ja kiinnitysrenkaat | PÄÄLLÄ | JokiAlasLaituri.cs lukee arkit ranta-laituri-reunakivi, -kiinnitysrengas (pyöreä levy, tappi, silmukka), -pollari-kivi | joki alas | 879f6e778c | KS, LAV | rannat |
 | Puurivi alalaiturilla muurin edessä | PÄÄLLÄ | KartanElama.Puut.cs r. 661 RANTAPUUT joki alas -tilassa | joki alas | 224.264 | KS | rannat |
 | Laiturin hiekkakaista | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | joki alas | 224.260 | KS | rannat |
 | Seinen vesi: pehmeä väreily ja auringonvälke | PÄÄLLÄ | StriimiVesi, aurinko kameran katseesta (StriimiVesiKerros.shader r. 110–115) | – | 224.226 | KS | rannat |
@@ -156,7 +156,7 @@
 | Liikkeet, ovet, porttikäytävät ja ikkunat kolmiulotteisina kävellessä | PÄÄLLÄ | Katutason seinät talopalasta, osat arkista taustalla, keskus seuraa silmää 45 m; LahiLiikkeet.cs r. 1–3, 27 | liikkeet 0\|oletus\|1, oletus päällä Pariisissa | 224.245; 224.247 | KS | talojen-tyyliperheet |
 | Raudan ja puun pinta liikkeiden julkisivuissa, ovissa ja kaiteissa läheltä | PÄÄLLÄ | Kuvapinnat lähitalon osiin; Kartta/TalonOsaPinnat.cs r. 2 (A-luvun9-tila PN4b osa 2) | pinnat talonosat 0\|1\|loki, oletus 1 Pariisissa | 224.249 | VS | ainekirjasto |
 | Liike oikealla paikallaan (kahvilan kohdalla kahvila, kirjakaupan kohdalla kirjakauppa) | PÄÄLLÄ | Paikat ja tyypit OpenStreetMap-paketista, ilman pakettia arpa; LahiLiikkeet.cs r. 658–660; sha 07f8b71e44 junassa | liikkeet paikat 0\|1, oletus 1 | 224.267 | KS | talojen-tyyliperheet |
-| Kadunnimet ja talonumerot kilpiin (teksti näkyy) | TYÖN ALLA | Arkki, kokoaja ja sääntö junassa (LAV1 2c1267fdec), mutta peli ei lue arkkia; kytkentä 20261129-kilvet-ja-katuosat-peliin-asti-lav | – | 2c1267fdec (ei näy) | LAV | kalusteet |
+| Kadunnimet ja talonumerot kilpiin (teksti näkyy) | PÄÄLLÄ | Nimi katunauhasta, numero vain osoitetaulusta, kirjainarkki ja yksi tekstiverkko alle 40 m:n päässä (KartanElama.Kilvet.cs, LahiLiikkeet.Kilvet.cs, KilpiTeksti.shader) | – | 879f6e778c | LAV | kalusteet |
 | Erän 7 katuosat ja rantojen uudet osat Pariisin kaduille | TYÖN ALLA | Osa-arkit junassa (LAV3 9337be191b, 57 arkkia), peliin kytkentä 20261129-kilvet-ja-katuosat-peliin-asti-lav | – | 9337be191b (ei näy) | LAV | kalusteet, rannat |
 | Pehmeä viileä varjo kalusteiden alla maan tasalla | PÄÄLLÄ | Kosketusvarjo: ellipsi jalan alle yhdellä piirrolla, vain silmä alle 10 m, täysi 25 m, häipyy 60 m:iin; Kartta/Kosketusvarjot.cs r. 1–6, 17 | Kosketusvarjot.Kaytossa oletus true (r. 26) | TARKISTAMATTA | VS | kaupungin-valo |
 | Kadun osat omilla paikoillaan: ei osia ajoradalla, pyörätiellä eikä suojatiellä | PÄÄLLÄ | yhden lajitaulun kysely paketissa ja pelissä, vain Pariisi (KatuSijoittelija.cs, sijoittelu-lajit.json) | – | 590ae3d92 | KS | sijoittelu |
