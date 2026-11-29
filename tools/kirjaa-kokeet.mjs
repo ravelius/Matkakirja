@@ -5,7 +5,7 @@
  * Tulostaa jokaisen kokeen komennon ja tulosteen; paluu 0 = kaikki odotetusti.
  */
 import { execFileSync, spawnSync } from 'node:child_process';
-import { copyFileSync, mkdirSync, mkdtempSync, writeFileSync, appendFileSync } from 'node:fs';
+import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync, appendFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -71,5 +71,22 @@ appendFileSync(join(T, 'docs/raamattu/aiheet/kamera.md'), 'Lisätty käsin ohi o
 koe(7, 'suora muokkaus ohi komennon → punainen', kirjaa('tila'), (t) => /🔴 kirjauksia ohi oven: 1 \[raja 0\] – aiheet\/kamera\.md/.test(t));
 koe(8, 'kirjaa hae "kamera" löytää kortin ja lokin', kirjaa('hae', 'kamera'),
   (t) => /KORTIT JA PERUSTA \([1-9]/.test(t) && /PÄÄTÖSLOKI \(1\)/.test(t) && t.includes('AIHE: kamera'));
-console.log(`\n${ok ? 'KAIKKI 8 KOETTA ODOTETUSTI' : 'VIRHE: jokin koe ei toiminut odotetusti'} (koerepo ${T})`);
+// PELISSÄ NYT (S-32, P-261129-24): rivi sisään, sama Asia korvautuu, virheet hylätään, lukumäärä ei pienene
+const P = (...r) => kortti('p.md', r.join('\n') + '\n');
+const A1 = '| pehmeä varjo ihmisten alla | PÄÄLLÄ | häipyy päätä kohti, X.cs 10 | valo katuvarjo kartta 0|1, oletus 1 | 224.260 | NUI | – |';
+const A2 = '| utu kaukana | KYTKIN | etäisyyssumu, Y.cs 5 | usva 0|1, oletus 0 | 224.267 | VS | – |';
+koe(9, 'pelissa: kaksi riviä sisään, solun 0|1 säilyy', kirjaa('pelissa', P('## Valo ja varjot', A1, '## Taivas, utu ja kuva', A2)),
+  (t, s) => s === 0 && t.includes('lisätty 2, korvattu 0, yhteensä 2') && readFileSync(join(T, 'docs/raamattu/PELISSA-NYT.md'), 'utf8').includes('kartta 0\\|1, oletus 1'));
+koe(10, 'pelissa: sama Asia korvataan, toinen säilyy', kirjaa('pelissa', P('## Taivas, utu ja kuva', A2.replace('KYTKIN', 'PÄÄLLÄ').replace('utu kaukana', 'Utu  kaukana'))),
+  (t, s) => s === 0 && t.includes('lisätty 0, korvattu 1, yhteensä 2'));
+koe(11, 'pelissa: sama uudelleen → ei muutosta', kirjaa('pelissa', P('## Taivas, utu ja kuva', A2.replace('KYTKIN', 'PÄÄLLÄ').replace('utu kaukana', 'Utu  kaukana'))),
+  (t, s) => s === 0 && t.includes('EI MUUTOSTA'));
+koe(12, 'pelissa: väärä tila, otsikko, sarakkeet, pituus ja kahdesti → hylätään', kirjaa('pelissa', P('## Muu', A1, '## Valo ja varjot', A1.replace('PÄÄLLÄ', 'PÄÄLLE'),
+  '| a | PÄÄLLÄ | b |', A2.replace('etäisyyssumu', 'x'.repeat(300)))),
+  (t, s) => s === 1 && ['OTSIKKO rivi', 'TILA "PÄÄLLE"', 'SARAKKEITA 3', 'PITUUS', 'KAHDESTI'].every((x) => t.includes(x)));
+koe(13, 'pelissa: tyhjä tiedosto ja kortti-komento → hylätään', { ...kirjaa('kortti', 'PELISSA-NYT', P(A1)), stderr: kirjaa('pelissa', P('## Valo ja varjot')).stdout },
+  (t, s) => s === 1 && t.includes('OVI: käytä komentoa') && t.includes('EI RIVEJÄ'));
+koe(14, 'pelissa --osa ja hae löytävät rivin', { ...kirjaa('pelissa', '--osa', 'Valo ja varjot'), stderr: kirjaa('hae', 'pehmeä varjo').stdout },
+  (t, s) => s === 0 && t.includes('## Valo ja varjot (1)') && /KORTIT JA PERUSTA \([1-9]/.test(t));
+console.log(`\n${ok ? 'KAIKKI 14 KOETTA ODOTETUSTI' : 'VIRHE: jokin koe ei toiminut odotetusti'} (koerepo ${T})`);
 process.exit(ok ? 0 : 1);
