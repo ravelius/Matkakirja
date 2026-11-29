@@ -112,7 +112,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import {
-  LIVIAN_AVAUS, LIVIAN_ISS, LIVIAN_LEHTIVINKKI, MANNERIVIHJE, livianPaljastus,
+  LIVIAN_AVAUS, LIVIAN_ISS, LIVIAN_LEHTIVINKKI, LIVIAN_LIIKE, MANNERIVIHJE, livianPaljastus,
 } from '../js/livia.js';
 import {
   LIVIAN_AANIJUURI, LIVIAN_AANITETTY_PALJASTUS, LIVIAN_AANITETYT,
@@ -975,6 +975,9 @@ export function repliikit() {
     'iss-b': LIVIAN_ISS.b,
     'iss-c': LIVIAN_ISS.c,
     'iss-d': LIVIAN_ISS.d,
+    // Liike-esittelyt (js/livia.js LIVIAN_LIIKE, 29.11.2026).
+    'liike-leipomo': LIVIAN_LIIKE.leipomo,
+    'liike-kahvila': LIVIAN_LIIKE.kahvila,
   }).map((rivi) => ({
     ...rivi,
     pinoutuu: pinoutuvat.has(rivi.avain),
