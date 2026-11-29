@@ -280,6 +280,15 @@ export const LIVIAN_VERSIOIDUT_AANET = Object.freeze({
   'iss-d-2': 'aanet/pulu/versiot/5d65b85250a9/pulu-16f2c04e9e19bef41d64/tasoitettu/livia-iss-d-2.mp3',
   'iss-d-3': 'aanet/pulu/versiot/ca095f4d3132/pulu-ad4d6fcc55d7dd86e8ac/tasoitettu/livia-iss-d-3.mp3',
   'iss-d-4': 'aanet/pulu/versiot/5d65b85250a9/pulu-16f2c04e9e19bef41d64/tasoitettu/livia-iss-d-4.mp3',
+  // Liike-esittelyt 29.11.2026 (P-261129-31), erä pulu-8566a9d9a10254f4772a.
+  'liike-leipomo-1': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-1.mp3',
+  'liike-leipomo-2': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-2.mp3',
+  'liike-leipomo-3': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-3.mp3',
+  'liike-leipomo-4': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-4.mp3',
+  'liike-kahvila-1': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-1.mp3',
+  'liike-kahvila-2': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-2.mp3',
+  'liike-kahvila-3': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-3.mp3',
+  'liike-kahvila-4': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-4.mp3',
 });
 
 /**
@@ -317,6 +326,9 @@ export const LIVIAN_KESTOT = Object.freeze({
   'iss-b-2': 6.96, 'iss-c-1': 10.32, 'iss-c-2': 11.12,
   'iss-d-1': 9.76, 'iss-d-2': 7.84, 'iss-d-3': 9.52,
   'iss-d-4': 5.68,
+  // Liike-esittelyt 29.11.2026 (P-261129-31), erä pulu-8566a9d9a10254f4772a.
+  'liike-leipomo-1': 11.28, 'liike-leipomo-2': 8.32, 'liike-leipomo-3': 12.16, 'liike-leipomo-4': 8.48,
+  'liike-kahvila-1': 9.76, 'liike-kahvila-2': 9.6, 'liike-kahvila-3': 9.44, 'liike-kahvila-4': 7.84,
 });
 
 /**
@@ -598,7 +610,7 @@ export const LIVIAN_ISS_LAHTEET = Object.freeze(['iss-a', 'iss-b', 'iss-c', 'iss
 
 /**
  * LIIKE-ESITTELYT (29.11.2026): js/livia.js:n LIVIAN_LIIKE, yksi lähde
- * liikelajia kohti (`liike-leipomo-1` …). Ääni puuttuu, kunnes se on luvattu.
+ * liikelajia kohti (`liike-leipomo-1` …). Äänet 29.11.2026 (P-261129-31).
  */
 export const LIVIAN_LIIKE_LAHTEET = Object.freeze(['liike-leipomo', 'liike-kahvila']);
 
@@ -907,6 +919,15 @@ export const LIVIAN_AANITETYT = {
   'kosice-4': '9fd7c743',
   'luxemburg-3': '3feb6b93',
   'luxemburg-4': '1f82f655',
+  // Liike-esittelyt 29.11.2026 (P-261129-31), erä pulu-8566a9d9a10254f4772a.
+  'liike-leipomo-1': '62ef7787',
+  'liike-leipomo-2': '2b5dfcbf',
+  'liike-leipomo-3': '98629c70',
+  'liike-leipomo-4': 'f98341de',
+  'liike-kahvila-1': '58aeffb3',
+  'liike-kahvila-2': '3596266a',
+  'liike-kahvila-3': 'c7f63b23',
+  'liike-kahvila-4': '39ace7bd',
 };
 
 /*
@@ -1025,6 +1046,15 @@ export const LIVIAN_AANIERAT = {
   'ihmisen-matka-2': 4,
   'ihmisen-matka-3': 4,
   'ihmisen-matka-4': 4,
+  // Liike-esittelyt 29.11.2026 (P-261129-31), erä pulu-8566a9d9a10254f4772a.
+  'liike-leipomo-1': 4,
+  'liike-leipomo-2': 4,
+  'liike-leipomo-3': 4,
+  'liike-leipomo-4': 4,
+  'liike-kahvila-1': 4,
+  'liike-kahvila-2': 4,
+  'liike-kahvila-3': 4,
+  'liike-kahvila-4': 4,
 };
 
 

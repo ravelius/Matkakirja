@@ -308,9 +308,8 @@ test('kaupunkirepliikkien tekstit luetaan pakkauksista, ei kopioida', () => {
 /* Pariisin pulun teksti uusittu 11.11.2026 (KK); uusi ääni tulee Äänittäjän ajosta. Poista rivi, kun äänite on sidottu. */
 /* Wienin, Rooman ja Amsterdamin pulun ääni sidottu 16.11.2026 (JU vienyt 11.09 ja 11.49); lista tyhjä. */
 /* Kiovan ja Odessan pulun alkuun lisätty sodan maininta 21.11.2026 (P-261121-39); uusi ääni tulee ÄÄ:n ajosta. Poista rivit, kun äänite on sidottu. */
-// Liike-esittelyt (P-261129-30): ääni vasta omistajan luvalla.
-const AANTA_ODOTTAVAT = new Set(['leipomo', 'kahvila']
-  .flatMap((liike) => [1, 2, 3, 4].map((n) => `liike-${liike}-${n}`)));
+// Liike-esittelyjen äänet sidottu 29.11.2026 (P-261129-31); lista tyhjä.
+const AANTA_ODOTTAVAT = new Set();
 
 test('kaupunkirepliikki mahtuu kuplaansa', () => {
   /*
@@ -384,7 +383,8 @@ test('koko repertuaari käyttää muuttumattomia tuotantoavaimia', () => {
   // 28.9.2026 ilta: 45 city-3-kuplaa + viiden uuden kaupungin 10 kuplaa
   // + 23 avaus/paljastus/mannerivihje/lehtivinkki/ihmisen-matka/sofia-5…14
   // + 10 ISS-repliikkiä, kaikki eleven_v4:llä tasoitettuina.
-  assert.equal(Object.keys(LIVIAN_VERSIOIDUT_AANET).length, 45 + 10 + 23 + 10);
+  // + 8 liike-esittelyä 29.11.2026.
+  assert.equal(Object.keys(LIVIAN_VERSIOIDUT_AANET).length, 45 + 10 + 23 + 10 + 8);
   // Lontoon pulu (15.11.2026): ÄÄ:n omalla tasolla (−17,6 dB) viety kaupunki-intro-v3-kansioon, ei tasoitettu/-alikansiota.
   const KAUPUNKI_INTRO_V3 = /^aanet\/kaupunki-intro-v3\/pulu-[a-z-]+-3\.mp3$/;
   for (const polku of Object.values(LIVIAN_VERSIOIDUT_AANET)) {
