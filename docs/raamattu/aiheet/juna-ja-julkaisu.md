@@ -7,7 +7,7 @@ SÄÄNNÖT:
 2. Junaan heti PALAUTUS OK -riviltä (junaportti); vain ristiriita, varaus tai kääntymättömyys pysäyttää. Näkyvä versioon tekijän rivillä; KK merkitsee vain erän iPad-ajosta; merkitsemätön erä pysäyttää linkin. [P-261125-9] [P-261111-6] [R-10.9] [P-261117-55] [P-261118-9] [P-261125-3] [P-261129-15]
 3. KK:n ehto vain kokeille ja kuvina näytettävälle, kirjanpitoon EHTO lähteineen; numero pois linkistä ennen näyttöä. [P-261112-5]
 4. Ennen linkkiä: käännös virheetön (testit: 2), sisältö ja media palvelimella, Uutta-rivi selkeä. [P-261112-5]
-5. Linkistä rivi tekijälle ja PT:lle; KK:lle, jos se asetti ehdon tai asia omistajalle. Omistajalle kerran/versio, vain linkin sisältö. Linkin jälkeen KK katsoo Kesken, Jonossa. [P-261112-5] [P-261117-110]
+5. Linkistä rivi tekijälle ja PT:lle; KK:lle, jos se asetti ehdon tai asia omistajalle. Omistajalle kerran/versio, vain sisältö. Linkistä asennussivu kokonaan läpi. [P-261112-5] [P-261117-110] [P-261129-32]
 6. Linkki KK:n sanalla: 3 näkyvää tai 12 h ja 1; edellinen erä merkitty; ei päiväkattoa. TF ≤ 2/pv, ellei omistaja pyydä. [R-10.2] [P-261114-9] [P-261123-69] [P-261125-15] [P-261128-34] [P-261129-16]
 7. TF, lukitus ja Mac-paketti vain omistajan pyynnöstä (KK välittää sanatarkasti); Mac ei synny linkistä. [R-10.2] [P-261111-5] [P-261118-43]
 8. Osittaista julkaisua ei ehdoteta; viivästävä osa kärkeen. "Heti" ohittaa ehdot, ilman testejä ajot; ehdollinen käsky ehdon toteuduttua; suoraan peliin = ilman kuvia, linkki omalla käskyllä. Pyydetyt korjaukset NYT-kuvissa: KK kertoo heti; julkaisu hänen sanallaan, korjattavaksi merkitty Kesken-rivinä. [P-261024-1] [P-261117-109] [P-261118-5] [P-261118-33] [P-261118-41] [P-261118-42] [P-261119-29] [P-261119-30] [P-261119-35]
