@@ -23,22 +23,34 @@ metro, skootteri, aurinkovarjo, terassin lämmitin.
 Kilvet: `Kadunnimikyltti` ja `Talonnumero` ovat pelissä tyhjiä levyjä; taulut `katukilpi` (4 kuvaa) ja `talonumero` (5 kuvaa).
 
 Kesken: `kaivonkansi`, `ulkomyyntihylly` ja `rullakaihdin` ovat alle 3 kuvaa. Lisäkuvien ja kilpien lähikuvien lataus keskeytyi 28.11.
-klo 20.30 (HTTP 429); jatko aikaisintaan 29.11. klo 08.
+klo 20.30 (HTTP 429) ja uudelleen 29.11. klo 08.01 (HTTP 429 ensimmäisestä pyynnöstä, 0 kuvaa); seis.
 
 ## Hyväksyntä (KK 28.11.2026 klo 20.40)
 
 Vähintään 3 kuvan taulut on hyväksytty LAV1:n ja LAV3:n lähteiksi. `kaivonkansi`, `ulkomyyntihylly`, `rullakaihdin` ja ilmajohdot eivät mene
 tehtäviin ennen kuin jokaisessa on vähintään 3 kuvaa.
 
-## Kilpien kirjasin (hyväksytty: KK 28.11.2026 klo 20.34; ei vielä ladattu)
+## Kilpien kirjasin (hyväksytty: KK 28.11.2026 klo 20.34; ladattu ja vertailtu 29.11.)
 
 Lisenssi SIL OFL 1.1 (pysyvä latauslupa, kortti lisenssit-ja-lataukset 1). Lähde github.com/google/fonts, kansiot `ofl/barlowcondensed` ja
-`ofl/librebodoni`, lisenssiteksti luettu 28.11.2026. Valinta on silmämääräinen: se verrataan piirrettynä katukilven lähikuvaan, kun
-kuvalataus onnistuu (aikaisintaan 29.11. klo 08), ja KK:lle ILMOITUS, jos kirjainmuoto ei vastaa.
+`ofl/librebodoni`, lisenssiteksti luettu 28.11.2026. Tiedostot (`BarlowCondensed-SemiBold.ttf`, `LibreBodoni[wght].ttf`, paino 700) haettu
+29.11.2026 koneelle `/Users/Shared/Claude/luovutukset/sk-lahteet-20261128/fontti/` (ei repossa).
 
 | käyttö | kirjasin | lisenssi (luettu google/fonts OFL.txt 28.11.) | vastaavuus |
 |---|---|---|---|
-| kadunnimi, nykymalli (kapeat groteskit versaalit) | Barlow Condensed SemiBold | SIL OFL 1.1, Copyright 2017 The Barlow Project Authors | silmämääräinen arvio, ei vertailtu piirrettynä |
-| talonumero ja vanha kilpi (antiikva, suuri paksu–ohut-vaihtelu) | Libre Bodoni Bold | SIL OFL 1.1, Copyright 2012 The Libre Bodoni Project Authors | sama varaus |
+| kadunnimi, nykymalli (kapeat groteskit versaalit) | Barlow Condensed SemiBold | SIL OFL 1.1, Copyright 2017 The Barlow Project Authors | vertailtu 29.11.: vastaa (k2, k4) |
+| talonumero ja vanha kilpi (antiikva, suuri paksu–ohut-vaihtelu) | Libre Bodoni Bold | SIL OFL 1.1, Copyright 2012 The Libre Bodoni Project Authors vertailtu 29.11. (k1): tyyli vastaa, paino ja leveys eivät sellaisinaan |
+
+### Vertailu piirrettynä (29.11.2026)
+
+Taulun `katukilpi` rajaukset k1, k2 ja k4 oikaistuina, sama teksti kirjasimella vierellä:
+`/Users/Shared/Claude/referenssit/pariisi/katukilpi/kirjasinvertailu.png`. Uusia lähikuvia ei saatu, joten versaalikorkeus on vain
+noin 11–13 px (k2, k4) ja 29 px (k1): yksittäisten kirjainten yksityiskohtia ei voi arvioida.
+
+- **Barlow Condensed SemiBold:** kapea groteski vastaa. Tekstin leveys / versaalikorkeus on oikean kokoisena k2 noin 8,1 ja k4 noin 7,7,
+  kirjasimella 7,9 (valokuvassa 4,6 ja 3,9; vinon katselukulman kavennus 0,57 ja 0,51 arvioitu kulmaruusukkeen soikeudesta, noin ±10 %).
+- **Libre Bodoni Bold:** pystyakselinen antiikva ja tasapäätteet vastaavat, mutta kilven viiva on selvästi lihavampi (valkoisen osuus
+  tekstialueesta 0,54–0,55, kirjasimella 0,38) ja teksti noin 9–10 % kapeampi (8,0 vs 8,8). Vastaa likimain, kun ääriviivaa levennetään
+  3,3 % versaalikorkeudesta joka suuntaan ja leveys kerrotaan 0,965:llä. Valokuvan sumeus voi lihottaa viivaa, joten levennys on yläraja.
 
 Mitat ovat tauluissa arvioita valokuvasta (merkitty `ARVIO VALOKUVASTA` mittakaavoineen ja virherajoineen), eivät virallisia mittoja.
