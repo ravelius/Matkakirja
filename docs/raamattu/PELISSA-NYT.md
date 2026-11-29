@@ -128,6 +128,7 @@
 | Vesi jatkuu siltojen kaarien alta | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | – | 224.245 | KS | sillat |
 | Kivinen rantareuna saumoineen ja musteviivoineen kaikilla vesillä | PÄÄLLÄ | maan varjostin EmaRanta (ElavaMaa.cs r. 79 Ranta = true) | valo maa ranta 0\|1\|2, oletus 2 | ennen 224.226 | VS | maa, rannat |
 | Vastarannan muurin kylki maalattuna kauempaa | PÄÄLLÄ | veden pikseli kivimuurin kyljeksi (ElavaMaa.cs r. 89 RantaMuuri = true) | valo maa ranta 2 | 224.229 | VS | maa |
+| Siltojen lyhdyt vedessä joki alas -tilassa | TARKISTAMATTA | PS2 JATKO 1; korjaus b30b66fa51 ei ollut junassa 28.11. (A-luvun9 r. 57); nykytila TARKISTAMATTA | – | – | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -194,6 +195,7 @@
 | Raitiovaunut | POIS | Poistettu omistajan sanalla 7.11.2026 klo 16.43 (KartanElama.Autot.cs r. 3); P-tunnusta ei rivillä | – | – | NS | elama |
 | Kaksipyöräiset liikenteessä (pyöräilijät, skootterit ajossa) | TEKEMÄTTÄ | Koodissa vain seisovat pyörät telineissä ja skootteririvit kalusteina (OhjelmaKohdeKalusteKoodit.cs r. 4, 95–100) | – | – | – | kalusteet |
 | Seisovat kaupunkipyörät ja skootterit kallistuvat rinteen mukaan | PÄÄLLÄ | Yhteinen maan asento kaikelle maassa olevalle; sha 16418f6557 junassa | – | 224.267 | PK | kalusteet, maan-korkeus |
+| Varjo autojen alla | TARKISTAMATTA | Kosketusvarjon lähteinä vain ihmiset, kalusteet ja puut (Kosketusvarjot.cs r. 3–4); KartanElama.Autot.cs:ssä ei varjoriviä (grep "varjo" vain r. 96) | – | – | VS | kaupungin-valo |
 
 ## Puut ja kasvit
 
