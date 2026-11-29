@@ -15,8 +15,8 @@
 | Valon suunta yhdestä auringosta kaikelle 3D:lle (myös kuu) | TYÖN ALLA | 20261129-valon-suunta-yhdesta-lahteesta-vs; nyt talot 235°, elämä 200°/50°, taivas oma kello, Seinen vesi kameran katseesta, kuulla ei suuntaa (LAHTOTILA.md) | – | – | VS | kaupungin-valo |
 | Pilvien varjot kartalla | PÄÄLLÄ | koko ruudun passi syvyyskuvasta, peitto 0,55 ja voima 0,32, liukuvat vain kameran liikkuessa (KarttaPilvet.cs r. 11–40 ja 73–76); kävellessä TARKISTAMATTA | karttapilvet 0\|1, oletus 1 | ennen 224.226 (pehmeämmät 224.226) | VS | taivas |
 | Maaston rinnevalo kartalla | PÄÄLLÄ | kartan oma aurinko 315° / 35° (Aurinko.cs r. 79, KuvaSaadotRivitVS.cs r. 18–19) | valo pois\|paalle\|oletus, oletus päällä | ennen 224.226 | VS | – |
-| Illan valo: ikkunat palavat | KYTKIN | pelaajalle ei iltaa: valaistujen osuus 0, vain QA-komento; vain kortin kaukoikkunat-kaupungit eli Pariisi (IkkunaIlta.cs r. 1–4) | talot ilta [osuus] [kirkkaus], oletus 0 (lähtöarvo 0,23) | koodi 224.248 | VS | – |
-| Katulyhtyjen valo illalla: lasi hohtaa, läikkä maassa | KYTKIN | LY1: kalusteina piirretyt lyhdyt syttyvät illan mukana; Pont Neufin omat lyhdyt eivät (LY1 PALAUTUS.md VALINTA 1) | talot ilta, oletus 0 | 2b6467806 | VS | kalusteet |
+| Illan valo: ikkunat palavat | KYTKIN | pelaajalle ei iltaa; vain kortin kaukoikkunat-kaupungit eli Pariisi (IkkunaIlta.cs) | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 (lähtöarvo 0,23) | koodi 224.248 | VS | – |
+| Katulyhtyjen valo illalla: lasi hohtaa, läikkä maassa | KYTKIN | LY1: kalusteina piirretyt lyhdyt syttyvät illan mukana; Pont Neufin omat lyhdyt LY2:ssa | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 2b6467806, säädin 1fca87b5b0 | VS | kalusteet |
 | Unityn oma aurinkovarjo (päävalon varjokartta) | KYTKIN | URP:n varjot pois, auto = vain kun maamerkki ruudulla (LampoSaadot.cs r. 17 ja 37–43); kadun varjo tulee omasta kartasta | varjot pois\|auto\|paalle, oletus pois | – | VS | – |
 
 ## Taivas, utu ja kuva
@@ -114,7 +114,7 @@
 | Holvin kiviladonta ja kosteusvyö todellisesta vedestä | PÄÄLLÄ | PS3 O4 (11435650d7 junassa); kivirivit eivät erotu noin 50 m:stä (PS3 M3 EI) | – | TARKISTAMATTA | LAV | sillat |
 | Siltojen ja rantamuurin kalkkikivi ja raudan pinta | PÄÄLLÄ | SiltaPinnat.cs kortin pinnat-oletuksella (7941f7842) | pinnat sillat 0\|1, oletus 1 Pariisissa | TARKISTAMATTA | VS | ainekirjasto, sillat |
 | Kivisiltojen kaiteet ja lyhdyt läheltä | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | – | 224.240 | KS | sillat |
-| Siltojen omat lyhdyt illalla (Pont Neuf, Pont Alexandre III): lasi hohtaa, läikkä kannessa | KYTKIN | LY2 697dab08b junassa; syttyy vain QA:n illalla | talot ilta, oletus 0 | 697dab08b | VS | sillat |
+| Siltojen omat lyhdyt illalla (Pont Neuf, Pont Alexandre III): lasi hohtaa, läikkä kannessa | KYTKIN | LY2 697dab08b junassa; syttyy illan mukana | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 697dab08b, säädin 1fca87b5b0 | VS | sillat |
 | Siltojen erät 2–6: kiilat, syvennykset, patsasjalustat, rautakaaren täyte, maalin väri, Pont Neuf ja Alexandre III kirjaston osiin | TEKEMÄTTÄ | jakamatta; lukitun listan raja kysytään omistajalta Royalin kuvan jälkeen (A-luvun9 r. 60–64) | – | – | KS, LAV | sillat |
 | Sillan ja rantamuurin käytön jäljet: ruoste saumoissa, valumat listan alta | TYÖN ALLA | 20261129-kaytetyt-pinnat-lahelta-vs; nyt kosteusraja ja kalkkiraita (OhjelmaKohde.shader r. 975–982) | – | – | VS | sillat |
 | Seine virtaa kadun alapuolella kivimuurien välissä | PÄÄLLÄ | joki alas: maa laskee uomaan (JokiAlas.hlsl), oletus 1 kun kaupungin kortissa rannat.joki_alas (JokiAlas.cs r. 1–5 ja 228–240) | joki alas 0\|1, oletus 1 | 224.258 | KS, NS | rannat |
