@@ -18,7 +18,7 @@ SÄÄNNÖT:
 15. Kävely → kadun-ihmiset 5 [P-261124-15]
 16. Maasto → kaupungin-pohja 9 [P-261129-6]
 17. Autot: ensin oikean auton muoto (mittataulu), sitten pinta ja varjo. [P-261129-12] [P-261129-17]
-18. Kadun osat (liikennemerkit, tolpat, kalusteet) eivät seiso ajoradalla, pysäköintiruudussa eivätkä pyörätiellä. Tien pinta vaihtuu toiseen vain reunakiveä tai saumaa pitkin, ei liukuna. [P-261129-19]
+18. Kadun osat (liikennemerkit, tolpat, kalusteet) eivät seiso ajoradalla, pysäköintiruudussa eivätkä pyörätiellä. Tien pinta vaihtuu toiseen vain reunakiveä tai saumaa pitkin, ei liukuna. [P-261129-19] Mikään ei katoa katsetta käännettäessä. [P-261129-33]
 
 EI VIKA:
 - Natiivin kaupunkikortin pieni herokuva.
