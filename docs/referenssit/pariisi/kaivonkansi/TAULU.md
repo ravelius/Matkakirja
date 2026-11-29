@@ -3,8 +3,9 @@
 Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIELÄ
 
 ## Tuntomerkit
-- harmaa, jalkakäytävän tasoon upotettu metallikansi (10 m, pakollinen)
-- pinnassa toistuva nystyrä- tai kirjainmainen kohokuvio (k1, k2) (3 m, pakollinen)
+- harmaa, kulkupinnan tasoon upotettu metallikansi (k1, k3) (10 m, pakollinen)
+- suorakaideluukun pinnassa toistuva nystyrä- tai kirjainmainen kohokuvio (k1, k2) (3 m, pakollinen)
+- pyöreä umpikansi: lähes sileä pinta, nostoreiät keskellä ja sivussa, kapea tumma sauma kehän ympärillä (k3) (3 m)
 - kehys erottuu kiveyksestä; kiveys kiertää luukun (k1) (3 m, pakollinen)
 
 ## Mitat
@@ -14,20 +15,25 @@ Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIEL�
 ## Värit
 - valurauta, kuiva: #697880 — A: otos k1
 - valurauta, märkä tai varjo: #444b4c — A: otos k1
+- pyöreä kansi, kuiva ja pölyinen: #847d7a — A: otos k3
 
 ## Kuluma
 - kulunut kiiltävä pinta kuvion huipuilla
 - urissa likaa ja sammalta (k1)
+- saumassa hiekkaa ja roskaa, vieressä kohollaan oleva paikkalaatta (k3)
 
 ## Sijoitus
 - jalkakäytävällä ja ajoradalla; k1:ssä mukulakivijalkakäytävällä kaupunkipyöräaseman vieressä — A: k1
+- asfaltoidulla aukiolla suihkulähteen lähellä — A: k3
 
 ## Valokuvat
 - k1 (sivulta): Jebulon · CC0 · https://commons.wikimedia.org/wiki/File:V%C3%A9lib_Paris.jpg
 - k2 (yksityiskohta): Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Station_Rocher_Laborde_V%C3%A9lib%27_M%C3%A9tropole_Rue_Rocher_-_Paris_VIII_(FR75)_-_2026-04-06_-_5.jpg
+- k3 (kadulla-10): Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_Place_Octave_Chanute_-_Paris_XX_(FR75)_-_2021-03-06_-_2.jpg
 
 ## Ei tiedetä
 - kansien vakiokoot ja merkinnät (ei virallista lähdettä haettu)
+- pyöreän kannen halkaisija: k3:ssa ei luotettavaa mittakaavaa
 
 ## Pelipaikka
 pelipaikka puuttuu (taulu.json: pelipaikka {lat, lon, suunta, nousu, silma})

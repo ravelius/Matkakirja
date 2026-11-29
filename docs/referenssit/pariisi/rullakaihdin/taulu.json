@@ -5,19 +5,24 @@
   "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
   "tuntomerkit": [
     {
-      "teksti": "timanttiverkkoinen metalliristikko näyteikkunan tai lasioven takana (k1)",
+      "teksti": "timanttiverkkoinen metalliristikko näyteikkunan tai lasioven takana (k1) tai koko aukon edessä (k2, k3)",
       "etaisyys_m": 10,
       "pakollinen": true
     },
     {
-      "teksti": "suljettu kauppa: tasainen vaakaraidallinen metallipinta koko aukon leveydellä",
-      "etaisyys_m": 10,
-      "pakollinen": true
-    },
-    {
-      "teksti": "kotelo aukon yläreunassa",
+      "teksti": "umpinainen vaakaraidallinen rullakaihdin, usein graffitien peitossa (k2: oikea reuna)",
       "etaisyys_m": 10,
       "pakollinen": false
+    },
+    {
+      "teksti": "ristikon yläpuolella tumma vaakapalkki tai kotelo (k3)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "ristikon läpi näkyy liikkeen julkisivu tai pimeä sisätila (k2, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
     }
   ],
   "mitat": [
@@ -52,7 +57,7 @@
   "sijoitus": [
     {
       "saanto": "katutason liiketilan aukossa julkisivun tasossa tai sen takana",
-      "lahde": "A: k1"
+      "lahde": "A: k1, k2, k3"
     }
   ],
   "kuvat": [
@@ -77,6 +82,50 @@
       "suunta": null,
       "leveys": 1600,
       "korkeus": 1098
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-fontaine-wallace-place-octave-chanute-paris-xx-f.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Fontaine Wallace Place Octave Chanute - Paris XX (FR75) - 2021-03-06 - 2.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_Place_Octave_Chanute_-_Paris_XX_(FR75)_-_2021-03-06_-_2.jpg",
+      "tekija": "Chabe01",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-29",
+      "sha256": "e2afcb6676da29b093a4f9b930ca5fa26e3304a864940867d4ab79a6c1e5b0ad",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 837,
+        "y": 467,
+        "w": 157,
+        "h": 108
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-gaumont-champs-elys-es-ambassade-31-july-2016.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Gaumont Champs-Elysées Ambassade, 31 July 2016.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Gaumont_Champs-Elys%C3%A9es_Ambassade,_31_July_2016.jpg",
+      "tekija": "Guilhem Vellut from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-29",
+      "sha256": "da4714e1f39ca9ac9a3df1e95751f6a4c62ef38ceb8ccb650d8f4eed84168b7a",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 1107,
+        "y": 630,
+        "w": 124,
+        "h": 195
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
     }
   ],
   "pelipaikka": null,
