@@ -862,6 +862,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-30",
+   "nimi": "KOKO TYÖ LOPPUUN ILMAN VÄLIVAIHEITA",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "tehtäväportti (tulossa)",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "29.11.2026",
+     "klo": "13.19",
+     "lahde": "P-261129-18",
+     "sanat": "Muissa asioissa sama homma. Ja minusta sessiolle pitäisi antaa aina tehtäväksi tehdä koko homma loppuun ilman  välivaiheita",
+     "sha": "2e957ecc38cc8ef7",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-29T11:21:23.514Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
