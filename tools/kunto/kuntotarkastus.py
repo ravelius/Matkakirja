@@ -49,6 +49,14 @@ TEKIJA = {"Natiivi-UI": "NUI", "Äänittäjä": "ÄÄ", "Karttaseppä": "KS", "P
 TS = re.compile(r'"timestamp":"([0-9T:.\-]+)Z"')
 
 
+def eratyopuut(listaus):
+    """Erätyöpuut (wt/ ja .claude/worktrees) git worktree list --porcelain -tulosteesta; None, jos listaus on tyhjä."""
+    puut = [r[len("worktree "):] for r in listaus.splitlines() if r.startswith("worktree ")]
+    if not puut:
+        return None
+    return [p for p in puut if p.startswith("/Users/Shared/Claude/wt/") or "/.claude/worktrees/" in p]
+
+
 def git(*a):
     return subprocess.run(["git", "-C", REPO, *a], capture_output=True, text=True).stdout
 
@@ -280,10 +288,12 @@ def mittaa(a):
     puuttuu = vahdit_puuttuu(git("show", "origin/main:tools/kunto/VAHDIT.md"))
     L["14 vahteja poissa"] = (None if puuttuu is None else len(puuttuu), 0,
                               "VAHDIT.md puuttuu" if puuttuu is None else ", ".join(puuttuu)[:120])
-    # 15 TYÖPUUT (kortti agentit-ja-komennot 11: talossa alle 20)
+    # 15 TYÖPUUT (kortti agentit-ja-komennot 11; KK 29.11.2026 08.06: vain wt/ + .claude/worktrees, ei kotikansioita eikä Codexin puita)
     try:
-        puut = [r for r in git("worktree", "list", "--porcelain").splitlines() if r.startswith("worktree ")]
-        L["15 työpuita talossa"] = (len(puut) - 1, 19, "")
+        puut = eratyopuut(git("worktree", "list", "--porcelain"))
+        if puut is None:
+            raise OSError
+        L["15 työpuita talossa"] = (len(puut), 19, "")
     except (OSError, subprocess.SubprocessError):
         L["15 työpuita talossa"] = (None, 19, "git worktree list ei onnistunut")
     # 16 VARMUUSKOPIOT (KK 12.11. 12.04): uusin bundle NAS:lla ≤ 30 h (KK 24.11. 09.01; ent. 2 vrk), GitHub-peili ≤ 3 h (ikä tunteina)
