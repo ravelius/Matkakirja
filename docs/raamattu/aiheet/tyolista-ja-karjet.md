@@ -6,7 +6,7 @@ SÄÄNNÖT:
 1. KK omistaa työlistan rivit, kärjet, järjestyksen ja osiin jaon. Lista on koko suunnitelma; roolit ja PT kirjaavat siihen tilan. [P-261110-9]
 2. KK:n tehtävät ovat työlistassa omina riveinään. KK lukee listan nollauksen jälkeen ja ennen tilannekertomusta. [R-7.4]
 3. Suunnitelman osat ovat omina riveinään (ei koontirivejä). Rivillä on tekijä, paikka jonossa ja kärki; tekijällä on enintään yksi työn alla oleva rivi, ja omistajaa odottava este alkaa sanalla SINÄ. [P-261110-9]
-4. Uusi pyyntö riviksi samalla vuorolla; iso muutospyyntö odottaa KK:n suunnitelmaa. Isoin työ ensin; pienet viat nippuna sen jälkeen (pienet-viat.md). [P-261110-9] [R-7.48] [P-261129-22]
+4. Uusi pyyntö riviksi samalla vuorolla; iso muutospyyntö odottaa KK:n suunnitelmaa. Isoin työ ensin; pienet viat nippuna sen jälkeen (pienet-viat.md); omistajan vikahavaintokin saa odottaa. [P-261110-9] [R-7.48] [P-261129-22] [P-261129-34]
 5. Kärjen ulkopuolinen työ alkaa vain omistajan sanalla ohi jonon, ja kärjet vaihtaa vain omistaja. Kärkeen vain tulkinnan kautta kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. Nyt vain Pariisin 3D:tä, kunnes omistaja sanoo toisin. [R-7.49] [P-261105-7] [P-261125-28] Omistajan vikojen jälkeen ensin tehosteet: utu, reunat, heijastukset, lika, kuluma, kulmavarjot. [P-261129-20] [P-261129-21] [P-261129-23]
 6. Tauolla olevaan tai peruttuun projektiin ei tehdä uutta erää ilman omistajan sanaa. [R-2.200]
 7. Rivi on valmis, kun työ on asennettavissa versiossa, versio kirjataan riville ja KK tarkistaa rivin. [P-261110-9]
@@ -23,6 +23,6 @@ EI VIKA:
 - Kärjen ulkopuolinen pyyntö odottaa työlistalla.
 
 TEKOTAPA:
-- Rivit: tools/asemataulu/tyolista.py (lisaa, jono, valmis, tilanne, seuraava).
+- Rivit: tools/asemataulu/tyolista.py.
 - Järjestys: scratchpad/keskustelukanava/jarjestys.md.
 - Päivän mittaus: tools/kunto/kuntotarkastus.py; vahtiluettelo tools/kunto/VAHDIT.md.
