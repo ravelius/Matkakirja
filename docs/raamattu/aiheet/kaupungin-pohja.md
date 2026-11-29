@@ -12,6 +12,7 @@ SÄÄNNÖT:
 7. Siltojen jälkeen kaupunkien yhteiset kirjastot tehdään tässä järjestyksessä: rannat ja muurit, kirkot ja tornit, kaupungin omat katukalusteet ja aukiot. Kirjastoja suunniteltaessa selvitetään verkosta valmiit osat ja toteutustekniikat lukemalla, ilman latauksia ja ostoja. [P-261121-6] [P-261121-9] [P-261121-10]
 8. Joen vesi elää kävelytilassa ja alle 40 m:n lennossa; ilmakuvien vesi ennallaan, ei ostoja. Kokeessa kolme tilaa (nykyinen, oma aaltokenttä raketin meren koneella, Stylized Water 3.3.4 ilmaisena päivityksenä), omistaja valitsee videosta. Toteutus vasta ihmisten jälkeen. [P-261123-15] [P-261123-14] [P-261123-10]
 9. Kaltevalla tiellä auto kallistuu tien mukaan. [P-261129-2]
+10. Pyörätie ja valotolppa eivät ole päällekkäin: tolppa ei seiso pyörätiellä eikä merkintä kulje tolpan kohdalta. [P-261129-3]
 
 EI VIKA:
 - Ei vielä merkittyjä.
