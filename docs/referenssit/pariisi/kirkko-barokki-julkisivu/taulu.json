@@ -1,0 +1,41 @@
+{
+  "taso": "pariisi",
+  "laji": "kirkko-barokki-julkisivu",
+  "nimi": "kirkko-barokki-julkisivu",
+  "suoja": "",
+  "tuntomerkit": [],
+  "mitat": [
+    {
+      "nimi": "Saint-Roch: portaalijulkisivun leveys",
+      "arvo": 28,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: https://cosmovisions.com/monuParisEgliseSaintRoch.htm \"sa largeur est de 28 mètres\" (29.11.2026). Toista lähdettä ei löytynyt."
+    },
+    {
+      "nimi": "Saint-Roch: portaalijulkisivun korkeus",
+      "arvo": 26,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: https://cosmovisions.com/monuParisEgliseSaintRoch.htm \"son élévation de 26\" (29.11.2026). Toista lähdettä ei löytynyt."
+    },
+    {
+      "nimi": "Saint-Roch: kirkon pituus (mittakaavan konteksti, ei julkisivumitta)",
+      "arvo": 126,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: https://fr.wikipedia.org/wiki/Église_Saint-Roch_de_Paris \"Longue de {{nobr|126 mètres}}\" (29.11.2026); https://paris-promeneurs.com/l-eglise-saint-roch/ \"Longue de 126 mètres\" (29.11.2026)"
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [],
+  "kuvat": [],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [
+    "Saint-Roch, portaali 28 x 26 m: vain cosmovisions.",
+    "Saint-Gervais ja Saint-Paul-Saint-Louis: julkisivun leveyttä tai korkeutta ei löytynyt."
+  ],
+  "hyvaksytty": null
+}

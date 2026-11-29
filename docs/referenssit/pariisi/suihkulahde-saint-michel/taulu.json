@@ -1,0 +1,35 @@
+{
+  "taso": "pariisi",
+  "laji": "suihkulahde-saint-michel",
+  "nimi": "suihkulahde-saint-michel",
+  "suoja": "",
+  "tuntomerkit": [],
+  "mitat": [
+    {
+      "nimi": "Fontaine Saint-Michel: kokonaiskorkeus",
+      "arvo": 26,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: Ville de Paris, https://www.paris.fr/pages/1-lieu-3-histoires-la-fontaine-saint-michel-35340 : \"26 mètres de haut\" | French Moments, https://frenchmoments.eu/saint-michel-fountain-paris/ : \"is 26 metres high by 15 metres wide\" (haettu 29.11.2026). Sama luku myös paris1900 ja fr.wikipedia."
+    },
+    {
+      "nimi": "Fontaine Saint-Michel: leveys",
+      "arvo": 15,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: French Moments, https://frenchmoments.eu/saint-michel-fountain-paris/ : \"is 26 metres high by 15 metres wide\" | paris1900, https://paris1900.lartnouveau.com/paris06/fontaine_st_michel.htm : \"de 26 m de haut sur 15 de large\" (haettu 29.11.2026). Lähteiden keskinäistä riippumattomuutta ei voi osoittaa; luku on laajasti toistettu."
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [],
+  "kuvat": [],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [
+    "Pyhän Mikaelin patsaan korkeus (sallitusta, tallennetusta lähteestä ei löytynyt)",
+    "altaiden mitat (leveys, syvyys, korkeus)",
+    "keskussyvennyksen ja pylväiden mitat"
+  ],
+  "hyvaksytty": null
+}

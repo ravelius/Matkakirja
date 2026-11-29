@@ -1,0 +1,45 @@
+{
+  "taso": "pariisi",
+  "laji": "kirkko-goottilainen-neulatorni",
+  "nimi": "kirkko-goottilainen-neulatorni",
+  "suoja": "",
+  "tuntomerkit": [],
+  "mitat": [
+    {
+      "nimi": "Sainte-Clotilde: julkisivun huippujen (flèches) korkeus",
+      "arvo": 70,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: https://fr.wikipedia.org/wiki/Basilique_Sainte-Clotilde_de_Paris \"Ses deux flèches en façade s'élèvent à {{nobr|70 mètres}}\" (29.11.2026); https://www.patrimoine-histoire.fr/Patrimoine/Paris/Paris-Sainte-Clotilde.htm \"Les deux flèches de la basilique culminent à 70 mètres.\" (29.11.2026). Uusgotiikkaa (1800-luku). Wikipedia-teksti aiemmin tallennetusta tiedostosta."
+    },
+    {
+      "nimi": "Sainte-Clotilde: kirkon pituus",
+      "arvo": 96,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: https://fr.wikipedia.org/wiki/Basilique_Sainte-Clotilde_de_Paris \"a une longueur de {{nobr|96 mètres}}\" (29.11.2026); https://www.patrimoine-histoire.fr/Patrimoine/Paris/Paris-Sainte-Clotilde.htm \"D'une longueur de 96m\" (29.11.2026). Leveys ristiriidassa: 38 m (Wikipedia) / 39 m (patrimoine-histoire)."
+    },
+    {
+      "nimi": "Saint-Ambroise: kaksoistornien huippujen korkeus",
+      "arvo": 68,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: https://saint-ambroise.com/wp-content/uploads/2024/12/Guide_Paroisse_Saint_Ambroise_web.pdf \"qu’à 68 mètres.\" (29.11.2026); https://fr.wikipedia.org/wiki/Église_Saint-Ambroise_de_Paris \"identiques de {{unité|68|mètres}} de haut\" (29.11.2026). Eklektinen (romaanisia, goottilaisia ja bysanttilaisia aineksia), ei puhdas gotiikka."
+    },
+    {
+      "nimi": "Saint-Ambroise: kirkon pituus",
+      "arvo": 87,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: https://saint-ambroise.com/wp-content/uploads/2024/12/Guide_Paroisse_Saint_Ambroise_web.pdf \"87 mètres de long\" (29.11.2026); https://fr.wikipedia.org/wiki/Église_Saint-Ambroise_de_Paris \"longue de {{unité|87|mètres}}\" (29.11.2026)"
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [],
+  "kuvat": [],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [],
+  "hyvaksytty": null
+}

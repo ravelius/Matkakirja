@@ -1,0 +1,83 @@
+{
+  "taso": "pariisi",
+  "laji": "pylvas-vendome",
+  "nimi": "pylvas-vendome",
+  "suoja": "",
+  "tuntomerkit": [],
+  "mitat": [
+    {
+      "nimi": "Colonne Vendôme: kokonaiskorkeus",
+      "arvo": 44.3,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: fr.wikipedia, https://fr.wikipedia.org/wiki/Colonne_Vendôme : \"culmine à {{nobr|44,3 mètres}}\" | Comité Vendôme, https://comite-vendome.fr/en/the-vendome-column-desired-by-napoleon-1st/ : \"Height: 44.17 m\" (haettu 29.11.2026). Ristiriidat: Comité 44,17; Lazare 1844 ja Panorama de l'art 44; Larousse 43,50 (piédestal ja patsas mukana)."
+    },
+    {
+      "nimi": "Colonne Vendôme: halkaisija (keskimääräinen)",
+      "arvo": 3.6,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: Panorama de l'art, https://panoramadelart.com/analyse/la-colonne-vendome : \"d'un diamètre de 3,60 m\" | fr.wikipedia, https://fr.wikipedia.org/wiki/Colonne_Vendôme : \"{{nobr|3,60 mètres}} de diamètre moyen\" (haettu 29.11.2026). Ristiriidat: Comité Vendôme 3,67; Larousse 3,90 fûtin tyvessä."
+    },
+    {
+      "nimi": "Colonne Vendôme: fûtin korkeus",
+      "arvo": 30.6,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Page:Larousse_-_Grand_dictionnaire_universel_du_XIXe_siècle_-_Tome_15,_part._3,_Vamb-Vi.djvu/90 : \"mesure 30 m ,60 de hauteur, sur 3 m ,90 de diamètre à sa base\" (haettu 29.11.2026). 1800-luvun mitta."
+    },
+    {
+      "nimi": "Colonne Vendôme: fûtin halkaisija tyvessä",
+      "arvo": 3.9,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Page:Larousse_-_Grand_dictionnaire_universel_du_XIXe_siècle_-_Tome_15,_part._3,_Vamb-Vi.djvu/90 : \"sur 3 m ,90 de diamètre à sa base\" (haettu 29.11.2026). Muut lähteet antavat keskihalkaisijaksi 3,60-3,67."
+    },
+    {
+      "nimi": "Colonne Vendôme: jalustan (piédestal) korkeus",
+      "arvo": 5.64,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Page:Larousse_-_Grand_dictionnaire_universel_du_XIXe_siècle_-_Tome_15,_part._3,_Vamb-Vi.djvu/90 : \"a 5 m ,64 de hauteur et 5 m ,55 de côté, au nu\" (haettu 29.11.2026). Graniittipohja 0,50 ei kuulu lukuun."
+    },
+    {
+      "nimi": "Colonne Vendôme: jalustan sivun leveys",
+      "arvo": 5.55,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Page:Larousse_-_Grand_dictionnaire_universel_du_XIXe_siècle_-_Tome_15,_part._3,_Vamb-Vi.djvu/90 : \"a 5 m ,64 de hauteur et 5 m ,55 de côté, au nu\" (haettu 29.11.2026). Mitta seinäpinnasta (au nu), ilman listoja."
+    },
+    {
+      "nimi": "Colonne Vendôme: graniittipohjan korkeus",
+      "arvo": 0.5,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Page:Larousse_-_Grand_dictionnaire_universel_du_XIXe_siècle_-_Tome_15,_part._3,_Vamb-Vi.djvu/90 : \"sur une base de granit gris de Corse, dit de Memphis, de 0 m ,50\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Colonne Vendôme: kapiteelin päällinen lieriöosa patsaan alla",
+      "arvo": 4.55,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Page:Larousse_-_Grand_dictionnaire_universel_du_XIXe_siècle_-_Tome_15,_part._3,_Vamb-Vi.djvu/90 : \"un amortissement circulaire, haut de 4 m ,55\" (haettu 29.11.2026). 1800-luvun mitta."
+    },
+    {
+      "nimi": "Colonne Vendôme: patsaan korkeus jalustoineen",
+      "arvo": 3.5,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Comité Vendôme, https://comite-vendome.fr/en/the-vendome-column-desired-by-napoleon-1st/ : \"Height of the statue with its base: 3.50 m\" (haettu 29.11.2026). EPÄSELVÄ: sivun teknisissä tiedoissa vuoden 1810 jakson alla, ei sanota koskeeko nykyistä Dumontin patsasta. fr.wikipedian 3,50 m koskee eri patsasta (Seurre 1833) eikä ole vahvistus."
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [],
+  "kuvat": [],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [
+    "nykyisen (Dumont) patsaan korkeus varmasti: ainoa tallennettu luku 3,50 m ei yksilöi patsasta",
+    "jalustan mitoille toinen lähde (vain Larousse)"
+  ],
+  "hyvaksytty": null
+}
