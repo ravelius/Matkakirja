@@ -928,6 +928,30 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-33",
+   "nimi": "ASENNUSSIVU KOKONAAN LÄPI JOKA JULKAISUSSA",
+   "roolit": [
+    "KK",
+    "PT",
+    "JU"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "29.11.2026",
+     "klo": "21.36",
+     "lahde": "P-261129-32",
+     "sanat": "Onko asennasivun kaikki tiedot ajan tasalla? Ja jos ei ole, niin ne pitäisi aina käydä kokonaan läpi, kun tulee uusi julkaisu. Myös jonossa on paisunut liian epäselväksi, koska siellä on nyt monenlaista isoa kaarta ja isoa tehtävää. Ja siitä on vaikea seurata, mitä on oikeasti vielä menossa seuraavaksi työn alle. Saisiko sitä jotenkin selkiytettyä? Ja mitä mieltä sinä olet?",
+     "sha": "9f92bc9a4ac111ae",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-29T19:37:10.917Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
