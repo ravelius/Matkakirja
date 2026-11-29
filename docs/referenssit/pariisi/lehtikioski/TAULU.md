@@ -11,10 +11,16 @@ Suoja: vapaa (katukaluste; ei logoja pelimallissa, valokuvan 'Le Kiosque de Pari
 - matala jalka tai kynnys, koju seisoo suoraan jalkakäytävällä (3 m)
 
 ## Mitat
+- T0 korkeus: 3.56 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 122, Matali Crasset 2014, malli T0): mittapiirros "356", taulukko "Hauteur : 3,5 m"
+- T0 leveys, avoin myyntisivu: 4.86 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 122, Matali Crasset 2014, malli T0): mittapiirros "486" (piirros ei nimeä leveyttä ja syvyyttä)
+- T0 leveys, ovisivu sivukatoksineen: 4.77 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 122, Matali Crasset 2014, malli T0): mittapiirros "477"
+- T3B korkeus: 3.46 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 123, Matali Crasset 2014, malli T3B (kapeat jalkakäytävät)): mittapiirros "346", taulukko "Hauteur : 3,5 m"
+- T3B pitkä sivu: 3.36 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 123, Matali Crasset 2014, malli T3B (kapeat jalkakäytävät)): mittapiirros "336"
+- T3B päätysivu: 2.3 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 123, Matali Crasset 2014, malli T3B (kapeat jalkakäytävät)): mittapiirros "230"
 
 ## Värit
-- runko: #272f2c — A: otos k1:stä (vasen paneeli); pelin KaVihreaRauta 2C3A2F
-- ovi ja katto: #14201e — A: otos k1:stä (oikea paneeli, katto varjossa)
+- runko: #272f2c — A: otos k1:stä (vasen paneeli); pelin KaVihreaRauta 2C3A2F; kaupungin lehtinen s. 122 "RAL 6009"
+- ovi ja katto: #14201e — A: otos k1:stä (oikea paneeli, katto varjossa); kaupungin lehtinen s. 122 "RAL 6009"
 
 ## Kuluma
 - graffitit ja tarrat alaosassa (k1:n ympäristö; kojussa itsessään vähän)
@@ -28,6 +34,9 @@ Suoja: vapaa (katukaluste; ei logoja pelimallissa, valokuvan 'Le Kiosque de Pari
 - k2 (sivulta): Basili · CC0 · https://commons.wikimedia.org/wiki/File:Kiosque_%C3%A0_journaux_rue_Raymond_Losserand_pr%C3%A8s_de_la_porte_de_Vanves_-_Charlie_est_affich%C3%A9P1340363.JPG
 
 ## Ei tiedetä
+- vanhan teräsmallin (k2) osuus nykyisessä katukuvassa
+- vanhemman vihreän mallin ja k2:n teräsmallin mitat (Crasset-lukuja ei käytetä niille)
+- kumpi malli (T0 vai T3B) k1:ssä on
 
 ## Pelipaikka
 pelipaikka puuttuu (taulu.json: pelipaikka {lat, lon, suunta, nousu, silma})

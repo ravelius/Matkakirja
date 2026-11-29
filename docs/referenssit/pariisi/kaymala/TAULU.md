@@ -11,6 +11,11 @@ Suoja: vapaa (kaupungin automaattikäymälä); pelimallissa ei kyltin tekstiä e
 - pieni alakehys ja kynnys maassa, kiviladonta ympärillä (3 m)
 
 ## Mitat
+- kokonaiskorkeus: 3.23 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 48, Patrick Jouin, sanisette 2009–2024): "Hauteur : 3,23 m"
+- katon pituus reunasta reunaan: 4.7 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 48, Patrick Jouin, sanisette 2009–2024): "Longueur : 4,70 m"
+- katon leveys: 2.82 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 48, Patrick Jouin, sanisette 2009–2024): "Largueur : 2,82 m" (kirjoitusasu lähteen)
+- rungon pituus: 3.2 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 47, Patrick Jouin, sanisette 2009–2024): "mesure 3,2 m de long et 1,9 m de large"
+- rungon leveys: 1.9 m — 1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 47, Patrick Jouin, sanisette 2009–2024): "mesure 3,2 m de long et 1,9 m de large"; patrickjouin.com "300 x 320 x 180cm" (akseleita ei nimetty, ei lasketa toiseksi lähteeksi)
 
 ## Värit
 - pyöreä osa: #8a8c82 — A: otos k1:stä
@@ -28,8 +33,8 @@ Suoja: vapaa (kaupungin automaattikäymälä); pelimallissa ei kyltin tekstiä e
 - k2 (kadulla-10): Guallendra · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Paris_Boulevard_de_Clichy_toilettes_publiques_et_urinoirs.jpg
 
 ## Ei tiedetä
-- mitat (ei virallista lukua haettu)
 - pelin 'toisen sukupolven' (Jouin) tarkka ulkomuoto: k1 on pyöristetty uudempi tyyppi
+- vuoden 2024 jälkeisen mallisukupolven mitat (conceptbain.fr: sama pohjan ala)
 
 ## Pelipaikka
 pelipaikka puuttuu (taulu.json: pelipaikka {lat, lon, suunta, nousu, silma})

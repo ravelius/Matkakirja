@@ -2,12 +2,128 @@
   "taso": "pariisi",
   "laji": "morris-pylvas",
   "nimi": "morris-pylvas",
-  "suoja": "",
-  "tuntomerkit": [],
-  "mitat": [],
-  "varit": [],
-  "kuluma": [],
-  "sijoitus": [],
+  "suoja": "vapaa (katukaluste); pelimallissa ei julisteiden sisältöä eikä logoja",
+  "tuntomerkit": [
+    {
+      "teksti": "korkea tummanvihreä lieriö, päällä sipulin muotoinen kupoli ja kapea huippukoriste (k1)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "runkoa leveämpi pyöreä katosrengas (friisi) kupolin alla (k1)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kupolin pinnassa päällekkäinen suomukuvio ja pystyharjanteet (k1)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "julistekenttä täyttää rungon lähes koko korkeudelta, kentät erottaa kapea pystyuurrettu pilasteri (k1)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "friisissä kohokirjaimin SPECTACLE ja pyöreät medaljongit (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "leveämpi jalusta, jossa kohokuvioinen koristenauha (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "kokonaiskorkeus",
+      "arvo": 6.38,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 89, JCDecaux 2019 -malli): \"6,38 m x 2,05 m\"; vanhat tai muut mallit poikkeavat: frenchmoments.eu 6,25 m, hv10.org 6,50 m (valaistu 1980-luvun malli), artcurial.com 6,0 m (huutokaupattu yksilö)",
+      "lahteita": 1
+    },
+    {
+      "nimi": "suurin leveys (katosrengas)",
+      "arvo": 2.05,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 89, JCDecaux 2019 -malli): mittapiirros \"205\"; ristiriita: artcurial.com ja hv10.org 1,30 m (vanhat yksilöt)",
+      "lahteita": 1
+    },
+    {
+      "nimi": "rungon halkaisija",
+      "arvo": 1.35,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 89, JCDecaux 2019 -malli): \"diamètre du fût 1,35 m\"; ristiriita: artcurial.com \"Fût : 1,20 m\" (vanha yksilö)",
+      "lahteita": 1
+    },
+    {
+      "nimi": "alaosa maasta katosrenkaaseen (jalusta mukana)",
+      "arvo": 4.06,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 89, JCDecaux 2019 -malli): mittapiirros \"406\"",
+      "lahteita": 1
+    },
+    {
+      "nimi": "katosrenkaan korkeus",
+      "arvo": 0.475,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 89, JCDecaux 2019 -malli): mittapiirros \"0,475\"",
+      "lahteita": 1
+    },
+    {
+      "nimi": "kupoliosa ilman huippukoristetta",
+      "arvo": 1.13,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 89, JCDecaux 2019 -malli): mittapiirros \"1,13\"",
+      "lahteita": 1
+    },
+    {
+      "nimi": "julistearkin korkeus",
+      "arvo": 3.5,
+      "yksikko": "m",
+      "lahde": "2 lähdettä: ariarepro.fr/produit/affiche-colonne-morris-120x350/ \"120 x 350 cm\"; publitex-france.com/colonne-morris/ \"120 x 348 cm\" (ero 0,02 m); haettu 29.11.2026",
+      "lahteita": 2
+    },
+    {
+      "nimi": "julistearkin leveys",
+      "arvo": 1.2,
+      "yksikko": "m",
+      "lahde": "2 lähdettä: ariarepro.fr \"120 x 350 cm\"; publitex-france.com \"120 x 348 cm\"; haettu 29.11.2026",
+      "lahteita": 2
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "katosrengas",
+      "srgb": "#244f41",
+      "lahde": "A: otos k1:stä, friisin valaistu pinta (x 300, y 505, 11×11 px mediaani); kaupungin lehtinen s. 89 \"Vert historique RAL 6009\""
+    },
+    {
+      "nimi": "pilasteri",
+      "srgb": "#2f4a41",
+      "lahde": "A: otos k1:stä, vasen pystypilasteri (x 255, y 800, 11×11 px mediaani); kaupungin lehtinen s. 89 \"Vert historique RAL 6009\""
+    },
+    {
+      "nimi": "jalusta",
+      "srgb": "#31463f",
+      "lahde": "A: otos k1:stä, jalustan koristenauha (x 500, y 1530, 11×11 px mediaani); kaupungin lehtinen s. 89 \"Vert historique RAL 6009\""
+    },
+    {
+      "nimi": "kupoli varjossa",
+      "srgb": "#0e1619",
+      "lahde": "A: otos k1:stä, suomupinnan alaosa (x 350, y 360, 11×11 px mediaani); kaupungin lehtinen s. 89 \"Vert historique RAL 6009\""
+    }
+  ],
+  "kuluma": [
+    "pienet töhryt alaosan julisteessa; metalli ehjä ja himmeän kiiltävä (k1)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "leveän jalkakäytävän reunassa ajoradan puolella, bulevardilla puiden linjassa",
+      "lahde": "A: k1; kaupungin lehtinen s. 89 \"Domaine public de voirie : trottoirs, places et terre-pleins\""
+    }
+  ],
   "kuvat": [
     {
       "id": "k1",
@@ -34,6 +150,9 @@
   ],
   "pelipaikka": null,
   "kortti": null,
-  "ei_tiedeta": [],
+  "ei_tiedeta": [
+    "julistekentän alareunan korkeus maasta",
+    "huippukoristeen korkeus erikseen (erotus 6,38 − 4,06 − 0,475 − 1,13 on oma laskelma, ei lähteen luku)"
+  ],
   "hyvaksytty": null
 }
