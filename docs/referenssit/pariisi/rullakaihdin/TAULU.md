@@ -3,9 +3,10 @@
 Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIELÄ
 
 ## Tuntomerkit
-- timanttiverkkoinen metalliristikko näyteikkunan tai lasioven takana (k1) (10 m, pakollinen)
-- suljettu kauppa: tasainen vaakaraidallinen metallipinta koko aukon leveydellä (10 m, pakollinen)
-- kotelo aukon yläreunassa (10 m)
+- timanttiverkkoinen metalliristikko näyteikkunan tai lasioven takana (k1) tai koko aukon edessä (k2, k3) (10 m, pakollinen)
+- umpinainen vaakaraidallinen rullakaihdin, usein graffitien peitossa (k2: oikea reuna) (10 m)
+- ristikon yläpuolella tumma vaakapalkki tai kotelo (k3) (10 m)
+- ristikon läpi näkyy liikkeen julkisivu tai pimeä sisätila (k2, k3) (10 m, pakollinen)
 
 ## Mitat
 - ristikko-oven aukon korkeus: 2.4 m — ARVIO VALOKUVASTA: k1; mittakaava oven korkeus; ±25 %; suuruusluokka
@@ -19,10 +20,12 @@ Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIEL�
 - graffitit ja tarrat suljetuissa kaihtimissa
 
 ## Sijoitus
-- katutason liiketilan aukossa julkisivun tasossa tai sen takana — A: k1
+- katutason liiketilan aukossa julkisivun tasossa tai sen takana — A: k1, k2, k3
 
 ## Valokuvat
 - k1 (edestä): Daniel X. O'Neil from USA · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Cremerie_du_Panth%C3%A9on,_Paris_23_July_2015.jpg
+- k2 (kadulla-30): Chabe01 · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_Place_Octave_Chanute_-_Paris_XX_(FR75)_-_2021-03-06_-_2.jpg
+- k3 (kadulla-30): Guilhem Vellut from Paris, France · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Gaumont_Champs-Elys%C3%A9es_Ambassade,_31_July_2016.jpg
 
 ## Ei tiedetä
 
