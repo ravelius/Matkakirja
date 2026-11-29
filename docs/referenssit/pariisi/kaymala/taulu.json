@@ -35,7 +35,43 @@
       "pakollinen": false
     }
   ],
-  "mitat": [],
+  "mitat": [
+    {
+      "nimi": "kokonaiskorkeus",
+      "arvo": 3.23,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 48, Patrick Jouin, sanisette 2009–2024): \"Hauteur : 3,23 m\"",
+      "lahteita": 1
+    },
+    {
+      "nimi": "katon pituus reunasta reunaan",
+      "arvo": 4.7,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 48, Patrick Jouin, sanisette 2009–2024): \"Longueur : 4,70 m\"",
+      "lahteita": 1
+    },
+    {
+      "nimi": "katon leveys",
+      "arvo": 2.82,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 48, Patrick Jouin, sanisette 2009–2024): \"Largueur : 2,82 m\" (kirjoitusasu lähteen)",
+      "lahteita": 1
+    },
+    {
+      "nimi": "rungon pituus",
+      "arvo": 3.2,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 47, Patrick Jouin, sanisette 2009–2024): \"mesure 3,2 m de long et 1,9 m de large\"",
+      "lahteita": 1
+    },
+    {
+      "nimi": "rungon leveys",
+      "arvo": 1.9,
+      "yksikko": "m",
+      "lahde": "1 lähde: City of Paris, Manifeste esthétique livre 3 (cdn.paris.fr/paris/filer/35052_VDP_Manifeste_esthetique_Livre_3_BD.pdf, haettu 29.11.2026, PDF s. 47, Patrick Jouin, sanisette 2009–2024): \"mesure 3,2 m de long et 1,9 m de large\"; patrickjouin.com \"300 x 320 x 180cm\" (akseleita ei nimetty, ei lasketa toiseksi lähteeksi)",
+      "lahteita": 1
+    }
+  ],
   "varit": [
     {
       "nimi": "pyöreä osa",
@@ -111,8 +147,8 @@
     "vari": {}
   },
   "ei_tiedeta": [
-    "mitat (ei virallista lukua haettu)",
-    "pelin 'toisen sukupolven' (Jouin) tarkka ulkomuoto: k1 on pyöristetty uudempi tyyppi"
+    "pelin 'toisen sukupolven' (Jouin) tarkka ulkomuoto: k1 on pyöristetty uudempi tyyppi",
+    "vuoden 2024 jälkeisen mallisukupolven mitat (conceptbain.fr: sama pohjan ala)"
   ],
-  "hyvaksytty": null
+  "hyvaksytty": "KK 29.11.2026 klo 21.14"
 }
