@@ -6,7 +6,7 @@ SÄÄNNÖT:
 1. Unity ja Cesium omin laatoin. Selain ylläpidossa (media-ja-ampari). [R-6.3]
 2. Unity LTS:ään ilmestyessä, sitä ennen uusin beeta heti; App Storeen vain lopullisella, edellinen ketju säilyy. [R-6.3] [P-261122-45]
 3. Osa kerran yhteiseksi erityylisiin peleihin: tyyli asetuksista, ei kopiosta. Ero yhteiseen osaan. [P-261112-1] [R-2.201]
-4. Kaikki rakentuu yhteisen kirjaston kautta; uusi tarve kasvattaa kirjastoa, ei synnytä erillistä ratkaisua. Oikea kirjaston osa löytyy yhdellä haulla; sessio lukee vain hakemistorivin ja yhden osan kortin. KIRJASTOT-rivi samassa muutoksessa. Portti: kirjasto-portti.py. [P-261112-1] [P-261129-8] [P-261129-9] [P-261129-10] [P-261129-11]
+4. Kaikki rakentuu kirjaston kautta; uusi tarve kasvattaa sitä. Luettelo syntyy koodista (osan otsake), 7 tasoa; sessio löytää osan yhdellä haulla ja lukee hakemistorivin ja kortin. Siihen asti KIRJASTOT-rivi samassa muutoksessa. Portti: kirjasto-portti.py. [P-261112-1] [P-261129-8] [P-261129-9] [P-261129-10] [P-261129-11] [P-261129-13]
 5. Tiedolla ja suureella yksi paikka ja yksi kirjoittaja; muut lukevat. [P-261112-18] [P-261111-3]
 6. Moduulilla yksi vastuu, kirjattu rajapinta ja hyväksymistesti; riippuvuus yhteen suuntaan: säännöt eivät tunne näkymää, näkymä piirtää tilan, sisältö dataa. [R-6.18] [P-261111-3]
 7. Asetukset osalle luonnissa; ei muuttuvia staattisia kytkimiä. Kuvaparin toinen haarassa tai testikomennolla; hylätty pois. [P-261112-20]
