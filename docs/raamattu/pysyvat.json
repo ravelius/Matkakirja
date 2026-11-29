@@ -840,6 +840,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-29",
+   "nimi": "SUORAAN JUNAAN, KATSELU VASTA IPAD-AJOSTA",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "29.11.2026",
+     "klo": "11.32",
+     "lahde": "P-261129-15",
+     "sanat": "Eikös sessioiden pitänyt viedä työt aina suoraan junaan ja sinä tarkastat vasta julkaisun jälkeisen ipad ajon jälkeen koko junan kerralla?",
+     "sha": "fc33b4353288ffe0",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-29T09:33:53.624Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
