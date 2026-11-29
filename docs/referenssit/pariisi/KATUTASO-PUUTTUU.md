@@ -23,13 +23,18 @@ metro, skootteri, aurinkovarjo, terassin lämmitin.
 Kilvet: `Kadunnimikyltti` ja `Talonnumero` ovat pelissä tyhjiä levyjä; taulut `katukilpi` (4 kuvaa) ja `talonumero` (5 kuvaa).
 
 Kesken: `ulkomyyntihylly` on 1 kuva. `kaivonkansi` (k3) ja `rullakaihdin` (k2, k3) täydennettiin 29.11. paikallisista kuvista 3 kuvaan;
-uudet kuvat ja tuntomerkit odottavat hyväksyntää (`hyvaksytty` null). Lisäkuvien ja kilpien lähikuvien lataus keskeytyi 28.11.
+KK hyväksyi ne 29.11. klo 08.10 LAV1:n ja LAV3:n lähteeksi
+vain muodolle ja tuntomerkeille; pintakuvion yksityiskohta (kannen kohokuvio, lamellin profiili) ei näistä, lähikuva puuttuu. Lisäkuvien ja kilpien lähikuvien lataus keskeytyi 28.11.
 klo 20.30 (HTTP 429) ja uudelleen 29.11. klo 08.01 (HTTP 429 ensimmäisestä pyynnöstä, 0 kuvaa); seis.
 
 ## Hyväksyntä (KK 28.11.2026 klo 20.40)
 
 Vähintään 3 kuvan taulut on hyväksytty LAV1:n ja LAV3:n lähteiksi. `kaivonkansi`, `ulkomyyntihylly`, `rullakaihdin` ja ilmajohdot eivät mene
 tehtäviin ennen kuin jokaisessa on vähintään 3 kuvaa.
+
+KK 29.11.2026 klo 08.10: `kaivonkansi` k3 ja `rullakaihdin` k2–k3 kelpaavat LAV1:n ja LAV3:n lähteeksi muodolle ja tuntomerkeille.
+Rajaukset ovat pieniä (133–300 px), joten pintakuvion yksityiskohta ei näistä; lähikuvat ovat 30.11. latausjonossa hyllyn jälkeen.
+`ulkomyyntihylly` on yhä alle 3 kuvaa.
 
 ## Kilpien kirjasin (hyväksytty: KK 28.11.2026 klo 20.34; ladattu ja vertailtu 29.11.)
 

@@ -1,6 +1,6 @@
 # TAULU: pariisi/rullakaihdin — kaupan rullaristikko ja -kaihdin
 
-Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: EI VIELÄ
+Suoja: vapaa (tavallinen katuosa, ei yksittäinen teos) · hyväksytty: KK 29.11.2026 klo 08.10: k2–k3 LAV1:n ja LAV3:n lähteeksi vain muodolle ja tuntomerkeille (vinoruutuinen rullaristikko, k2:n reunassa umpilamelli); pintakuvion yksityiskohta EI näistä, lähikuva puuttuu
 
 ## Tuntomerkit
 - timanttiverkkoinen metalliristikko näyteikkunan tai lasioven takana (k1) tai koko aukon edessä (k2, k3) (10 m, pakollinen)
