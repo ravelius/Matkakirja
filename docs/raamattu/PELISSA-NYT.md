@@ -75,7 +75,7 @@
 | Lähitalon ikkunat ja ovet: karmit, puitteet, ikkunalauta, kaksilehtiset ovet | PÄÄLLÄ | OhjelmaKohde-verkko; lasi ja karmi OhjelmaKohde.shader JsLasiJaKarmi, _vsIkkunaLasiPois 0 (Komennot.cs r. 1456) | ikkunalasi 0\|1, oletus 1 | 224.243, ovet 224.245 | VS, KR | talojen-tyyliperheet |
 | Lähi-ikkunoissa heijastuu taivas, osassa verho | PÄÄLLÄ | Fresnel-heijastus lasin pintalajilla 7 (LahiTalo.cs r. 805, LahiTaloKokoaja.cs r. 263); verhot TARKISTAMATTA | – | 224.248 | VS | – |
 | Parvekekaiteiden, ikkunoiden ja ovien rauta- ja puupinta | PÄÄLLÄ | TalonOsaPinnat.cs, oletus kortin pinnat (Pariisi) | pinnat talonosat 0\|1, oletus 1 Pariisissa | 224.249 | VS | ainekirjasto |
-| Liikkeiden sisätilat lasin takana: hyllyt, tiskit, oikea liiketyyppi | PÄÄLLÄ | piirretyt huonekuvat pinona (16 huonetta, 8 tyyppiä), painot kortista (SisatilaKirjasto.cs r. 1–8, 87; kaupungit.json r. 15) | sisatilat 0\|1\|2, oletus 2 Pariisissa | 224.259, liike 224.267 | VS, LAV | – |
+| Liikkeiden sisätilat lasin takana: hyllyt, tiskit, oikea liiketyyppi | PÄÄLLÄ | piirretyt huonekuvat pinona (16 huonetta, 8 tyyppiä; kirjaselät), painot kortista (SisatilaKirjasto.cs r. 1–8, 87; kaupungit.json r. 15) | sisatilat 0\|1\|2, oletus 2 Pariisissa | 224.259, aaf2ed251 | VS, LAV, KS | – |
 | Näyteikkunoissa ja autoissa heijastuu taivas ja katu | PÄÄLLÄ | kuutio silmän korkeudelta, taivas ja talot, tahko kerrallaan (KatuHeijastus.cs r. 1–7, r. 72 kytkin = 1); 20261129-autot-ja-nayteikkunat-heijastavat-vs palautettu | heijastus 0\|1, oletus 1 | 224.265 (Kesken) | VS | – |
 | Auton maalipinnan heijastus puhtaaksi läheltä | TYÖN ALLA | 20261129-auton-heijastus-lahelta-puhtaaksi-vs (KK merkitsi 3f43a3330 KORJATTAVAKSI) | – | – | VS | – |
 | Kaupungin kattoväri jatkuu pohjan taloihin kauempana | PÄÄLLÄ | varjostimessa, lähiraja 1 500–3 000 m (KattoSavy.cs r. 23 Paalla = true, r. 32) | kattosavy paalle\|pois, oletus päällä | 224.226 | NS | – |
@@ -159,6 +159,7 @@
 | Kadunnimet ja talonumerot kilpiin (teksti näkyy) | TYÖN ALLA | Arkki, kokoaja ja sääntö junassa (LAV1 2c1267fdec), mutta peli ei lue arkkia; kytkentä 20261129-kilvet-ja-katuosat-peliin-asti-lav | – | 2c1267fdec (ei näy) | LAV | kalusteet |
 | Erän 7 katuosat ja rantojen uudet osat Pariisin kaduille | TYÖN ALLA | Osa-arkit junassa (LAV3 9337be191b, 57 arkkia), peliin kytkentä 20261129-kilvet-ja-katuosat-peliin-asti-lav | – | 9337be191b (ei näy) | LAV | kalusteet, rannat |
 | Pehmeä viileä varjo kalusteiden alla maan tasalla | PÄÄLLÄ | Kosketusvarjo: ellipsi jalan alle yhdellä piirrolla, vain silmä alle 10 m, täysi 25 m, häipyy 60 m:iin; Kartta/Kosketusvarjot.cs r. 1–6, 17 | Kosketusvarjot.Kaytossa oletus true (r. 26) | TARKISTAMATTA | VS | kaupungin-valo |
+| Kadun osat omilla paikoillaan: ei osia ajoradalla, pyörätiellä eikä suojatiellä | PÄÄLLÄ | yhden lajitaulun kysely paketissa ja pelissä, vain Pariisi (KatuSijoittelija.cs, sijoittelu-lajit.json) | – | 590ae3d92 | KS | sijoittelu |
 
 ## Ihmiset
 
