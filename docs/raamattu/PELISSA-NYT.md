@@ -160,6 +160,7 @@
 | Erän 7 katuosat ja rantojen uudet osat Pariisin kaduille | TYÖN ALLA | Osa-arkit junassa (LAV3 9337be191b, 57 arkkia), peliin kytkentä 20261129-kilvet-ja-katuosat-peliin-asti-lav | – | 9337be191b (ei näy) | LAV | kalusteet, rannat |
 | Pehmeä viileä varjo kalusteiden alla maan tasalla | PÄÄLLÄ | Kosketusvarjo: ellipsi jalan alle yhdellä piirrolla, vain silmä alle 10 m, täysi 25 m, häipyy 60 m:iin; Kartta/Kosketusvarjot.cs r. 1–6, 17 | Kosketusvarjot.Kaytossa oletus true (r. 26) | TARKISTAMATTA | VS | kaupungin-valo |
 | Kadun osat omilla paikoillaan: ei osia ajoradalla, pyörätiellä eikä suojatiellä | PÄÄLLÄ | yhden lajitaulun kysely paketissa ja pelissä, vain Pariisi (KatuSijoittelija.cs, sijoittelu-lajit.json) | – | 5c8640b6c | KS | sijoittelu |
+| Muurit, aidat, patsaat ja lyhdyt pysyvät, kun katsetta käännetään | PÄÄLLÄ | valinta kameran paikasta, ei katseen suunnasta; määrärajan reunalla osa kutistuu etäisyyden mukaan (ElamanValinta.cs) | ei kytkintä | a6205e6694 | NS | lahikeha |
 
 ## Ihmiset
 
