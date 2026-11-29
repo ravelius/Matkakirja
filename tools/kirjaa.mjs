@@ -63,7 +63,7 @@ const PELI_OTSIKOT = ['Valo ja varjot', 'Taivas, utu ja kuva', 'Maa ja kadun pin
   'Kalusteet, kilvet ja liikkeet', 'Ihmiset', 'Autot ja liikenne', 'Puut ja kasvit', 'Kävely ja kamera', 'Lento ja saapuminen',
   'Kartta', 'Pelit', 'Käyttöliittymä', 'Äänet'];
 const PELI_SARAKKEET = '| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |', PELI_RIVI = 300;
-const PELI_TILA = /^(PÄÄLLÄ|KYTKIN|TYÖN ALLA|TEKEMÄTTÄ|POIS)(?![A-ZÄÖÅa-zäöå])/;
+const PELI_TILA = /^(PÄÄLLÄ|KYTKIN|TYÖN ALLA|TEKEMÄTTÄ|POIS|TARKISTAMATTA)(?![A-ZÄÖÅa-zäöå])/;
 const PELI_ALKU = '# PELISSÄ NYT · mitä pelaaja näkee ja millä tavalla se on tehty (yksi rivi per asia, uusi tila korvaa vanhan; ovi: node tools/kirjaa.mjs pelissa <tiedosto>) [P-261129-24]\n';
 const asiaAvain = (s) => s.toLowerCase().replace(/\s+/g, ' ').trim();
 /** Markdown → {viat, osat: Map(otsikko → [{avain, rivi}])}; taulukon otsikko- ja viivariviä ei tarvita. */
@@ -83,7 +83,7 @@ function jasennaPelissa(teksti) {
     const rivi = `| ${s.map((x) => x.replace(/\|/g, '\\|')).join(' | ')} |`; // solun oma | (esim. 0|1) talteen muodossa \|
     if (!o) vika('OTSIKKO PUUTTUU (## ennen riviä)');
     if (s.some((x) => !x)) vika('TYHJÄ SARAKE (käytä –)');
-    if (!PELI_TILA.test(s[1])) vika(`TILA "${s[1].slice(0, 20)}" ei ole PÄÄLLÄ | KYTKIN | TYÖN ALLA | TEKEMÄTTÄ | POIS`);
+    if (!PELI_TILA.test(s[1])) vika(`TILA "${s[1].slice(0, 20)}" ei ole PÄÄLLÄ | KYTKIN | TYÖN ALLA | TEKEMÄTTÄ | POIS | TARKISTAMATTA`);
     if ([...s.join(' | ')].length + 4 > PELI_RIVI) vika(`PITUUS ${[...s.join(' | ')].length + 4} > ${PELI_RIVI} merkkiä`);
     const a = asiaAvain(s[0]);
     if (nahty.has(a)) vika(`KAHDESTI (myös rivi ${nahty.get(a)})`);
