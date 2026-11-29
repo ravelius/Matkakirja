@@ -884,6 +884,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-31",
+   "nimi": "ISOT TYÖT ENSIN, PIENET VIAT NIPUKSI",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "29.11.2026",
+     "klo": "15.43",
+     "lahde": "P-261129-22",
+     "sanat": "Muutenkin kannattaa laittaa isoimmat työt aina jonossa ensiksi ja kerätä pienemmät bugi korjaukset omaksi nipuksi",
+     "sha": "352d9353d9a440ae",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-29T13:43:27.721Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
