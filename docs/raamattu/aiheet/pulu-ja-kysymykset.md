@@ -27,5 +27,5 @@ EI VIKA:
 
 TEKOTAPA:
 - Kehote tools/pollo/worker.js; kysymykset, arvonimet js/packs/; reaktiot docs/pulu-reaktiot.md.
-- Odottaa Pariisin grafiikan jälkeen: 3D-Pulu kävelynostojen puhujaksi. [P-261128-14]
-- Faktat lahteet-ja-tarkistus 7; nostot lehti-ja-nostot; ääni kertojaaanet.
+- 3D-Pulu kävelynostojen puhujaksi: esittely leipomo ja kahvila nyt; muut Pariisin grafiikan jälkeen. [P-261128-14] [P-261129-29]
+- Faktat lahteet-ja-tarkistus 7.
