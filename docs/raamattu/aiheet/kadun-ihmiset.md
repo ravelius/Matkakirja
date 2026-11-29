@@ -8,6 +8,7 @@ SÄÄNNÖT:
 3. Pysähtynyt ihminen seisoo: jalat eivät jatka kävelyliikettä, kun ihminen pysyy paikallaan. [P-261128-36] [P-261128-37]
 4. Ihmisten kengät ja varjo ovat maan näkyvällä pinnalla myös pihoilla ja rinteissä: kukaan ei uppoa maahan. [P-261129-1]
 5. Kävely: vilkas ajorata vain suojatieltä tai lasketusta ylityspaikasta, hiljainen katu vapaa; näkyvä este pysäyttää, näkymätön ei koskaan; lähellä kävely, kaukana kevyt juoksu. Vilkas = pelin autojen tieluokat trunk–tertiary, ei paikkaluokka bulevardi; testi vertaa luokat. [P-261124-15] [P-261124-16]
+6. Autot: ensin oikean auton muoto (mittataulu), sitten pinta ja varjo. Autot eivät kulje säännönmukaisin välein: välit vaihtelevat. [P-261129-12] [P-261129-17] [P-261129-35]
 
 EI VIKA:
 - Ei vielä merkittyjä.
