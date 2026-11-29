@@ -19,7 +19,7 @@ SÄÄNNÖT:
 16. Maasto → kaupungin-pohja 9 [P-261129-6]
 17. Autot → kadun-ihmiset 6 [P-261129-12] [P-261129-17]
 18. Kadun osat (liikennemerkit, tolpat, kalusteet) eivät seiso ajoradalla, pysäköintiruudussa eivätkä pyörätiellä. Tien pinta vaihtuu toiseen vain reunakiveä tai saumaa pitkin, ei liukuna. [P-261129-19] Mikään ei katoa katsetta käännettäessä. [P-261129-33]
-19. Talon napautus: suunnitelma. [P-261129-36]
+19. Talon napautus [P-261129-36] [P-261129-37]
 
 EI VIKA:
 - Natiivin kaupunkikortin pieni herokuva.
