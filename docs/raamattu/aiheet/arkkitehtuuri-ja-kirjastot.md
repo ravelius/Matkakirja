@@ -6,15 +6,15 @@ SÄÄNNÖT:
 1. Unity ja Cesium omin karttalaatoin. Selain ylläpidossa (media-ja-ampari). [R-6.3]
 2. Unity LTS:ään ilmestyessä, sitä ennen uusin beeta heti; App Storeen vain lopullisella, edellinen ketju säilyy. [R-6.3] [P-261122-45]
 3. Osa kerran yhteiseksi erityylisiin peleihin: tyyli asetuksista, ei kopiosta. Ero yhteiseen osaan. [P-261112-1] [R-2.201]
-4. Kaikki rakentuu yhteisen kirjaston kautta; uusi tarve kasvattaa kirjastoa, ei synnytä erillistä ratkaisua. KIRJASTOT-rivi samassa muutoksessa. Portti: kirjasto-portti.py. [P-261112-1] [P-261129-8] [P-261129-9]
+4. Kaikki rakentuu yhteisen kirjaston kautta; uusi tarve kasvattaa kirjastoa, ei synnytä erillistä ratkaisua. Oikea kirjaston osa löytyy yhdellä haulla; sessio lukee vain hakemistorivin ja yhden osan kortin. KIRJASTOT-rivi samassa muutoksessa. Portti: kirjasto-portti.py. [P-261112-1] [P-261129-8] [P-261129-9] [P-261129-10]
 5. Tiedolla ja suureella yksi paikka ja yksi kirjoittaja; muut lukevat. [P-261112-18] [P-261111-3]
 6. Moduulilla yksi vastuu, kirjattu rajapinta ja hyväksymistesti; riippuvuus yhteen suuntaan: säännöt eivät tunne näkymää, näkymä piirtää tilan, sisältö dataa. [R-6.18] [P-261111-3]
 7. Asetukset osalle luonnissa; ei muuttuvia staattisia kytkimiä. Kuvaparin toinen haarassa tai testikomennolla; hylätty pois. [P-261112-20]
 8. Ruudulla lasketaan vain muuttuva; paikallaan pysyvä etukäteen. [P-261112-19]
 9. Mittarit, testikomennot ja lokit omiin tiedostoihin silmukan ulkopuolelle; testi rajapintaa vasten koodin mukana. [P-261112-19]
-10. Paketeista ensin Unityn omat; maksullinen vain omistajan ostona. [R-2.125] [R-11.5]
+10. Paketit: Unityn omat ensin; maksullinen vain omistajan ostona. [R-2.125] [R-11.5]
 11. Natiivissa ei web-koodia/-näkymää: lehdet UI Toolkitilla sisältöpaketin datasta. [R-6.4]
-12. Selain: kirjastot laiskasti ämpärin vendor-polusta; toistuva kaatuminen: raskaat kerrokset tunniksi pois. [R-2.41] [R-10.18]
+12. → lataus-ja-kaynnistys 14 [R-2.41]
 13. Paremman käsityön palautus: mitä kirjastoon tai miksi ei. [P-261121-8]
 14. Yksi kokonaissuunnitelma. Parannettu osa kaikkiin kaupunkeihin; hyväksytyistä yöllä vertailu, selvä muutos omistajalle. Vartija: valintataulujen kultaiset testit. [P-261121-24] [P-261121-26] [P-261121-30] [P-261122-20]
 15. Aluejärjestys: talot ja katot maittain, puut ja puistot, äänimaisema. UI:n osat myöhemmin (nyt vain huononemisen esto); pelien runko Juoksupelissä. [P-261121-31] [P-261121-32]
@@ -24,8 +24,8 @@ SÄÄNNÖT:
 
 EI VIKA:
 - Natiivissa ei turvatilaa.
-- Säännöt 5–9 koskevat uutta ja uudelleen kirjoitettavaa.
+- Säännöt 5–9: uusi ja uudelleen kirjoitettava.
 
 TEKOTAPA:
 - Osat: KIRJASTOT.md; rajapinnat: RAJAPINTA.md; suunnitelmat/20261121-kirjastojen-kokonaisuus.md.
-- Moduulimalli: suunnitelmat/20261111-juoksupeli-tavoiterakenne.md.
+- Malli: suunnitelmat/20261111-juoksupeli-tavoiterakenne.md.
