@@ -15,9 +15,10 @@ SÄÄNNÖT:
 10.–12. → maailma-ja-rajaukset 10–12 [R-1.13]
 13. Nyt vain Pariisi, mahdollisimman hieno, fotorealistisempi, kävely (nappi kohtaan ja takaisin), Seine alas, ihmiset kaduille. 3D-talot elävästä kartasta, tarkkuus etäisyyden mukaan; kaikki osat 3D kuin valokuvissa, kevennys kokeen jälkeen. [P-261125-21] [P-261125-19] [P-261114-5] [P-261117-54] [P-261117-108] [P-261122-46] [P-261122-48] [P-261122-49] [P-261122-51] [P-261122-52]
 14. Kaupungin isoisän (~250 merkkiä, kuva) ja pulun (~150) tekstit mallilla suunnitelmat/20261111-pariisin-tekstit-lopulliset.md: SK luonnostelee, KK lukee, omistajalle lista. [P-261115-1]
-15. Kävely: vilkas ajorata vain suojatieltä tai lasketusta ylityspaikasta, hiljainen katu vapaa; näkyvä este pysäyttää, näkymätön ei koskaan; lähellä kävely, kaukana kevyt juoksu. Vilkas = pelin autojen tieluokat trunk–tertiary, ei paikkaluokka bulevardi; testi vertaa luokat. [P-261124-15] [P-261124-16]
+15. Kävely → kadun-ihmiset 5 [P-261124-15]
 16. Maasto → kaupungin-pohja 9 [P-261129-6]
 17. Autot: ensin oikean auton muoto (mittataulu), sitten pinta ja varjo. [P-261129-12] [P-261129-17]
+18. Kadun osat (liikennemerkit, tolpat, kalusteet) eivät seiso ajoradalla, pysäköintiruudussa eivätkä pyörätiellä. Tien pinta vaihtuu toiseen vain reunakiveä tai saumaa pitkin, ei liukuna. [P-261129-19]
 
 EI VIKA:
 - Natiivin kaupunkikortin pieni herokuva.
