@@ -35,9 +35,25 @@
   ],
   "varit": [],
   "kuluma": [],
-  "sijoitus": [],
+  "sijoitus": [
+    {
+      "saanto": "Saint-Roch: 296 rue Saint-Honoré, rue Saint-Roch'n risteys",
+      "lahde": "1 lähde: fr.wikipedia Église Saint-Roch de Paris, johdanto: \"située au 296 rue Saint-Honoré, au croisement de la rue Saint-Roch\" (29.11.2026)"
+    },
+    {
+      "saanto": "Saint-Gervais: place Saint-Gervais, Hôtel de Villen itäpuolella",
+      "lahde": "1 lähde: fr.wikipedia Église Saint-Gervais-Saint-Protais de Paris, johdanto: \"est située sur la place Saint-Gervais\" (29.11.2026)"
+    }
+  ],
   "kuvat": [],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.8652,
+    "lon": 2.3326,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Église Saint-Roch de Paris, koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
   "kortti": null,
   "ei_tiedeta": [
     "Saint-Roch, portaali 28 x 26 m: vain cosmovisions.",

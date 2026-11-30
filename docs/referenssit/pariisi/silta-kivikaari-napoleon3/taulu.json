@@ -99,9 +99,25 @@
   ],
   "varit": [],
   "kuluma": [],
-  "sijoitus": [],
+  "sijoitus": [
+    {
+      "saanto": "Pont Saint-Michel: vasemman rannan place Saint-Michelin ja Île de la Citén boulevard du Palais'n välissä",
+      "lahde": "1 lähde: fr.wikipedia Pont Saint-Michel (Paris), johdanto: \"relie la place Saint-Michel (sur la rive gauche) au boulevard du Palais sur l'île de la Cité\" (29.11.2026)"
+    },
+    {
+      "saanto": "Pont au Change: Île de la Citéltä (Palais de Justice, Conciergerie, tribunal de commerce) oikealle rannalle Châtelet'n teatterin kohdalle",
+      "lahde": "1 lähde: fr.wikipedia Pont au Change, Situation et accès: \"Il relie l'île de la Cité depuis le Palais de Justice, la Conciergerie et le tribunal de commerce, à la rive droite au niveau du théâtre du Châtelet\" (29.11.2026)"
+    }
+  ],
   "kuvat": [],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.854167,
+    "lon": 2.344722,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Pont Saint-Michel (Paris), koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
   "kortti": null,
   "ei_tiedeta": [
     "kaaren nousu (flèche) kummallakin sillalla suorana lukuna",

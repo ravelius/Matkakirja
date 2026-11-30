@@ -99,9 +99,25 @@
   ],
   "varit": [],
   "kuluma": [],
-  "sijoitus": [],
+  "sijoitus": [
+    {
+      "saanto": "Petit Pont: Île de la Citén (rue de la Cité, quai du Marché-Neuf) ja vasemman rannan place du Petit-Pont'n välissä",
+      "lahde": "1 lähde: fr.wikipedia Petit pont Cardinal-Lustiger, Situation et accès: \"Il relie la rue de la Cité et le quai du Marché-Neuf, sur l'île de la Cité, à la place du Petit-Pont sur la rive gauche\" (29.11.2026)"
+    },
+    {
+      "saanto": "Pont de l'Archevêché: quai de l'Archevêchén jatkeella (Île de la Cité)",
+      "lahde": "1 lähde: fr.wikipedia Pont de l'Archevêché, Situation et accès: \"dans le prolongement du quai de l'Archevêché\" (29.11.2026)"
+    }
+  ],
   "kuvat": [],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.853333,
+    "lon": 2.346944,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Petit pont Cardinal-Lustiger, koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
   "kortti": null,
   "ei_tiedeta": [
     "Petit-Pont: kaaren nousu suorana metrilukuna (vain suhde 1/10) ja laen korkeus",

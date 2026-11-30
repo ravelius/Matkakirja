@@ -71,7 +71,12 @@
   ],
   "varit": [],
   "kuluma": [],
-  "sijoitus": [],
+  "sijoitus": [
+    {
+      "saanto": "Place Vendômen keskellä",
+      "lahde": "1 lähde: fr.wikipedia Colonne Vendôme, johdanto: \"situé au centre de la place du même nom\" (29.11.2026)"
+    }
+  ],
   "kuvat": [],
   "pelipaikka": {
     "lat": 48.86747,
