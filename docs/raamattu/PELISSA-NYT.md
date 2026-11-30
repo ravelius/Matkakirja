@@ -73,7 +73,7 @@
 | Ikkunoiden syvyys: pielet, laudat ja kivilista heittävät varjon | PÄÄLLÄ | maalattu parallaksi ja suunnattu varjo (Julkisivu.hlsl r. 401–448), vain kortin syvyys-kaupungit eli Pariisi | talot syvyys 0\|1\|2, oletus 2 | 224.238 | VS | – |
 | Ikkunaluukut: osa kiinni, rimat ja saumat, seudun värit | PÄÄLLÄ | TaloKerros.shader r. 824 LuukkuAuki 0,55, kiinni-arpa kanava 2 | – | 224.231, 224.233, 224.236 | VS | luukut |
 | Lähitalot 3D:nä 60 m:n säteellä: julkisivu, katto ja piiput seuraavat kävelijää | PÄÄLLÄ | LahiTalo.cs r. 31–42 käynnistää seurannan, kortin "liikkeet"-kaupungit; katutaso LahiLiikkeet 45 m (LahiLiikkeet.cs r. 2, 45) | liikkeet talo 0\|seuraa, oletus päällä | 224.247 | KR, KS | lahikeha |
-| Koekorttelin 3D-koristeet: sokkeli, konsolit, otsalistat, pilasterit, veistetyt päät, kartussit | PÄÄLLÄ | vain Boulevard Saint-Germainin koealueella (LahiTaloSeuranta.cs r. 101–135), koetaso 3 (LahiTaloKoeSaanto.cs r. 11) | – | 224.249; päät 91b682e3e | KR, NR | talojen-tyyliperheet |
+| Koekorttelin 3D-koristeet: sokkeli, konsolit, otsalistat, pilasterit, veistetyt päät, kartussit | PÄÄLLÄ | Bd Saint-Germainin koealue, koetaso 3; hampaat otsalistan edessä (LahiTaloKoristeet.cs r. 372) | liikkeet koe kevyt 0\|1, oletus 1 | 224.249; a4fe49b838 | KR, NR | talojen-tyyliperheet |
 | Lähitalon ikkunat ja ovet: karmit, puitteet, ikkunalauta, kaksilehtiset ovet | PÄÄLLÄ | OhjelmaKohde-verkko; lasi ja karmi OhjelmaKohde.shader JsLasiJaKarmi, _vsIkkunaLasiPois 0 (Komennot.cs r. 1456) | ikkunalasi 0\|1, oletus 1 | 224.243, ovet 224.245 | VS, KR | talojen-tyyliperheet |
 | Lähi-ikkunoissa heijastuu taivas, osassa verho | PÄÄLLÄ | Fresnel-heijastus lasin pintalajilla 7 (LahiTalo.cs r. 805, LahiTaloKokoaja.cs r. 263); verhot TARKISTAMATTA | – | 224.248 | VS | – |
 | Parvekekaiteiden, ikkunoiden ja ovien rauta- ja puupinta | PÄÄLLÄ | TalonOsaPinnat.cs, oletus kortin pinnat (Pariisi) | pinnat talonosat 0\|1, oletus 1 Pariisissa | 224.249 | VS | ainekirjasto |
@@ -112,7 +112,7 @@
 | Muut Pariisin sillat datasta (Alma, Austerlitz, Iéna, Mirabeau, Bercy ym., 44 riviä) | PÄÄLLÄ | GeneroidutSillat.cs, Resources/sillat/pariisi.json; käsin tehty voittaa samalla kohdalla (r. 4) | – | ennen 224.226 | KS | sillat |
 | Pont Neuf ja Pont Alexandre III omina malleina | PÄÄLLÄ | OhjelmaKohteet.cs r. 1400–1402 | – | ennen 224.226 | KS | sillat, nahtavyysmallit |
 | Silta liittyy tiehen, kansi nousee pehmeänä kaarena | PÄÄLLÄ | TARKISTAMATTA (versiorivit) | – | 224.226, 224.230 | KS | sillat |
-| Pont Royal: korikaaret, reunalista, rengaskivet, pilarien hatut, kaiteen kivet, medaljonki, tulva-asteikot ja renkaat | PÄÄLLÄ | PS2–PS4 rakentajan osat ja arkit; segmenttikaari puuttuu (OhjelmaKohdeSillat.cs r. 86) | – | 224.259, 224.262, 224.266 | KS, LAV, NR | sillat |
+| Pont Royal: korikaaret, reunalista, rengaskivet, pilarien hatut, kaiteen kivet, medaljonki, tulva-asteikot ja renkaat | PÄÄLLÄ | PS2–PS4; rengaskivien kylki vain avainkivessä (OhjelmaKohdeSillat.cs r. 860); segmenttikaari puuttuu (r. 86) | – | 224.266; a4fe49b838 | KS, LAV, NR | sillat |
 | Holvin kiviladonta ja kosteusvyö todellisesta vedestä | PÄÄLLÄ | PS3 O4 (11435650d7 junassa); kivirivit eivät erotu noin 50 m:stä (PS3 M3 EI) | – | TARKISTAMATTA | LAV | sillat |
 | Siltojen ja rantamuurin kalkkikivi ja raudan pinta | PÄÄLLÄ | SiltaPinnat.cs kortin pinnat-oletuksella (7941f7842) | pinnat sillat 0\|1, oletus 1 Pariisissa | TARKISTAMATTA | VS | ainekirjasto, sillat |
 | Kivisiltojen kaiteet ja lyhdyt läheltä | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | – | 224.240 | KS | sillat |
