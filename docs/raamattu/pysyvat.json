@@ -793,6 +793,16 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-11-25T20:03:01.326Z"
+    },
+    {
+     "pvm": "30.11.2026",
+     "klo": "08.52",
+     "lahde": "P-261130-6",
+     "sanat": "nopeusmittauksia voi taas sitten ajaa kun sanon että kone vapaa.",
+     "sha": "e3d3c878f2c0ad50",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-11-30T06:53:33.559Z"
     }
    ],
    "muutokset": []

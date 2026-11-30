@@ -5,7 +5,7 @@
  },
  "AIHEET.md": {
   "sha": "e1e75e573a7f7345",
-  "aika": "2026-11-30T06:36:23.161Z"
+  "aika": "2026-11-30T06:53:44.163Z"
  },
  "KIRJASTOT.md": {
   "sha": "2693a81b469a420a",
@@ -24,8 +24,8 @@
   "aika": "2026-11-14T21:05:14.060Z"
  },
  "paatokset/2026-11.md": {
-  "sha": "b80d79ffb2074ead",
-  "aika": "2026-11-30T06:35:34.232Z"
+  "sha": "f224b975fed943ac",
+  "aika": "2026-11-30T06:53:33.559Z"
  },
  "aiheet/nahtavyydet.md": {
   "sha": "0ad334a1d4b7e86c",
@@ -164,8 +164,8 @@
   "aika": "2026-11-29T05:56:55.184Z"
  },
  "aiheet/kone-ja-levy.md": {
-  "sha": "970995dde4810ed5",
-  "aika": "2026-11-29T17:03:47.786Z"
+  "sha": "a83d62b844a90b2c",
+  "aika": "2026-11-30T06:53:44.163Z"
  },
  "aiheet/opas-ja-kuumailmapallo.md": {
   "sha": "589a7e6aac52d731",
@@ -236,8 +236,8 @@
   "aika": "2026-11-12T16:10:52.198Z"
  },
  "pysyvat.json": {
-  "sha": "45b646c9d8654936",
-  "aika": "2026-11-29T19:53:44.458Z"
+  "sha": "8dee795a76b34cea",
+  "aika": "2026-11-30T06:53:33.559Z"
  },
  "aihepyynnot.md": {
   "sha": "bda0f39e81ef43a3",
@@ -284,7 +284,7 @@
   "aika": "2026-11-27T14:55:35.305Z"
  },
  "PELISSA-NYT.md": {
-  "sha": "27cc67e4c769f6d2",
-  "aika": "2026-11-30T04:30:32.434Z"
+  "sha": "f94981f3ff0b14a7",
+  "aika": "2026-11-30T06:51:27.911Z"
  }
 }
