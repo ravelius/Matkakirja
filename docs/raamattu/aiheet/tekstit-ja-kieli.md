@@ -19,6 +19,7 @@ SÄÄNNÖT:
 14. Varatekstejä ei koosteta muusta aineistosta: puuttuva kohta jätetään pois. [R-1.15]
 15. Pääotsikko on Vernen romaanin nimi · OSA II · UNOHDETTU AARRE. Suojatusta suomennoksesta ei lainata eikä sovituksiin viitata. [R-3.13]
 16. Käännökset tehdään vasta lukitusta suomesta, ensin englanti, kielikohtaisina paketteina. [R-2.49]
+17. Kaupungin isoisän (kuvan kanssa) ja pulun tekstit mallilla suunnitelmat/20261111-pariisin-tekstit-lopulliset.md: SK luonnostelee, KK lukee, omistajalle lista. [P-261115-1]
 
 EI VIKA:
 - Hyväksytty vanha teksti, joka ylittää rajat.

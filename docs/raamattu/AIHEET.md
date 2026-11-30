@@ -28,7 +28,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | pelit-ja-minipelit | Pelit ja minipelit | PK | 2.8 kt | 12.11.2026 |
 | ui-pohjat | UI-pohjat | NUI | 3.0 kt | 12.11.2026 |
 | tyylikirja | Tyylikirja | NUI | 3.0 kt | 12.11.2026 |
-| tekstit-ja-kieli | Tekstit ja kieli | SK | 2.7 kt | 12.11.2026 |
+| tekstit-ja-kieli | Tekstit ja kieli | SK | 2.8 kt | 12.11.2026 |
 | lahteet-ja-tarkistus | Lähteet ja tarkistus | SK | 2.9 kt | 12.11.2026 |
 | kertojaaanet | Kertojaäänet | ÄÄ | 3.0 kt | 12.11.2026 |
 | aaniluvat-ja-aaniportti | Ääniluvat ja ääniportti | ÄÄ | 3.0 kt | 21.11.2026 |
