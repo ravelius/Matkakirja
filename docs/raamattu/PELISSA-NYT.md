@@ -40,6 +40,7 @@
 | Kävelyn kuva teräväksi ja sulavammaksi (STP-skaalain ja ajallinen reunanpehmennys MSAA 4:n tilalle) | PÄÄLLÄ | KavelyKuva.cs; kadun pinnat syvyydessä ja liikkeessä; pistesuoto; sama kuva myös kuumana (ei kriittisenä) | pohjakoe kavelykuva 0\|1, oletus 1 (0,55) | 36eb8bd42f | NS | kavelyn-kuva |
 | Lentokoneen lennon kuvasävy | PÄÄLLÄ | URP-volyymi Filmipino: hehku 0,3, kontrasti +8, saturaatio −6, lämpö +7, vinjetti 0,24, rae 0,22 (KuvaSaadotRivitVS.cs r. 69–79) | kehittäjän Kuvan efektit -paneeli (lento.*) | ennen 224.226 | VS | – |
 | Iltataivas ja purppura kajo | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | taivas |
+| Sävykoe: luonnollisemmat maan, veden, puiden ja nähtävyyksien värit ja kevyt filmi | KYTKIN | yksi teho albedoon ja filmiin, 0 = ennallaan (SavyRealismi.hlsl) | savy realismi 0..1 tai kortin savyRealismi, oletus 0 | 69ceb04bbe | NS | savy-realismi |
 
 ## Maa ja kadun pinta
 
