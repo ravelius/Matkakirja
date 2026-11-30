@@ -1,4 +1,4 @@
-# referenssit · vastuu SK · tarkistettu 23.11.2026
+# referenssit · vastuu SK · tarkistettu 30.11.2026
 
 TAVOITE: Jokainen pelaajalle näkyvä osa, jolla on oikea esikuva, on tehty ja tarkistettu oikeaa valokuvaa ja oikeaa mittaa vasten.
 
@@ -10,6 +10,7 @@ SÄÄNNÖT:
 5. Nykyaikainen kaluste mallinnetaan yleistettynä tyyppinä ilman logoja. [P-261123-64]
 6. Tehtävän TAULU-rivi → palautuksessa rinnakkaiskuva (valokuva | peli) ja vastaukset K1–K7; Tarkastaja vastaa K1–K9 itse, yksikin EI kohdissa K1–K6 = korjattava. [P-261123-64]
 7. Tarkistukset: `palautus.zsh` (TAULU-rivi, rinnakkaiskuva, vastaukset) ja `referenssi kattavuus`. [P-261123-64]
+8. Katuvertailu: sessio asettaa Panoramaxin katukuvan ja pelin iPad-kuvan samasta paikasta ja suunnasta rinnakkain ja listaa puuttuvat tärkein ensin; lista omistajalle ennen töitä. Googlen Street View pysyy kiellettynä (sääntö 2). [P-261130-20]
 
 EI VIKA:
 - Rinnakkaiskuvan valo ja kulma eroavat valokuvasta; arvioidaan taulun kysymyksillä.
