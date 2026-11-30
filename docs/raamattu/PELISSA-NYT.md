@@ -18,6 +18,7 @@
 | Illan valo: ikkunat palavat | KYTKIN | pelaajalle ei iltaa; vain kortin kaukoikkunat-kaupungit eli Pariisi (IkkunaIlta.cs) | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 (lähtöarvo 0,23) | koodi 224.248 | VS | – |
 | Katulyhtyjen valo illalla: lasi hohtaa, läikkä maassa | KYTKIN | LY1: kalusteina piirretyt lyhdyt syttyvät illan mukana; Pont Neufin omat lyhdyt LY2:ssa | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 2b6467806, säädin 1fca87b5b0 | VS | kalusteet |
 | Unityn oma aurinkovarjo (päävalon varjokartta) | KYTKIN | URP:n varjot pois, auto = vain kun maamerkki ruudulla (LampoSaadot.cs r. 17 ja 37–43); kadun varjo tulee omasta kartasta | varjot pois\|auto\|paalle, oletus pois | – | VS | – |
+| Illan valo: himmeä viileä valo, varjot häipyvät | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | kaupungin-valo |
 
 ## Taivas, utu ja kuva
 
@@ -37,6 +38,7 @@
 | Kadulla kuva tarkentuu täyteen laatuun, kun kamera pysähtyy | PÄÄLLÄ | TARKISTAMATTA (versiorivi 224.252; tiedostoa ei haettu) | TARKISTAMATTA | 224.252 | TARKISTAMATTA | – |
 | Kävelyn kuva teräväksi ja sulavammaksi (STP-skaalain ja ajallinen reunanpehmennys MSAA 4:n tilalle) | TYÖN ALLA | 20261129-kavelyn-kuva-terava-ja-rauhallinen-ns (VA5) | – | – | NS | – |
 | Lentokoneen lennon kuvasävy | PÄÄLLÄ | URP-volyymi Filmipino: hehku 0,3, kontrasti +8, saturaatio −6, lämpö +7, vinjetti 0,24, rae 0,22 (KuvaSaadotRivitVS.cs r. 69–79) | kehittäjän Kuvan efektit -paneeli (lento.*) | ennen 224.226 | VS | – |
+| Iltataivas ja purppura kajo | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | taivas |
 
 ## Maa ja kadun pinta
 
