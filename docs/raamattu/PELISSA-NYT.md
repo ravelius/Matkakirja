@@ -93,7 +93,7 @@
 | Kaupungin kattoväri jatkuu pohjan taloihin kauempana | PÄÄLLÄ | varjostimessa, lähiraja 1 500–3 000 m (KattoSavy.cs r. 23 Paalla = true, r. 32) | kattosavy paalle\|pois, oletus päällä | 224.226 | NS | – |
 | Lähitalon katon kuvapinta, markiisien kangas | TEKEMÄTTÄ | PN4b osa 2 JATKO 25.11. (A-luvun9 r. 15); onko myöhemmin tehty: TARKISTAMATTA | – | – | VS | ainekirjasto |
 | Ikkunat: osa luukuista kiinni, osa ikkunoista auki, läheltä verho tai huone | PÄÄLLÄ | sama arpa lähellä ja kaukana, osuudet perhekortista; myös laatikkotalot (MT04); huone ja verho arvasta | asuntoikkunat 2 | ce1ed3a5fa | VS | luukut |
-| Holvikäytävä katutasossa: kaaret, pilarit, tumma käytävä ja lyhdyt läheltä ja kaukaa | PÄÄLLÄ | seinät datasta (Resources/arkadit); LahiArkadiSaanto.cs, kauko LahiArkadi.cs | liikkeet arkadi 0\|1, oletus 1 | 43d5fd150a | LAV | talojen-tyyliperheet |
+| Holvikäytävä katutasossa: kaaret, pilarit, tumma käytävä ja lyhdyt läheltä ja kaukaa | PÄÄLLÄ | seinät datasta (Resources/arkadit, OSM-relaatiot mukana); LahiArkadiSaanto.cs, kauko LahiArkadi.cs | liikkeet arkadi 0\|1, oletus 1 | 2b6e467e9a | LAV | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
