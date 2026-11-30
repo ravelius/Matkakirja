@@ -5,25 +5,29 @@
    "otsikko": "NUI-pulu-pyynnosta Pulu kaupungissa vain pyynnöstä ja Pulun luenta heti isoisän perään (NUI)",
    "teksti": "Pelaaja näkee Pulun kaupungissa vain, kun hän pyytää siltä esittelyä, ja kuulee Pulun luennan heti isoisän luennan perään myös silloin, kun hän saapuu Tuileries'n puutarhaan kävellen.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "NUI",
    "jarj": -64,
    "omistajalle": "Pulu-pyynnosta Pulu kaupungissa vain pyynnöstä ja Pulun luenta heti isoisän perään",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796033094982
+   "ts": 1796036716524,
+   "tilanne": "30.11. 13.0x: PALAUTUS OK nui (sha cb7684850, 20261130-pulu-vain-pyynnosta-ja-luenta-isoisan-peraan-nui)",
+   "valmistui": "30.11."
   },
   {
    "otsikko": "NUI-pienet Pienet viat NUI: zoom-napit pois Louvren pihalta, latausruudun odotukselle … (NUI)",
    "teksti": "Kun pelaaja seisoo Louvren pihalla Käy-napin jälkeen, ruudun vasemmassa reunassa ei näy haaleita nappeja; kun hän lentää kaupunkiin kuumalla laitteella, latausruutu päästää lennon matkaan viimeistään 15 s lennon valmistumisen jälkeen ilman, että lennolla näkyy rakentumista; eikä noston ensimmäinen kuva avaudu saapumislennon aikana.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "NUI",
    "jarj": -66,
    "omistajalle": "Pienet Pienet viat zoom-napit pois Louvren pihalta, latausruudun odotukselle yläraja kuumalla laitteella",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796033094855
+   "ts": 1796036395751,
+   "tilanne": "30.11. 12.5x: PALAUTUS OK nui (sha d750d6617, 20261130-pienet-viat-nui)",
+   "valmistui": "30.11."
   },
   {
    "otsikko": "Laskeutuminen suoraan ja katse ennallaan: lennosta valittuun kävelypaikkaan kamera laskee … (PK)",
@@ -96,12 +100,12 @@
    "teksti": "Kun pelaaja kävelee Pariisissa (myös Tuileries'n palatsin edustalla), kuvassa kävelee kerralla enintään 2 ihmistä, mieluummin kaukana kuin kameran edessä, ja lähimmällä puiston tai aukion penkillä istuu ihmisiä (yhdellä 2, toisella 1) oikeassa istuma-asennossa.",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "työn alla",
    "tekija": "NUI",
    "jarj": -65,
    "omistajalle": "Vähemmän ihmisiä kävelyyn, istujia penkeille ja kahvilaan",
    "omistaja_vaihe": "kesken",
-   "ts": 1796033094562,
+   "ts": 1796036716524,
    "tilanne": "30.11. 09.2x: 30.11. 09.2x: NUI tekee; lisäksi kahvilan istujat, yksi pöytä vapaana Pululle [P-261130-10]",
    "pyynto": "P-261130-7"
   },
@@ -1568,17 +1572,17 @@
    "otsikko": "VS2 Käytön jäljet kalusteisiin, kaiteisiin ja siltoihin + PN0-purku (VS)",
    "teksti": "Ruoste, valumat, kuluneet reunat ja ajourat; muisti +0 Mt; PN0:n koekuvat ja pinnat koe pois (−11,6 Mt).",
    "lisa": "suunnitelma K/suunnitelmat/20261128-roolien-isot-tyot-pariisin-3d.md luku 2 (KK 19.3x)",
-   "edistys": 1,
-   "tila": "odottaa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "VS",
    "karki": "Kaupungit",
    "jarj": 0,
-   "ts": 1795959756245,
-   "tilanne": "29.11. 12.1x: tehtävä lähti (20261129-auton-heijastus-lahelta-puhtaaksi-vs)",
+   "ts": 1796037153709,
+   "tilanne": "30.11. 13.1x: PALAUTUS OK vs (sha 2dc781bd9, 20261129-auton-heijastus-lahelta-puhtaaksi-vs)\n\nAiempi: 29.11. 12.1x: tehtävä lähti (20261129-auton-heijastus-lahelta-puhtaaksi-vs)",
    "omistajalle": "Käytön jäljet kalusteisiin, kaiteisiin ja siltoihin +",
    "omistaja_vaihe": "kesken",
-   "este": "Yhteinen tehtävä: lika ja kuluma (P-261129-21)",
-   "paketti": "Pariisin 3D: valo, maa ja pinta"
+   "paketti": "Pariisin 3D: valo, maa ja pinta",
+   "valmistui": "30.11."
   },
   {
    "otsikko": "VS1 Autot ja näyteikkunat heijastavat (VA3) (VS)",
@@ -28196,7 +28200,7 @@
    "paketti": "Julkaisu ja luvat"
   }
  ],
- "ts": 1796033295815,
+ "ts": 1796037153709,
  "vahti": "kunnossa",
  "asiat": [
   {
