@@ -290,6 +290,7 @@
 | Kävelypaikan valinta lennosta: kamera laskee suoraan alas, katse pysyy valinnan suunnassa | PÄÄLLÄ | Linssit/Ydin/Kavely/Vierailu.cs (ValintaSuuntima, VapaaLahestyminen), PalloKierto.Kavele.cs | – | 9f1082236a | PK | kävely |
 | Ruudun alin 2/5 kävelee sormen vedolla, ylempi kääntää katsetta; vedon aikana hento raja | PÄÄLLÄ | Ydin/Kavely/KavelyAlueVeto.cs, PalloKierto.Kavely.cs, UI/KavelyVetoRaja.cs; ohjain.json kavely.AlueVeto | – | be5ab10b7c | PK | kävely |
 | iPadin kävely terävämpi ja kevyempi | PÄÄLLÄ | taso 2: terävöinti 0,4 SSAO:n tilalle, kaukotalot kevyemmin (KavelyKuvaPassi.cs, TaloEtaisyys.cs) | pohjakoe saasto 0\|1, oletus taulusta | e01877182e | NS | laatutasot |
+| Käy paikan päällä: lasku katselupaikalle, kohde edessä | PÄÄLLÄ | PalloKierto.Vierailu.cs r. 50, 307–339; nappi noston kuvan edessä (Pinnaus.Maassa.cs NappiKuvanPaalle) | – | 224.260; iPhone-pysty 226d821f09 | PK, NUI | kävely |
 
 ## Lento ja saapuminen
 
@@ -318,6 +319,12 @@
 | Kuumalla laitteella latausruudun odotus on enintään 15 s ja lento lähtee ilman reitin palojen odotusta | PÄÄLLÄ | KaikkiLadattuPaatos.cs, Saapumisvalmius.cs, kuumana reitin haku seis | – | d750d6617b | NUI | – |
 | Kaupungin nimi ja slogan tulevat ruudulle tökkimättä | PÄÄLLÄ | Kirjainten tulon aikana rakentajat ja taustan haut tauolla, keruu odottaa; LatausTahti.cs, EsittelyTekstit.cs | – | d750d6617b | NUI | – |
 | Pulun kommentti kuuluu heti isoisän tarinan jälkeen, myös ilmassa | PÄÄLLÄ | Pulun vuoro ennen kysymyslappua; väli isoisän luennan lopusta enintään 1,0 s; KohtausMaassa.cs, Saapumisesitys.cs | – | cb76848508 | NUI | – |
+
+## Kartta
+
+| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
+|---|---|---|---|---|---|---|
+| Kartan veto noston kuvan päältä: pystyveto liikuttaa karttaa, vaaka selaa kuvia, napautus suurentaa | PÄÄLLÄ | KarttaPortti.KuvanVetoKartalle → PalloKierto.EleKartalle (UI/PinnausJaksot.cs) | – | 226d821f09 | PK | kävely |
 
 ## Käyttöliittymä
 
