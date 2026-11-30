@@ -30,8 +30,8 @@
   "kuluma": [],
   "sijoitus": [
     {
-      "saanto": "kadun pohjoisreunalla Louvren pohjoissiipeä vastapäätä, käytävä talojen alakerrassa",
-      "lahde": "A: k1"
+      "saanto": "kadun pohjoisreunalla yhtenäisenä rivinä Louvren pohjoissiipeä (k1) ja Tuileries-puiston aitaa (k2) vastapäätä, käytävä talojen alakerrassa",
+      "lahde": "A: k1, k2"
     }
   ],
   "kuvat": [
@@ -45,6 +45,23 @@
       "lisenssi": "Licence Ouverte 2.0",
       "haettu": "2026-11-30",
       "sha256": "6b97acb30d0276e1d2046cc47b1fbeff9854440e2dd2592ffbec37d020e2afbc",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1000,
+      "korkeus": 750
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-panoramax-7fdb292e-rue-de-rivoli.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": null,
+      "lahdesivu": "https://panoramax.ign.fr/#focus=pic&pic=7fdb292e-2107-4da2-98db-dea11af73a99",
+      "tekija": "nassigny",
+      "lisenssi": "Licence Ouverte 2.0",
+      "haettu": "2026-11-30",
+      "sha256": "5e84f9abdc3b44abd86fc49c9aaa734d4c8f4ca66230659ac366155dccd85d77",
       "kuvausetaisyys_m": null,
       "kohteen_ruutu": null,
       "paikka": null,

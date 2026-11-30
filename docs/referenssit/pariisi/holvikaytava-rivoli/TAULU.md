@@ -15,10 +15,11 @@ Suoja: vapaa (1800-luvun katujulkisivu) · hyväksytty: EI VIELÄ
 ## Kuluma
 
 ## Sijoitus
-- kadun pohjoisreunalla Louvren pohjoissiipeä vastapäätä, käytävä talojen alakerrassa — A: k1
+- kadun pohjoisreunalla yhtenäisenä rivinä Louvren pohjoissiipeä (k1) ja Tuileries-puiston aitaa (k2) vastapäätä, käytävä talojen alakerrassa — A: k1, k2
 
 ## Valokuvat
 - k1 (kadulla-30): nassigny · Licence Ouverte 2.0 · https://panoramax.ign.fr/#focus=pic&pic=89017665-f104-4779-9ac5-5beed7a7528b
+- k2 (kadulla-10): nassigny · Licence Ouverte 2.0 · https://panoramax.ign.fr/#focus=pic&pic=7fdb292e-2107-4da2-98db-dea11af73a99
 
 ## Ei tiedetä
 
