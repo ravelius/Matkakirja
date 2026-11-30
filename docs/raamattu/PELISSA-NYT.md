@@ -261,6 +261,7 @@
 | Napautus joen taakse tai korttelien päähän vie kävelijän katuja ja siltaa pitkin perille (enintään 500 m reittiä) | PÄÄLLÄ | Katuverkko katunauhapaketista taustasäikeessä ja A*; Linssit/Ydin/Kavely/KatuVerkko.cs, Kavelija.cs | kulkukartta kauko 0\|1, oletus 1 | 841bee2195 | PK | kävely |
 | Pulu tulee kävelyssä maailmaan vain, kun pyydät esittelyä (i-nappi) | PÄÄLLÄ | Noston palkki, puhe ja eleet eivät kutsu 3D-Pulua; Peli/PulunNakyvyys.cs, UI/Pulu/KavelyPulu.cs; kaikki kaupungit | – | cb76848508 | NUI | pulun-nakyvyys |
 | Kävelypaikan valinta lennosta: kamera laskee suoraan alas, katse pysyy valinnan suunnassa | PÄÄLLÄ | Linssit/Ydin/Kavely/Vierailu.cs (ValintaSuuntima, VapaaLahestyminen), PalloKierto.Kavele.cs | – | 9f1082236a | PK | kävely |
+| Ruudun alin 2/5 kävelee sormen vedolla, ylempi kääntää katsetta; vedon aikana hento raja | PÄÄLLÄ | Ydin/Kavely/KavelyAlueVeto.cs, PalloKierto.Kavely.cs, UI/KavelyVetoRaja.cs; ohjain.json kavely.AlueVeto | – | be5ab10b7c | PK | kävely |
 
 ## Lento ja saapuminen
 
