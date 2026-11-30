@@ -112,13 +112,15 @@ import { spawnSync } from 'node:child_process';
 import {
   writeFileSync, mkdirSync, readFileSync, existsSync, copyFileSync, statSync,
 } from 'node:fs';
-import { join } from 'node:path';
+import { basename, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { arkinPikseli, millerY, JULKINEN_JUURI } from './tee-pallotekstuuri.mjs';
 import {
   DELTA_LAJIT, lataaLuokitin, pyramidinDeltaSuunnitelma, sarakkeetValilla, tarkistusotos,
   DELTA_TARKISTUS_OLETUS,
 } from './delta-luokitin.mjs';
+import { ketjuDelta } from './vie-delta.mjs';
+import { deltanKansio } from '../js/deltasarja.js';
 
 const TAMA = fileURLToPath(import.meta.url);
 if (process.argv[1] === TAMA && !process.env.NODE_USE_ENV_PROXY
@@ -504,7 +506,15 @@ function teeLukija(luettelo, sharp, { nostot = false, ranta = true, nouda = noud
     const taso = luettelo.tasot.find((t) => t.z === z);
     let ulos = null;
     if (tx >= 0 && ty >= 0 && tx < taso.sarakkeita && ty < taso.riveja) {
-      const pohja = await nouda(`${luettelo.versio}/z${z}/${tx}/${ty}.webp`);
+      /*
+       * DELTASARJA (KS 30.11.2026, S-34): muuttumaton pohjalaatta asuu perussarjan
+       * versiossa (js/deltasarja.js deltanKansio), koska delta ei enää kopioi sitä
+       * uuteen versioon. Levyn lähdekansio (kokoa_lahde_delta) kokoaa koko sarjan
+       * uuden version nimelle, joten puuttuva haetaan vielä uuden version polusta.
+       */
+      const v = deltanKansio(luettelo.delta, luettelo.versio, z, tx, ty, taso.sarakkeita);
+      const pohja = (await nouda(`${v}/z${z}/${tx}/${ty}.webp`))
+        ?? (v !== luettelo.versio ? await nouda(`${luettelo.versio}/z${z}/${tx}/${ty}.webp`) : null);
       if (pohja) {
         tilasto.noudettu += 1;
         const { data, info } = await sharp(pohja).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
@@ -1463,6 +1473,17 @@ async function paa() {
       tarkistettavat,
       tayteRiippuu: suunnitelma.tayteRiippuu,
       meretMuuttuu,
+      /*
+       * KETJU SYVYYS 1 ILMAN PALVELINKOPIOTA (KS 30.11.2026, S-34, tools/vie-delta.mjs
+       * ketjuDelta): luettelon delta.perus/muuttuneet ja perityt (lähteen muuttuneet,
+       * joita ei nyt piirretä; polttoskripti hakee ne lähteestä ja vie uuteen kansioon).
+       */
+      ketju: ketjuDelta({
+        tasot: suunnitelma.tasot.map((t) => ({ taso: t.Z, sarakkeita: t.n, piirra: t.piirra, olemassa: t.ehdolla })),
+        lahdeNimi: basename(deltaLahde.replace(/\/+$/, '')),
+        lahdeDelta: lahdesarja.luettelo.delta ?? null,
+        uusiNimi: basename(kansio.replace(/\/+$/, '')),
+      }),
     };
     console.log(`delta ${deltaLaji} lähteestä ${deltaLahde} (pyramidin lähde ${luettelo.delta.lahde}): `
       + `täyte ${suunnitelma.tayteRiippuu ? 'piirretään' : 'kopioidaan'}`);
@@ -1631,6 +1652,9 @@ export function kirjoitaLuettelo(ulos, luettelo, {
         tayte: delta.tayteRiippuu ? 'piirretty' : 'kopioitu',
         piirretty: Object.fromEntries(delta.suunnitelma.tasot.map((t) => [t.Z, t.piirra.reduce((a, v) => a + v, 0)])),
         tarkistettu: Object.fromEntries(delta.suunnitelma.tasot.map((t) => [t.Z, t.tarkistus.size])),
+        // Peli lukee nämä (js/pallo.js pallonLaatta, js/deltasarja.js): muuttumaton laatta perussarjasta.
+        perus: delta.ketju.delta.perus,
+        muuttuneet: delta.ketju.delta.muuttuneet,
       },
     } : {}),
   }, null, 1)}\n`);
@@ -1665,6 +1689,10 @@ export function kirjoitaDeltaLista(ulos, delta, kansio) {
     laatat,
     tarkistus,
     kopioitavat,
+    // Lähteen muuttuneet, joita ei piirretty: haetaan lähteestä uuteen kansioon (ketjuDelta).
+    perus: delta.ketju.delta.perus,
+    perityt: delta.ketju.perityt,
+    muuttuneita: delta.ketju.muuttuneita,
   })}\n`);
 }
 

@@ -9,7 +9,7 @@
 // KUTSU: kuori: . tools/kopiovahti.sh; työnkulku: env BASH_ENV: ${{ github.workspace }}/tools/kopiovahti.sh; koodi: vaadiKopioLupa(lahde, kohde, maara); komentorivi: node tools/kopiovahti.mjs aws s3 … [--omistajan-lupa P-…]
 // ÄLÄ: kopioi muuttumattomia laattoja uuteen karttaversioon (S-34); ohita vahtia xargs/env aws -kutsuilla
 // VARTIJA: tests/kopiovahti.test.mjs (luettelotesti: jokainen repon sarjakopio vahdin kautta)
-// POLUT: tools/kopiovahti.mjs, tools/kopiovahti.sh, tests/kopiovahti.test.mjs
+// POLUT: tools/kopiovahti.mjs, tools/kopiovahti.sh, tests/kopiovahti.test.mjs; delta-vienti ilman kopiota: tools/vie-delta.mjs (ketjuDelta, lavasta, kuiva, otos), tests/vie-delta.test.mjs
 // PÄÄTÖKSET: P-261130-17
 /**
  * KOPIOVAHTI (KS 30.11.2026; S-34, P-261130-17; KK:N PÄÄTÖS 13.18 karttaversio tapa A).

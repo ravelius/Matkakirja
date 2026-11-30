@@ -1636,12 +1636,23 @@ vaadi_avaimet () {
 
 vie_shardi () {
   local nimi="$1" kansio="$2" taso z
-  # DELTA KIRJOITTAA KOPION PÄÄLLE, joten `sync` ei kelpaa (se voisi
-  # ohittaa samankokoisen laatan, jonka aikaleima ei ole uudempi) —
-  # sama sääntö kuin paikkauksella (generoi-pyramidi.yml).
-  local komento=sync
-  [ -n "$DELTA" ] && komento=cp
-  for taso in "$kansio"/z*; do
+  local komento=sync pohjakansio="$kansio"
+  # DELTA (KS 30.11.2026, S-34): ei palvelinkopiota, joten uuteen versioon
+  # viedään vain delta-listan piirretyt (tarkistusotos on perussarjan
+  # laattoja: se todennetaan lähteen ETagia vasten eikä lähde).
+  if [ -n "$DELTA" ]; then
+    komento=cp
+    if [ -s "$ULOS/lokit/delta-lahde-listaus.json" ]; then
+      node "$JUURI/tools/vie-delta.mjs" otos --listaus "$ULOS/lokit/delta-lahde-listaus.json" \
+        --lista "$ULOS/delta-lista/laatat.json" "$kansio" || return 1
+    fi
+    pohjakansio="$ULOS/lokit/$nimi-lavastus"
+    rm -rf "$pohjakansio"
+    mkdir -p "$pohjakansio"
+    node "$JUURI/tools/vie-delta.mjs" lavasta --luettelo "$ULOS/delta-lista/laatat.json#laatat" --taso-z \
+      --lavastus "$pohjakansio" "$kansio" || return 1
+  fi
+  for taso in "$pohjakansio"/z*; do
     [ -d "$taso" ] || continue
     z="$(basename "$taso")"
     # shellcheck disable=SC2046
@@ -1774,32 +1785,44 @@ delta_suunnittele () {
   fi
 }
 
-# 1–2. UUSI POLKU TYHJÄ JA PALVELINKOPIO KERRAN (merkki estää toisen kopion
-#      jo vietyjen piirrettyjen laattojen päälle uusinta-ajossa).
-kopioi_delta_pohja () {
-  local merkki="$ULOS/lokit/delta-kopio.valmis" tunnus="$DELTA_LAHDE -> $VERSIO"
-  if [ -f "$merkki" ] && [ "$(cat "$merkki")" = "$tunnus" ]; then
-    echo "· delta: palvelinkopio $tunnus tehty jo aiemmin (merkki $merkki)"
-    return 0
-  fi
+# 1–2. UUSI POLKU TYHJÄ, EI PALVELINKOPIOTA (KS 30.11.2026, S-34, P-261130-17).
+#      Luettelon delta.perus/muuttuneet osoittavat muuttumattomat perussarjaan
+#      (tools/vie-delta.mjs ketjuDelta); lähteen listaus (vain luku) tarkistus-
+#      otosta varten.
+delta_pohja_alku () {
   rivit () { aws s3 ls "s3://$AMPARI/julisteet/pyramidi/$1/" --endpoint-url "$PAATE" \
     --cli-connect-timeout "$AWS_YHTEYSAIKA" 2>/dev/null || true; }
   [ "$(rivit "$DELTA_LAHDE" | grep -c ' PRE z')" -gt 0 ] || {
     echo "VIRHE: delta: lähdeversiota $DELTA_LAHDE ei ole ämpärissä" >&2; return 1; }
   [ "$(rivit "$VERSIO" | grep -c ' PRE z')" -eq 0 ] || {
     echo "VIRHE: delta: versiossa $VERSIO on jo pohjalaattoja — delta ei ylikirjoita" >&2; return 1; }
-  local alkoi
-  alkoi="$(date +%s)"
-  # Vain pohjan tasot (z*/): nosto-, viiva- ja rantataso asuvat omien
-  # versioidensa polussa, ja luettelo osoittaa niihin kuten ennenkin.
-  aws s3 cp --recursive \
-    "s3://$AMPARI/julisteet/pyramidi/$DELTA_LAHDE/" \
-    "s3://$AMPARI/julisteet/pyramidi/$VERSIO/" \
-    --endpoint-url "$PAATE" --exclude '*' --include 'z[0-9]*' \
-    --metadata-directive COPY \
-    --cli-connect-timeout "$AWS_YHTEYSAIKA" --no-progress >/dev/null || return 1
-  echo "$tunnus" > "$merkki"
-  echo "· delta: palvelinkopio $tunnus valmis, $(( $(date +%s) - alkoi )) s"
+  aws s3api list-objects-v2 --bucket "$AMPARI" --prefix "julisteet/pyramidi/$DELTA_LAHDE/z" \
+    --endpoint-url "$PAATE" --cli-connect-timeout "$AWS_YHTEYSAIKA" > "$ULOS/lokit/delta-lahde-listaus.json"
+}
+
+# 3b. PERITYT: lähteen muuttuneet, joita ei nyt piirretty (delta-lista `perityt`),
+#     haetaan lähteestä (levyltä tai GET) ja viedään uuteen versioon.
+vie_pohja_perityt () {
+  local lista="$ULOS/delta-lista/laatat.json" lavastus="$ULOS/lokit/pohja-perityt" n zxy
+  n="$(node -e 'console.log((JSON.parse(require("fs").readFileSync(process.argv[1])).delta?.perityt ?? []).length)' "$lista")"
+  echo "· delta: lähteestä perittyjä $n"
+  [ "$n" -gt 0 ] || return 0
+  rm -rf "$lavastus"
+  node -e 'for (const [z,x,y] of JSON.parse(require("fs").readFileSync(process.argv[1])).delta.perityt) console.log(`z${z}/${x}/${y}`)' "$lista" \
+  | while read -r zxy; do
+    mkdir -p "$lavastus/$(dirname "$zxy")"
+    if [ -n "$DELTA_LAHDE_KANSIO" ]; then
+      cp "$DELTA_LAHDE_KANSIO/$DELTA_LAHDE/$zxy.webp" "$lavastus/$zxy.webp" || exit 1
+    else
+      aws s3 cp "s3://$AMPARI/julisteet/pyramidi/$DELTA_LAHDE/$zxy.webp" "$lavastus/$zxy.webp" \
+        --endpoint-url "$PAATE" --cli-connect-timeout "$AWS_YHTEYSAIKA" --no-progress >/dev/null || exit 1
+    fi
+  done || return 1
+  [ "$VIE" -eq 1 ] || return 0
+  aws s3 cp "$lavastus" "s3://$AMPARI/julisteet/pyramidi/$VERSIO" --recursive \
+    --endpoint-url "$PAATE" --exclude '*' --include '*.webp' --content-type image/webp \
+    --cache-control 'public, max-age=31536000, immutable' \
+    --cli-connect-timeout "$AWS_YHTEYSAIKA" --no-progress >/dev/null
 }
 
 # Delta-lista koko pyramidista (sama työlista kuin shardeilla, samasta koodista).
@@ -1810,6 +1833,7 @@ delta_lista () {
   node "$JUURI/tools/generoi-laattapyramidi.mjs" "$kansio" --data "$DATA" \
     $(delta_tasot) --versio "$VERSIO" $YHTEISLIPUT $POHJALIPUT \
     --delta "$DELTA" --delta-lahde "$DELTA_LAHDE" \
+    --delta-lahde-luettelo "${DELTA_LUETTELO:-$ULOS/ampari-luettelo.json}" \
     $( [ -n "$DELTA_TARKISTUS" ] && echo --delta-tarkistus "$DELTA_TARKISTUS" ) \
     --vain-lista > "$ULOS/lokit/delta-lista.log" 2>&1 || { tail -5 "$ULOS/lokit/delta-lista.log" >&2; return 1; }
   echo "$kansio/laatat.json"
@@ -1819,17 +1843,12 @@ delta_lista () {
 #    kootusta lähdekansiosta. Kopioidun JA tarkistusotoksen on oltava
 #    bitilleen lähdeversion laattoja.
 todenna_delta () {
-  local lista
-  lista="$(delta_lista)" || return 1
-  if [ "$VIE" -eq 1 ]; then
-    aws s3api list-objects-v2 --bucket "$AMPARI" --prefix "julisteet/pyramidi/$DELTA_LAHDE/z" \
-      --endpoint-url "$PAATE" --cli-connect-timeout "$AWS_YHTEYSAIKA" > "$ULOS/lokit/delta-lahde-listaus.json"
-    aws s3api list-objects-v2 --bucket "$AMPARI" --prefix "julisteet/pyramidi/$VERSIO/z" \
-      --endpoint-url "$PAATE" --cli-connect-timeout "$AWS_YHTEYSAIKA" > "$ULOS/lokit/delta-uusi-listaus.json"
-    node "$JUURI/tools/paikkaa-pyramidi.mjs" vertaa \
-      --lahde "$ULOS/lokit/delta-lahde-listaus.json" \
-      --paikattu "$ULOS/lokit/delta-uusi-listaus.json" --lista "$lista" || return 1
-  fi
+  local lista="$ULOS/delta-lista/laatat.json"
+  [ -s "$lista" ] || lista="$(delta_lista)" || return 1
+  # Ämpärissä: shardit todensivat tarkistusotoksen ennen vientiä (vie_shardi,
+  # lähteen ETag). Uudessa versiossa on vain muuttuneet, joten koko sarjan
+  # vertailua ei ole; perityt viedään tässä, ennen luetteloa.
+  vie_pohja_perityt || return 1
   if [ -n "$DELTA_LAHDE_KANSIO" ]; then
     kokoa_lahde_delta || return 1
     node "$JUURI/tools/paikkaa-pyramidi.mjs" vertaa \
@@ -1837,7 +1856,7 @@ todenna_delta () {
       --paikattu "$ULOS/lahde-delta/$VERSIO" --lista "$lista" || return 1
   fi
   if [ "$VIE" -ne 1 ] && [ -z "$DELTA_LAHDE_KANSIO" ]; then
-    echo "::warning::delta: ei vientiä eikä --delta-lahde-kansiota — kopiota ei todennettu"
+    echo "::warning::delta: ei vientiä eikä --delta-lahde-kansiota — tarkistusotosta ei todennettu"
   fi
 }
 
@@ -1880,7 +1899,7 @@ kokoa_lahde_delta () {
 # kopioitavien laattojen on oltava siinä bitilleen lähdeversion laattoja,
 # eli sama `vertaa`, jonka oikea ajo tekee kopion ja piirron jälkeen.
 kuivaharjoitus () {
-  local alkoi lahde_z uusi_z kopioitavia lista
+  local alkoi lahde_z lista
   alkoi="$(date +%s)"
   echo "· KUIVA: delta $DELTA $DELTA_LAHDE -> $VERSIO, vertailu $KUIVA (ei kirjoitusta)"
   vaadi_avaimet || return 1
@@ -1895,26 +1914,14 @@ kuivaharjoitus () {
   aws s3api list-objects-v2 --bucket "$AMPARI" --prefix "julisteet/pyramidi/$KUIVA/z" \
     --endpoint-url "$PAATE" --cli-connect-timeout "$AWS_YHTEYSAIKA" > "$ULOS/lokit/kuiva-vertailu-listaus.json" || return 1
   lahde_z="$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1])).Contents?.length ?? 0)' "$ULOS/lokit/kuiva-lahde-listaus.json")"
-  # Palvelinkopio täsmälleen oikean ajon lipuilla, --dryrun: rajaus ja määrä.
-  kopioitavia="$(aws s3 cp --recursive --dryrun \
-    "s3://$AMPARI/julisteet/pyramidi/$DELTA_LAHDE/" \
-    "s3://$AMPARI/julisteet/pyramidi/$VERSIO/" \
-    --endpoint-url "$PAATE" --exclude '*' --include 'z[0-9]*' \
-    --metadata-directive COPY --cli-connect-timeout "$AWS_YHTEYSAIKA" 2>&1 | grep -c '(dryrun) copy:')"
-  echo "· KUIVA: palvelinkopio kopioisi $kopioitavia / $lahde_z lähteen z-objektia"
-  [ "$kopioitavia" -eq "$lahde_z" ] || { echo "VIRHE: KUIVA: kopion rajaus ei kata lähteen z-tasoja" >&2; return 1; }
+  # EI PALVELINKOPIOTA (KS 30.11.2026, S-34): kirjoitukset = muuttuneet + 1 luettelo.
+  echo "· KUIVA: lähteessä $lahde_z z-objektia; palvelinkopioita 0"
   lista="$(delta_lista)" || return 1
   node -e 'const l=JSON.parse(require("fs").readFileSync(process.argv[1]));console.log(`· KUIVA: delta-lista: piirrettäviä ${l.laatat.length}, tarkistusotos ${(l.tarkistus??[]).length}`)' "$lista"
   node "$JUURI/tools/paikkaa-pyramidi.mjs" vertaa \
     --lahde "$ULOS/lokit/kuiva-lahde-listaus.json" \
     --paikattu "$ULOS/lokit/kuiva-vertailu-listaus.json" --lista "$lista" || return 1
-  if [ -n "$PALLO_DELTA_LAHDE" ] && [ ! -d "$PALLO_DELTA_LAHDE" ]; then
-    local pl="${PALLO_DELTA_LAHDE%/}/" pn
-    pn="$(aws s3 cp --recursive --dryrun "s3://$AMPARI/$pl" "s3://$AMPARI/${pl%/}-kuiva/" \
-      --endpoint-url "$PAATE" --exclude '*' --include '[0-9]*' --metadata-directive COPY \
-      --cli-connect-timeout "$AWS_YHTEYSAIKA" 2>&1 | grep -c '(dryrun) copy:')"
-    echo "· KUIVA: pallon palvelinkopio kopioisi $pn objektia ($pl)"
-  fi
+  node "$JUURI/tools/vie-delta.mjs" kuiva --luettelo "$lista" --perityt "$lista" | sed 's/^/· KUIVA: /' || return 1
   echo "· KUIVA valmis $(( $(date +%s) - alkoi )) s — ämpäriin ei kirjoitettu"
 }
 
@@ -1926,35 +1933,50 @@ pallon_delta_liput () {
   echo
 }
 
-# Pallon edeltäjäsarjan palvelinkopio uuteen kansioon KERRAN (vain kun
-# lähde on ämpärissä; levyltä kopioi tee-pallolaatat itse).
-kopioi_delta_pallo () {
-  local kansio="$1" merkki="$ULOS/lokit/pallo-delta-kopio.valmis"
-  [ -d "$PALLO_DELTA_LAHDE" ] && return 0
-  local lahde="${PALLO_DELTA_LAHDE%/}/" tunnus
-  tunnus="$lahde -> $kansio"
-  [ "$lahde" != "$kansio" ] || { echo "VIRHE: --pallo-delta-lahde on sama kuin uusi kansio" >&2; return 1; }
-  if [ -f "$merkki" ] && [ "$(cat "$merkki")" = "$tunnus" ]; then return 0; fi
-  aws s3 cp --recursive "s3://$AMPARI/$lahde" "s3://$AMPARI/$kansio" \
-    --endpoint-url "$PAATE" --exclude '*' --include '[0-9]*' \
-    --metadata-directive COPY \
-    --cli-connect-timeout "$AWS_YHTEYSAIKA" --no-progress >/dev/null || return 1
-  echo "$tunnus" > "$merkki"
-  echo "· pallon delta: palvelinkopio $tunnus valmis"
+# PALLON PERITYT (KS 30.11.2026, S-34; tools/vie-delta.mjs ketjuDelta): lähteen
+# muuttuneet, joita ei nyt piirretty, asuvat vain lähteen kansiossa. Ne haetaan
+# (levyltä tai GET ämpäristä) ja viedään uuteen kansioon; palvelinkopiota ei ole.
+vie_pallo_perityt () {
+  local kansio="$1" lista="$2" lahde="${PALLO_DELTA_LAHDE%/}" lavastus="$ULOS/lokit/pallo-perityt"
+  local n
+  n="$(node -e 'console.log((JSON.parse(require("fs").readFileSync(process.argv[1])).perityt ?? []).length)' "$lista")"
+  echo "· pallon delta: perittyjä $n (perus $(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1])).perus)' "$lista"))"
+  [ "$n" -gt 0 ] || return 0
+  rm -rf "$lavastus"
+  local zxy
+  node -e 'for (const [z,x,y] of JSON.parse(require("fs").readFileSync(process.argv[1])).perityt) console.log(`${z}/${x}/${y}`)' "$lista" \
+  | while read -r zxy; do
+    mkdir -p "$lavastus/$(dirname "$zxy")"
+    if [ -d "$lahde" ]; then
+      ln "$lahde/$zxy.jpg" "$lavastus/$zxy.jpg" 2>/dev/null || cp "$lahde/$zxy.jpg" "$lavastus/$zxy.jpg" || exit 1
+    else
+      aws s3 cp "s3://$AMPARI/$lahde/$zxy.jpg" "$lavastus/$zxy.jpg" --endpoint-url "$PAATE" \
+        --cli-connect-timeout "$AWS_YHTEYSAIKA" --no-progress >/dev/null || exit 1
+    fi
+  done || return 1
+  [ "$VIE" -eq 1 ] || return 0
+  vie_pallo_shardi_suoraan "$lavastus" "$kansio"
 }
 
-# Pallon delta todennetaan ämpärissä kuten pohja (delta.json = lista).
-todenna_pallo_delta () {
-  local kansio="$1" luettelokansio="$2"
+# Valmiin kansion vienti sellaisenaan (perityt): ei lavastusta uudestaan.
+vie_pallo_shardi_suoraan () {
+  aws s3 cp "$1" "s3://$AMPARI/$2" --recursive \
+    --endpoint-url "$PAATE" --exclude '*' --include '*.jpg' \
+    --content-type image/jpeg \
+    --cache-control 'public, max-age=31536000, immutable' \
+    --cli-connect-timeout "$AWS_YHTEYSAIKA" \
+    --no-progress >/dev/null
+}
+
+# Pallon delta todennetaan ennen jokaisen shardin vientiä (vain luku): lähteen
+# listaus haetaan kerran, ja shardin tarkistusotoksen (piirretty, mutta lähteen
+# laatta) MD5:n on oltava lähteen ETag (tools/vie-delta.mjs otos). Levyltä
+# lähteen tarkistaa tee-pallolaatat itse tavu tavulta.
+pallon_delta_listaus () {
+  rm -f "$ULOS/lokit/pallo-delta-lahde-listaus.json"   # ei edellisen ajon listausta
   [ "$VIE" -eq 1 ] && [ ! -d "$PALLO_DELTA_LAHDE" ] || return 0
   aws s3api list-objects-v2 --bucket "$AMPARI" --prefix "${PALLO_DELTA_LAHDE%/}/" \
     --endpoint-url "$PAATE" --cli-connect-timeout "$AWS_YHTEYSAIKA" > "$ULOS/lokit/pallo-delta-lahde-listaus.json"
-  aws s3api list-objects-v2 --bucket "$AMPARI" --prefix "$kansio" \
-    --endpoint-url "$PAATE" --cli-connect-timeout "$AWS_YHTEYSAIKA" > "$ULOS/lokit/pallo-delta-uusi-listaus.json"
-  node "$JUURI/tools/paikkaa-pyramidi.mjs" vertaa \
-    --lahde "$ULOS/lokit/pallo-delta-lahde-listaus.json" \
-    --paikattu "$ULOS/lokit/pallo-delta-uusi-listaus.json" \
-    --lista "$luettelokansio/delta.json"
 }
 
 # ------------------------------------------------ luettelo (pyramidi.json)
@@ -1994,7 +2016,7 @@ kokoa_luettelo () {
   # lasketaan samalla luokittimella kuin shardeissa — eheys odottaa sen
   # luvut, ja pallon delta tarkistaa sen tiivisteen.
   if [ -n "$DELTA" ]; then
-    lisa="$lisa --delta $DELTA --delta-lahde $DELTA_LAHDE"
+    lisa="$lisa --delta $DELTA --delta-lahde $DELTA_LAHDE --delta-lahde-luettelo ${DELTA_LUETTELO:-$ULOS/ampari-luettelo.json}"
     [ -n "$DELTA_TARKISTUS" ] && lisa="$lisa --delta-tarkistus $DELTA_TARKISTUS"
   fi
   mkdir -p "$kansio"
@@ -2153,10 +2175,26 @@ pallon_shardit () {
 # PALLON SHARDIN VIENTI ON `cp --recursive` EIKÄ `sync`: osat ovat
 # pistevieraat, joten jokainen shardi kirjoittaa vain omat avaimensa
 # eikä kohteen listaus (87 381 avainta shardia kohti) tuottaisi mitään.
+# DELTASARJA (KS 30.11.2026, S-34): vain luettelon muuttuneet laatat
+# (tools/vie-delta.mjs lavasta: kovalinkit $ULOS/lokit/<shardi>-lavastus);
+# tarkistusotos ja levyltä kopioidut ovat perussarjan laattoja eivätkä lähde.
 vie_pallo_shardi () {
-  local kansio="$1" ampariKansio="$2"
+  local kansio="$1" ampariKansio="$2" luettelo="$ULOS/pallolaatat/laatat.json"
   # Tyhjä osa (osia enemmän kuin laattoja) ei ole virhe.
   [ -n "$(find "$kansio" -name '*.jpg' -print -quit)" ] || return 0
+  if [ -n "$PALLO_DELTA_LAHDE" ]; then
+    local lavastus
+    lavastus="$ULOS/lokit/$(basename "$kansio")-lavastus"
+    rm -rf "$lavastus"
+    if [ -s "$ULOS/lokit/pallo-delta-lahde-listaus.json" ]; then
+      node "$JUURI/tools/vie-delta.mjs" otos --listaus "$ULOS/lokit/pallo-delta-lahde-listaus.json" \
+        --lista "$ULOS/pallolaatat/delta.json" "$kansio" || return 1
+    fi
+    node "$JUURI/tools/vie-delta.mjs" lavasta --luettelo "$luettelo" --pallo \
+      --lavastus "$lavastus" "$kansio" || return 1
+    kansio="$lavastus"
+    [ -n "$(find "$kansio" -name '*.jpg' -print -quit)" ] || return 0
+  fi
   aws s3 cp "$kansio" "s3://$AMPARI/$ampariKansio" --recursive \
     --endpoint-url "$PAATE" --exclude '*' --include '*.jpg' \
     --content-type image/jpeg \
@@ -2327,9 +2365,13 @@ polta_pallo () {
     esac
   fi
 
-  # 1c. PALLON DELTA: edeltäjäsarja uuteen kansioon ENNEN shardien vientiä.
-  if [ -n "$PALLO_DELTA_LAHDE" ] && [ "$VIE" -eq 1 ]; then
-    kopioi_delta_pallo "$kansio" || return 1
+  # 1c. PALLON DELTA (KS 30.11.2026, S-34): ei palvelinkopiota. Luettelon
+  #     delta.perus/muuttuneet osoittavat muuttumattomat perussarjaan; shardit
+  #     vievät vain muuttuneet ja perityt viedään luettelon edellä (3).
+  if [ -n "$PALLO_DELTA_LAHDE" ]; then
+    node "$JUURI/tools/vie-delta.mjs" kuiva --luettelo "$luettelokansio/laatat.json" --pallo \
+      --perityt "$luettelokansio/delta.json" | sed 's/^/· pallon delta: /' || return 1
+    pallon_delta_listaus || return 1
   fi
 
   # 2. SHARDIT RINNAKKAIN, sama xargs-logiikka kuin pyramidilla.
@@ -2391,7 +2433,7 @@ polta_pallo () {
   tarkista_eheys "$ULOS/lokit/pallo-shardit.txt" --pallo "$luettelokansio/laatat.json" \
     || return 1
   if [ -n "$PALLO_DELTA_LAHDE" ]; then
-    todenna_pallo_delta "$kansio" "$luettelokansio" || return 1
+    vie_pallo_perityt "$kansio" "$luettelokansio/delta.json" || return 1
   fi
   if [ "$VIE" -eq 1 ]; then
     aws s3 cp "$luettelokansio/laatat.json" "s3://$AMPARI/${kansio}laatat.json" \
@@ -2431,12 +2473,19 @@ kokoa_lahde () {
   echo "· lähdelaatat levylle: $lahde (pyramidin tasot z${zmin}–z${zmax})"
   local alkoi
   alkoi="$(date +%s)"
+  # DELTASARJA (KS 30.11.2026, S-34): muuttumattomat pohjalaatat asuvat
+  # perussarjan versiossa (luettelon delta.perus), joten sekin levylle;
+  # tee-pallolaatat valitsee laatan kansion deltanKansio-säännöllä.
+  local perus="" pl="${PALLO_LUETTELO:-$ULOS/luettelo/pyramidi.json}" v
+  [ -s "$pl" ] && perus="$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1])).delta?.perus ?? "")' "$pl")"
   z="$zmin"
   while [ "$z" -le "$zmax" ]; do
-    mkdir -p "$lahde/$VERSIO/z$z"
-    aws s3 sync "s3://$AMPARI/julisteet/pyramidi/$VERSIO/z$z/" "$lahde/$VERSIO/z$z/" \
-      --endpoint-url "$PAATE" --exclude '*' --include '*.webp' \
-      --cli-connect-timeout "$AWS_YHTEYSAIKA" --no-progress >/dev/null
+    for v in "$VERSIO" $perus; do
+      mkdir -p "$lahde/$v/z$z"
+      aws s3 sync "s3://$AMPARI/julisteet/pyramidi/$v/z$z/" "$lahde/$v/z$z/" \
+        --endpoint-url "$PAATE" --exclude '*' --include '*.webp' \
+        --cli-connect-timeout "$AWS_YHTEYSAIKA" --no-progress >/dev/null
+    done
     if [ -n "$VIIVAVERSIO" ]; then
       mkdir -p "$lahde/$VIIVAVERSIO/viivat/z$z"
       aws s3 sync "s3://$AMPARI/julisteet/pyramidi/$VIIVAVERSIO/viivat/z$z/" \
@@ -2915,7 +2964,12 @@ if [ -n "$DELTA" ]; then
   echo "· delta $DELTA: lähde $DELTA_LAHDE -> $VERSIO${DELTA_LAHDE_KANSIO:+ (levyllä $DELTA_LAHDE_KANSIO)}"
   if [ -n "$KUIVA" ]; then kuivaharjoitus; exit $?; fi
   delta_suunnittele || exit 1
-  if [ "$VIE" -eq 1 ]; then vaadi_avaimet; kopioi_delta_pohja || exit 1; fi
+  # Delta-lista ENNEN shardeja: shardit vievät vain sen piirretyt (vie_shardi).
+  rm -f "$ULOS/lokit/delta-lahde-listaus.json"   # ei edellisen ajon listausta (vie_shardi)
+  delta_lista >/dev/null || exit 1
+  node "$JUURI/tools/vie-delta.mjs" kuiva --luettelo "$ULOS/delta-lista/laatat.json" \
+    --perityt "$ULOS/delta-lista/laatat.json" | sed 's/^/· delta: /' || exit 1
+  if [ "$VIE" -eq 1 ]; then vaadi_avaimet; delta_pohja_alku || exit 1; fi
 fi
 lista="$ULOS/lokit/ajossa.txt"
 : > "$lista"

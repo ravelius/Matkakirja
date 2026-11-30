@@ -119,6 +119,7 @@ import {
   DELTA_LAJIT, DELTA_LISAMARGINAALI_PX, DELTA_TARKISTUS_OLETUS,
   lataaLuokitin, pyramidinDeltaSuunnitelma, tasonLuvut,
 } from './delta-luokitin.mjs';
+import { ketjuDelta } from './vie-delta.mjs';
 import { avaaChromium } from './selain.mjs';
 
 const TAALLA = dirname(fileURLToPath(import.meta.url));
@@ -2687,6 +2688,13 @@ if (DELTA && !(DELTA_MARGINAALI_PX >= 0)) {
   process.exit(1);
 }
 let DELTA_SUUNNITELMA = null;
+/*
+ * KETJU (KS 30.11.2026, S-34): --delta-lahde-luettelo <lähteen pyramidi.json> →
+ * tools/vie-delta.mjs ketjuDelta: perus = lähteen delta.perus tai lähde, muuttuneet =
+ * piirretyt ∪ lähteen muuttuneet. Ilman lippua kenttiä ei synny (vanha kirjanpito).
+ */
+let DELTA_KETJU = null;
+const DELTA_LAHDE_LUETTELO = valitsin('delta-lahde-luettelo', null);
 /** Suodatuksessa pois jääneet (kopioitavat) laatat [z, sarake, rivi]. */
 const deltaKopioitavat = [];
 /** Tarkistusotoksen laatat tässä ajossa [z, sarake, rivi]. */
@@ -2730,6 +2738,19 @@ if (DELTA) {
     marginaaliPx: DELTA_MARGINAALI_PX,
     tarkistus: DELTA_TARKISTUS,
   });
+  if (DELTA_LAHDE_LUETTELO) {
+    const lahdeLuettelo = JSON.parse(readFileSync(DELTA_LAHDE_LUETTELO, 'utf8'));
+    if (lahdeLuettelo.versio !== DELTA_LAHDE) {
+      console.error(`--delta-lahde-luettelo ${DELTA_LAHDE_LUETTELO} kuvaa versiota ${lahdeLuettelo.versio}, ei ${DELTA_LAHDE}.`);
+      process.exit(2);
+    }
+    DELTA_KETJU = ketjuDelta({
+      tasot: DELTA_SUUNNITELMA.tasot.map((t) => ({ taso: t.z, sarakkeita: t.sarakkeita, piirra: t.piirra })),
+      lahdeNimi: DELTA_LAHDE, lahdeDelta: lahdeLuettelo.delta ?? null, uusiNimi: VERSIO,
+    });
+    console.log(`  delta-ketju     perus ${DELTA_KETJU.delta.perus}: muuttuneet ${DELTA_KETJU.muuttuneita}, `
+      + `lähteestä perittyjä ${DELTA_KETJU.perityt.length}`);
+  }
   const perTaso = new Map(DELTA_SUUNNITELMA.tasot.map((t) => [t.z, t]));
   lohkotKorkeudelle = new Map(lohkot);
   const jaljelle = [];
@@ -2870,6 +2891,9 @@ if (lippu('vain-lista')) {
         marginaaliPx: DELTA_MARGINAALI_PX,
         rannikonHarvennus: RANNIKON_HARVENNUS,
         tiiviste: DELTA_SUUNNITELMA.tiiviste,
+        // Ketju (ks. DELTA_KETJU): perityt haetaan lähteestä uuteen versioon.
+        ...(DELTA_KETJU ? { perus: DELTA_KETJU.delta.perus, perityt: DELTA_KETJU.perityt,
+          muuttuneita: DELTA_KETJU.muuttuneita } : {}),
       },
     } : {}),
     laatat: (DELTA
@@ -5033,6 +5057,13 @@ function teeLuettelo() {
     tiiviste: DELTA_SUUNNITELMA.tiiviste,
     piirretty: Object.fromEntries(DELTA_SUUNNITELMA.tasot.map((t) => [t.z, tasonLuvut(t).piirretaan])),
     tarkistettu: Object.fromEntries(DELTA_SUUNNITELMA.tasot.map((t) => [t.z, tasonLuvut(t).tarkistus])),
+    /*
+     * KETJU SYVYYS 1 ILMAN PALVELINKOPIOTA (KS 30.11.2026, S-34; tools/vie-delta.mjs
+     * ketjuDelta): peli lukee perus/muuttuneet (js/laattapyramidi.js kerroksenVersio),
+     * eikä muuttumattomia kopioida uuteen versioon. Perityt (lähteen muuttuneet, joita
+     * ei nyt piirretä) haetaan lähteestä ja viedään (polttoskripti).
+     */
+    ...(DELTA_KETJU ? { perus: DELTA_KETJU.delta.perus, muuttuneet: DELTA_KETJU.delta.muuttuneet } : {}),
   } : undefined,
   lahteet: [
     'Natural Earth 10m (Kelso & Patterson) — public domain',

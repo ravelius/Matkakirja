@@ -28,6 +28,7 @@
 import { spawnSync } from 'node:child_process';
 import { writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { deltanKansio } from '../js/deltasarja.js';
 
 const TAMA = fileURLToPath(import.meta.url);
 if (process.argv[1] === TAMA && !process.env.NODE_USE_ENV_PROXY
@@ -114,7 +115,8 @@ async function paa() {
   let meri = null;
   for (let tx = 0; tx < taso.sarakkeita; tx += 1) {
     for (let ty = 0; ty < taso.riveja; ty += 1) {
-      const kerrokset = [`${luettelo.versio}/z${z}/${tx}/${ty}.webp`];
+      // Deltasarja (KS 30.11.2026, S-34): muuttumaton pohjalaatta perussarjan versiossa.
+      const kerrokset = [`${deltanKansio(luettelo.delta, luettelo.versio, z, tx, ty, taso.sarakkeita)}/z${z}/${tx}/${ty}.webp`];
       if (viivaversio) kerrokset.push(`${viivaversio}/viivat/z${z}/${tx}/${ty}.webp`);
       for (const [k, polku] of kerrokset.entries()) {
         const tavut = await noudaLaatta(`${JULKINEN_JUURI}julisteet/pyramidi/${polku}`);

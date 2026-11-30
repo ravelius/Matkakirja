@@ -19,10 +19,18 @@
 // kovalinkit muuttuneista laatoista samaan polkumuotoon (--taso-z: pyramidin "z<taso>"),
 // ja se viedään `aws s3 sync lavastus s3://…/<uusi>/` (tyhjä kohde: yksi LIST).
 // Taso, jossa muuttuneita on yli --kynnys-osuus, viedään kokonaan (kartta null).
+//
+// DELTA-POLTON VIENTI (KS 30.11.2026, S-34): ketjuDelta kokoaa delta-kentän piirretyistä
+// (tee-pallolaatat --delta, generoi-laattapyramidi --delta) ilman palvelinkopiota, ja
+//   node tools/vie-delta.mjs lavasta --luettelo <l.json | delta-lista.json#laatat> [--pallo] [--taso-z] --lavastus <k> <juuri>…
+//   node tools/vie-delta.mjs otos --listaus <list-objects-v2.json> --lista <delta-lista.json> <juuri>…
+//   node tools/vie-delta.mjs kuiva   --luettelo <l.json> [--pallo] [--perityt <delta.json>] <juuri>…
+// lavastavat vain luettelon muuttuneet / tulostavat "kirjoituksia: muuttuneet n + 1".
 import { createHash } from 'node:crypto';
 import { gzipSync, gunzipSync } from 'node:zlib';
 import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync, linkSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { laattaMuuttunut } from '../js/deltasarja.js';
 
 const LAATTA = /(?:^|\/)z?(\d+)\/(\d+)\/(\d+)\.(webp|jpg)$/;
 
@@ -94,6 +102,102 @@ export function vertaa(uudet, perusTiivisteet, perusNimi, sarakkeita, kynnys = 0
   return { delta: { perus: perusNimi, muuttuneet }, vietavat, tilasto };
 }
 
+/** Purettu bittikartta (Uint8Array) tai null (= koko taso uuden sarjan kansiossa). */
+function puraKartta(b64) {
+  return typeof b64 === 'string' ? new Uint8Array(Buffer.from(b64, 'base64')) : null;
+}
+const bitti = (b, i) => b !== null && i >> 3 < b.length && ((b[i >> 3] >> (i & 7)) & 1) === 1;
+
+/**
+ * KETJU SYVYYS 1 ILMAN PALVELINKOPIOTA (KS 30.11.2026; S-34, P-261130-17).
+ *
+ * Delta-poltto piirtää vain muuttuvat laatat. Ennen muuttumattomat
+ * kopioitiin palvelimella lähteestä uuteen kansioon (koko sarjan kopio);
+ * nyt uusi luettelo osoittaa niihin `delta`-kentällä:
+ *   perus      = lähteen `delta.perus`, jos lähde on itse delta, muuten lähde
+ *                (ketju ei koskaan syvene: perus on aina täysi sarja),
+ *   muuttuneet = piirretyt ∪ lähteen muuttuneet,
+ *   perityt    = lähteen muuttuneet, joita ei nyt piirretty: ne asuvat vain
+ *                lähteen kansiossa, joten ne haetaan (GET) ja viedään uuteen.
+ * Lähteen taso, jonka kartta on null tai puuttuu (koko taso lähteen
+ * kansiossa), pysyy kokonaan uudessa kansiossa: muuttuneet null ja
+ * perityt = tason olemassa olevat laatat, joita ei piirretty.
+ *
+ * tasot: [{ taso, sarakkeita, piirra: 0/1-taulukko indeksillä rivi·sarakkeita+sarake,
+ *           olemassa?: tosi/epätosi-taulukko (oletus: kaikki; pallon alue: ehdolla) }]
+ * Palauttaa { delta: { perus, muuttuneet }, perityt: [[taso, sarake, rivi]], muuttuneita }.
+ */
+export function ketjuDelta({ tasot, lahdeNimi, lahdeDelta = null, uusiNimi = null }) {
+  if (!lahdeNimi) throw new Error('ketjuDelta: lähteen nimi puuttuu');
+  const lahdeOnDelta = typeof lahdeDelta?.perus === 'string' && lahdeDelta.perus !== '';
+  const perus = lahdeOnDelta ? lahdeDelta.perus : lahdeNimi;
+  if (uusiNimi && perus === uusiNimi) throw new Error(`ketjuDelta: perussarja ${perus} on sama kuin uusi sarja`);
+  const muuttuneet = {};
+  const perityt = [];
+  let muuttuneita = 0;
+  for (const t of [...tasot].sort((a, b) => a.taso - b.taso)) {
+    const N = t.piirra.length;
+    const on = (i) => !t.olemassa || Boolean(t.olemassa[i]);
+    if (lahdeOnDelta && typeof lahdeDelta.muuttuneet?.[t.taso] !== 'string') {
+      muuttuneet[t.taso] = null;
+      for (let i = 0; i < N; i += 1) {
+        if (!on(i)) continue;
+        muuttuneita += 1;
+        if (!t.piirra[i]) perityt.push([t.taso, i % t.sarakkeita, Math.floor(i / t.sarakkeita)]);
+      }
+      continue;
+    }
+    const lahdeB = lahdeOnDelta ? puraKartta(lahdeDelta.muuttuneet[t.taso]) : new Uint8Array(0);
+    const indeksit = [];
+    for (let i = 0; i < N; i += 1) {
+      if (t.piirra[i]) { indeksit.push(i); continue; }
+      if (bitti(lahdeB, i) && on(i)) {
+        indeksit.push(i);
+        perityt.push([t.taso, i % t.sarakkeita, Math.floor(i / t.sarakkeita)]);
+      }
+    }
+    muuttuneita += indeksit.length;
+    muuttuneet[t.taso] = kartta(indeksit.length ? indeksit[indeksit.length - 1] + 1 : 0, indeksit);
+  }
+  return { delta: { perus, muuttuneet }, perityt, muuttuneita };
+}
+
+/**
+ * Uuden sarjan kansioon kuuluvat laatat juurien alta luettelon `delta`-kentän
+ * mukaan (js/deltasarja.js laattaMuuttunut): vain niille kirjoitus ämpäriin.
+ */
+export function muuttuneetLaatat(laatat, delta, sarakkeita) {
+  return [...laatat.values()].filter((l) => laattaMuuttunut(delta, l.taso, l.sarake, l.rivi, sarakkeita(l.taso)));
+}
+
+/**
+ * VIENNIN SUUNNITELMA (kuiva-ajo, ei verkkoa): kirjoitukset = muuttuneet
+ * laatat (piirretyt levyltä + perityt lähteestä) + 1 luettelo; ämpärin
+ * sisäisiä kopioita 0.
+ */
+export function vientisuunnitelma({ laatat, delta, sarakkeita, perityt = [] }) {
+  const levylta = muuttuneetLaatat(laatat, delta, sarakkeita);
+  const avaimet = new Set(levylta.map((l) => `${l.taso}/${l.sarake}/${l.rivi}`));
+  const lahteesta = perityt.filter(([t, s, r]) => !avaimet.has(`${t}/${s}/${r}`));
+  return { levylta, lahteesta, muuttuneita: levylta.length + lahteesta.length, kirjoituksia: levylta.length + lahteesta.length + 1, kopioita: 0 };
+}
+
+/** `aws s3api list-objects-v2` -tuloste (myös sivut peräkkäin): "taso/sarake/rivi" → ETag. */
+export function etagitListauksesta(teksti) {
+  const oliot = [];
+  try { oliot.push(JSON.parse(teksti)); } catch {
+    for (const pala of teksti.split(/(?<=\})\s*(?=\{)/)) oliot.push(JSON.parse(pala));
+  }
+  const ulos = new Map();
+  for (const o of oliot) {
+    for (const r of o.Contents ?? []) {
+      const m = LAATTA.exec(r.Key ?? '');
+      if (m) ulos.set(`${Number(m[1])}/${Number(m[2])}/${Number(m[3])}`, String(r.ETag ?? '').replace(/"/g, ''));
+    }
+  }
+  return ulos;
+}
+
 function lavasta(vietavat, lavastus, tasoZ) {
   for (const l of vietavat) {
     const kohde = join(lavastus, `${tasoZ ? 'z' : ''}${l.taso}`, String(l.sarake), `${l.rivi}.${l.paate}`);
@@ -135,8 +239,76 @@ if (process.argv[1] && import.meta.url === `file://${process.argv[1]}`) {
       console.log(`  z${t}: ${s.muuttuneita}/${s.laattoja} muuttunut${s.koko ? ' → koko taso' : ''}`);
     }
     console.log(`vietäviä ${vietavat.length}/${kaikki} (${(100 * vietavat.length / kaikki).toFixed(1)} %) → ${lavastus}; delta → ${ulos}`);
+  } else if (komento === 'lavasta' || komento === 'kuiva') {
+    // Luettelon delta-kentästä: lavasta = muuttuneet kovalinkkeinä vientikansioon,
+    // kuiva = kirjoitusten määrä ilman verkkoa (perityt delta-listan `perityt`-kentästä).
+    const luettelo = valinta('luettelo'); const lavastus = valinta('lavastus'); const lista = valinta('perityt');
+    const pallo = lippu('pallo'); const tasoZ = lippu('taso-z');
+    if (komento === 'kuiva' && !a.length && lista) {
+      // Ennen piirtoa (polttoskriptin vaihe 1c): suunnitelman luku delta-listasta.
+      // Pallon delta.json: kentät ylätasolla; pyramidin delta-lista: perus/perityt delta-kentässä.
+      const raaka = JSON.parse(readFileSync(lista, 'utf8'));
+      const d = { ...raaka, ...(raaka.delta?.perus ? raaka.delta : {}) };
+      if (!d.perus || d.muuttuneita === undefined) {
+        throw new Error(`${lista}: perus tai muuttuneita puuttuu (delta-lahde-luettelo antamatta?)`);
+      }
+      console.log(`perus ${d.perus}: piirrettäviä ${d.laatat?.length ?? 0}, lähteestä perittyjä ${d.perityt?.length ?? 0}`);
+      console.log(`kirjoituksia: muuttuneet ${d.muuttuneita} + 1`);
+      console.log('ämpärin sisäisiä kopioita: 0');
+      process.exit(0);
+    }
+    if (!luettelo || (komento === 'lavasta' && !lavastus) || !a.length) {
+      console.error(`Käyttö: ${komento} --luettelo <laatat.json|pyramidi.json> [--pallo] [--taso-z] `
+        + `${komento === 'lavasta' ? '--lavastus <k>' : '[--perityt <delta.json>]'} <juuri>…`);
+      process.exit(1);
+    }
+    if (komento === 'lavasta' && luettelo.endsWith('#laatat')) {
+      // Pyramidin shardi (luettelo kootaan vasta shardien jälkeen): delta-listan `laatat`
+      // = piirretyt muuttuneet; tarkistusotos on perussarjan laattoja eikä lähde.
+      const L = JSON.parse(readFileSync(luettelo.slice(0, -'#laatat'.length), 'utf8'));
+      const piirretyt = new Set((L.laatat ?? []).map(([z, x, y]) => `${z}/${x}/${y}`));
+      const vietavat = [...keraaLaatat(a).entries()].filter(([k]) => piirretyt.has(k)).map(([, l]) => l);
+      if (existsSync(lavastus) && readdirSync(lavastus).length) throw new Error(`lavastus ei ole tyhjä: ${lavastus}`);
+      lavasta(vietavat, lavastus, tasoZ);
+      console.log(`lavastettu ${vietavat.length} piirrettyä laattaa → ${lavastus}`);
+      process.exit(0);
+    }
+    const L = JSON.parse(readFileSync(luettelo, 'utf8'));
+    if (!L.delta?.perus) throw new Error(`${luettelo}: delta.perus puuttuu — luettelo ei ole deltasarja`);
+    const sarakkeet = pallo ? (t) => 2 ** t : (() => {
+      const m = new Map(L.tasot.map((t) => [t.z, t.sarakkeita]));
+      return (t) => { const s = m.get(t); if (!s) throw new Error(`taso ${t} puuttuu luettelosta`); return s; };
+    })();
+    const perityt = lista ? (JSON.parse(readFileSync(lista, 'utf8')).perityt ?? []) : [];
+    const s = vientisuunnitelma({ laatat: keraaLaatat(a), delta: L.delta, sarakkeita: sarakkeet, perityt });
+    if (komento === 'lavasta') {
+      if (existsSync(lavastus) && readdirSync(lavastus).length) throw new Error(`lavastus ei ole tyhjä: ${lavastus}`);
+      lavasta(s.levylta, lavastus, tasoZ);
+      console.log(`lavastettu ${s.levylta.length} muuttunutta laattaa → ${lavastus} (perus ${L.delta.perus})`);
+    } else {
+      console.log(`perus ${L.delta.perus}: levyltä ${s.levylta.length}, lähteestä perittyjä ${s.lahteesta.length}`);
+      console.log(`kirjoituksia: muuttuneet ${s.muuttuneita} + 1`);
+      console.log(`ämpärin sisäisiä kopioita: ${s.kopioita}`);
+    }
+  } else if (komento === 'otos') {
+    // Tarkistusotos (piirretty, mutta perussarjan laatta): levyn MD5 = lähteen listauksen ETag.
+    const listaus = valinta('listaus'); const lista = valinta('lista');
+    if (!listaus || !lista || !a.length) {
+      console.error('Käyttö: otos --listaus <list-objects-v2.json> --lista <delta.json> <juuri>…');
+      process.exit(1);
+    }
+    const etagit = etagitListauksesta(readFileSync(listaus, 'utf8'));
+    const laatat = keraaLaatat(a);
+    const otos = (JSON.parse(readFileSync(lista, 'utf8')).tarkistus ?? []).map(([z, x, y]) => `${z}/${x}/${y}`).filter((k) => laatat.has(k));
+    const erot = otos.filter((k) => etagit.get(k) !== createHash('md5').update(readFileSync(laatat.get(k).polku)).digest('hex'));
+    if (erot.length) {
+      console.error(`delta-otos: ${erot.length}/${otos.length} tarkistuslaattaa eroaa lähteestä (${erot.slice(0, 5).join(' ')}) — `
+        + 'muuttumattomat eivät ole perussarjan laattoja; ei vientiä');
+      process.exit(1);
+    }
+    console.log(`delta-otos: ${otos.length} tarkistuslaattaa = lähteen laatat`);
   } else {
-    console.error('Komento: tiivisteet | vertaa');
+    console.error('Komento: tiivisteet | vertaa | lavasta | kuiva | otos');
     process.exit(1);
   }
 }
