@@ -228,6 +228,7 @@
 | Pysäköidyt skootterit ja pyörät kadun varrella | PÄÄLLÄ | vapaisiin ruutuihin ja kalustekaistalle, kalusteiden ruutuverkoissa, renkaat maassa (PysakoidytKaksipyoraiset.cs, KartanElama.Kaksipyoraiset.cs) | kartanelama kaksipyoraiset 0\|1, oletus 1 | a97960fac | NUI | autot |
 | Ajavia autoja kaistalla kaupungin kortin välillä (Pariisi 30 m) | PÄÄLLÄ | kortin AutoValiM, PK:n välijakauma (KartanAutot.cs Lue) | kartanelama autotiheys 0\|1, oletus 1 | a97960fac | NUI | autot |
 | Ajavat skootterit ja pyörät autojen väleissä | KYTKIN | ei kuljettajia (KK 16.42); KaksipyoraisetAjossa.cs | kartanelama kaksipyoraiset ajavat 0\|1, oletus 0 | a97960fac | NUI | autot |
+| Pysäköidyt autot myös kävelyalueiden asuinkaduilla ilman pysäköintitietoa | PÄÄLLÄ | Rinnakkain ajopuolella alueella + 150 m; katunauhat.py Oletus | – | 325d8740b8 | KS | katunauhat, kavelyalueet |
 
 ## Puut ja kasvit
 
