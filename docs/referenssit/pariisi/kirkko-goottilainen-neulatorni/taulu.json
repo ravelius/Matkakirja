@@ -42,9 +42,21 @@
   ],
   "varit": [],
   "kuluma": [],
-  "sijoitus": [],
+  "sijoitus": [
+    {
+      "saanto": "Sainte-Clotilde: parvis Maurice-Druon, 7. kaupunginosa",
+      "lahde": "1 lähde: fr.wikipedia Basilique Sainte-Clotilde de Paris, johdanto: \"située parvis Maurice-Druon dans le 7e arrondissement de Paris\" (29.11.2026)"
+    }
+  ],
   "kuvat": [],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.858333,
+    "lon": 2.319167,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Basilique Sainte-Clotilde de Paris, koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
   "kortti": null,
   "ei_tiedeta": [],
   "hyvaksytty": null

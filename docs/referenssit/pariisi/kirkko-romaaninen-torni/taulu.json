@@ -42,9 +42,21 @@
   ],
   "varit": [],
   "kuluma": [],
-  "sijoitus": [],
+  "sijoitus": [
+    {
+      "saanto": "Saint-Germain-des-Prés: osoite 3 place Saint-Germain-des-Prés",
+      "lahde": "1 lähde: fr.wikipedia Abbaye de Saint-Germain-des-Prés, johdanto: \"située 3 place Saint-Germain-des-Prés\" (29.11.2026)"
+    }
+  ],
   "kuvat": [],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.853924,
+    "lon": 2.334538,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Abbaye de Saint-Germain-des-Prés, koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
   "kortti": null,
   "ei_tiedeta": [
     "Saint-Germain-des-Prés, torni: toista lähdettä 64 m:lle ei löytynyt (cityzeum n. 70 m)."

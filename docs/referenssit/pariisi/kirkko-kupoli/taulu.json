@@ -42,9 +42,21 @@
   ],
   "varit": [],
   "kuluma": [],
-  "sijoitus": [],
+  "sijoitus": [
+    {
+      "saanto": "Val-de-Grâce: place Alphonse-Laveran",
+      "lahde": "1 lähde: fr.wikipedia Église Notre-Dame du Val-de-Grâce, johdanto: \"place Alphonse-Laveran\" (29.11.2026)"
+    }
+  ],
   "kuvat": [],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.840542,
+    "lon": 2.341983,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Église Notre-Dame du Val-de-Grâce, koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
   "kortti": null,
   "ei_tiedeta": [
     "Val-de-Grâce: kupolin korkeudelle (40,28 m) ja halkaisijalle (19 m) ei riippumatonta toista lähdettä.",

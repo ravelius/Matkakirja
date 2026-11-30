@@ -78,9 +78,21 @@
   ],
   "varit": [],
   "kuluma": [],
-  "sijoitus": [],
+  "sijoitus": [
+    {
+      "saanto": "Pont Marie: Île Saint-Louisin ja quai de l'Hôtel-de-Villen välissä",
+      "lahde": "1 lähde: fr.wikipedia Pont Marie, johdanto: \"Il relie l'île Saint-Louis au quai de l'Hôtel-de-Ville\" (29.11.2026)"
+    }
+  ],
   "kuvat": [],
-  "pelipaikka": null,
+  "pelipaikka": {
+    "lat": 48.852778,
+    "lon": 2.3575,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Pont Marie, koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
   "kortti": null,
   "ei_tiedeta": [
     "Pont Marie: välipilarien leveys",

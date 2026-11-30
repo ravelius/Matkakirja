@@ -57,7 +57,12 @@
   ],
   "varit": [],
   "kuluma": [],
-  "sijoitus": [],
+  "sijoitus": [
+    {
+      "saanto": "Place de la Bastillella",
+      "lahde": "1 lähde: fr.wikipedia Colonne de Juillet, johdanto: \"élevée sur la place de la Bastille à Paris\" (29.11.2026)"
+    }
+  ],
   "kuvat": [],
   "pelipaikka": {
     "lat": 48.853165,
