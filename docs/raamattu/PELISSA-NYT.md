@@ -115,6 +115,7 @@
 | Kullan ja lasin auringon välke, joka sytyttää hehkun | PÄÄLLÄ | OhjelmaKohde.shader yli 1,0:n, vain filmin ollessa päällä (KuvaSaadotRivitVS.cs r. 34–40; koodin oletus 0) | kuva-oletukset.json kartta.kirkkaat 1 | 224.250 | VS | aineet |
 | Louvren pihan kolme sivua ja Rivolin puoli kolmiulotteisina: arkadit, syvät ikkunat frontonein, kaiteet | PÄÄLLÄ | samat julkisivuosat sivulohkon mitoin; OhjelmaKohdePariisiLouvre.cs r. 352–363 | – | 0522d43420 | NR | nahtavyysmallit |
 | Orsay, Louvre ja Sainte-Chapelle kirjaston kivellä, liuske- ja sinkkikatot, pölyinen lasi | PÄÄLLÄ | kohdetunniste pintalajissa; KirjastoPinnat OhjelmaKohdePariisiOpera.cs r. 184, OhjelmaKohde.shader KohdeKivi, KohdePinta | pinnat sillat, oletus 1 | 5d27a0a6f8 | NR | nahtavyysmallit |
+| Louvren ulkokehä kadulta: Flore, Grande Galerie porttikaarineen, Rivolin siipi ja Marsan kolmiulotteisina | PÄÄLLÄ | pihan julkisivuosat sivulohkon mitoin, kaksi omaa verkkoa; OhjelmaKohdePariisiLouvre.cs r. 348–383 | – | 0619aeb845 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
