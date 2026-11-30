@@ -139,6 +139,7 @@
 | Siltojen ja rantamuurin valumat, sillan raudan ruoste ja kannen ajourat | PÄÄLLÄ | OhjelmaKohde.shader SiltaKivi, SiltaPinta, AineAjourat | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
 | Kaupungin lähivesi liikkuu myös kameran levätessä | PÄÄLLÄ | Lahivesi.cs pitää kartan piirrossa pohja-animaationa (30 fps), kun EmaVettä on ruudun lähialueella | Lahivesi.Kaytossa, oletus true | 28087653bd | NS | elava-kerros |
 | Pont Royal: korikaaret, rengaskivet, porrastetut hatut, holvikivet, vesiraja, valumat, medaljonki, tulva-asteikot | PÄÄLLÄ | PS2–PS5; ikä kärkiväreinä kortista; segmenttikaari puuttuu (r. 95) | – | 224.266; 91f1a8f7c5 | KS, LAV, NR | sillat |
+| Laivat ja asuntoproomut joella | PÄÄLLÄ | todellisen kokoiset alukset väylällä siltojen aukkojen kautta, asuntoproomut muurin vieressä; Seine Grenelle–Pont Neuf, Thames; Jokialukset.cs | ui kartanelama jokialukset 1\|0\|tila, oletus 1 | d7bc0bfecd | PK | jokialukset |
 
 ## Kalusteet, kilvet ja liikkeet
 
