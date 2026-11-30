@@ -11,7 +11,7 @@ SÄÄNNÖT:
 6. Tehtävän TAULU-rivi → palautuksessa rinnakkaiskuva (valokuva | peli) ja vastaukset K1–K7; Tarkastaja vastaa K1–K9 itse, yksikin EI kohdissa K1–K6 = korjattava. [P-261123-64]
 7. Tarkistukset: `palautus.zsh` (TAULU-rivi, rinnakkaiskuva, vastaukset) ja `referenssi kattavuus`. [P-261123-64]
 8. Katuvertailu: sessio asettaa Panoramaxin (muualla vastaavan avoimen) katukuvan ja pelin iPad-kuvan samasta paikasta ja suunnasta rinnakkain ja listaa puuttuvat tärkein ensin; lista omistajalle ennen töitä. Street View vain ideointiin katsottavaksi (sääntö 2). [P-261130-20] [P-261130-21]
-9. Värisävy mitataan vähintään kolmesta avoimesta valokuvasta, aurinko ja varjo erikseen, ja lähteet kirjataan referenssitauluun; ei generoidusta kuvasta eikä Googlen kuvista. Ohje: suunnitelmat/20261130-tyylikirjasto.md luku 8 kohta 5. [P-261130-30]
+9. Värisävy mitataan vähintään kolmesta laadukkaasta valokuvasta, aurinko ja varjo erikseen, ja lähteet kirjataan referenssitauluun; ei generoidusta kuvasta eikä Googlen kuvista. Parhaat sävylähteet ovat mahdollisimman laadukkaat valokuvat ja elokuvien kuvat (elokuvakuva vain katsottavaksi, ei kuvageneraattorille, sääntö 4); heikon sävytoiston katukuva on vain paikan ja mittojen lähde. Ohje: suunnitelmat/20261130-tyylikirjasto.md luku 8 kohta 5. [P-261130-30] [P-261130-40]
 
 EI VIKA:
 - Rinnakkaiskuvan valo ja kulma eroavat valokuvasta; arvioidaan taulun kysymyksillä.
