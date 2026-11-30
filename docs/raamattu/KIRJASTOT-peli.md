@@ -19,3 +19,4 @@ Uusi toteutus nimeää rivin, jota se jatkaa; valmis sisältää vanhan toteutuk
 | muistin-siivous | Kartta/LentoKeruu, LentoKeruuPaatos, Kekoseuranta, VaraajaErittely | Lykkää roskien keruun lennon ajaksi, pakottaa keruun latausruudun alla, mittaa keruut ja varaajat | saapumis- ja matkalento | NS |
 | piirron-erittely | Kartta/PiirtoErittely | Koekorttelin piirtoajan erittely lajeittain ja laatutasoittain | – | KS |
 | sijoittelu | Linssit/Ydin/Elava/KatuSijoittelija, PyoratieTolpat + Linssit/Resources/Elava/sijoittelu-lajit.json + tyokalut/kaupunki/katu_sijoittelija.py | Kadun osien paikat yhdellä lajitaululla ja kyselyllä: kielletyt pinnat, kaistat, siirto, paikka talon seinän vieressä (laji 60 liikkeen pöytä) (KIRJASTOT.md täynnä) | – | KS |
+| pulun-nakyvyys | Peli/PulunNakyvyys | Milloin 3D-Pulu saa tulla kaupunkiin: vain pelaajan pyynnöstä (Pyynnot-lista); uusi pyyntö lisätään listaan | KavelyPulu, liike-esittely; kaikki kaupungit | NUI |

@@ -994,6 +994,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-35",
+   "nimi": "EI KUVA-AJOJA ENNEN JULKAISUA",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "30.11.2026",
+     "klo": "11.59",
+     "lahde": "P-261130-18",
+     "sanat": "Kyllä, jätetään (vastaus KK:n kysymykseen: Jätetäänkö kuva-ajot pois niin, että ennen julkaisua riittää käännös ja testit? Omistaja klo 11.55: mietin että onko ajojen kuvaaminen välttämätöntä? riittäisikö pelkkä käännös? ja sitten kun uusi versio julkaistaan niin sitten lopputuloksen voisi katsoa ipadin ajosta? voisiko se riittää? tässä vaiheessa ei haittaa jos jokin menee rikki.)",
+     "sha": "b3b8ab968a6328b5",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-30T09:59:50.986Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
