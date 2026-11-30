@@ -56,6 +56,7 @@
 | Maa ja autojen renkaat tarkalla paikalla myös mäessä | PÄÄLLÄ | kaavan maa piirretyn maan tasolle ja maalaattojen tarkkuus (5e089850f, 6303b6790 junassa); tapa TARKISTAMATTA | – | 224.266 | NS | maan-korkeus |
 | Nähtävyyden maa tasainen jalanjäljen alla | PÄÄLLÄ | tasot kohteen tiedoista, sama kaava kartalla ja CPU:lla (KohdeTasa.hlsl; Komennot.cs r. 1491 kommentti: keino 2 oletus) | ohjelmakohteet pohja nyt\|kartta\|tasoitus | TARKISTAMATTA | NS | maan-tasoitus |
 | Tien ja aukion pinta vaihtuu vain rajaa pitkin, pyörätielle oma pinta | TYÖN ALLA | 20261129-tien-pinta-vaihtuu-vain-rajaa-pitkin-ns (nyt aukion kiveys 4,5 m:n etäisyydestä ajoradasta, TEHTAVA.md) | – | – | NS | maa |
+| Maa läheltä lajeittain: asfaltti, reunakivi, kiveys, laatta, nurmi, hiekka, vesi; rajat suoria tai kaaria | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja lajipalan etäisyyskentästä (ElavaLaji.cs laji25) | valo maa 0\|1, oletus 1 | 435eac53b4 | NS, VS, KS | maa |
 
 ## Talot ja julkisivut
 
