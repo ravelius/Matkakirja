@@ -36,7 +36,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | grafiikan-tuotanto | Grafiikan tuotanto | PT | 3.0 kt | 12.11.2026 |
 | mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 12.11.2026 |
 | valo-ja-materiaalit | Valo ja materiaalit | VS | 3.0 kt | 28.11.2026 |
-| suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 29.11.2026 |
+| suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 30.11.2026 |
 | lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 3.0 kt | 12.11.2026 |
 | media-ja-ampari | Media ja ämpäri | JU | 3.0 kt | 30.11.2026 |
 | arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 3.0 kt | 29.11.2026 |
@@ -59,7 +59,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | pallo-google-versio | Pallon Google-versio | KS | 0.9 kt | 30.11.2026 |
 | noston-kuvat | Noston kuvat | NUI | 2.0 kt | 18.11.2026 |
 | ohjain | Ohjain | PK | 2.3 kt | 30.11.2026 |
-| referenssit | Referenssit | SK | 2.3 kt | 30.11.2026 |
+| referenssit | Referenssit | SK | 2.6 kt | 30.11.2026 |
 | kehittajatila | Kehittäjä- ja testaajatila | NS | 0.9 kt | 24.11.2026 |
 | kadun-ihmiset | Kadun ihmiset | NUI | 1.9 kt | 29.11.2026 |
 | roolin-paatosvalta | Roolin päätösvalta | KK | 1.6 kt | 27.11.2026 |
