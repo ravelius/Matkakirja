@@ -281,14 +281,14 @@ export const LIVIAN_VERSIOIDUT_AANET = Object.freeze({
   'iss-d-3': 'aanet/pulu/versiot/ca095f4d3132/pulu-ad4d6fcc55d7dd86e8ac/tasoitettu/livia-iss-d-3.mp3',
   'iss-d-4': 'aanet/pulu/versiot/5d65b85250a9/pulu-16f2c04e9e19bef41d64/tasoitettu/livia-iss-d-4.mp3',
   // Liike-esittelyt 29.11.2026 (P-261129-31), erä pulu-8566a9d9a10254f4772a.
-  'liike-leipomo-1': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-1.mp3',
-  'liike-leipomo-2': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-2.mp3',
-  'liike-leipomo-3': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-3.mp3',
-  'liike-leipomo-4': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-4.mp3',
-  'liike-kahvila-1': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-1.mp3',
-  'liike-kahvila-2': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-2.mp3',
-  'liike-kahvila-3': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-3.mp3',
-  'liike-kahvila-4': 'aanet/pulu/versiot/ffc320dd2591/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-4.mp3',
+  'liike-leipomo-1': 'aanet/pulu/versiot/942fe97e0ee4/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-1.mp3',
+  'liike-leipomo-2': 'aanet/pulu/versiot/942fe97e0ee4/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-2.mp3',
+  'liike-leipomo-3': 'aanet/pulu/versiot/942fe97e0ee4/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-3.mp3',
+  'liike-leipomo-4': 'aanet/pulu/versiot/942fe97e0ee4/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-leipomo-4.mp3',
+  'liike-kahvila-1': 'aanet/pulu/versiot/942fe97e0ee4/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-1.mp3',
+  'liike-kahvila-2': 'aanet/pulu/versiot/942fe97e0ee4/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-2.mp3',
+  'liike-kahvila-3': 'aanet/pulu/versiot/942fe97e0ee4/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-3.mp3',
+  'liike-kahvila-4': 'aanet/pulu/versiot/942fe97e0ee4/pulu-8566a9d9a10254f4772a/tasoitettu/livia-liike-kahvila-4.mp3',
 });
 
 /**
