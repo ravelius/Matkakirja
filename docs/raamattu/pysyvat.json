@@ -972,6 +972,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-34",
+   "nimi": "KARTTAVERSIO EI KOPIOI KOKO KARTTAA",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "30.11.2026",
+     "klo": "11.38",
+     "lahde": "P-261130-17",
+     "sanat": "hyvä ja tämä on todella tärkeää että tämä muutos pysyy voimassa aina, voitko varmistaa että se myös pysyy (vastaus KK:n selvitykseen Cloudflaren laskusta klo 11.29: uutta karttaversiota ei enää tehdä kopioimalla koko karttaa)",
+     "sha": "26390c5b8e096e66",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-30T09:38:40.851Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
