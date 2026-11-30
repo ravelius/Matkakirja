@@ -218,6 +218,9 @@
 | Seisovat kaupunkipyörät ja skootterit kallistuvat rinteen mukaan | PÄÄLLÄ | Yhteinen maan asento kaikelle maassa olevalle; sha 16418f6557 junassa | – | 224.267 | PK | kalusteet, maan-korkeus |
 | Varjo autojen alla | PÄÄLLÄ | pehmeä laikku auton mitoista samassa kosketusvarjojen piirrossa (KartanElama.Autot.cs, Kosketusvarjot.cs) | maassa kv nurkka 0\|1, oletus 1 | dab584bce8 | VS | kaupungin-valo |
 | Autot ajavat kaistalla vaihtelevin välein (ryhmiä ja aukkoja), pienin väli 8 m | PÄÄLLÄ | Linssit/Ydin/Elava/KartanAutot.cs (Valit, PieninValiM) | – | 3e7d9d97ee | PK | – |
+| Pysäköidyt skootterit ja pyörät kadun varrella | PÄÄLLÄ | vapaisiin ruutuihin ja kalustekaistalle, kalusteiden ruutuverkoissa, renkaat maassa (PysakoidytKaksipyoraiset.cs, KartanElama.Kaksipyoraiset.cs) | kartanelama kaksipyoraiset 0\|1, oletus 1 | a97960fac | NUI | autot |
+| Ajavia autoja kaistalla kaupungin kortin välillä (Pariisi 30 m) | PÄÄLLÄ | kortin AutoValiM, PK:n välijakauma (KartanAutot.cs Lue) | kartanelama autotiheys 0\|1, oletus 1 | a97960fac | NUI | autot |
+| Ajavat skootterit ja pyörät autojen väleissä | KYTKIN | ei kuljettajia (KK 16.42); KaksipyoraisetAjossa.cs | kartanelama kaksipyoraiset ajavat 0\|1, oletus 0 | a97960fac | NUI | autot |
 
 ## Puut ja kasvit
 
