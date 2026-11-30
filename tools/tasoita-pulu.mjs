@@ -14,9 +14,9 @@
  *   1. versioitu v4-äänite haetaan sellaisenaan (se ja raaka/-kopio jäävät
  *      ämpäriin koskemattomina — ALKUPERÄISET ÄÄNITIEDOSTOT SÄILYTETÄÄN AINA);
  *   2. kokonaisäänekkyys mitataan (loudnorm print_format=json) ja korjataan
- *      YHDELLÄ lineaarisella vahvistuksella kuten linssiluennoissa
+ *      lineaarisella vahvistuksella kuten linssiluennoissa
  *      (tools/generoi-linssiluennat.mjs) — ei dynaamista loudnormia, joka
- *      tasoittaisi puheen eläväisyyden; huiput rajataan limitterillä 0,97;
+ *      tasoittaisi puheen eläväisyyden; huiput rajataan limitterillä (PULU_LIMITTERI);
  *   3. tulos koodataan kerran 192 kbps:llä avaimeen …/tasoitettu/<nimi>, ja
  *      kuittisidottu .eleet.json kopioidaan viereen (ajat eivät muutu:
  *      vahvistus ei siirrä ääntä ajassa);
@@ -42,7 +42,12 @@ import { join } from 'node:path';
 import { LIVIAN_VERSIOIDUT_AANET } from '../js/liviapuhe.js';
 
 export const PULU_TASO_LUFS = -17.2;
-export const PULU_LIMITTERI = 0.97;
+/*
+ * TRUE PEAK ≤ −1 dBTP (kortti aaniluvat-ja-aaniportti 9; KK 30.11.2026 klo 13.31). Vanha limitteri 0,97 päästi huiput
+ * −0,1 dBTP:hen, ja alimiterin oletus level=true nosti tulosta vielä 1/limit. Nyt limitteri toimii nelinkertaisella
+ * näytteenottotaajuudella ilman automaattista tasonnostoa, ja limitteriin hävinnyt äänekkyys korvataan vahvistuksessa.
+ */
+export const PULU_LIMITTERI = 0.84;
 export const PULU_TASOITUS_BITTIVIRTA = '192k';
 /** eleven_v4-erät (tools/generoi-pulu.mjs, 28.9.2026). */
 export const V4_ERAT = Object.freeze([
@@ -86,7 +91,12 @@ async function main() {
   const kuiva = argv.includes('--kuiva');
   const eraIndeksi = argv.indexOf('--era');
   const era = eraIndeksi >= 0 ? argv[eraIndeksi + 1] : null;
-  const pyydetyt = argv.filter((a, i) => !a.startsWith('--') && i !== eraIndeksi + 1);
+  // --versio <12 hex>: uusinta kirjoitetaan uuteen versiokansioon, vanhaa tasoitettua ei ylikirjoiteta.
+  const versioIndeksi = argv.indexOf('--versio');
+  const versio = versioIndeksi >= 0 ? argv[versioIndeksi + 1] : null;
+  if (versio !== null && !/^[0-9a-f]{12}$/.test(versio ?? '')) throw new Error(`--versio: odotettiin 12 hex, saatiin ${versio}`);
+  const arvot = new Set([eraIndeksi, versioIndeksi].filter((i) => i >= 0).map((i) => i + 1));
+  const pyydetyt = argv.filter((a, i) => !a.startsWith('--') && !arvot.has(i));
   let rivit;
   if (era) {
     if (!/^pulu-[0-9a-f]{20}$/.test(era)) throw new Error(`--era: odotettiin pulu-<20 hex>, saatiin ${era}`);
@@ -114,11 +124,17 @@ async function main() {
     const kohde = join(kansio, `${nimi}.mp3`);
     writeFileSync(lahde, data);
     const ennen = mittaaLufs(lahde);
-    const vahvistus = Math.round((PULU_TASO_LUFS - ennen) * 100) / 100;
-    aja('ffmpeg', ['-y', '-v', 'error', '-i', lahde, '-af', `volume=${vahvistus}dB,alimiter=limit=${PULU_LIMITTERI}`,
-      '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', PULU_TASOITUS_BITTIVIRTA, kohde]);
-    const jalkeen = mittaaLufs(kohde);
-    const uusi = tasoitettuAvain(avain);
+    let vahvistus = Math.round((PULU_TASO_LUFS - ennen) * 100) / 100;
+    let jalkeen;
+    for (let kierros = 0; kierros < 4; kierros += 1) {
+      aja('ffmpeg', ['-y', '-v', 'error', '-i', lahde, '-af',
+        `volume=${vahvistus}dB,aresample=176400,alimiter=limit=${PULU_LIMITTERI}:level=false,aresample=44100`,
+        '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', PULU_TASOITUS_BITTIVIRTA, kohde]);
+      jalkeen = mittaaLufs(kohde);
+      if (Math.abs(PULU_TASO_LUFS - jalkeen) <= 0.1) break;
+      if (kierros < 3) vahvistus = Math.round((vahvistus + PULU_TASO_LUFS - jalkeen) * 100) / 100;
+    }
+    const uusi = tasoitettuAvain(versio ? avain.replace(/\/versiot\/[0-9a-f]{12}\//, `/versiot/${versio}/`) : avain);
     const rivi = { nimi, lahde: avain, lahdeSha256: sha(data), lufsEnnen: ennen, vahvistusDb: vahvistus, lufsJalkeen: jalkeen, kohde: uusi, kohdeSha256: sha(readFileSync(kohde)) };
     kuitti.rivit.push(rivi);
     console.log(`${nimi}: ${ennen.toFixed(1)} → ${jalkeen.toFixed(1)} LUFS (${vahvistus >= 0 ? '+' : ''}${vahvistus} dB) → ${uusi}`);
