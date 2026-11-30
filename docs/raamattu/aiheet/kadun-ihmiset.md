@@ -10,6 +10,7 @@ SÄÄNNÖT:
 5. Kävely: vilkas ajorata vain suojatieltä tai lasketusta ylityspaikasta, hiljainen katu vapaa; näkyvä este pysäyttää, näkymätön ei koskaan; lähellä kävely, kaukana kevyt juoksu. Vilkas = pelin autojen tieluokat trunk–tertiary, ei paikkaluokka bulevardi; testi vertaa luokat. [P-261124-15] [P-261124-16]
 6. Autot: ensin oikean auton muoto (mittataulu), sitten pinta ja varjo. Autot eivät kulje säännönmukaisin välein: välit vaihtelevat. [P-261129-12] [P-261129-17] [P-261129-35]
 7. Kävelyssä näkyy kerralla 1–2 kävelijää, mieluummin kaukana; puistoissa penkeillä 2 + 1 istujaa. Kaukaiset autot eivät piirry puiden tai talojen päälle. [P-261130-7]
+8. Kahvilan edustan pöydissä istuu ihmisiä, mutta yksi pöytä on aina vapaana, jotta Pulu voi lentää siihen. Pöydillä ja tuoleilla on varjot. [P-261130-10]
 
 EI VIKA:
 - Ei vielä merkittyjä.
