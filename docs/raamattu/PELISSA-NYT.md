@@ -135,6 +135,7 @@
 | Vastarannan muurin kylki maalattuna kauempaa | PÄÄLLÄ | veden pikseli kivimuurin kyljeksi (ElavaMaa.cs r. 89 RantaMuuri = true) | valo maa ranta 2 | 224.229 | VS | maa |
 | Siltojen lyhdyt vedessä joki alas -tilassa | TARKISTAMATTA | PS2 JATKO 1; korjaus b30b66fa51 ei ollut junassa 28.11. (A-luvun9 r. 57); nykytila TARKISTAMATTA | – | – | KS | sillat |
 | Siltojen ja rantamuurin valumat, sillan raudan ruoste ja kannen ajourat | PÄÄLLÄ | OhjelmaKohde.shader SiltaKivi, SiltaPinta, AineAjourat | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
+| Kaupungin lähivesi liikkuu myös kameran levätessä | PÄÄLLÄ | Lahivesi.cs pitää kartan piirrossa pohja-animaationa (30 fps), kun EmaVettä on ruudun lähialueella | Lahivesi.Kaytossa, oletus true | 28087653bd | NS | elava-kerros |
 
 ## Kalusteet, kilvet ja liikkeet
 
