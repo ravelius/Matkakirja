@@ -56,7 +56,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | agentit-ja-komennot | Agentit ja komennot | PT | 3.0 kt | 12.11.2026 |
 | latausruutu | Latausruutu | NUI | 2.5 kt | 18.11.2026 |
 | kaupungin-pohja | Kaupungin pohja | KS | 3.0 kt | 29.11.2026 |
-| pallo-google-versio | Pallon Google-versio | KS | 0.8 kt | 18.11.2026 |
+| pallo-google-versio | Pallon Google-versio | KS | 0.9 kt | 30.11.2026 |
 | noston-kuvat | Noston kuvat | NUI | 2.0 kt | 18.11.2026 |
 | ohjain | Ohjain | PK | 2.3 kt | 30.11.2026 |
 | referenssit | Referenssit | SK | 2.1 kt | 30.11.2026 |
