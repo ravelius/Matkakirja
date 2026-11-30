@@ -1,4 +1,4 @@
-# tyolista-ja-karjet · vastuu KK · tarkistettu 29.11.2026
+# tyolista-ja-karjet · vastuu KK · tarkistettu 30.11.2026
 
 TAVOITE: Pelaaja saa valmiita kokonaisuuksia, koska työ keskittyy harvaan asiaan kerrallaan. Mikään pyyntö ei katoa.
 
@@ -7,7 +7,7 @@ SÄÄNNÖT:
 2. KK:n tehtävät ovat työlistassa omina riveinään. KK lukee listan nollauksen jälkeen ja ennen tilannekertomusta. [R-7.4]
 3. Suunnitelman osat ovat omina riveinään (ei koontirivejä). Rivillä on tekijä, paikka jonossa ja kärki; tekijällä on enintään yksi työn alla oleva rivi, ja omistajaa odottava este alkaa sanalla SINÄ. [P-261110-9]
 4. Uusi pyyntö riviksi samalla vuorolla; iso muutospyyntö odottaa KK:n suunnitelmaa. Isoin työ ensin; pienet viat nippuna sen jälkeen (pienet-viat.md); omistajan vikahavaintokin saa odottaa. [P-261110-9] [R-7.48] [P-261129-22] [P-261129-34]
-5. Kärjen ulkopuolinen työ alkaa vain omistajan sanalla ohi jonon, ja kärjet vaihtaa vain omistaja. Kärkeen vain tulkinnan kautta kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. Nyt vain Pariisin 3D:tä, kunnes omistaja sanoo toisin. [R-7.49] [P-261105-7] [P-261125-28] Omistajan vikojen jälkeen ensin tehosteet: utu, reunat, heijastukset, lika, kuluma, kulmavarjot. [P-261129-20] [P-261129-21] [P-261129-23]
+5. Kärjen ulkopuolinen työ alkaa vain omistajan sanalla ohi jonon, ja kärjet vaihtaa vain omistaja. Kärkeen vain tulkinnan kautta kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. Nyt vain grafiikka ja Pariisin hionta; muu odottaa. [R-7.49] [P-261125-28] [P-261130-26] Omistajan vikojen jälkeen ensin tehosteet: utu, reunat, heijastukset, lika, kuluma, kulmavarjot. [P-261129-20] [P-261129-21] [P-261129-23]
 6. Tauolla olevaan tai peruttuun projektiin ei tehdä uutta erää ilman omistajan sanaa. [R-2.200]
 7. Rivi on valmis, kun työ on asennettavissa versiossa, versio kirjataan riville ja KK tarkistaa rivin. [P-261110-9] [P-261129-38]
 8. Valmiin, estyneen tai ajoa odottavan työn jälkeen rooli jatkaa samassa vuorossa seuraavalla rivillään. Tyhjästä jonosta rivi KK:lle heti; roolilla on aina kaksi tehtävää kerralla (työn alla ja seuraava lähetettynä), vain iso tai peliä estävä vika väliin heti. [R-7.40] [P-261114-12] [P-261129-4]
