@@ -252,6 +252,7 @@
 | Kävelyn kohde ei katoa: reunalappu metreineen ruudun reunalla ja ei pääsyä -värähdys | TYÖN ALLA | 20261129-kavelyn-kohde-reunalappu-ja-ei-paasya-nui (vain TEHTAVA.md; alkaa IH3:n jälkeen) | – | – | NUI | kävely |
 | Pitkä matka katuverkkoa pitkin ja Lentoon-nappi välähtää yli 300 m:n matkalla | TEKEMÄTTÄ | KV12 (PK + NS) suunnitelmassa 20261124-kavely-vapaasti-ja-reitit.md r. 17, 208, 298; git grep "KV12" koodissa 0 | – | – | PK, NS | kävely |
 | Kävelykunto-raportti kaupungeittain | TEKEMÄTTÄ | KV14 (KS + JU) suunnitelmassa r. 223, 310 | – | – | KS, JU | – |
+| Napautus joen taakse tai korttelien päähän vie kävelijän katuja ja siltaa pitkin perille (enintään 500 m reittiä) | PÄÄLLÄ | Katuverkko katunauhapaketista taustasäikeessä ja A*; Linssit/Ydin/Kavely/KatuVerkko.cs, Kavelija.cs | kulkukartta kauko 0\|1, oletus 1 | 841bee2195 | PK | kävely |
 
 ## Lento ja saapuminen
 
