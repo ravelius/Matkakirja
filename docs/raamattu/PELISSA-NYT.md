@@ -324,3 +324,4 @@
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
 | Noston zoom-napit piilossa maassa kävellessä, näkyvät nostossa ilmassa | PÄÄLLÄ | NostonZoomPino.cs, NostonZoomNapit.cs | – | d750d6617b | NUI | – |
+| Aloitusnäkymässä ei äänipainiketta; äänet oletuksena päällä | PÄÄLLÄ | nappi poistettu portilta, äänimaisema asetuksen mukaan (Aloitusnakyma.cs, Asetukset Kytkin.Aanimaisema) | asetukset Äänimaisema, oletus päällä | 2222f6259 | NUI | – |
