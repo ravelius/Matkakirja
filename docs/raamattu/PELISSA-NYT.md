@@ -20,6 +20,7 @@
 | Unityn oma aurinkovarjo (päävalon varjokartta) | KYTKIN | URP:n varjot pois, auto = vain kun maamerkki ruudulla (LampoSaadot.cs r. 17 ja 37–43); kadun varjo tulee omasta kartasta | varjot pois\|auto\|paalle, oletus pois | – | VS | – |
 | Illan valo: himmeä viileä valo, varjot häipyvät | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | kaupungin-valo |
 | Talojen ja kalusteiden varjot kadulla | PÄÄLLÄ | syvyyskartta auringosta 100 m kävelijän ympäriltä; heittäjät talot ja katukalusteet (pöydät, tuolit, penkit, lyhdyt) ≤ 46 m (KatuVarjoKartta.cs) | valo katuvarjo kartta, kalusteet-0\|1, oletus 1 | ebc45e7104 | VS | kaupungin-valo |
+| Talojen varjon reuna kadulla sileänä viivana | PÄÄLLÄ | rajan paikka etäisyyskartasta tekseliä tarkemmin, nurkat terävinä, kaikki kaupungit ja lukijat (KatuVarjo.hlsl r. 138, KatuVarjoSiluetti.shader) | valo katuvarjo kartta reuna-0\|reuna-1, oletus 1 | 6749465dbf | VS | kaupungin-valo |
 
 ## Taivas, utu ja kuva
 
@@ -107,6 +108,7 @@
 | Musteääriviiva nähtävyyksille kaukaa | PÄÄLLÄ | Nahtavyysalue.cs r. 2813 (_AariviivaPois 0) | aariviiva 0\|1, oletus 1 | ennen 224.226 | VS | nahtavyysmallit |
 | Musteviiva 1:1-koodimalleille | KYTKIN | globaali _KoodiViiva 0 (Komennot.cs r. 1432) | koodiviiva 0\|1, oletus 0 | – | VS | nahtavyysmallit |
 | Kullan ja lasin auringon välke, joka sytyttää hehkun | PÄÄLLÄ | OhjelmaKohde.shader yli 1,0:n, vain filmin ollessa päällä (KuvaSaadotRivitVS.cs r. 34–40; koodin oletus 0) | kuva-oletukset.json kartta.kirkkaat 1 | 224.250 | VS | aineet |
+| Louvren pihan kolme sivua ja Rivolin puoli kolmiulotteisina: arkadit, syvät ikkunat frontonein, kaiteet | PÄÄLLÄ | samat julkisivuosat sivulohkon mitoin; OhjelmaKohdePariisiLouvre.cs r. 352–363 | – | 0522d43420 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
@@ -138,13 +140,14 @@
 | Siltojen ja rantamuurin valumat, sillan raudan ruoste ja kannen ajourat | PÄÄLLÄ | OhjelmaKohde.shader SiltaKivi, SiltaPinta, AineAjourat | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
 | Kaupungin lähivesi liikkuu myös kameran levätessä | PÄÄLLÄ | Lahivesi.cs pitää kartan piirrossa pohja-animaationa (30 fps), kun EmaVettä on ruudun lähialueella | Lahivesi.Kaytossa, oletus true | 28087653bd | NS | elava-kerros |
 | Pont Royal: korikaaret, rengaskivet, porrastetut hatut, holvikivet, vesiraja, valumat, medaljonki, tulva-asteikot | PÄÄLLÄ | PS2–PS5; ikä kärkiväreinä kortista; segmenttikaari puuttuu (r. 95) | – | 224.266; 91f1a8f7c5 | KS, LAV, NR | sillat |
+| Laivat ja asuntoproomut joella | PÄÄLLÄ | todellisen kokoiset alukset väylällä siltojen aukkojen kautta, asuntoproomut muurin vieressä; Seine Grenelle–Pont Neuf, Thames; Jokialukset.cs | ui kartanelama jokialukset 1\|0\|tila, oletus 1 | d7bc0bfecd | PK | jokialukset |
 
 ## Kalusteet, kilvet ja liikkeet
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
 | Katulyhdyt, penkit ja pollarit kadun varrella | PÄÄLLÄ | Kalustepaketin pisteet lähikehässä, L1-osat kaupungin kortista (Pariisi vihreä lyhty ja penkki); KartanElama.Kalusteet.cs r. 1–33 | ui kartanelama kalusteet 1\|0, oletus 1 (r. 33) | 224.206; Pariisi 224.209 | NUI, KS, LAV | kalusteet |
-| Liikennevalot risteyksissä | PÄÄLLÄ | Sama kalustekerros, L1 Liikennevalo (kolme valoa lippoineen), pariisilainen malli; KartanKalusteet.cs laji Valo (r. 36) | ui kartanelama kalusteet, oletus 1 | 224.206; pariisilainen malli 224.210 | NUI, LAV | kalusteet |
+| Liikennevalot risteyksissä | PÄÄLLÄ | L1 Liikennevalo; vaihtuvat: vastakkaiset suunnat vuorotellen, keltainen välissä, jakso 50 s (LiikennevaloVaihe.cs r. 18), linssit hehkuvat lähiversiossa | ui kartanelama ky7 1\|0, oletus 1 | 5336c0abeb | NUI, LAV | kalusteet |
 | Valurauta ja puu lyhdyissä, penkeissä ja mainostolpissa läheltä | PÄÄLLÄ | Kirjaston kuvapinnat, raudassa kuluma; KalustePinnat.cs r. 1–3; Pariisin rivillä "pinnat" (kaupungit.json r. 14) | pinnat kalusteet 0\|1\|loki, oletus 1 "pinnat"-kaupungissa | 224.249 | VS | kalusteet, ainekirjasto |
 | Morris-pylväät (kerma julistepinta, tummanvihreä kupu) | PÄÄLLÄ | KAL1 7 → MorrisPylvas, arkki katuosa-morris-pylvas.json (lohkoinen kupu, uurrettu sokkeli); tiheyssääntö, pariisi.json | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | fb49762f21 | KS, LAV, NUI | kalusteet |
 | Julisteet mainostolpissa (Carmen, Le Chat Noir ym. 10 kpl) | PÄÄLLÄ | Julistearkki ladataan kerran, kun kalustepinnat ovat päällä (StreamingAssets/julisteet); KalustePinnat.cs r. 3 | pinnat kalusteet, oletus 1 Pariisissa | 224.249 | NUI, SK | kalusteet |
@@ -175,6 +178,7 @@
 | Käymälät | PÄÄLLÄ | KAL1 37 → Kaymala, arkki katuosa-kaymala.json (lieriö, kupera katto); pariisi.json | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | fb49762f21 | LAV, KS | kalusteet |
 | Liikkeen kyltissä lajin sana, markiisi lajin värissä, apteekin risti, suljetulla rullakaihdin | PÄÄLLÄ | OSM-lajista, arkki liikejulkisivu.json, kieli paketin metasta, 35 m; LahiTaloSaanto.cs LiikeJulkisivu | liikkeet julkisivu 0\|1, oletus 1 | 0e27964556 | LAV | kalusteet |
 | Kadun osat omilla paikoillaan, metron kaide jalkakäytävällä | PÄÄLLÄ | lajitaulun kysely paketissa ja pelissä, Pariisi; metron säde mallista (sijoittelu-lajit.json) | – | 6900b479bf | KS | sijoittelu |
+| Kalusteet tarkentuvat lähestyessä | PÄÄLLÄ | Alle 25 m lähiversio instansseittain, 25–28 m dither, kauempana 64 m:n ruutuverkot taustasäikeessä; KartanElama.Kalusteet.cs r. 812 | ui kartanelama ky7 1\|0, oletus 1 | 5336c0abeb | NUI | kalusteet |
 
 ## Ihmiset
 
@@ -208,7 +212,7 @@
 | Autot väistyvät kadonneen rakennuksen jalanjäljeltä ja nimen tai merkin alta | PÄÄLLÄ | Lisävara jalanjäljen ympärillä puoli auton pituutta, nimen tai 3D-merkin ruutulaatikkoon osuva auto pois; KartanElama.Autot.cs r. 8, 30 | – | TARKISTAMATTA | NUI | elama |
 | Taivas ja katu heijastuvat autojen maalissa ja laseissa | PÄÄLLÄ (versiorivi "Kesken") | Pieni heijastuskuutio silmän korkeudelta (taivas ja talot), vain kävellessä; Kartta/KatuHeijastus.cs r. 1–6 | kytkin oletus 1 (KatuHeijastus.cs r. 72; 0 = ei piirtoa) | 224.265 | VS | kaupungin-valo |
 | Auton heijastus läheltä puhtaaksi | PÄÄLLÄ | maali lukee kuution tason 4,6 ja lasi 4,0, normaali pyöristetty (KatuHeijastus.hlsl KatuHeijAuto, KatuHeijPyorista) | heijastus 0\|1\|tila, oletus 1 | 2dc781bd9c | VS | katuheijastus |
-| Pysäköidyt autot kadun varrella | TEKEMÄTTÄ | git grep "pysäköi\|parkki" KartanAutot*.cs = 0; pysäköintikaistat näkyvät vain maalauksena (OSA 1) | – | – | – | elama |
+| Pysäköidyt autot kadun varrella | PÄÄLLÄ | Maalattujen ruutujen keskelle ajosuuntaan (sama lasku kuin maalaus), täyttö 0,7, vain läheltä; PysakoidytAutot.cs r. 93, KartanElama.Pysakoidyt.cs r. 24 | ui kartanelama pysakoidyt 1\|0, oletus 1 | 5336c0abeb | NUI | autot |
 | Raitiovaunut | POIS | Poistettu omistajan sanalla 7.11.2026 klo 16.43 (KartanElama.Autot.cs r. 3); P-tunnusta ei rivillä | – | – | NS | elama |
 | Kaksipyöräiset liikenteessä (pyöräilijät, skootterit ajossa) | TEKEMÄTTÄ | Koodissa vain seisovat pyörät telineissä ja skootteririvit kalusteina (OhjelmaKohdeKalusteKoodit.cs r. 4, 95–100) | – | – | – | kalusteet |
 | Seisovat kaupunkipyörät ja skootterit kallistuvat rinteen mukaan | PÄÄLLÄ | Yhteinen maan asento kaikelle maassa olevalle; sha 16418f6557 junassa | – | 224.267 | PK | kalusteet, maan-korkeus |
