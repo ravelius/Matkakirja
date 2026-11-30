@@ -13,7 +13,7 @@ SÄÄNNÖT:
 8. Joen vesi elää kävelytilassa ja alle 40 m:n lennossa; ilmakuvien vesi ennallaan, ei ostoja. Kokeessa kolme tilaa (nykyinen, oma aaltokenttä raketin meren koneella, Stylized Water 3.3.4 ilmaisena päivityksenä), omistaja valitsee videosta. Toteutus vasta ihmisten jälkeen. [P-261123-15] [P-261123-14] [P-261123-10]
 9. Kaikki maassa oleva (autot, pyörät, ihmiset, kalusteet, kamera) saa korkeuden ja kaltevuuden yhdestä yhteisestä osasta samasta piirretystä maasta; laji käyttää sitä luonteensa mukaan (auto ja pyörä kallistuvat tien mukana, ihminen ja tolppa pystyssä jalat maassa); pätee kaikkiin maaston muutoksiin kaikissa kaupungeissa. [P-261129-2] [P-261129-6]
 10. Pyörätie ja valotolppa eivät ole päällekkäin: tolppa ei seiso pyörätiellä eikä merkintä kulje tolpan kohdalta. [P-261129-3]
-11. Kahden pinnan raja (katu, jalkakäytävä, nurmi, vesi, aukio, varjo) on kaikkialla sileä viiva, kaari tai reunakivi; ruudukon portaita tai siksakkia ei näy miltään etäisyydeltä. [P-261130-3]
+11. Kahden pinnan raja (katu, jalkakäytävä, nurmi, vesi, aukio, varjo) on kaikkialla sileä viiva, kaari tai reunakivi; ruudukon portaita tai siksakkia ei näy miltään etäisyydeltä. [P-261130-3] [P-261130-4]
 
 EI VIKA:
 - Ei vielä merkittyjä.
