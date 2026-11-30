@@ -107,6 +107,7 @@
 | Musteääriviiva nähtävyyksille kaukaa | PÄÄLLÄ | Nahtavyysalue.cs r. 2813 (_AariviivaPois 0) | aariviiva 0\|1, oletus 1 | ennen 224.226 | VS | nahtavyysmallit |
 | Musteviiva 1:1-koodimalleille | KYTKIN | globaali _KoodiViiva 0 (Komennot.cs r. 1432) | koodiviiva 0\|1, oletus 0 | – | VS | nahtavyysmallit |
 | Kullan ja lasin auringon välke, joka sytyttää hehkun | PÄÄLLÄ | OhjelmaKohde.shader yli 1,0:n, vain filmin ollessa päällä (KuvaSaadotRivitVS.cs r. 34–40; koodin oletus 0) | kuva-oletukset.json kartta.kirkkaat 1 | 224.250 | VS | aineet |
+| Louvren pihan kolme sivua ja Rivolin puoli kolmiulotteisina: arkadit, syvät ikkunat frontonein, kaiteet | PÄÄLLÄ | samat julkisivuosat sivulohkon mitoin; OhjelmaKohdePariisiLouvre.cs r. 352–363 | – | 0522d43420 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
