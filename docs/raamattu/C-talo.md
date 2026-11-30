@@ -11,7 +11,7 @@ MITÄ TEHDÄÄN
 6. Työ alkaa vain kolmessa kärjessä (Kaupungit, Tekninen kunto, Juoksupeli) ja työlistan järjestyksessä; uusi pyyntö työlistaan KK:n antamaan paikkaan, kärkeen vain kiireellisenä [P-261123-50]. Kortti: tyolista-ja-karjet.
 7. Muutostyö ajatellaan ensin läpi ja rajataan: tiedostot, mitä ei tehdä, miltä valmis näyttää.
 8. Ennen uutta toteutusta katsotaan KIRJASTOT; portti estää muun (KIRJASTO-rivi). Uusi jatkaa nykyistä osaa, valmis sisältää vanhan poiston. Kortti: arkkitehtuuri-ja-kirjastot.
-9. Valmis tarkoittaa todennettua: kuva, loki tai testi tästä ajosta. Näkyvän työn KK katsoo julkaisun iPad-ajosta, erä kerrallaan. Kortti: valmiin-maaritelma.
+9. Palautus: virheetön käännös, vihreät testit, Shader error 0; ei kuva-ajoja. Näkyvän KK katsoo julkaisun iPad-ajosta. [P-261130-18] Kortti: valmiin-maaritelma.
 10. Muutokset kulkevat yhteen avoimeen junaan; lukitus ja TestFlight vain omistajan pyynnöstä. Kortti: juna-ja-julkaisu.
 
 MITEN KIRJATAAN
