@@ -250,8 +250,10 @@
 | Puut väistyvät kadonneen rakennuksen hologrammin tieltä ja palaavat | PÄÄLLÄ | Versiorivit; latvussääntö OhjelmaKohteet.Latvussaanto (Komennot.cs r. 1109–1112) | puut latvus 0\|1 (QA); oletus TARKISTAMATTA | 224.175 | NS | kadonnut-ihme |
 | Puut eivät kasva merkkirakennusten pohjien sisällä eivätkä liu'u niiden alle | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.201; Sacré-Cœur 224.242 | KS | puut |
 | Katupuut korkeina kävellessä: runko näkyy, latvus kattojen tasolla | PÄÄLLÄ | Lähikehässä katupuut lajin arkin mitoin (PuuPerheet.KatuMitat), kortti ja verkkopuu samat; kartta ennallaan | ui kartanelama puut lahi katu0\|katu1, oletus 1 | 21d7388d98 | NS | lahikeha, puut |
-| Puut lajeittain ja tuulessa | PÄÄLLÄ | 9 lajikorttia × 6 muunnelmaa, 3 tasoa 0–150 m, varjo valoläikkineen kadulle, tuuli 15–30 kuvaa/s; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | f81d862c20 | NUI | puukone |
+| Puut lajeittain ja tuulessa | PÄÄLLÄ | 9 lajikorttia × 6 muunnelmaa, 3 tasoa 0–150 m, varjo valoläikkineen kadulle, tuuli 15–30 kuvaa/s; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | 4e96a566d6 | NUI | puukone |
 | Pensasaidat lehtinä | PÄÄLLÄ | YMP1-pensasaidat puksipuun pensaina 0,9 m välein 60 m:n sisällä, vanha laatikko ytimenä TEE 13:een asti; KartanElama.Puukone.cs TEE 11 | ui kartanelama puukone 1\|0, oletus 1 | f81d862c20 | NUI | puukone |
+| Lähipuut verkkopuina kävellessä (oikea koko) | PÄÄLLÄ | Puukoneen lajimallit NS4:n mitoin, piiri lajeittain, kehän reunalla korttipuu; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | 4e96a566d6 | NUI | lahikeha, puukone |
+| Pensasaidat ja ruukkupuut lehtinä | PÄÄLLÄ | Pensasaidat puksipuuna 60 m:n sisällä (vanha laatikko pois 50 m), ruukkupuun latvus puksipuuna; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | 4e96a566d6 | NUI | puukone |
 
 ## Kävely ja kamera
 
