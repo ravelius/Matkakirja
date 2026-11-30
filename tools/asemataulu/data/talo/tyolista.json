@@ -2,6 +2,18 @@
  "kysymykset": [],
  "rivit": [
   {
+   "otsikko": "Karttaversio vain muuttuneet + kopioesto (KS)",
+   "teksti": "Uusi karttaversio (pallo ja maasto) kirjoittaa ämpäriin vain muuttuneet laatat ja yhden luettelon eikä kopioi muuttumattomia, ja jokainen repon koko sarjan kopio pysähtyy kopiovahtiin ilman omistajan P-tunnusta, joten S-34 pysyy voimassa koneellisesti.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "KS",
+   "jarj": 0,
+   "omistajalle": "Karttaversio vain muuttuneet + kopioesto",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1796038658725
+  },
+  {
    "otsikko": "NUI-pulu-pyynnosta Pulu kaupungissa vain pyynnöstä ja Pulun luenta heti isoisän perään (NUI)",
    "teksti": "Pelaaja näkee Pulun kaupungissa vain, kun hän pyytää siltä esittelyä, ja kuulee Pulun luennan heti isoisän luennan perään myös silloin, kun hän saapuu Tuileries'n puutarhaan kävellen.",
    "lisa": "",
@@ -74,16 +86,16 @@
    "otsikko": "Kaukaiset autot puiden ja talojen taakse (NS)",
    "teksti": "Kaukaiset autot eivät piirry puiden tai talojen päälle (kortti kadun-ihmiset 7, P-261130-7). Kansio 20261130-kaukaiset-autot-puiden-taakse-ns.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 4,
+   "tila": "tehty",
    "paketti": "KAARI",
    "tekija": "NS",
    "jarj": -59,
    "omistajalle": "Kaukaiset autot jäävät puiden taakse",
    "omistaja_vaihe": "kesken",
-   "tilanne": "30.11. 10.1x: Kesken: syvyyskaappaus korjattu haarassa 17f7af0063, mutta omistajan kuvassa myös sillan lyhdyt leijuvat: oikea syy sillan kannen korkeudessa selvityksessä\n\nAiempi: 30.11. 09.2x: 30.11. 09.2x: KK:n tehtävä valmis",
+   "tilanne": "30.11. 13.3x: PALAUTUS OK ns da57e69897 M 6/6 (M3: KK:N PÄÄTÖS 13.34, erän iPad-ajo)\n\nAiempi: 30.11. 10.1x: Kesken: syvyyskaappaus korjattu haarassa 17f7af0063, mutta omistajan kuvassa myös sillan lyhdyt leijuvat: oikea syy sillan kannen korkeudessa selvityksessä\n\nAiempi: 30.11. 09.2x: 30.11. 09.2x: KK:n tehtävä valmis",
    "pyynto": "P-261130-7",
-   "ts": 1796032902059
+   "ts": 1796038531167
   },
   {
    "otsikko": "Kahvilan pöytien ja tuolien varjot",
@@ -194,7 +206,7 @@
    "teksti": "Kadun ja jalkakäytävän pintojen raja on suora eikä siksakkia näy missään kohdassa Pariisia. Kuva docs/raportit/kaappaukset/omistaja-20261130/0828-kadun-reunan-siksakki.png. KK antaa tehtävän KS:lle tai NS:lle [KK 30.11. 08.28].",
    "lisa": "",
    "edistys": 1,
-   "tila": "työn alla",
+   "tila": "jonossa",
    "paketti": "KAARI",
    "tekija": "KS",
    "jarj": -1,
@@ -202,7 +214,7 @@
    "omistaja_vaihe": "kesken",
    "tilanne": "30.11. 08.4x: 30.11. 08.45: KS tekee (karttaseppa/raja-sileaksi); yhteinen osa + mittari [P-261130-3]\n\nAiempi: 30.11. 08.3x: 30.11. 08.36: korjaus yhteiseen osaan + pysyvä mittari [P-261130-3]; odottaa KK:n tehtävää\n\nAiempi: 30.11. 08.3x: 30.11. 08.3x: odottaa KK:n tehtävää",
    "pyynto": "P-261130-2",
-   "ts": 1796037502930
+   "ts": 1796038656986
   },
   {
    "otsikko": "PK2 Kaukoreitti katuja ja siltaa pitkin: katuverkko katunauhoista, reitti verkkoa pitkin … (PK)",
@@ -1352,24 +1364,26 @@
    "teksti": "Kuusi vakiopaikkaa: äänite ja taulukko, painot datassa (aanikartta-v1/pariisi.json).",
    "lisa": "suunnitelma K/suunnitelmat/20261128-roolien-isot-tyot-pariisin-3d.md luku 2 (KK 19.3x)",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "odottaa",
    "tekija": "ÄÄ",
    "karki": "Kaupungit",
    "jarj": 111,
-   "ts": 1795887395276,
-   "paketti": "Äänet ja musiikki"
+   "ts": 1796038712798,
+   "paketti": "Äänet ja musiikki",
+   "tilanne": "30.11. 13.38: odottaa [P-261130-26] (nyt vain grafiikka ja Pariisin hionta)"
   },
   {
    "otsikko": "AA1 Pariisin paikkaäänet peliin pelkällä datalla (ÄÄ)",
    "teksti": "paikka-aanet.json: Pariisille ≥ 12 riviä, äänite kolmesta paikasta, lisenssit.",
    "lisa": "suunnitelma K/suunnitelmat/20261128-roolien-isot-tyot-pariisin-3d.md luku 2 (KK 19.3x)",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "odottaa",
    "tekija": "ÄÄ",
    "karki": "Kaupungit",
    "jarj": 110,
-   "ts": 1795887395161,
-   "paketti": "Äänet ja musiikki"
+   "ts": 1796038712798,
+   "paketti": "Äänet ja musiikki",
+   "tilanne": "30.11. 13.38: odottaa [P-261130-26] (nyt vain grafiikka ja Pariisin hionta)"
   },
   {
    "otsikko": "SK3 Pariisin paikkaäänten lista lähteineen (SK)",
@@ -1450,8 +1464,8 @@
    "tekija": "JU",
    "karki": "Kaupungit",
    "jarj": 110,
-   "ts": 1795894552894,
-   "tilanne": "28.11. 21.3x: 28.11. 21.4x: portin T7-testidata kopiosta (KK 21.29 kohta 2) tehty, odottaa launchd-ajoa",
+   "ts": 1796038621916,
+   "tilanne": "30.11. 13.3x: 30.11. 13.4x: yöajo valmis (julkaisija-tyokalut/ju1/, jono-ju1-joka-yo.zsh PID 23826); ensimmäinen arkki 1.12. 02–05 → proto-3d/yoajo/2026-12-01/JU1/arkki-1000.png; valmis, kun KK on katsonut. Pont Royalin kamera arvaus.\n\nAiempi: 28.11. 21.3x: 28.11. 21.4x: portin T7-testidata kopiosta (KK 21.29 kohta 2) tehty, odottaa launchd-ajoa",
    "paketti": "Ajot, mittaus ja työtavat"
   },
   {
@@ -1615,13 +1629,13 @@
    "teksti": "Omistaja valitsee Pariisin sävyn kuvista; SR3 ja SR4 junaan kytkimen takana, sitten JU:n SR6b-arkki.",
    "lisa": "suunnitelma K/suunnitelmat/20261128-roolien-isot-tyot-pariisin-3d.md luku 2 (KK 19.3x)",
    "edistys": 1,
-   "tila": "työn alla",
+   "tila": "jonossa",
    "tekija": "NS",
    "karki": "Kaupungit",
    "jarj": -58,
-   "ts": 1796032902339,
+   "ts": 1796038531245,
    "paketti": "Pariisin 3D: valo, maa ja pinta",
-   "tilanne": "30.11. 12.0x: tehtävä lähti (20261130-kaukaiset-autot-puiden-taakse-ns)",
+   "tilanne": "30.11. 13.34 KK: NS:n seuraava iso työ K3:n ja leijuvien lyhtyjen palautuksen jälkeen; KK päivittää tehtävän yhdeksi (S-35)",
    "omistajalle": "Sävykoe loppuun",
    "omistaja_vaihe": "kesken"
   },
@@ -4795,12 +4809,13 @@
    "otsikko": "Pehmeysvahdin HYLÄTTY 'kartta.keskustaan siirtymä yli-katon': syy ja korjaus (NS)",
    "teksti": "Toistuu usean roolin ajoissa (KSLIIKP8, LAV, KR, VSKE4SARJA2, NSKV5T5): matkalennon kamera. Ensin selvitys: mikä siirtymä ja missä kohdassa lentoa; sitten korjaus tai vahdin raja perustellen. KK 25.11. 02.52 hcy.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 4,
+   "tila": "tehty",
    "tekija": "NS",
    "jarj": -57,
-   "ts": 1795959846823,
-   "paketti": "Ajot, mittaus ja työtavat"
+   "ts": 1796038377683,
+   "paketti": "Ajot, mittaus ja työtavat",
+   "tilanne": "30.11. 13.3x: PALAUTUS ns 55c7721265 / fe7ac4ac4d"
   },
   {
    "otsikko": "Saint-Merrin kirkon malli ja talopalan talo päällekkäin (NS)",
@@ -5958,13 +5973,14 @@
    "teksti": "KK:N PÄÄTÖS 12.40: lisenssi joka äänen sivulta, ääniportin kautta; tehtäväkansion tekee KK. Selvitys 20261124-paris-atlas-lahteet-ja-objaverse.md",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "odottaa",
    "tekija": "ÄÄ",
    "karki": "Kaupungit",
    "jarj": 100,
    "pyynto": "omistaja 24.11. 12.3x",
-   "ts": 1795517179367,
-   "paketti": "Äänet ja musiikki"
+   "ts": 1796038712798,
+   "paketti": "Äänet ja musiikki",
+   "tilanne": "30.11. 13.38: odottaa [P-261130-26] (nyt vain grafiikka ja Pariisin hionta)"
   },
   {
    "otsikko": "Apur BDCOM: liiketilat ja toimialat katutason liikkeisiin, näyte",
@@ -6365,9 +6381,9 @@
    "jarj": -1,
    "omistajalle": "Kevyt liikkuva hahmo: katujen ihmiset näytönohjaimella kolmella etäisyystasolla",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1795988977876,
+   "ts": 1796038712798,
    "paketti": "Ihmiset kaduilla",
-   "tilanne": "29.11. 23.4x: PALAUTUS OK nui (sha f5177c688, 20261129-ih3-neljakymmenta-ihmista-kadulla-nui)",
+   "tilanne": "30.11. 13.35 KUMOTTU: omistaja: kadulle ei lisätä ihmisiä (P-261130-7, toisto 13.35); pelissä POIS",
    "valmistui": "29.11."
   },
   {
@@ -6388,13 +6404,13 @@
    "teksti": "OMISTAJAN PÄÄTÖS 07.07 (P-261124-1): Pariisin nostojen 83 puuttuvaa palaa äänitetään valmiiksi otoiksi etukäteen (noin 2,1 % äänipalvelun kuukausikiintiöstä); vanhan muodon nostot vasta uudelleenkirjoituksen jälkeen. KK tilasi Äänittäjältä.",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "odottaa",
    "tekija": "ÄÄ",
    "jarj": 100,
    "omistajalle": "Pariisin nostojen luenta valmiiksi äänitettynä",
    "omistaja_vaihe": "kesken",
-   "ts": 1795600954642,
-   "tilanne": "25.11. 00.0x: Odottaa SK:n riviä 66 vanhan muodon nostoa uuteen muotoon (KK 00.01): luonnos → KK → omistaja → vasta sitten äänitys\n\nAiempi: 24.11. 23.5x: Odottaa SK:ta: manifesti v36, puuttuu 78 = 66 vanhaa muotoa (C 39, D 27) + 12 poistunutta F; uuden muodon nostot ämpärissä. SK:n uudelleenkirjoitusriviä ei ole: kysytty KK:lta 23.5x",
+   "ts": 1796038712798,
+   "tilanne": "30.11. 13.38: odottaa [P-261130-26] (nyt vain grafiikka ja Pariisin hionta)",
    "paketti": "Nostot, Pulu ja kadonneet ihmeet"
   },
   {
@@ -7886,12 +7902,13 @@
    "teksti": "Omistajan koe 10.26/10.28 [P-261123-23] [P-261123-24]; KK 11.05; kytkin junassa pois, ei versiorivejä. Tehtävä scratchpad/keskustelukanava/tehtavat/20261123-lp2-kohtaus-maassa-nui; ajoja odottavien jälkeen.",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "odottaa",
    "tekija": "NUI",
    "karki": "Kaupungit",
    "jarj": 100,
-   "ts": 1795425070404,
-   "paketti": "Nostot, Pulu ja kadonneet ihmeet"
+   "ts": 1796038712798,
+   "paketti": "Nostot, Pulu ja kadonneet ihmeet",
+   "tilanne": "30.11. 13.38: odottaa [P-261130-26] (nyt vain grafiikka ja Pariisin hionta)"
   },
   {
    "otsikko": "LP1 Lento luovuttaa liikkeessä laskulle (PK)",
@@ -8184,12 +8201,13 @@
    "teksti": "KK:N PÄÄTÖS 09.28 (ei aiempaa (haettu: valmistumisvuosi, vuosinäkymä)); tehtävä scratchpad/keskustelukanava/tehtavat/20261123-rakennusten-vuodet-lukuina-yhteen-paikkaan-nui; O4:n jälkeen. Liittyy P-261123-12 kohtaan 3.",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "odottaa",
    "tekija": "NUI",
    "karki": "Kaupungit",
    "jarj": 7,
-   "ts": 1795418940292,
-   "paketti": "Talot ja katot"
+   "ts": 1796038712798,
+   "paketti": "Talot ja katot",
+   "tilanne": "30.11. 13.38: odottaa [P-261130-26] (nyt vain grafiikka ja Pariisin hionta)"
   },
   {
    "otsikko": "Raketin FFT-meren käyttö: selvitys JV1:tä varten (NS)",
@@ -16631,12 +16649,12 @@
    "teksti": "Linkki kun NUI 4ba6f38d6 nostovalikko ja Tuileries'n kaksi Codex-kuvaa (palo, purku) junassa; VS:n säde KK:n kautta",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "odottaa",
    "tekija": "NUI",
    "karki": "Kaupungit",
    "jarj": 100,
-   "tilanne": "22.11. 00.11: PT siivous (P-261121-41, KK 00.07 kohta 9): tekijä NUI, LAV/Codex, JU → NUI (muut: LAV, Codex, JU auttavat; yksi tekijä). Aiempi: 17.11. 14.3x: 17.11. 14.3x: omistaja 14.33 'Ei, odotetaan sädettä' (P-261117-61): ei linkkiä ennen KK:n sanaa; ehdot nostovalikko junassa + Tuileries 2 kuvaa datassa + säde näkyy ja kuvapari hyväksytty. Säteen koeajo JU:n jonon kärjessä.\n\nAiempi: 17.11. 14.3x: 17.11. 14.3x: Tuileries palo+purku tilattu Codexilta kiireellisenä (posti b03d662222, LAV); NUI 4ba6f38d6 odottaa NUI:n kuittausta.\n\nAiempi: 17.11. 14.3x: 17.11. 14.3x: P-261117-60 kirjattu; LAV lähettää Codexille kiireellisenä; NUI:lta kysytty valmius.",
-   "ts": 1795299096991,
+   "tilanne": "30.11. 13.38: odottaa [P-261130-26] (nyt vain grafiikka ja Pariisin hionta)",
+   "ts": 1796038712798,
    "paketti": "Nostot, Pulu ja kadonneet ihmeet"
   },
   {
@@ -28208,7 +28226,7 @@
    "paketti": "Julkaisu ja luvat"
   }
  ],
- "ts": 1796038084859,
+ "ts": 1796038658725,
  "vahti": "kunnossa",
  "asiat": [
   {
