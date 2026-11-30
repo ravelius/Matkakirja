@@ -174,6 +174,7 @@
 | Leipomon ja kahvilan ovella i-nappi ja pöytä: Pulu lentää pöydälle ja kertoo kuplina | PÄÄLLÄ | lähimmät alle 20 m kävelyssä, loppu kuittauksesta tai 7 m:n päässä (LiikeEsittelyKone.cs, LiikeEsittely.cs) | pulu liike-esittely 0\|1, oletus 1 | ac62d2873d | KS | liike-esittely |
 | Käymälät | PÄÄLLÄ | KAL1 37 → Kaymala, arkki katuosa-kaymala.json (lieriö, kupera katto); pariisi.json | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | fb49762f21 | LAV, KS | kalusteet |
 | Liikkeen kyltissä lajin sana, markiisi lajin värissä, apteekin risti, suljetulla rullakaihdin | PÄÄLLÄ | OSM-lajista, arkki liikejulkisivu.json, kieli paketin metasta, 35 m; LahiTaloSaanto.cs LiikeJulkisivu | liikkeet julkisivu 0\|1, oletus 1 | 0e27964556 | LAV | kalusteet |
+| Kadun osat omilla paikoillaan, metron kaide jalkakäytävällä | PÄÄLLÄ | lajitaulun kysely paketissa ja pelissä, Pariisi; metron säde mallista (sijoittelu-lajit.json) | – | 6900b479bf | KS | sijoittelu |
 
 ## Ihmiset
 
