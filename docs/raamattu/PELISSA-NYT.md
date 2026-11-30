@@ -234,7 +234,7 @@
 | Pariisin katu- ja puistopuut kartalla (noin 261 500 puuta) | PÄÄLLÄ | KS:n puupaketti (puistot ja puurivit) kameraan kääntyvinä latvuskortteina, maa korkeusmallista; KartanElama.Puut.cs r. 1–5 | ei pelaajan kytkintä (QA pohjakoe luokka puut) | TARKISTAMATTA (koodi 8.11.2026) | KS, NUI | puut |
 | Puut kaikissa kaupungeissa (myös ilman omaa puuaineistoa) | PÄÄLLÄ | Laattapuut kartan vektorilaatasta (puistot, puurivit, metsät), enintään 70 000 lähintä, yksi kutsu; KartanElama.Laatat.Puut.cs r. 1–12, 94 | Laatat.PuutPaalla oletus true (r. 94) | 224.227 | NUI | puut |
 | Puilla eri muotoja (pyöreä, kartio, sateenvarjo, matala ym.) ja lehti- tai havupuu | PÄÄLLÄ (kartan elämässä) | Muotoperhe arvotaan maan kortin jakaumasta puun koodiin, havupuu vain havuperheistä; Kartta/PuuPerheet.cs r. 1–10 | – | TARKISTAMATTA | NUI, LAV | puut |
-| Lähipuut verkkopuina kävellessä (oikea koko, ihminen mahtuu latvuksen alle) | PÄÄLLÄ | Kehällä korttipuut vaihdetaan verkkopuihin (täysi 1000, kevyt 250 kolmiota), enintään 60 000 kolmiota, kaksi kutsua; KartanElama.Lahikeha.cs r. 1–7 | – | TARKISTAMATTA | NUI | lahikeha, puut |
+| Lähipuut verkkopuina kävellessä (oikea koko, ihminen mahtuu latvuksen alle) | PÄÄLLÄ | Verkkopuut Puukoneen lajimalleina, vanha kehä piiloon; ≤ 60 000 kolmiota; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | f81d862c20 | NUI | lahikeha, puukone |
 | Katupuissa kaarna ja yksittäiset lehdet läheltä, lehdissä vastavalon kuulto | PÄÄLLÄ | Lähimmille täysille puille lehtikimppukortit, kaarnakohouma ja kuulto; KartanElama.Lahikeha.cs r. 11–14 | ui kartanelama puut lahi, oletus kortin "pinnat" (Pariisi 1) | 224.252 | NUI | lahikeha, puut |
 | Tuileries'n tiheässä puistossa lähimmät puut täysinä | PÄÄLLÄ | Verkkopuiden piiri renkaana ja näkökentän sektorina, loput korttipuina, piiri seuraa kameraa; KartanElama.Lahikeha.cs r. 15–21 | – | 224.257 | NUI | lahikeha |
 | Latvuksessa lehtikimppuja ja valoaukkoja, kun katsoo puun alta ylös | PÄÄLLÄ | Samalla paikalla oleva nähtävyysalueen puu jää piirtämättä, ettei sileä latvus peitä lehvästöä; KartanElama.Lahikeha.cs r. 62–63 | – | 224.259 | NUI | lahikeha |
@@ -248,6 +248,8 @@
 | Puut väistyvät kadonneen rakennuksen hologrammin tieltä ja palaavat | PÄÄLLÄ | Versiorivit; latvussääntö OhjelmaKohteet.Latvussaanto (Komennot.cs r. 1109–1112) | puut latvus 0\|1 (QA); oletus TARKISTAMATTA | 224.175 | NS | kadonnut-ihme |
 | Puut eivät kasva merkkirakennusten pohjien sisällä eivätkä liu'u niiden alle | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.201; Sacré-Cœur 224.242 | KS | puut |
 | Katupuut korkeina kävellessä: runko näkyy, latvus kattojen tasolla | PÄÄLLÄ | Lähikehässä katupuut lajin arkin mitoin (PuuPerheet.KatuMitat), kortti ja verkkopuu samat; kartta ennallaan | ui kartanelama puut lahi katu0\|katu1, oletus 1 | 21d7388d98 | NS | lahikeha, puut |
+| Puut lajeittain ja tuulessa | PÄÄLLÄ | 9 lajikorttia × 6 muunnelmaa, 3 tasoa 0–150 m, varjo valoläikkineen kadulle, tuuli 15–30 kuvaa/s; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | f81d862c20 | NUI | puukone |
+| Pensasaidat lehtinä | PÄÄLLÄ | YMP1-pensasaidat puksipuun pensaina 0,9 m välein 60 m:n sisällä, vanha laatikko ytimenä TEE 13:een asti; KartanElama.Puukone.cs TEE 11 | ui kartanelama puukone 1\|0, oletus 1 | f81d862c20 | NUI | puukone |
 
 ## Kävely ja kamera
 
