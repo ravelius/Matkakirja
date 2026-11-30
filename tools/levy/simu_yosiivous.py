@@ -9,7 +9,8 @@ tyhjennetään. Ohitetaan, jos devicectl on käynnissä tai iPad-lukko on olemas
   python3 -I tools/levy/simu_yosiivous.py --aja         tyhjennys (launchd-yöajo fi.matkakirja.simu-yosiivous)
   python3 -I tools/levy/simu_yosiivous.py --udid <UDID> vain yksi laite (kokeilu)
   python3 -I tools/levy/simu_yosiivous.py --paiva --aja  PÄIVÄSIIVOUS (omistaja 8.11.2026 klo 17.4x): vain iPad-välimuisti
-      ja vain, kun levyllä on alle 30 Gi vapaana; simuihin ei kosketa (Postivahti mittauskierroksella, Raamattu 12.19).
+      ja vain, kun levyllä on alle 110 Gi vapaana (KK:N PÄÄTÖS 1.12. 00.28; aiempi 30 Gi); simuihin ei kosketa.
+      Ajastus: launchd fi.matkakirja.paivasiivous (tunneittain, tools/levy/fi.matkakirja.paivasiivous.plist).
 Loki: /Users/Shared/Claude/_levy/simu-yosiivous-<vvvvkkpp>.log (lisäys).
 """
 import json, os, shutil, subprocess, sys, time
@@ -23,7 +24,7 @@ LOKIT = '/Users/Shared/Claude/_levy'
 aja = '--aja' in sys.argv
 vain = sys.argv[sys.argv.index('--udid') + 1].upper() if '--udid' in sys.argv else None
 paiva = '--paiva' in sys.argv
-PAIVA_RAJA_GI = 30
+PAIVA_RAJA_GI = 110   # KK:N PÄÄTÖS 1.12.2026 00.28 (aiempi: alle 30 Gi, omistaja 8.11.)
 
 os.makedirs(LOKIT, exist_ok=True)
 loki = open(os.path.join(LOKIT, time.strftime('simu-yosiivous-%Y%m%d.log')), 'a')

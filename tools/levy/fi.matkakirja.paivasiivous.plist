@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Päiväsiivous tunneittain (KK:N PÄÄTÖS 1.12.2026 00.28: raja 110 Gi, iPad-asennusten välimuisti joka siivouksessa).
+     Ajaa simu_yosiivous.py --paiva --aja: tyhjentää vain AppInstallationBinaryDeltas/fi.matkakirja.peli.kehitys, kun vapaata < 110 Gi;
+     ohittaa, jos devicectl käynnissä tai iPad-lukko olemassa. Simuihin ei kosketa.
+     Asennus: cp tools/levy/simu_yosiivous.py /Users/Shared/Claude/_levy/ && cp tools/levy/fi.matkakirja.paivasiivous.plist ~/Library/LaunchAgents/ && launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/fi.matkakirja.paivasiivous.plist -->
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>fi.matkakirja.paivasiivous</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>-I</string>
+        <string>/Users/Shared/Claude/_levy/simu_yosiivous.py</string>
+        <string>--paiva</string>
+        <string>--aja</string>
+    </array>
+    <key>StartInterval</key>
+    <integer>3600</integer>
+    <key>StandardOutPath</key>
+    <string>/Users/Shared/Claude/_levy/paivasiivous-launchd.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/Shared/Claude/_levy/paivasiivous-launchd.log</string>
+</dict>
+</plist>
