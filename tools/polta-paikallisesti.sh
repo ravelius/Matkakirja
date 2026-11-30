@@ -181,6 +181,9 @@ JUURI="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # Oma absoluuttinen polku: xargs käynnistää tämän saman skriptin
 # lapsiprosesseina, eikä suhteellinen $0 kelpaa siihen.
 ITSE="$JUURI/tools/$(basename "${BASH_SOURCE[0]}")"
+# KOPIOVAHTI (KS 30.11.2026; S-34, P-261130-17): aws()-vahti. Palvelinkopiot (--delta, --pallo-delta-lahde) vaativat
+# KOPIOVAHTI_LUPA=P-… (omistajan päätös), muuten ne pysähtyvät ennen ensimmäistä kirjoitusta.
+. "$JUURI/tools/kopiovahti.sh"
 
 # --------------------------------------------------------------- ohje
 ohje () {

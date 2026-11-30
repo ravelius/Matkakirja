@@ -55,6 +55,11 @@ defaults:
   run:
     shell: nice -n 15 bash --noprofile --norc -eo pipefail {0}
 
+# KOPIOVAHTI (KS 30.11.2026; S-34, P-261130-17): jokainen bash-askel saa aws()-vahdin (tools/kopiovahti.sh). Ämpärin sisäinen
+# sarjakopio ja yli 50 000 tiedoston cp --recursive ämpäriin pysähtyvät, ellei KOPIOVAHTI_LUPA=P-… ole päätöslokissa.
+env:
+  BASH_ENV: ${{ github.workspace }}/tools/kopiovahti.sh
+
 jobs:
   tee:
     # Self-hosted-kone on omistajan oma (repo on julkinen): Mac-ajon saa
