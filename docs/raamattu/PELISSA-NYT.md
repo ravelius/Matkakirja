@@ -64,7 +64,7 @@
 | Pariisin talotyypit kaukaa: Haussmannin kivitalo 50 %, vanha rapattu 20 %, tiili 12 %, uudempi 10 %, julkinen kivitalo 8 % | PÄÄLLÄ | talopalat TaloKerros-varjostimella, tyyppi tunnisteesta osuuksien mukaan (kaupungit.json r. 15–25 talotyypit) | – | ennen 224.226 | KS | talojen-tyyliperheet |
 | Seinien ja kattojen kuvatut pinnat: kalkkikivilohkot saumoineen, rappaus, tiili | PÄÄLLÄ | ainekirjaston yksi ASTC-pino (StreamingAssets/aineet), kerros = aine | – (kortin pinnat) | 224.239, lohkot 224.240, rappaus 224.258 | VS, NS | ainekirjasto |
 | Kaukotalon kuluma: noki, valumat ja kosteusraja | PÄÄLLÄ | Aine.hlsl AineKulumaV r. 84, voimat r. 106–107, TaloKerros.shader r. 443 (käytetyt pinnat LAHTOTILA.md) | – | TARKISTAMATTA | VS | ainekirjasto |
-| Lähitalon käytön jäljet: valumat ikkunalautojen alla, roiskeraja sokkelissa, ruoste kaiteissa ja ovissa | KYTKIN | Aine.hlsl AineSeinaJaljet, OhjelmaKohde.shader LahiKivi/LahiOsa, TaloKerros LahiSeinaJaljet | pinnat kuluma 0\|1\|loki, oletus 0 | 84735567a0 | VS | ainekirjasto |
+| Lähitalon käytön jäljet: valumat ikkunalautojen alla, roiskeraja sokkelissa, ruoste kaiteissa ja ovissa | PÄÄLLÄ | Aine.hlsl AineSeinaJaljet, OhjelmaKohde.shader LahiKivi/LahiOsa, TaloKerros LahiSeinaJaljet | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
 | Katot: mansardi 75 %, aumakatto 24 %, tasakatto 1 %, sinkki, räystäs 0,55 m; myös ympäristön taloissa | PÄÄLLÄ | perhekortti tyyliperheet/pariisi.json (katto.muodot, materiaali sinkki) | – | ennen 224.226 (ympäristö 224.226) | KS | talojen-tyyliperheet |
 | Sileä pystysaumainen sinkkikatto | PÄÄLLÄ | sinkin kuvalähde a = ambientCG Metal036 (Komennot.cs r. 1361 kommentti) | pinnat sinkki a\|b, oletus a | 224.258 | VS | ainekirjasto |
 | Katon jako taloittain: alarinne ± 12 %, palomuuri 0,45 m | PÄÄLLÄ | TaloKerros-varjostin; ylärinteen ja tasakaton Voronoi-jako pois (Komennot.cs r. 1408–1419 kommentit) | talot kattojako 0\|1, oletus 1; talot kattoxz, oletus 0 | TARKISTAMATTA | VS | talojen-tyyliperheet |
@@ -131,7 +131,7 @@
 | Kivinen rantareuna saumoineen ja musteviivoineen kaikilla vesillä | PÄÄLLÄ | maan varjostin EmaRanta (ElavaMaa.cs r. 79 Ranta = true) | valo maa ranta 0\|1\|2, oletus 2 | ennen 224.226 | VS | maa, rannat |
 | Vastarannan muurin kylki maalattuna kauempaa | PÄÄLLÄ | veden pikseli kivimuurin kyljeksi (ElavaMaa.cs r. 89 RantaMuuri = true) | valo maa ranta 2 | 224.229 | VS | maa |
 | Siltojen lyhdyt vedessä joki alas -tilassa | TARKISTAMATTA | PS2 JATKO 1; korjaus b30b66fa51 ei ollut junassa 28.11. (A-luvun9 r. 57); nykytila TARKISTAMATTA | – | – | KS | sillat |
-| Siltojen ja rantamuurin valumat, sillan raudan ruoste ja kannen ajourat | KYTKIN | OhjelmaKohde.shader SiltaKivi, SiltaPinta, AineAjourat | pinnat kuluma 0\|1\|loki, oletus 0 | 84735567a0 | VS | ainekirjasto |
+| Siltojen ja rantamuurin valumat, sillan raudan ruoste ja kannen ajourat | PÄÄLLÄ | OhjelmaKohde.shader SiltaKivi, SiltaPinta, AineAjourat | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
 
 ## Kalusteet, kilvet ja liikkeet
 
