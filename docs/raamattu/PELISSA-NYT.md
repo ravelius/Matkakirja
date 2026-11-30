@@ -137,6 +137,7 @@
 | Siltojen lyhdyt vedessä joki alas -tilassa | TARKISTAMATTA | PS2 JATKO 1; korjaus b30b66fa51 ei ollut junassa 28.11. (A-luvun9 r. 57); nykytila TARKISTAMATTA | – | – | KS | sillat |
 | Siltojen ja rantamuurin valumat, sillan raudan ruoste ja kannen ajourat | PÄÄLLÄ | OhjelmaKohde.shader SiltaKivi, SiltaPinta, AineAjourat | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
 | Kaupungin lähivesi liikkuu myös kameran levätessä | PÄÄLLÄ | Lahivesi.cs pitää kartan piirrossa pohja-animaationa (30 fps), kun EmaVettä on ruudun lähialueella | Lahivesi.Kaytossa, oletus true | 28087653bd | NS | elava-kerros |
+| Pont Royal: korikaaret, rengaskivet, porrastetut hatut, holvikivet, vesiraja, valumat, medaljonki, tulva-asteikot | PÄÄLLÄ | PS2–PS5; ikä kärkiväreinä kortista; segmenttikaari puuttuu (r. 95) | – | 224.266; 91f1a8f7c5 | KS, LAV, NR | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
