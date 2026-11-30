@@ -714,6 +714,19 @@ TAGIT['amsterdam-3'] = { alku: '[amused]', kohdat: [['Ankka ui yllä', '[warmly]
 TAGIT['kiova-3'] = { alku: '[serious]', kohdat: [['Kiovan tunnuspuu', '[curious]'], ['Puistossa', '[warmly]'], ['Minä vein', '[warmly]'], ['Siihen saisi', '[warmly]']] };
 TAGIT['odessa-3'] = { alku: '[serious]', kohdat: [['Odessan Privozin', '[curious]'], ['Minä tuijotin', '[amused]'], ['Myyjä kysyi', '[mischievously]'], ['Pörhistin', '[happily]']] };
 
+/*
+ * LIIKE-ESITTELYT (leipomo ja kahvila; P-261129-30 tekstit, P-261129-31 ääni): yksi tagi virkettä kohden
+ * (kortti kertojaaanet 5: warmly, amused, mischievously, proud).
+ */
+TAGIT['liike-leipomo-1'] = { alku: '[warmly]', kohdat: [['Perinteiseen', '[proud]']] };
+TAGIT['liike-leipomo-2'] = { alku: '[proud]', kohdat: [['Se, minkä', '[amused]']] };
+TAGIT['liike-leipomo-3'] = { alku: '[warmly]', kohdat: [['Raati', '[amused]']] };
+TAGIT['liike-leipomo-4'] = { alku: '[proud]', kohdat: [['Mun', '[mischievously]']] };
+TAGIT['liike-kahvila-1'] = { alku: '[warmly]', kohdat: [['Mä kerron', '[mischievously]']] };
+TAGIT['liike-kahvila-2'] = { alku: '[warmly]', kohdat: [['Ne pitää', '[amused]']] };
+TAGIT['liike-kahvila-3'] = { alku: '[amused]', kohdat: [['Aikuiset', '[mischievously]']] };
+TAGIT['liike-kahvila-4'] = { alku: '[proud]', kohdat: [['Ei kuulemma', '[amused]'], ['Ei täällä', '[mischievously]']] };
+
 /** Tagi pois tekstistä: `[excited] Hei` → `Hei`. */
 export function ilmanTageja(teksti) {
   return String(teksti ?? '').replace(/\[[^\]]+\]\s*/g, '').trim();
