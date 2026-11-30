@@ -45,7 +45,7 @@ test('ämpärin sisäinen sarjakopio pysähtyy ilman lupaa, kulkee päätösloki
   }
 });
 
-test('kulkevat aina: kuiva-ajo, yksittäinen tiedosto, lataus levylle, sync levyltä', () => {
+test('kulkevat aina: kuiva-ajo, yksittäinen tiedosto, lataus levylle, pieni sync levyltä', () => {
   assert.equal(tarkistaAws(['s3', 'cp', '--recursive', '--dryrun', 's3://m/a/', 's3://m/b/'], { lupa: null }).ok, true);
   assert.equal(tarkistaAws(['s3', 'cp', 's3://m/a.json', 's3://m/b.json'], { lupa: null }).ok, true);
   assert.equal(tarkistaAws(['s3', 'sync', 's3://m/a/', 'paikallinen/'], { lupa: null }).ok, true);
@@ -81,6 +81,8 @@ test('komentorivi: rc 1 estetty, rc 0 sallittu', () => {
     for (let i = 0; i <= RAJA; i++) fs.writeFileSync(path.join(k, `${i}`), '');
     const raja = spawnSync(process.execPath, [MJS, 'aws', 's3', 'cp', '--recursive', k, 's3://m/b/'], { env, encoding: 'utf8' });
     assert.equal(raja.status, 1);
+    const rajaSync = spawnSync(process.execPath, [MJS, 'aws', 's3', 'sync', k, 's3://m/b/'], { env, encoding: 'utf8' });
+    assert.equal(rajaSync.status, 1, 'sync levyltä yli 50 000 (KK:N PÄÄTÖS 13.23)');
     assert.match(raja.stderr, /yli 50000 tiedostoa/);
   } finally { fs.rmSync(k, { recursive: true, force: true }); }
 });

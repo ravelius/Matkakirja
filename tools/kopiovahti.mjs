@@ -5,7 +5,7 @@
 // VASTUU: KS
 // LAUSE: ämpäriin vain muuttuneet laatat, sarjakopio vain omistajan luvalla
 // HAKUSANAT: vienti, ämpäri, kopio, karttaversio, delta, maasto, pallo, pyramidi, aws s3 sync, R2
-// ANTAA: Kopiovahti: ämpärin sisäinen sarjakopio (s3→s3 sync, cp|mv --recursive) ja yli 50 000 tiedoston cp --recursive ämpäriin pysähtyvät (rc 1) ilman päätöslokissa olevaa omistajan P-tunnusta; kuoren aws()-funktio ja työnkulkujen BASH_ENV
+// ANTAA: Kopiovahti: ämpärin sisäinen sarjakopio (s3→s3 sync, cp|mv --recursive) ja yli 50 000 tiedoston sync tai cp --recursive ämpäriin pysähtyvät (rc 1) ilman päätöslokissa olevaa omistajan P-tunnusta; kuoren aws()-funktio ja työnkulkujen BASH_ENV
 // KUTSU: kuori: . tools/kopiovahti.sh; työnkulku: env BASH_ENV: ${{ github.workspace }}/tools/kopiovahti.sh; koodi: vaadiKopioLupa(lahde, kohde, maara); komentorivi: node tools/kopiovahti.mjs aws s3 … [--omistajan-lupa P-…]
 // ÄLÄ: kopioi muuttumattomia laattoja uuteen karttaversioon (S-34); ohita vahtia xargs/env aws -kutsuilla
 // VARTIJA: tests/kopiovahti.test.mjs (luettelotesti: jokainen repon sarjakopio vahdin kautta)
@@ -22,8 +22,8 @@
  * Vahti pysäyttää ennen ajoa:
  *   1. ämpärin sisäisen sarjakopion: aws s3 sync|cp --recursive|mv --recursive s3://… → s3://… (palvelinkopio = kirjoitus
  *      joka laatalle, vaikka mitään ei ladata);
- *   2. levyltä ämpäriin kirjoittavan aws s3 cp|mv --recursive -erän, jossa on yli RAJA tiedostoa (sync kirjoittaa vain
- *      muuttuneet, joten sitä ei lasketa).
+ *   2. levyltä ämpäriin kirjoittavan aws s3 sync / cp|mv --recursive -erän, jossa on yli RAJA tiedostoa (myös sync:
+ *      KK:N PÄÄTÖS 30.11. 13.23).
  * Kumpikin kulkee vain omistajan päätöksellä: --omistajan-lupa P-<ppkkvv>-<n> (tai KOPIOVAHTI_LUPA), ja tunnuksen on oltava
  * päätöslokissa (docs/raamattu/paatokset/*.md). --dryrun, yksittäinen tiedosto ja lataus ämpäristä levylle kulkevat aina.
  *
@@ -112,7 +112,7 @@ export function tarkista({ lahde, kohde, maara = null, rekursiivinen = true, kui
   if (onAmpari(lahde)) peruste = `ämpärin sisäinen sarjakopio ${lahde} → ${kohde}`;
   else {
     let n = maara;
-    if (n == null && !sync && lahde) {
+    if (n == null && lahde) {   // myös sync levyltä (KK:N PÄÄTÖS 30.11. 13.23)
       try { if (fs.statSync(lahde).isDirectory()) n = laskeTiedostot(lahde); } catch { /* puuttuva lähde: aws kertoo itse */ }
     }
     if (n != null && n > RAJA) peruste = `${maara == null ? `yli ${RAJA}` : n} tiedostoa kerralla ämpäriin (${lahde} → ${kohde}; raja ${RAJA})`;
