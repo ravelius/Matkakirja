@@ -4,13 +4,13 @@ TAVOITE: Jokainen pelaajalle näkyvä osa, jolla on oikea esikuva, on tehty ja t
 
 SÄÄNNÖT:
 1. Tosiasiat (muoto, mitat, värit, paikka) oikeista valokuvista ja virallisista ohjeista; generoitu kuva on vain tyylin tavoitekuva, ja siitä ei lueta mittoja. [P-261123-64]
-2. Lähteet: Commons (CC0, PD, CC BY, CC BY-SA), Paris Musées, IGN ja Panoramax IGN (Licence Ouverte 2.0), omistajan kuvat, viralliset ohjeet lukuina. Googlen kartta-, laatta-, Earth- ja Street View -kuvia ei käytetä mallina (pallo-google-versio 2). [P-261123-64]
+2. Lähteet: Commons (CC0, PD, CC BY, CC BY-SA), Paris Musées, IGN ja Panoramax IGN (Licence Ouverte 2.0), muiden kaupunkien vastaavat avoimet katukuvat ja aineistot (lisenssi tarkistettu), omistajan kuvat, viralliset ohjeet lukuina. Googlen kartta-, laatta- ja Earth-kuvia ei käytetä mallina. Street View'ta saa katsoa ideointiin (mitä kadulta puuttuu): siitä ei lueta mittoja, värejä, muotoja eikä pintoja, eikä kuvia tallenneta tai ladata massana (pallo-google-versio 2). [P-261123-64] [P-261130-21]
 3. Referenssitaulu = valmiin-maaritelma 5:n tavoitekuva osalle: 3–6 valokuvaa, tuntomerkit, mitat ja värit lähteineen. Kokoaa Sisältökirjuri, hyväksyy KK; kokoaja, tekijä ja tarkastaja ovat eri sessioita. [P-261123-64]
 4. Kuvageneraattorille annetaan vain CC0-, PD- ja CC BY -valokuvia ja omia pelikuvia. [P-261123-64]
 5. Nykyaikainen kaluste mallinnetaan yleistettynä tyyppinä ilman logoja. [P-261123-64]
 6. Tehtävän TAULU-rivi → palautuksessa rinnakkaiskuva (valokuva | peli) ja vastaukset K1–K7; Tarkastaja vastaa K1–K9 itse, yksikin EI kohdissa K1–K6 = korjattava. [P-261123-64]
 7. Tarkistukset: `palautus.zsh` (TAULU-rivi, rinnakkaiskuva, vastaukset) ja `referenssi kattavuus`. [P-261123-64]
-8. Katuvertailu: sessio asettaa Panoramaxin katukuvan ja pelin iPad-kuvan samasta paikasta ja suunnasta rinnakkain ja listaa puuttuvat tärkein ensin; lista omistajalle ennen töitä. Googlen Street View pysyy kiellettynä (sääntö 2). [P-261130-20]
+8. Katuvertailu: sessio asettaa Panoramaxin (muualla vastaavan avoimen) katukuvan ja pelin iPad-kuvan samasta paikasta ja suunnasta rinnakkain ja listaa puuttuvat tärkein ensin; lista omistajalle ennen töitä. Street View vain ideointiin katsottavaksi (sääntö 2). [P-261130-20] [P-261130-21]
 
 EI VIKA:
 - Rinnakkaiskuvan valo ja kulma eroavat valokuvasta; arvioidaan taulun kysymyksillä.
