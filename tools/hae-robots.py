@@ -153,6 +153,18 @@ def main():
     loki(f"{url} :: {r[1]}", lokip)
     print(r[1]); return r[0]
 
+def talleta_429(e, ulos):
+    # KK:N PÄÄTÖS 30.11.2026 klo 00.22: 429-vastauksen runko (palvelimen ilmoittama syy) talteen, ei uutta pyyntöä.
+    try:
+        runko = e.read(65536)
+        polku = os.path.abspath(ulos) + '.429.txt'
+        os.makedirs(os.path.dirname(polku), exist_ok=True)
+        with open(polku, 'wb') as f: f.write(runko)
+        teksti = re.sub(r'(?is)<(style|script)\b.*?</\1>|<[^>]+>', ' ', runko.decode('utf-8', 'replace'))
+        return f"; runko {polku}: {' '.join(teksti.split())[:600]}"
+    except Exception as x:
+        return f"; runkoa ei saatu ({type(x).__name__})"
+
 def _aja(url, ulos, kuiva, wmf):
     url = uri(url)  # robots-polku ja haku samassa koodatussa muodossa
     u = urllib.parse.urlsplit(url)
@@ -188,7 +200,8 @@ def _aja(url, ulos, kuiva, wmf):
         return 0, f"OK {koko} tavua; robots={'ei robots.txt' if not teksti else 'sallii'}{poikkeus}"
     except urllib.error.HTTPError as e:
         ra = e.headers.get('Retry-After') if e.headers else None
-        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{'; Retry-After ' + str(ra).strip() if ra else ''}{'; otsakkeet: ' + ' | '.join(k + '=' + str(v)[:80] for k, v in e.headers.items()) if e.code == 429 and e.headers else ''}; ei kierretä"
+        runko = talleta_429(e, ulos) if e.code == 429 else ''
+        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{'; Retry-After ' + str(ra).strip() if ra else ''}{'; otsakkeet: ' + ' | '.join(k + '=' + str(v)[:80] for k, v in e.headers.items()) if e.code == 429 and e.headers else ''}; ei kierretä" + runko
     except Exception as e:
         return 1, f"VIRHE {type(e).__name__}: {e}"
 

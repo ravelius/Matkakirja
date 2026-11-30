@@ -1,0 +1,127 @@
+{
+  "taso": "pariisi",
+  "laji": "silta-kivikaari-napoleon3",
+  "nimi": "silta-kivikaari-napoleon3",
+  "suoja": "",
+  "tuntomerkit": [],
+  "mitat": [
+    {
+      "nimi": "Pont Saint-Michel (1857): pituus",
+      "arvo": 62,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-saint-michel-a-paris/ : \"Longueur totale : 62 m\" | paris1900, https://paris1900.lartnouveau.com/ponts/pont_saint_michel.htm : \"d'une longueur actuelle de 62 m\" (haettu 29.11.2026). Ristiriita: art-et-histoire 55 m (sivu itse: luotettavuus heikko). fr.wikipedia 62. paris1900 ja AFGC voivat nojata samaan alkuperäisaineistoon; riippumattomuutta ei voi osoittaa."
+    },
+    {
+      "nimi": "Pont Saint-Michel: leveys (kaiteiden väli)",
+      "arvo": 30,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-saint-michel-a-paris/ : \"Largeur utile : 30 m\" | art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/pont/Paris_st_michel(2).php : \"celle entre les parapets de 3o m\" (haettu 29.11.2026). Skannausvirhe '3o' = 30 lähdesivulla. Otsapintojen väli 31 m (art-et-histoire)."
+    },
+    {
+      "nimi": "Pont Saint-Michel: kaarien määrä",
+      "arvo": 3,
+      "yksikko": "kpl",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-saint-michel-a-paris/ : \"à trois arches elliptiques de 17 m\" | paris1900, https://paris1900.lartnouveau.com/ponts/pont_saint_michel.htm : \"Il comporte trois arches en maçonnerie\" (haettu 29.11.2026). Muoto ristiriidassa: elliptinen (AFGC, art-et-histoire), anse à panier (paris1900), plein cintre (fr.wikipedia). paris1900 ja AFGC voivat nojata samaan alkuperäisaineistoon; riippumattomuutta ei voi osoittaa."
+    },
+    {
+      "nimi": "Pont Saint-Michel: kaaren jänneväli",
+      "arvo": 17.2,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/pont/Paris_st_michel(2).php : \"de trois arches elliptiques de 17m. 20 d'ouverture\" | AFGC, https://www.afgc.asso.fr/history-heritage/pont-saint-michel-a-paris/ : \"trois arches elliptiques de 17 m d'ouverture\" (haettu 29.11.2026). AFGC ja paris1900 antavat pyöristetyn 17 m."
+    },
+    {
+      "nimi": "Pont Saint-Michel: välipilarin leveys (2 pilaria)",
+      "arvo": 3,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/pont/Paris_st_michel(2).php : \"sur deux piles de 3 mètres de largeur\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Pont Saint-Michel: maatuen paksuus",
+      "arvo": 6,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/pont/Paris_st_michel(2).php : \"sur des culées de 6 mètres d'épaisseur\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Pont Saint-Michel: keskikaaren laen korkeus matalan veden tasosta",
+      "arvo": 8.25,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/pont/Paris_st_michel(2).php : \"élevé à la clef de 8m. 2 5 au-dessus de l'étiage\" (haettu 29.11.2026). Historiallinen vertailutaso (étiage)."
+    },
+    {
+      "nimi": "Pont au Change (1858-1860): pituus",
+      "arvo": 103,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-au-change-a-paris/ : \"Longueur totale : 103 m\" | paris1900, https://paris1900.lartnouveau.com/ponts/pont_au_change.htm : \"d'une longueur de 103 m\" (haettu 29.11.2026). Ristiriita: art-et-histoire 95 m. paris1900 ja AFGC voivat nojata samaan alkuperäisaineistoon; riippumattomuutta ei voi osoittaa."
+    },
+    {
+      "nimi": "Pont au Change: leveys",
+      "arvo": 30,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-au-change-a-paris/ : \"Largeur utile : 30 m : chaussée de 18 m\" | fr.wikipedia, https://fr.wikipedia.org/wiki/Pont_au_Change : \"| largeur = 30\" (haettu 29.11.2026). fr.wikipedian lähdettä ei tarkistettu; voi periytyä AFGC:ltä."
+    },
+    {
+      "nimi": "Pont au Change: kaarien määrä",
+      "arvo": 3,
+      "yksikko": "kpl",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-au-change-a-paris/ : \"Trois arches elliptiques en maçonnerie\" | paris1900, https://paris1900.lartnouveau.com/ponts/pont_au_change.htm : \"constitué de trois arches de 31 m chacune\" (haettu 29.11.2026). paris1900 ja AFGC voivat nojata samaan alkuperäisaineistoon; riippumattomuutta ei voi osoittaa."
+    },
+    {
+      "nimi": "Pont au Change: kaaren jänneväli",
+      "arvo": 31.6,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/pont/Paris_change(2).php : \"trois arches de forme elliptique de 31,60m d'ouverture\" | AFGC, https://www.afgc.asso.fr/history-heritage/pont-au-change-a-paris/ : \"de 31 m d'ouverture\" (haettu 29.11.2026). AFGC ja paris1900 antavat 31 m."
+    },
+    {
+      "nimi": "Pont au Change: välipilarin leveys (2 pilaria)",
+      "arvo": 4,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/pont/Paris_change(2).php : \"sur deux piles de 4 mètres de largeur\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Pont au Change: holvin paksuus laessa",
+      "arvo": 1,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: art-et-histoire (sivun ote 1800-luvun lähteestä), https://www.art-et-histoire.com/bot/pont/Paris_change(2).php : \"L'épaisseur des voûtes est de 1 mètre à la clef\" (haettu 29.11.2026). Kannastaan 1,50 m."
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [
+    {
+      "saanto": "Pont Saint-Michel: vasemman rannan place Saint-Michelin ja Île de la Citén boulevard du Palais'n välissä",
+      "lahde": "1 lähde: fr.wikipedia Pont Saint-Michel (Paris), johdanto: \"relie la place Saint-Michel (sur la rive gauche) au boulevard du Palais sur l'île de la Cité\" (29.11.2026)"
+    },
+    {
+      "saanto": "Pont au Change: Île de la Citéltä (Palais de Justice, Conciergerie, tribunal de commerce) oikealle rannalle Châtelet'n teatterin kohdalle",
+      "lahde": "1 lähde: fr.wikipedia Pont au Change, Situation et accès: \"Il relie l'île de la Cité depuis le Palais de Justice, la Conciergerie et le tribunal de commerce, à la rive droite au niveau du théâtre du Châtelet\" (29.11.2026)"
+    }
+  ],
+  "kuvat": [],
+  "pelipaikka": {
+    "lat": 48.854167,
+    "lon": 2.344722,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Pont Saint-Michel (Paris), koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
+  "kortti": null,
+  "ei_tiedeta": [
+    "kaaren nousu (flèche) kummallakin sillalla suorana lukuna",
+    "kaiteen korkeus"
+  ],
+  "hyvaksytty": null
+}

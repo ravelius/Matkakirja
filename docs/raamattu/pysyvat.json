@@ -793,6 +793,16 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-11-25T20:03:01.326Z"
+    },
+    {
+     "pvm": "30.11.2026",
+     "klo": "08.52",
+     "lahde": "P-261130-6",
+     "sanat": "nopeusmittauksia voi taas sitten ajaa kun sanon että kone vapaa.",
+     "sha": "e3d3c878f2c0ad50",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-11-30T06:53:33.559Z"
     }
    ],
    "muutokset": []
@@ -959,6 +969,50 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-11-29T19:37:10.917Z"
+    }
+   ],
+   "muutokset": []
+  },
+  {
+   "tunnus": "S-34",
+   "nimi": "KARTTAVERSIO EI KOPIOI KOKO KARTTAA",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "30.11.2026",
+     "klo": "11.38",
+     "lahde": "P-261130-17",
+     "sanat": "hyvä ja tämä on todella tärkeää että tämä muutos pysyy voimassa aina, voitko varmistaa että se myös pysyy (vastaus KK:n selvitykseen Cloudflaren laskusta klo 11.29: uutta karttaversiota ei enää tehdä kopioimalla koko karttaa)",
+     "sha": "26390c5b8e096e66",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-30T09:38:40.851Z"
+    }
+   ],
+   "muutokset": []
+  },
+  {
+   "tunnus": "S-35",
+   "nimi": "EI KUVA-AJOJA ENNEN JULKAISUA",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "30.11.2026",
+     "klo": "11.59",
+     "lahde": "P-261130-18",
+     "sanat": "Kyllä, jätetään (vastaus KK:n kysymykseen: Jätetäänkö kuva-ajot pois niin, että ennen julkaisua riittää käännös ja testit? Omistaja klo 11.55: mietin että onko ajojen kuvaaminen välttämätöntä? riittäisikö pelkkä käännös? ja sitten kun uusi versio julkaistaan niin sitten lopputuloksen voisi katsoa ipadin ajosta? voisiko se riittää? tässä vaiheessa ei haittaa jos jokin menee rikki.)",
+     "sha": "b3b8ab968a6328b5",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-30T09:59:50.986Z"
     }
    ],
    "muutokset": []

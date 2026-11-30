@@ -1,0 +1,66 @@
+{
+  "taso": "pariisi",
+  "laji": "kirkko-kupoli",
+  "nimi": "kirkko-kupoli",
+  "suoja": "",
+  "tuntomerkit": [
+    {
+      "teksti": "vastaava natiivin osa-arkki (tyyliperheet/osat, julkaisija/juna-224, luettu 30.11.2026): kirkko-huippu-kupoli",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "Saint-Paul-Saint-Louis: kupolin korkeus",
+      "arvo": 55,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: https://www.patrimoine-histoire.fr/Patrimoine/Paris/Paris-Saint-Paul-Saint-Louis.htm \"dôme de 55 mètres\" (29.11.2026); https://paris-promeneurs.com/l-eglise-saint-paul-saint-louis/ \"la coupole culmine à 55 mètres\" (29.11.2026). Tulkintaero: paris-promeneurs sanoo \"A l’intérieur\"; patrimoine-histoire puhuu dômesta. Myös https://www.cityzeum.com/eglise-saint-paul-saint-louis \"dôme haut de 55m\". Wikipedia: ristin huippu 56 m."
+    },
+    {
+      "nimi": "Val-de-Grâce: kupolin korkeus",
+      "arvo": 40.28,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: http://www.historim.fr/2019/02/val-de-grace-visite-historim-episode-3.html \"dôme de Paris à 40,28 mètres\" (29.11.2026). Sama sivu: \"La coupole culmine à plus de 40 mètres\". Riippumatonta toista lähdettä ei löytynyt."
+    },
+    {
+      "nimi": "Val-de-Grâce: kupolin halkaisija",
+      "arvo": 19,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: https://cosmovisions.com/monuDome.htm \"n'a que 19 mètres de diamètre\" (29.11.2026). Toista lähdettä ei löytynyt."
+    },
+    {
+      "nimi": "Sorbonnen kappeli: kupolin tornilyhdyn korkeus",
+      "arvo": 49,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: https://www.paris.fr/pages/histoire-de-la-chapelle-sainte-ursule-de-la-sorbonne-jusqu-au-debut-du-xxe-siecle-29879 \"culmine à 49 mètres de hauteur\" (29.11.2026). Ristiriita: https://www.noblesseetroyautes.com/la-chapelle-de-la-sorbonne/ \"Elle s’élève à 50 mètres de hauteur\" (ero 1 m); https://www.europe1.fr/societe/journees-du-patrimoine-apres-25-ans-de-fermeture-la-prestigieuse-chapelle-de-la-sorbonne-va-rouvrir-ses-portes-4268709 \"dôme doré de 40 mètres de haut\"."
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [
+    {
+      "saanto": "Val-de-Grâce: place Alphonse-Laveran",
+      "lahde": "1 lähde: fr.wikipedia Église Notre-Dame du Val-de-Grâce, johdanto: \"place Alphonse-Laveran\" (29.11.2026)"
+    }
+  ],
+  "kuvat": [],
+  "pelipaikka": {
+    "lat": 48.840542,
+    "lon": 2.341983,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Église Notre-Dame du Val-de-Grâce, koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
+  "kortti": null,
+  "ei_tiedeta": [
+    "Val-de-Grâce: kupolin korkeudelle (40,28 m) ja halkaisijalle (19 m) ei riippumatonta toista lähdettä.",
+    "Sorbonne: 49 / 50 / 40 m, ristiriita."
+  ],
+  "hyvaksytty": null
+}

@@ -18,6 +18,7 @@
 | Illan valo: ikkunat palavat | KYTKIN | pelaajalle ei iltaa; vain kortin kaukoikkunat-kaupungit eli Pariisi (IkkunaIlta.cs) | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 (lähtöarvo 0,23) | koodi 224.248 | VS | – |
 | Katulyhtyjen valo illalla: lasi hohtaa, läikkä maassa | KYTKIN | LY1: kalusteina piirretyt lyhdyt syttyvät illan mukana; Pont Neufin omat lyhdyt LY2:ssa | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 2b6467806, säädin 1fca87b5b0 | VS | kalusteet |
 | Unityn oma aurinkovarjo (päävalon varjokartta) | KYTKIN | URP:n varjot pois, auto = vain kun maamerkki ruudulla (LampoSaadot.cs r. 17 ja 37–43); kadun varjo tulee omasta kartasta | varjot pois\|auto\|paalle, oletus pois | – | VS | – |
+| Illan valo: himmeä viileä valo, varjot häipyvät | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | kaupungin-valo |
 
 ## Taivas, utu ja kuva
 
@@ -25,8 +26,8 @@
 |---|---|---|---|---|---|---|
 | Taivas kaupungissa: vuorokaudenaika ja aurinko oikeasta kellosta | PÄÄLLÄ | kohteen paikallinen aurinkoaika UtcNow:sta, kupoli ja kameran tausta (KaupunkiKuva.cs r. 553–558 ja 653) | – | TARKISTAMATTA | VS | taivas |
 | Kallistetun kartan taivas ja utu, yläreuna häipyy taivaaseen | PÄÄLLÄ | maalattu 360° taivas pilvikupuna usvan yllä (Karttataivas.cs, KIRJASTOT taivas-rivi) | taivas kartta pois\|utu\|vaalea\|sini, oletus TARKISTAMATTA | 224.226, 224.230 | VS | taivas |
-| Utu kävellessä: kaukaiset talot sumenevat etäisyyden mukaan | PÄÄLLÄ | yksi lineaarinen sumu, jonka noin 33 varjostinta lukevat; maassa haara Aurinko.cs r. 431–466, lasketaan vaakasuorasta katseesta, väri ei riipu suunnasta eikä auringosta | – | ennen 224.226 | VS | – |
-| Ilmaperspektiivi: kaukainen katu vaalenee ja lämpenee kohti aurinkoa | TYÖN ALLA | 20261129-va4-ilmaperspektiivi-kavelyyn-ja-lentoon-vs (nyt väri sama joka suuntaan, TEHTAVA.md LÄHTÖTILA) | – | – | VS | – |
+| Utu kävellessä: kaukaiset talot sumenevat etäisyyden mukaan | PÄÄLLÄ | yksi lineaarinen sumu, jonka noin 33 varjostinta lukevat; utun ajaksi kaukotaso 200 km, jotta talot ja puut sumenevat (PalloKierto.KaukorajaEnintaan) | – | ecd09f1526 | VS | taivas |
+| Ilmaperspektiivi: kaukainen katu vaalenee ja lämpenee kohti aurinkoa | PÄÄLLÄ | utun väri katseen ja auringon suunnasta, katu 15–4200 m, lento alle 300 m 300–14000 m (IlmaUtu Horisonttiusva.cs, Aurinko.cs UtuRuutu) | kuva utu 0\|1, oletus 1 | ecd09f1526 | VS | taivas |
 | Horisonttiusva kallistetulla kartalla ja viisto usva matalissa kulmissa | PÄÄLLÄ | Aurinko.cs r. 87 UsvaSallittu = true; Matalakulma.cs r. 143–144 ja 172 (kauko 1 500–16 000 m, ViistoPaalla = true) | usva pois\|paalle, viistousva 0\|1, usvakauas; oletus päällä | ennen 224.226 | VS | – |
 | Kartan filmi: vinjetti, sävy, terävöinti ja rae | PÄÄLLÄ | yksi materiaalipassi ennen jälkikäsittelyä kartan kameroille, rae vaihtuu vain kameran liikkuessa (KarttaFilmi.cs r. 12–28, 181–182) | karttafilmi 0\|1, oletus 1 | ennen 224.226 | VS | – |
 | Sävytys ja hillitty bloom kaupunkinäkymässä | PÄÄLLÄ | URP-volyymi Neutral-tonemappaus ja hillitty bloom kaupunkinäkymän ajan (KaupunkiKuva.cs r. 10–11); kävelyssä TARKISTAMATTA | Documents/kaupunki-kuva-pois.txt (A/B) | ennen 224.226 | VS | – |
@@ -35,8 +36,9 @@
 | Reunanpehmennys laitteittain | PÄÄLLÄ | MSAA 4 Ultra-tasolla (iPad), 1 Mobile- ja PC-tasolla, Ultralla kuumana ja lentäen 1 (Ultra_RPAsset.asset, Ruudunpaivitys.cs r. 565); TAA vain seikkailussa (Laatutaso.cs r. 20–25) | PlayerPrefs laatutaso | ennen 224.226 | NS | – |
 | Kuvan tarkkuus laitteittain | PÄÄLLÄ | piirtoskaala Mobile 0,8, PC ja Ultra 1 (Settings/*_RPAsset.asset m_RenderScale), lämpö pienentää (Ruudunpaivitys.cs r. 560–585); taso valitaan käynnistyksessä laitemallista (Laatutaso.cs Valitse) | PlayerPrefs laatutaso, oletus auto | ennen 224.226 | NS | – |
 | Kadulla kuva tarkentuu täyteen laatuun, kun kamera pysähtyy | PÄÄLLÄ | TARKISTAMATTA (versiorivi 224.252; tiedostoa ei haettu) | TARKISTAMATTA | 224.252 | TARKISTAMATTA | – |
-| Kävelyn kuva teräväksi ja sulavammaksi (STP-skaalain ja ajallinen reunanpehmennys MSAA 4:n tilalle) | TYÖN ALLA | 20261129-kavelyn-kuva-terava-ja-rauhallinen-ns (VA5) | – | – | NS | – |
+| Kävelyn kuva teräväksi ja sulavammaksi (STP-skaalain ja ajallinen reunanpehmennys MSAA 4:n tilalle) | PÄÄLLÄ | KavelyKuva.cs; kadun pinnat syvyydessä ja liikkeessä; pistesuoto; sama kuva myös kuumana (ei kriittisenä) | pohjakoe kavelykuva 0\|1, oletus 1 (0,55) | 36eb8bd42f | NS | kavelyn-kuva |
 | Lentokoneen lennon kuvasävy | PÄÄLLÄ | URP-volyymi Filmipino: hehku 0,3, kontrasti +8, saturaatio −6, lämpö +7, vinjetti 0,24, rae 0,22 (KuvaSaadotRivitVS.cs r. 69–79) | kehittäjän Kuvan efektit -paneeli (lento.*) | ennen 224.226 | VS | – |
+| Iltataivas ja purppura kajo | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | taivas |
 
 ## Maa ja kadun pinta
 
@@ -48,7 +50,7 @@
 | Kadun kuluma: ajourat ja kourun lika | PÄÄLLÄ | samassa maan pinnassa (ElavaMaa.hlsl r. 1322–1331, käytetyt pinnat LAHTOTILA.md) | pinnat maa | 224.249 | VS | maa |
 | Lika maassa seinän juuressa | TEKEMÄTTÄ | jonossa NS:lle tien pinnan jälkeen (pienet-viat.md MYÖHEMMIN, P-261129-21) | – | – | NS | maa |
 | Bussi- ja pyöräkaistat, nuolet, BUS- ja pysäköintimerkit, pysäkin siksak | PÄÄLLÄ | maan varjostimessa katunauhoista, vain kävellen, ikkuna 380 m, häive 90–120 m (KartanElama.Maamerkinnat.cs r. 1–12, 26) | maa merkinnat 0\|1, oletus 1 | 224.262 | NS | katunauhat, maa |
-| Kaivonkannet, puiden ritilät ja varoituslaatat | PÄÄLLÄ | sama maamerkintöjen varjostin (KartanElama.Maamerkinnat.cs r. 2) | maa merkinnat kannet 0\|1, laatat 0\|1, oletus 1 | 224.262 (laatat 224.266) | NS | maa |
+| Kaivonkannet, puiden ritilät ja varoituslaatat | PÄÄLLÄ | maamerkintöjen varjostin (KartanElama.Maamerkinnat.cs r. 2), kansi k3: sauma ja nostoreiät (MaamerkkiAtlas.cs) | maa merkinnat kannet 0\|1, laatat 0\|1, oletus 1 | fb49762f21 | NS, LAV | maa |
 | Suojatiet ja kaistaviivat | PÄÄLLÄ | suojatien raidat KartanElama.Suojatiet (KartanElama.Maamerkinnat.cs r. 12); kaistaviivan piirtäjä TARKISTAMATTA | TARKISTAMATTA | 224.251, katko 224.264 | NS | katunauhat |
 | Kadulle laskeutuessa katu valmis heti ilman keltaista tai harmaata välivaihetta | PÄÄLLÄ | TARKISTAMATTA (versiorivit) | TARKISTAMATTA | 224.251, 224.254 | NS | maa |
 | Maa ja autojen renkaat tarkalla paikalla myös mäessä | PÄÄLLÄ | kaavan maa piirretyn maan tasolle ja maalaattojen tarkkuus (5e089850f, 6303b6790 junassa); tapa TARKISTAMATTA | – | 224.266 | NS | maan-korkeus |
@@ -62,7 +64,7 @@
 | Pariisin talotyypit kaukaa: Haussmannin kivitalo 50 %, vanha rapattu 20 %, tiili 12 %, uudempi 10 %, julkinen kivitalo 8 % | PÄÄLLÄ | talopalat TaloKerros-varjostimella, tyyppi tunnisteesta osuuksien mukaan (kaupungit.json r. 15–25 talotyypit) | – | ennen 224.226 | KS | talojen-tyyliperheet |
 | Seinien ja kattojen kuvatut pinnat: kalkkikivilohkot saumoineen, rappaus, tiili | PÄÄLLÄ | ainekirjaston yksi ASTC-pino (StreamingAssets/aineet), kerros = aine | – (kortin pinnat) | 224.239, lohkot 224.240, rappaus 224.258 | VS, NS | ainekirjasto |
 | Kaukotalon kuluma: noki, valumat ja kosteusraja | PÄÄLLÄ | Aine.hlsl AineKulumaV r. 84, voimat r. 106–107, TaloKerros.shader r. 443 (käytetyt pinnat LAHTOTILA.md) | – | TARKISTAMATTA | VS | ainekirjasto |
-| Lähitalon käytön jäljet: valumat ikkunalautojen alla, roiskeraja sokkelissa, ruoste kaiteissa ja ovissa | TYÖN ALLA | 20261129-kaytetyt-pinnat-lahelta-vs; nyt lähikiven valuman voima 0 (OhjelmaKohde.shader r. 861), talon osissa ei kulumaa | – | – | VS | aineet |
+| Lähitalon käytön jäljet: valumat ikkunalautojen alla, roiskeraja sokkelissa, ruoste kaiteissa ja ovissa | PÄÄLLÄ | Aine.hlsl AineSeinaJaljet, OhjelmaKohde.shader LahiKivi/LahiOsa, TaloKerros LahiSeinaJaljet | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
 | Katot: mansardi 75 %, aumakatto 24 %, tasakatto 1 %, sinkki, räystäs 0,55 m; myös ympäristön taloissa | PÄÄLLÄ | perhekortti tyyliperheet/pariisi.json (katto.muodot, materiaali sinkki) | – | ennen 224.226 (ympäristö 224.226) | KS | talojen-tyyliperheet |
 | Sileä pystysaumainen sinkkikatto | PÄÄLLÄ | sinkin kuvalähde a = ambientCG Metal036 (Komennot.cs r. 1361 kommentti) | pinnat sinkki a\|b, oletus a | 224.258 | VS | ainekirjasto |
 | Katon jako taloittain: alarinne ± 12 %, palomuuri 0,45 m | PÄÄLLÄ | TaloKerros-varjostin; ylärinteen ja tasakaton Voronoi-jako pois (Komennot.cs r. 1408–1419 kommentit) | talot kattojako 0\|1, oletus 1; talot kattoxz, oletus 0 | TARKISTAMATTA | VS | talojen-tyyliperheet |
@@ -71,7 +73,7 @@
 | Ikkunoiden syvyys: pielet, laudat ja kivilista heittävät varjon | PÄÄLLÄ | maalattu parallaksi ja suunnattu varjo (Julkisivu.hlsl r. 401–448), vain kortin syvyys-kaupungit eli Pariisi | talot syvyys 0\|1\|2, oletus 2 | 224.238 | VS | – |
 | Ikkunaluukut: osa kiinni, rimat ja saumat, seudun värit | PÄÄLLÄ | TaloKerros.shader r. 824 LuukkuAuki 0,55, kiinni-arpa kanava 2 | – | 224.231, 224.233, 224.236 | VS | luukut |
 | Lähitalot 3D:nä 60 m:n säteellä: julkisivu, katto ja piiput seuraavat kävelijää | PÄÄLLÄ | LahiTalo.cs r. 31–42 käynnistää seurannan, kortin "liikkeet"-kaupungit; katutaso LahiLiikkeet 45 m (LahiLiikkeet.cs r. 2, 45) | liikkeet talo 0\|seuraa, oletus päällä | 224.247 | KR, KS | lahikeha |
-| Koekorttelin 3D-koristeet: sokkeli, konsolit, otsalistat, pilasterit, veistetyt päät, kartussit | PÄÄLLÄ | vain Boulevard Saint-Germainin koealueella (LahiTaloSeuranta.cs r. 101–135), koetaso 3 (LahiTaloKoeSaanto.cs r. 11) | – | 224.249; päät 91b682e3e | KR, NR | talojen-tyyliperheet |
+| Koekorttelin 3D-koristeet: sokkeli, konsolit, otsalistat, pilasterit, veistetyt päät, kartussit | PÄÄLLÄ | Bd Saint-Germainin koealue, koetaso 3; hampaat otsalistan edessä (LahiTaloKoristeet.cs r. 372) | liikkeet koe kevyt 0\|1, oletus 1 | 224.249; a4fe49b838 | KR, NR | talojen-tyyliperheet |
 | Lähitalon ikkunat ja ovet: karmit, puitteet, ikkunalauta, kaksilehtiset ovet | PÄÄLLÄ | OhjelmaKohde-verkko; lasi ja karmi OhjelmaKohde.shader JsLasiJaKarmi, _vsIkkunaLasiPois 0 (Komennot.cs r. 1456) | ikkunalasi 0\|1, oletus 1 | 224.243, ovet 224.245 | VS, KR | talojen-tyyliperheet |
 | Lähi-ikkunoissa heijastuu taivas, osassa verho | PÄÄLLÄ | Fresnel-heijastus lasin pintalajilla 7 (LahiTalo.cs r. 805, LahiTaloKokoaja.cs r. 263); verhot TARKISTAMATTA | – | 224.248 | VS | – |
 | Parvekekaiteiden, ikkunoiden ja ovien rauta- ja puupinta | PÄÄLLÄ | TalonOsaPinnat.cs, oletus kortin pinnat (Pariisi) | pinnat talonosat 0\|1, oletus 1 Pariisissa | 224.249 | VS | ainekirjasto |
@@ -110,7 +112,7 @@
 | Muut Pariisin sillat datasta (Alma, Austerlitz, Iéna, Mirabeau, Bercy ym., 44 riviä) | PÄÄLLÄ | GeneroidutSillat.cs, Resources/sillat/pariisi.json; käsin tehty voittaa samalla kohdalla (r. 4) | – | ennen 224.226 | KS | sillat |
 | Pont Neuf ja Pont Alexandre III omina malleina | PÄÄLLÄ | OhjelmaKohteet.cs r. 1400–1402 | – | ennen 224.226 | KS | sillat, nahtavyysmallit |
 | Silta liittyy tiehen, kansi nousee pehmeänä kaarena | PÄÄLLÄ | TARKISTAMATTA (versiorivit) | – | 224.226, 224.230 | KS | sillat |
-| Pont Royal: korikaaret, reunalista, rengaskivet, pilarien hatut, kaiteen kivet, medaljonki, tulva-asteikot ja renkaat | PÄÄLLÄ | PS2–PS4 rakentajan osat ja arkit; segmenttikaari puuttuu (OhjelmaKohdeSillat.cs r. 86) | – | 224.259, 224.262, 224.266 | KS, LAV, NR | sillat |
+| Pont Royal: korikaaret, reunalista, rengaskivet, pilarien hatut, kaiteen kivet, medaljonki, tulva-asteikot ja renkaat | PÄÄLLÄ | PS2–PS4; rengaskivien kylki vain avainkivessä (OhjelmaKohdeSillat.cs r. 860); segmenttikaari puuttuu (r. 86) | – | 224.266; a4fe49b838 | KS, LAV, NR | sillat |
 | Holvin kiviladonta ja kosteusvyö todellisesta vedestä | PÄÄLLÄ | PS3 O4 (11435650d7 junassa); kivirivit eivät erotu noin 50 m:stä (PS3 M3 EI) | – | TARKISTAMATTA | LAV | sillat |
 | Siltojen ja rantamuurin kalkkikivi ja raudan pinta | PÄÄLLÄ | SiltaPinnat.cs kortin pinnat-oletuksella (7941f7842) | pinnat sillat 0\|1, oletus 1 Pariisissa | TARKISTAMATTA | VS | ainekirjasto, sillat |
 | Kivisiltojen kaiteet ja lyhdyt läheltä | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | – | 224.240 | KS | sillat |
@@ -124,11 +126,12 @@
 | Alalaiturien kiveys, reunakivirivi, kivipollarit ja kiinnitysrenkaat | PÄÄLLÄ | JokiAlasLaituri.cs lukee arkit ranta-laituri-reunakivi, -kiinnitysrengas (pyöreä levy, tappi, silmukka), -pollari-kivi | joki alas | 879f6e778c | KS, LAV | rannat |
 | Puurivi alalaiturilla muurin edessä | PÄÄLLÄ | KartanElama.Puut.cs r. 661 RANTAPUUT joki alas -tilassa | joki alas | 224.264 | KS | rannat |
 | Laiturin hiekkakaista | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | joki alas | 224.260 | KS | rannat |
-| Seinen vesi: pehmeä väreily ja auringonvälke | PÄÄLLÄ | StriimiVesi, aurinko kameran katseesta (StriimiVesiKerros.shader r. 110–115) | – | 224.226 | KS | rannat |
+| Seinen vesi: pehmeä väreily ja auringonvälke | PÄÄLLÄ | StriimiVesi, välke yhteisen auringon suunnasta (Valopohja, StriimiVesiKerros.shader) | – | 224.226, suunta b0c31b4a7f | KS, VS | rannat |
 | Vesi jatkuu siltojen kaarien alta | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | – | 224.245 | KS | sillat |
 | Kivinen rantareuna saumoineen ja musteviivoineen kaikilla vesillä | PÄÄLLÄ | maan varjostin EmaRanta (ElavaMaa.cs r. 79 Ranta = true) | valo maa ranta 0\|1\|2, oletus 2 | ennen 224.226 | VS | maa, rannat |
 | Vastarannan muurin kylki maalattuna kauempaa | PÄÄLLÄ | veden pikseli kivimuurin kyljeksi (ElavaMaa.cs r. 89 RantaMuuri = true) | valo maa ranta 2 | 224.229 | VS | maa |
 | Siltojen lyhdyt vedessä joki alas -tilassa | TARKISTAMATTA | PS2 JATKO 1; korjaus b30b66fa51 ei ollut junassa 28.11. (A-luvun9 r. 57); nykytila TARKISTAMATTA | – | – | KS | sillat |
+| Siltojen ja rantamuurin valumat, sillan raudan ruoste ja kannen ajourat | PÄÄLLÄ | OhjelmaKohde.shader SiltaKivi, SiltaPinta, AineAjourat | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -137,12 +140,12 @@
 | Katulyhdyt, penkit ja pollarit kadun varrella | PÄÄLLÄ | Kalustepaketin pisteet lähikehässä, L1-osat kaupungin kortista (Pariisi vihreä lyhty ja penkki); KartanElama.Kalusteet.cs r. 1–33 | ui kartanelama kalusteet 1\|0, oletus 1 (r. 33) | 224.206; Pariisi 224.209 | NUI, KS, LAV | kalusteet |
 | Liikennevalot risteyksissä | PÄÄLLÄ | Sama kalustekerros, L1 Liikennevalo (kolme valoa lippoineen), pariisilainen malli; KartanKalusteet.cs laji Valo (r. 36) | ui kartanelama kalusteet, oletus 1 | 224.206; pariisilainen malli 224.210 | NUI, LAV | kalusteet |
 | Valurauta ja puu lyhdyissä, penkeissä ja mainostolpissa läheltä | PÄÄLLÄ | Kirjaston kuvapinnat, raudassa kuluma; KalustePinnat.cs r. 1–3; Pariisin rivillä "pinnat" (kaupungit.json r. 14) | pinnat kalusteet 0\|1\|loki, oletus 1 "pinnat"-kaupungissa | 224.249 | VS | kalusteet, ainekirjasto |
-| Morris-pylväät (kerma julistepinta, tummanvihreä kupu) | PÄÄLLÄ | KAL1-koodi 7 → MorrisPylvas; paketin pisteet + tiheyssääntö (bulevardi 80 m, pääkatu 120 m); tyyliperheet/kalusteet/pariisi.json | ui kartanelama kalusteet (osat), oletus 1 | 224.211; nykyasu 224.241 | KS, LAV, NUI | kalusteet |
+| Morris-pylväät (kerma julistepinta, tummanvihreä kupu) | PÄÄLLÄ | KAL1 7 → MorrisPylvas, arkki katuosa-morris-pylvas.json (lohkoinen kupu, uurrettu sokkeli); tiheyssääntö, pariisi.json | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | fb49762f21 | KS, LAV, NUI | kalusteet |
 | Julisteet mainostolpissa (Carmen, Le Chat Noir ym. 10 kpl) | PÄÄLLÄ | Julistearkki ladataan kerran, kun kalustepinnat ovat päällä (StreamingAssets/julisteet); KalustePinnat.cs r. 3 | pinnat kalusteet, oletus 1 Pariisissa | 224.249 | NUI, SK | kalusteet |
 | Mupi-mainostaulut | PÄÄLLÄ | KAL1-koodi 35 muunnelma 1 → Mupi (KartanKalusteet.cs r. 86–89), julisteet samasta arkista | kalusteet, oletus 1 | TARKISTAMATTA | KS, NUI | kalusteet |
 | Metron sisäänkäynnit ja metron merkit | PÄÄLLÄ | Koodi 9 → MetroSisaankaynti, MetroMasto kortista (pariisi.json) | kalusteet, oletus 1 | 224.211 (merkit 224.240) | KS, LAV | kalusteet |
 | Kävelijä kiertää metron sisäänkäynnin kaiteet | PÄÄLLÄ | Kalusteiden estekoodit kulkukarttaan (KulkuKarttaKomento.cs r. 126–151); sha dbaf8a166b junassa | – | 224.267 | PK | kävely |
-| Lehtikioskit | PÄÄLLÄ | Koodi 8 → Lehtikioski, tiheyssääntö (bulevardi 150 m, pääkatu 250 m; pariisi.json) | kalusteet, oletus 1 | 224.241 | LAV, KS | kalusteet |
+| Lehtikioskit | PÄÄLLÄ | Koodi 8 → Lehtikioski, arkki katuosa-lehtikioski.json (avoin myyntipuoli, kupera katto); tiheyssääntö, pariisi.json | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | fb49762f21 | LAV, KS | kalusteet |
 | Kahvilaterassit, aurinkovarjot, lasiseinät, vihreät jäteastiat | PÄÄLLÄ | Koodit 12 KahvilaTerassi (tuolit vastakkain tai kolme), 50 TerassiVarjo, 47 TerassiLasiseina, 49 Jateastia; pariisi.json | kalusteet, oletus 1 | 224.211; varjot ja astiat 224.244; lasi 224.245 | KS, LAV, NUI | kalusteet |
 | Wallace-lähteet, postilaatikot, bussikatokset ja -pysäkit, roska-astiat, bukinistit | PÄÄLLÄ | Koodit 10/1, 13, 14, 29, 22, 27 (pariisi.json); tiheyssääntö lisää puuttuvia (roska-astia 20–30 m, bukinisti 14 m) | kalusteet, oletus 1 | 224.211 (lajeittain TARKISTAMATTA) | KS, LAV | kalusteet |
 | Pyöräasemat, apteekin ristit, latauspylväät, historia- ja opastekilvet, seinäkellot, puun kuopat | PÄÄLLÄ | Koodit 36, 41, 42, 43, 44, 45 ja ApteekinRisti kortista (pariisi.json) | kalusteet, oletus 1 | 224.240 (pyörät, ristit); kellot 224.245; muut TARKISTAMATTA | KS, LAV | kalusteet |
@@ -153,13 +156,17 @@
 | Muut kadun osat (roska-astiat, penkit, pollarit, valot, merkit) pois pyörätieltä ja ajoradalta | TYÖN ALLA | 20261129-sijoittelun-lajitaulu-ks: kaikki kadun osat yhden lajitaulun kautta; omistaja P-261129-19 "Liikenne merkki ei voi olla kadulla" | – | – | KS | kalusteet |
 | Lyhtyjen lasi hehkuu illalla ja valoläikkä kadulla | PÄÄLLÄ | Lyhdyn lasin kärjet merkitään, ElavaKohde hohtaa illalla, Valolaikat lasin keskeltä; KartanElama.Kalusteet.cs r. 15–17; Kartta/Valolaikat.cs r. 158 | Valolaikat.Kaytossa oletus true | TARKISTAMATTA | VS | kaupungin-valo |
 | Liikkeiden ikkunat, ovet, kylttinauhat ja markiisit katutasossa (maalattu, kauempana) | PÄÄLLÄ | Talon varjostin maalaa katutason liikkeen kortin "liikkeet"-kaupungissa (Resources/TaloKerros.shader r. 607) | – | 224.240 | VS | talojen-tyyliperheet |
-| Liikkeet, ovet, porttikäytävät ja ikkunat kolmiulotteisina kävellessä | PÄÄLLÄ | Katutason seinät talopalasta, osat arkista taustalla, keskus seuraa silmää 45 m; LahiLiikkeet.cs r. 1–3, 27 | liikkeet 0\|oletus\|1, oletus päällä Pariisissa | 224.245; 224.247 | KS | talojen-tyyliperheet |
+| Liikkeet, ovet, porttikäytävät ja ikkunat kolmiulotteisina kävellessä | PÄÄLLÄ | Katutason seinät talopalasta, osat arkista taustalla, 45 m; LahiLiikkeet.cs r. 1–3, 27; portin kaari 16 osaa | liikkeet 0\|oletus\|1, oletus päällä Pariisissa | 224.247; 3727f1718c | KS, NR | talojen-tyyliperheet |
 | Raudan ja puun pinta liikkeiden julkisivuissa, ovissa ja kaiteissa läheltä | PÄÄLLÄ | Kuvapinnat lähitalon osiin; Kartta/TalonOsaPinnat.cs r. 2 (A-luvun9-tila PN4b osa 2) | pinnat talonosat 0\|1\|loki, oletus 1 Pariisissa | 224.249 | VS | ainekirjasto |
 | Liike oikealla paikallaan (kahvilan kohdalla kahvila, kirjakaupan kohdalla kirjakauppa) | PÄÄLLÄ | Paikat ja tyypit OpenStreetMap-paketista, ilman pakettia arpa; LahiLiikkeet.cs r. 658–660; sha 07f8b71e44 junassa | liikkeet paikat 0\|1, oletus 1 | 224.267 | KS | talojen-tyyliperheet |
 | Kadunnimet ja talonumerot kilpiin (teksti näkyy) | PÄÄLLÄ | Nimi katunauhasta, numero vain osoitetaulusta, kirjainarkki ja yksi tekstiverkko alle 40 m:n päässä (KartanElama.Kilvet.cs, LahiLiikkeet.Kilvet.cs, KilpiTeksti.shader) | – | 879f6e778c | LAV | kalusteet |
 | Erän 7 katuosat ja rantojen uudet osat Pariisin kaduille | TYÖN ALLA | Osa-arkit junassa (LAV3 9337be191b, 57 arkkia), peliin kytkentä 20261129-kilvet-ja-katuosat-peliin-asti-lav | – | 9337be191b (ei näy) | LAV | kalusteet, rannat |
 | Pehmeä viileä varjo kalusteiden alla maan tasalla | PÄÄLLÄ | Kosketusvarjo: ellipsi jalan alle yhdellä piirrolla, vain silmä alle 10 m, täysi 25 m, häipyy 60 m:iin; Kartta/Kosketusvarjot.cs r. 1–6, 17 | Kosketusvarjot.Kaytossa oletus true (r. 26) | TARKISTAMATTA | VS | kaupungin-valo |
-| Kadun osat omilla paikoillaan: ei osia ajoradalla, pyörätiellä eikä suojatiellä | PÄÄLLÄ | yhden lajitaulun kysely paketissa ja pelissä, vain Pariisi (KatuSijoittelija.cs, sijoittelu-lajit.json) | – | 590ae3d92 | KS | sijoittelu |
+| Kadun osat omilla paikoillaan: ei osia ajoradalla, pyörätiellä eikä suojatiellä | PÄÄLLÄ | yhden lajitaulun kysely paketissa ja pelissä, vain Pariisi (KatuSijoittelija.cs, sijoittelu-lajit.json) | – | 5c8640b6c | KS | sijoittelu |
+| Muurit, aidat, patsaat ja lyhdyt pysyvät, kun katsetta käännetään | PÄÄLLÄ | valinta kameran paikasta ja lajit suunnittain, ei katseesta; määrärajan reunalla osa kutistuu ja rajan siirto häivyttää (ElamanValinta.cs) | ei kytkintä | 2d358274e4 | NS | lahikeha |
+| Kävelijä kiertää penkit, puut, kioskit, pylväät, muurit, aidat ja metron kaiteet | PÄÄLLÄ | Lajitaulu Elava/kulkuesteet.json → piirron listat kulkukarttaan (KulkuKarttaKomento.cs KiinteatEsteet); portit ja polut aukkoina | kulkukartta esteet 0\|1, oletus 1 | 70619cac9d | PK | kävely |
+| Leipomon ja kahvilan ovella i-nappi ja pöytä: Pulu lentää pöydälle ja kertoo kuplina | PÄÄLLÄ | lähimmät alle 20 m kävelyssä, loppu kuittauksesta tai 7 m:n päässä (LiikeEsittelyKone.cs, LiikeEsittely.cs) | pulu liike-esittely 0\|1, oletus 1 | ac62d2873d | KS | liike-esittely |
+| Käymälät | PÄÄLLÄ | KAL1 37 → Kaymala, arkki katuosa-kaymala.json (lieriö, kupera katto); pariisi.json | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | fb49762f21 | LAV, KS | kalusteet |
 
 ## Ihmiset
 
@@ -191,12 +198,12 @@
 | Autot ajavat sillan kannella eivätkä veden pinnassa | PÄÄLLÄ | Versiorivit; katujen korkeudet kartan pinnalle latauksen jälkeen (KartanElama.Autot.cs r. 58) | TARKISTAMATTA | 224.225; Seinen sillat 224.244 | NS, KS | elama, sillat |
 | Autot väistyvät kadonneen rakennuksen jalanjäljeltä ja nimen tai merkin alta | PÄÄLLÄ | Lisävara jalanjäljen ympärillä puoli auton pituutta, nimen tai 3D-merkin ruutulaatikkoon osuva auto pois; KartanElama.Autot.cs r. 8, 30 | – | TARKISTAMATTA | NUI | elama |
 | Taivas ja katu heijastuvat autojen maalissa ja laseissa | PÄÄLLÄ (versiorivi "Kesken") | Pieni heijastuskuutio silmän korkeudelta (taivas ja talot), vain kävellessä; Kartta/KatuHeijastus.cs r. 1–6 | kytkin oletus 1 (KatuHeijastus.cs r. 72; 0 = ei piirtoa) | 224.265 | VS | kaupungin-valo |
-| Auton heijastus läheltä puhtaaksi | TYÖN ALLA | 20261129-auton-heijastus-lahelta-puhtaaksi-vs palautettu sha 13d91314b5 (haara valoseppa/vs2), EI junassa (merge-base ≠ 0) | heijastus 0\|1\|tila, oletus 1 (PALAUTUS.md) | 13d91314b5 (ei junassa) | VS | kaupungin-valo |
+| Auton heijastus läheltä puhtaaksi | PÄÄLLÄ | maali lukee kuution tason 4,6 ja lasi 4,0, normaali pyöristetty (KatuHeijastus.hlsl KatuHeijAuto, KatuHeijPyorista) | heijastus 0\|1\|tila, oletus 1 | 2dc781bd9c | VS | katuheijastus |
 | Pysäköidyt autot kadun varrella | TEKEMÄTTÄ | git grep "pysäköi\|parkki" KartanAutot*.cs = 0; pysäköintikaistat näkyvät vain maalauksena (OSA 1) | – | – | – | elama |
 | Raitiovaunut | POIS | Poistettu omistajan sanalla 7.11.2026 klo 16.43 (KartanElama.Autot.cs r. 3); P-tunnusta ei rivillä | – | – | NS | elama |
 | Kaksipyöräiset liikenteessä (pyöräilijät, skootterit ajossa) | TEKEMÄTTÄ | Koodissa vain seisovat pyörät telineissä ja skootteririvit kalusteina (OhjelmaKohdeKalusteKoodit.cs r. 4, 95–100) | – | – | – | kalusteet |
 | Seisovat kaupunkipyörät ja skootterit kallistuvat rinteen mukaan | PÄÄLLÄ | Yhteinen maan asento kaikelle maassa olevalle; sha 16418f6557 junassa | – | 224.267 | PK | kalusteet, maan-korkeus |
-| Varjo autojen alla | TARKISTAMATTA | Kosketusvarjon lähteinä vain ihmiset, kalusteet ja puut (Kosketusvarjot.cs r. 3–4); KartanElama.Autot.cs:ssä ei varjoriviä (grep "varjo" vain r. 96) | – | – | VS | kaupungin-valo |
+| Varjo autojen alla | PÄÄLLÄ | pehmeä laikku auton mitoista samassa kosketusvarjojen piirrossa (KartanElama.Autot.cs, Kosketusvarjot.cs) | maassa kv nurkka 0\|1, oletus 1 | dab584bce8 | VS | kaupungin-valo |
 
 ## Puut ja kasvit
 
@@ -245,6 +252,8 @@
 | Kävelyn kohde ei katoa: reunalappu metreineen ruudun reunalla ja ei pääsyä -värähdys | TYÖN ALLA | 20261129-kavelyn-kohde-reunalappu-ja-ei-paasya-nui (vain TEHTAVA.md; alkaa IH3:n jälkeen) | – | – | NUI | kävely |
 | Pitkä matka katuverkkoa pitkin ja Lentoon-nappi välähtää yli 300 m:n matkalla | TEKEMÄTTÄ | KV12 (PK + NS) suunnitelmassa 20261124-kavely-vapaasti-ja-reitit.md r. 17, 208, 298; git grep "KV12" koodissa 0 | – | – | PK, NS | kävely |
 | Kävelykunto-raportti kaupungeittain | TEKEMÄTTÄ | KV14 (KS + JU) suunnitelmassa r. 223, 310 | – | – | KS, JU | – |
+| Napautus joen taakse tai korttelien päähän vie kävelijän katuja ja siltaa pitkin perille (enintään 500 m reittiä) | PÄÄLLÄ | Katuverkko katunauhapaketista taustasäikeessä ja A*; Linssit/Ydin/Kavely/KatuVerkko.cs, Kavelija.cs | kulkukartta kauko 0\|1, oletus 1 | 841bee2195 | PK | kävely |
+| Pulu tulee kävelyssä maailmaan vain, kun pyydät esittelyä (i-nappi) | PÄÄLLÄ | Noston palkki, puhe ja eleet eivät kutsu 3D-Pulua; Peli/PulunNakyvyys.cs, UI/Pulu/KavelyPulu.cs; kaikki kaupungit | – | cb76848508 | NUI | pulun-nakyvyys |
 
 ## Lento ja saapuminen
 
@@ -270,3 +279,12 @@
 | Saapumislennon nykäykset: vaihemittari, nimien poiminta perille, keruun raja lennon mittaiseksi | PÄÄLLÄ (tekninen, ei näkyvää muutosta) | sha 1e1860924f junassa (20261129-saapumislennon-nykaykset-ns; VERSIORIVI ei) | – | 1e1860924f | NS | muistin-siivous |
 | Saapumislennon pitkät nykäykset pois: keruu palasina ja vähemmän roskaa | TYÖN ALLA | 20261129-lennon-keruu-palasina-ja-vahemman-roskaa-ns (TEHTAVA.md ja päätettävät, ei PALAUTUS.md); omistaja 28.11. 22.44 P-261128-35 | – | – | NS | muistin-siivous |
 | iPadin kadun ruutuaika takaisin (13–18 kuvaa/s kadulla) | TYÖN ALLA | 20261129-ipadin-ruutuaika-takaisin-ks: mittari ja erittely laatutason kanssa (vain TEHTAVA.md) | – | – | KS | – |
+| Kuumalla laitteella latausruudun odotus on enintään 15 s ja lento lähtee ilman reitin palojen odotusta | PÄÄLLÄ | KaikkiLadattuPaatos.cs, Saapumisvalmius.cs, kuumana reitin haku seis | – | d750d6617b | NUI | – |
+| Kaupungin nimi ja slogan tulevat ruudulle tökkimättä | PÄÄLLÄ | Kirjainten tulon aikana rakentajat ja taustan haut tauolla, keruu odottaa; LatausTahti.cs, EsittelyTekstit.cs | – | d750d6617b | NUI | – |
+| Pulun kommentti kuuluu heti isoisän tarinan jälkeen, myös ilmassa | PÄÄLLÄ | Pulun vuoro ennen kysymyslappua; väli isoisän luennan lopusta enintään 1,0 s; KohtausMaassa.cs, Saapumisesitys.cs | – | cb76848508 | NUI | – |
+
+## Käyttöliittymä
+
+| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
+|---|---|---|---|---|---|---|
+| Noston zoom-napit piilossa maassa kävellessä, näkyvät nostossa ilmassa | PÄÄLLÄ | NostonZoomPino.cs, NostonZoomNapit.cs | – | d750d6617b | NUI | – |

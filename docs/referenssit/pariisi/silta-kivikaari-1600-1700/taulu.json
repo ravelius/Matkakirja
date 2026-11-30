@@ -1,0 +1,104 @@
+{
+  "taso": "pariisi",
+  "laji": "silta-kivikaari-1600-1700",
+  "nimi": "silta-kivikaari-1600-1700",
+  "suoja": "",
+  "tuntomerkit": [],
+  "mitat": [
+    {
+      "nimi": "Pont Marie (1614-1635): pituus maatukien välillä",
+      "arvo": 92,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-marie-a-paris/ : \"Longueur totale : 92 m environ entre culées\" | paris1900, https://paris1900.lartnouveau.com/ponts/pont_marie.htm : \"d'une longueur de 92 m\" (haettu 29.11.2026). fr.wikipedian teksti on sama kuin AFGC:n (yksi lähde). Ristiriita: Lazare 1844: 93,97 m. paris1900 ja AFGC voivat nojata samaan alkuperäisaineistoon; riippumattomuutta ei voi osoittaa."
+    },
+    {
+      "nimi": "Pont Marie: leveys",
+      "arvo": 22.6,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-marie-a-paris/ : \"Largeur utile : 22,60 m\" | paris1900, https://paris1900.lartnouveau.com/ponts/pont_marie.htm : \"pour une largeur de 22,60 m\" (haettu 29.11.2026). Ristiriita: Lazare 1844: 23,70 m otsapintojen välillä (ennen 1850-luvun töitä). paris1900 ja AFGC voivat nojata samaan alkuperäisaineistoon; riippumattomuutta ei voi osoittaa."
+    },
+    {
+      "nimi": "Pont Marie: kaarien määrä",
+      "arvo": 5,
+      "yksikko": "kpl",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: AFGC, https://www.afgc.asso.fr/history-heritage/pont-marie-a-paris/ : \"comportant cinq arches\" | Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/Marie_(pont) : \"Le pont Marie est composé de cinq arches en plein cintre\" (haettu 29.11.2026). paris1900: neljä puoliympyrää ja yksi anse de panier."
+    },
+    {
+      "nimi": "Pont Marie: pienin jänneväli (nykyinen)",
+      "arvo": 14,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: AFGC, https://www.afgc.asso.fr/history-heritage/pont-marie-a-paris/ : \"d'ouverture variant entre 14 et 18 m\" (haettu 29.11.2026). AFGC ja fr.wikipedia sama teksti = yksi lähde. Ristiriita: Lazare 1844: 12,80-14,20."
+    },
+    {
+      "nimi": "Pont Marie: suurin jänneväli (nykyinen)",
+      "arvo": 18,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: AFGC, https://www.afgc.asso.fr/history-heritage/pont-marie-a-paris/ : \"d'ouverture variant entre 14 et 18 m\" (haettu 29.11.2026). Ristiriita: Lazare 1844: suurin 14,20."
+    },
+    {
+      "nimi": "Pont Marie vuonna 1844: pienin jänneväli",
+      "arvo": 12.8,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/Marie_(pont) : \"de 12 m. 80 c. à 14 m. 20 c. d'ouverture\" (haettu 29.11.2026). Vanha mitta, ristiriidassa AFGC:n 14-18 kanssa."
+    },
+    {
+      "nimi": "Vanha Pont Saint-Michel (n. 1618-1857): kaarien määrä",
+      "arvo": 4,
+      "yksikko": "kpl",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/M : \"Ce pont se compose de quatre arches à plein cintre\" | AFGC, https://www.afgc.asso.fr/history-heritage/pont-saint-michel-a-paris/ : \"entre 1618 et 1624 avec quatre arches\" (haettu 29.11.2026). Purettu silta; historiallinen malli."
+    },
+    {
+      "nimi": "Vanha Pont Saint-Michel: pituus maatukien välillä",
+      "arvo": 57.6,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/M : \"Sa longueur entre les culées est de 57 m. 60 c.\" (haettu 29.11.2026). Purettu 1857."
+    },
+    {
+      "nimi": "Vanha Pont Saint-Michel: leveys otsapintojen välillä",
+      "arvo": 25.1,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Lazare, Dictionnaire 1844 (Wikisource), https://fr.wikisource.org/wiki/Dictionnaire_administratif_et_historique_des_rues_de_Paris_et_de_ses_monuments/M : \"sa largeur entre les têtes est de 25 m. 10 c.\" (haettu 29.11.2026). Purettu 1857."
+    },
+    {
+      "nimi": "Vanha Pont Saint-Michel: sivukaarien jänneväli",
+      "arvo": 10,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: AFGC, https://www.afgc.asso.fr/history-heritage/pont-saint-michel-a-paris/ : \"dont deux arches latérales de 10m\" (haettu 29.11.2026). Purettu 1857."
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [
+    {
+      "saanto": "Pont Marie: Île Saint-Louisin ja quai de l'Hôtel-de-Villen välissä",
+      "lahde": "1 lähde: fr.wikipedia Pont Marie, johdanto: \"Il relie l'île Saint-Louis au quai de l'Hôtel-de-Ville\" (29.11.2026)"
+    }
+  ],
+  "kuvat": [],
+  "pelipaikka": {
+    "lat": 48.852778,
+    "lon": 2.3575,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Pont Marie, koordinaattikentät (29.11.2026). Esimerkkikohteen keskipiste; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
+  "kortti": null,
+  "ei_tiedeta": [
+    "Pont Marie: välipilarien leveys",
+    "Pont Marie: viiden kaaren yksittäiset jännevälit",
+    "Pont Marie: kaarien laen korkeus, kaiteen korkeus",
+    "vanhan Pont Saint-Michelin pilarien leveys"
+  ],
+  "hyvaksytty": null
+}
