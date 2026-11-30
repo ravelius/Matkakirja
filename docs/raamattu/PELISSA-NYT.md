@@ -21,6 +21,7 @@
 | Illan valo: himmeä viileä valo, varjot häipyvät | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | kaupungin-valo |
 | Talojen ja kalusteiden varjot kadulla | PÄÄLLÄ | syvyyskartta auringosta 100 m kävelijän ympäriltä; heittäjät talot ja katukalusteet (pöydät, tuolit, penkit, lyhdyt) ≤ 46 m (KatuVarjoKartta.cs) | valo katuvarjo kartta, kalusteet-0\|1, oletus 1 | ebc45e7104 | VS | kaupungin-valo |
 | Talojen varjon reuna kadulla sileänä viivana | PÄÄLLÄ | rajan paikka etäisyyskartasta tekseliä tarkemmin, nurkat terävinä, kaikki kaupungit ja lukijat (KatuVarjo.hlsl r. 138, KatuVarjoSiluetti.shader) | valo katuvarjo kartta reuna-0\|reuna-1, oletus 1 | 6749465dbf | VS | kaupungin-valo |
+| Valo ja varjo kävellessä kuin valokuvassa | PÄÄLLÄ | valokuvista mitattu päivä (ValoKohteet.ValokuvaPaiva), sävykäyrä KarttaFilmissä, utu 30–6000 m; alle 1 km | kuva kavely.valokuva 0\|1 oletus 1; kavely.agx oletus 0 | 73072080af | VS | kaupungin-valo |
 
 ## Taivas, utu ja kuva
 
@@ -42,6 +43,8 @@
 | Lentokoneen lennon kuvasävy | PÄÄLLÄ | URP-volyymi Filmipino: hehku 0,3, kontrasti +8, saturaatio −6, lämpö +7, vinjetti 0,24, rae 0,22 (KuvaSaadotRivitVS.cs r. 69–79) | kehittäjän Kuvan efektit -paneeli (lento.*) | ennen 224.226 | VS | – |
 | Iltataivas ja purppura kajo | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | taivas |
 | Sävykoe: luonnollisemmat maan, veden, puiden ja nähtävyyksien värit ja kevyt filmi | KYTKIN | yksi teho albedoon ja filmiin, 0 = ennallaan (SavyRealismi.hlsl) | savy realismi 0..1 tai kortin savyRealismi, oletus 0 | 69ceb04bbe | NS | savy-realismi |
+| Hehku ja halaatio kartalla, kävellen pois | PÄÄLLÄ | KarttaFilmin passiin hehku 0,15 ja halaatio 0,2 vain kartalla; kävellen 0 (kortti valo-ja-materiaalit 5) | kuva-oletukset.json kartta.* 0.15/0.2, kavely.* 0 | 73072080af | VS | – |
+| Kuvan laatu laitetasoittain ja valinta Kuvan laatu | PÄÄLLÄ | 4 tasoa yhdestä taulusta Kartta/Resources/laatutasot.json (LaatuTaulu.cs); Mac kävely 1,0 TAA | päävalikko Kuvan laatu, oletus Automaattinen | 17db8afa3 | NS | laatutasot |
 
 ## Maa ja kadun pinta
 
@@ -139,7 +142,7 @@
 | Siltojen lyhdyt vedessä joki alas -tilassa | TARKISTAMATTA | PS2 JATKO 1; korjaus b30b66fa51 ei ollut junassa 28.11. (A-luvun9 r. 57); nykytila TARKISTAMATTA | – | – | KS | sillat |
 | Siltojen ja rantamuurin valumat, sillan raudan ruoste ja kannen ajourat | PÄÄLLÄ | OhjelmaKohde.shader SiltaKivi, SiltaPinta, AineAjourat | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
 | Kaupungin lähivesi liikkuu myös kameran levätessä | PÄÄLLÄ | Lahivesi.cs pitää kartan piirrossa pohja-animaationa (30 fps), kun EmaVettä on ruudun lähialueella | Lahivesi.Kaytossa, oletus true | 28087653bd | NS | elava-kerros |
-| Pont Royal: korikaaret, rengaskivet, porrastetut hatut, holvikivet, vesiraja, valumat, medaljonki, tulva-asteikot | PÄÄLLÄ | PS2–PS5; ikä kärkiväreinä kortista; segmenttikaari puuttuu (r. 95) | – | 224.266; 91f1a8f7c5 | KS, LAV, NR | sillat |
+| Pont Royal: korikaaret, rengaskivet, porrastetut hatut, holvikivet, vesiraja, valumat, medaljonki, tulva-asteikot | PÄÄLLÄ | PS2–PS5; ikä kärkiväreinä kortista, myös rengaskivissä (rengas_savy 0,97) | – | 224.266; 7ae9929787 | KS, LAV, NR | sillat |
 | Laivat ja asuntoproomut joella | PÄÄLLÄ | todellisen kokoiset alukset väylällä siltojen aukkojen kautta, asuntoproomut muurin vieressä; Seine Grenelle–Pont Neuf, Thames; Jokialukset.cs | ui kartanelama jokialukset 1\|0\|tila, oletus 1 | d7bc0bfecd | PK | jokialukset |
 
 ## Kalusteet, kilvet ja liikkeet
@@ -179,6 +182,7 @@
 | Liikkeen kyltissä lajin sana, markiisi lajin värissä, apteekin risti, suljetulla rullakaihdin | PÄÄLLÄ | OSM-lajista, arkki liikejulkisivu.json, kieli paketin metasta, 35 m; LahiTaloSaanto.cs LiikeJulkisivu | liikkeet julkisivu 0\|1, oletus 1 | 0e27964556 | LAV | kalusteet |
 | Kadun osat omilla paikoillaan, metron kaide jalkakäytävällä | PÄÄLLÄ | lajitaulun kysely paketissa ja pelissä, Pariisi; metron säde mallista (sijoittelu-lajit.json) | – | 6900b479bf | KS | sijoittelu |
 | Kalusteet tarkentuvat lähestyessä | PÄÄLLÄ | Alle 25 m lähiversio instansseittain, 25–28 m dither, kauempana 64 m:n ruutuverkot taustasäikeessä; KartanElama.Kalusteet.cs r. 812 | ui kartanelama ky7 1\|0, oletus 1 | 5336c0abeb | NUI | kalusteet |
+| Aita aukeaa polun ja portin kohdalla, vieressä oleva muuri ei katoa | PÄÄLLÄ | Piirto ohittaa kulkukartan aukot; karsinta palan päistä ja harjalta | kulkukartta esteet, oletus 1 | 2ab3b25360 | NS | kävely |
 
 ## Ihmiset
 
@@ -218,6 +222,9 @@
 | Seisovat kaupunkipyörät ja skootterit kallistuvat rinteen mukaan | PÄÄLLÄ | Yhteinen maan asento kaikelle maassa olevalle; sha 16418f6557 junassa | – | 224.267 | PK | kalusteet, maan-korkeus |
 | Varjo autojen alla | PÄÄLLÄ | pehmeä laikku auton mitoista samassa kosketusvarjojen piirrossa (KartanElama.Autot.cs, Kosketusvarjot.cs) | maassa kv nurkka 0\|1, oletus 1 | dab584bce8 | VS | kaupungin-valo |
 | Autot ajavat kaistalla vaihtelevin välein (ryhmiä ja aukkoja), pienin väli 8 m | PÄÄLLÄ | Linssit/Ydin/Elava/KartanAutot.cs (Valit, PieninValiM) | – | 3e7d9d97ee | PK | – |
+| Pysäköidyt skootterit ja pyörät kadun varrella | PÄÄLLÄ | vapaisiin ruutuihin ja kalustekaistalle, kalusteiden ruutuverkoissa, renkaat maassa (PysakoidytKaksipyoraiset.cs, KartanElama.Kaksipyoraiset.cs) | kartanelama kaksipyoraiset 0\|1, oletus 1 | a97960fac | NUI | autot |
+| Ajavia autoja kaistalla kaupungin kortin välillä (Pariisi 30 m) | PÄÄLLÄ | kortin AutoValiM, PK:n välijakauma (KartanAutot.cs Lue) | kartanelama autotiheys 0\|1, oletus 1 | a97960fac | NUI | autot |
+| Ajavat skootterit ja pyörät autojen väleissä | KYTKIN | ei kuljettajia (KK 16.42); KaksipyoraisetAjossa.cs | kartanelama kaksipyoraiset ajavat 0\|1, oletus 0 | a97960fac | NUI | autot |
 
 ## Puut ja kasvit
 
