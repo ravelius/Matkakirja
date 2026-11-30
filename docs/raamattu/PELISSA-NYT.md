@@ -85,6 +85,7 @@
 | Auton maalipinnan heijastus puhtaaksi läheltä | TYÖN ALLA | 20261129-auton-heijastus-lahelta-puhtaaksi-vs (KK merkitsi 3f43a3330 KORJATTAVAKSI) | – | – | VS | – |
 | Kaupungin kattoväri jatkuu pohjan taloihin kauempana | PÄÄLLÄ | varjostimessa, lähiraja 1 500–3 000 m (KattoSavy.cs r. 23 Paalla = true, r. 32) | kattosavy paalle\|pois, oletus päällä | 224.226 | NS | – |
 | Lähitalon katon kuvapinta, markiisien kangas | TEKEMÄTTÄ | PN4b osa 2 JATKO 25.11. (A-luvun9 r. 15); onko myöhemmin tehty: TARKISTAMATTA | – | – | VS | ainekirjasto |
+| Ikkunat: osa luukuista kiinni, osa ikkunoista auki, läheltä verho tai huone | PÄÄLLÄ | sama arpa lähellä ja kaukana, osuudet perhekortista; Julkisivu.hlsl JsIkkunaTila | asuntoikkunat 2 | 55f70f3884 | VS | luukut |
 
 ## Nähtävyydet
 
@@ -135,6 +136,7 @@
 | Vastarannan muurin kylki maalattuna kauempaa | PÄÄLLÄ | veden pikseli kivimuurin kyljeksi (ElavaMaa.cs r. 89 RantaMuuri = true) | valo maa ranta 2 | 224.229 | VS | maa |
 | Siltojen lyhdyt vedessä joki alas -tilassa | TARKISTAMATTA | PS2 JATKO 1; korjaus b30b66fa51 ei ollut junassa 28.11. (A-luvun9 r. 57); nykytila TARKISTAMATTA | – | – | KS | sillat |
 | Siltojen ja rantamuurin valumat, sillan raudan ruoste ja kannen ajourat | PÄÄLLÄ | OhjelmaKohde.shader SiltaKivi, SiltaPinta, AineAjourat | pinnat kuluma 0\|1\|loki, oletus 1 | 466691c820 | VS | ainekirjasto |
+| Kaupungin lähivesi liikkuu myös kameran levätessä | PÄÄLLÄ | Lahivesi.cs pitää kartan piirrossa pohja-animaationa (30 fps), kun EmaVettä on ruudun lähialueella | Lahivesi.Kaytossa, oletus true | 28087653bd | NS | elava-kerros |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -260,6 +262,7 @@
 | Napautus joen taakse tai korttelien päähän vie kävelijän katuja ja siltaa pitkin perille (enintään 500 m reittiä) | PÄÄLLÄ | Katuverkko katunauhapaketista taustasäikeessä ja A*; Linssit/Ydin/Kavely/KatuVerkko.cs, Kavelija.cs | kulkukartta kauko 0\|1, oletus 1 | 841bee2195 | PK | kävely |
 | Pulu tulee kävelyssä maailmaan vain, kun pyydät esittelyä (i-nappi) | PÄÄLLÄ | Noston palkki, puhe ja eleet eivät kutsu 3D-Pulua; Peli/PulunNakyvyys.cs, UI/Pulu/KavelyPulu.cs; kaikki kaupungit | – | cb76848508 | NUI | pulun-nakyvyys |
 | Kävelypaikan valinta lennosta: kamera laskee suoraan alas, katse pysyy valinnan suunnassa | PÄÄLLÄ | Linssit/Ydin/Kavely/Vierailu.cs (ValintaSuuntima, VapaaLahestyminen), PalloKierto.Kavele.cs | – | 9f1082236a | PK | kävely |
+| Ruudun alin 2/5 kävelee sormen vedolla, ylempi kääntää katsetta; vedon aikana hento raja | PÄÄLLÄ | Ydin/Kavely/KavelyAlueVeto.cs, PalloKierto.Kavely.cs, UI/KavelyVetoRaja.cs; ohjain.json kavely.AlueVeto | – | be5ab10b7c | PK | kävely |
 
 ## Lento ja saapuminen
 
