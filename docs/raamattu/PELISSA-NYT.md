@@ -63,6 +63,7 @@
 | Nähtävyyden maa tasainen jalanjäljen alla | PÄÄLLÄ | tasot kohteen tiedoista, sama kaava kartalla ja CPU:lla (KohdeTasa.hlsl; Komennot.cs r. 1491 kommentti: keino 2 oletus) | ohjelmakohteet pohja nyt\|kartta\|tasoitus | TARKISTAMATTA | NS | maan-tasoitus |
 | Tien ja aukion pinta vaihtuu vain rajaa pitkin, pyörätielle oma pinta | TYÖN ALLA | 20261129-tien-pinta-vaihtuu-vain-rajaa-pitkin-ns (nyt aukion kiveys 4,5 m:n etäisyydestä ajoradasta, TEHTAVA.md) | – | – | NS | maa |
 | Maa läheltä lajeittain: asfaltti, reunakivi, kiveys, laatta, nurmi, hiekka, vesi; rajat suoria tai kaaria | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja lajipalan etäisyyskentästä (ElavaLaji.cs laji25) | valo maa 0\|1, oletus 1 | 435eac53b4 | NS, VS, KS | maa |
+| Katu reunakivestä reunakiveen asfalttia pyöräkaistoineen, puiston käytävät vaaleaa soraa | PÄÄLLÄ | lajipala laji26: katutila OSM-leveyksistä (ElavaLaji R, PY), sora EmaSora, asfaltti EmaAsfaltti | valo maa 0\|1, oletus 1 | 980e1a738f | KS | maa, katunauhat |
 
 ## Talot ja julkisivut
 
