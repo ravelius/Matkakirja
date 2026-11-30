@@ -50,7 +50,7 @@
 | Kadun kuluma: ajourat ja kourun lika | PÄÄLLÄ | samassa maan pinnassa (ElavaMaa.hlsl r. 1322–1331, käytetyt pinnat LAHTOTILA.md) | pinnat maa | 224.249 | VS | maa |
 | Lika maassa seinän juuressa | TEKEMÄTTÄ | jonossa NS:lle tien pinnan jälkeen (pienet-viat.md MYÖHEMMIN, P-261129-21) | – | – | NS | maa |
 | Bussi- ja pyöräkaistat, nuolet, BUS- ja pysäköintimerkit, pysäkin siksak | PÄÄLLÄ | maan varjostimessa katunauhoista, vain kävellen, ikkuna 380 m, häive 90–120 m (KartanElama.Maamerkinnat.cs r. 1–12, 26) | maa merkinnat 0\|1, oletus 1 | 224.262 | NS | katunauhat, maa |
-| Kaivonkannet, puiden ritilät ja varoituslaatat | PÄÄLLÄ | sama maamerkintöjen varjostin (KartanElama.Maamerkinnat.cs r. 2) | maa merkinnat kannet 0\|1, laatat 0\|1, oletus 1 | 224.262 (laatat 224.266) | NS | maa |
+| Kaivonkannet, puiden ritilät ja varoituslaatat | PÄÄLLÄ | maamerkintöjen varjostin (KartanElama.Maamerkinnat.cs r. 2), kansi k3: sauma ja nostoreiät (MaamerkkiAtlas.cs) | maa merkinnat kannet 0\|1, laatat 0\|1, oletus 1 | fb49762f21 | NS, LAV | maa |
 | Suojatiet ja kaistaviivat | PÄÄLLÄ | suojatien raidat KartanElama.Suojatiet (KartanElama.Maamerkinnat.cs r. 12); kaistaviivan piirtäjä TARKISTAMATTA | TARKISTAMATTA | 224.251, katko 224.264 | NS | katunauhat |
 | Kadulle laskeutuessa katu valmis heti ilman keltaista tai harmaata välivaihetta | PÄÄLLÄ | TARKISTAMATTA (versiorivit) | TARKISTAMATTA | 224.251, 224.254 | NS | maa |
 | Maa ja autojen renkaat tarkalla paikalla myös mäessä | PÄÄLLÄ | kaavan maa piirretyn maan tasolle ja maalaattojen tarkkuus (5e089850f, 6303b6790 junassa); tapa TARKISTAMATTA | – | 224.266 | NS | maan-korkeus |
@@ -139,12 +139,12 @@
 | Katulyhdyt, penkit ja pollarit kadun varrella | PÄÄLLÄ | Kalustepaketin pisteet lähikehässä, L1-osat kaupungin kortista (Pariisi vihreä lyhty ja penkki); KartanElama.Kalusteet.cs r. 1–33 | ui kartanelama kalusteet 1\|0, oletus 1 (r. 33) | 224.206; Pariisi 224.209 | NUI, KS, LAV | kalusteet |
 | Liikennevalot risteyksissä | PÄÄLLÄ | Sama kalustekerros, L1 Liikennevalo (kolme valoa lippoineen), pariisilainen malli; KartanKalusteet.cs laji Valo (r. 36) | ui kartanelama kalusteet, oletus 1 | 224.206; pariisilainen malli 224.210 | NUI, LAV | kalusteet |
 | Valurauta ja puu lyhdyissä, penkeissä ja mainostolpissa läheltä | PÄÄLLÄ | Kirjaston kuvapinnat, raudassa kuluma; KalustePinnat.cs r. 1–3; Pariisin rivillä "pinnat" (kaupungit.json r. 14) | pinnat kalusteet 0\|1\|loki, oletus 1 "pinnat"-kaupungissa | 224.249 | VS | kalusteet, ainekirjasto |
-| Morris-pylväät (kerma julistepinta, tummanvihreä kupu) | PÄÄLLÄ | KAL1-koodi 7 → MorrisPylvas; paketin pisteet + tiheyssääntö (bulevardi 80 m, pääkatu 120 m); tyyliperheet/kalusteet/pariisi.json | ui kartanelama kalusteet (osat), oletus 1 | 224.211; nykyasu 224.241 | KS, LAV, NUI | kalusteet |
+| Morris-pylväät (kerma julistepinta, tummanvihreä kupu) | PÄÄLLÄ | KAL1 7 → MorrisPylvas, arkki katuosa-morris-pylvas.json (lohkoinen kupu, uurrettu sokkeli); tiheyssääntö, pariisi.json | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | fb49762f21 | KS, LAV, NUI | kalusteet |
 | Julisteet mainostolpissa (Carmen, Le Chat Noir ym. 10 kpl) | PÄÄLLÄ | Julistearkki ladataan kerran, kun kalustepinnat ovat päällä (StreamingAssets/julisteet); KalustePinnat.cs r. 3 | pinnat kalusteet, oletus 1 Pariisissa | 224.249 | NUI, SK | kalusteet |
 | Mupi-mainostaulut | PÄÄLLÄ | KAL1-koodi 35 muunnelma 1 → Mupi (KartanKalusteet.cs r. 86–89), julisteet samasta arkista | kalusteet, oletus 1 | TARKISTAMATTA | KS, NUI | kalusteet |
 | Metron sisäänkäynnit ja metron merkit | PÄÄLLÄ | Koodi 9 → MetroSisaankaynti, MetroMasto kortista (pariisi.json) | kalusteet, oletus 1 | 224.211 (merkit 224.240) | KS, LAV | kalusteet |
 | Kävelijä kiertää metron sisäänkäynnin kaiteet | PÄÄLLÄ | Kalusteiden estekoodit kulkukarttaan (KulkuKarttaKomento.cs r. 126–151); sha dbaf8a166b junassa | – | 224.267 | PK | kävely |
-| Lehtikioskit | PÄÄLLÄ | Koodi 8 → Lehtikioski, tiheyssääntö (bulevardi 150 m, pääkatu 250 m; pariisi.json) | kalusteet, oletus 1 | 224.241 | LAV, KS | kalusteet |
+| Lehtikioskit | PÄÄLLÄ | Koodi 8 → Lehtikioski, arkki katuosa-lehtikioski.json (avoin myyntipuoli, kupera katto); tiheyssääntö, pariisi.json | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | fb49762f21 | LAV, KS | kalusteet |
 | Kahvilaterassit, aurinkovarjot, lasiseinät, vihreät jäteastiat | PÄÄLLÄ | Koodit 12 KahvilaTerassi (tuolit vastakkain tai kolme), 50 TerassiVarjo, 47 TerassiLasiseina, 49 Jateastia; pariisi.json | kalusteet, oletus 1 | 224.211; varjot ja astiat 224.244; lasi 224.245 | KS, LAV, NUI | kalusteet |
 | Wallace-lähteet, postilaatikot, bussikatokset ja -pysäkit, roska-astiat, bukinistit | PÄÄLLÄ | Koodit 10/1, 13, 14, 29, 22, 27 (pariisi.json); tiheyssääntö lisää puuttuvia (roska-astia 20–30 m, bukinisti 14 m) | kalusteet, oletus 1 | 224.211 (lajeittain TARKISTAMATTA) | KS, LAV | kalusteet |
 | Pyöräasemat, apteekin ristit, latauspylväät, historia- ja opastekilvet, seinäkellot, puun kuopat | PÄÄLLÄ | Koodit 36, 41, 42, 43, 44, 45 ja ApteekinRisti kortista (pariisi.json) | kalusteet, oletus 1 | 224.240 (pyörät, ristit); kellot 224.245; muut TARKISTAMATTA | KS, LAV | kalusteet |
@@ -165,6 +165,7 @@
 | Muurit, aidat, patsaat ja lyhdyt pysyvät, kun katsetta käännetään | PÄÄLLÄ | valinta kameran paikasta, ei katseen suunnasta; määrärajan reunalla osa kutistuu etäisyyden mukaan (ElamanValinta.cs) | ei kytkintä | a6205e6694 | NS | lahikeha |
 | Kävelijä kiertää penkit, puut, kioskit, pylväät, muurit, aidat ja metron kaiteet | PÄÄLLÄ | Lajitaulu Elava/kulkuesteet.json → piirron listat kulkukarttaan (KulkuKarttaKomento.cs KiinteatEsteet); portit ja polut aukkoina | kulkukartta esteet 0\|1, oletus 1 | 70619cac9d | PK | kävely |
 | Leipomon ja kahvilan ovella i-nappi ja pöytä: Pulu lentää pöydälle ja kertoo kuplina | PÄÄLLÄ | lähimmät alle 20 m kävelyssä, loppu kuittauksesta tai 7 m:n päässä (LiikeEsittelyKone.cs, LiikeEsittely.cs) | pulu liike-esittely 0\|1, oletus 1 | ac62d2873d | KS | liike-esittely |
+| Käymälät | PÄÄLLÄ | KAL1 37 → Kaymala, arkki katuosa-kaymala.json (lieriö, kupera katto); pariisi.json | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | fb49762f21 | LAV, KS | kalusteet |
 
 ## Ihmiset
 
