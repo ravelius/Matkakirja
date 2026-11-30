@@ -253,6 +253,7 @@
 | Pitkä matka katuverkkoa pitkin ja Lentoon-nappi välähtää yli 300 m:n matkalla | TEKEMÄTTÄ | KV12 (PK + NS) suunnitelmassa 20261124-kavely-vapaasti-ja-reitit.md r. 17, 208, 298; git grep "KV12" koodissa 0 | – | – | PK, NS | kävely |
 | Kävelykunto-raportti kaupungeittain | TEKEMÄTTÄ | KV14 (KS + JU) suunnitelmassa r. 223, 310 | – | – | KS, JU | – |
 | Napautus joen taakse tai korttelien päähän vie kävelijän katuja ja siltaa pitkin perille (enintään 500 m reittiä) | PÄÄLLÄ | Katuverkko katunauhapaketista taustasäikeessä ja A*; Linssit/Ydin/Kavely/KatuVerkko.cs, Kavelija.cs | kulkukartta kauko 0\|1, oletus 1 | 841bee2195 | PK | kävely |
+| Pulu tulee kävelyssä maailmaan vain, kun pyydät esittelyä (i-nappi) | PÄÄLLÄ | Noston palkki, puhe ja eleet eivät kutsu 3D-Pulua; Peli/PulunNakyvyys.cs, UI/Pulu/KavelyPulu.cs; kaikki kaupungit | – | cb76848508 | NUI | pulun-nakyvyys |
 
 ## Lento ja saapuminen
 
@@ -278,3 +279,12 @@
 | Saapumislennon nykäykset: vaihemittari, nimien poiminta perille, keruun raja lennon mittaiseksi | PÄÄLLÄ (tekninen, ei näkyvää muutosta) | sha 1e1860924f junassa (20261129-saapumislennon-nykaykset-ns; VERSIORIVI ei) | – | 1e1860924f | NS | muistin-siivous |
 | Saapumislennon pitkät nykäykset pois: keruu palasina ja vähemmän roskaa | TYÖN ALLA | 20261129-lennon-keruu-palasina-ja-vahemman-roskaa-ns (TEHTAVA.md ja päätettävät, ei PALAUTUS.md); omistaja 28.11. 22.44 P-261128-35 | – | – | NS | muistin-siivous |
 | iPadin kadun ruutuaika takaisin (13–18 kuvaa/s kadulla) | TYÖN ALLA | 20261129-ipadin-ruutuaika-takaisin-ks: mittari ja erittely laatutason kanssa (vain TEHTAVA.md) | – | – | KS | – |
+| Kuumalla laitteella latausruudun odotus on enintään 15 s ja lento lähtee ilman reitin palojen odotusta | PÄÄLLÄ | KaikkiLadattuPaatos.cs, Saapumisvalmius.cs, kuumana reitin haku seis | – | d750d6617b | NUI | – |
+| Kaupungin nimi ja slogan tulevat ruudulle tökkimättä | PÄÄLLÄ | Kirjainten tulon aikana rakentajat ja taustan haut tauolla, keruu odottaa; LatausTahti.cs, EsittelyTekstit.cs | – | d750d6617b | NUI | – |
+| Pulun kommentti kuuluu heti isoisän tarinan jälkeen, myös ilmassa | PÄÄLLÄ | Pulun vuoro ennen kysymyslappua; väli isoisän luennan lopusta enintään 1,0 s; KohtausMaassa.cs, Saapumisesitys.cs | – | cb76848508 | NUI | – |
+
+## Käyttöliittymä
+
+| Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
+|---|---|---|---|---|---|---|
+| Noston zoom-napit piilossa maassa kävellessä, näkyvät nostossa ilmassa | PÄÄLLÄ | NostonZoomPino.cs, NostonZoomNapit.cs | – | d750d6617b | NUI | – |
