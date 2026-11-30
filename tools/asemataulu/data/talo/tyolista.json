@@ -2,6 +2,18 @@
  "kysymykset": [],
  "rivit": [
   {
+   "otsikko": "PK Kävelyn vetoalue: ruudun alin 2/5 kävelee sormen vedolla kuten lennon kartan vieritys … (PK)",
+   "teksti": "Jokaisen 3D-kaupungin kävelyssä sormen veto ruudun alimmalta 2/5:lta kävelee eteen, taakse ja sivuttain niin, että maa sormen alla seuraa sormea kuten lennon kartan vierityksessä, ylimmän 3/5:n veto kääntää katsetta kuten nyt ja napautus kävelee napautettuun kohtaan kuten nyt, ja vedon aikana rajan kohdalla on hento koko ruudun levyinen katkoviiva ja vasemmassa reunassa viivan yläpuolella hento teksti \"katse\" ja alapuolella \"kävely\", iPad vaakana ja iPhone pystyssä.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "PK",
+   "jarj": 0,
+   "omistajalle": "Kävelyn vetoalue: ruudun alin 2/5 kävelee sormen vedolla kuten lennon kartan vieritys",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1796039295929
+  },
+  {
    "otsikko": "Karttaversio vain muuttuneet + kopioesto (KS)",
    "teksti": "Uusi karttaversio (pallo ja maasto) kirjoittaa ämpäriin vain muuttuneet laatat ja yhden luettelon eikä kopioi muuttumattomia, ja jokainen repon koko sarjan kopio pysähtyy kopiovahtiin ilman omistajan P-tunnusta, joten S-34 pysyy voimassa koneellisesti.",
    "lisa": "",
@@ -28226,7 +28238,7 @@
    "paketti": "Julkaisu ja luvat"
   }
  ],
- "ts": 1796038658725,
+ "ts": 1796039295929,
  "vahti": "kunnossa",
  "asiat": [
   {
