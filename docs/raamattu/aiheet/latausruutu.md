@@ -11,6 +11,7 @@ SÄÄNNÖT:
 4. Kaupungin nimi on keskellä ruutua kaikilla laitteilla. [P-261118-20]
 5. Saapuminen yhtenä liikkeenä: kuvat tulevat heti, kun zoomaus on valmis, eikä kartta kierrä ennen niitä; kuvina tärkeimpien nähtävyyksien havainnekuvat; lento on jo käynnissä, kun viimeinen kuva häipyy (ei taukoa eikä nykäystä). [P-261124-27]
 6. Havainnekuvien koko sarja myös valmiiksi ladatussa kaupungissa (pituus säännön saapuminen-ja-intro 8 mukaan: Pariisi 5, aloituskaupunki 6, muut 3). Kuvien aikana vain William; isoisän tarina lennon lopussa Tuileries'n kohdalla (saapuminen-ja-intro 8–9). [P-261124-29] [P-261124-30]
+7. Kaupungin nimi ja slogan tulevat ruutuun tökkimättä: teksti lasketaan ennalta eikä raskas työ osu sen ajalle. [P-261130-9]
 
 TARKISTUS:
 - Lennon laskuririvi LL0b: näkyvissä ilmestyneitä, nousuja, piilossa myöhästyneitä ja kesken olevia näkyviä karttapaloja kaikkia 0.

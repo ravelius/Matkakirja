@@ -9,14 +9,14 @@ SÄÄNNÖT:
 4. Heijastus kevyin hyvännäköinen tapa; raskas vain uusimmille. [R-2.133]
 5. Yksi elokuvamainen jälkikäsittely ilman säätimiä: syvät ja viileät varjot, lämmin valo, maltillinen kylläisyys, filmirae, vinjetti, hento hehku, pehmennys kaukana. Pallossa täysi; kartalla kevyt, terävöity, ei hehkua; juoksupelissä ei sävykäyrää; Pariisin 3D niin aidon näköinen kuin mahdollista, vain kevyt elokuvamainen lämmin sävytys: ei raetta, vinjettiä eikä hehkua, varjon viileys valosta, kaukana aito utu, ei sumennusta. [R-2.102] [P-261112-16] [P-261127-7]
 6. Juoksupelin sävyt ja kontrasti havainnekuvan tasolla, ei liian tummia mustia eikä vahvoja värejä. [P-261024-2]
-7. Museon kohdevalon keila tasainen, ilman kuumaa kohtaa, ei heijastu teoksesta; seinä terävä pysähdysetäisyydeltä. Kehysten, patsaiden ja nurkkien varjot pehmeät, leivotut. [R-2.132] [R-2.133]
-8. Sää vaihtuu itsestään, ei valita; oletus selkeä, harvoin lyhyt kuuro pilvien tummuessa, joskus ukkonen ja märät kiiltävät kadut. Hosteet kevyitä. [R-2.99]
+7. Museon kohdevalon keila tasainen, ilman kuumaa kohtaa, ei heijastu teoksesta; seinä terävä pysähdysetäisyydeltä. Kehysten, patsaiden ja nurkkien varjot pehmeät. [R-2.132] [R-2.133]
+8. Sää: oletus selkeä, harvoin lyhyt kuuro pilvien tummuessa, joskus ukkonen ja märät kiiltävät kadut. Hosteet kevyitä. [R-2.99]
 9. Taivas (Pariisin maalattu kaikkialla) ja kaupunki elävät kevyesti: pilvet, usva, liput, savu, välke, linnut. Kaupungissa selvä valon suunta, talojen varjot, pilvien lomasta isot valo- ja varjoläikät; pallokierroksen pysäkillä kohdevalo kuin nostossa. [R-2.100] [P-261118-29] [P-261118-30] [P-261118-35] [P-261120-7]
-10. Yö = loppuilta: taivaanrannassa purppuraa, katu-, mainos- ja ikkunavalot; julkisivuvalo pohjapiirroksen mukaan. Kuuron jälkeen ehkä sateenkaari. [R-2.101]
+10. Yö = loppuilta: taivaanrannassa purppuraa, katu-, mainos- ja ikkunavalot; julkisivuvalo pohjapiirroksen mukaan. Kuuron jälkeen ehkä sateenkaari. Pariisin 3D-ilta tekeillä, vain kehittäjälle: aurinko juuri laskenut, kajo taivaanrannassa, taivas valoisa. [R-2.101] [P-261129-26] [P-261129-27]
 
 EI VIKA:
 - Eiffelissä ei omaa kultaista valoa eikä kimallusta.
 
 TEKOTAPA:
-- Pohja: docs/moduulit/yhteiset-pohjat.md. Ortokuvaportti, havainnemittari: mallit-ja-3d; pinnat: grafiikan-tuotanto; kevennys: suorituskyky-ja-muisti.
-- Sävy pelikuvasta, todetaan laitekuvasta. Museo, linna, avaruus: omat kortit.
+- Pohja: docs/moduulit/yhteiset-pohjat.md. Ortokuvaportti, havainnemittari: mallit-ja-3d.
+- Sävy pelikuvasta, todetaan laitekuvasta.

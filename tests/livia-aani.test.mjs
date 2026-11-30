@@ -20,6 +20,7 @@ import { join } from 'node:path';
 
 import {
   LIVIAN_ISS,
+  LIVIAN_LIIKE,
   LIVIAN_AVAUS, LIVIAN_LEHTIVINKKI, MANNERIVIHJE, livianPaljastus,
 } from '../js/livia.js';
 import {
@@ -84,7 +85,9 @@ test('jokaisella repliikillä on oma tiedostonimi', () => {
   assert.equal(rivit.length,
     LIVIAN_AVAUS.length + 3 + 1 + 1 + KAUPUNKIREPLIIKKEJA + LINSSIREPLIIKKEJA
     // Astronautin kamera ja ISS-kyyti (28.9.2026): 2 + 2 + 2 + 4.
-    + 10);
+    + 10
+    // Liike-esittelyt (29.11.2026): leipomo 4 + kahvila 4.
+    + 8);
   const lahteet = LIVIAN_AANILAHTEET.join('|');
   for (const rivi of rivit) {
     assert.match(rivi.nimi, new RegExp(`^livia-(${lahteet})-\\d+\\.mp3$`),
@@ -118,9 +121,10 @@ test('nimi johdetaan lähteestä ja indeksistä samalla funktiolla', () => {
   // 28.9.2026: viisi myöhemmin lisättyä fokusvirtakaupunkia (bryssel, ljubljana,
   // kosice, luxemburg, valletta) → 50 kaupunkia.
   assert.equal(LIVIAN_AANILAHTEET.length,
-    4 + 50 + Object.keys(LIVIAN_LINSSILAHTEET).length + 4);
-  assert.equal(LIVIAN_AANILAHTEET.at(-5), 'ihmisen-matka');
-  assert.deepEqual(LIVIAN_AANILAHTEET.slice(-4), ['iss-a', 'iss-b', 'iss-c', 'iss-d']);
+    4 + 50 + Object.keys(LIVIAN_LINSSILAHTEET).length + 4 + 2);
+  assert.equal(LIVIAN_AANILAHTEET.at(-7), 'ihmisen-matka');
+  assert.deepEqual(LIVIAN_AANILAHTEET.slice(-6),
+    ['iss-a', 'iss-b', 'iss-c', 'iss-d', 'liike-leipomo', 'liike-kahvila']);
   assert.equal(livianAaniNimi('iss-d', 3), 'livia-iss-d-4.mp3');
   assert.equal(livianAaniNimi('ihmisen-matka', 0), 'livia-ihmisen-matka-1.mp3');
 });
@@ -304,7 +308,9 @@ test('kaupunkirepliikkien tekstit luetaan pakkauksista, ei kopioida', () => {
 /* Pariisin pulun teksti uusittu 11.11.2026 (KK); uusi ääni tulee Äänittäjän ajosta. Poista rivi, kun äänite on sidottu. */
 /* Wienin, Rooman ja Amsterdamin pulun ääni sidottu 16.11.2026 (JU vienyt 11.09 ja 11.49); lista tyhjä. */
 /* Kiovan ja Odessan pulun alkuun lisätty sodan maininta 21.11.2026 (P-261121-39); uusi ääni tulee ÄÄ:n ajosta. Poista rivit, kun äänite on sidottu. */
-const AANTA_ODOTTAVAT = new Set([]); // kiova-3 ja odessa-3 äänitetty 21.11.2026 (ÄÄ, KK:N PÄÄTÖS 21.52)
+// Liike-esittelyt (P-261129-30): ääni vasta omistajan luvalla.
+const AANTA_ODOTTAVAT = new Set(['leipomo', 'kahvila']
+  .flatMap((liike) => [1, 2, 3, 4].map((n) => `liike-${liike}-${n}`)));
 
 test('kaupunkirepliikki mahtuu kuplaansa', () => {
   /*
@@ -1029,4 +1035,16 @@ test('Pulun puhe: ei [softly]/[whispers], enintään yksi tunnetagi per virke (o
     }
   }
   assert.throws(() => puhemuoto('Hei.', { alku: '[softly]' }), /poistettu/);
+});
+
+test('liike-esittelyt ovat repliikkeinä lähteissä liike-leipomo ja liike-kahvila', () => {
+  const rivit = new Map(repliikit().map((rivi) => [rivi.avain, rivi]));
+  for (const [liike, tekstit] of Object.entries(LIVIAN_LIIKE)) {
+    assert.ok(tekstit.length >= 3 && tekstit.length <= 4, liike);
+    assert.ok(tekstit.join('').length <= 550, `${liike}: summa`);
+    tekstit.forEach((teksti, i) => {
+      assert.ok(teksti.length <= 160 && !teksti.includes('!'), `${liike}-${i + 1}`);
+      assert.equal(rivit.get(`liike-${liike}-${i + 1}`)?.teksti, teksti);
+    });
+  }
 });

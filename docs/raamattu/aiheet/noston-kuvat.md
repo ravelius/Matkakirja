@@ -13,6 +13,7 @@ SÄÄNNÖT:
 8. Kuvateksti ja lähderivi näkyvät vain koko näytölle napautetussa kuvassa (avattu nosto, tarinanostot, nähtävyysarkki); Lehden jutut ennallaan. [P-261123-13]
 9. KIP:n reunakuva on oikeassa reunassa: se saa olla köyden päällä, mutta ei keskellä. [P-261123-63]
 10. Noston kuva on valoisa: ei mustaa taustaa eikä yökuvaa. Mitta: harmaasävyn keskiarvo vähintään 60/255 ja tummia pikseleitä (< 40) alle 50 %; mittaus 24.11.2026: docs/raportit/nostokuvien-kirkkaus-20261124.md. [P-261124-5]
+11. Kaupungin kartalla kuvapallo pois kohteelta, jolla on jo muu symboli; kohteen nimi symbolin alle. Symboli ei liiku: se on kiinteästi samassa maailmanpisteessä, josta nostokortti aukeaa. [P-261128-9]
 
 EI VIKA:
 - Ei vielä merkittyjä.

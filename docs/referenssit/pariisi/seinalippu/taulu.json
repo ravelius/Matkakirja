@@ -1,0 +1,140 @@
+{
+  "taso": "pariisi",
+  "laji": "seinalippu",
+  "nimi": "seinälippu",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "sinivalkopunainen lippu vinossa tai pystyssä tangossa julkisivusta (k1, k2)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kangas roikkuu laskoksilla tangon alla (k1, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "EU:n lippu rinnalla (k3)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "lipun pituus roikkuessa",
+      "arvo": 1.5,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava ikkunan korkeus oletuksella 2,3 m; ±30 %; suuruusluokka"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "sininen",
+      "srgb": "#4565aa",
+      "lahde": "A: otos k1 (valossa)"
+    },
+    {
+      "nimi": "EU-lipun sininen",
+      "srgb": "#101854",
+      "lahde": "A: otos k3 (varjossa)"
+    },
+    {
+      "nimi": "punainen",
+      "srgb": "#c42d2b",
+      "lahde": "A: otos k3"
+    },
+    {
+      "nimi": "valkoinen",
+      "srgb": "#e0e4ec",
+      "lahde": "A: otos k1"
+    }
+  ],
+  "kuluma": [
+    "kangas kiertynyt tankoon"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "virastot, hotellit ja ravintolat; 1. kerroksen korkeudella oven tai parvekkeen yllä",
+      "lahde": "A: k1–k3"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-armani-caff-and-brasserie-lipp-paris-9-august-20.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Armani Caffè and Brasserie Lipp, Paris 9 August 2007.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Armani_Caff%C3%A8_and_Brasserie_Lipp,_Paris_9_August_2007.jpg",
+      "tekija": "Alessio Bragadini from Milan, Italy",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "d7bb6ba5baa0e5efdc4d14f5c6978960c3ba9da9256db10a58b5386d6b35aaa1",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 816,
+        "y": 118,
+        "w": 96,
+        "h": 208
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-paris-rue-de-l-elysee-2.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Paris Rue de l Elysee 2.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_Rue_de_l_Elysee_2.jpg",
+      "tekija": "NickK",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "7591b52b8d7d482ea69ab9155b1050885187b0dc10ba31c4e8b3c2709a360647",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 752,
+        "y": 518,
+        "w": 128,
+        "h": 288
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-arc-de-triomphe-de-l-etoile-george-v-avenue-des-.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Arc de Triomphe de l'Etoile, George V, Avenue des Champs-Elysees.JPG",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_de_l%27Etoile,_George_V,_Avenue_des_Champs-Elysees.JPG",
+      "tekija": "AlfvanBeem",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-28",
+      "sha256": "eca58a0555f1363a4ee06236789fac6763aa1fa2a13618e72521dbed60e07ebe",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 48,
+        "y": 646,
+        "w": 400,
+        "h": 400
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "seinalippu",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "tangon pituus ja kulma"
+  ],
+  "hyvaksytty": "KK 28.11.2026 klo 20.40: lähteeksi LAV1:lle ja LAV3:lle"
+}

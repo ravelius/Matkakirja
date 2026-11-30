@@ -1,0 +1,139 @@
+{
+  "taso": "pariisi",
+  "laji": "rullakaihdin",
+  "nimi": "kaupan rullaristikko ja -kaihdin",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "timanttiverkkoinen metalliristikko näyteikkunan tai lasioven takana (k1) tai koko aukon edessä (k2, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "umpinainen vaakaraidallinen rullakaihdin, usein graffitien peitossa (k2: oikea reuna)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "ristikon yläpuolella tumma vaakapalkki tai kotelo (k3)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "ristikon läpi näkyy liikkeen julkisivu tai pimeä sisätila (k2, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "ristikko-oven aukon korkeus",
+      "arvo": 2.4,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava oven korkeus; ±25 %; suuruusluokka"
+    },
+    {
+      "nimi": "timanttiverkon silmäkoko",
+      "arvo": 0.12,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; sama mittakaava; ±40 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "ristikko lasin takana",
+      "srgb": "#575253",
+      "lahde": "A: otos k1"
+    },
+    {
+      "nimi": "tumma taustalasi",
+      "srgb": "#1f2326",
+      "lahde": "A: otos k1"
+    }
+  ],
+  "kuluma": [
+    "graffitit ja tarrat suljetuissa kaihtimissa"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "katutason liiketilan aukossa julkisivun tasossa tai sen takana",
+      "lahde": "A: k1, k2, k3"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-cremerie-du-panth-on-paris-23-july-2015.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Cremerie du Panthéon, Paris 23 July 2015.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Cremerie_du_Panth%C3%A9on,_Paris_23_July_2015.jpg",
+      "tekija": "Daniel X. O'Neil from USA",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "5bf69b2000c3a366b7be95e57eadf9b63b1846af7b17ea9b14fe41ce00c73349",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 48,
+        "y": 614,
+        "w": 272,
+        "h": 240
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1098
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-fontaine-wallace-place-octave-chanute-paris-xx-f.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Fontaine Wallace Place Octave Chanute - Paris XX (FR75) - 2021-03-06 - 2.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Fontaine_Wallace_Place_Octave_Chanute_-_Paris_XX_(FR75)_-_2021-03-06_-_2.jpg",
+      "tekija": "Chabe01",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-29",
+      "sha256": "e2afcb6676da29b093a4f9b930ca5fa26e3304a864940867d4ab79a6c1e5b0ad",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 837,
+        "y": 467,
+        "w": 157,
+        "h": 108
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-gaumont-champs-elys-es-ambassade-31-july-2016.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Gaumont Champs-Elysées Ambassade, 31 July 2016.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Gaumont_Champs-Elys%C3%A9es_Ambassade,_31_July_2016.jpg",
+      "tekija": "Guilhem Vellut from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-29",
+      "sha256": "da4714e1f39ca9ac9a3df1e95751f6a4c62ef38ceb8ccb650d8f4eed84168b7a",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 1107,
+        "y": 630,
+        "w": 124,
+        "h": 195
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "rullakaihdin",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [],
+  "hyvaksytty": "KK 29.11.2026 klo 08.10: k2–k3 LAV1:n ja LAV3:n lähteeksi vain muodolle ja tuntomerkeille (vinoruutuinen rullaristikko, k2:n reunassa umpilamelli); pintakuvion yksityiskohta EI näistä, lähikuva puuttuu"
+}

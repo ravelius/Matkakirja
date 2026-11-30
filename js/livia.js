@@ -1030,6 +1030,34 @@ export const LIVIAN_ISS = Object.freeze({
   ]),
 });
 
+/**
+ * PULUN LIIKE-ESITTELYT (omistaja 29.11.2026 klo 21.15, P-261129-30): sama
+ * leipomoteksti kaikissa leipomoissa (P-261128-14). Lähderivit tehtävän
+ * TEKSTIT.md:ssä; leipomon faktat nostosta "Patonki 1994". Ääntä ei vielä ole.
+ */
+export const LIVIAN_LIIKE = Object.freeze({
+  leipomo: Object.freeze([
+    'No hei, nyt tuoksuu. Perinteiseen patonkiin saa asetuksen mukaan laittaa '
+      + 'käytännössä vain vehnäjauhoa, vettä, suolaa sekä hiivaa tai juurta.',
+    'Eikä taikinaa saa pakastaa missään vaiheessa. Se, minkä sinä kannat tuolta '
+      + 'ulos, ei ole talvehtinut kenenkään pakkasessa.',
+    'Vuodesta 1994 kaupunki on etsinyt kisalla parasta patonkia. Raati maistaa '
+      + 'sokkona, ja mukana istuu arvalla valittuja tavallisia pariisilaisia.',
+    'Unesco kirjasi patonkitaidon kulttuuriperinnöksi 2022. Mun murututkimusta ne '
+      + 'ei oo vielä huomannu.',
+  ]),
+  kahvila: Object.freeze([
+    'No niin, kahvila. Mä kerron sulle jutun: Pariisissa tarjoilijoilla on ihan '
+      + 'oma kisa, ja sitä käytiin jo yli sata vuotta sitten.',
+    'Tarjottimella on kahvi, lasi vettä ja croissant. Ne pitää kantaa maaliin niin '
+      + 'nopeasti kuin pystyy, läikyttämättä ja pudottamatta.',
+    'Ja juosta ei saa. Aikuiset ihmiset kipittävät esiliina edessä pitkin katua ja '
+      + 'yrittävät näyttää siltä, ettei ole mikään kiire.',
+    'Mä tarjouduin keventämään tarjotinta croissantin verran. Ei kuulemma käy. Ei '
+      + 'täällä osata arvostaa apua.',
+  ]),
+});
+
 /* ------------------------------------------------------------------ *
  * Mannerivihje
  * ------------------------------------------------------------------ */

@@ -1,0 +1,216 @@
+{
+  "taso": "pariisi",
+  "laji": "talonumero",
+  "nimi": "talonumerokilpi (plaque de numéro)",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "sininen kilpi, valkoiset numerot, pienehkö vaakasuorakaide (k2, k3); sama väripari kaikissa emalikilvissä",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "numerot antiikvaa (päätteet, paksu–ohut-vaihtelu): 155, 27, 62 ja 5 (k1, k2, k3, k5)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kilpi on ajoportin tai oven yläpuolella keskellä (k2) tai oven vieressä seinässä (k3, k5)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "koristeellinen muunnos: valurautakehys, jossa palmettikoristeet sivuilla (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "moderni muunnos: irtonumerot suoraan seinässä oven yläpuolella (k4)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "emalikilven leveys",
+      "arvo": 0.3,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; mittakaava ajoportin leveys oletuksella 2,8 m; ±35 %; suuruusluokka"
+    },
+    {
+      "nimi": "emalikilven korkeus",
+      "arvo": 0.2,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; sama mittakaava; ±35 %; suuruusluokka"
+    },
+    {
+      "nimi": "kilven leveys / korkeus",
+      "arvo": 1.6,
+      "yksikko": "",
+      "lahde": "ARVIO VALOKUVASTA: k2 (27) ja k3 (62), pikseleistä 1,7 ja 1,4; viisto katse, ±15 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "kilven sininen, valossa",
+      "srgb": "#536d95",
+      "lahde": "A: otos k2"
+    },
+    {
+      "nimi": "kilven sininen, valurautakehyksessä",
+      "srgb": "#3a4169",
+      "lahde": "A: otos k1"
+    },
+    {
+      "nimi": "numeron valkoinen",
+      "srgb": "#c9d5e5",
+      "lahde": "A: otos k1 (sinertävä heijastus)"
+    },
+    {
+      "nimi": "säädöksen väripari: valkoiset numerot sinisellä",
+      "srgb": "#2f4f8f",
+      "lahde": "fr.wikipedia \"Numérotation des immeubles de Paris\" (revid 241046608, haettu 28.11.2026): arrêté 28.6.1847 (sininen pohja, valkoiset numerot) ja 17.3.1939 (bleu d'azur); sRGB-arvo viitteellinen, ei säädöksestä"
+    }
+  ],
+  "kuluma": [
+    "emalin heijastus ja vaalenema (k2)",
+    "ruostetahra kiinnitysruuvien kohdalla, reunan lika (k3)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "emalikilvet; arrêté 27.9.1982 lisäsi oven pielen numerolle toisen paikan soittokellon viereen",
+      "lahde": "fr.wikipedia \"Numérotation des immeubles de Paris\" (revid 241046608, haettu 28.11.2026)"
+    },
+    {
+      "saanto": "mallit vaihtelevat: kaupunki sallii omaperäisetkin numeroinnit, jos ne ovat luettavia",
+      "lahde": "fr.wikipedia \"Numérotation des immeubles de Paris\" (revid 241046608, haettu 28.11.2026)"
+    },
+    {
+      "saanto": "numero vain, jos se on datassa (LAV1); ei arvottuja numeroita",
+      "lahde": "KK:n suunnitelma 28.11. LAV1"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-num-ro-155-bolevard-saint-germain-paris.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Numéro 155, Bolevard Saint Germain (Paris).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Num%C3%A9ro_155,_Bolevard_Saint_Germain_(Paris).jpg",
+      "tekija": "Jean-François Gornet from Paris, France",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "07eafb1410693397e429c574e6a021e9243ad8821fc9303e5c631c90ce715c90",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 124,
+        "y": 74,
+        "w": 1180,
+        "h": 405
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1373,
+      "korkeus": 966
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-porte-coch-re-boulevard-saint-germain.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Porte cochère boulevard Saint-Germain.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Porte_coch%C3%A8re_boulevard_Saint-Germain.jpg",
+      "tekija": "Dinkum",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-28",
+      "sha256": "af973f9504a3f88a221c055cbd1b4735942ff7b58c29490e8080ac4043e2fb83",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 710,
+        "y": 221,
+        "w": 180,
+        "h": 115
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 807
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-rue-de-malte-paris-num-ro-62-porte-01.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Rue de Malte (Paris), numéro 62, porte 01.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Rue_de_Malte_(Paris),_num%C3%A9ro_62,_porte_01.jpg",
+      "tekija": "Coyau",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-28",
+      "sha256": "897005d67a666cdd79ee09f21ae59b1ce3d3af03a364904f42a8c870d323ab91",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 742,
+        "y": 470,
+        "w": 75,
+        "h": 103
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 922,
+      "korkeus": 1600
+    },
+    {
+      "id": "k4",
+      "tiedosto": "k4-cf6909-paris-15e-rue-cambronne-n43-rwk.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:CF6909 Paris 15e rue Cambronne n43 rwk.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:CF6909_Paris_15e_rue_Cambronne_n43_rwk.jpg",
+      "tekija": "Mbzt",
+      "lisenssi": "CC BY 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "1ed3d85c0b5b8b63d5bb3adbb8ded6e5c2c59997e9e91b4ef5d360d3df0cd469",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 720,
+        "y": 535,
+        "w": 80,
+        "h": 45
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1087
+    },
+    {
+      "id": "k5",
+      "tiedosto": "k5-lampadaire-rue-desaugiers-paris-16e-1.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Lampadaire rue Desaugiers, Paris 16e 1.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Lampadaire_rue_Desaugiers,_Paris_16e_1.jpg",
+      "tekija": "Polymagou",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "e57a8d0105fe60aadefea43cbbd27e105853cc1701eda93795265d4cb297520a",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 752,
+        "y": 1184,
+        "w": 55,
+        "h": 112
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1067,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "talonumero",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "säädöksen mitat (arrêté 1982 määrää koon, tekstiä ei haettu)",
+    "numeron kirjasimen nimi"
+  ],
+  "hyvaksytty": "KK 28.11.2026 klo 20.40: lähteeksi LAV1:lle ja LAV3:lle"
+}

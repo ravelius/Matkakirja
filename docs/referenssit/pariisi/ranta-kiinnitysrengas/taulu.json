@@ -1,0 +1,178 @@
+{
+  "taso": "pariisi",
+  "laji": "ranta-kiinnitysrengas",
+  "nimi": "kiinnitysrengas (anneau d'amarrage)",
+  "suoja": "vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine",
+  "tuntomerkit": [
+    {
+      "teksti": "tumma, paksu rautarengas riippuu muurista yhden silmukkatapin varassa (k1, k2)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "renkaita yksittäin tai pareittain eri korkeuksilla (k1, k3, k4)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "rantamuurissa isot yksittäiset renkaat harvassa välissä (k2)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "renkaan alla tai ympärillä ruostevalumaa ja tummumaa (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "renkaan ulkohalkaisija (sillan pilarissa)",
+      "arvo": 0.4,
+      "yksikko": "m",
+      "lahde": "MITATTU VALOKUVASTA: k1; samassa tasossa kaiverrettu metriasteikko 6–8; 0,35–0,42 m; ±15 %"
+    },
+    {
+      "nimi": "rautatangon paksuus",
+      "arvo": 0.05,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; sama asteikko; ±40 %"
+    },
+    {
+      "nimi": "rantamuurin renkaan korkeus laiturista",
+      "arvo": 1.2,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; mittakaava jäteastia noin 1,05 m; ±35 %"
+    },
+    {
+      "nimi": "rantamuurin renkaiden väli",
+      "arvo": 15,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; sama mittakaava, perspektiivi; ±40 %; suuruusluokka"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "kalkkikivi renkaan ympärillä",
+      "srgb": "#c2b8b1",
+      "lahde": "A: otos k1:sta, ruutu x 740, y 820, w 60, h 60; keskiarvo"
+    }
+  ],
+  "kuluma": [
+    "ruoste ja mustunut pinta",
+    "kivessä rengasta vasten kulunut kaari (ei erotu kaikissa kuvissa)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "rantamuurissa laiturin tasosta noin metrin korkeudella (k2) ja siltojen pilareissa ja holvien alareunassa (k1, k3, k4)",
+      "lahde": "A: k1–k4"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-echelles-hydrographiques-pont-royal-paris.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Echelles hydrographiques Pont Royal Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Echelles_hydrographiques_Pont_Royal_Paris.jpg",
+      "tekija": "Jebulon",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-28",
+      "sha256": "2290dc9e0e3a42fa96e583aec34ee7095c41fbd3a7a63ac9191b5c82287dc570",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 600,
+        "y": 730,
+        "w": 160,
+        "h": 170
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1065,
+      "korkeus": 1600
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-musee-d-orsay-and-pont-royal-north-west-view-140.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Musee d'Orsay and Pont Royal, North-West view 140402 1.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Musee_d%27Orsay_and_Pont_Royal,_North-West_view_140402_1.jpg",
+      "tekija": "DXR",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-28",
+      "sha256": "97bd616c51c8532d6bc4bdff9f0f2ddfe8d4e14c97ba537872ac37bc2ac364ab",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 1330,
+        "y": 300,
+        "w": 270,
+        "h": 110
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 464
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-pont-royal-48219613531.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Pont Royal (48219613531).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal_(48219613531).jpg",
+      "tekija": "S. Faric from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "d3c758220c83034227cfd71409c22cf2ebb919708009c9bc8da9e49db8ce9d7e",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 720,
+        "y": 440,
+        "w": 250,
+        "h": 300
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k4",
+      "tiedosto": "k4-pont-royal-paris-2-august-2015.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Pont Royal, Paris 2 August 2015.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal,_Paris_2_August_2015.jpg",
+      "tekija": "Norio NAKAYAMA from saitama, japan",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "4a7bb5a1d99fb94e18f8d90c1dd50c9f468bc3736a119c8e47c9e80080c9e22d",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 790,
+        "y": 630,
+        "w": 110,
+        "h": 80
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    }
+  ],
+  "pelipaikka": {
+    "lat": 48.860438,
+    "lon": 2.326945,
+    "suunta": 110,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "jakso A (Port d'Orsay – Pont Royal): piste kortin porraspisteistä, suunta arvio ylävirtaan; tekijä siirtää kameran"
+  },
+  "kortti": {
+    "laji": "ranta-kiinnitysrengas",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "rantamuurin renkaan oma halkaisija lähikuvasta (lähikuva latausjonossa: Mooring ring, Paris 23 January 2016)"
+  ],
+  "hyvaksytty": "KK 28.11.2026 klo 20.55: KS1:n ja LAV2:n tavoitekuva; mitat arvioina merkittyinä"
+}

@@ -1,0 +1,144 @@
+{
+  "taso": "pariisi",
+  "laji": "markiisivalot",
+  "nimi": "markiisin lamppurivi",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "rivi lämpimän keltaisia pallolamppuja markiisin helman alla (k1, k2)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "tasaiset välit, lamput kaartuvat markiisin mukana",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "palaa myös päivällä (k1, k2)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "muunnos: tiheä pienten lamppujen ketju raidallisen markiisin reunassa (k3)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "pallolampun halkaisija",
+      "arvo": 0.2,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; mittakaava pöydän halkaisija oletuksella 0,6 m; ±35 %; suuruusluokka"
+    },
+    {
+      "nimi": "lamppujen väli",
+      "arvo": 1.0,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; sama mittakaava; ±35 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "lampun reuna",
+      "srgb": "#f8d17b",
+      "lahde": "A: otos k2 (lähikuva lampusta)"
+    },
+    {
+      "nimi": "lampun ydin",
+      "srgb": "#fef6c5",
+      "lahde": "A: otos k2"
+    },
+    {
+      "nimi": "markiisikangas",
+      "srgb": "#e8e3d8",
+      "lahde": "A: otos k1"
+    }
+  ],
+  "kuluma": [],
+  "sijoitus": [
+    {
+      "saanto": "markiisin alareunan tasossa terassin yläpuolella",
+      "lahde": "A: k1, k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-caf-de-flore-paris-25-september-2019-02.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Café de Flore, Paris 25 September 2019 02.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore,_Paris_25_September_2019_02.jpg",
+      "tekija": "Cheng-en Cheng from Taichung City, Taiwan",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "f9ca9ea7c4c6ed0cdef000c88eadf025941938f2c8d5c911241ee588a9d305c2",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 272,
+        "y": 374,
+        "w": 930,
+        "h": 256
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-cafe-de-flore-paris-france.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Cafe de Flore Paris France.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Cafe_de_Flore_Paris_France.jpg",
+      "tekija": "ayustety",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "ede083ba004d97844cf5618bd0ad718a7ec395e784c04f32d023dd009a6b76c4",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 192,
+        "y": 390,
+        "w": 1360,
+        "h": 192
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-fa-ade-et-terrasse-d-angle-de-la-brasserie-le-ch.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Façade et terrasse d'angle de la brasserie Le Choupinet, boulevard Saint-Michel, Paris 6e.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_et_terrasse_d%27angle_de_la_brasserie_Le_Choupinet,_boulevard_Saint-Michel,_Paris_6e.jpg",
+      "tekija": "Artisbenjamin",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "2b17ac3ec0d9e27b14b5fa89593847ec4635f1168475542c2e275434bdee85af",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 217,
+        "y": 825,
+        "w": 254,
+        "h": 50
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1280,
+      "korkeus": 1600
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "markiisivalot",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "yleisyys: k1 ja k2 samasta kahvilasta (Café de Flore)"
+  ],
+  "hyvaksytty": "KK 28.11.2026 klo 20.40: lähteeksi LAV1:lle ja LAV3:lle"
+}

@@ -1,0 +1,141 @@
+{
+  "taso": "pariisi",
+  "laji": "ikkunakalteri",
+  "nimi": "alakerran ikkunakalteri ja -kaide",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "musta tai tummanvihreä rautaristikko ikkuna-aukon edessä (k1, k2)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pystytangot ja 3–5 vaakasidettä (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "muunnos: alaosastaan pullistuva kalteri (k2)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "muunnos: matala koristetakokaide ikkunan alaosassa (k3)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "kalterin korkeus (koko ikkuna)",
+      "arvo": 1.8,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; mittakaava polkupyörän rengas Ø 0,65 m etualalla, perspektiivi; ±40 %; suuruusluokka"
+    },
+    {
+      "nimi": "pystytankojen väli",
+      "arvo": 0.12,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava ikkunan leveys oletuksella 1,2 m, 9–10 väliä; ±35 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "rauta, varjo",
+      "srgb": "#27262c",
+      "lahde": "A: otos k1"
+    },
+    {
+      "nimi": "rauta, kuvan keskisävy",
+      "srgb": "#282d37",
+      "lahde": "A: otos k3"
+    }
+  ],
+  "kuluma": [
+    "maalin kuluminen ja valumajäljet alareunassa (k1)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "katutason ja ensimmäisen kerroksen ikkunoissa",
+      "lahde": "A: k1–k3"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-enseigne-de-pharmacie-le-26-juin-2026-paris-03.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Enseigne de pharmacie le 26 juin 2026 à Paris 03.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Enseigne_de_pharmacie_le_26_juin_2026_%C3%A0_Paris_03.jpg",
+      "tekija": "FreCha",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "2a603f38e5db4934cb918d256a4455d0874f7a180c687e5dfcd6669ecd845c48",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 96,
+        "y": 342,
+        "w": 432,
+        "h": 592
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-v-lib-paris.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Vélib Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:V%C3%A9lib_Paris.jpg",
+      "tekija": "Jebulon",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-28",
+      "sha256": "4494c21b772abe761f08bdd2058e96c62ef8afa8e36c2e86f897e255683252db",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 128,
+        "y": 0,
+        "w": 750,
+        "h": 304
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1309
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-199-avenue-victor-hugo-paris-16e-4-5.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:199 avenue Victor-Hugo, Paris 16e 4-5.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:199_avenue_Victor-Hugo,_Paris_16e_4-5.jpg",
+      "tekija": "Polymagou",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "0b938e9d112e468b93a34c50c73e15d57f6aa2f132b1a7aeddf00b4400354ab9",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 112,
+        "y": 790,
+        "w": 336,
+        "h": 176
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "ikkunakalteri",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "tankojen paksuus"
+  ],
+  "hyvaksytty": "KK 28.11.2026 klo 20.40: lähteeksi LAV1:lle ja LAV3:lle"
+}

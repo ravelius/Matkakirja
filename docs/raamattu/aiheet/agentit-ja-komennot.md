@@ -13,7 +13,7 @@ SÄÄNNÖT:
 8. Yli 10 minuutin ajo käynnistetään omaan prosessiryhmäänsä lukolla ja pid tallennetaan. Lopetus vain kill <oma pid>; pkill ja killall kielletty kokonaan (macOS:n pkill lukee valitsimet kuvioiksi ja osuu kaikkiin sessioihin). [R-12.9] [R-12.4]
 9. Tiedosto, jota toinen ohjelma lukee, kirjoitetaan väliaikaistiedostoon ja vaihdetaan paikalleen; suoritusoikeus säilyy, ja committiin ei mene oikeusmuutoksia. [R-7.40] [R-12.9] [P-261104-7]
 10. Työkansiot ovat vain yhteisessä Claude-kansiossa. PT:n checkoutiin ei kosketa; roolin checkout pysyy omassa työhaarassaan, jota ei yhdistetä. [R-7.7]
-11. Erä = oma haara. Roolilla ≤ 2 worktreetä: uusi tehtävä samaan puuhun uutena haarana junan kärjestä; uusi puu vain ajon tai keskeneräisen takia. [R-7.7] [R-10.13]
+11. Erä = oma haara. Roolilla ≤ 2 worktreetä: uusi tehtävä samaan puuhun uutena haarana junan kärjestä; uusi vain ajon tai keskeneräisen takia. Yhteensä ≤ 19 (wt/, .claude/). [R-7.7] [R-10.13]
 12. Worktree poistetaan heti yhdistämisen jälkeen, kun se on puhdas, yli tunnin vanha eikä mikään skripti viittaa sen polkuun. PR yhdistetään aina ilman --delete-branch-valitsinta (gh poistaa myös työpuun, jossa haara on auki); etähaaran voi poistaa erikseen, toisten työpuihin ei kosketa. Jaettua työkaluworktreetä tai Codexin worktreitä ei poisteta. [R-10.13] [R-10.12] [P-261112-22]
 
 EI VIKA:

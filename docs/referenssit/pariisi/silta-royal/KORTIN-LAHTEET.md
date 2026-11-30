@@ -28,3 +28,14 @@ OK 3 (vuosi, kaide, lyhty), KORJAA 1 (aukot), EI VAHVISTETTU 2 (tyyppi, aine). R
 - royal.aine: "SK 28.11.2026: Bagneux ja Vergelet vain fr.wikipedian urakkaohjelmasta 1685 (1 lähde, suunniteltu aine); ei vahvistettu"
 - royal.kaide: "SK 28.11.2026: kiviparapetti (POP: suojelu 'y compris les parapets'); umpinainen kuvista k2 ja k3 (Commons); korkeus ei_tiedeta"
 - royal.lyhty: "SK 28.11.2026: pylväslyhty kuvista k1 ja k2 (Commons); malli, väli ja määrä ei_tiedeta"
+
+## Vaakuna keskikaaren laessa (SK 28.11.2026, KK:n haku; NR PS4)
+
+Ei uutta kortin riviä: kortissa ei ole vaakunasta royal-riviä.
+
+- **Vaakunaa ei näy.** Keskikaaren laessa on pyöreä medaljonki (halkaisija noin 1 m, A-arvio), kapea kehäura ja sileä kiekko, ei erotettavaa kuviota. Kuvat: k5 https://commons.wikimedia.org/wiki/File:Pont_Royal_and_Mus%C3%A9e_d%27Orsay,_Paris_10_July_2020.jpg (ylävirta, Pierre Blaché, CC0; keltainen vesiliikennemerkki peittää yläreunan) ja k6 https://commons.wikimedia.org/wiki/File:Musee_d%27Orsay_and_Pont_Royal,_North-West_view_140402_1.jpg (alavirta, DXR, CC BY-SA 3.0; pieni ja epätarkka).
+- Rajaukset (ei gittiin): /Users/Shared/Claude/referenssit/pariisi/silta-royal/vaakuna-rajaukset.jpg, vaakuna-k5-rajaus.jpg (k5:n alkuperäisestä, ruutu 4560,1850,240,180) ja vaakuna-k6-rajaus.jpg (k6:n alkuperäisestä, ruutu 2779,1884,120,90; rajattu ja suurennettu, sama lisenssi CC BY-SA 3.0).
+- Poistoa ei väitetä: FR sanoo vain, että vaakuna veistettiin 1687; FR ja POP eivät kerro sen myöhemmistä vaiheista.
+- Aiempi "ei näy kuvissa k1–k5" oli virhe: medaljonki näkyy k5:n alkuperäiskoossa, ei 1600 px:n taulukuvassa.
+- Haku: Commons-luokka ja haut (rajapinta), POP-tietue (ei mainintaa), Gallica ei uutta yritystä (403 aiemmin), Paris Muséesin haku kielletty (robots.txt), upload.wikimedia.org 429 klo 19.00 → lataukset lopetettu. Loki: /Users/Shared/Claude/luovutukset/sk-lahteet-20261128/royal-vaakuna/loki.txt.
+

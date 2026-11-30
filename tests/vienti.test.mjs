@@ -210,7 +210,9 @@ test('kokoelmat täsmäävät paketteihin ja viittaukset osuvat', () => {
     maat: Object.keys(P.map.countryShapes).length,
     karttamerkit: readdirSync(join(JUURI, 'assets/nostotyypit')).filter((f) => /^merkki-.+\.png$/.test(f)).length,
     livianpuhe: Object.keys(ns('js/livia-pilotti-cuet.js').LIVIAN_LUENTA_CUET).length,
-    livianrepliikit: avaimia(ns('js/liviapuhe.js').LIVIAN_AANITETYT),
+    // Äänitetyt + liike-esittelyt, joilta ääni vielä puuttuu (P-261129-30).
+    livianrepliikit: avaimia(ns('js/liviapuhe.js').LIVIAN_AANITETYT)
+      + Object.values(ns('js/livia.js').LIVIAN_LIIKE).flat().length,
     maakuntarajat: JSON.parse(gunzipSync(readFileSync(join(JUURI, 'tools/vienti/maakuntarajat.json.gz'))).toString('utf8')).alueet.length,
     luennat: 2 + Object.values(ns('fokusvirrat.js').FOKUSVIRRAT).filter((v) => v?.matkakirja?.aanite).length,
     saapuminen: P.cities.length,

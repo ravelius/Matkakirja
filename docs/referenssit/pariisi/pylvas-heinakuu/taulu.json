@@ -1,0 +1,81 @@
+{
+  "taso": "pariisi",
+  "laji": "pylvas-heinakuu",
+  "nimi": "pylvas-heinakuu",
+  "suoja": "",
+  "tuntomerkit": [],
+  "mitat": [
+    {
+      "nimi": "Colonne de Juillet: kokonaiskorkeus",
+      "arvo": 50.52,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Grand_dictionnaire_universel_du_XIXe_siècle/Juillet_(Colonne_de) : \"La colonne a 50 m ,52 de hauteur\" | French Moments, https://frenchmoments.eu/place-de-la-bastille-paris/ : \"50.52 metres tall\" (haettu 29.11.2026). fr.wikipedia sama 50,52 (voi periytyä samasta vanhasta lähteestä; French Moments samoin mahdollisesti). Ristiriidat: 50,33 maasta soihtuun (Lazare, fr.wp); Centre des monuments nationaux: henki 52 m maasta; parisianniche 47."
+    },
+    {
+      "nimi": "Colonne de Juillet: fûtin korkeus",
+      "arvo": 23,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: Centre des monuments nationaux, https://www.colonne-de-juillet.fr/decouvrir/une-colonne-chargee-de-symboles : \"un fût de 23 mètres de haut\" | Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Grand_dictionnaire_universel_du_XIXe_siècle/Juillet_(Colonne_de) : \"Le fût a 23 mètres\" (haettu 29.11.2026). Rumpujen määrä ristiriidassa (Larousse 23, fr.wp 21)."
+    },
+    {
+      "nimi": "Colonne de Juillet: pylvään halkaisija (Larousse, kohta ei määritelty)",
+      "arvo": 4.03,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Grand_dictionnaire_universel_du_XIXe_siècle/Juillet_(Colonne_de) : \"sur 4 m ,03 de diamètre\" (haettu 29.11.2026). Suurempi kuin fûtin alin rumpu 3,60; mittauskohtaa ei kerrota."
+    },
+    {
+      "nimi": "Colonne de Juillet: fûtin alimman rummun halkaisija",
+      "arvo": 3.6,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Grand_dictionnaire_universel_du_XIXe_siècle/Juillet_(Colonne_de) : \"Le diamètre du tambour inférieur est de 3 m ,60\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Colonne de Juillet: fûtin ylimmän rummun halkaisija",
+      "arvo": 3,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: Larousse, Grand dictionnaire du XIXe s. (Wikisource), https://fr.wikisource.org/wiki/Grand_dictionnaire_universel_du_XIXe_siècle/Juillet_(Colonne_de) : \"celui du tambour supérieur est de 3 mètres\" (haettu 29.11.2026)."
+    },
+    {
+      "nimi": "Colonne de Juillet: Génie de la Liberté -patsaan korkeus",
+      "arvo": 4,
+      "yksikko": "m",
+      "lahteita": 2,
+      "lahde": "2 lähdettä: Centre des monuments nationaux, https://www.colonne-de-juillet.fr/decouvrir/une-colonne-chargee-de-symboles : \"mesure près de quatre mètres de haut\" | davidphenry.com, https://davidphenry.com/Paris/paris770.htm : \"13 foot-tall sculpture\" (haettu 29.11.2026). 13 ft = 3,96 m. fr.wikipedia (Le Génie de la Liberté) 4 m."
+    },
+    {
+      "nimi": "Colonne de Juillet: valkoisen marmorin pyöreän alustan (2. soubassement) korkeus",
+      "arvo": 3,
+      "yksikko": "m",
+      "lahteita": 1,
+      "lahde": "1 lähde: fr.wikipedia, https://fr.wikipedia.org/wiki/Colonne_de_Juillet : \"Deuxième soubassement en marbre blanc, circulaire et haut de {{unité|3|mètres}}\" (haettu 29.11.2026). Pronssisen jalustakuution korkeutta ei löytynyt. Centre des monuments nationaux kuvaa alustojen muodot toisin (pyöreä punainen, sen päällä neliö)."
+    }
+  ],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": [
+    {
+      "saanto": "Place de la Bastillella",
+      "lahde": "1 lähde: fr.wikipedia Colonne de Juillet, johdanto: \"élevée sur la place de la Bastille à Paris\" (29.11.2026)"
+    }
+  ],
+  "kuvat": [],
+  "pelipaikka": {
+    "lat": 48.853165,
+    "lon": 2.369139,
+    "suunta": 0,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "1 lähde: fr.wikipedia Colonne de Juillet, tietolaatikko 48.853165, 2.369139 (29.11.2026). lat ja lon = maamerkin keskipiste aukion keskellä; kuvakulmaa (suunta 0) ei ole lähteessä, tekijä siirtää kameran."
+  },
+  "kortti": null,
+  "ei_tiedeta": [
+    "pronssisen jalustan (piédestal) korkeus ja leveys",
+    "marmorialustan halkaisija tai sivun leveys"
+  ],
+  "hyvaksytty": null
+}

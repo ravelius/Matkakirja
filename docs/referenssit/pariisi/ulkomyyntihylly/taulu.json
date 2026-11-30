@@ -1,0 +1,97 @@
+{
+  "taso": "pariisi",
+  "laji": "ulkomyyntihylly",
+  "nimi": "kaupan ulkomyyntihylly (étal)",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "porrastettu kalteva hylly täynnä värikkäitä tuotelaatikoita markiisin alla (k1)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pienet valkoiset hintalaput (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "helmaverho tai raidallinen kangas hyllyn alla (k1: vihreä–valkoinen)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "hylly kaupan julkisivun edessä jalkakäytävällä, oviaukko vapaana",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "hyllyn leveys",
+      "arvo": 2.6,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava oviaukon korkeus oletuksella 2,5 m; ±30 %; suuruusluokka"
+    },
+    {
+      "nimi": "hyllyn korkeus ylimpään laatikkoon",
+      "arvo": 1.6,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; sama mittakaava; ±30 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "helmakankaan vihreä",
+      "srgb": "#536756",
+      "lahde": "A: otos k1"
+    },
+    {
+      "nimi": "varjoon jäävä hyllyrunko",
+      "srgb": "#0b1f13",
+      "lahde": "A: otos k1"
+    }
+  ],
+  "kuluma": [
+    "laatikot eri korkeudella, tuotteita vajaina pinoina"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "hedelmä- ja vihanneskaupan julkisivun edessä markiisin leveydellä",
+      "lahde": "A: k1"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-cremerie-du-panth-on-paris-23-july-2015.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Cremerie du Panthéon, Paris 23 July 2015.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Cremerie_du_Panth%C3%A9on,_Paris_23_July_2015.jpg",
+      "tekija": "Daniel X. O'Neil from USA",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "5bf69b2000c3a366b7be95e57eadf9b63b1846af7b17ea9b14fe41ce00c73349",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 576,
+        "y": 672,
+        "w": 384,
+        "h": 214
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1098
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "ulkomyyntihylly",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "jalkakäytävän luvanvaraisen myyntialan syvyys"
+  ],
+  "hyvaksytty": null
+}

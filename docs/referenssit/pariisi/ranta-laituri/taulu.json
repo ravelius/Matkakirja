@@ -1,0 +1,206 @@
+{
+  "taso": "pariisi",
+  "laji": "ranta-laituri",
+  "nimi": "alalaituri ja sen reuna",
+  "suoja": "vapaa (julkinen rantarakenne, ei yksittäinen suojattu teos); UNESCO Berges de la Seine",
+  "tuntomerkit": [
+    {
+      "teksti": "tasainen leveä laituri vesirajan ja muurin välissä (k1, k2, k3)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "veden puolella lähes pystysuora kivireuna, jonka päällä vaalea reunakivirivi; ei kaidetta (k1, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "reunakivirivi on laituripintaa vaaleampi ja hieman koholla (k1)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pinta vaihtelee: asfaltti ajoväylän kohdalla (k1), pieni mukulakivi ja kaareva kivireunus puun ympärillä (k2)",
+      "etaisyys_m": 3,
+      "pakollinen": true
+    },
+    {
+      "teksti": "reunan juuressa vihreä levä- ja tummumisraita vesirajassa (k1, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "muunnos: puoliympyrän muotoinen ulkonema veteen, jossa puu (k2, k3)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "reunassa tikkaita ja lyhyitä portaita veteen (k1 rajaus)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "laiturin reunan korkeus vedestä",
+      "arvo": 1.4,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k1; mittakaava merikontin vakiokorkeus 2,59 m samalla laiturilla; ±35 %"
+    },
+    {
+      "nimi": "laiturin nosto veden yllä pelissä",
+      "arvo": 1.5,
+      "yksikko": "m",
+      "lahde": "pelin kortti tyyliperheet/kohteet/pariisi.json rannat.joki_alas (KS 23.–24.11.2026): laituri_nosto_m, lähtöarvo, ei mittaus"
+    },
+    {
+      "nimi": "laiturin leveys pelissä",
+      "arvo": 6.0,
+      "yksikko": "m",
+      "lahde": "pelin kortti tyyliperheet/kohteet/pariisi.json rannat.joki_alas (KS 23.–24.11.2026): laituri_leveys_m, lähtöarvo, ei mittaus"
+    },
+    {
+      "nimi": "Port de la Tournelle, leveys",
+      "arvo": 25,
+      "yksikko": "m",
+      "lahde": "fr.wikipedia \"Port de la Tournelle\" (revid 232591887, haettu 28.11.2026), tietolaatikko"
+    },
+    {
+      "nimi": "Port de la Tournelle, pituus",
+      "arvo": 470,
+      "yksikko": "m",
+      "lahde": "fr.wikipedia \"Port de la Tournelle\" (revid 232591887, haettu 28.11.2026), tietolaatikko (tekstissä \"presque 500 m\")"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "laiturin asfaltti",
+      "srgb": "#3d4146",
+      "lahde": "A: otos k1:sta, ruutu x 996, y 349, w 26, h 6; keskiarvo"
+    },
+    {
+      "nimi": "reunamuuri veden puolella",
+      "srgb": "#463a28",
+      "lahde": "A: otos k1:sta, ruutu x 872, y 364, w 18, h 6; keskiarvo"
+    }
+  ],
+  "kuluma": [
+    "reunakivet kuluneet ja lohkeilleet",
+    "laikukas asfaltti, maalauksia (k1)",
+    "lehtiä ja likaa muurin vieressä"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "joen molemmin puolin keskustassa; Port de la Tournelle Pont de Sullyn ja Pont de l'Archevêchén välissä",
+      "lahde": "fr.wikipedia \"Port de la Tournelle\" (revid 232591887, haettu 28.11.2026)"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-musee-d-orsay-and-pont-royal-north-west-view-140.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Musee d'Orsay and Pont Royal, North-West view 140402 1.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Musee_d%27Orsay_and_Pont_Royal,_North-West_view_140402_1.jpg",
+      "tekija": "DXR",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-28",
+      "sha256": "97bd616c51c8532d6bc4bdff9f0f2ddfe8d4e14c97ba537872ac37bc2ac364ab",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 640,
+        "y": 310,
+        "w": 520,
+        "h": 120
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 464
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-paris-75001-port-du-louvre-pont-royal-ponton-bat.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Paris 75001 Port du Louvre Pont Royal ponton Batobus 20171112.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_75001_Port_du_Louvre_Pont_Royal_ponton_Batobus_20171112.jpg",
+      "tekija": "Yellowst0ner",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "002b750e3af94169b56511a36620eae84a0ea000dc0d3cea412801318d1a55ef",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 1180,
+        "y": 640,
+        "w": 420,
+        "h": 340
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-seine-et-mus-e-du-louvre-paris.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Seine et Musée du Louvre Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Seine_et_Mus%C3%A9e_du_Louvre_Paris.jpg",
+      "tekija": "Wolfgang Moroder",
+      "lisenssi": "CC BY-SA 3.0",
+      "haettu": "2026-11-28",
+      "sha256": "26db5c44dfffaade6626141744d696b5bf800e82bb9ec95d5c614ada2c64268f",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 200,
+        "y": 455,
+        "w": 700,
+        "h": 75
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 764
+    },
+    {
+      "id": "k4",
+      "tiedosto": "k4-pont-royal-and-mus-e-d-orsay-paris-10-july-2020.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Pont Royal and Musée d'Orsay, Paris 10 July 2020.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal_and_Mus%C3%A9e_d%27Orsay,_Paris_10_July_2020.jpg",
+      "tekija": "Pierre Blaché from Paris, France",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-28",
+      "sha256": "c3b1e8dfb8b45a9095e7f9cab3e86c0d5070cb0240b2000aaf0b3249700822f2",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 0,
+        "y": 640,
+        "w": 320,
+        "h": 100
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 903
+    }
+  ],
+  "pelipaikka": {
+    "lat": 48.860438,
+    "lon": 2.326945,
+    "suunta": 110,
+    "nousu": 0,
+    "silma": 1.6,
+    "huom": "jakso A (Port d'Orsay – Pont Royal): piste kortin porraspisteistä, suunta arvio ylävirtaan; tekijä siirtää kameran"
+  },
+  "kortti": {
+    "laji": "ranta-laituri",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "mukulakiven koko",
+    "laiturin leveys muilla jaksoilla (vaihtelee selvästi k1 vs k2)"
+  ],
+  "hyvaksytty": "KK 28.11.2026 klo 20.55: KS1:n ja LAV2:n tavoitekuva; mitat arvioina merkittyinä"
+}

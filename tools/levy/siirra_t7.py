@@ -2,7 +2,7 @@
 Omistajan kortti KK:ssa 19.10.2026 klo 18.5x: "Kyllä, nyt ja joka yö (Suositus)".
 Käyttö: python3 -I siirra_t7.py --koe | --aja
 Ei koske linkkeihin (rmtree ei koskaan linkin läpi), muiden käyttäjien kansioihin, venveihin,
-käännöspalveluun, työkaluihin eikä Unity-projekteihin. Appikopiot siirretään ilman linkkiä."""
+käännöspalveluun, työkaluihin, Unity-projekteihin eikä testien lukemiin _tyo-polkuihin. Appikopiot siirretään ilman linkkiä."""
 import os, sys, json, time, shutil, subprocess
 
 TAALLA = '/Users/Shared/Claude/_levy'; os.makedirs(TAALLA, exist_ok=True)
@@ -13,7 +13,7 @@ RAJA_S = 12 * 3600
 BOTTI_RAJA_S = 2 * 3600          # linnan botin ajot (linna tauolla 17.05): koskematon 2 h
 MIN_TAVUT = 5 * 2**20            # alle 5 Mt jää paikalleen
 EI_KOSKAAN = ('venv-', 'kaannospalvelu', '/tyokalut', 'Matkakirja-proto', 'natiiviseppa-tyokalut',
-              'SIIRRETTY.txt', 'ALA-POISTA', '.DS_Store')
+              'SIIRRETTY.txt', 'ALA-POISTA', '.DS_Store', 'unity-b')
 APP_MERKIT = ('-app', 'app-', 'juna-', '-mac-tf-', '.app')
 nyt = time.time()
 
@@ -57,10 +57,48 @@ def laske(polku):
     return n, koko
 
 
+# PT 28.11. 14.34: unity-b11 siirtyi T7:lle ja juna 224 punaiseksi (CS0006): kääntäjä ei lue T7:ää. Kansiota, johon
+# /Users/Shared/Claude/unity/-kansion linkki osoittaa (Unity-kirjastot, editorit), ei siirretä.
+def suojatut(kansio='/Users/Shared/Claude/unity'):
+    s = []
+    for n in os.listdir(kansio) if os.path.isdir(kansio) else []:
+        l = os.path.join(kansio, n)
+        if os.path.islink(l):
+            s.append(os.path.normpath(os.path.join(kansio, os.readlink(l))))
+    return s
+
+
+# PT 28.11. 15.52: puut-20261010 siirtyi T7:lle ja Linssit-testit ohittivat sen (UnauthorizedAccessException; testit eivät lue
+# T7:ää, TCC). Testien ja pelikoodin lähteissä kirjaimellisesti mainittua proto-3d/_tyo/<rooli>/<kansio>-polkua ei siirretä.
+LUETTAVAT_LAHTEET = tuple(P + '/Matkakirja-proto/' + k for k in
+                          ('Linssit-testit', 'Kartta-testit', 'Peli-testit', 'UI-testit', 'Assets/Matkakirja'))
+# PT 28.11. 16.28: Kartta-testit ohitti _tyo/aineet-tekstuurit (polku kootaan koodissa, ei kirjaimellisesti; T7:llä 24.11. alkaen).
+TESTIEN_KANSIOT = [P + '/_tyo/aineet']
+
+
+def testien_polut(lahteet=LUETTAVAT_LAHTEET):
+    import re
+    malli = re.compile(r'_tyo/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+')
+    s = set()
+    for juuri in lahteet:
+        for kansio, _, tiedostot in os.walk(juuri):
+            for t in tiedostot:
+                if t.endswith(('.cs', '.json', '.sh', '.py')):
+                    try:
+                        with open(os.path.join(kansio, t), encoding='utf-8', errors='ignore') as f:
+                            s.update(P + '/' + m for m in malli.findall(f.read()))
+                    except OSError:
+                        pass
+    return sorted(s)
+
+
 def valitse():
+    suoja = suojatut() + testien_polut() + TESTIEN_KANSIOT
     for x in json.load(open(KARTOITUS)):
         p, r, botti = x['polku'], x['ryhma'], 'botti-pelaa' in x['polku']
         if x['linkki'] or any(e in p for e in EI_KOSKAAN) or x['gt'] * 2**30 < MIN_TAVUT:
+            continue
+        if any(t == p or t.startswith(p.rstrip('/') + '/') or p.startswith(t.rstrip('/') + '/') for t in suoja):
             continue
         if r == 'checkout' and not p.endswith('Matkakirja-mallinseppa'):
             continue

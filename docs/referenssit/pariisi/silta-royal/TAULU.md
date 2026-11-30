@@ -11,10 +11,10 @@ Suoja: vapaa (1685–89 rakennettu julkinen silta, tekijät Hardouin-Mansart, Fr
 - pilarin kärki ja hattu: pilarin runko on suorakulmainen laatikko vesirajasta ylös, sen päällä erillinen portaikkomainen pyramidihattu (k4:ssä noin seitsemän kivikerrosta) ja hatun alareunassa ulkoneva lista; hatun huippu tulee reunalistan alareunan tasolle (k2, k4) (PS2 rakenne) (10 m, pakollinen)
 - reunalista (cordon de couronnement): kannen alapuolella koko sillan pituudelta kulkeva ulkoneva kivinauha, jonka yläosa on pyöristetty ja alla pienempi kaulus; erottaa kaarten kasvot parapetista (k2, k4) (PS2 rakenne) (10 m, pakollinen)
 - rengaskivet: kunkin kaaren otsassa kaarta seuraava kivikehä (säteittäin asetetut kiilakivet), jonka saumat erottuvat tympanonin vaakasaumoista; kehän reunalla tummia rautapidikkeitä (k3, k4) (PS2 rakenne) (10 m, pakollinen)
-- avainkivi: ei erotu omana ulkonevana tai koristeltuna kivenä kuvissa k2–k4, vaan kuuluu rengaskivien kehään; avainkiven paksuutta pienennettiin 1852 (fr.wp, mitta ei_tiedeta) (PS2 rakenne) (10 m)
+- avainkivi: ei erotu omana ulkonevana tai koristeltuna kivenä kuvissa k2–k4, vaan kuuluu rengaskivien kehään; avainkiven paksuutta pienennettiin 1852 (fr.wp, mitta ei_tiedeta); keskikaaren laen medaljonki on oma merkkinsä (k5, k6) (PS2 rakenne) (10 m)
 - tympanonit ja pilarien kasvot: tasaista vaaleaa kalkkikiveä vaakasaumoin, ei koristeita (k3, k4) (PS3 pinta ja arkki) (10 m)
 - pylväslyhty: tumma ohut pylväs ja lasilyhty, jonka päällä on kruunattu päätyosa; seisoo kannen puolella kaiteen linjalla; mallia, väliä ja määrää ei tiedetä (k2) (PS3 pinta ja arkki) (10 m, pakollinen)
-- vaakuna keskikaaren laessa: Ranskan vaakuna (fr.wp: veistetty 1687); ei näy kuvissa k1–k5 (katsottu), joten ulkonäköä ei kuvata (PS4 käsin) (3 m, pakollinen)
+- pyöreä medaljonki keskikaaren laessa kummallakin otsalla: sileä kiekko, jota kiertää kapea kehäura, heti reunalistan alla rengaskivien kohdalla (k5 ylävirta, k6 alavirta); vaakunan kuviota (liljat, kruunu, kilpi) ei erotu; fr.wp:n mukaan keskikaareen veistettiin Ranskan vaakuna 1687, mutta lähde ei kerro, onko medaljonki sen jäänne (PS4 käsin) (10 m, pakollinen)
 - tulva-asteikko rannan viimeisessä pilarissa: kapea pystyasteikko mustavalkoisin jaoin pilarin kasvoissa vesirajasta ylös, vieressä kaiverrettuja korkeusmerkkejä ja numeroita (k4) (PS4 käsin) (3 m, pakollinen)
 - holvin ladonta alta: tumma, karkea ja kostea alapinta, alareunassa erottuu vaakasaumaisia kivikerroksia; saumauksen tarkkaa kuviota ei erota kuvasta; ei koristeita (k3) (PS3 pinta ja arkki) (3 m, pakollinen)
 - vesirajan kosteusraita: pilarin ja holvin jalassa tumma ruskeanvihreä levä- ja kosteuskaista, jonka yläreuna on epätasainen (k2, k3, k4); raidan korkeutta ei mitata (PS3 pinta ja arkki) (3 m, pakollinen)
@@ -33,6 +33,7 @@ Suoja: vapaa (1685–89 rakennettu julkinen silta, tekijät Hardouin-Mansart, Fr
 - aukkojen yhteenlaskettu leveys (laskettu): 109.84 m — 1 lähde: laskettu SK:n toimesta kolmesta jänneluvusta (20,80 + 22,42 + 23,40 + 22,42 + 20,80); sama lähde kuin jänteet (fr.wikipedia, haettu 28.11.2026)
 - aukkojen lukumäärä: 5 kpl — 1 lähde: fr.wikipedia Pont Royal (Paris), wikitext haettu 28.11.2026 (royal/fr-wp-wikitext.json): "5 travées avec une arche centrale"; kuvasta k1 erottuu viisi kaarta (reunimmaiset osin kehyksen leikkaamia), mutta kuvasta laskettu määrä ei ole toinen lähde
 - laki veden yllä: 10.9 m — 1 lähde: suunnitelma 28.11.2026 taulukko 1 (IGN LiDAR HD; IGN-lukema 11,0 m, suunnitelman arvo 10,9 m); SK ei hakenut IGN:n aineistoa tässä tehtävässä, luku on luettu suunnitelmasta
+- keskikaaren laen medaljongin halkaisija (kuvasta arvioitu): 1 m — 1 lähde: A: k5:n alkuperäiskuva (5626 px leveä): halkaisija noin 56 px vaakaan ja 58 px pystyyn; keskikaaren aukko pilarista pilariin noin 1240 px = 23,40 m (53 px/m), vertailuksi pilarin etukasvot noin 264–297 px = 4,55 m (58–65 px/m); halkaisija 0,9–1,1 m; viistokulma, ei viivakuvaa
 
 ## Värit
 - kivi suorassa auringossa (parapetin yläpinta etualalla): #b1aead — A: otos k2:sta, ruutu x 144, y 864, w 160, h 80 (k2-tiedoston px, 1600 leveä); keskiarvo
@@ -64,20 +65,21 @@ Suoja: vapaa (1685–89 rakennettu julkinen silta, tekijät Hardouin-Mansart, Fr
 - k3 (kadulla-10): S. Faric from Paris, France · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Pont_Royal_(48219613531).jpg
 - k4 (yksityiskohta): Jebulon · CC0 · https://commons.wikimedia.org/wiki/File:Echelles_hydrographiques_Pont_Royal_Paris.jpg
 - k5 (yleiskuva): Pierre Blaché from Paris, France · CC0 · https://commons.wikimedia.org/wiki/File:Pont_Royal_and_Mus%C3%A9e_d%27Orsay,_Paris_10_July_2020.jpg
+- k6 (sivulta): DXR · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Musee_d%27Orsay_and_Pont_Royal,_North-West_view_140402_1.jpg
 
 ## Ei tiedetä
 - pituus 110 m: lähde ei sano mitä se mittaa; SK:n lasku antaa aukkojen summaksi 109,84 m ja aukot+neljä pilaria 128,04 m; maatukien pituus ei lähteessä
 - kaaren muoto: fr.wikipedia "voûte en anse de panier à 3 centres" vs en.wikipedia "elliptical … en plein cintre" (ristiriita, en.wp:n sisäinen; faktat-20-siltaa.md luku 4); POP ei kerro muotoa; molemmat nimet jäävät tähän, taulun mitta on nousu kolmannes jänteestä (fr.wp) ja kuvat k1, k2, k5 näyttävät litteät kaaret
 - toinen itsenäinen lähde jänteille, pilarille, leveydelle, pituudelle ja nousulle puuttuu: POP/Mérimée PA00086000 (haettu 28.11.2026) ei sisällä mittoja (DIMS ja DESC tyhjiä); Structurae estää ClaudeBotin, Gallica antoi 403, Persée estää polun, monumentum.fr antoi 503, ja paris.fr:n sivut (paris-et-ses-ponts, ponts-romantiques) eivät mainitse Pont Royalia (kielto jätettiin, ei kierretä); kaikki mitat ovat "1 lähde", kelpaavat mallin mitaksi eivätkä pelaajalle näkyvään tekstiin (KK 28.11. 09.01)
 - kuvasta mitattuja lukuja ei ole: pilarin hatun huipun korkeus, reunalistan korkeus ja kaiteen korkeus puuttuvat lähteestä; viivakuvaa ja px/m-tarkistusta toisella kohteella ei tehty (OPITTU 2), joten ne jäävät ei_tiedeta
-- avainkiven ja vaakunan ulkonäkö: kumpaakaan ei erotu kuvissa k1–k5 (katsottu); vaakunan olemassaolo vain fr.wp:ssä ("on sculpte les armes de France sur l'arche centrale du pont", 1687); Commons-kuvaa vaakunasta ei löytynyt hauilla "coat of arms" ja "armoiries"
+- vaakunan kuvio: nykyisistä kuvista k5 ja k6 erottuu vain pyöreä medaljonki keskikaaren laessa, ei vaakunaa; fr.wp on ainoa lähde veistämiselle 1687 ("on sculpte les armes de France sur l'arche centrale du pont"), eikä fr.wp eikä POP/Mérimée PA00086000 kerro, onko kuvio poistettu, kulunut tai korvattu; Commons-luokasta Category:Pont Royal ja hauilla ei löytynyt kuvaa, jonka nimessä tai kuvauksessa olisi vaakuna; lähempää kuvaa ei ladattu (upload.wikimedia.org 429, 28.11.2026 klo 19.00), Gallica antoi 403 aiemmin samana päivänä ja Paris Muséesin haku on kielletty robots.txt:llä; avainkiven ulkonäköä ei erotu omana kivenä
 - lyhdyn malli, väli ja määrä: lähde puuttuu (faktat luku 4 g); kuva k2 näyttää yhden pylväslyhdyn, k1 pieniä pylväitä jonossa
 - kaaren alun korkeus veden yllä: ei lähteessä (suunnitelman arvio 1,7–2,2 m on P-luku, ei mitta)
 - pelin kalkkikiven väri: aineet/kalkkikivi.png (natiivi, juna-221) on pakattu tekstuuri (kanavien keskiarvot 85/148/128 ja alfa 127), ei suoraa sRGB-väriä, joten rinnakkaisväriä ei annettu; KS/LAV vertaa PS3:ssa pelikuvasta
 - värit vain kuvista k2 (kirkas päivä) ja k4 (pilvinen, tulvavesi); k1 usvainen, k3 mustavalkoinen ja k5 iltavalo eivät kelpaa värinäytteeksi
 - ylävirran puolen sivukuvaa ei valittu: Wikimedian 429-rajoitus ja pyyntöbudjetti estivät kaikkien ehdokkaiden latauksen (ehdokaslistasta nähtiin 7 kuvaa 50:stä)
 - tarkka laiturikoordinaatti ylävirran rantalaiturille (pelaajan paikka): ei lähteessä eikä mitattu; pelipaikka on sillan keskipiste (KK 28.11. 09.01), kameran siirto laiturille tekijän vaihe
-- erot, joita PS4 korjaa käsin (K9): vaakuna keskikaaren laessa; tulva-asteikko rannan viimeisessä pilarissa (sekä pilarin rautarenkaat)
+- erot, joita PS4 korjaa käsin (K9): medaljonki keskikaaren laessa (vaakunaa ei kuvata); tulva-asteikko rannan viimeisessä pilarissa (sekä pilarin rautarenkaat)
 
 ## Pelipaikka
 komento maassa 48.860124 2.32992 270 0 1.6

@@ -1,0 +1,136 @@
+{
+  "taso": "pariisi",
+  "laji": "kattoantenni",
+  "nimi": "kattoantenni",
+  "suoja": "vapaa (tavallinen katuosa, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "ohut pystymasto savupiipun kyljessä tai harjalla (k1, k2, k3)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "vaakasuora yagi-antenni, jossa lyhyitä poikkipuikkoja (k2, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "johtoja ja tukivaijereita mastosta katolle (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "maston korkeus piipun yläpuolella",
+      "arvo": 1.5,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; mittakaava piipun leveys oletuksella 0,6 m; ±40 %; suuruusluokka"
+    },
+    {
+      "nimi": "yagin pituus",
+      "arvo": 1.0,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; sama mittakaava; ±40 %"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "galvanoitu teräs taivasta vasten",
+      "srgb": "#656e7f",
+      "lahde": "A: otos k2"
+    },
+    {
+      "nimi": "masto ja kiinnikkeet",
+      "srgb": "#383230",
+      "lahde": "A: otos k1"
+    }
+  ],
+  "kuluma": [
+    "ruostuneet kiinnikkeet (k1)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "savupiippujen kyljessä ja katon harjalla",
+      "lahde": "A: k1–k3"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-fameux-toits-en-zinc-de-paris.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Fameux toits en zinc de Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Fameux_toits_en_zinc_de_Paris.jpg",
+      "tekija": "besopha",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-28",
+      "sha256": "8214c64e353153d9fe3c36f8668e8eceaee4b12ae207661ef9e6ba8fbafb6831",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 1328,
+        "y": 118,
+        "w": 224,
+        "h": 464
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-biblioth-que-sainte-genevi-ve-facade-view-from-p.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Bibliothèque Sainte-Geneviève - Facade view from Place du Panthéon with pedestrians.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Biblioth%C3%A8que_Sainte-Genevi%C3%A8ve_-_Facade_view_from_Place_du_Panth%C3%A9on_with_pedestrians.jpg",
+      "tekija": "iMahesh",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "38bcddf184c036e841989063dddc4b0f9b1bbdb608307391cbac860edba3479c",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 416,
+        "y": 102,
+        "w": 112,
+        "h": 80
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-paris-biblioth-que-sainte-genevi-ve-facade.jpg",
+      "rooli": "kadulla-30",
+      "tiedosto_commons": "File:Paris Bibliothèque Sainte-Geneviève facade.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_Biblioth%C3%A8que_Sainte-Genevi%C3%A8ve_facade.jpg",
+      "tekija": "Pko",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-11-28",
+      "sha256": "3ace8668cc16b21c6d736a5a9c00371e7ff1e3ec0c216c8d8d06052735db7373",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": {
+        "x": 195,
+        "y": 115,
+        "w": 50,
+        "h": 60
+      },
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 747
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": {
+    "laji": "kattoantenni",
+    "yksikko": "m",
+    "vari": {}
+  },
+  "ei_tiedeta": [
+    "tiheys kattoa kohden"
+  ],
+  "hyvaksytty": "KK 28.11.2026 klo 20.40: lähteeksi LAV1:lle ja LAV3:lle"
+}

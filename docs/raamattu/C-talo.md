@@ -10,9 +10,9 @@ KUKA PÄÄTTÄÄ
 MITÄ TEHDÄÄN
 6. Työ alkaa vain kolmessa kärjessä (Kaupungit, Tekninen kunto, Juoksupeli) ja työlistan järjestyksessä; uusi pyyntö työlistaan KK:n antamaan paikkaan, kärkeen vain kiireellisenä [P-261123-50]. Kortti: tyolista-ja-karjet.
 7. Muutostyö ajatellaan ensin läpi ja rajataan: tiedostot, mitä ei tehdä, miltä valmis näyttää.
-8. Ennen uutta toteutusta katsotaan KIRJASTOT. Uusi jatkaa olemassa olevaa osaa, ja valmis sisältää vanhan poiston. Kortti: arkkitehtuuri-ja-kirjastot.
-9. Valmis tarkoittaa todennettua: kuva, loki tai testi tästä ajosta. Näkyvän työn KK katsoo julkaisun iPad-ajosta, erä kerrallaan. Kortti: valmiin-maaritelma.
-10. Kaikki muutokset kulkevat yhteen avoimeen junaan; lukitus ja TestFlight vain omistajan pyynnöstä. Kortti: juna-ja-julkaisu.
+8. Ennen uutta toteutusta katsotaan KIRJASTOT; portti estää muun (KIRJASTO-rivi). Uusi jatkaa nykyistä osaa, valmis sisältää vanhan poiston. Kortti: arkkitehtuuri-ja-kirjastot.
+9. Palautus: virheetön käännös, vihreät testit, Shader error 0; ei kuva-ajoja. Näkyvän KK katsoo julkaisun iPad-ajosta. [P-261130-18] Kortti: valmiin-maaritelma.
+10. Muutokset kulkevat yhteen avoimeen junaan; lukitus ja TestFlight vain omistajan pyynnöstä. Kortti: juna-ja-julkaisu.
 
 MITEN KIRJATAAN
 11. Säännöllä on yksi koti: aihekortti. Ennen työtä ajetaan `node tools/kirjaa.mjs hae` ja `lue <aihe>`; korttia muutetaan vain komennolla `kirjaa`.
@@ -31,7 +31,7 @@ KONE JA TURVA
 20. Komennot ajetaan tiedostosta absoluuttisin poluin: ei shell -c:tä, ei evalia, ei jäljitystilaa. Poistot ja prosessien lopetus vain omassa työtilassa ja omilla prosesseilla.
 21. Avaimia ei tulosteta, kirjoiteta eikä kysytä omistajalta. Lupa-asetuksia ja CLAUDE.md:tä muuttaa vain omistaja omalla viestillään. Kortti: avaimet-ja-luvat.
 22. Koneella ajetaan täydellä teholla, kunnes omistaja kieltää (P-261125-30); ei ikkunoita hänen näytölleen. Käynnistyslevyllä pidetään vähintään 110 Gi vapaana (P-261115-2). Kortti: kone-ja-levy.
-23. Tilien käyttö ja vaihto: kortti tilit-ja-kiintio. Laitteet ja simulaattorit: kortti laitteet-ja-simulaattorit.
+23. Tilit: kortti tilit-ja-kiintio. Laitteet: kortti laitteet-ja-simulaattorit.
 
 JUNA JA KK:N TARKISTUS
 24. Junasanaa ei ole: PALAUTUS OK -palan vie junaan ohjelma (roolit-ja-viestit 4). KK merkitsee näkyvän julkaisun iPad-ajosta (era-merkitse); edellisen erän merkitsemätön pysäyttää linkin. Versiorivi tekijältä, KK oikaisee. Kiirepyyntö kertoo, mitä se ei saa pysäyttää. Hiljaisuus ei ole etenemistä. Palautus: M-, VALINTA- ja KATSOIN-rivit (valmiin-maaritelma 15).

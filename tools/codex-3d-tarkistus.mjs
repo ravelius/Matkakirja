@@ -4,7 +4,7 @@
  * Toimitusmuoto: docs/moduulit/tuotantopohjat/codex-3d-toimitus.md. Tämä skripti on muodon koneellinen portti:
  * VIRHE hylkää tiedoston (paluuarvo 1), HUOM on tiedoksi vastaanottajalle (paluuarvo 0).
  *
- * Käyttö: node tools/codex-3d-tarkistus.mjs <toimituskansio | tiedosto.glb ...> [--json]
+ * Käyttö: node tools/codex-3d-tarkistus.mjs <toimituskansio | tiedosto.glb ...> [--elain[=laji]] [--json]
  *   Kansio: SHA256SUMS(.txt) pakollinen; jokainen .glb listassa ja tiiviste täsmää; muut 3D-tiedostot (fbx, obj, blend,
  *   gltf) hylätään. Yksittäinen tiedosto: vain mallitarkistus.
  *   Kuvat (Työkaluseppä 19.10.2026: Codex toimittaa kaiken grafiikan): erilliset .png/.jpg-kuvat listassa ja tiiviste
@@ -15,6 +15,10 @@
  *   merkkijono kaikille) tai .md-tiedoston rivillä "LIIKE <tiedosto.glb>: ei liikettä" (ilman tiedostonimeä = kaikki glb:t). Hahmoksi
  *   merkitty malli tarkistetaan hahmona (korkeus, jalat, keskikohta, kolmioraja); "ei liikettä" → luurankoa ja idleä ei vaadita,
  *   muuten hahmo ilman luurankoa hylätään. Arvo "ei liikettä", "ei liiku", "liikkumaton", "static" tai "no motion" = ei liikettä.
+ *   ELÄIN (PT 28.11.2026 klo 13.17, Pulu-koemalli; Lavastaja): eläinhahmo tarkistetaan todellisessa mittakaavassa lajin
+ *   pisimmästä sivusta (RAJAT.elainMitta, esim. lintu 0,15–0,6 m) ihmisen 0,5–2,5 m:n korkeuden sijaan, eikä Mixamo-luita vaadita;
+ *   luuranko (≤ luita), leikkeet (idle, nimet), kolmiot (hahmon raja), jalat ja keskikohta ennallaan. Merkintä: MANIFEST.json
+ *   files[].tyyppi "eläin" (+ files[].laji), .md-rivi "ELÄIN <tiedosto.glb>: lintu" tai komentorivin --elain[=laji] (kaikki glb:t).
  * Testit: tests/codex-3d-tarkistus.test.mjs (synteettiset glb:t, ei verkkoa).
  */
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
@@ -30,7 +34,11 @@ export const RAJAT = {
   hahmoKolmioita: 40000,          // Tripon oletusraja 40 k; mobiilin yläraja yhdelle hahmolle
   esineKolmioita: 100000,         // maailman osa tai esine yhdessä tiedostossa
   luita: 150,
-  hahmoKorkeus: [0.5, 2.5],       // m
+  hahmoKorkeus: [0.5, 2.5],       // m (ihminen)
+  elainMitta: { lintu: [0.15, 0.6], 'eläin': [0.05, 3.0] },   // eläimen pisin sivu m lajeittain; tuntematon laji = 'eläin'
+  // Tunnetut eläinmallit (KK 28.11. 13.37, P-261128-18: omistaja jatkaa Pulua itse Codexin kanssa): tiedostonimi → laji,
+  // jotta toimitus ilman ELÄIN-merkintää ei kaadu ihmisen korkeusrajaan. Merkintä toimituksessa voittaa.
+  tunnetutElaimet: { 'livia.glb': 'lintu', 'pulu.glb': 'lintu' },
   jalatOrigossa: 0.03,            // hahmon alin piste |y| ≤ 3 cm
   keskiOrigossa: 0.2,             // hahmon pohjan keskipiste x, z ≤ 20 cm origosta
   esineMitta: [0.01, 1000],       // pisin sivu metreinä (alle = mm/cm-virhe, yli = väärä yksikkö)
@@ -103,7 +111,8 @@ function kuvanKoko(b) {
 }
 
 // ---------------------------------------------------------------- yhden glb:n tarkistus
-/** opt.hahmo: toimitus merkitsee mallin hahmoksi; opt.liike: 'ei' (ei liikettä) tai 'kyllä' (LIIKE-kohta, ks. otsikko). */
+/** opt.hahmo: toimitus merkitsee mallin hahmoksi; opt.liike: 'ei' (ei liikettä) tai 'kyllä' (LIIKE-kohta, ks. otsikko);
+ *  opt.elain: eläinhahmo, arvona laji ('lintu') tai true (ELÄIN-kohta, ks. otsikko). */
 export function tarkistaGlb(buf, nimi, opt = {}) {
   const V = []; const H = []; const T = { nimi };
   if (!NIMI.test(nimi)) V.push(`nimi "${nimi}": vain pienet a–z, 0–9, - ja _, enintään 48 merkkiä, pääte .glb`);
@@ -121,8 +130,10 @@ export function tarkistaGlb(buf, nimi, opt = {}) {
     const mode = p.mode ?? 4; const c = j.accessors[p.indices ?? p.attributes.POSITION].count;
     if (mode === 4) kolmiot += c / 3; else if (mode === 5 || mode === 6) kolmiot += c - 2; else V.push(`primitiivi mode ${mode} (pisteet/viivat) – vain kolmiot`);
   }
-  const skinit = j.skins || []; const hahmo = skinit.length > 0 || !!opt.hahmo; const liikkumaton = opt.liike === 'ei';
+  const skinit = j.skins || []; const elain = !!opt.elain; const hahmo = skinit.length > 0 || !!opt.hahmo || elain; const liikkumaton = opt.liike === 'ei';
   if (opt.liike) T.liike = liikkumaton ? 'ei liikettä' : 'liikkuu';
+  const laji = elain ? (typeof opt.elain === 'string' && RAJAT.elainMitta[opt.elain.toLowerCase()] ? opt.elain.toLowerCase() : 'eläin') : null;
+  if (elain) { T.laji = laji; if (typeof opt.elain === 'string' && laji !== opt.elain.toLowerCase()) H.push(`eläinlaji "${opt.elain}" tuntematon: raja ${RAJAT.elainMitta['eläin'].join('–')} m (lajit: ${Object.keys(RAJAT.elainMitta).join(', ')})`); }
   Object.assign(T, { tyyppi: hahmo ? 'hahmo' : 'esine', kolmiot: Math.round(kolmiot), piirrot, materiaalit: (j.materials || []).length, solmut: (j.nodes || []).length });
   const kraja = hahmo ? RAJAT.hahmoKolmioita : RAJAT.esineKolmioita;
   if (kolmiot > kraja) V.push(`${Math.round(kolmiot)} kolmiota > ${kraja} (${T.tyyppi})`);
@@ -167,12 +178,17 @@ export function tarkistaGlb(buf, nimi, opt = {}) {
     const koko = [0, 1, 2].map((k) => mx[k] - mn[k]);
     T.rajat = { min: mn.map((x) => +x.toFixed(3)), max: mx.map((x) => +x.toFixed(3)), koko: koko.map((x) => +x.toFixed(3)) };
     if (hahmo) {
-      const [k0, k1] = RAJAT.hahmoKorkeus;
-      if (koko[1] < k0 || koko[1] > k1) V.push(`hahmon korkeus ${koko[1].toFixed(2)} m ei ole välillä ${k0}–${k1} m (yksikkö metri, Y ylös)`);
+      if (elain) {
+        const L = Math.max(...koko); const [e0, e1] = RAJAT.elainMitta[laji];
+        if (L < e0 || L > e1) V.push(`eläimen (${laji}) pisin sivu ${L.toFixed(3)} m ei ole välillä ${e0}–${e1} m (todellinen mittakaava, yksikkö metri)`);
+      } else {
+        const [k0, k1] = RAJAT.hahmoKorkeus;
+        if (koko[1] < k0 || koko[1] > k1) V.push(`hahmon korkeus ${koko[1].toFixed(2)} m ei ole välillä ${k0}–${k1} m (yksikkö metri, Y ylös)`);
+      }
       if (Math.abs(mn[1]) > RAJAT.jalatOrigossa) V.push(`jalat y = ${mn[1].toFixed(3)} m, pitää olla 0 ± ${RAJAT.jalatOrigossa} (pivot jalkojen kohdalla)`);
       const cx = (mn[0] + mx[0]) / 2, cz = (mn[2] + mx[2]) / 2;
       if (Math.hypot(cx, cz) > RAJAT.keskiOrigossa) V.push(`hahmon keskikohta (${cx.toFixed(2)}, ${cz.toFixed(2)}) m yli ${RAJAT.keskiOrigossa} m origosta`);
-      if (koko[0] > koko[1] * 1.2 || koko[2] > koko[1]) H.push(`hahmo leveämpi kuin korkea (${koko.map((x) => x.toFixed(2)).join(' × ')} m) – onko Y ylös?`);
+      if (!elain && (koko[0] > koko[1] * 1.2 || koko[2] > koko[1])) H.push(`hahmo leveämpi kuin korkea (${koko.map((x) => x.toFixed(2)).join(' × ')} m) – onko Y ylös?`);
     } else {
       const L = Math.max(...koko); const [e0, e1] = RAJAT.esineMitta;
       if (L < e0 || L > e1) V.push(`pisin sivu ${L.toFixed(3)} m ei ole välillä ${e0}–${e1} m (yksikkö metri)`);
@@ -188,7 +204,7 @@ export function tarkistaGlb(buf, nimi, opt = {}) {
     const s = skinit[0]; const nimet = new Set(s.joints.map((i) => j.nodes[i].name));
     T.luut = s.joints.length;
     if (s.joints.length > RAJAT.luita) V.push(`${s.joints.length} luuta > ${RAJAT.luita}`);
-    const puuttuu = PAKOLLISET_LUUT.filter((l) => !nimet.has(l));
+    const puuttuu = elain ? [] : PAKOLLISET_LUUT.filter((l) => !nimet.has(l));   // eläimellä oma luuranko
     if (puuttuu.length) V.push(`luut puuttuvat (Mixamo-nimet): ${puuttuu.join(', ')}`);
     const an = (j.animations || []).map((a) => a.name || '');
     T.animaatiot = an;
@@ -207,7 +223,7 @@ export function lueManifesti(teksti) {
   return m;
 }
 const kaikki = (d) => readdirSync(d).flatMap((n) => { const p = join(d, n); return statSync(p).isDirectory() ? kaikki(p) : [p]; });
-export function tarkistaToimitus(kansio) {
+export function tarkistaToimitus(kansio, oletus = {}) {
   const tulos = { kansio, virheet: [], tiedostot: [] };
   const polut = kaikki(kansio).map((p) => relative(kansio, p)).filter((p) => !p.startsWith('.') && !/(^|\/)\./.test(p));
   // Manifesti: juuren SHA256SUMS(.txt) tai Codexin kuvatoimitusten MANIFEST.json-tiedostot ({files: [{path, sha256}]}, polut oman kansion suhteen)
@@ -233,9 +249,17 @@ export function tarkistaToimitus(kansio) {
   const glbeja = polut.some((x) => extname(x).toLowerCase() === '.glb');
   if (!mf && glbeja) tulos.virheet.push('SHA256SUMS(.txt) tai MANIFEST.json (files[].sha256) puuttuu');
   else if (!mf) (tulos.huomiot ||= []).push('ei manifestia (SHA256SUMS tai MANIFEST.json): kuvien tiivisteitä ei tarkistettu');
-  for (const p of polut) if (MUUT_3D.has(extname(p).toLowerCase())) tulos.virheet.push(`${p}: muoto ${extname(p)} ei kelpaa, vain .glb`);
+  // KK:N PÄÄTÖS 28.11. 13.42 (Pulu-portti A): Codexin lähde-.blend toimitus/-kansion ulkopuolella = HUOM; toimitus/:n sisällä ennallaan.
+  const toimitusKansio = polut.some((x) => x.startsWith('toimitus/'));
+  for (const p of polut) if (MUUT_3D.has(extname(p).toLowerCase())) {
+    if (toimitusKansio && !p.startsWith('toimitus/') && extname(p).toLowerCase() === '.blend') (tulos.huomiot ||= []).push(`${p}: lähde-.blend toimitus/-kansion ulkopuolella (ei peliin, ei tarkisteta)`);
+    else tulos.virheet.push(`${p}: muoto ${extname(p)} ei kelpaa, vain .glb`);
+  }
   for (const p of polut.filter((x) => extname(x).toLowerCase() === '.glb')) {
-    const buf = readFileSync(join(kansio, p)); const r = tarkistaGlb(buf, basename(p), liike(p)); r.polku = p;
+    const buf = readFileSync(join(kansio, p)); const o = liike(p); if (oletus.elain && !o.elain) Object.assign(o, { elain: oletus.elain, hahmo: true });
+    const tunnettu = RAJAT.tunnetutElaimet[basename(p).toLowerCase()];
+    if (tunnettu && !o.elain) { Object.assign(o, { elain: tunnettu, hahmo: true }); (tulos.huomiot ||= []).push(`${basename(p)}: tunnettu eläinmalli (${tunnettu}) ilman ELÄIN-merkintää`); }
+    const r = tarkistaGlb(buf, basename(p), o); r.polku = p;
     const h = createHash('sha256').update(buf).digest('hex');
     if (mf && !M.has(p)) r.virheet.push('ei SHA256SUMS-listassa');
     else if (mf && M.get(p) !== h) r.virheet.push(`SHA-256 ei täsmää (lista ${M.get(p).slice(0, 12)}…, tiedosto ${h.slice(0, 12)}…)`);
@@ -266,13 +290,22 @@ export function lueLiike(kansio, polut, tulos = {}) {
   const aseta = (nimi, k) => { const v = tiedosto.get(nimi) || {}; tiedosto.set(nimi, { ...v, ...Object.fromEntries(Object.entries(k).filter(([, x]) => x !== undefined)) }); };
   for (const m of polut.filter((x) => basename(x) === 'MANIFEST.json')) {
     let d; try { d = JSON.parse(readFileSync(join(kansio, m), 'utf8')); } catch { continue; }
-    for (const f of d.files || []) if (f && f.path && /\.glb$/i.test(f.path)) aseta(basename(f.path), { liike: liikeArvo(f.liike), hahmo: f.tyyppi === 'hahmo' || undefined });
+    for (const f of d.files || []) if (f && f.path && /\.glb$/i.test(f.path)) {
+      const el = /^el[äa]in$/i.test(f.tyyppi || '') ? (f.laji || true) : undefined;
+      aseta(basename(f.path), { liike: liikeArvo(f.liike), hahmo: f.tyyppi === 'hahmo' || el ? true : undefined, elain: el });
+    }
     if (typeof d.liike === 'string') kaikille = liikeArvo(d.liike);
     else if (d.liike && typeof d.liike === 'object') for (const [n, v] of Object.entries(d.liike)) aseta(basename(n), { liike: liikeArvo(v) });
   }
   for (const md of polut.filter((x) => extname(x).toLowerCase() === '.md')) {
     let t = ''; try { t = readFileSync(join(kansio, md), 'utf8'); } catch { continue; }
     for (const rivi of t.split(/\r?\n/)) {
+      const e = rivi.match(/^[\s>*#-]*\**EL[ÄA]IN\**\b([^:]*)(?::(.*))?$/i);
+      if (e) {
+        const laji = ((e[2] || '').replace(/[a-z0-9][a-z0-9_-]{0,47}\.glb/gi, ' ').match(/[a-zåäö]+/i) || [])[0]?.toLowerCase();
+        for (const n of (e[1] + ' ' + (e[2] || '')).match(/[a-z0-9][a-z0-9_-]{0,47}\.glb/gi) || []) aseta(n.toLowerCase(), { hahmo: true, elain: laji || true });
+        continue;
+      }
       const x = rivi.match(/^[\s>*#-]*\**LIIKE\**\b([^:]*):(.*)$/i); if (!x) continue;
       const nimet = (x[1] + ' ' + x[2]).match(/[a-z0-9][a-z0-9_-]{0,47}\.glb/gi);
       const arvo = liikeArvo(x[2]) || liikeArvo(x[1]);
@@ -280,8 +313,8 @@ export function lueLiike(kansio, polut, tulos = {}) {
       else if (arvo) kaikille = arvo;
     }
   }
-  if (tiedosto.size || kaikille) (tulos.huomiot ||= []).push(`LIIKE luettu: ${[...tiedosto].map(([n, v]) => `${n} ${v.liike === 'ei' ? 'ei liikettä' : v.liike || '?'}${v.hahmo ? ' (hahmo)' : ''}`).join(', ')}${kaikille ? `${tiedosto.size ? '; ' : ''}muut: ${kaikille === 'ei' ? 'ei liikettä' : 'liikkuu'}` : ''}`);
-  return (p) => { const v = tiedosto.get(basename(p).toLowerCase()) || tiedosto.get(basename(p)) || {}; return { hahmo: v.hahmo, liike: v.liike ?? kaikille }; };
+  if (tiedosto.size || kaikille) (tulos.huomiot ||= []).push(`LIIKE luettu: ${[...tiedosto].map(([n, v]) => `${n} ${v.liike === 'ei' ? 'ei liikettä' : v.liike || '?'}${v.elain ? ` (eläin${typeof v.elain === 'string' ? ' ' + v.elain : ''})` : v.hahmo ? ' (hahmo)' : ''}`).join(', ')}${kaikille ? `${tiedosto.size ? '; ' : ''}muut: ${kaikille === 'ei' ? 'ei liikettä' : 'liikkuu'}` : ''}`);
+  return (p) => { const v = tiedosto.get(basename(p).toLowerCase()) || tiedosto.get(basename(p)) || {}; return { hahmo: v.hahmo, liike: v.liike ?? kaikille, elain: v.elain }; };
 }
 
 // ---------------------------------------------------------------- erillinen kuva (tekstuuri, havainnekuva)
@@ -305,22 +338,24 @@ export function tarkistaKuva(buf, polku) {
 function tulosta(r) {
   const t = r.tiedot; const tila = r.virheet.length ? 'HYLÄTTY' : 'OK';
   if (t.w !== undefined) console.log(`${tila.padEnd(8)} ${r.polku || r.nimi}  ${t.tyyppi} ${t.muoto} ${t.w} × ${t.h} px`);
-  else console.log(`${tila.padEnd(8)} ${r.polku || r.nimi}  ${t.tyyppi || ''} ${t.kolmiot ?? ''} kolm, ${t.piirrot ?? ''} piirtoa, ${t.materiaalit ?? ''} mat` +
+  else console.log(`${tila.padEnd(8)} ${r.polku || r.nimi}  ${t.tyyppi || ''}${t.laji ? ` (${t.laji})` : ''} ${t.kolmiot ?? ''} kolm, ${t.piirrot ?? ''} piirtoa, ${t.materiaalit ?? ''} mat` +
     (t.rajat ? `, koko ${t.rajat.koko.join(' × ')} m` : '') + (t.luut ? `, ${t.luut} luuta` : '') + (t.animaatiot ? `, anim ${t.animaatiot.join(' ')}` : ''));
   for (const v of r.virheet) console.log(`         VIRHE ${v}`);
   for (const h of r.huomiot) console.log(`         HUOM  ${h}`);
 }
 if (process.argv[1] && import.meta.url === new URL(`file://${process.argv[1]}`).href) {
-  const args = process.argv.slice(2); const json = args.includes('--json'); const kohteet = args.filter((a) => a !== '--json');
-  if (!kohteet.length) { console.error('käyttö: node tools/codex-3d-tarkistus.mjs <toimituskansio | tiedosto.glb ...> [--json]'); process.exit(2); }
+  const args = process.argv.slice(2); const json = args.includes('--json');
+  const el = args.find((a) => /^--el[äa]in(=|$)/.test(a)); const oletus = el ? { elain: el.includes('=') ? el.split('=')[1] || true : true } : {};
+  const kohteet = args.filter((a) => !a.startsWith('--'));
+  if (!kohteet.length) { console.error('käyttö: node tools/codex-3d-tarkistus.mjs <toimituskansio | tiedosto.glb ...> [--elain[=laji]] [--json]'); process.exit(2); }
   let hylatty = 0; const kaikkiTulokset = [];
   for (const k of kohteet) {
     if (statSync(k).isDirectory()) {
-      const t = tarkistaToimitus(k); kaikkiTulokset.push(t);
+      const t = tarkistaToimitus(k, oletus); kaikkiTulokset.push(t);
       if (!json) { console.log(`== ${k}`); for (const v of t.virheet) console.log(`VIRHE    ${v}`); for (const h of t.huomiot || []) console.log(`HUOM     ${h}`); t.tiedostot.forEach(tulosta); }
       hylatty += t.virheet.length + t.tiedostot.filter((r) => r.virheet.length).length;
     } else {
-      const r = tarkistaGlb(readFileSync(k), basename(k)); kaikkiTulokset.push(r); if (!json) tulosta(r); hylatty += r.virheet.length ? 1 : 0;
+      const r = tarkistaGlb(readFileSync(k), basename(k), oletus); kaikkiTulokset.push(r); if (!json) tulosta(r); hylatty += r.virheet.length ? 1 : 0;
     }
   }
   if (json) console.log(JSON.stringify(kaikkiTulokset, null, 1));

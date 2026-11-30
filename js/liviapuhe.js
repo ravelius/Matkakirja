@@ -597,6 +597,12 @@ export const LIVIAN_LINSSILAHTEET = {
 export const LIVIAN_ISS_LAHTEET = Object.freeze(['iss-a', 'iss-b', 'iss-c', 'iss-d']);
 
 /**
+ * LIIKE-ESITTELYT (29.11.2026): js/livia.js:n LIVIAN_LIIKE, yksi lähde
+ * liikelajia kohti (`liike-leipomo-1` …). Ääni puuttuu, kunnes se on luvattu.
+ */
+export const LIVIAN_LIIKE_LAHTEET = Object.freeze(['liike-leipomo', 'liike-kahvila']);
+
+/**
  * PULUN PERUSTASO — HIEMAN KERTOJAN ALLE (omistaja 8.9.2026,
  * sanatarkasti: *"Pulun ääni on vähän voimakkaampi kuin kertojan, sitä
  * voisi laskea koko pelissä hieman"*).
@@ -647,6 +653,7 @@ export const LIVIAN_AANILAHTEET = [
   ...Object.keys(LIVIAN_KAUPUNKILAHTEET),
   ...Object.keys(LIVIAN_LINSSILAHTEET),
   ...LIVIAN_ISS_LAHTEET,
+  ...LIVIAN_LIIKE_LAHTEET,
 ];
 
 /**

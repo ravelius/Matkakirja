@@ -23,6 +23,7 @@ before(async () => {
     if (m) { const n = +m[1]; s.statusCode = 301; s.setHeader('Location', n > 1 ? `/ohjaus${n - 1}` : '/oikea-robots.txt'); return s.end(); }
     if (q.url === '/oikea-robots.txt') { s.statusCode = kohde.status; return s.end(kohde.body); }
     if (q.url === '/siirto') { s.statusCode = 302; s.setHeader('Location', 'http://127.0.0.1:1/x'); return s.end(); }
+    if (q.url === '/raja') { s.statusCode = 429; s.setHeader('Retry-After', '10'); return s.end('<html><style>b{}</style><p>Too many requests: syy</p></html>'); }
     s.statusCode = 200; s.end('sisalto:' + q.url);
   });
   await new Promise((r) => srv.listen(0, '127.0.0.1', r));
@@ -118,4 +119,15 @@ test('robots.txt:n 3xx-ohjaus seurataan; kelpaa vain 200 + robots-muotoinen (KK 
   robots = { status: 302, body: '', location: '/ohjaus4' };
   r = await aja('--kuiva', U('/julkinen')); assert.equal(r.code, 0, r.out);
   robots = { status: 200, body: '' }; kohde = { status: 200, body: '' };
+});
+
+test('429: rungon syy näkyy tuloksessa ja runko talletetaan, kohdetiedostoa ei synny', async () => {
+  robots = { status: 404, body: '' };
+  const ulos = join(tmp, 'raja.jpg');
+  const r = await aja(U('/raja'), ulos);
+  assert.equal(r.code, 1);
+  assert.match(r.out, /HTTP 429; Retry-After 10/);
+  assert.match(r.out, /; runko .*raja\.jpg\.429\.txt: Too many requests: syy$/);
+  assert.match(readFileSync(ulos + '.429.txt', 'utf8'), /Too many requests/);
+  assert.equal(existsSync(ulos), false);
 });

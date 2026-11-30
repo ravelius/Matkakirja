@@ -13,9 +13,10 @@ const LAJIT = new Set(['tiimalasi', 'lamppu', 'lyyra', 'skandaali']);
 // Lumière 1895, Curie 1898, Lavoisier 1780 ja Pasteur 1862 (18.11.2026): tarinapaikat ovat nyt nähtävyyksiä Grand Café, Curien vaja, Lavoisierin laboratorio ja Pasteurin laboratorio
 // (kohteet lumiere-1895, curie-1898, lavoisier-1780, pasteur-1862);
 // hetkien piilopisteet eivät ole merkkejä.
+// Patonki 1994 (KK:N PÄÄTÖS 28.11.2026 12.42): ei tarinapaikka, juttu vain lehdessä (ks. testi alla).
 const ODOTETTU = {
   'Kirahvi 1827': 'tiimalasi', 'Piiritys 1870': 'tiimalasi', 'Bukinistit 1859': 'tiimalasi',
-  'Bizet 1875': 'lyyra', 'Monet 1874': 'lyyra', 'Patonki 1994': 'lyyra',
+  'Bizet 1875': 'lyyra', 'Monet 1874': 'lyyra',
   'Vrain-Lucas': 'skandaali',
 };
 
@@ -34,6 +35,13 @@ test('Pariisin tarinapaikoilla on lajin mukainen merkki ja tarinapaikka-lippu', 
     assert.equal(k.tarinapaikka, true, `${nimi}: tarinapaikka`);
     assert.equal(k.merkki, merkki, `${nimi}: merkki`);
   }
+});
+
+test('Patonki 1994 ei ole kartan tarinapaikka, nosto säilyy lehteä varten (KK 28.11.2026 12.42)', () => {
+  const k = kohteet.find((x) => x.nimi === 'Patonki 1994');
+  assert.ok(k, 'Patonki 1994: kohde (lehden juttu) säilyy datassa');
+  assert.ok(!k.tarinapaikka, 'Patonki 1994: ei tarinapaikka (ei kartan merkkiä)');
+  assert.equal(k.nosto, 'nosto-pariisin-patonki');
 });
 
 test('Lontoon tarinapaikka Savusumu 1952 on tiimalasi ja aarretehtävän vihjeen kohde (KK 13.11.2026)', () => {

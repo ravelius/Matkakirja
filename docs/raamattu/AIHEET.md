@@ -5,13 +5,13 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
 | maailma-ja-rajaukset | Maailma ja rajaukset | KK | 2.8 kt | 24.11.2026 |
-| aika-ja-ulkoasu | Aika ja ulkoasu | KK | 2.4 kt | 24.11.2026 |
+| aika-ja-ulkoasu | Aika ja ulkoasu | KK | 2.5 kt | 24.11.2026 |
 | kartta-ja-pallo | Kartta ja pallo | KS | 3.0 kt | 12.11.2026 |
 | kartan-merkit-ja-nimet | Kartan merkit ja nimet | KS | 3.0 kt | 18.11.2026 |
-| kaupungit | Kaupungit | KS | 3.0 kt | 24.11.2026 |
+| kaupungit | Kaupungit | KS | 3.0 kt | 29.11.2026 |
 | nahtavyydet | Nähtävyydet | KS | 3.0 kt | 12.11.2026 |
 | opas-ja-kuumailmapallo | Opas ja kuumailmapallo | KS | 3.0 kt | 18.11.2026 |
-| kamera | Kamera | PK | 3.0 kt | 24.11.2026 |
+| kamera | Kamera | PK | 3.0 kt | 30.11.2026 |
 | juoksupeli | Juoksupeli | PK | 3.0 kt | 12.11.2026 |
 | linnat-ja-dioraamat | Linnat ja dioraamat | LAV | 3.0 kt | 12.11.2026 |
 | museot | Museot | LAV | 2.9 kt | 12.11.2026 |
@@ -20,7 +20,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | isoisa-ja-tarina | Isoisä ja tarina | SK | 3.0 kt | 17.11.2026 |
 | pulu-ja-kysymykset | Pulu ja kysymykset | SK | 3.0 kt | 17.11.2026 |
 | lehti-ja-nostot | Lehti ja nostot | NUI | 3.0 kt | 22.11.2026 |
-| saapuminen-ja-intro | Saapuminen ja intro | NUI | 3.0 kt | 18.11.2026 |
+| saapuminen-ja-intro | Saapuminen ja intro | NUI | 3.0 kt | 28.11.2026 |
 | matkustus-ja-reitit | Matkustus ja reitit | PK | 3.0 kt | 12.11.2026 |
 | aarteet | Aarteet | PK | 3.0 kt | 17.11.2026 |
 | talous-ja-pisteet | Talous ja pisteet | PK | 2.5 kt | 12.11.2026 |
@@ -36,30 +36,30 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | grafiikan-tuotanto | Grafiikan tuotanto | PT | 3.0 kt | 12.11.2026 |
 | mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 12.11.2026 |
 | valo-ja-materiaalit | Valo ja materiaalit | VS | 3.0 kt | 28.11.2026 |
-| suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 12.11.2026 |
-| lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 2.9 kt | 12.11.2026 |
-| media-ja-ampari | Media ja ämpäri | JU | 3.0 kt | 12.11.2026 |
-| arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 2.9 kt | 24.11.2026 |
+| suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 29.11.2026 |
+| lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 3.0 kt | 12.11.2026 |
+| media-ja-ampari | Media ja ämpäri | JU | 3.0 kt | 30.11.2026 |
+| arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 3.0 kt | 29.11.2026 |
 | lisenssit-ja-lataukset | Lisenssit ja lataukset | PT | 3.0 kt | 14.11.2026 |
 | oikeudet-ja-ansainta | Oikeudet ja ansainta | KK | 2.9 kt | 12.11.2026 |
 | testit | Testit | NS | 3.0 kt | 25.11.2026 |
-| valmiin-maaritelma | Valmiin määritelmä | KK | 3.0 kt | 25.11.2026 |
-| juna-ja-julkaisu | Juna ja julkaisu | JU | 3.0 kt | 25.11.2026 |
+| valmiin-maaritelma | Valmiin määritelmä | KK | 3.0 kt | 30.11.2026 |
+| juna-ja-julkaisu | Juna ja julkaisu | JU | 3.0 kt | 30.11.2026 |
 | laitteet-ja-simulaattorit | Laitteet ja simulaattorit | JU | 3.0 kt | 22.11.2026 |
-| kone-ja-levy | Kone ja levy | PT | 3.0 kt | 27.11.2026 |
-| tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 25.11.2026 |
+| kone-ja-levy | Kone ja levy | PT | 3.0 kt | 30.11.2026 |
+| tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 28.11.2026 |
 | avaimet-ja-luvat | Avaimet ja luvat | PT | 2.8 kt | 12.11.2026 |
-| roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 25.11.2026 |
+| roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 28.11.2026 |
 | omistajan-kanssa | Omistajan kanssa | KK | 3.0 kt | 18.11.2026 |
-| nollaus-ja-luovutus | Nollaus ja luovutus | PT | 2.9 kt | 22.11.2026 |
-| tyolista-ja-karjet | Työlista ja kärjet | KK | 3.0 kt | 12.11.2026 |
+| nollaus-ja-luovutus | Nollaus ja luovutus | PT | 3.0 kt | 22.11.2026 |
+| tyolista-ja-karjet | Työlista ja kärjet | KK | 3.0 kt | 29.11.2026 |
 | agentit-ja-komennot | Agentit ja komennot | PT | 3.0 kt | 12.11.2026 |
-| latausruutu | Latausruutu | NUI | 2.3 kt | 18.11.2026 |
-| kaupungin-pohja | Kaupungin pohja | KS | 2.3 kt | 21.11.2026 |
-| pallo-google-versio | Pallon Google-versio | KS | 0.8 kt | 18.11.2026 |
-| noston-kuvat | Noston kuvat | NUI | 1.8 kt | 18.11.2026 |
-| ohjain | Ohjain | PK | 1.9 kt | 22.11.2026 |
-| referenssit | Referenssit | SK | 1.6 kt | 23.11.2026 |
-| kehittajatila | Kehittäjä- ja testaajatila | NS | 0.7 kt | 24.11.2026 |
-| kadun-ihmiset | Kadun ihmiset | NUI | 0.7 kt | 27.11.2026 |
+| latausruutu | Latausruutu | NUI | 2.5 kt | 18.11.2026 |
+| kaupungin-pohja | Kaupungin pohja | KS | 3.0 kt | 29.11.2026 |
+| pallo-google-versio | Pallon Google-versio | KS | 0.9 kt | 30.11.2026 |
+| noston-kuvat | Noston kuvat | NUI | 2.0 kt | 18.11.2026 |
+| ohjain | Ohjain | PK | 2.3 kt | 30.11.2026 |
+| referenssit | Referenssit | SK | 2.1 kt | 30.11.2026 |
+| kehittajatila | Kehittäjä- ja testaajatila | NS | 0.9 kt | 24.11.2026 |
+| kadun-ihmiset | Kadun ihmiset | NUI | 1.8 kt | 29.11.2026 |
 | roolin-paatosvalta | Roolin päätösvalta | KK | 1.6 kt | 27.11.2026 |
