@@ -20,6 +20,7 @@
 | Unityn oma aurinkovarjo (päävalon varjokartta) | KYTKIN | URP:n varjot pois, auto = vain kun maamerkki ruudulla (LampoSaadot.cs r. 17 ja 37–43); kadun varjo tulee omasta kartasta | varjot pois\|auto\|paalle, oletus pois | – | VS | – |
 | Illan valo: himmeä viileä valo, varjot häipyvät | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | kaupungin-valo |
 | Talojen ja kalusteiden varjot kadulla | PÄÄLLÄ | syvyyskartta auringosta 100 m kävelijän ympäriltä; heittäjät talot ja katukalusteet (pöydät, tuolit, penkit, lyhdyt) ≤ 46 m (KatuVarjoKartta.cs) | valo katuvarjo kartta, kalusteet-0\|1, oletus 1 | ebc45e7104 | VS | kaupungin-valo |
+| Talojen varjon reuna kadulla sileänä viivana | PÄÄLLÄ | rajan paikka etäisyyskartasta tekseliä tarkemmin, nurkat terävinä, kaikki kaupungit ja lukijat (KatuVarjo.hlsl r. 138, KatuVarjoSiluetti.shader) | valo katuvarjo kartta reuna-0\|reuna-1, oletus 1 | 6749465dbf | VS | kaupungin-valo |
 
 ## Taivas, utu ja kuva
 
