@@ -22,6 +22,7 @@
 | Talojen ja kalusteiden varjot kadulla | PÄÄLLÄ | syvyyskartta auringosta 100 m kävelijän ympäriltä; heittäjät talot ja katukalusteet (pöydät, tuolit, penkit, lyhdyt) ≤ 46 m (KatuVarjoKartta.cs) | valo katuvarjo kartta, kalusteet-0\|1, oletus 1 | ebc45e7104 | VS | kaupungin-valo |
 | Talojen varjon reuna kadulla sileänä viivana | PÄÄLLÄ | rajan paikka etäisyyskartasta tekseliä tarkemmin, nurkat terävinä, kaikki kaupungit ja lukijat (KatuVarjo.hlsl r. 138, KatuVarjoSiluetti.shader) | valo katuvarjo kartta reuna-0\|reuna-1, oletus 1 | 6749465dbf | VS | kaupungin-valo |
 | Valo ja varjo kävellessä kuin valokuvassa | PÄÄLLÄ | valokuvista mitattu päivä (ValoKohteet.ValokuvaPaiva), sävykäyrä KarttaFilmissä, utu 30–6000 m; alle 1 km | kuva kavely.valokuva 0\|1 oletus 1; kavely.agx oletus 0 | 73072080af | VS | kaupungin-valo |
+| Macin kävely: pehmeät varjot (myös autot, ihmiset, puut), nurkkavarjo, Seinen peilikuva | PÄÄLLÄ | taso 4 vain Macin kävelyssä: 4 kaskadia, GTAO, SSR, peili (TasoNeljaKuva.cs, SeinePeili.cs) | – | e01877182e | NS | laatutasot |
 
 ## Taivas, utu ja kuva
 
@@ -288,6 +289,7 @@
 | Pulu tulee kävelyssä maailmaan vain, kun pyydät esittelyä (i-nappi) | PÄÄLLÄ | Noston palkki, puhe ja eleet eivät kutsu 3D-Pulua; Peli/PulunNakyvyys.cs, UI/Pulu/KavelyPulu.cs; kaikki kaupungit | – | cb76848508 | NUI | pulun-nakyvyys |
 | Kävelypaikan valinta lennosta: kamera laskee suoraan alas, katse pysyy valinnan suunnassa | PÄÄLLÄ | Linssit/Ydin/Kavely/Vierailu.cs (ValintaSuuntima, VapaaLahestyminen), PalloKierto.Kavele.cs | – | 9f1082236a | PK | kävely |
 | Ruudun alin 2/5 kävelee sormen vedolla, ylempi kääntää katsetta; vedon aikana hento raja | PÄÄLLÄ | Ydin/Kavely/KavelyAlueVeto.cs, PalloKierto.Kavely.cs, UI/KavelyVetoRaja.cs; ohjain.json kavely.AlueVeto | – | be5ab10b7c | PK | kävely |
+| iPadin kävely terävämpi ja kevyempi | PÄÄLLÄ | taso 2: terävöinti 0,4 SSAO:n tilalle, kaukotalot kevyemmin (KavelyKuvaPassi.cs, TaloEtaisyys.cs) | pohjakoe saasto 0\|1, oletus taulusta | e01877182e | NS | laatutasot |
 
 ## Lento ja saapuminen
 
