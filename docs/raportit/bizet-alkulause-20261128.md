@@ -1,0 +1,10 @@
+# Bizet 1875, pala 1: uusi otto suomenkielisellä alkulauseella (KK 28.11.2026 klo 12.42)
+
+Omistajan päätös 28.11. klo 12.37 (P-261128-10): noston ensimmäinen lause lausuttiin ranskaksi; ottoon suomenkielinen alkulause, joka leikataan pois. Lupa tähän yhteen äänitykseen. Yksi otto, ei uusintoja.
+
+- **Mitä:** nähtävyysjutun/täkynoston "Bizet 1875" (carmenin-ensi-ilta) pala 1, avain `acc5dbbcd7d382d94f7bc2c557b57a8d` (kertoja William, eleven_v4_turbo, nopeus 1,15, `[pause]`). Palaa ei ollut valmiina (v36: ei avainta), joten peli luki sen lennossa; pala 2 ja 3 ennallaan (luetaan lennossa).
+- **Otto:** esiteksti "Tässä kerrotaan seuraavasta paikasta." + puheasu + `[pause]`, 454 merkkiä (0,04 % kk-kiintiöstä). Puheasu suomalaiseen ääntämiseen, jotta ranskalaiset nimet eivät vie lausetta ranskaksi: Žorž Bize, Karmen, Opera-Komik, Adolf de Löven, Mari Roz, Selestiin Gali-Marie; vuosiluvut sanoiksi. Pelin teksti ennallaan (avain täsmää).
+- **Leikkaus:** esiteksti pois hiljaisuuden kohdalta 2,686 s (huippu 5 ms ennen −84 dBFS), 10 ms nousu. Kuva `docs/raportit/kaappaukset/bizet-alkulause-sauma-20261128.png` (raaka otto alkulauseineen, valmis mp3, sauma ±120 ms).
+- **Tarkistus litteroinnilla (Whisper medium, ei kuunneltu):** automaattinen kieli **fi 97,3 %** (en 1,3 %); litteraatti alkaa "Georges Bizet säävelsi Carmenin Parisin operakomikille …", alkulausetta ei kuulu; kaikki neljä virkettä ja nimet löytyvät. Valmis mp3: 30,91 s, −18,2 LUFS, TP −2,2 dBFS, reuna lopussa hiljainen; ääniportti 1 tiedosto, hylättyjä 0, varoituksia 0.
+- **Paketit (ei viety):** `_valmiit/luennat-v1-vienti-20261128-bizet-1` (mp3 `k/acc5dbbc…-8eec951d.mp3`) ja manifesti `_valmiit/luennat-v37-vienti-20261128-v36-plus-bizet-1` (v36 9853 + 1 = 9854, 0 korvattua); `vie-paketti.sh --kuiva` ok molemmille. Vienti, JU:n asetus v36 → v37 ja jonorivin `acc5dbbc…` (data/aanitysjono.tsv) poisto samassa PR:ssä kuin asetus.
+- **Tekotapa kortille (PT):** ranskalaisia nimiä sisältävän palan alkuun suomenkielinen esiteksti, joka leikataan hiljaisuuden kohdalta; nimet puheasulla; tarkistus litteroinnin kielentunnistuksella.
