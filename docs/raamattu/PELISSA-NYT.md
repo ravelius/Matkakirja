@@ -19,6 +19,7 @@
 | Katulyhtyjen valo illalla: lasi hohtaa, läikkä maassa | KYTKIN | LY1: kalusteina piirretyt lyhdyt syttyvät illan mukana; Pont Neufin omat lyhdyt LY2:ssa | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 2b6467806, säädin 1fca87b5b0 | VS | kalusteet |
 | Unityn oma aurinkovarjo (päävalon varjokartta) | KYTKIN | URP:n varjot pois, auto = vain kun maamerkki ruudulla (LampoSaadot.cs r. 17 ja 37–43); kadun varjo tulee omasta kartasta | varjot pois\|auto\|paalle, oletus pois | – | VS | – |
 | Illan valo: himmeä viileä valo, varjot häipyvät | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | kaupungin-valo |
+| Talojen ja kalusteiden varjot kadulla | PÄÄLLÄ | syvyyskartta auringosta 100 m kävelijän ympäriltä; heittäjät talot ja katukalusteet (pöydät, tuolit, penkit, lyhdyt) ≤ 46 m (KatuVarjoKartta.cs) | valo katuvarjo kartta, kalusteet-0\|1, oletus 1 | ebc45e7104 | VS | kaupungin-valo |
 
 ## Taivas, utu ja kuva
 
@@ -56,6 +57,7 @@
 | Maa ja autojen renkaat tarkalla paikalla myös mäessä | PÄÄLLÄ | kaavan maa piirretyn maan tasolle ja maalaattojen tarkkuus (5e089850f, 6303b6790 junassa); tapa TARKISTAMATTA | – | 224.266 | NS | maan-korkeus |
 | Nähtävyyden maa tasainen jalanjäljen alla | PÄÄLLÄ | tasot kohteen tiedoista, sama kaava kartalla ja CPU:lla (KohdeTasa.hlsl; Komennot.cs r. 1491 kommentti: keino 2 oletus) | ohjelmakohteet pohja nyt\|kartta\|tasoitus | TARKISTAMATTA | NS | maan-tasoitus |
 | Tien ja aukion pinta vaihtuu vain rajaa pitkin, pyörätielle oma pinta | TYÖN ALLA | 20261129-tien-pinta-vaihtuu-vain-rajaa-pitkin-ns (nyt aukion kiveys 4,5 m:n etäisyydestä ajoradasta, TEHTAVA.md) | – | – | NS | maa |
+| Maa läheltä lajeittain: asfaltti, reunakivi, kiveys, laatta, nurmi, hiekka, vesi; rajat suoria tai kaaria | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja lajipalan etäisyyskentästä (ElavaLaji.cs laji25) | valo maa 0\|1, oletus 1 | 435eac53b4 | NS, VS, KS | maa |
 
 ## Talot ja julkisivut
 
@@ -172,8 +174,8 @@
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
-| Ihmisiä kävelee kadulla ympärilläsi (24 uudella, 6 vanhalla laitteella) | PÄÄLLÄ | MakeHuman-kulkijat kaikilla kaduilla, joilla on kulkukartta; syntyvät 28–45 m:n päähän, poistuvat 50–70 m:ssä; KadunKulkijat.cs r. 85–91, 139 | ihmiset koe 0\|1\|2, oletus 2 (r. 85) | 224.245 | NUI, LAV | ihmiset |
-| Neljäkymmentä ihmistä kadulla (lähellä nykyiset hahmot, kauempana kevyet leivotut) | TYÖN ALLA | 20261129-ih3-neljakymmenta-ihmista-kadulla-nui (vain TEHTAVA.md); nyt 24 (KadunKulkijat.cs r. 91) | – | – | NUI | ihmiset |
+| Ihmisiä kävelee kadulla ympärilläsi (24 uudella, 6 vanhalla laitteella) | PÄÄLLÄ | Enintään 2 kävelijää kuvassa, mieluummin kaukana, ilmestyvät ≥ 25 m:n päähän; KadunKulkijat.cs r. 104, KadunKulkijat.Nakyma.cs r. 19–27 | ihmiset koe 0\|1\|2, oletus 2 | 12cc163f2b | NUI, LAV | kadun-ihmiset |
+| Neljäkymmentä ihmistä kadulla (lähellä nykyiset hahmot, kauempana kevyet leivotut) | POIS | Omistaja: ihmisiä on liikaa (P-261130-7) | – | 12cc163f2b | NUI | kadun-ihmiset |
 | Pehmeä pysähtyminen ilman jarrutusliukua | TYÖN ALLA | IH3:n M14 samassa kansiossa; nyt kiihtyvyys 1,4 ja jarrutus 2,2 m/s² (KadunKulkijat.cs r. 138) | – | – | NUI | ihmiset |
 | Ihmisillä eriväriset asut, istuvat vaatteet, farkkujen kulumat läheltä | PÄÄLLÄ | LAV:n 24 ohikulkija-asua (IhmisAsut), muotokartta sävyttää vaatteen; KartanElama.Kulkijat.cs r. 11–14 | ihmiset koe kartta 0\|1, oletus 1 (KadunKulkijat.cs r. 106) | 224.245; 224.253; 224.257 | LAV, NUI | ihmiset |
 | Ihmiset kävelevät usealla eri tavalla, vauhti vaihtelee | PÄÄLLÄ | Kävelyliikkeet asukirjastosta (liikkeet/), vauhti keskim. 1,25 m/s (0,8–1,8); KadunKulkijat.cs r. 127; KartanElama.Kulkijat.cs r. 12 | – | 224.254 | NUI, LAV | ihmiset |
@@ -185,6 +187,7 @@
 | Pienet ihmiset kartalla lähelle zoomatessa ja lennokilla | PÄÄLLÄ | Lähikehä: L2-hahmot, lähimmät 12 tarkempina L3-hahmoina, vain kun linnut poissa; KartanElama.Ihmiset.cs r. 1–17 | ui kartanelama ihmiset 1\|0, oletus 1 (r. 32) | 224.206; 224.210 | NUI, LAV | ihmiset, lahikeha |
 | Kartan pienet ihmiset väistyvät kävelijän lähellä uusien tieltä | PÄÄLLÄ | Kartan ihmiset pois 60 m:n säteeltä, kun kadun kulkijat ovat voimassa; KadunKulkijat.cs r. 93; KartanElama.Kulkijat.cs r. 6–7 | – | TARKISTAMATTA | NUI | ihmiset |
 | Ihmisiä 40 kpl myös kauempana (kevyet leivotut hahmot) ja reitit suojateiden kautta | TEKEMÄTTÄ | Kevyet kaukohahmot tulevat IH3:ssa; katuväen reitinhaku sääntötaululla (IH1) odottaa KV11–KV12:ta (suunnitelma 20261124-kavely-vapaasti-ja-reitit.md r. 246, 270) | – | – | NUI, PK | ihmiset |
+| Puiston penkillä istuu ihmisiä (yhdellä 2, toisella 1) ja kahvilan pöydissä istuja | PÄÄLLÄ | Lähimmät penkit 15–60 m:ssä, terassilla enintään 2; yhden pöydän kahvila ja Pulun pöytä jäävät tyhjiksi; KadunIstujat.cs r. 25–29, KartanElama.Istujat.cs | – | 12cc163f2b | NUI | kadun-ihmiset |
 
 ## Autot ja liikenne
 
