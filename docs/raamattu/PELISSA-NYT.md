@@ -161,6 +161,7 @@
 | Pehmeä viileä varjo kalusteiden alla maan tasalla | PÄÄLLÄ | Kosketusvarjo: ellipsi jalan alle yhdellä piirrolla, vain silmä alle 10 m, täysi 25 m, häipyy 60 m:iin; Kartta/Kosketusvarjot.cs r. 1–6, 17 | Kosketusvarjot.Kaytossa oletus true (r. 26) | TARKISTAMATTA | VS | kaupungin-valo |
 | Kadun osat omilla paikoillaan: ei osia ajoradalla, pyörätiellä eikä suojatiellä | PÄÄLLÄ | yhden lajitaulun kysely paketissa ja pelissä, vain Pariisi (KatuSijoittelija.cs, sijoittelu-lajit.json) | – | 5c8640b6c | KS | sijoittelu |
 | Muurit, aidat, patsaat ja lyhdyt pysyvät, kun katsetta käännetään | PÄÄLLÄ | valinta kameran paikasta, ei katseen suunnasta; määrärajan reunalla osa kutistuu etäisyyden mukaan (ElamanValinta.cs) | ei kytkintä | a6205e6694 | NS | lahikeha |
+| Kävelijä kiertää penkit, puut, kioskit, pylväät, muurit, aidat ja metron kaiteet | PÄÄLLÄ | Lajitaulu Elava/kulkuesteet.json → piirron listat kulkukarttaan (KulkuKarttaKomento.cs KiinteatEsteet); portit ja polut aukkoina | kulkukartta esteet 0\|1, oletus 1 | 70619cac9d | PK | kävely |
 
 ## Ihmiset
 
