@@ -247,6 +247,7 @@
 | Ruukkupuut ja kiviruukut kadulla | PÄÄLLÄ | Kalustekoodi 23 (0 puulaatikko, 1 kivi; pariisi.json) | kalusteet, oletus 1 | 224.233 (Amsterdam, Rooma, Wien); Pariisi TARKISTAMATTA | KS, LAV | kalusteet |
 | Puut väistyvät kadonneen rakennuksen hologrammin tieltä ja palaavat | PÄÄLLÄ | Versiorivit; latvussääntö OhjelmaKohteet.Latvussaanto (Komennot.cs r. 1109–1112) | puut latvus 0\|1 (QA); oletus TARKISTAMATTA | 224.175 | NS | kadonnut-ihme |
 | Puut eivät kasva merkkirakennusten pohjien sisällä eivätkä liu'u niiden alle | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.201; Sacré-Cœur 224.242 | KS | puut |
+| Katupuut korkeina kävellessä: runko näkyy, latvus kattojen tasolla | PÄÄLLÄ | Lähikehässä katupuut lajin arkin mitoin (PuuPerheet.KatuMitat), kortti ja verkkopuu samat; kartta ennallaan | ui kartanelama puut lahi katu0\|katu1, oletus 1 | 21d7388d98 | NS | lahikeha, puut |
 
 ## Kävely ja kamera
 
