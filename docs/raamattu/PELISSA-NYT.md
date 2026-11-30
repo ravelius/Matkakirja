@@ -212,6 +212,7 @@
 | Kaksipyöräiset liikenteessä (pyöräilijät, skootterit ajossa) | TEKEMÄTTÄ | Koodissa vain seisovat pyörät telineissä ja skootteririvit kalusteina (OhjelmaKohdeKalusteKoodit.cs r. 4, 95–100) | – | – | – | kalusteet |
 | Seisovat kaupunkipyörät ja skootterit kallistuvat rinteen mukaan | PÄÄLLÄ | Yhteinen maan asento kaikelle maassa olevalle; sha 16418f6557 junassa | – | 224.267 | PK | kalusteet, maan-korkeus |
 | Varjo autojen alla | PÄÄLLÄ | pehmeä laikku auton mitoista samassa kosketusvarjojen piirrossa (KartanElama.Autot.cs, Kosketusvarjot.cs) | maassa kv nurkka 0\|1, oletus 1 | dab584bce8 | VS | kaupungin-valo |
+| Autot ajavat kaistalla vaihtelevin välein (ryhmiä ja aukkoja), pienin väli 8 m | PÄÄLLÄ | Linssit/Ydin/Elava/KartanAutot.cs (Valit, PieninValiM) | – | 3e7d9d97ee | PK | – |
 
 ## Puut ja kasvit
 
