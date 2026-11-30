@@ -1016,6 +1016,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-36",
+   "nimi": "Palautuksessa vain muutetun alueen testit",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "30.11.2026",
+     "klo": "16.08",
+     "lahde": "P-261130-32",
+     "sanat": "hyvä tee se heti ja pakota kaikkia käyttämään sitä heti",
+     "sha": "f6240c1a5dd096ef",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-11-30T14:08:54.743Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
