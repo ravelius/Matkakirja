@@ -11,7 +11,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kaupungit | Kaupungit | KS | 3.0 kt | 29.11.2026 |
 | nahtavyydet | Nähtävyydet | KS | 3.0 kt | 12.11.2026 |
 | opas-ja-kuumailmapallo | Opas ja kuumailmapallo | KS | 3.0 kt | 18.11.2026 |
-| kamera | Kamera | PK | 3.0 kt | 24.11.2026 |
+| kamera | Kamera | PK | 3.0 kt | 30.11.2026 |
 | juoksupeli | Juoksupeli | PK | 3.0 kt | 12.11.2026 |
 | linnat-ja-dioraamat | Linnat ja dioraamat | LAV | 3.0 kt | 12.11.2026 |
 | museot | Museot | LAV | 2.9 kt | 12.11.2026 |
@@ -58,7 +58,7 @@ Aiheita 59 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kaupungin-pohja | Kaupungin pohja | KS | 3.0 kt | 29.11.2026 |
 | pallo-google-versio | Pallon Google-versio | KS | 0.8 kt | 18.11.2026 |
 | noston-kuvat | Noston kuvat | NUI | 2.0 kt | 18.11.2026 |
-| ohjain | Ohjain | PK | 1.9 kt | 22.11.2026 |
+| ohjain | Ohjain | PK | 2.1 kt | 30.11.2026 |
 | referenssit | Referenssit | SK | 1.6 kt | 23.11.2026 |
 | kehittajatila | Kehittäjä- ja testaajatila | NS | 0.9 kt | 24.11.2026 |
 | kadun-ihmiset | Kadun ihmiset | NUI | 1.8 kt | 29.11.2026 |

@@ -1,4 +1,4 @@
-# ohjain · vastuu PK · tarkistettu 22.11.2026
+# ohjain · vastuu PK · tarkistettu 30.11.2026
 
 TAVOITE: Pelaaja ohjaa kameraa sauvoilla, eleillä ja peliohjaimella samalla tuntumalla kaikkialla: liike alkaa ja hiipuu pehmeästi, mutta ohjaus pysyy tarkkana.
 
@@ -11,6 +11,7 @@ SÄÄNNÖT:
 6. Pelaaja panoroi ja loitontaa vapaasti koko pallolla ja pääsee joka kaupungissa yhtä lähelle; nipistyksen alle 15–20°:n kierto ohitetaan. [R-2.15] [R-6.11] [P-261121-12]
 7. Kartan sauvat ovat Ohjain-napin takana ja palaavat sinne 10 s käyttämättöminä. Nappi näkyy, ei syki. Sauvat rauhalliset, eteen-taakse nopea; kulman säätö käänteinen ja hitaampi. [P-261113-19] [P-261122-8] [P-261122-16]
 8. Kävelyssä hidas sormiveto kääntää näkymää yksi yhteen: sormi pysyy kohteen päällä; vain nopea veto kiihdyttää. [P-261128-6]
+9. Kävelyn vetoalue: ruudun alin 2/5 (noin) kävelyttää kuten lennon kartan vieritys: veto ylös/alas kulkee eteen/taakse, sivulle kävelee sivuttain. Ylin 3/5 kääntää katsetta kuten ennen; napautus kävelee kohtaan kuten ennen. [P-261130-12]
 
 EI VIKA:
 - Sauvan päästön jälkeen kuva liukuu hetken ja pysähtyy pehmeästi.
