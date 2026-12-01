@@ -11,18 +11,17 @@ Suoja: vain mittauksen ja vertailun lähde; mitään ei tule peliin · hyväksyt
 - aukio: kova varjo vaalealla kivilaatalla (k6) (10 m)
 
 ## Mitat
-- asfaltti aurinko/varjo: 18.67 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, vaihteluväli 18,67–18,67; vain 1 kuvaa, heikko
-- julkisivu aurinko/varjo: 1.926 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k2, vaihteluväli 1,93–1,93; vain 1 kuvaa, heikko
-- asfaltin varjo B/R: 1.567 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, vaihteluväli 1,57–1,57; vain 1 kuvaa, heikko
-- julkisivun varjo B/R: 1 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k2, vaihteluväli 1,00–1,00; vain 1 kuvaa, heikko
-- asfaltin aurinko B/R: 0.942 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, vaihteluväli 0,94–0,94; vain 1 kuvaa, heikko
-- julkisivun aurinko B/R: 0.713 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, k2, k4, k5, vaihteluväli 0,50–0,91; pois yli 2x mediaanista: k3 0,16
+- asfaltti aurinko/varjo: 18.67 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, vaihteluväli 18,67–18,67; ARVIO: vain 1 kuvaa, heikko
+- julkisivu aurinko/varjo: 1.926 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k2, vaihteluväli 1,93–1,93; ARVIO: vain 1 kuvaa, heikko
+- asfaltin varjo B/R: 1.567 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, vaihteluväli 1,57–1,57; ARVIO: vain 1 kuvaa, heikko
+- asfaltin aurinko B/R: 0.942 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, vaihteluväli 0,94–0,94; ARVIO: vain 1 kuvaa, heikko
+- julkisivun aurinko B/R: 0.542 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, k4, k5, vaihteluväli 0,50–0,91
 - taivas / aurinkoinen julkisivu: 0.465 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, k2, k3, vaihteluväli 0,32–0,57; pois yli 2x mediaanista: k4 1,26, k5 1,49
-- taivas / aurinkoinen asfaltti: 1.09 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, vaihteluväli 1,09–1,09; vain 1 kuvaa, heikko
-- taivas B/R: 2.339 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k2, k5, k6, vaihteluväli 1,79–3,91; pois yli 2x mediaanista: k1 14,11, k3 70, k4 1,15
+- taivas / aurinkoinen asfaltti: 1.09 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, vaihteluväli 1,09–1,09; ARVIO: vain 1 kuvaa, heikko
+- taivas B/R: 1.794 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k4, k5, k6, vaihteluväli 1,15–2,34; pois yli 2x mediaanista: k1 14,11
 - p1: 13.222 sRGB 0–255 — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k2, k3, k4, k5, k6, vaihteluväli 6,63–21; pois yli 2x mediaanista: k1 5,00
 - p99: 226.159 sRGB 0–255 — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, k2, k3, k4, k5, k6, vaihteluväli 220–246
-- kylläisyys: 0.307 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, k2, k3, k4, k5, k6, vaihteluväli 0,19–0,40
+- kylläisyys: 0.294 suhde — MITATTU: luovutukset/sk-lahteet-20261201/sk7 ja tehtäväkansion mittaus.tsv; mediaani kuvista k1, k4, k5, k6, vaihteluväli 0,19–0,40
 
 ## Värit
 
@@ -30,7 +29,7 @@ Suoja: vain mittauksen ja vertailun lähde; mitään ei tule peliin · hyväksyt
 
 ## Sijoitus
 - aiheet: katu k1, julkisivu k2 ja k5, Seinen ranta ja silta k3, puisto k4, aukio k6 — A: k1, k2, k3, k4, k5, k6
-- SUOSITUS VS:LLE: tavoitteiksi kelpaavat vain rivit, joissa kuvia on vähintään 3 (julkisivun aurinko B/R, taivas / aurinkoinen julkisivu, taivas B/R, p1, p99, kylläisyys); muut ovat suuntaa · asfaltti aurinko/varjo 18,67 (18,67–18,67, n=1) | b1 2,27 (taulu +722 %); b6 4,41 (taulu +323 %) · julkisivu aurinko/varjo 1,93 (1,93–1,93, n=1) | b3 1,74 (taulu +11 %); b6 4,45 (taulu -57 %) · asfaltin varjo B/R 1,57 (1,57–1,57, n=1) | b1 0,92 (taulu +71 %); b6 1,05 (taulu +50 %) · julkisivun varjo B/R 1,00 (1,00–1,00, n=1) | b3 0,55 (taulu +83 %); b6 0,56 (taulu +80 %) · asfaltin aurinko B/R 0,94 (0,94–0,94, n=1) | b1 0,80 (taulu +18 %); b6 0,89 (taulu +6 %) · julkisivun aurinko B/R 0,71 (0,50–0,91, n=4) | b3 0,55 (taulu +29 %); b6 0,93 (taulu -23 %) · taivas / aurinkoinen julkisivu 0,47 (0,32–0,57, n=3) | ei VS:llä · taivas / aurinkoinen asfaltti 1,09 (1,09–1,09, n=1) | b1 6,29 (taulu -83 %); b6 1,56 (taulu -30 %) · taivas B/R 2,34 (1,79–3,91, n=3) | b1 1,44 (taulu +62 %); b6 1,58 (taulu +48 %) · p1 13,22 (6,63–21, n=5) | b1 16,00 (taulu -17 %); b3 3,00 (taulu +341 %); b6 24 (taulu -45 %) · p99 226 (220–246, n=6) | b1 252 (taulu -10 %); b3 249 (taulu -9 %); b6 249 (taulu -9 %) · kylläisyys 0,31 (0,19–0,40, n=6) | b1 0,16 (taulu +92 %); b3 0,28 (taulu +10 %); b6 0,13 (taulu +136 %) | VALINTA pois väliltä (yli 2x mediaanista): julkisivun aurinko B/R k3 0,16, taivas / aurinkoinen julkisivu k4 1,26, taivas / aurinkoinen julkisivu k5 1,49, taivas B/R k1 14,11, taivas B/R k3 70, taivas B/R k4 1,15, p1 k1 5,00 — tehtäväkansion mittaus.tsv ja suositus.txt; VS:n valokuvamittaus.tsv
+- SUOSITUS VS:LLE: tavoitteiksi kelpaavat vain rivit, joissa kuvia on vähintään 3 (julkisivun aurinko B/R, taivas / aurinkoinen julkisivu, taivas B/R, p1, p99, kylläisyys); muut ovat ARVIO (suuntaa); k2 ja k3 eivät ole sävyriveillä (B/R, kylläisyys) · asfaltti aurinko/varjo 18,67 (18,67–18,67, n=1, ARVIO) | b1 2,27 (taulu +722 %); b6 4,41 (taulu +323 %) · julkisivu aurinko/varjo 1,93 (1,93–1,93, n=1, ARVIO) | b3 1,74 (taulu +11 %); b6 4,45 (taulu -57 %) · asfaltin varjo B/R 1,57 (1,57–1,57, n=1, ARVIO) | b1 0,92 (taulu +71 %); b6 1,05 (taulu +50 %) · julkisivun varjo B/R ei_tiedeta · asfaltin aurinko B/R 0,94 (0,94–0,94, n=1, ARVIO) | b1 0,80 (taulu +18 %); b6 0,89 (taulu +6 %) · julkisivun aurinko B/R 0,54 (0,50–0,91, n=3) | b3 0,55 (taulu -2 %); b6 0,93 (taulu -42 %) · taivas / aurinkoinen julkisivu 0,47 (0,32–0,57, n=3) | ei VS:llä · taivas / aurinkoinen asfaltti 1,09 (1,09–1,09, n=1, ARVIO) | b1 6,29 (taulu -83 %); b6 1,56 (taulu -30 %) · taivas B/R 1,79 (1,15–2,34, n=3) | b1 1,44 (taulu +24 %); b6 1,58 (taulu +13 %) · p1 13,22 (6,63–21, n=5) | b1 16,00 (taulu -17 %); b3 3,00 (taulu +341 %); b6 24 (taulu -45 %) · p99 226 (220–246, n=6) | b1 252 (taulu -10 %); b3 249 (taulu -9 %); b6 249 (taulu -9 %) · kylläisyys 0,29 (0,19–0,40, n=4) | b1 0,16 (taulu +84 %); b3 0,28 (taulu +5 %); b6 0,13 (taulu +127 %) | VALINTA pois väliltä (yli 2x mediaanista): taivas / aurinkoinen julkisivu k4 1,26, taivas / aurinkoinen julkisivu k5 1,49, taivas B/R k1 14,11, p1 k1 5,00 — tehtäväkansion mittaus.tsv ja suositus.txt; VS:n valokuvamittaus.tsv
 - ELOKUVA: Before Sunset | 2004 | Lee Daniel | kävely: Marais, Promenade Plantée, jokilaiva Quai de la Tournelle – Quai Henri IV | aikakoodi ei_tiedeta | kesän helle, kuvaaja sovitti taivaan väriä ja ympäristövaloa kohtauksesta toiseen; varjon sävy ja mustan taso ei_tiedeta — https://en.wikipedia.org/wiki/Before_Sunset
 - ELOKUVA: Midnight in Paris | 2011 | Darius Khondji | avausmontaasi Pariisin nähtävyyksistä | 0:00 – noin 3:30 | tarkoituksella lämpimät värit ja tasainen sää: EI neutraali sävylähde; aurinko ja varjo ei_tiedeta — https://en.wikipedia.org/wiki/Midnight_in_Paris
 - ELOKUVA: Funny Face | 1957 | Ray June | musiikkinumero Bonjour, Paris! | aikakoodi ei_tiedeta | Paras kuvaus -Oscar-ehdokkuus; sää, aurinko ja varjo, taivas ja mustan taso ei_tiedeta — https://en.wikipedia.org/wiki/Funny_Face
@@ -44,7 +43,7 @@ Suoja: vain mittauksen ja vertailun lähde; mitään ei tule peliin · hyväksyt
 - k6 (kadulla-10): Coyau · CC BY-SA 3.0 · https://commons.wikimedia.org/wiki/File:Place_de_la_R%C3%A9publique_(Paris),_r%C3%A9am%C3%A9nagement,_2013-06-14_14.jpg
 
 ## Ei tiedetä
-- sävyluvut, joissa n<3 (asfaltti, aurinko/varjo-suhteet): katsottu k1–k6, aurinkoinen ja varjoinen sama pinta vain k1:ssä (asfaltti) ja k2:ssa (julkisivu)
+- sävyluvut, joissa n<3 (asfaltti, aurinko/varjo-suhteet): katsottu k1–k6 ja 1.12. täydennyksen ehdokkaat (rue Sampaix, 142 rue St-Denis, 14 rue Las Cases: kaikki hylätty M2), aurinkoinen ja varjoinen sama pinta vain k1:ssä (asfaltti) ja k2:ssa (julkisivu)
 - elokuvien aurinko ja varjo, varjon sävy, taivas ja mustan taso: SK ei ole nähnyt elokuvien kuvia
 
 ## Pelipaikka
