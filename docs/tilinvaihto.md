@@ -1,5 +1,8 @@
 # Tilinvaihto – käytännön ohje (Päätoimittaja 14.10.2026; kylmäkäynnistystestin korjaus)
 
+**Tili vaihtui: olet PÄÄTOIMITTAJA; lue /Users/Shared/Claude/luovutukset/siirtoprompti.md kokonaan ja toimi sen mukaan.**
+(Omistajan viesti uuteen sessioon on aina kaksi sanaa "Tili vaihtui."; S-39, P-261201-17, P-261201-18.)
+
 Kenelle: Päätoimittaja (PT), joka aloittaa omistajan uudella Claude-tilillä samalla Mac Studiolla. Raamatun luku 12,
 TILINVAIHDON TARKISTUSLISTA viittaa tänne; tämä on se lista järjestyksessä. Tilinvaihto ei vaikuta Macin käyttäjän asioihin
 (avaimet, LaunchAgentit, checkoutit, hookien tiedostot, GitHub), vaan Claude-tilin asioihin (sessiot, cronit, artefaktit, sallinnat).
