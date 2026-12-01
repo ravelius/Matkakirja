@@ -1,0 +1,100 @@
+{
+  "taso": "pariisi",
+  "laji": "puiston-raja",
+  "nimi": "puiston-raja",
+  "suoja": "vapaa (julkinen puistorakenne, ei yksittäinen teos)",
+  "tuntomerkit": [
+    {
+      "teksti": "vaalea kalkkikivikaide terassin reunalla: sokkeli, sorvatut pullobalusterit ja leveä yläkansi (k1, k2)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "umpinaiset kivipilarit jaksoin, välissä 8–10 balusteria (k2)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kaide jatkuu katkeamatta terassin reunaa pitkin, aukot vain portaiden kohdalla (k1)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    }
+  ],
+  "mitat": [
+    {
+      "nimi": "kaiteen korkeus",
+      "arvo": 1.0,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; mittakaava kyyhky (≈ 0,3 m) yläkannella ja jalankulkijat taustalla; ±25 %"
+    },
+    {
+      "nimi": "pilarijakso",
+      "arvo": 2.4,
+      "yksikko": "m",
+      "lahde": "ARVIO VALOKUVASTA: k2; 9 balusteria à ≈ 0,22 m + väli; ±30 % (peli: arkki silta-kaide-kivibaluster, jakso 2,4 m)"
+    }
+  ],
+  "varit": [
+    {
+      "nimi": "kalkkikivi, aurinko",
+      "srgb": "#cfc6b4",
+      "lahde": "ARVIO: k2 yläkansi"
+    },
+    {
+      "nimi": "kalkkikivi, varjo",
+      "srgb": "#8f8778",
+      "lahde": "ARVIO: k2 balusterien välit"
+    }
+  ],
+  "kuluma": [
+    "tummuneet pystyjuovat ja sammal sokkelissa (k1, k2)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "puiston tukimuurin yläreunalla, kun muurin yläpuolella on kävelyalue (kortti puistorajat.kivikaide_tukimuuri = kulkuvayla)",
+      "lahde": "A: k1, k2; KK:N PÄÄTÖS 1.12. klo 07.33"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-jardin-des-tuileries-paris-34503769420.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Jardin des Tuileries @ Paris (34503769420).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Jardin_des_Tuileries_@_Paris_(34503769420).jpg",
+      "tekija": "Guilhem Vellut from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-12-01",
+      "sha256": "2e4442866148c036988f39ac16a0c13bd2bba8e48a4b90d529e72272163b7ae6",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-jardin-des-tuileries-paris-34890549625.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Jardin des Tuileries @ Paris (34890549625).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Jardin_des_Tuileries_@_Paris_(34890549625).jpg",
+      "tekija": "Guilhem Vellut from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-12-01",
+      "sha256": "c7aa575a8a828d44ed3bd882bb5963aedf9c91b82eda5961a0211c285e0ea99b",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [
+    "nurmen rauta-aidan, altaan reunuksen ja irtotuolien kuvat puuttuvat (Commons 429, Panoramax 403; KK:N PÄÄTÖS 1.12. klo 07.45: mitat ARVIO)"
+  ],
+  "hyvaksytty": null
+}
