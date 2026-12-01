@@ -311,6 +311,7 @@
 | Käy paikan päällä: lasku katselupaikalle, kohde edessä | PÄÄLLÄ | PalloKierto.Vierailu.cs r. 50, 307–339; nappi noston kuvan edessä (Pinnaus.Maassa.cs NappiKuvanPaalle) | – | 224.260; iPhone-pysty 226d821f09 | PK, NUI | kävely |
 | Kamera risteilyaluksen keulakannelle (kehittäjäkomento ja mittari) | KYTKIN | kamera liukuu kannelle ja kulkee aluksen mukana; ruutuaika p50/p95 ja lämpö lokiin; KansiKyyti.cs | ui kartanelama jokialukset kansi [lat lon] [s]\|pois\|tila | b42d75207b | PK | kamera |
 | Katetun käytävän ja pylväikön alla voi kävellä, Péristyle de Chartres kadulta pihalle | PÄÄLLÄ | kattosääntö: alaraja ≥ 2,2 m ei estä, läpikulkuviiva avaa talon, KulkuKartta.cs | kulkukartta katto 0\|1, oletus 1 | 6c09e6025c | NR | kävely |
+| Risteilyaluksen kyyti: nousu kannelle, katse vapaa ja poistuminen yhtenä liikkeenä (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros-osa, KansiKyyti (katse, Pois), PalloKierto.KyytiNousu/KyytiPois | ui kartanelama jokialukset kyyti nouse\|pois\|katse\|tila | 4870829f16 | PK | kyytikierros |
 
 ## Lento ja saapuminen
 
