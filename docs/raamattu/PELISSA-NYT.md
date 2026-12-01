@@ -242,6 +242,7 @@
 | Lasinkeräysastiat | PÄÄLLÄ | katuosa-lasinkerays.json, KaArkista (OhjelmaKohdeKalusteet.cs) | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Potelet (pallopäiset pollarit) | PÄÄLLÄ | katuosa-pollari.json, kalustelaji 3 pariisi.json-kortista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Valmiit 3D-mallit | PÄÄLLÄ | Resources/valmismallit/katu (Wallace 4 lähintä alle 40 m, Ajattelija), KartanElama.ValmisMallit.cs | ui kartanelama valmismallit 0\|1, oletus 1 | adb3bb13b | LAV | valmismallit |
+| Kadunnimikilpi piirretyssä seinässä ovien, porttien ja liikkeiden ohi | PÄÄLLÄ | KilpiOvet.cs, SeinaKysely.cs, KatuSijoittelija.KilpiPelinAukoista | – | cba7e1e81 | KS | sijoittelu |
 
 ## Ihmiset
 
@@ -369,7 +370,7 @@
 | Risteilyaluksen kyyti: nousu kannelle ja laiturilta, katse vapaa, pois laiturilla (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros, Risteily, KansiKyyti | ui kartanelama jokialukset kyyti nouse\|pois [laituri N]\|katse\|tila | 063183cf50 | PK | kyytikierros |
 | Piirtovara: yksi säädin ja luopumisjärjestys | PÄÄLLÄ | Kuormassa kävellessä vähemmän veneitä, katuvarjon häive 38 → 23 m, puiden lähikehä 150 → 90 m, liukuen; Piirtovara.cs | ui kartanelama piirtovara tila\|kaikki\|auto\|taso | ff13eae88 | NUI | piirtovara |
 | Risteilyaluksen kyyti: nousu kannelle, katse vapaa ja poistuminen (komennolla; napit NUI:lta); kannella lähiorigo päällä | KYTKIN | Kyytikierros, KansiKyyti, LahiOrigo | ui kartanelama jokialukset kyyti nouse\|pois\|katse\|tila | 2aabe73498 | PK | kyytikierros |
-| Risteilyaluksen kyyti: nousu kannelle ja viideltä laiturilta (myös Eiffel-torni), katse vapaa, pois laiturilla (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros, Risteily, KansiKyyti | ui kartanelama jokialukset kyyti nouse\|pois [laituri N]\|katse\|tila | 3f9ee1c6ba | PK | kyytikierros |
+| Risteilyaluksen kyyti: nousu kannelle ja viideltä laiturilta (myös Eiffel-torni), katse vapaa, pois laiturilla (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros, Risteily, KansiKyyti | ui kartanelama jokialukset kyyti nouse\|pois [laituri N]\|katse\|tila | 8a2109090d | PK | kyytikierros |
 | ISS:n sauva, dioraaman veto, lentopelin näppäimet ja seikkailun katse kiihtyvät ja pysähtyvät samalla jousella kuin kartan sauvat | PÄÄLLÄ | Ohjainakseli ja Ohjainkaytos (ohjain.json), Peliohjain.cs | – | 1883e2949d | PK | kamera |
 
 ## Lento ja saapuminen

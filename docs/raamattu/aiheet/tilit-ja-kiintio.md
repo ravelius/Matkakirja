@@ -4,7 +4,7 @@ TAVOITE: Peli etenee joka päivä, eikä tilin vaihto katkaise työtä. Jokainen
 
 SÄÄNNÖT:
 1. Omistajalla on useita Claude-tilejä vuorotellen; yksi kestää noin kolme päivää, päätilillä omistajan muutakin käyttöä. [P-261110-10] [P-261128-21] [P-261128-25] Joka tilillä sama tapa: 98 %:ssa kaikki sessiot lopettavat ja tili vaihdetaan; tiliä ei tarvitse tietää etukäteen. [P-261130-11] [P-261201-16]
-2. Viikkoraja ei hidasta. 5 h -ikkuna: maltillinen tahti: KK:lla yksi apulainen, ei yli 80 %:ssa; roolilla yksi tehtävä alla ja yksi valmiina; ilman mitattua tai näkyvää työtä rooli lepää; yli 85 %:ssa ei uusia tehtäviä ennen nollautumista. Ei tiedoksi-kopioita eikä välitysviestejä. [P-261111-11] [P-261125-12] [P-261201-36]
+2. Viikkoraja ei hidasta. 5 h:n nollauduttua normaali tahti: roolilla kaksi tehtävää, yksi apulainen kerrallaan; tehtävät vain vikojen korjausta ja sujuvuutta, ei uutta grafiikkaa eikä ominaisuuksia. Ei tiedoksi-kopioita eikä välitysviestejä. [P-261111-11] [P-261125-12] [P-261201-36] [P-261201-38]
 3. Vaihtoa ei valmistella eikä rooleja luovuteta ennen rajaa. Poikkeus: samireivinen@gmail.com vain 85 %:iin, ellei omistaja toisin sano. [P-261113-15] [P-261118-1] [P-261118-3] [P-261201-19]
 4. Omistaja kertoo PT:lle kahdella sanalla, että tili vaihtui; ohje kiinteässä luovutukset/siirtoprompti.md:ssä (kaikki tilit). Ei kirjautumisohjeita eikä -pyyntöä. PT antaa projektin aloitusohjeen. [R-12.23] [P-261128-26] [P-261201-17] [P-261201-18] [P-261201-20] [P-261201-21] [P-261201-24]
 5. Uuden tilin käyttöraja kysytään vain tilinvaihdossa, ei nollauksessa eikä tiedon korjauksessa. [R-12.21]
