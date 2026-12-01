@@ -1062,6 +1062,30 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-38",
+   "nimi": "Ihmistä ei näytetä väärin",
+   "roolit": [
+    "NUI",
+    "NS",
+    "KK"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "1.12.2026",
+     "klo": "10.58",
+     "lahde": "P-261201-12",
+     "sanat": "isolla ipadilla kun pyörii testit niin huomasin siinä että ihmiset liikkuvat ilman jalkojen liikettä. se on varmaan kevennetty versio. mutta ei näytetä ihmisiä koskaan niin. karsitaan ihmisen ennemmin kokonaan pois kuin näytetään ne väärin.",
+     "sha": "5c136ce16a6b5e25",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T08:59:43.817Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
