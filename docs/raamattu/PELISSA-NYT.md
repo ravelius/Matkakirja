@@ -176,7 +176,7 @@
 | Wallace-lähteet, postilaatikot, bussikatokset ja -pysäkit, roska-astiat, bukinistit | PÄÄLLÄ | Koodit 10/1, 13, 14, 29, 22, 27 (pariisi.json); tiheyssääntö lisää puuttuvia (roska-astia 20–30 m, bukinisti 14 m) | kalusteet, oletus 1 | 224.211 (lajeittain TARKISTAMATTA) | KS, LAV | kalusteet |
 | Pyöräasemat, apteekin ristit, latauspylväät, historia- ja opastekilvet, seinäkellot, puun kuopat | PÄÄLLÄ | Koodit 36, 41, 42, 43, 44, 45 ja ApteekinRisti kortista (pariisi.json) | kalusteet, oletus 1 | 224.240 (pyörät, ristit); kellot 224.245; muut TARKISTAMATTA | KS, LAV | kalusteet |
 | Suihkulähteet (pieni tai iso, vesi nousee ja laskee) | PÄÄLLÄ | Paketin pisteet (Pariisi 689) L1-osista, koko YMP1-aineistosta; Linssit/Unity/KartanElama.Suihkut.cs r. 1–9 | ui kartanelama suihkut 1\|0, oletus 1 (Piirtoluokat.cs r. 132) | TARKISTAMATTA | NUI, LAV, KS | lahikeha |
-| Patsaat (seisova, ratsastaja, rintakuva) ja ulkoportaat | PÄÄLLÄ | YMP1-viivoista; muunnelma paikasta tai tyypistä, ei tunnistettavaa teosta; KartanElama.Patsaat.cs r. 1–8 | ui kartanelama patsaat/portaat, oletus 1 (r. 34) | portaat 224.211; patsaat TARKISTAMATTA | NUI, LAV, KS | lahikeha |
+| Patsaat (seisova, ratsastaja, rintakuva) ja ulkoportaat | PÄÄLLÄ | patsaat YMP1-pisteistä, muunnelma tyypistä; portaat porraskatuina (Porraskatu.cs) | ui kartanelama patsaat/portaat, oletus 1 | eab2fcd656 | NUI, LAV, KS | lahikeha |
 | Pollarit suojateiden pielissä, yksisuuntaisen kadun merkit, kadunnimikyltit kulmissa (ilman tekstiä) | PÄÄLLÄ | Sääntöosat katunauhoista taustatehtävänä; KartanElama.Saannot.cs r. 1–12 | ui kartanelama saannot, oletus 1 KOKEILUVERSIO (r. 33) | TARKISTAMATTA | PK, KS | kalusteet |
 | Katulyhdyt pyörätien vieressä, eivät pyörätien päällä | PÄÄLLÄ | Tolpat siirretään pyörätien reunaviivojen ulkopuolelle paketin paistossa (pyoratie_tolpat.py), laskuri PyoratieTolpat.cs; sha 1f85311660 junassa | – | 224.266 | KS | kalusteet, katunauhat |
 | Muut kadun osat (roska-astiat, penkit, pollarit, valot, merkit) pois pyörätieltä ja ajoradalta | TYÖN ALLA | 20261129-sijoittelun-lajitaulu-ks: kaikki kadun osat yhden lajitaulun kautta; omistaja P-261129-19 "Liikenne merkki ei voi olla kadulla" | – | – | KS | kalusteet |
@@ -198,6 +198,7 @@
 | Kalusteet tarkentuvat lähestyessä | PÄÄLLÄ | Alle 25 m lähiversio instansseittain, 25–28 m dither, kauempana 64 m:n ruutuverkot taustasäikeessä; KartanElama.Kalusteet.cs r. 812 | ui kartanelama ky7 1\|0, oletus 1 | 5336c0abeb | NUI | kalusteet |
 | Aita aukeaa polun ja portin kohdalla, vieressä oleva muuri ei katoa | PÄÄLLÄ | Piirto ohittaa kulkukartan aukot; karsinta palan päistä ja harjalta | kulkukartta esteet, oletus 1 | 2ab3b25360 | NS | kävely |
 | Metron sisäänkäynti asemansa lajilla: Guimard, kivi tai moderni, kyltissä METROPOLITAIN, MÉTRO tai METRO | PÄÄLLÄ | koodi 9:n muunnelma OSM-tunnisteesta tai asemarivistä (metrolajit.json), kortin rivi; KaMetroSisaankaynti, Kilvet.cs | metrolajit 0\|1, oletus 1 | 1c095a7f73 | LAV | kalusteet |
+| Porraskadut askelmin, keskikaitein ja lyhdyin | PÄÄLLÄ | jokainen OSM-porrasviiva askelmina maan mukaan, tasanteet, keskikaide ja lyhdyt kortista, kävely askelmia pitkin; Porraskatu.cs, KartanElama.Porraskatu.cs | ui kartanelama portaat, oletus 1 | eab2fcd656 | NUI | porraskatu |
 
 ## Ihmiset
 
