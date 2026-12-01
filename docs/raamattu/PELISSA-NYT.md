@@ -148,6 +148,7 @@
 | Orsay, Louvre ja Sainte-Chapelle + 20 muuta (korvaa rivit + 12 ja + 14 muuta): kiven laikut, katot, pölyinen lasi | PÄÄLLÄ | KirjastoPintaKohteet; Sacré-Cœur ilman valumia, Montparnassen lasi ennallaan, ei Concorde | pinnat sillat, oletus 1 | 97fae9333d | NR | nahtavyysmallit |
 | Pont de Bir-Hakeim ja Montmartren köysirata | PÄÄLLÄ | OhjelmaKohteet KaikkiKohteet; BirHakeim ja Koysirata, rataosat OhjelmaKohdeOsatRata.cs; ei kävelyä sillalla, ei vaunujen liikettä, ei veistoksia | ohjelmakohteet, oletus 1 | c70b790033 | NR | nahtavyysmallit |
 | Pariisin kuusi uutta nähtävyyttä | PÄÄLLÄ | OhjelmaKohteet.PariisiUudet.cs, OhjelmaKohdePariisi*.cs; OsaKierrepylvas; ei sisätiloja eikä aseman halleja | ohjelmakohteet, oletus 1 | 1a02795a48 | NR | nahtavyysmallit |
+| Saint-Eustachen, Saint-Sulpicen, Sainte-Chapellen ja Notre-Damen lyhdyt, kappelien katot ja tornihuiput umpinaisina | PÄÄLLÄ | Pyora-profiilit jatkuvat samasta säteestä; PyoraSaumaTestit | – | 88b4e45b47 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
@@ -255,6 +256,7 @@
 | Ihmisiä 40 kpl myös kauempana (kevyet leivotut hahmot) ja reitit suojateiden kautta | TEKEMÄTTÄ | Kevyet kaukohahmot tulevat IH3:ssa; katuväen reitinhaku sääntötaululla (IH1) odottaa KV11–KV12:ta (suunnitelma 20261124-kavely-vapaasti-ja-reitit.md r. 246, 270) | – | – | NUI, PK | ihmiset |
 | Puiston penkillä istuu ihmisiä (yhdellä 2, toisella 1) ja kahvilan pöydissä istuja | PÄÄLLÄ | Lähimmät penkit 15–60 m:ssä, terassilla enintään 2; yhden pöydän kahvila ja Pulun pöytä jäävät tyhjiksi; KadunIstujat.cs r. 25–29, KartanElama.Istujat.cs | – | 12cc163f2b | NUI | kadun-ihmiset |
 | Ihmiset eivät ilmesty eivätkä katoa kuvassa | PÄÄLLÄ | Yhteinen vartija kartan ihmisille, kävelijöille ja istujille laskee synnyt, poistot ja jaloitta liikkuvat kuvassa; loki 2 s välein "MATKAKIRJA ihmiset: …"; IhmisNakyvyys.cs r. 21 | – | fdcd0009d1 | NUI | kadun-ihmiset |
+| Kadun kävelijät kulkevat reittiä kohteeseen (talot, muurit ja kalusteet kiertäen, kadun yli suojatieltä) | PÄÄLLÄ | Kohde 30–150 m, yhteinen KavelyReitinhaku KatuAlueella; KadunKulkijat.Reitti.cs | ReittiKytkin, oletus 1 | 6378a0f4f5 | PK | kadun-ihmiset |
 
 ## Autot ja liikenne
 
@@ -282,6 +284,7 @@
 | Autot oikean näköisiä: kaareva kori, kiiltävä maali, istuimet lasin takana, pyörivät pyörät, illalla valot | PÄÄLLÄ | lajit kaupungin kortista (tyyliperheet/autot/), AutoRakentaja.cs, ElavaKohde.shader; lähiautoja 4/8/16/32 | ui kartanelama autot 1, oletus 1 | f08831d62b | PK | autot |
 | Autot pysähtyvät punaisiin valoihin ja kääntyvät risteyksissä vilkku päällä, jarruvalot palavat | PÄÄLLÄ | lähikaistojen autot simuloinnissa: risteysverkko, kaari, pysähdys ennen suojatietä, jono; kaukana aika; AutoLiike.cs, KartanElama.Autot.cs | – | aecbd99f4 | PK | autot |
 | Ajavat skootterit ja pyörät autojen väleissä, myös jonossa ja valoissa | KYTKIN | ei kuljettajia; simuloidulla kaistalla autojen välissä, muuten aika; KaksipyoraisetAjossa.cs | kartanelama kaksipyoraiset ajavat 0\|1, oletus 0 | aecbd99f4 | NUI, PK | autot |
+| Valmisautojen maali, kromi ja lasi | PÄÄLLÄ | maali mallin omalla normaalilla, kromi metallina, lasi lukee kadun kuution kummassakin LODissa, myös lasiterassi (KatuHeijastus.hlsl, KalusteLasi.shader) | heijastus 0\|1, oletus 1 | 1416962898 | VS | katuheijastus |
 
 ## Puut ja kasvit
 
