@@ -23,6 +23,7 @@ omistaja lisää id:n omalla viestillään: PT kertoo tämän omistajalle yhdell
 
 VIIMEISIN OMISTAJAN PÄÄTÖS (tieto, ei oletus): 1.12. 12.21 vaihto sami.reivinen@vvi.fi → samireivinen@me.com 98 %:ssa (P-261201-16).
 Jos sovellus näyttää muun tilin, käytä sen riviä. KK lähettää LOPETA TYÖ rooleille rajalla; vanha PT jättää luovutuksen viimeisenä.
+KK:N TILA: scratchpad/keskustelukanava/aloitus.md "## Tila 1.12. klo 14.08" (KK päivittää 14.10) ja tila-nyt.md merkinnät iru–ise (13.23–14.26; ise = LOPETA TYÖ 14.26 omistajan sanoin).
 TILANNE 1.12. 14.3x (vvi.fi 98 %): juna 224 kärki 87d7dd4c2, julkaisu 224.280 aloitusportti läpi 13.58. Osoitekirja talteen: osoitekirja-sami.reivinen-vvi-20261201.md. Levy 95 Gi: JU siivoaa (KK 14.03; päiväsiivous kaatui PermissionErroriin). KIRJASTOT ja KIRJASTOT-peli raja 9 kt (KK 13.27, 14.14). PT:n uusin luovutus: ls -t luovutukset/paatoimittaja-* | head -1.
 
 ## B. UUDEN PT:N JÄRJESTYS (pysyvä)

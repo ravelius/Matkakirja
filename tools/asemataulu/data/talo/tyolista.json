@@ -49,8 +49,8 @@
    "jarj": 100,
    "omistajalle": "Päivän neljä korjausta saavat yhden iPad-tarkistuksen ennen versiota.",
    "omistaja_vaihe": "kesken",
-   "ts": 1796124073145,
-   "tilanne": "1.12. 13.2x: KUMOTTU: OMISTAJAN PÄÄTÖS 13.19 (P-261201-23, S-41); poikkeus pois, VS-ajo peruttu\n\nAiempi: 1.12. 13.2x: poikkeus käytössä, uk-testi kuvaesto 24/24; VS:n ajo jonossa 13.18",
+   "ts": 1796127981143,
+   "tilanne": "1.12. 14.2x: LOPETA TYÖ 14.25 (viikko 98 %, tilinvaihto); JU:n tila luovutukset/ju-20261201-1425.md\n\nAiempi: 1.12. 13.2x: KUMOTTU: OMISTAJAN PÄÄTÖS 13.19 (P-261201-23, S-41); poikkeus pois, VS-ajo peruttu\n\nAiempi: 1.12. 13.2x: poikkeus käytössä, uk-testi kuvaesto 24/24; VS:n ajo jonossa 13.18",
    "valmistui": "1.12."
   },
   {
@@ -94,8 +94,8 @@
    "omistajalle": "Heijastukset kuntoon iPadilla",
    "omistaja_vaihe": "valmis",
    "pyynto": "P-261201-22",
-   "ts": 1796126829933,
-   "tilanne": "1.12. 14.0x: Odottaa NS7 7911cb1d21:tä junaan (JokiAlasMuuri.Olio); sitten muuri kuutioon + 'heijastus tila' KOHTIIN; muistio T/20261130-heijastukset-teraviksi-lasi-ja-seine-vs/TYOMUISTIO-224279.md.\n\nAiempi: 1.12. 13.2x: S-41 (P-261201-23): erilliset iPad-tarkistukset peruttu; korjaus uuden työn ohessa suoraan junaan (käännös + testit), katsotaan erän iPad-ajosta",
+   "ts": 1796127953542,
+   "tilanne": "1.12. 14.2x: LOPETA TYÖ 14.25 (viikko 98 %, omistaja 12.21): tila TYOMUISTIO-224279.md:ssä; jatkuu uudella tilillä.\n\nAiempi: 1.12. 14.0x: Odottaa NS7 7911cb1d21:tä junaan (JokiAlasMuuri.Olio); sitten muuri kuutioon + 'heijastus tila' KOHTIIN; muistio T/20261130-heijastukset-teraviksi-lasi-ja-seine-vs/TYOMUISTIO-224279.md.\n\nAiempi: 1.12. 13.2x: S-41 (P-261201-23): erilliset iPad-tarkistukset peruttu; korjaus uuden työn ohessa suoraan junaan (käännös + testit), katsotaan erän iPad-ajosta",
    "omistaja_versio": "224.280"
   },
   {
@@ -1278,14 +1278,14 @@
    "otsikko": "PK Autot realistisiksi lajikortista: sileä kori, kaksikerroksinen maali, lasi ja sisus … (PK)",
    "teksti": "Pariisin kadulla ajavat ja pysäköidyt autot näyttävät läheltä ja kaukaa oikeilta autoilta (sileä kaareva kori, maalissa terävä taivaan ja talojen heijastus ja auringon kiilto, tumma heijastava lasi, jonka takana istuinten hahmot, pyörivät puolavanteiset pyörät, illalla hehkuvat valot ja varjo auringon suuntaan), ja sama osa tekee jokaisen kaupungin autot pelkästä lajikortista.",
    "lisa": "",
-   "edistys": 5,
-   "tila": "valmis",
+   "edistys": 4,
+   "tila": "jonossa",
    "tekija": "PK",
    "jarj": 0,
    "omistajalle": "Autot realistisiksi lajikortista: sileä kori, kaksikerroksinen maali, lasi ja sisus, pyörivät pyörät",
    "omistaja_vaihe": "kesken",
-   "ts": 1796125118274,
-   "tilanne": "1.12. 13.3x: PALAUTUS OK pk (sha c457a986c, 20261130-autot-realistisiksi-lajikortista-pk)\n\nAiempi: 1.12. 12.5x: TARKASTUS f08831d62 KORJATTAVA: rivi auki\n\nAiempi: 30.11. 23.2x: PALAUTUS OK pk (sha f08831d62, 20261130-autot-realistisiksi-lajikortista-pk)\n\nAiempi: 30.11. 22.5x: TARKASTUS b6fd32133 KORJATTAVA: rivi auki\n\nAiempi: 30.11. 22.4x: PALAUTUS OK pk (sha b6fd32133, 20261130-autot-realistisiksi-lajikortista-pk)\n\nAiempi: 30.11. 21.3x: TARKASTUS 8cc8a164c KORJATTAVA: rivi auki\n\nAiempi: 30.11. 21.1x: PALAUTUS OK pk (sha 8cc8a164c, 20261130-autot-realistisiksi-lajikortista-pk)",
+   "ts": 1796128058325,
+   "tilanne": "1.12. 14.2x: TARKASTUS c457a986c KORJATTAVA: rivi auki\n\nAiempi: 1.12. 13.3x: PALAUTUS OK pk (sha c457a986c, 20261130-autot-realistisiksi-lajikortista-pk)\n\nAiempi: 1.12. 12.5x: TARKASTUS f08831d62 KORJATTAVA: rivi auki\n\nAiempi: 30.11. 23.2x: PALAUTUS OK pk (sha f08831d62, 20261130-autot-realistisiksi-lajikortista-pk)\n\nAiempi: 30.11. 22.5x: TARKASTUS b6fd32133 KORJATTAVA: rivi auki\n\nAiempi: 30.11. 22.4x: PALAUTUS OK pk (sha b6fd32133, 20261130-autot-realistisiksi-lajikortista-pk)\n\nAiempi: 30.11. 21.3x: TARKASTUS 8cc8a164c KORJATTAVA: rivi auki\n\nAiempi: 30.11. 21.1x: PALAUTUS OK pk (sha 8cc8a164c, 20261130-autot-realistisiksi-lajikortista-pk)",
    "valmistui": "1.12."
   },
   {
@@ -28378,7 +28378,7 @@
    "paketti": "Julkaisu ja luvat"
   }
  ],
- "ts": 1796127567557,
+ "ts": 1796128058325,
  "vahti": "kunnossa",
  "asiat": [
   {
