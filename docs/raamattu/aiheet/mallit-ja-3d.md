@@ -16,7 +16,7 @@ SÄÄNNÖT:
 11. Kuumailmapallokartan oma rakennus verrataan ennen luovutusta oikeaan maailmaan, ei Googlen sävyyn (kirkkaus, sävy, ulokkeet ortokuvaa vasten). [R-2.94]
 12. Nykyinen Tripo-rakennus kartalla aina, kun Wikipedia-kieliä on ≥ 25 tai se on kaupunkinsa tunnetuin ja kieliä ≥ 17; muut avattaessa. Kaikkien nykyisten pysyvyys ratkaistaan pilotin koontikuvasta. [P-261120-22]
 13. Valokuvapinta ihmisiin: yksi koekuva vaatteiden istuvuuden jälkeen. [P-261125-24]
-14. Autot: luvallinen ja korkealaatuinen valmis ilmainen malli ensin, puuttuvat koodilla; ei heikkolaatuista. Kaikkiin Euroopan kaupunkeihin; yleisyys oikean katukuvan mukaan, historialliset harvinaisina museoautoina; mallimäärä laitemittauksesta, vaihtelu väreillä. Lupa: lisenssit-ja-lataukset 3. [P-261201-29] [P-261201-30]
+14. Autot: luvallinen ja korkealaatuinen valmis ilmainen malli ensin, puuttuvat koodilla; ei heikkolaatuista. Kaikkiin Euroopan kaupunkeihin; yleisyys oikean katukuvan mukaan, historialliset harvinaisina museoautoina; mallimäärä laitemittauksesta, vaihtelu väreillä. Lupa: lisenssit-ja-lataukset 3. [P-261201-29] [P-261201-30] [P-261201-31]
 
 EI VIKA:
 - Pallokartalla ei 3D-nostoja eikä erikoismalleja; merkit 2D.
