@@ -105,7 +105,7 @@
 | Markiisien kangas | TEKEMÄTTÄ | kirjastossa ei kangaskerrosta; uusi aine vaatii lähteen | – | – | VS | ainekirjasto |
 | Talo alkaa pylväikön, porttikäytävän ja holvikäytävän yläpuolelta | PÄÄLLÄ | talopalat leikataan datan kaistoista (katetut_kaistat.py); holvikäytävä talon alapintaan; merkin malli pois listalla | – | 9da4cb338d | KS | talojen-tyyliperheet |
 | Koekorttelin kivisaumat, katutason urat ja sinkkikaton poikkisaumat kolmiulotteisina | PÄÄLLÄ | koetaso 4: LahiTaloSaumat.cs osat/talo-kivi-harkko.json-arkista, maalattu sauma pois maskin bitillä 4 | pariisi.json lahitalo.koetaso 4 | 750a56ca82 | LAV | talojen-tyyliperheet |
-| Liput ja markiisit tuulessa | PÄÄLLÄ | lähimarkiisin helma ja lähiseinälipun kangas (alle 14 m) kaupungin tuulessa, tankoliput samasta tuulesta; KaupunginTuuli.cs, Tuuli.cs | ui kartanelama tuuli 1\|0\|tila, oletus 1 | 5c60a8f88 | NUI | puukone |
+| Liput ja markiisit tuulessa | PÄÄLLÄ | lähimarkiisin helma ja lähiseinälipun kangas (alle 14 m) kaupungin tuulessa, tankoliput samasta tuulesta; KaupunginTuuli.cs, Tuuli.cs | ui kartanelama tuuli 1\|0\|tila, oletus 1 | e0c0f973d | NUI | puukone |
 | Pintojen suuret sävy- ja kiiltolaikut | PÄÄLLÄ | Aine.hlsl AineVaihtelu, AineVaihtelu.cs, AineVaihteluSaanto.cs | pinnat vaihtelu 0\|1\|loki, oletus 1 | 2473b7170f | VS | ainekirjasto |
 | Kattoantennit piippujen kyljessä | PÄÄLLÄ | katuosa-kattoantenni.json, LahiTaloKatto.Antenni, 35 % lähitalojen piipuista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Talo pois koodimallin paikalta (talopaketti v38) | PÄÄLLÄ | leivonnan poisOsm ja merkkitalot.py koodimallit() talona-listasta; paketti v38, osoitin talot/pariisi.json | – | dfb362f08 | KS | talojen-tyyliperheet |
