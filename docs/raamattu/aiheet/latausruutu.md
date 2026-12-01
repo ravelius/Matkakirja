@@ -9,7 +9,7 @@ SÄÄNNÖT:
 2b. Odotuksen lyhennys (esirakennus, kävelytarkkuus myöhemmin) päätetään lennon laskuririvin luvuista; toteutus palat LL0a–LL8. Paketin koko: kortti suorituskyky-ja-muisti 12. [P-261123-52] [P-261123-53] [P-261123-54] [P-261123-55]
 3. Kaupungin nimen ja sloganin kirjaimet lentävät ruudulle. [P-261118-19]
 4. Kaupungin nimi on keskellä ruutua kaikilla laitteilla. [P-261118-20]
-5. Saapuminen yhtenä liikkeenä: kuvat tulevat heti, kun zoomaus on valmis, eikä kartta kierrä ennen niitä; kuvina tärkeimpien nähtävyyksien havainnekuvat; lento on jo käynnissä, kun viimeinen kuva häipyy (ei taukoa eikä nykäystä). [P-261124-27]
+5. Saapuminen yhtenä liikkeenä: kuvat ovat ruudussa jo ennen kuin kartta alkaa kallistua, jolloin kallistuksen kuorma jää niiden alle, eikä kartta kierrä ennen niitä; kuvina tärkeimpien nähtävyyksien havainnekuvat; lento on jo käynnissä, kun viimeinen kuva häipyy (ei taukoa eikä nykäystä). [P-261124-27] [P-261201-5]
 6. Havainnekuvien koko sarja myös valmiiksi ladatussa kaupungissa (pituus säännön saapuminen-ja-intro 8 mukaan: Pariisi 5, aloituskaupunki 6, muut 3). Kuvien aikana vain William; isoisän tarina lennon lopussa Tuileries'n kohdalla (saapuminen-ja-intro 8–9). [P-261124-29] [P-261124-30]
 7. Kaupungin nimi ja slogan tulevat ruutuun tökkimättä: teksti lasketaan ennalta eikä raskas työ osu sen ajalle. [P-261130-9]
 
