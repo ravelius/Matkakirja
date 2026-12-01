@@ -3,9 +3,10 @@
 työnsä rajalla."). Asennus: bash tools/hooks/asenna-kontekstivahti-hook.sh (omistaja ajaa itse; käyttäjätaso
 ~/.claude/settings.json, joten koskee myös roolien worktreitä).
 
-Rooli päätellään session kansiosta (cwd), rajat kortti nollaus-ja-luovutus 1 (pehmeä–kova): Postivahti 20–30;
-muut aloituksen lukema +15 / +25 (Matkakirja-posti/aloituslukemat.json, KK 14.11. 16.15); lukema puuttuu →
-Laitetestaaja ja Äänittäjä 30–40, muut 25–35. Päätoimittajan ja Keskustelukanavan
+Rooli päätellään session kansiosta (cwd), rajat kortti nollaus-ja-luovutus 1 (pehmeä–kova): Postivahti 13–20;
+muut 2/3 × (aloituksen lukema +15 / +25), kuitenkin vähintään lukema +5 / +10 (Matkakirja-posti/aloituslukemat.json,
+KK 14.11. 16.15; kolmannes alas KK 1.12. 21.55); lukema puuttuu → Laitetestaaja ja Äänittäjä 20–27, muut 17–23.
+APULAISET (KK 1.12. 21.55): apulaisen oma konteksti ≥ 170 k → käsky palata ennen 200 k:ta, myös Matkakirja-fablessa. Päätoimittajan ja Keskustelukanavan
 yhteinen kansio Matkakirja-fable ohitetaan: sillä on oma vahti (pt-taulu-muistutus.py). Koskee vain kansioita
 /Users/Shared/Claude/Matkakirja-* ja /Users/Shared/Claude/wt/* (ei omistajan muita projekteja).
 Mittaus enintään kerran 2 minuutissa ja muistutus enintään kerran 10 minuutissa per laji ja sessio
@@ -21,6 +22,7 @@ OHITA = "/Users/Shared/Claude/Matkakirja-fable"
 KOSKEE = ("/Users/Shared/Claude/Matkakirja-", "/Users/Shared/Claude/wt/")  # KK 31.10. 22.2x: ei omistajan muita projekteja
 MITTAUSVALI = 120
 VALI = 600
+APULAISRAJA = 170_000  # KK 1.12. 21.55: apulainen palaa ennen 200 k:ta
 IKKUNA = 1_000_000  # get_usage: contextWindow 1000000
 LOPPU_TAVUT = 3_000_000
 ALOITUSLUKEMAT = "/Users/Shared/Claude/Matkakirja-posti/aloituslukemat.json"  # Postivahti mittaa nollauksen jälkeen
@@ -61,15 +63,15 @@ def aloituslukema(cwd):
 def rajat(cwd):
     nimi = os.path.basename(cwd.rstrip("/")).lower()
     if "posti" in nimi:
-        return "Postivahti", 20, 30
+        return "Postivahti", 13, 20
     luku = aloituslukema(cwd)
-    if luku is not None:  # kortti nollaus-ja-luovutus 1 (KK 14.11. 16.15): aloituksen lukema +15 / +25
-        return f"rooli, aloitus {luku} %", luku + 15, luku + 25
+    if luku is not None:  # kortti nollaus-ja-luovutus 1 (KK 1.12. 21.55)
+        return f"rooli, aloitus {luku} %", max(round((luku + 15) * 2 / 3), luku + 5), max(round((luku + 25) * 2 / 3), luku + 10)
     if "laitetestaaja" in nimi:
-        return "Laitetestaaja", 30, 40
+        return "Laitetestaaja", 20, 27
     if "aanittaja" in nimi:
-        return "Äänittäjä", 30, 40
-    return "rooli", 25, 35
+        return "Äänittäjä", 20, 27
+    return "rooli", 17, 23
 
 
 def lue_tila():
@@ -90,8 +92,8 @@ def kirjoita_tila(t):
         pass
 
 
-def konteksti_prosentti(polku):
-    """Viimeisen pääkeskustelun mallikutsun konteksti prosentteina, tai None (sama laskenta kuin pt-taulu-muistutus.py)."""
+def konteksti_tokenit(polku, apulainen=False):
+    """Viimeisen mallikutsun konteksti tokeneina (pääkeskustelu, tai apulaisen oma tallenne), tai None (sama laskenta kuin pt-taulu-muistutus.py)."""
     with open(polku, "rb") as f:
         f.seek(0, os.SEEK_END)
         koko = f.tell()
@@ -104,13 +106,43 @@ def konteksti_prosentti(polku):
             e = json.loads(rivi)
         except ValueError:
             continue
-        if e.get("type") != "assistant" or e.get("isSidechain"):
+        if e.get("type") != "assistant" or bool(e.get("isSidechain")) != apulainen:
             continue
         u = (e.get("message") or {}).get("usage") or {}
         tokenit = u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0) + u.get("cache_creation_input_tokens", 0)
         if tokenit:
-            return round(100 * tokenit / IKKUNA)
+            return tokenit
     return None
+
+
+def konteksti_prosentti(polku):
+    tokenit = konteksti_tokenit(polku)
+    return None if tokenit is None else round(100 * tokenit / IKKUNA)
+
+
+def tulosta(d, teksti):
+    tapahtuma = d.get("hook_event_name") or "PostToolUse"
+    print(json.dumps({"hookSpecificOutput": {"hookEventName": tapahtuma, "additionalContext": teksti}}, ensure_ascii=False))
+
+
+def apulaisvahti(d, agentti):
+    """Apulaisen tallenne: <session tallenne ilman .jsonl>/subagents/agent-<id>.jsonl."""
+    polku = str(d.get("transcript_path") or "")
+    if not agentti.isalnum():
+        return
+    oma = os.path.join(polku.removesuffix(".jsonl"), "subagents", f"agent-{agentti}.jsonl")
+    t = lue_tila()
+    nyt = time.time()
+    if nyt - float(t.get(f"mittaus:apulainen:{agentti}", 0)) < MITTAUSVALI:
+        return
+    t[f"mittaus:apulainen:{agentti}"] = nyt
+    kirjoita_tila(t)
+    if not os.path.exists(oma):
+        return
+    tokenit = konteksti_tokenit(oma, apulainen=True)
+    if tokenit is not None and tokenit >= APULAISRAJA:
+        tulosta(d, f"KONTEKSTIVAHTI (hook): apulaisen konteksti {tokenit // 1000} k ≥ {APULAISRAJA // 1000} k. Palaa ennen 200 k:ta: "
+                   "vie vaihe turvalliseen kohtaan ja palauta heti tulos, polut ja kesken jäänyt (≤ 15 riviä); ei uusia lukuja.")
 
 
 def main():
@@ -119,6 +151,11 @@ def main():
     except ValueError:
         return
     cwd = str(d.get("cwd") or os.getcwd())
+    agentti = str(d.get("agent_id") or "")
+    if agentti:
+        if cwd.startswith(KOSKEE):
+            apulaisvahti(d, agentti)
+        return
     if cwd.rstrip("/") == OHITA or not cwd.startswith(KOSKEE):
         return
     polku = str(d.get("transcript_path") or "")
@@ -138,16 +175,15 @@ def main():
         if nyt - float(t.get(f"{laji}:{sessio}", 0)) >= VALI:
             t[f"{laji}:{sessio}"] = nyt
             if laji == "kova":
-                teksti = (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ {kova} % : KOVA RAJA ({rooli}, Raamattu 7.37). Lopeta uudet "
-                          "työt, vie vaihe turvalliseen kohtaan, kirjoita luovutus (docs/moduulit/siirtoraportti.md) ja push, "
-                          "ja lähetä Postivahdille LUOVUTUS VALMIS <sha>. Toistuu 10 min välein.")
+                teksti = (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ {kova} % : KOVA RAJA ({rooli}, kortti nollaus-ja-luovutus 1). Lopeta uudet "
+                          "työt, vie vaihe turvalliseen kohtaan, kirjoita luovutus (/Users/Shared/Claude/luovutukset/<rooli>-<pvm>-<klo>.md) "
+                          "ja nollaa itsesi (clear_session self), ei viestiä Postivahdille. Toistuu 10 min välein.")
             else:
-                teksti = (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ {pehmea} % : pehmeä raja ({rooli}, Raamattu 7.37). Ei uusia "
+                teksti = (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ {pehmea} % : pehmeä raja ({rooli}, kortti nollaus-ja-luovutus 1). Ei uusia "
                           f"isoja tehtäviä; luovutus ja nollaus ensimmäisellä luontevalla tauolla, viimeistään {kova} %:ssa.")
     kirjoita_tila(t)
     if teksti:
-        tapahtuma = d.get("hook_event_name") or "PostToolUse"
-        print(json.dumps({"hookSpecificOutput": {"hookEventName": tapahtuma, "additionalContext": teksti}}, ensure_ascii=False))
+        tulosta(d, teksti)
 
 
 if __name__ == "__main__":

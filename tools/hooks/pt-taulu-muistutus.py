@@ -9,7 +9,7 @@ Hook (vain Päätoimittajan checkout, Matkakirja-fable/.claude/settings.local.js
 - UserPromptSubmit: kun omistaja kirjoittaa (ei roolien viestit eikä ajastukset), muistutus lisätä uusi
   pyyntö työlistaan.
 - KONTEKSTIVAHTI (molemmat tapahtumat, myös roolien viestit): lukee session oman tallenteen viimeisen
-  mallikutsun kontekstin ja muistuttaa 30/40 %:ssa (PT 30 pehmeä / 40 kova = pakkonollaus; KK 30 % = nollaus, kortti nollaus-ja-luovutus 1).
+  mallikutsun kontekstin ja muistuttaa 20/27 %:ssa (PT 20 pehmeä / 27 kova = pakkonollaus, KK 1.12. 21.55; KK 30 % = nollaus, kortti nollaus-ja-luovutus 1).
   Viesti kertoo kummankin säännön, koska koukku ei tiedä roolia. Ei riipu Postivahdista.
 - KK:N VÄLITTÄMÄT OMISTAJAN PÄÄTÖKSET (2.11.2026): UserPromptSubmit-viesti KK:lta (from=KK:n id), jonka rivi alkaa
   "OMISTAJAN PÄÄTÖS|OMISTAJAN PYYNTÖ|OMISTAJA klo", muistuttaa kirjaamaan sen työlistaan tools/asemataulu/tyolista.py:llä
@@ -95,24 +95,35 @@ def konteksti_prosentti(polku):
     return None
 
 
+def fable_sessio(polku):
+    """KK = Fable-malli (PT on Opus): viimeisen mallikutsun malli tallenteen lopusta."""
+    with open(polku, "rb") as f:
+        f.seek(0, os.SEEK_END)
+        f.seek(max(0, f.tell() - 500_000))
+        mallit = re.findall(rb'"model":"(claude-[a-z0-9.-]+)"', f.read())
+    return bool(mallit) and mallit[-1].startswith(b"claude-fable")
+
+
 def kontekstivahti(d, sessio):
     """PT ja KK jakavat kansion, eikä koukku tiedä roolia: viesti kertoo kummankin säännön, sessio toimii omansa mukaan."""
     polku = str(d.get("transcript_path") or "")
     if not polku or not os.path.exists(polku):
         return None
     p = konteksti_prosentti(polku)
-    if p is None or p < 30:
+    if p is None or p < 20:
+        return None
+    if p < 30 and fable_sessio(polku):  # KK:n raja on 30 %
         return None
     LUOV = ("luovutus tiedostoksi /Users/Shared/Claude/luovutukset/<rooli>-<pvm>-<klo>.md (≤ 8 kt, ei työpuuta/haaraa/PR:ää), "
-            "tallenne (python3 tools/tallenna-keskustelu.py <keskustelu-uuid> <Rooli>), Postivahdille LUOVUTUS VALMIS + polku, nollaus")
-    if p >= 40:
-        if not saa_muistuttaa("konteksti-40", sessio, VALI):
+            "tallenne (python3 tools/tallenna-keskustelu.py <keskustelu-uuid> <Rooli>), nollaus (clear_session self), ei viestiä Postivahdille")
+    if p >= 27:
+        if not saa_muistuttaa("konteksti-27", sessio, VALI):
             return None
-        return (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ 40 %. PÄÄTOIMITTAJA: PAKKONOLLAUS (kortti nollaus-ja-luovutus 1 ja 10) → "
-                f"lopeta uudet työt: {LUOV}; toistuu 10 min välein. KESKUSTELUKANAVA: raja 30 % ylitetty → nollaa itsesi heti.")
-    return (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ 30 %. KESKUSTELUKANAVA: RAJA 30 % → aloitus.md, etäohjaus pois, nollaa "
+        return (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ 27 %. PÄÄTOIMITTAJA: PAKKONOLLAUS (kortti nollaus-ja-luovutus 1 ja 10) → "
+                f"lopeta uudet työt: {LUOV}; toistuu 10 min välein. KESKUSTELUKANAVA: raja 30 % → sen ylityttyä nollaa itsesi heti.")
+    return (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ 20 %. KESKUSTELUKANAVA: RAJA 30 % → aloitus.md, etäohjaus pois, nollaa "
             f"itsesi ilman korttia (kortti nollaus-ja-luovutus 1 ja 3). PÄÄTOIMITTAJA: pehmeä raja → ei uusia isoja tehtäviä; "
-            f"ensimmäisellä luontevalla tauolla, viimeistään 40 %:ssa: {LUOV}.") if saa_muistuttaa("konteksti-30", sessio, 2 * VALI) else None
+            f"ensimmäisellä luontevalla tauolla, viimeistään 27 %:ssa: {LUOV}.") if saa_muistuttaa("konteksti-20", sessio, 2 * VALI) else None
 
 
 def taulumuistutus(d, tapahtuma, sessio):
