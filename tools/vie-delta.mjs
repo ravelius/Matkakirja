@@ -26,6 +26,11 @@
 //   node tools/vie-delta.mjs otos --listaus <list-objects-v2.json> --lista <delta-lista.json> <juuri>…
 //   node tools/vie-delta.mjs kuiva   --luettelo <l.json> [--pallo] [--perityt <delta.json>] <juuri>…
 // lavastavat vain luettelon muuttuneet / tulostavat "kirjoituksia: muuttuneet n + 1".
+//
+// MAASTOVERSIO PÄÄLLYKSENÄ (KS 1.12.2026, KK:N PÄÄTÖS 01.27; maastoPaallys): vain muuttuneet .terrain-laatat
+// + esivanhemmat + layer.json (parentUrl ../<perussarja>/), ketjun syvyys 1:
+//   node tools/vie-delta.mjs maasto-kuiva   --lahde-layer <layer.json> --lahde-nimi <v> --uusi-nimi <v> <juuri>…
+//   node tools/vie-delta.mjs maasto-lavasta … --lavastus <k> --perus-juuri <kansio|https> [--lahde-juuri <kansio|https>] <juuri>…
 import { createHash } from 'node:crypto';
 import { gzipSync, gunzipSync } from 'node:zlib';
 import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync, linkSync, existsSync } from 'node:fs';
@@ -182,6 +187,116 @@ export function vientisuunnitelma({ laatat, delta, sarakkeita, perityt = [] }) {
   return { levylta, lahteesta, muuttuneita: levylta.length + lahteesta.length, kirjoituksia: levylta.length + lahteesta.length + 1, kopioita: 0 };
 }
 
+/**
+ * MAASTON PÄÄLLYS (KS 1.12.2026; KK:N PÄÄTÖS 1.12. 01.27, koe KKPAALLYS2): uusi maastoversio on kerros,
+ * jossa ovat vain muuttuneet quantized-mesh-laatat ja niiden esivanhemmat; muut laatat Cesium hakee
+ * layer.json:n parentUrl-kerroksesta (perussarja). Esivanhemmat ovat pakollisia: cesium-native
+ * (QuadtreeRectangleAvailability) pitää pisteen kaikkia alempia tasoja saatavina ylimmässä kerroksessa,
+ * joten pelkillä muuttuneilla laatoilla juuret ja esivanhemmat saivat 404 (KKPAALLYS1) ja niiden kanssa 0
+ * (KKPAALLYS2). Ketjun syvyys on yksi kuten pallossa: parentUrl osoittaa aina perussarjaan, ja edellisen
+ * päällyksen omat laatat (matkakirjaDelta.muuttuneet) peritään uuteen.
+ */
+const MAASTO = /(?:^|\/)(\d+)\/(\d+)\/(\d+)\.terrain$/;
+const avain = (z, x, y) => `${z}/${x}/${y}`;
+const osat = (k) => k.split('/').map(Number);
+
+/** Laattojen ("z/x/y") esivanhemmat z0:aan asti (geografisen kaavan juuret 0/0/0 ja 0/1/0 aina), ilman laattoja itseään. */
+export function esivanhemmat(laatat) {
+  const omat = new Set(laatat);
+  const ulos = new Set(['0/0/0', '0/1/0']);
+  for (const k of omat) {
+    let [z, x, y] = osat(k);
+    while (z > 0) { z -= 1; x >>= 1; y >>= 1; ulos.add(avain(z, x, y)); }
+  }
+  for (const k of omat) ulos.delete(k);
+  return [...ulos].sort();
+}
+
+/** Laatat (z/x/y) layer.json:n available-muotoon: tasoittain rivien yhtenäiset sarakejaksot. */
+export function saatavuus(laatat, tasoja) {
+  const av = Array.from({ length: tasoja }, () => []);
+  const rivit = new Map();
+  for (const k of laatat) {
+    const [z, x, y] = osat(k);
+    const r = `${z}/${y}`;
+    if (!rivit.has(r)) rivit.set(r, []);
+    rivit.get(r).push(x);
+  }
+  for (const [r, xs] of [...rivit].sort()) {
+    const [z, y] = osat(r);
+    xs.sort((a, b) => a - b);
+    let alku = xs[0];
+    for (let i = 1; i <= xs.length; i += 1) {
+      if (i < xs.length && xs[i] === xs[i - 1] + 1) continue;
+      av[z].push({ startX: alku, startY: y, endX: xs[i - 1], endY: y });
+      alku = xs[i];
+    }
+  }
+  return av;
+}
+
+/**
+ * Uuden maastoversion päällys lähteestä (täysi sarja tai edellinen päällys).
+ *   lahdeNimi, lahdeLayer: lähteen versio ja layer.json (olio); muuttuneet: ["z/x/y"] levyltä.
+ * Palauttaa { layer, perus, levylta, perityt, esivanhemmat, kirjoituksia, kopioita }; kirjoitukset =
+ * levyltä + perityt (lähteen päällyksestä) + esivanhemmat (perussarjasta, GET) + 1 layer.json.
+ */
+export function maastoPaallys({ lahdeNimi, lahdeLayer, muuttuneet, uusiNimi }) {
+  if (!lahdeNimi || !lahdeLayer) throw new Error('maastoPaallys: lähde puuttuu');
+  const d = lahdeLayer.matkakirjaDelta;
+  const perus = typeof d?.perus === 'string' && d.perus ? d.perus : lahdeNimi;
+  if (perus === uusiNimi) throw new Error(`maastoPaallys: perussarja ${perus} on sama kuin uusi sarja`);
+  const levylta = [...new Set(muuttuneet)].sort();
+  const uudet = new Set(levylta);
+  const perityt = (d?.muuttuneet ?? []).filter((k) => !uudet.has(k)).sort();
+  const omat = [...levylta, ...perityt];
+  const esiv = esivanhemmat(omat);
+  const kaikki = [...omat, ...esiv];
+  const maxzoom = Math.max(Number(lahdeLayer.maxzoom ?? 0), ...kaikki.map((k) => osat(k)[0]));
+  const layer = {
+    ...lahdeLayer,
+    tiles: [`{z}/{x}/{y}.terrain?v=${uusiNimi}`],
+    minzoom: 0,
+    maxzoom,
+    available: saatavuus(kaikki, maxzoom + 1),
+    parentUrl: `../${perus}/`,
+    matkakirjaDelta: { perus, muuttuneet: omat.slice().sort() },
+  };
+  return { layer, perus, levylta, perityt, esivanhemmat: esiv, kirjoituksia: kaikki.length + 1, kopioita: 0 };
+}
+
+/** Kansion maastolaatat "z/x/y" → polku (myös offline-muoto z/x/y.terrain__v-…). */
+export function keraaMaasto(juuret) {
+  const ulos = new Map();
+  const kay = (juuri, k) => {
+    for (const n of readdirSync(k)) {
+      const p = join(k, n);
+      if (statSync(p).isDirectory()) { kay(juuri, p); continue; }
+      const m = MAASTO.exec(p.slice(juuri.length).replace(/\.terrain__v-[^/]*$/, '.terrain'));
+      if (!m) continue;
+      const a = avain(Number(m[1]), Number(m[2]), Number(m[3]));
+      if (ulos.has(a)) throw new Error(`sama maastolaatta kahdesti: ${a}`);
+      ulos.set(a, p);
+    }
+  };
+  for (const j of juuret) kay(j, j);
+  return ulos;
+}
+
+/** Laatta lähteestä: kansio (z/x/y.terrain) tai https-osoite (…/<versio>/); tulos gzip-tavuina kuten ämpärissä. */
+async function haeMaasto(lahde, versio, k) {
+  let b;
+  if (/^https?:\/\//.test(lahde)) {
+    const url = `${lahde.replace(/\/?$/, '/')}${k}.terrain?v=${versio}&extensions=octvertexnormals`;
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(`${url}: ${r.status}`);
+    b = Buffer.from(await r.arrayBuffer());
+  } else {
+    b = readFileSync(join(lahde, `${k}.terrain`));
+  }
+  return b[0] === 0x1f && b[1] === 0x8b ? b : gzipSync(b);
+}
+
 /** `aws s3api list-objects-v2` -tuloste (myös sivut peräkkäin): "taso/sarake/rivi" → ETag. */
 export function etagitListauksesta(teksti) {
   const oliot = [];
@@ -307,8 +422,45 @@ if (process.argv[1] && import.meta.url === `file://${process.argv[1]}`) {
       process.exit(1);
     }
     console.log(`delta-otos: ${otos.length} tarkistuslaattaa = lähteen laatat`);
+  } else if (komento === 'maasto-kuiva' || komento === 'maasto-lavasta') {
+    // Maastoversion päällys: kuiva = kirjoitusten määrä ilman verkkoa; lavasta = muuttuneet kovalinkkeinä,
+    // perityt lähteen päällyksestä ja esivanhemmat perussarjasta (kansio tai https, GET) + layer.json.
+    const lahdeLayer = valinta('lahde-layer'); const lahdeNimi = valinta('lahde-nimi'); const uusiNimi = valinta('uusi-nimi');
+    const lavastus = valinta('lavastus'); const lahdeJuuri = valinta('lahde-juuri'); const perusJuuri = valinta('perus-juuri');
+    const lav = komento === 'maasto-lavasta';
+    if (!lahdeLayer || !lahdeNimi || !uusiNimi || !a.length || (lav && (!lavastus || !perusJuuri))) {
+      console.error(`Käyttö: ${komento} --lahde-layer <layer.json> --lahde-nimi <v> --uusi-nimi <v> `
+        + `${lav ? '--lavastus <k> --perus-juuri <kansio|https> [--lahde-juuri <kansio|https>] ' : ''}<juuri>…`);
+      process.exit(1);
+    }
+    const laatat = keraaMaasto(a);
+    const p = maastoPaallys({ lahdeNimi, lahdeLayer: JSON.parse(readFileSync(lahdeLayer, 'utf8')), muuttuneet: [...laatat.keys()], uusiNimi });
+    if (!lav) {
+      console.log(`perus ${p.perus}: levyltä ${p.levylta.length}, lähteestä perittyjä ${p.perityt.length}, esivanhempia ${p.esivanhemmat.length}`);
+      console.log(`kirjoituksia: muuttuneet ${p.levylta.length + p.perityt.length} + esivanhemmat ${p.esivanhemmat.length} + 1`);
+      console.log(`ämpärin sisäisiä kopioita: ${p.kopioita}`);
+      process.exit(0);
+    }
+    if (p.perityt.length && !lahdeJuuri) throw new Error(`perittyjä ${p.perityt.length}: --lahde-juuri puuttuu`);
+    if (existsSync(lavastus) && readdirSync(lavastus).length) throw new Error(`lavastus ei ole tyhjä: ${lavastus}`);
+    for (const k of p.levylta) {
+      const kohde = join(lavastus, `${k}.terrain`);
+      mkdirSync(dirname(kohde), { recursive: true });
+      linkSync(laatat.get(k), kohde);
+    }
+    const hae = async (lahde, versio, lista) => {
+      for (const k of lista) {
+        const kohde = join(lavastus, `${k}.terrain`);
+        mkdirSync(dirname(kohde), { recursive: true });
+        writeFileSync(kohde, await haeMaasto(lahde, versio, k));
+      }
+    };
+    await hae(lahdeJuuri, lahdeNimi, p.perityt);
+    await hae(perusJuuri, p.perus, p.esivanhemmat);
+    writeFileSync(join(lavastus, 'layer.json'), JSON.stringify(p.layer));
+    console.log(`lavastettu ${p.kirjoituksia - 1} laattaa + layer.json → ${lavastus} (parentUrl ${p.layer.parentUrl})`);
   } else {
-    console.error('Komento: tiivisteet | vertaa | lavasta | kuiva | otos');
+    console.error('Komento: tiivisteet | vertaa | lavasta | kuiva | otos | maasto-kuiva | maasto-lavasta');
     process.exit(1);
   }
 }

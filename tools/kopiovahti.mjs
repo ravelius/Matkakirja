@@ -5,11 +5,11 @@
 // VASTUU: KS
 // LAUSE: ämpäriin vain muuttuneet laatat, sarjakopio vain omistajan luvalla
 // HAKUSANAT: vienti, ämpäri, kopio, karttaversio, delta, maasto, pallo, pyramidi, aws s3 sync, R2
-// ANTAA: Kopiovahti: ämpärin sisäinen sarjakopio (s3→s3 sync, cp|mv --recursive) ja yli 50 000 tiedoston sync tai cp --recursive ämpäriin pysähtyvät (rc 1) ilman päätöslokissa olevaa omistajan P-tunnusta; kuoren aws()-funktio ja työnkulkujen BASH_ENV
+// ANTAA: Kopiovahti: ämpärin sisäinen sarjakopio (s3→s3 sync, cp|mv --recursive) ja yli 50 000 tiedoston sync tai cp --recursive ämpäriin pysähtyvät (rc 1) ilman päätöslokissa olevaa omistajan P-tunnusta; kuoren aws()-funktio ja työnkulkujen BASH_ENV; maastoversio päällyksenä: vain muuttuneet .terrain-laatat + esivanhemmat + layer.json (parentUrl perussarjaan, ketjun syvyys 1)
 // KUTSU: kuori: . tools/kopiovahti.sh; työnkulku: env BASH_ENV: ${{ github.workspace }}/tools/kopiovahti.sh; koodi: vaadiKopioLupa(lahde, kohde, maara); komentorivi: node tools/kopiovahti.mjs aws s3 … [--omistajan-lupa P-…]
 // ÄLÄ: kopioi muuttumattomia laattoja uuteen karttaversioon (S-34); ohita vahtia xargs/env aws -kutsuilla
 // VARTIJA: tests/kopiovahti.test.mjs (luettelotesti: jokainen repon sarjakopio vahdin kautta)
-// POLUT: tools/kopiovahti.mjs, tools/kopiovahti.sh, tests/kopiovahti.test.mjs; delta-vienti ilman kopiota: tools/vie-delta.mjs (ketjuDelta, lavasta, kuiva, otos), tests/vie-delta.test.mjs
+// POLUT: tools/kopiovahti.mjs, tools/kopiovahti.sh, tests/kopiovahti.test.mjs; delta-vienti ilman kopiota: tools/vie-delta.mjs (ketjuDelta, lavasta, kuiva, otos; maastoPaallys, esivanhemmat, maasto-kuiva, maasto-lavasta), tests/vie-delta.test.mjs
 // PÄÄTÖKSET: P-261130-17
 /**
  * KOPIOVAHTI (KS 30.11.2026; S-34, P-261130-17; KK:N PÄÄTÖS 13.18 karttaversio tapa A).
