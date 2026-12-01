@@ -25,4 +25,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Kierros: Matkakirja-posti/KIERROS.md.
-- jonovahti.py: avoimia < 2 → KK HETI; jouten > 10 min → roolille.
+- jonovahti.py: avoimia 0 → KK HETI; jouten > 10 min → roolille.
