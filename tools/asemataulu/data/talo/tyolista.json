@@ -2,6 +2,18 @@
  "kysymykset": [],
  "rivit": [
   {
+   "otsikko": "LAV10 Koekorttelin kivisaumat, katutason urat ja sinkkikaton poikkisaumat geometriana … (LAV)",
+   "teksti": "Kun pelaaja kävelee Boulevard Saint-Germainin koekorttelissa, talojen katutason ja ensimmäisen asuinkerroksen vaakaurat, ylempien kerrosten kivien saumat ja sinkkikaton poikkisaumat ovat kolmiulotteisia valokuvien mitoin, eikä maalattua saumaa näy niiden alla.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "LAV",
+   "jarj": -2,
+   "omistajalle": "Koekorttelin kivisaumat, katutason urat ja sinkkikaton poikkisaumat geometriana",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1796121094047
+  },
+  {
    "otsikko": "KA-valo 2 Kävelyalueiden laskettu valo kaikille Pariisin 27 kävelyalueelle KS:n … (VS)",
    "teksti": "Kun pelaaja kävelee millä tahansa Pariisin 27 kävelyalueesta (Louvre, Notre-Dame, Grand Châtelet, Sacré-Cœurin rinne, Riemukaari, Eiffel ja muut KS:n kaupunkitaulusta), kapeat kadut, sisäpihat ja syvennykset saavat etukäteen lasketun taivaan valon ja kimpon myös mäessä, eikä alueiden välillä tai rajalla näy hyppäystä.",
    "lisa": "",
@@ -4164,12 +4176,12 @@
    "teksti": "Kun VS kytkee maan varjostimen, Pariisin puistojen hiekkakäytävä saa läheltä soran rakeen ja nurmi korsien pinnan; tässä palassa tehdään KK:n hyväksymistä CC0-lähteistä kaksi kirjaston kerrosta (sora, nurmi) ainekortteineen niin, että aineet-pino.py kokoaa ne sellaisinaan ja 12 vanhaa kerrosta pysyvät tavulleen ennallaan.",
    "lisa": "",
    "edistys": 1,
-   "tila": "työn alla",
+   "tila": "jonossa",
    "tekija": "LAV",
    "jarj": -3,
    "omistajalle": "Kirjastokerrokset sora ja nurmi: lähteet, ainekortit ja koepino puiston maalle",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796110935336,
+   "ts": 1796121093927,
    "paketti": "Kirjasto: kaupunkien yhteiset osat"
   },
   {
@@ -28128,7 +28140,7 @@
    "paketti": "Julkaisu ja luvat"
   }
  ],
- "ts": 1796120969710,
+ "ts": 1796121094047,
  "vahti": "kunnossa",
  "asiat": [
   {
