@@ -99,6 +99,7 @@
 | Holvikäytävä katutasossa: kaaret, pilarit, tumma käytävä ja lyhdyt läheltä ja kaukaa | PÄÄLLÄ | seinät datasta (Resources/arkadit, OSM-relaatiot mukana); LahiArkadiSaanto.cs, kauko LahiArkadi.cs | liikkeet arkadi 0\|1, oletus 1 | 2b6e467e9a | LAV | talojen-tyyliperheet |
 | Lähitalon katon kuvapinta | PÄÄLLÄ | lähitalon katto-osat (saumat, kattoikkunan katto, kouru) kirjaston kattokuvalla samalla aineella ja voimalla kuin kaukotalon katto; rinne leivotun talon (OhjelmaKohde.shader LahiKatto) | pinnat talonosat 0/1/loki, oletus 1 | 778287885a | VS | ainekirjasto |
 | Markiisien kangas | TEKEMÄTTÄ | kirjastossa ei kangaskerrosta; uusi aine vaatii lähteen | – | – | VS | ainekirjasto |
+| Talo alkaa pylväikön, porttikäytävän ja holvikäytävän yläpuolelta | PÄÄLLÄ | talopalat leikataan datan kaistoista (katetut_kaistat.py); holvikäytävä talon alapintaan; merkin malli pois listalla | – | 9da4cb338d | KS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
