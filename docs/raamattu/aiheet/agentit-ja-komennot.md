@@ -5,8 +5,8 @@ TAVOITE: Työ etenee rinnakkain ilman lupaikkunoita, kadonneita muutoksia ja kaa
 SÄÄNNÖT:
 1. Rajattu tehtävä delegoidaan, kun se säästää kokonaiskäyttöä; aivan pientä ei delegoida. Vaativa harkinta, työnjako ja tarkistus jäävät roolille. [R-7.11]
 2. Opus tekee koodin ja sisällön, Sonnet lukevan työn: tarkistukset, laajat haut, välivaiheiden kuva-arkit ja pitkät lokit. Malli valitaan kyvyn mukaan. [R-1.1] [R-7.12] [R-9.6]
-3. Roolilla on enintään 3 apulaista rinnakkain, niistä selain- tai käännösapulaisia enintään 2; CI-ajon aikana ei selaimia. Selvärajaisen erän parvessa saa olla noin 8. [R-7.12] [R-12.14] [R-7.10]
-4. Tehtävänannossa ovat komentosäännöt, polut ja tuloksen muoto (enintään 15 riviä ja polut). Ensimmäinen kirjoitus on enintään 150 riviä ja loput osina; iso moduuli jaetaan tiedosto kerrallaan. [R-7.12] [R-13.46]
+3. Roolilla ≤ 3 apulaista rinnakkain, niistä selain- tai käännösapulaisia ≤ 2; CI-ajon aikana ei selaimia. Selvärajaisen erän parvessa saa olla noin 8. [R-7.12] [R-12.14] [R-7.10]
+4. Tehtävänannossa ovat komentosäännöt, polut ja tuloksen muoto (≤ 15 riviä ja polut); palaa ennen 200 k:n kontekstia. Ensimmäinen kirjoitus ≤ 150 riviä, loput osina; iso moduuli jaetaan tiedosto kerrallaan. [R-7.12] [R-13.46]
 5. Apulainen ei käytä simulaattoreita, käännöspalvelua eikä tuotannon workeria, ei poista eikä avaa PR:ää. Se on kertakäyttöinen; rooli todentaa ja julkaisee. [R-7.12] [R-12.1]
 6. Mikä onnistuu Macilla, ajetaan Macilla; GitHubin työnkulut vain PR:n porttiin ja siihen, mikä ei Macilla onnistu. [R-12.4]
 7. Ei cd:tä eikä komentoketjuja, haut rajattuun kansioon. Lupakysely on jumi: yksi viesti PT:lle, ei kiertoa. [R-12.9] [R-7.25]
