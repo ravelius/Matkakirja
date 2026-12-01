@@ -99,6 +99,7 @@
 | Holvikäytävä katutasossa: kaaret, pilarit, tumma käytävä ja lyhdyt läheltä ja kaukaa | PÄÄLLÄ | seinät datasta (Resources/arkadit, OSM-relaatiot mukana); LahiArkadiSaanto.cs, kauko LahiArkadi.cs | liikkeet arkadi 0\|1, oletus 1 | 2b6e467e9a | LAV | talojen-tyyliperheet |
 | Lähitalon katon kuvapinta | PÄÄLLÄ | lähitalon katto-osat (saumat, kattoikkunan katto, kouru) kirjaston kattokuvalla samalla aineella ja voimalla kuin kaukotalon katto; rinne leivotun talon (OhjelmaKohde.shader LahiKatto) | pinnat talonosat 0/1/loki, oletus 1 | 778287885a | VS | ainekirjasto |
 | Markiisien kangas | TEKEMÄTTÄ | kirjastossa ei kangaskerrosta; uusi aine vaatii lähteen | – | – | VS | ainekirjasto |
+| Talo alkaa pylväikön, porttikäytävän ja holvikäytävän yläpuolelta | PÄÄLLÄ | talopalat leikataan datan kaistoista (katetut_kaistat.py); holvikäytävä talon alapintaan; merkin malli pois listalla | – | 9da4cb338d | KS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
@@ -210,7 +211,7 @@
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
-| Ihmisiä kävelee kadulla ympärilläsi (24 uudella, 6 vanhalla laitteella) | PÄÄLLÄ | Enintään 2 kävelijää kuvassa, mieluummin kaukana, ilmestyvät ≥ 25 m:n päähän; KadunKulkijat.cs r. 104, KadunKulkijat.Nakyma.cs r. 19–27 | ihmiset koe 0\|1\|2, oletus 2 | 12cc163f2b | NUI, LAV | kadun-ihmiset |
+| Ihmisiä kävelee kadulla ympärilläsi (24 uudella, 6 vanhalla laitteella) | PÄÄLLÄ | Enintään 2 kävelijää kuvassa, mieluummin kaukana; uusi tulee vain peitosta tai kuvan ulkopuolelta; KadunKulkijat.Nakyma.cs r. 215 | ihmiset koe 0\|1\|2, oletus 2 | fdcd0009d1 | NUI, LAV | kadun-ihmiset |
 | Neljäkymmentä ihmistä kadulla (lähellä nykyiset hahmot, kauempana kevyet leivotut) | POIS | Omistaja: ihmisiä on liikaa (P-261130-7) | – | 12cc163f2b | NUI | kadun-ihmiset |
 | Pehmeä pysähtyminen ilman jarrutusliukua | TYÖN ALLA | IH3:n M14 samassa kansiossa; nyt kiihtyvyys 1,4 ja jarrutus 2,2 m/s² (KadunKulkijat.cs r. 138) | – | – | NUI | ihmiset |
 | Ihmisillä eriväriset asut, istuvat vaatteet, farkkujen kulumat läheltä | PÄÄLLÄ | LAV:n 24 ohikulkija-asua (IhmisAsut), muotokartta sävyttää vaatteen; KartanElama.Kulkijat.cs r. 11–14 | ihmiset koe kartta 0\|1, oletus 1 (KadunKulkijat.cs r. 106) | 224.245; 224.253; 224.257 | LAV, NUI | ihmiset |
@@ -219,11 +220,12 @@
 | Ihmiset väistävät toisiaan ja pelaajaa, kulkevat pareittain | PÄÄLLÄ | Kaista, väistö ja parit ytimessä: väli toisiin 0,9 m, pelaajaan 1,4 m, pari 0,7 m; KadunKulkijat.cs r. 128–129 | – | 224.245 (TARKISTAMATTA erikseen) | NUI | ihmiset |
 | Ihmisen varjo kadulla (haalenee päätä kohti, tulee esiin pehmeästi) | PÄÄLLÄ | Toinen aine kulkijaan (KulkijaVarjo), enintään 5 lähintä 25 m:n sisällä; KartanElama.Kulkijat.cs r. 58–80 | ihmiset.varjo: koodissa 0, kuva-oletukset.json r. 2: 1 | 224.255; 224.263 | VS, NUI | ihmiset |
 | Ihmiset kävelevät maan päällä myös pihoilla ja rinteillä, kengät näkyvissä | PÄÄLLÄ | Kaltevuus kulkusuuntaan ja pihan nosto (KartanElama.Kulkijat.cs r. 42–43), yhteinen maan asento; sha 66e3dc90cd ja 16418f6557 junassa | – | 224.264; mäki 224.267 | NUI, PK | ihmiset, maan-korkeus |
-| Paikallaan pysyvä ihminen seisoo (ei kävele paikallaan) | PÄÄLLÄ | Versiorivi; koodikohtaa ei luettu | TARKISTAMATTA | 224.263 | NUI | ihmiset |
-| Pienet ihmiset kartalla lähelle zoomatessa ja lennokilla | PÄÄLLÄ | Lähikehä: L2-hahmot, lähimmät 12 tarkempina L3-hahmoina, vain kun linnut poissa; KartanElama.Ihmiset.cs r. 1–17 | ui kartanelama ihmiset 1\|0, oletus 1 (r. 32) | 224.206; 224.210 | NUI, LAV | ihmiset, lahikeha |
+| Paikallaan pysyvä ihminen seisoo (ei kävele paikallaan) | PÄÄLLÄ | Seisovaa ei työnnetä liukuen; häneen törmäävä jarruttaa askelin ja kääntyy, seisoja lähtee tauolta; juuri liikkuu vain askelvauhdissa; KadunKulkijat.cs r. 1211 | – | fdcd0009d1 | NUI | kadun-ihmiset |
+| Pienet ihmiset kartalla lähelle zoomatessa ja lennokilla | PÄÄLLÄ | L2- ja L3-hahmot astuvat jaloin (KartanIhmiset.cs r. 336); näkyvä pysyy, kunnes poistuu kuvasta tai peittyy (IhmisNakyvyys.cs r. 122) | ui kartanelama ihmiset 1\|0, oletus 1 | fdcd0009d1 | NUI, LAV | ihmiset, lahikeha |
 | Kartan pienet ihmiset väistyvät kävelijän lähellä uusien tieltä | PÄÄLLÄ | Kartan ihmiset pois 60 m:n säteeltä, kun kadun kulkijat ovat voimassa; KadunKulkijat.cs r. 93; KartanElama.Kulkijat.cs r. 6–7 | – | TARKISTAMATTA | NUI | ihmiset |
 | Ihmisiä 40 kpl myös kauempana (kevyet leivotut hahmot) ja reitit suojateiden kautta | TEKEMÄTTÄ | Kevyet kaukohahmot tulevat IH3:ssa; katuväen reitinhaku sääntötaululla (IH1) odottaa KV11–KV12:ta (suunnitelma 20261124-kavely-vapaasti-ja-reitit.md r. 246, 270) | – | – | NUI, PK | ihmiset |
 | Puiston penkillä istuu ihmisiä (yhdellä 2, toisella 1) ja kahvilan pöydissä istuja | PÄÄLLÄ | Lähimmät penkit 15–60 m:ssä, terassilla enintään 2; yhden pöydän kahvila ja Pulun pöytä jäävät tyhjiksi; KadunIstujat.cs r. 25–29, KartanElama.Istujat.cs | – | 12cc163f2b | NUI | kadun-ihmiset |
+| Ihmiset eivät ilmesty eivätkä katoa kuvassa | PÄÄLLÄ | Yhteinen vartija kartan ihmisille, kävelijöille ja istujille laskee synnyt, poistot ja jaloitta liikkuvat kuvassa; loki 2 s välein "MATKAKIRJA ihmiset: …"; IhmisNakyvyys.cs r. 21 | – | fdcd0009d1 | NUI | kadun-ihmiset |
 
 ## Autot ja liikenne
 
@@ -267,7 +269,7 @@
 | Pehmeä varjo puiden juurella maan tasalla | PÄÄLLÄ | Kosketusvarjon lähteinä kartan puut ja nähtävyysalueen puut; Kartta/Kosketusvarjot.cs r. 3–4 | Kosketusvarjot.Kaytossa oletus true (r. 26) | TARKISTAMATTA | VS | kaupungin-valo |
 | Puiden vuodenaika (syksyllä ruska, talvella harvat, keväällä vaaleat) | KYTKIN | Vain LIVE-tilassa: kuukausi ja leveyspiiri, havupuu aina vihreä; PuidenKausi.cs r. 1–10; LIVE oletus pois (Saatila.cs r. 21), pelaajan ☾-valinta TARKISTAMATTA | puut kausi 1–12\|live (QA) | TARKISTAMATTA | VS | puut |
 | Seinen alalaitureilla puurivi muurin edessä, latvat näkyvät kadulle | PÄÄLLÄ | Versiorivi (20261129-seinen-laiturin-puurivi-ks); koodikohtaa ei luettu | TARKISTAMATTA | 224.264 | KS | puut, rannat |
-| Pensasaidat, aidat ja muurit (Tuileries, Louvre, koko Pariisi) | PÄÄLLÄ | YMP1-viivat kartan elämän viivakerroksena (Pensasaita, Aita, Muuri; KartanViivat.cs r. 26) | ViivatPaalla oletus true (KartanElama.Viivat.cs r. 20) | 224.210; koko Pariisi 224.211 | KS, NUI | lahikeha |
+| Pensasaidat, aidat ja muurit (Tuileries, Louvre, koko Pariisi) | PÄÄLLÄ | YMP1-viivat 6 lajina + puistojen kivikaide, rauta-aita, altaan reunus ja tuolit (KartanViivat.cs r. 31, PuistonRajat.cs) | ViivatPaalla true | 78e852447 | KS, NUI | kalusteet |
 | Kukkapenkit ja istutukset aukioilla, puistoissa ja pihoilla | PÄÄLLÄ | Versiorivit; maan lajina (ks. luonnos 1, Maa ja kadun pinta) | TARKISTAMATTA | 224.209; koko Pariisi 224.211 | KS, VS | maa |
 | Ruukkupuut ja kiviruukut kadulla | PÄÄLLÄ | Kalustekoodi 23 (0 puulaatikko, 1 kivi; pariisi.json) | kalusteet, oletus 1 | 224.233 (Amsterdam, Rooma, Wien); Pariisi TARKISTAMATTA | KS, LAV | kalusteet |
 | Puut väistyvät kadonneen rakennuksen hologrammin tieltä ja palaavat | PÄÄLLÄ | Versiorivit; latvussääntö OhjelmaKohteet.Latvussaanto (Komennot.cs r. 1109–1112) | puut latvus 0\|1 (QA); oletus TARKISTAMATTA | 224.175 | NS | kadonnut-ihme |
@@ -317,6 +319,7 @@
 | Risteilyaluksen kyyti: nousu kannelle, katse vapaa ja poistuminen yhtenä liikkeenä (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros-osa, KansiKyyti (katse, Pois), PalloKierto.KyytiNousu/KyytiPois | ui kartanelama jokialukset kyyti nouse\|pois\|katse\|tila | 4870829f16 | PK | kyytikierros |
 | Kamera liukuu museossa, taivaalla, ajattelijassa ja dioraamassa ilman hyppyjä; museon siirrot ≤ 12 s | PÄÄLLÄ | KameraKirjoittajan portti, Liikepohja ja kasiala museo.* | – | b5773ff068 | PK | kamera |
 | Laskeutumisen tähtäin ei osoita suljetun rakennuksen sisään vaan liukuu ulos, kaikissa kaupungeissa | PÄÄLLÄ | katettu alue ilman yhteyttä ulos ei ole kuljettavaa maata, KulkuKartta.cs r. 744 | kulkukartta katto 0\|1, oletus 1 | 99b629a68f | NR | kävely |
+| Ruudun alin 4/15 kävelee sormen vedolla, ylempi kääntää katsetta; vedon aikana hento raja | PÄÄLLÄ | Ydin/Kavely/KavelyAlueVeto.cs, PalloKierto.Kavely.cs, UI/KavelyVetoRaja.cs; ohjain.json kavely.AlueVeto.Osuus 0.2667 | – | 0a85fc37b2 | PK | kävely |
 
 ## Lento ja saapuminen
 
@@ -347,6 +350,9 @@
 | Pulun kommentti kuuluu heti isoisän tarinan jälkeen, myös ilmassa | PÄÄLLÄ | Pulun vuoro ennen kysymyslappua; väli isoisän luennan lopusta enintään 1,0 s; KohtausMaassa.cs, Saapumisesitys.cs | – | cb76848508 | NUI | – |
 | Alku- ja saapumislento kulkevat tasaisella kellolla: pitkä ruutu ei heitä kameraa eteenpäin | PÄÄLLÄ | LentoKelloPaatos: tahti ruutuajoista, velka takaisin ≤ 1,15 × tahti, katto 1 s; PalloKierto.Etene | – | 7f6f799c3a | PK | kamera |
 | Alku- ja saapumislento kulkevat tasaisessa tahdissa (30 tai 60 kuvaa/s laitteen mukaan) | PÄÄLLÄ | lentotahti.json tasoittain; Kartta/LentoTahdistus.cs, CesiumAB.cs (ms-katto) | LentoTahdistus.Tila 1 | 9450203661 | NS | muistin-siivous |
+| Saapuessa isot kuvat tulevat ennen kuin kartta alkaa kallistua; kaupungissa ilman kallistusta perillä | PÄÄLLÄ | Kuvat kallistavan zoomauksen alussa samassa ruudussa lukon kanssa; LatausKuvaSaanto.KuvatEnnenKallistusta, PeliOhjain.KaupunginSynty.cs KuvatEnnen* | – | 07e9202f90 | PK | latausruutu |
+| Isoisän tarina alkaa 2 s viimeisen lento-osan alun jälkeen | PÄÄLLÄ | Peli/LennonLuentaAjoitus.cs, PeliOhjain.Saapumisluenta.cs | – | 0a85fc37b2 | PK | – |
+| Kysymys "Haluatko nähdä kadonneen palatsin?" aina isoisän ja Pulun jälkeen, myös ilman laskua maahan | PÄÄLLÄ | KohtausMaassa.MitenAlkaa (r. 82), KohtausMaassaOhjain.Alkaa (r. 93); data _loppunakyma.maassa.kadonnut | – | 26e5c4dd45 | PK | kadonnut-ihme |
 
 ## Kartta
 
