@@ -188,6 +188,8 @@
 | Metron sillat kaduilla: kannet pylväillä, yläkansi ajosillalla, asemat, rampit | PÄÄLLÄ | OSM-radat viaduktit/pariisi.json + kortti viaduktit/eurooppa.json (MetroViaduktit) | – | 962358300 | KS | sillat |
 | Betonikaaret Carrousel ja Tournelle: kulmapatsaat jalustoilla, teleskooppilyhdyt, patsaspylväs | PÄÄLLÄ | kortin malli sillat/pariisi.json (patsaat, lyhdyt); SiltaLahiOsat.cs SillanKulmapatsaat, PatsasPylvas, Teleskooppilyhdyt | – | 494652e6f | KS | sillat |
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): 14 kortin mallista, 5 KasinSillat-taulukosta | PÄÄLLÄ | kortti + KasinSillat (OhjelmaKohdeSillat.cs) | – | 494652e6f | KS | sillat |
+| Rauta- ja terässillat: otsan täyte, maali ja puukansi kortista (kahdeksan siltaa) | PÄÄLLÄ | kortin malli sillat/pariisi.json (otsa_tayte, maali, kansi_aine); SiltaLahiOsat.cs OtsanTayte, OhjelmaKohdeSillat.cs SillanMetalli | – | 6f0c3db0e | KS | sillat |
+| Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): kaikki 18 kortin mallista, C#-taulukkoa ei ole | PÄÄLLÄ | kortti (OhjelmaKohdeSillat.cs SiltaMallista) | – | 6f0c3db0e | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
