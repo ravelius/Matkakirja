@@ -146,6 +146,23 @@
       "suunta": null,
       "leveys": 849,
       "korkeus": 1600
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-paris-18e-boulevard-marguerite-de-rochechouart-c.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Paris 18e Boulevard Marguerite de Rochechouart Colonne Morris 778.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Paris_18e_Boulevard_Marguerite_de_Rochechouart_Colonne_Morris_778.jpg",
+      "tekija": "GFreihalter",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-12-01",
+      "sha256": "acca1e2015a48acabf69199d932dc1fce538beb1563e186cbcfcafa5de9c68b3",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1067,
+      "korkeus": 1600
     }
   ],
   "pelipaikka": null,

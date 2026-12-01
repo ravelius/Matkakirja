@@ -34,6 +34,7 @@ Suoja: vapaa (katukaluste); pelimallissa ei julisteiden sisältöä eikä logoja
 
 ## Valokuvat
 - k1 (edestä): xiquinhosilva from Cacau · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Colonne_Morris_devant_Le_M%C3%A9tro_Caf%C3%A9,_60_boulevard_Saint-Germain,_Paris_2017.jpg
+- k2 (kadulla-10): GFreihalter · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Paris_18e_Boulevard_Marguerite_de_Rochechouart_Colonne_Morris_778.jpg
 
 ## Ei tiedetä
 - julistekentän alareunan korkeus maasta
