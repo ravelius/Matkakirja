@@ -1119,6 +1119,29 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-40",
+   "nimi": "gmail-tili enintään 85 %",
+   "roolit": [
+    "PT",
+    "KK"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "1.12.2026",
+     "klo": "12.25",
+     "lahde": "P-261201-19",
+     "sanat": "ja tarvitseeko edeltä tietää mille tilille vaihdetaan? kaikilla muilla tileillä saa olla tämä sama toimintatapa paitsi samireivinen@gmail.com tiliä saa käyttää vain 85% asti ellen toisin mainitse.",
+     "sha": "9fe0520747562ea0",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T10:25:14.699Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
