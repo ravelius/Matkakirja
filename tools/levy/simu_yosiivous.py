@@ -76,7 +76,13 @@ def ipad_valimuisti():
     if not aja:
         kirjaa(f'iPad-välimuisti TYHJENNETTÄISIIN {kt / 2**20:.1f} Gt')
         return kt
-    tyhjenna(k)
+    try:
+        tyhjenna(k)
+    except PermissionError as e:
+        # JU 1.12.2026 (PT 14.03): päiväsiivous kaatui 13.29 tähän (macOS ei anna listata CoreDevice-säiliötä ajastetulle ajolle).
+        # Ei kierretä: rivi lokiin ja muu siivous jatkuu; pääsyn antaa vain omistaja (Järjestelmäasetukset, levyn täysi käyttöoikeus).
+        kirjaa(f'iPad-välimuisti ESTO (macOS-suojaus, ei pääsyä: {e.strerror}); ei tyhjennetty')
+        return 0
     jaljella = koko(k)
     kirjaa(f'iPad-välimuisti TYHJENNETTY {kt / 2**20:.1f} Gt → {jaljella / 2**20:.2f} Gt')
     return kt - jaljella
