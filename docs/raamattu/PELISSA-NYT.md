@@ -101,6 +101,7 @@
 | Lähitalon katon kuvapinta | PÄÄLLÄ | lähitalon katto-osat (saumat, kattoikkunan katto, kouru) kirjaston kattokuvalla samalla aineella ja voimalla kuin kaukotalon katto; rinne leivotun talon (OhjelmaKohde.shader LahiKatto) | pinnat talonosat 0/1/loki, oletus 1 | 778287885a | VS | ainekirjasto |
 | Markiisien kangas | TEKEMÄTTÄ | kirjastossa ei kangaskerrosta; uusi aine vaatii lähteen | – | – | VS | ainekirjasto |
 | Talo alkaa pylväikön, porttikäytävän ja holvikäytävän yläpuolelta | PÄÄLLÄ | talopalat leikataan datan kaistoista (katetut_kaistat.py); holvikäytävä talon alapintaan; merkin malli pois listalla | – | 9da4cb338d | KS | talojen-tyyliperheet |
+| Koekorttelin kivisaumat, katutason urat ja sinkkikaton poikkisaumat kolmiulotteisina | PÄÄLLÄ | koetaso 4: LahiTaloSaumat.cs osat/talo-kivi-harkko.json-arkista, maalattu sauma pois maskin bitillä 4 | pariisi.json lahitalo.koetaso 4 | 750a56ca82 | LAV | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
