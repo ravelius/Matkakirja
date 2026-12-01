@@ -256,6 +256,7 @@
 | Ihmisiä 40 kpl myös kauempana (kevyet leivotut hahmot) ja reitit suojateiden kautta | TEKEMÄTTÄ | Kevyet kaukohahmot tulevat IH3:ssa; katuväen reitinhaku sääntötaululla (IH1) odottaa KV11–KV12:ta (suunnitelma 20261124-kavely-vapaasti-ja-reitit.md r. 246, 270) | – | – | NUI, PK | ihmiset |
 | Puiston penkillä istuu ihmisiä (yhdellä 2, toisella 1) ja kahvilan pöydissä istuja | PÄÄLLÄ | Lähimmät penkit 15–60 m:ssä, terassilla enintään 2; yhden pöydän kahvila ja Pulun pöytä jäävät tyhjiksi; KadunIstujat.cs r. 25–29, KartanElama.Istujat.cs | – | 12cc163f2b | NUI | kadun-ihmiset |
 | Ihmiset eivät ilmesty eivätkä katoa kuvassa | PÄÄLLÄ | Yhteinen vartija kartan ihmisille, kävelijöille ja istujille laskee synnyt, poistot ja jaloitta liikkuvat kuvassa; loki 2 s välein "MATKAKIRJA ihmiset: …"; IhmisNakyvyys.cs r. 21 | – | fdcd0009d1 | NUI | kadun-ihmiset |
+| Kadun kävelijät kulkevat reittiä kohteeseen (talot, muurit ja kalusteet kiertäen, kadun yli suojatieltä) | PÄÄLLÄ | Kohde 30–150 m, yhteinen KavelyReitinhaku KatuAlueella; KadunKulkijat.Reitti.cs | ReittiKytkin, oletus 1 | 6378a0f4f5 | PK | kadun-ihmiset |
 
 ## Autot ja liikenne
 
