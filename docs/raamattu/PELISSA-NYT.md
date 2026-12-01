@@ -97,6 +97,8 @@
 | Lähitalon katon kuvapinta, markiisien kangas | TEKEMÄTTÄ | PN4b osa 2 JATKO 25.11. (A-luvun9 r. 15); onko myöhemmin tehty: TARKISTAMATTA | – | – | VS | ainekirjasto |
 | Ikkunat: osa luukuista kiinni, osa ikkunoista auki, läheltä verho tai huone | PÄÄLLÄ | sama arpa lähellä ja kaukana, osuudet perhekortista; myös laatikkotalot (MT04); huone ja verho arvasta | asuntoikkunat 2 | ce1ed3a5fa | VS | luukut |
 | Holvikäytävä katutasossa: kaaret, pilarit, tumma käytävä ja lyhdyt läheltä ja kaukaa | PÄÄLLÄ | seinät datasta (Resources/arkadit, OSM-relaatiot mukana); LahiArkadiSaanto.cs, kauko LahiArkadi.cs | liikkeet arkadi 0\|1, oletus 1 | 2b6e467e9a | LAV | talojen-tyyliperheet |
+| Lähitalon katon kuvapinta | PÄÄLLÄ | lähitalon katto-osat (saumat, kattoikkunan katto, kouru) kirjaston kattokuvalla samalla aineella ja voimalla kuin kaukotalon katto; rinne leivotun talon (OhjelmaKohde.shader LahiKatto) | pinnat talonosat 0/1/loki, oletus 1 | 778287885a | VS | ainekirjasto |
+| Markiisien kangas | TEKEMÄTTÄ | kirjastossa ei kangaskerrosta; uusi aine vaatii lähteen | – | – | VS | ainekirjasto |
 
 ## Nähtävyydet
 
