@@ -173,6 +173,8 @@
 | Laivat ja asuntoproomut joella | PÄÄLLÄ | alukset siltojen aukkojen kautta (myös Pont Neuf, Pont Alexandre III), kaiteelliset turistialukset kiertävät Citén ja Saint-Louis'n, proomut muurilla; Jokialukset.cs | ui kartanelama jokialukset 1\|0\|tila, oletus 1 | fc328fe7db | PK | jokialukset |
 | Seinessä heijastuu taivas, ranta ja silta | PÄÄLLÄ | lähivesi lukee kadun kuution ilman vesipeiliä, kauko 300 m veden lähellä (ElavaMaa.hlsl r. 769); kaikki joet | heijastus 0\|1, oletus 1 | f290a6bf9e | VS | katuheijastus |
 | Turistialusten silmukka Alman mutkan läpi Iénan sillan eteen | PÄÄLLÄ | kohteet/pariisi.json keskiviiva, sillat/pariisi.json Debilly | – | c608daa0e | KS | jokialukset |
+| Seitsemän kivikaarta lähteen mukaan: Marien kiilapilarit ja syvennykset, Archevêchén lasikaide ja päätepylväät | PÄÄLLÄ | kortin malli sillat/pariisi.json; OhjelmaKohdeSillat.cs PilariKiila, PilarinSyvennys, PaaPylvas | – | 38031a02e | KS | sillat |
+| Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): 13 kortin mallista, 6 KasinSillat-taulukosta | PÄÄLLÄ | kortti + KasinSillat (OhjelmaKohdeSillat.cs) | – | 38031a02e | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
