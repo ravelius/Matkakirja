@@ -3,7 +3,7 @@
 TAVOITE: Kone tarkistaa muutokset ennen junaa.
 
 SÄÄNNÖT:
-1. Junaan vain virheetön käännös; testit kerralla JU:lla julkaisun alkaessa (S-42). [P-261201-25] Metal-variantit varjostinmuutoksen jälkeen ja ennen TF:ää; pieni virhe seuraavaan junaan. [R-9.1] [R-9.2]
+1. Junaan ilman käännöstä ja testejä; JU ajaa kaikki julkaisussa (S-42). [P-261201-26] Metal-variantit varjostinmuutoksen jälkeen ja ennen TF:ää; pieni virhe seuraavaan junaan. [R-9.1] [R-9.2]
 2. Koneen valvottava sääntö kirjataan testiksi; työkalun alkukommentti = käyttöohje. [R-13.50]
 3. Simu vain uudelle tekniikalle (varjostin, valo, ohjaus, kosketus, laite, suorituskyky, muisti, käännösputki), pyydettyihin kuviin ja TF:n laitekierrokseen; muuten testit ja Mac-esikatselu. [R-9.11] [R-9.3]
 4. Laitteella ajetaan vain KK:n nimeämä valmis kokonaisuus; kokeita ei mitata. Laitemittaus ja -kuvat eivät ole junan ehto. Jono: kehitysajot (KEHITYS) ensin, sitten omistajan pyytämät kuvat; Tarkistusajot (julkaistun työn kuvat ja varmistukset) isolla iPadilla jokaisen julkaisun jälkeen asennussivun käännöksestä, kohteet erän KOHTA-riveistä; Macilla yöllä uusimman julkaisun Mac-kierros ja muut ajot. Vartija: julkaisun iPad-koukku ja ajoportin esto (JU); erä-ajo lämpimässä editorissa. [R-12.26] [R-2.209] [P-261114-6] [P-261114-8] [P-261114-15] [P-261116-14] [P-261116-26] [P-261116-27] [P-261117-83] [P-261118-7] [P-261123-57] [P-261123-58] [P-261123-62] [P-261124-23]
