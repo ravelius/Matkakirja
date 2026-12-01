@@ -15,6 +15,7 @@ SÄÄNNÖT:
 10. Jokaisen maan pääkaupunki on oma kokoelma, ei pysäkki eikä reitti; napautus avaa maakortin. Maa ilman pelikaupunkia näyttää pääkaupunkinsa aina. [R-1.13]
 11. Minivaltiot: lippu, perustiedot, lyhyt esittely, ei maalehteä. Pääkaupunkien kuvat Commonsista. [R-1.13]
 12. Jerusalemilla ei pääkaupunkipistettä; Israelin kortti mainitsee hallinnon paikan kuten Ramallahin Palestiinalle, ilman kannanottoa. [R-1.13]
+13. Vuodenaika aluksi kaupungittain se, joka näyttää parhaalta: Pariisi kevät; Euroopassa yleensä kevät tai kesä, joissain syksy tai talvi. [P-261201-2]
 
 EI VIKA:
 - Linsseissä ja pääkaupunkipisteissä näkyy koko maailma.
