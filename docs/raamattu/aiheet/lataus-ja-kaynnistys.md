@@ -1,6 +1,6 @@
 # lataus-ja-kaynnistys · vastuu NS · tarkistettu 12.11.2026
 
-TAVOITE: Pelaaja ei odota verkkoa kohdassa, jonka peli tiesi tulevan: seuraava vaihe on jo ladattu, kun sinne tullaan. Lataus toimii samoin kaikilla verkoilla eikä kysy mitään.
+TAVOITE: Pelaaja ei odota verkkoa kohdassa, jonka peli tiesi tulevan: seuraava vaihe on jo ladattu, kun sinne tullaan.
 
 SÄÄNNÖT:
 1. Jokaisella siirtymällä tiedetään, mitä seuraavaksi voi näkyä, ja se ladataan edellisen vaiheen aikana, piilossa vaiheissa, jotka kestävät joka tapauksessa (lento, kortti, luenta). [R-6.12]
@@ -17,9 +17,9 @@ SÄÄNNÖT:
 12. Esirenderöity video ladataan kokonaan ennen omaa kohtaustaan. [R-4.21]
 13. Kohdekaupungit lasketaan etukäteen mahdollisimman valmiiksi, ensin Pariisi; muita kaupunkeja ei lasketa valmiiksi. [P-261120-6]
 14. Selain: kirjastot laiskasti vendor-polusta; toistuva kaatuminen: raskaat kerrokset tunniksi pois. [R-2.41] [R-10.18]
+15. Aloitusnäkymässä ei ole pelin esittelynappia: esittely on omalla nettisivullaan. [P-261201-4]
 
 EI VIKA:
-- Mobiiliverkossa ladataan yhtä paljon kuin Wi-Fillä.
 - Muiden kaupunkien galleriat ja tarkimmat laatat haetaan vasta katsottaessa.
 
 TEKOTAPA:
