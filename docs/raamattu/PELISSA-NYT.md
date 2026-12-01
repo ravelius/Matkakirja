@@ -319,6 +319,7 @@
 | Risteilyaluksen kyyti: nousu kannelle, katse vapaa ja poistuminen yhtenä liikkeenä (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros-osa, KansiKyyti (katse, Pois), PalloKierto.KyytiNousu/KyytiPois | ui kartanelama jokialukset kyyti nouse\|pois\|katse\|tila | 4870829f16 | PK | kyytikierros |
 | Kamera liukuu museossa, taivaalla, ajattelijassa ja dioraamassa ilman hyppyjä; museon siirrot ≤ 12 s | PÄÄLLÄ | KameraKirjoittajan portti, Liikepohja ja kasiala museo.* | – | b5773ff068 | PK | kamera |
 | Laskeutumisen tähtäin ei osoita suljetun rakennuksen sisään vaan liukuu ulos, kaikissa kaupungeissa | PÄÄLLÄ | katettu alue ilman yhteyttä ulos ei ole kuljettavaa maata, KulkuKartta.cs r. 744 | kulkukartta katto 0\|1, oletus 1 | 99b629a68f | NR | kävely |
+| Ruudun alin 4/15 kävelee sormen vedolla, ylempi kääntää katsetta; vedon aikana hento raja | PÄÄLLÄ | Ydin/Kavely/KavelyAlueVeto.cs, PalloKierto.Kavely.cs, UI/KavelyVetoRaja.cs; ohjain.json kavely.AlueVeto.Osuus 0.2667 | – | 0a85fc37b2 | PK | kävely |
 
 ## Lento ja saapuminen
 
@@ -349,6 +350,9 @@
 | Pulun kommentti kuuluu heti isoisän tarinan jälkeen, myös ilmassa | PÄÄLLÄ | Pulun vuoro ennen kysymyslappua; väli isoisän luennan lopusta enintään 1,0 s; KohtausMaassa.cs, Saapumisesitys.cs | – | cb76848508 | NUI | – |
 | Alku- ja saapumislento kulkevat tasaisella kellolla: pitkä ruutu ei heitä kameraa eteenpäin | PÄÄLLÄ | LentoKelloPaatos: tahti ruutuajoista, velka takaisin ≤ 1,15 × tahti, katto 1 s; PalloKierto.Etene | – | 7f6f799c3a | PK | kamera |
 | Alku- ja saapumislento kulkevat tasaisessa tahdissa (30 tai 60 kuvaa/s laitteen mukaan) | PÄÄLLÄ | lentotahti.json tasoittain; Kartta/LentoTahdistus.cs, CesiumAB.cs (ms-katto) | LentoTahdistus.Tila 1 | 9450203661 | NS | muistin-siivous |
+| Saapuessa isot kuvat tulevat ennen kuin kartta alkaa kallistua; kaupungissa ilman kallistusta perillä | PÄÄLLÄ | Kuvat kallistavan zoomauksen alussa samassa ruudussa lukon kanssa; LatausKuvaSaanto.KuvatEnnenKallistusta, PeliOhjain.KaupunginSynty.cs KuvatEnnen* | – | 07e9202f90 | PK | latausruutu |
+| Isoisän tarina alkaa 2 s viimeisen lento-osan alun jälkeen | PÄÄLLÄ | Peli/LennonLuentaAjoitus.cs, PeliOhjain.Saapumisluenta.cs | – | 0a85fc37b2 | PK | – |
+| Kysymys "Haluatko nähdä kadonneen palatsin?" aina isoisän ja Pulun jälkeen, myös ilman laskua maahan | PÄÄLLÄ | KohtausMaassa.MitenAlkaa (r. 82), KohtausMaassaOhjain.Alkaa (r. 93); data _loppunakyma.maassa.kadonnut | – | 26e5c4dd45 | PK | kadonnut-ihme |
 
 ## Kartta
 
