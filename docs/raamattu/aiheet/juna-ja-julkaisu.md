@@ -4,7 +4,7 @@ TAVOITE: Omistaja saa linkistä uusimman toimivan version, testaaja TF:stä koko
 
 SÄÄNNÖT:
 1. Yksi juna; keskeneräinen odottaa. [R-10.2]
-2. Junaan heti PALAUTUS OK -riviltä (junaportti); vain ristiriita, varaus tai kääntymättömyys pysäyttää. Näkyvä versioon tekijän rivillä; KK merkitsee vain erän iPad-ajosta; merkitsemätön erä pysäyttää linkin. [P-261125-9] [P-261111-6] [R-10.9] [P-261117-55] [P-261118-9] [P-261125-3] [P-261129-15]
+2. Junaan heti PALAUTUS OK -riviltä (junaportti); vain ristiriita, varaus tai käännösvirhe pysäyttää. Näkyvä versioon tekijän rivillä; KK merkitsee vain erän iPad-ajosta; merkitsemätön erä pysäyttää linkin. [P-261125-9] [P-261111-6] [R-10.9] [P-261117-55] [P-261118-9] [P-261125-3] [P-261129-15]
 3. KK:n ehto vain kokeille ja kuvina näytettävälle, kirjanpitoon EHTO lähteineen; numero pois linkistä ennen näyttöä. [P-261112-5]
 4. Ennen linkkiä: käännös virheetön (testit: 2), laitteen aloitusruudusta ei-tyhjä kuva, sisältö ja media palvelimella, Uutta-rivi selkeä. [P-261112-5] [P-261201-3]
 5. Linkistä rivi tekijälle ja PT:lle; KK:lle, jos sen ehto tai asia omistajalle. Omistajalle kerran/versio, vain sisältö. Asennussivu kokonaan läpi. [P-261112-5] [P-261117-110] [P-261129-32]
@@ -14,7 +14,7 @@ SÄÄNNÖT:
 9. Versio haetusta päähaarasta, nostaa juna. [R-10.1]
 10. Web-repon sisältö-, raportti- ja ohje-PR:t PT vihreinä. [R-10.12] [P-261109-1]
 11. Palaute-erä junaan, kun pääosa todennettu; PT tarkistaa loput. [R-10.9]
-12. TF-vienti: lokirivi päähaaraan, paketti, TF; editori kiinni. [R-10.14] [R-10.6]
+12. TF-vienti: lokirivi päähaaraan, paketti, TF; editori kiinni, yksitellen. [R-10.14] [R-10.6]
 13. Muutosloki junan mukana; siitä TF:n Mitä testata. [R-10.8]
 14. TF sisäisillä: rivi PT:lle ja KK:lle; hyväksytty build samana versiona beta-arvioon, ryhmille. [R-10.2] [R-10.8]
 15. Osoittimet yhteisiä versioille: vanhalle osaamaton data uuteen osoittimeen; vastaus vain lisäten. [R-9.8]
