@@ -135,6 +135,7 @@
 | Louvren matalat kaari-ikkunat yhtenäisinä kaarina (Carrousel'n galleria, puisto, kolonnadin kivijalka) | PÄÄLLÄ | Suippokaari H < W/2 segmenttikaarena, OhjelmaKohdeOsatGootti.cs r. 22 | – | 99b629a68f | NR | nahtavyysmallit |
 | Riemukaari kirjaston kalkkikivellä: lohkojen rae, laikut ja valumat listojen alla; veistokset, kohokuvat ja friisi ennallaan | PÄÄLLÄ | KirjastoPinnat-kääre, OhjelmaKohdePariisiEtoile.cs r. 55 | pinnat sillat, oletus 1 | 1ecbd5f2c6 | NR | nahtavyysmallit |
 | Sacré-Cœurin takaosan puolikupoli ja kappelit umpinaisia, kiinni rungossa (kirjaston Puolikupoli) | PÄÄLLÄ | OsaPuolikupoli, OhjelmaKohdeOsatPuolikupoli.cs r. 26; OhjelmaKohdePariisiSacreCoeur.cs r. 117 | – | 77f840f23d | NR | nahtavyysmallit |
+| Sacré-Cœurin kuuden kupolin ja lyhdyn liitokset umpinaisia, kannen alapinta ja rummun ikkunat suljettu | PÄÄLLÄ | ScKupoli_, OhjelmaKohdePariisiSacreCoeur.cs; KupoliTestit.cs | – | 98bea59509 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
