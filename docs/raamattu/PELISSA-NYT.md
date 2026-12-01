@@ -294,7 +294,7 @@
 | Lähipuut verkkopuina kävellessä (oikea koko) | PÄÄLLÄ | Puukoneen lajimallit NS4:n mitoin, piiri lajeittain, kehän reunalla korttipuu; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | 4e96a566d6 | NUI | lahikeha, puukone |
 | Pensasaidat ja ruukkupuut lehtinä | PÄÄLLÄ | Pensasaidat puksipuuna 60 m:n sisällä (vanha laatikko pois 50 m), ruukkupuun latvus puksipuuna; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | 4e96a566d6 | NUI | puukone |
 | Kaukopuut lajeittain (yli 150 m) | PÄÄLLÄ | Kartan korttipuu Puukoneen lajista: vaippa, lehtiarkin oksakortti, lajin väri, runko ja PkTuuli; lähipuiden syvyys vain väripassista; KartanElama.PuukoneKauko.cs | ui kartanelama puukone 1\|0, oletus 1 | b018a7b95 | NUI | puukone |
-| Ruohotupsut nurmella kävellessä | PÄÄLLÄ | nurmimaski z14-laatasta (MaanPinnat), tupsut kameran ympärillä yhdellä piirrolla, KartanElama.Ruoho.cs + Ruoho.shader; säde taso 2 4 m, 3 8 m, 4 12 m; iPhone ei | ui kartanelama ruoho, oletus 1 | 7a960fd648 | NS | ruoho |
+| Ruohotupsut nurmella kävellessä | PÄÄLLÄ | nurmimaski z14-laatasta (MaanPinnat), tupsut kameran ympärillä yhdellä piirrolla, KartanElama.Ruoho.cs + Ruoho.shader; säde taso 2 4 m, 3 8 m, 4 12 m; iPhone ei | ui kartanelama ruoho, oletus 1 | d9a675f0a | NS | ruoho |
 
 ## Kävely ja kamera
 
