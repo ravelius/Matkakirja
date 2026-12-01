@@ -370,6 +370,7 @@
 | Alku- ja saapumislennossa maa pysyy yhtenä pintana (ei välähdystä, ei sinistä suorakaidetta) | PÄÄLLÄ | lajikerros latauskuvan alla, aito maa pois matalalla kierroksella; Kartta/ElavaMaaLento.cs AlkulentoMaa | ElavaMaa.LentoKevennys 1 | 1b624f656f | NS | maa |
 | Uudessa pelissä aloituskaupungin oma isoisän teksti, Pulun Pöllö-sarja ja palatsikysymys; aarreteksti pois | PÄÄLLÄ | Peli/AloitusKaupunginKulku.cs, UI/Pulu/LivianPaljastus.cs, KohtausMaassa.PuluSarjaTulee | AloitusAarre.Kaytossa, oletus false | 2e30bfc55e | PK | – |
 | Pelin alku ei pysähdy: pelin tiedot luetaan taustalla ennen aloitusta | PÄÄLLÄ | Jäsennys taustasäikeessä, aloitus odottaa (Peli/PelinDataJasennys.cs, PeliOhjain.cs r. 633); nostot taustalla (NostoKerros.cs r. 523) | – | 7d3309af3b | PK | latausruutu |
+| Alku- ja saapumislennossa maa pysyy yhtenä pintana (ei välähdystä, ei sinistä suorakaidetta); kadulla aito maa täytenä | PÄÄLLÄ | lajikerros latauskuvan alla, aito maa pois vain MatalaKierroksella; Kartta/ElavaMaaLento.cs AlkulentoMaa | ElavaMaa.LentoKevennys 1 | 285d936e8c | NS | maa |
 
 ## Kartta
 
