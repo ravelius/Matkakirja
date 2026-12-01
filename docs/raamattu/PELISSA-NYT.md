@@ -213,6 +213,7 @@
 | Metron sisäänkäynti asemansa lajilla: Guimard, kivi tai moderni, kyltissä METROPOLITAIN, MÉTRO tai METRO | PÄÄLLÄ | koodi 9:n muunnelma OSM-tunnisteesta tai asemarivistä (metrolajit.json), kortin rivi; KaMetroSisaankaynti, Kilvet.cs | metrolajit 0\|1, oletus 1 | 1c095a7f73 | LAV | kalusteet |
 | Porraskadut askelmin, keskikaitein ja lyhdyin | PÄÄLLÄ | OSM-porrasviiva askelmina korkeimman maan mukaan koko leveydeltä, tasanteet, keskikaide, lyhdyt, kävely; Porraskatu.cs | ui kartanelama portaat, oletus 1 | cb524e9a3 | NUI | porraskatu |
 | Kahvilan lasiterassi lämmittimineen, oven lasikatos | PÄÄLLÄ | 52 Lasiterassi 3 m:n moduuleina lasiterassit.json-pituudesta, mitat kortista; 54 Lasikatos lähteelliselle ovelle | kartanelama lasiterassit, oletus 1 | b800098274 | LAV | kalusteet |
+| Metron sisäänkäynti asemansa lajilla, myös maanalaiseksi merkityt suut | PÄÄLLÄ | koodi 9:n muunnelma OSM-tunnisteesta tai asemarivistä; level −1 -suut mukana (51 uutta) | metrolajit 0\|1, oletus 1 | e456603f71 | LAV | kalusteet |
 
 ## Ihmiset
 
