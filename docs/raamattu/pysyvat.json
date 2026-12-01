@@ -375,7 +375,7 @@
      "sanat": "kyllä ajoja voi tehdä päivällä jos ne liittyvät rakentamiseen. pelkkiä tarkistusajoja saa ajaa vain yöllä. ja jos jonoa kertyy niin sitten session kannattaa ottaa jokin toinen työ tehtäväksi jonotuksen ajaksi.",
      "sha": "42246ffc0831b7cf",
      "toisto": false,
-     "korvattu": null,
+     "korvattu": "P-261201-35",
      "kirjattu": "2026-11-17T12:54:51.288Z"
     },
     {
@@ -385,7 +385,7 @@
      "sanat": "eihän ajeta mitään tarkistus testejä? vain sellaisia ajoja joita koodin kehitys tarvitsee?",
      "sha": "5c4c0abd65f80362",
      "toisto": false,
-     "korvattu": null,
+     "korvattu": "P-261201-35",
      "kirjattu": "2026-11-17T12:55:07.669Z"
     },
     {
@@ -395,11 +395,27 @@
      "sanat": "sinun täytyy pitää huoli että koneajot suunnitellaan fiksusti niin että ajoja yhdistään ja pelkät tarkistusajot siirretään yölle. mutta jos koodin kehitys edellyttää ajoa niin se ajetaan päivällä. minulle ei tarvitse näyttää ennen kuvia, vain uudet versiot. uusia versioita julkaistaan vain minun pyynnöstäni. sessioille pitää antaa selkeät ohjeet ja tavoite, jotta ne eivät palauta sinulle keskeneräistä.",
      "sha": "a3613a938f129250",
      "toisto": true,
-     "korvattu": null,
+     "korvattu": "P-261201-35",
      "kirjattu": "2026-11-20T06:20:41.783Z"
+    },
+    {
+     "pvm": "1.12.2026",
+     "klo": "20.13",
+     "lahde": "P-261201-35",
+     "sanat": "Huomio: yön ei pitöisi enää erota mitenkään päivästä muuta kuin minulle viestimisen osalta",
+     "sha": "fa341fb43edc6e64",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T18:15:08.619Z"
     }
    ],
-   "muutokset": []
+   "muutokset": [
+    {
+     "aika": "2026-12-01T18:15:08.619Z",
+     "mita": "pysyva-korvaa",
+     "omistajan_sana": "P-261201-35"
+    }
+   ]
   },
   {
    "tunnus": "S-12",
