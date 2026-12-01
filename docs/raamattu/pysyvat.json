@@ -1106,6 +1106,16 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-12-01T10:22:34.457Z"
+    },
+    {
+     "pvm": "1.12.2026",
+     "klo": "12.23",
+     "lahde": "P-261201-18",
+     "sanat": "jos vahingossa hukkaan promptin, niin osaisin itsekin kirjoittaa sen ulkomuistista",
+     "sha": "fa648c293e327810",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T10:23:03.329Z"
     }
    ],
    "muutokset": []
