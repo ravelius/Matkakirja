@@ -211,7 +211,7 @@
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
-| Ihmisiä kävelee kadulla ympärilläsi (24 uudella, 6 vanhalla laitteella) | PÄÄLLÄ | Enintään 2 kävelijää kuvassa, mieluummin kaukana, ilmestyvät ≥ 25 m:n päähän; KadunKulkijat.cs r. 104, KadunKulkijat.Nakyma.cs r. 19–27 | ihmiset koe 0\|1\|2, oletus 2 | 12cc163f2b | NUI, LAV | kadun-ihmiset |
+| Ihmisiä kävelee kadulla ympärilläsi (24 uudella, 6 vanhalla laitteella) | PÄÄLLÄ | Enintään 2 kävelijää kuvassa, mieluummin kaukana; uusi tulee vain peitosta tai kuvan ulkopuolelta; KadunKulkijat.Nakyma.cs r. 215 | ihmiset koe 0\|1\|2, oletus 2 | fdcd0009d1 | NUI, LAV | kadun-ihmiset |
 | Neljäkymmentä ihmistä kadulla (lähellä nykyiset hahmot, kauempana kevyet leivotut) | POIS | Omistaja: ihmisiä on liikaa (P-261130-7) | – | 12cc163f2b | NUI | kadun-ihmiset |
 | Pehmeä pysähtyminen ilman jarrutusliukua | TYÖN ALLA | IH3:n M14 samassa kansiossa; nyt kiihtyvyys 1,4 ja jarrutus 2,2 m/s² (KadunKulkijat.cs r. 138) | – | – | NUI | ihmiset |
 | Ihmisillä eriväriset asut, istuvat vaatteet, farkkujen kulumat läheltä | PÄÄLLÄ | LAV:n 24 ohikulkija-asua (IhmisAsut), muotokartta sävyttää vaatteen; KartanElama.Kulkijat.cs r. 11–14 | ihmiset koe kartta 0\|1, oletus 1 (KadunKulkijat.cs r. 106) | 224.245; 224.253; 224.257 | LAV, NUI | ihmiset |
@@ -220,11 +220,12 @@
 | Ihmiset väistävät toisiaan ja pelaajaa, kulkevat pareittain | PÄÄLLÄ | Kaista, väistö ja parit ytimessä: väli toisiin 0,9 m, pelaajaan 1,4 m, pari 0,7 m; KadunKulkijat.cs r. 128–129 | – | 224.245 (TARKISTAMATTA erikseen) | NUI | ihmiset |
 | Ihmisen varjo kadulla (haalenee päätä kohti, tulee esiin pehmeästi) | PÄÄLLÄ | Toinen aine kulkijaan (KulkijaVarjo), enintään 5 lähintä 25 m:n sisällä; KartanElama.Kulkijat.cs r. 58–80 | ihmiset.varjo: koodissa 0, kuva-oletukset.json r. 2: 1 | 224.255; 224.263 | VS, NUI | ihmiset |
 | Ihmiset kävelevät maan päällä myös pihoilla ja rinteillä, kengät näkyvissä | PÄÄLLÄ | Kaltevuus kulkusuuntaan ja pihan nosto (KartanElama.Kulkijat.cs r. 42–43), yhteinen maan asento; sha 66e3dc90cd ja 16418f6557 junassa | – | 224.264; mäki 224.267 | NUI, PK | ihmiset, maan-korkeus |
-| Paikallaan pysyvä ihminen seisoo (ei kävele paikallaan) | PÄÄLLÄ | Versiorivi; koodikohtaa ei luettu | TARKISTAMATTA | 224.263 | NUI | ihmiset |
-| Pienet ihmiset kartalla lähelle zoomatessa ja lennokilla | PÄÄLLÄ | Lähikehä: L2-hahmot, lähimmät 12 tarkempina L3-hahmoina, vain kun linnut poissa; KartanElama.Ihmiset.cs r. 1–17 | ui kartanelama ihmiset 1\|0, oletus 1 (r. 32) | 224.206; 224.210 | NUI, LAV | ihmiset, lahikeha |
+| Paikallaan pysyvä ihminen seisoo (ei kävele paikallaan) | PÄÄLLÄ | Seisovaa ei työnnetä liukuen; häneen törmäävä jarruttaa askelin ja kääntyy, seisoja lähtee tauolta; juuri liikkuu vain askelvauhdissa; KadunKulkijat.cs r. 1211 | – | fdcd0009d1 | NUI | kadun-ihmiset |
+| Pienet ihmiset kartalla lähelle zoomatessa ja lennokilla | PÄÄLLÄ | L2- ja L3-hahmot astuvat jaloin (KartanIhmiset.cs r. 336); näkyvä pysyy, kunnes poistuu kuvasta tai peittyy (IhmisNakyvyys.cs r. 122) | ui kartanelama ihmiset 1\|0, oletus 1 | fdcd0009d1 | NUI, LAV | ihmiset, lahikeha |
 | Kartan pienet ihmiset väistyvät kävelijän lähellä uusien tieltä | PÄÄLLÄ | Kartan ihmiset pois 60 m:n säteeltä, kun kadun kulkijat ovat voimassa; KadunKulkijat.cs r. 93; KartanElama.Kulkijat.cs r. 6–7 | – | TARKISTAMATTA | NUI | ihmiset |
 | Ihmisiä 40 kpl myös kauempana (kevyet leivotut hahmot) ja reitit suojateiden kautta | TEKEMÄTTÄ | Kevyet kaukohahmot tulevat IH3:ssa; katuväen reitinhaku sääntötaululla (IH1) odottaa KV11–KV12:ta (suunnitelma 20261124-kavely-vapaasti-ja-reitit.md r. 246, 270) | – | – | NUI, PK | ihmiset |
 | Puiston penkillä istuu ihmisiä (yhdellä 2, toisella 1) ja kahvilan pöydissä istuja | PÄÄLLÄ | Lähimmät penkit 15–60 m:ssä, terassilla enintään 2; yhden pöydän kahvila ja Pulun pöytä jäävät tyhjiksi; KadunIstujat.cs r. 25–29, KartanElama.Istujat.cs | – | 12cc163f2b | NUI | kadun-ihmiset |
+| Ihmiset eivät ilmesty eivätkä katoa kuvassa | PÄÄLLÄ | Yhteinen vartija kartan ihmisille, kävelijöille ja istujille laskee synnyt, poistot ja jaloitta liikkuvat kuvassa; loki 2 s välein "MATKAKIRJA ihmiset: …"; IhmisNakyvyys.cs r. 21 | – | fdcd0009d1 | NUI | kadun-ihmiset |
 
 ## Autot ja liikenne
 
