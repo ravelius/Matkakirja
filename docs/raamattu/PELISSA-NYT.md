@@ -151,6 +151,7 @@
 | Pariisin kuusi uutta nähtävyyttä | PÄÄLLÄ | OhjelmaKohteet.PariisiUudet.cs, OhjelmaKohdePariisi*.cs; OsaKierrepylvas; ei sisätiloja eikä aseman halleja | ohjelmakohteet, oletus 1 | 1a02795a48 | NR | nahtavyysmallit |
 | Saint-Eustachen, Saint-Sulpicen, Sainte-Chapellen ja Notre-Damen lyhdyt, kappelien katot ja tornihuiput umpinaisina | PÄÄLLÄ | Pyora-profiilit jatkuvat samasta säteestä; PyoraSaumaTestit | – | 88b4e45b47 | NR | nahtavyysmallit |
 | Fontaine Saint-Michelin suihkulähde tarkkana skannauksena | PÄÄLLÄ | Resources/valmismallit/nahtavyydet, LOD0 alle 25 m, näkyy 600 m; Place Saint-Michel | ui kartanelama valmismallit 0\|1, oletus 1 | ec28026779 | NR | valmismallit |
+| Isot seinät valossa: leivottu itsevarjo vaalenee näkyvän varjon mukaan, Hôtel de Villen valumat listojen alla | PÄÄLLÄ | OhjelmaKohdeItsevarjo.VaaleneIsot, HvValumanLahde (OhjelmaKohdeGeometria.cs) | valo nd 3 | 4372e707d | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
