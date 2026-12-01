@@ -3,7 +3,7 @@
 TAVOITE: Pelaaja saa työtä, joka toimii ja näyttää kuten päätettiin; omistaja ei löydä ensimmäisenä vikaa, jonka olisimme nähneet.
 
 SÄÄNNÖT:
-1. Palautus: käännös (KK:n tulkinta), EI testejä; heti seuraava työ. Testit ja Shader error 0 JU:lla, kun julkaisu alkaa (S-42) [P-261201-25]; rikki jääneen korjauksen saa testata, vain tarvittava osa. Ei kuva-ajoja. KK katsoo silmin-rivit julkaisun iPad-ajosta; erän vika = uusi tehtävä. Tiedetty puute = KESKEN (palautus.zsh). Testit eivät hyväksy ulkonäköä. [R-9.5] [R-7.28] [P-261125-8] [P-261130-18] [P-261130-32] [P-261201-22] [P-261201-23]
+1. Palautus ILMAN käännöstä ja testejä; heti seuraava työ. JU kääntää ja testaa kaiken julkaisun alkaessa, kääntymätön pala pois versiosta (S-42) [P-261201-25] [P-261201-26]; rikki jääneen korjauksen saa testata. Ei kuva-ajoja. KK katsoo silmin-rivit julkaisun iPad-ajosta; erän vika = uusi tehtävä. Tiedetty puute = KESKEN (palautus.zsh). Testit eivät hyväksy ulkonäköä. [R-9.5] [R-7.28] [P-261125-8] [P-261130-18] [P-261130-32] [P-261201-22] [P-261201-23]
 2. Ilmoitus kertoo, mikä on todennettu; hiljainen loki ei todista ilman myönteistä riviä. [R-7.28] [P-261112-6]
 3. Roolin luvut tarkistetaan itse (skripti, loki); ehdotettu poikkeus on syöte, ei päätös. [P-261112-6] [R-7.4]
 4. Työ on valmis vasta, kun korvattu toteutus on poistettu; poikkeama ei kelpaa väliaikaisena. [P-261112-6] [R-7.27]
