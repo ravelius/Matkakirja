@@ -11,19 +11,19 @@ MITÄ TEHDÄÄN
 6. Työ alkaa vain kolmessa kärjessä (Kaupungit, Tekninen kunto, Juoksupeli) ja työlistan järjestyksessä; uusi pyyntö työlistaan KK:n antamaan paikkaan, kärkeen vain kiireellisenä [P-261123-50]. Kortti: tyolista-ja-karjet.
 7. Muutostyö ajatellaan ensin läpi ja rajataan: tiedostot, mitä ei tehdä, miltä valmis näyttää.
 8. Ennen uutta toteutusta katsotaan KIRJASTOT; portti estää muun (KIRJASTO-rivi). Uusi jatkaa nykyistä osaa, valmis sisältää vanhan poiston. Kortti: arkkitehtuuri-ja-kirjastot.
-9. Palautus: ei käännöstä, testejä, kuva-ajoja; JU kääntää ja testaa kaiken julkaisussa. [P-261130-18] [P-261130-32] [P-261201-25] [P-261201-26] Kortti: valmiin-maaritelma.
+9. Palautus: ei käännöstä, testejä, kuva-ajoja; JU kääntää ja testaa julkaisussa; iPadilla nähdyn vian korjaus: täsmätarkistus, jos kone vapaa (S-43). [P-261130-18] [P-261130-32] [P-261201-25] [P-261201-26] [P-261201-27] Kortti valmiin-maaritelma.
 10. Muutokset kulkevat yhteen avoimeen junaan; lukitus ja TestFlight vain omistajan pyynnöstä. Kortti: juna-ja-julkaisu.
 
 MITEN KIRJATAAN
-11. Säännöllä on yksi koti: aihekortti. Ennen työtä ajetaan `node tools/kirjaa.mjs hae` ja `lue <aihe>`; korttia muutetaan vain komennolla `kirjaa`.
+11. Säännöllä on yksi koti: aihekortti. Ennen työtä `node tools/kirjaa.mjs hae` ja `lue <aihe>`; korttia muutetaan vain komennolla `kirjaa`.
 12. Omistajan päätös kirjataan sanatarkasti lokiin (`kirjaa paatos`, vain KK tai PT), ja kortti päivitetään samassa vuorossa.
-13. Tilanne kuuluu työlistaan, tekotapa työkalun ohjeeseen ja historia lokiin. Muistissa on vain rooli, ovi ja kiellot; pysyvä sääntö ei saa olla vain muistissa.
-14. Ennen uutta sääntöä kysytään, voiko sen tehdä testiksi tai tarkistukseksi. Jos voi, kortissa on vain tarkistuksen nimi.
+13. Tilanne kuuluu työlistaan, tekotapa työkalun ohjeeseen ja historia lokiin. Muistissa vain rooli, ovi ja kiellot; pysyvä sääntö ei vain muistissa.
+14. Ennen uutta sääntöä kysytään, voiko sen tehdä testiksi tai tarkistukseksi. Jos voi, kortissa vain tarkistuksen nimi.
 
 VIESTIT JA NOLLAUS
-15. Viestit lähetetään session tunnuksella osoitekirjasta (/Users/Shared/Claude/osoitekirja.md). Jos viesti ei mene perille, käytetään heti varakanavaa.
-16. Kellonajat Suomen aikaa, date-komennolla ennen jokaista aikaleimaa. Commitin tunnus otetaan vain git logista.
-17. Rooli nollaa itsensä rajallaan; luovutus kertoo vain kesken olevan työn ja osoittimet. Kortti: nollaus-ja-luovutus.
+15. Viestit session tunnuksella osoitekirjasta (/Users/Shared/Claude/osoitekirja.md). Jos ei mene perille, heti varakanava.
+16. Kellonajat Suomen aikaa date-komennolla ennen jokaista aikaleimaa. Commitin tunnus vain git logista.
+17. Rooli nollaa itsensä rajallaan; luovutus: vain kesken oleva työ ja osoittimet. Kortti: nollaus-ja-luovutus.
 18. Omistajalle suomeksi ilman ammattikieltä: vain häntä koskeva, yksi suositus, ei aika-arvioita.
 
 KONE JA TURVA
