@@ -183,6 +183,8 @@
 | Seitsemän kivikaarta lähteen mukaan: Marien kiilapilarit ja syvennykset, Archevêchén lasikaide ja päätepylväät | PÄÄLLÄ | kortin malli sillat/pariisi.json; OhjelmaKohdeSillat.cs PilariKiila, PilarinSyvennys, PaaPylvas | – | 38031a02e | KS | sillat |
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): 13 kortin mallista, 6 KasinSillat-taulukosta | PÄÄLLÄ | kortti + KasinSillat (OhjelmaKohdeSillat.cs) | – | 38031a02e | KS | sillat |
 | Metron sillat kaduilla: kannet pylväillä, yläkansi ajosillalla, asemat, rampit | PÄÄLLÄ | OSM-radat viaduktit/pariisi.json + kortti viaduktit/eurooppa.json (MetroViaduktit) | – | 962358300 | KS | sillat |
+| Betonikaaret Carrousel ja Tournelle: kulmapatsaat jalustoilla, teleskooppilyhdyt, patsaspylväs | PÄÄLLÄ | kortin malli sillat/pariisi.json (patsaat, lyhdyt); SiltaLahiOsat.cs SillanKulmapatsaat, PatsasPylvas, Teleskooppilyhdyt | – | 452d8b987 | KS | sillat |
+| Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): 14 kortin mallista, 5 KasinSillat-taulukosta | PÄÄLLÄ | kortti + KasinSillat (OhjelmaKohdeSillat.cs) | – | 452d8b987 | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
