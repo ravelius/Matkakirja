@@ -1183,6 +1183,16 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-12-01T14:39:02.876Z"
+    },
+    {
+     "pvm": "1.12.2026",
+     "klo": "16.49",
+     "lahde": "P-261201-26",
+     "sanat": "Poista, vain julkaisussa",
+     "sha": "22e00e8a7455dda9",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T14:49:31.969Z"
     }
    ],
    "muutokset": []
