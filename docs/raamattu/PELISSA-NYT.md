@@ -354,3 +354,4 @@
 |---|---|---|---|---|---|---|
 | Noston zoom-napit piilossa maassa kävellessä, näkyvät nostossa ilmassa | PÄÄLLÄ | NostonZoomPino.cs, NostonZoomNapit.cs | – | d750d6617b | NUI | – |
 | Aloitusnäkymässä ei äänipainiketta; äänet oletuksena päällä | PÄÄLLÄ | nappi poistettu portilta, äänimaisema asetuksen mukaan (Aloitusnakyma.cs, Asetukset Kytkin.Aanimaisema) | asetukset Äänimaisema, oletus päällä | 2222f6259 | NUI | – |
+| Aloitusruutu ja Jatka peliä näkyvät käynnistyksessä (musta ruutu korjattu) | PÄÄLLÄ | Assets/link.xml säilyttää URP:n MetalFX-skaalaimet (karsinta kaatoi putken); vahti LinkXmlTestit | ei kytkintä | 8afb0934da | NS | ei kirjastoa |
