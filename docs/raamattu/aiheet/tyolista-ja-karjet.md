@@ -11,7 +11,7 @@ SÄÄNNÖT:
 6. Tauolla olevaan tai peruttuun projektiin ei tehdä uutta erää ilman omistajan sanaa. [R-2.200]
 7. Rivi on valmis, kun työ on asennettavissa versiossa; versio riville, KK tarkistaa. [P-261110-9] [P-261129-38]
 8. Valmiin, estyneen tai ajoa odottavan työn jälkeen rooli jatkaa samassa vuorossa seuraavalla rivillä. Tyhjästä jonosta rivi KK:lle heti; roolilla on aina kaksi tehtävää (työn alla ja seuraava), vain iso tai peliä estävä vika väliin heti. [R-7.40] [P-261114-12] [P-261129-4]
-9. Joka ilta PT laatii työlistasta yösuunnitelman: jokaisen roolin jono täyteen ja raskaat ajot yöhön. Tehdyt suljetaan, päätettävät KK:lle, joka kertoo aamulla valmiit omistajalle. [R-7.46]
+9. Yö kuten päivä: sama työ, jako, ajot ja julkaisut kellon ympäri; vain omistajalle ei viestitä yöllä (KK kertoo valmiit aamulla). Tehdyt suljetaan, päätettävät KK:lle. [R-7.46] [P-261201-35]
 10. Omistajan myöhemmäksi ajoittamaa työtä ei aikaisteta. [R-7.46]
 11. Asemataulu jäädytetty omistajan sanaan asti; tilannekuva KK:lta. [R-7.39]
 12. Kuntotarkastus kerran päivässä; KK korjaa punaiset heti, omistajalle rivi. [P-261112-11]

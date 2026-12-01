@@ -16,7 +16,7 @@ SÄÄNNÖT:
 11. Natiivissa ei web-koodia/-näkymää: lehdet UI Toolkitilla sisältöpaketin datasta. [R-6.4]
 12. → lataus-ja-kaynnistys 14 [R-2.41]
 13. Paremman käsityön palautus: mitä kirjastoon tai miksi ei. [P-261121-8]
-14. Yksi kokonaissuunnitelma. Parannettu osa kaikkiin kaupunkeihin; hyväksytyistä yöllä vertailu, selvä muutos omistajalle. Vartija: valintataulujen kultaiset testit. [P-261121-24] [P-261121-26] [P-261121-30] [P-261122-20]
+14. Yksi kokonaissuunnitelma. Parannettu osa kaikkiin kaupunkeihin; hyväksytyistä vertailu, selvä muutos omistajalle. Vartija: valintataulujen kultaiset testit. [P-261121-24] [P-261121-26] [P-261121-30] [P-261122-20]
 15. Järjestys: talot ja katot maittain, puut ja puistot, äänimaisema. UI:n osat myöhemmin (nyt huononemisen esto); pelien runko Juoksupelissä. [P-261121-31] [P-261121-32]
 16. → aika-ja-ulkoasu 9 [P-261123-12]
 17. Osan tunnus = rakennusosa ja muoto; tyylilaji (muotokielen alla), aikakausi, termi arkin kentät, tyylilaji tiedostona tyyliperheet/tyylilajit/. Monistus S | L | J (johdettu_osasta, yksi porras) | U; ensin yksi malli, lisää vain tunnusosaan. Uudelleenkäytön koe on seuraavan kohteen valmiin ehto. [P-261124-13] [P-261124-14] [P-261124-17]
