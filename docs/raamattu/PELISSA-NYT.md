@@ -238,6 +238,7 @@
 | Pysäköintiautomaatit | PÄÄLLÄ | katuosa-pysakointiautomaatti.json, KaArkista (OhjelmaKohdeKalusteet.cs); OSM-automaatit | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Lasinkeräysastiat | PÄÄLLÄ | katuosa-lasinkerays.json, KaArkista (OhjelmaKohdeKalusteet.cs) | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Potelet (pallopäiset pollarit) | PÄÄLLÄ | katuosa-pollari.json, kalustelaji 3 pariisi.json-kortista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
+| Valmiit 3D-mallit | PÄÄLLÄ | Resources/valmismallit/katu (Wallace 4 lähintä alle 40 m, Ajattelija), KartanElama.ValmisMallit.cs | ui kartanelama valmismallit 0\|1, oletus 1 | adb3bb13b | LAV | valmismallit |
 
 ## Ihmiset
 
