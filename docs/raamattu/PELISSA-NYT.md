@@ -127,6 +127,7 @@
 | Sainte-Chapellen ikkunat lasimaalauksina, ruusu säteittäisenä | PÄÄLLÄ | kortin lasimaalaus-sävy (laji 23), ruusulle kärkikohtainen pinta; OhjelmaKohdePariisiSainteChapelle.cs r. 28–125 | – | a63931a03a | NR | nahtavyysmallit |
 | Louvren itäpääty Perrault'n kolonnadina: pylväsparit, loggia, palkisto ja kaide, päätykolmio | PÄÄLLÄ | OsaPylvaikko lohkojen kolonnadi, -keski ja -paaty mitoin, OhjelmaKohdePariisiLouvre.cs r. 455 | – | d5932c7503 | NR | nahtavyysmallit |
 | Pylväikkö kirjastossa: pylväät yksin tai pareittain suoran palkiston alla, loggia tai vapaa rivi | PÄÄLLÄ | OsaPylvaikko luvuin pylvaikko.*, OhjelmaKohdeOsatPaviljonki.cs r. 1103; seuraava käyttäjä Palais-Royal (H4) | – | d5932c7503 | NR | nahtavyysmallit |
+| Palais-Royalin pihan pylväiköt: pylväät, palkisto, kaide ja katto; sivuilla takaseinä ovineen | PÄÄLLÄ | OSM-viivat NR6:n OsaPylvaikkona, mitat lohkoista, OhjelmaKohdePylvaikot.cs; talon laatikko KS:n palaan asti | – | 6c09e6025c | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
@@ -308,6 +309,7 @@
 | iPadin kävely terävämpi ja kevyempi | PÄÄLLÄ | taso 2: terävöinti 0,4 SSAO:n tilalle, kaukotalot kevyemmin (KavelyKuvaPassi.cs, TaloEtaisyys.cs) | pohjakoe saasto 0\|1, oletus taulusta | e01877182e | NS | laatutasot |
 | Käy paikan päällä: lasku katselupaikalle, kohde edessä | PÄÄLLÄ | PalloKierto.Vierailu.cs r. 50, 307–339; nappi noston kuvan edessä (Pinnaus.Maassa.cs NappiKuvanPaalle) | – | 224.260; iPhone-pysty 226d821f09 | PK, NUI | kävely |
 | Kamera risteilyaluksen keulakannelle (kehittäjäkomento ja mittari) | KYTKIN | kamera liukuu kannelle ja kulkee aluksen mukana; ruutuaika p50/p95 ja lämpö lokiin; KansiKyyti.cs | ui kartanelama jokialukset kansi [lat lon] [s]\|pois\|tila | b42d75207b | PK | kamera |
+| Katetun käytävän ja pylväikön alla voi kävellä, Péristyle de Chartres kadulta pihalle | PÄÄLLÄ | kattosääntö: alaraja ≥ 2,2 m ei estä, läpikulkuviiva avaa talon, KulkuKartta.cs | kulkukartta katto 0\|1, oletus 1 | 6c09e6025c | NR | kävely |
 
 ## Lento ja saapuminen
 
