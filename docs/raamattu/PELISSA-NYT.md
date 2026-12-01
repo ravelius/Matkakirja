@@ -303,6 +303,7 @@
 | Kaukopuut lajeittain (yli 150 m) | PÄÄLLÄ | Kartan korttipuu Puukoneen lajista: vaippa, lehtiarkin oksakortti, lajin väri, runko ja PkTuuli; lähipuiden syvyys vain väripassista; KartanElama.PuukoneKauko.cs | ui kartanelama puukone 1\|0, oletus 1 | ea189a6fa | NUI | puukone |
 | Ruohotupsut nurmella kävellessä | PÄÄLLÄ | nurmimaski z14-laatasta (MaanPinnat), tupsut kameran ympärillä yhdellä piirrolla, KartanElama.Ruoho.cs + Ruoho.shader; säde taso 2 4 m, 3 8 m, 4 12 m; iPhone ei | ui kartanelama ruoho, oletus 1 | d9a675f0a | NS | ruoho |
 | Kukkapenkit kasveina | PÄÄLLÄ | YMP1:n istutusalueilla kukkivat kasvit (2 lajia) ja ≥ 12 m²:n penkeissä puksipuureunus; säde 20/40/50/60 m tasoittain, ≤ 0,25 × puiden kolmioraja; KartanElama.Istutukset.cs | ui kartanelama puukone istutus-1\|istutus-0, oletus 1 | 5a749afe2 | NUI | puukone |
+| Puistojen leikatut puurivit | PÄÄLLÄ | Ruudukkopuut leikattuina laatikkoina rivin suuntaan, 6–10 m, kaikilla tasoilla; puut/leikatut/, PuuHoito.cs, KartanElama.PuuHoito.cs | ui kartanelama puukone hoito-1\|hoito-0, oletus 1 | f4f9344c5 | NUI | puukone |
 
 ## Kävely ja kamera
 
