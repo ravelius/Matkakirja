@@ -15,7 +15,7 @@ SÄÄNNÖT:
 10. Toisen työkalun NAS-kansioon ei kirjoiteta. [R-12.19]
 11. Käännöskansiossa kaksi uusinta ja käytössä oleva appi; lokikansioon kuvat, konsoli, raportti, uusin appi. [R-12.19]
 12. Natiivikoodi GitHub-peiliin tunneittain, NAS:lle öisin; kuntotarkastus valvoo ikää. Ajastuksia muuttaa vain KK; tiedostoja ei siirretä linkeiksi. [P-261112-14]
-13. KK yhdistää koneajot (yksi/laite): KONETYÖ-rivi (laji, paino, arvio), raskaita yksi kerrallaan, kevyttä rinnalla; katsauksessa 'kone tyhjänä n min', 'ruuhkia n'. Tarkistusajot yöllä. [P-261125-32] [P-261120-4]
+13. KK yhdistää koneajot (yksi/laite): KONETYÖ-rivi (laji, paino, arvio), raskaita yksi kerrallaan, kevyttä rinnalla; katsauksessa 'kone tyhjänä n min', 'ruuhkia n'. Yö kuten päivä. [P-261125-32] [P-261201-35]
 
 EI VIKA:
 - Tilan nopea pudotus voi olla swap.
