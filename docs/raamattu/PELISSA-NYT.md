@@ -108,6 +108,7 @@
 | Liput ja markiisit tuulessa | PÄÄLLÄ | lähimarkiisin helma ja lähiseinälipun kangas (alle 14 m) kaupungin tuulessa, tankoliput samasta tuulesta; KaupunginTuuli.cs, Tuuli.cs | ui kartanelama tuuli 1\|0\|tila, oletus 1 | 5c60a8f88 | NUI | puukone |
 | Pintojen suuret sävy- ja kiiltolaikut | PÄÄLLÄ | Aine.hlsl AineVaihtelu, AineVaihtelu.cs, AineVaihteluSaanto.cs | pinnat vaihtelu 0\|1\|loki, oletus 1 | 2473b7170f | VS | ainekirjasto |
 | Kattoantennit piippujen kyljessä | PÄÄLLÄ | katuosa-kattoantenni.json, LahiTaloKatto.Antenni, 35 % lähitalojen piipuista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
+| Talo pois koodimallin paikalta (talopaketti v38) | PÄÄLLÄ | leivonnan poisOsm ja merkkitalot.py koodimallit() talona-listasta; paketti v38, osoitin talot/pariisi.json | – | dfb362f08 | KS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
@@ -188,6 +189,8 @@
 | Metron sillat kaduilla: kannet pylväillä, yläkansi ajosillalla, asemat, rampit | PÄÄLLÄ | OSM-radat viaduktit/pariisi.json + kortti viaduktit/eurooppa.json (MetroViaduktit) | – | 962358300 | KS | sillat |
 | Betonikaaret Carrousel ja Tournelle: kulmapatsaat jalustoilla, teleskooppilyhdyt, patsaspylväs | PÄÄLLÄ | kortin malli sillat/pariisi.json (patsaat, lyhdyt); SiltaLahiOsat.cs SillanKulmapatsaat, PatsasPylvas, Teleskooppilyhdyt | – | 494652e6f | KS | sillat |
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): 14 kortin mallista, 5 KasinSillat-taulukosta | PÄÄLLÄ | kortti + KasinSillat (OhjelmaKohdeSillat.cs) | – | 494652e6f | KS | sillat |
+| Rauta- ja terässillat: otsan täyte, maali ja puukansi kortista (kahdeksan siltaa) | PÄÄLLÄ | kortin malli sillat/pariisi.json (otsa_tayte, maali, kansi_aine); SiltaLahiOsat.cs OtsanTayte, OhjelmaKohdeSillat.cs SillanMetalli | – | 6f0c3db0e | KS | sillat |
+| Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): kaikki 18 kortin mallista, C#-taulukkoa ei ole | PÄÄLLÄ | kortti (OhjelmaKohdeSillat.cs SiltaMallista) | – | 6f0c3db0e | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -236,6 +239,7 @@
 | Pysäköintiautomaatit | PÄÄLLÄ | katuosa-pysakointiautomaatti.json, KaArkista (OhjelmaKohdeKalusteet.cs); OSM-automaatit | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Lasinkeräysastiat | PÄÄLLÄ | katuosa-lasinkerays.json, KaArkista (OhjelmaKohdeKalusteet.cs) | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Potelet (pallopäiset pollarit) | PÄÄLLÄ | katuosa-pollari.json, kalustelaji 3 pariisi.json-kortista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
+| Valmiit 3D-mallit | PÄÄLLÄ | Resources/valmismallit/katu (Wallace 4 lähintä alle 40 m, Ajattelija), KartanElama.ValmisMallit.cs | ui kartanelama valmismallit 0\|1, oletus 1 | adb3bb13b | LAV | valmismallit |
 
 ## Ihmiset
 
@@ -285,6 +289,8 @@
 | Autot pysähtyvät punaisiin valoihin ja kääntyvät risteyksissä vilkku päällä, jarruvalot palavat | PÄÄLLÄ | lähikaistojen autot simuloinnissa: risteysverkko, kaari, pysähdys ennen suojatietä, jono; kaukana aika; AutoLiike.cs, KartanElama.Autot.cs | – | aecbd99f4 | PK | autot |
 | Ajavat skootterit ja pyörät autojen väleissä, myös jonossa ja valoissa | KYTKIN | ei kuljettajia; simuloidulla kaistalla autojen välissä, muuten aika; KaksipyoraisetAjossa.cs | kartanelama kaksipyoraiset ajavat 0\|1, oletus 0 | aecbd99f4 | NUI, PK | autot |
 | Valmisautojen maali, kromi ja lasi | PÄÄLLÄ | maali mallin omalla normaalilla, kromi metallina, lasi lukee kadun kuution kummassakin LODissa, myös lasiterassi (KatuHeijastus.hlsl, KalusteLasi.shader) | heijastus 0\|1, oletus 1 | 1416962898 | VS | katuheijastus |
+| Autot pysähtyvät kävelijälle | PÄÄLLÄ | Auto seisoo 8 m ennen kävelijää tai ennen raitoja; reitin seuraava ylitys ±3 s; KavelijaLiikenteessa.cs, KartanElama.Liikenne.Kavelija.cs | – (ei kytkintä) | ecd1603d2 | NUI | autot |
+| Lähimmät autot valmismalleilla (5 mallia, LOD0 ja LOD1, lasin läpi näkyvä ohjaamo, väri kortista) | PÄÄLLÄ | ValmisAutot, KartanElama.ValmisAutot, Resources/valmisautot | – | 813de848a4 | PK | autot |
 
 ## Puut ja kasvit
 
