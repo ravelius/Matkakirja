@@ -202,6 +202,7 @@
 | Aita aukeaa polun ja portin kohdalla, vieressä oleva muuri ei katoa | PÄÄLLÄ | Piirto ohittaa kulkukartan aukot; karsinta palan päistä ja harjalta | kulkukartta esteet, oletus 1 | 2ab3b25360 | NS | kävely |
 | Metron sisäänkäynti asemansa lajilla: Guimard, kivi tai moderni, kyltissä METROPOLITAIN, MÉTRO tai METRO | PÄÄLLÄ | koodi 9:n muunnelma OSM-tunnisteesta tai asemarivistä (metrolajit.json), kortin rivi; KaMetroSisaankaynti, Kilvet.cs | metrolajit 0\|1, oletus 1 | 1c095a7f73 | LAV | kalusteet |
 | Porraskadut askelmin, keskikaitein ja lyhdyin | PÄÄLLÄ | jokainen OSM-porrasviiva askelmina maan mukaan, tasanteet, keskikaide ja lyhdyt kortista, kävely askelmia pitkin; Porraskatu.cs, KartanElama.Porraskatu.cs | ui kartanelama portaat, oletus 1 | eab2fcd656 | NUI | porraskatu |
+| Kahvilan lasiterassi lämmittimineen, oven lasikatos | PÄÄLLÄ | 52 Lasiterassi ja 53 lämmitin lasiterassit.json-rivistä, 54 Lasikatos OSM:n pääovelle (ei maamerkeille); pariisi.json | kartanelama lasiterassit, oletus 1 | 1f8e823328 | LAV | kalusteet |
 
 ## Ihmiset
 
