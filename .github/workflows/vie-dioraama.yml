@@ -49,6 +49,11 @@ concurrency:
   group: vie-dioraama
   cancel-in-progress: false
 
+# KOPIOVAHTI (KS 30.11.2026; S-34, P-261130-17): jokainen bash-askel saa aws()-vahdin (tools/kopiovahti.sh). Ämpärin sisäinen
+# sarjakopio ja yli 50 000 tiedoston cp --recursive ämpäriin pysähtyvät, ellei KOPIOVAHTI_LUPA=P-… ole päätöslokissa.
+env:
+  BASH_ENV: ${{ github.workspace }}/tools/kopiovahti.sh
+
 jobs:
   vie:
     runs-on: ubuntu-latest

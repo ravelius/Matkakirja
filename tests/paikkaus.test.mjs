@@ -20,7 +20,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import {
-  mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync,
+  mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync, existsSync,
 } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
@@ -29,10 +29,19 @@ import { fileURLToPath } from 'node:url';
 const JUURI = join(dirname(fileURLToPath(import.meta.url)), '..');
 const TYOKALU = join(JUURI, 'tools', 'paikkaa-pyramidi.mjs');
 
+/*
+ * Paikkaus kopioi ämpärin sisällä, joten suunnittele vaatii omistajan luvan (kopiovahti, S-34; Tarkastaja ks-71fbf14f8 K3).
+ * Testit ajavat päätöslokissa olevalla tunnuksella; luvaton ajo omassa testissään alla.
+ */
+const LUPA_ENV = { ...process.env, KOPIOVAHTI_LUPA: 'P-261130-17' };
+
 /** Ajaa työkalun; palauttaa { koodi, tuloste }. Ei heitä. */
 function aja(...args) {
+  return ajaYmparistossa(LUPA_ENV, ...args);
+}
+function ajaYmparistossa(env, ...args) {
   try {
-    const tuloste = execFileSync('node', [TYOKALU, ...args], { encoding: 'utf8' });
+    const tuloste = execFileSync('node', [TYOKALU, ...args], { encoding: 'utf8', env });
     return { koodi: 0, tuloste };
   } catch (e) {
     return { koodi: e.status ?? 1, tuloste: `${e.stdout ?? ''}${e.stderr ?? ''}` };
@@ -79,6 +88,25 @@ test('suunnittele perii asetukset lähdeversion luettelosta', () => {
   // Nostotaso jää lähteen omaan versioon: nostolaattoja ei kopioida
   // eikä piirretä, ne ovat jo oman versionsa polussa.
   assert.equal(arvot.NOSTOVERSIO, '2026-08-31c-nostot');
+  rmSync(k, { recursive: true, force: true });
+});
+
+test('suunnittele pysähtyy kopiovahtiin ilman omistajan lupaa (paikkaus = ämpärin sisäinen kopio)', () => {
+  const k = pesa();
+  const luettelo = kirjoitaLuettelo(k);
+  const ulos = join(k, 'ulos.env');
+  const env = { ...process.env };
+  delete env.KOPIOVAHTI_LUPA;
+  const yhteiset = ['suunnittele', '--luettelo', luettelo, '--lahdeversio', '2026-08-31c', '--versio', '2026-08-31c-p1',
+    '--alue', '80,27,95,36', '--ulos', ulos];
+  const ei = ajaYmparistossa(env, ...yhteiset);
+  assert.equal(ei.koodi, 1);
+  assert.match(ei.tuloste, /KOPIOVAHTI ESTI: ämpärin sisäinen sarjakopio/);
+  assert.equal(existsSync(ulos), false, 'suunnitelmaa ei kirjoiteta ilman lupaa');
+  assert.equal(ajaYmparistossa(env, ...yhteiset, '--omistajan-lupa', 'P-991231-999').koodi, 1, 'keksitty tunnus ei kelpaa');
+  const ok = ajaYmparistossa(env, ...yhteiset, '--omistajan-lupa', 'P-261130-17');
+  assert.equal(ok.koodi, 0, ok.tuloste);
+  assert.match(ok.tuloste, /kopioidaan ämpärin sisällä, omistajan lupa P-261130-17/);
   rmSync(k, { recursive: true, force: true });
 });
 

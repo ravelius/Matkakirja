@@ -216,8 +216,10 @@ test('generaattori --delta: piirrettävät, tarkistus ja kopioitavat jakavat tä
 
 test('generaattori --delta: luettelo kirjaa lähteen ja tasoittaiset luvut, täysajo ei', () => {
   const k = pesa();
+  // Luettelo ilman ketjua (--delta-lahde-luettelo) = vanha kopiodelta → vain omistajan luvalla (kopiovahti, S-34).
   execFileSync('node', [GENERAATTORI, k, '--tasot', '0-5', '--versio', 'P2', '--data', DATA,
-    '--delta', 'maa', '--delta-lahde', 'P1', '--delta-tarkistus', '2', '--vain-luettelo'], { stdio: 'pipe' });
+    '--delta', 'maa', '--delta-lahde', 'P1', '--delta-tarkistus', '2', '--vain-luettelo'],
+  { stdio: 'pipe', env: { ...process.env, KOPIOVAHTI_LUPA: 'P-261130-17' } });
   const l = JSON.parse(readFileSync(join(k, 'pyramidi.json'), 'utf8'));
   const d = lista(pesa(), '--delta', 'maa', '--delta-lahde', 'P1', '--delta-tarkistus', '2');
   assert.equal(l.delta.lahde, 'P1');
@@ -233,6 +235,26 @@ test('generaattori --delta: luettelo kirjaa lähteen ja tasoittaiset luvut, täy
   assert.equal(odotus.get('pohja z5'), l.delta.piirretty[5] + l.delta.tarkistettu[5]);
   assert.equal(LUETTELO.delta, undefined);
   assert.equal(odotetutPyramidista(LUETTELO).get('pohja z5'), taso(5).sarakkeita * taso(5).riveja);
+});
+
+test('generaattori: kopiodelta-luettelo ja --paikkaus pysähtyvät kopiovahtiin ilman lupaa; ketjullinen luettelo ei kopioi', () => {
+  const env = { ...process.env };
+  delete env.KOPIOVAHTI_LUPA;
+  const ajo = (k, ...a) => spawnSync('node', [GENERAATTORI, k, '--tasot', '0-2', '--versio', 'P2', '--data', DATA, ...a],
+    { encoding: 'utf8', env });
+  const ilman = ajo(pesa(), '--delta', 'maa', '--delta-lahde', 'P1', '--vain-luettelo');
+  assert.equal(ilman.status, 1);
+  assert.match(ilman.stderr, /KOPIOVAHTI ESTI: ämpärin sisäinen sarjakopio .*P1\/ → .*P2\/.*--delta --vain-luettelo/);
+  const k = pesa();
+  const lahde = join(k, 'lahde.json');
+  writeFileSync(lahde, JSON.stringify({ versio: 'P1', tasot: [{ z: 0 }, { z: 1 }, { z: 2 }] }));
+  const ketju = ajo(k, '--delta', 'maa', '--delta-lahde', 'P1', '--delta-lahde-luettelo', lahde, '--vain-luettelo');
+  assert.equal(ketju.status, 0, ketju.stderr);
+  assert.equal(JSON.parse(readFileSync(join(k, 'pyramidi.json'), 'utf8')).delta.perus, 'P1');
+  const paikkaus = ajo(pesa(), '--paikkaus', 'P1', '--alue', '0,0,1,1', '--vain-lista');
+  assert.equal(paikkaus.status, 1);
+  assert.match(paikkaus.stderr, /KOPIOVAHTI ESTI.*\[--paikkaus\]/);
+  assert.equal(ajo(pesa(), '--paikkaus', 'P1', '--alue', '0,0,1,1', '--vain-lista', '--omistajan-lupa', 'P-261130-17').status, 0);
 });
 
 test('generaattori --delta: turvat (sama versio, paikkaus, merkkitaso, laji)', () => {
