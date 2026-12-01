@@ -1164,6 +1164,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-42",
+   "nimi": "Testit vasta julkaisussa",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "1.12.2026",
+     "klo": "16.38",
+     "lahde": "P-261201-25",
+     "sanat": "Ei kun ne testit tehdään vasta, kun aletaan julkaista. Siihen asti sessiot tekevät tehtävänsä loppuun ja palauttavat sen tai lisäävät junaan ilman testejä ja aloittavat seuraavan työn. Vasta kun junaa aletaan kääntämään, testataan kaikki kerralla.",
+     "sha": "4dc0d8a7dc220714",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T14:39:02.876Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
