@@ -137,6 +137,7 @@
 | Sacré-Cœurin takaosan puolikupoli ja kappelit umpinaisia, kiinni rungossa (kirjaston Puolikupoli) | PÄÄLLÄ | OsaPuolikupoli, OhjelmaKohdeOsatPuolikupoli.cs r. 26; OhjelmaKohdePariisiSacreCoeur.cs r. 117 | – | 77f840f23d | NR | nahtavyysmallit |
 | Sacré-Cœurin kuuden kupolin ja lyhdyn liitokset umpinaisia, kannen alapinta ja rummun ikkunat suljettu | PÄÄLLÄ | ScKupoli_, OhjelmaKohdePariisiSacreCoeur.cs; KupoliTestit.cs | – | 98bea59509 | NR | nahtavyysmallit |
 | Orsay, Louvre ja Sainte-Chapelle + 12 muuta: kiven laikut, kuvatut katot, pölyinen lasi | PÄÄLLÄ | KirjastoPintaKohteet (OhjelmaKohdePariisiOpera.cs); ei Hôtel de Ville, Sacré-Cœur, Pont Neuf | pinnat sillat, oletus 1 | 7f009d744c | VS | nahtavyysmallit |
+| Orsay, Louvre ja Sainte-Chapelle + 14 muuta (korvaa rivin Orsay, Louvre ja Sainte-Chapelle + 12 muuta): kiven laikut, kuvatut katot, pölyinen lasi | PÄÄLLÄ | KirjastoPintaKohteet (OhjelmaKohdePariisiOpera.cs); ei Sacré-Cœur | pinnat sillat, oletus 1 | f145723dea | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
