@@ -209,7 +209,7 @@
 | Kalusteet tarkentuvat lähestyessä | PÄÄLLÄ | Alle 25 m lähiversio instansseittain, 25–28 m dither, kauempana 64 m:n ruutuverkot taustasäikeessä; KartanElama.Kalusteet.cs r. 812 | ui kartanelama ky7 1\|0, oletus 1 | 5336c0abeb | NUI | kalusteet |
 | Aita aukeaa polun ja portin kohdalla, vieressä oleva muuri ei katoa | PÄÄLLÄ | Piirto ohittaa kulkukartan aukot; karsinta palan päistä ja harjalta | kulkukartta esteet, oletus 1 | 2ab3b25360 | NS | kävely |
 | Metron sisäänkäynti asemansa lajilla: Guimard, kivi tai moderni, kyltissä METROPOLITAIN, MÉTRO tai METRO | PÄÄLLÄ | koodi 9:n muunnelma OSM-tunnisteesta tai asemarivistä (metrolajit.json), kortin rivi; KaMetroSisaankaynti, Kilvet.cs | metrolajit 0\|1, oletus 1 | 1c095a7f73 | LAV | kalusteet |
-| Porraskadut askelmin, keskikaitein ja lyhdyin | PÄÄLLÄ | jokainen OSM-porrasviiva askelmina maan mukaan, tasanteet, keskikaide ja lyhdyt kortista, kävely askelmia pitkin; Porraskatu.cs, KartanElama.Porraskatu.cs | ui kartanelama portaat, oletus 1 | eab2fcd656 | NUI | porraskatu |
+| Porraskadut askelmin, keskikaitein ja lyhdyin | PÄÄLLÄ | OSM-porrasviiva askelmina korkeimman maan mukaan koko leveydeltä, tasanteet, keskikaide, lyhdyt, kävely; Porraskatu.cs | ui kartanelama portaat, oletus 1 | cb524e9a3 | NUI | porraskatu |
 | Kahvilan lasiterassi lämmittimineen, oven lasikatos | PÄÄLLÄ | 52 Lasiterassi 3 m:n moduuleina lasiterassit.json-pituudesta, mitat kortista; 54 Lasikatos lähteelliselle ovelle | kartanelama lasiterassit, oletus 1 | b800098274 | LAV | kalusteet |
 
 ## Ihmiset
