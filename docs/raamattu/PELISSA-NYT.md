@@ -284,6 +284,7 @@
 | Autot oikean näköisiä: kaareva kori, kiiltävä maali, istuimet lasin takana, pyörivät pyörät, illalla valot | PÄÄLLÄ | lajit kaupungin kortista (tyyliperheet/autot/), AutoRakentaja.cs, ElavaKohde.shader; lähiautoja 4/8/16/32 | ui kartanelama autot 1, oletus 1 | f08831d62b | PK | autot |
 | Autot pysähtyvät punaisiin valoihin ja kääntyvät risteyksissä vilkku päällä, jarruvalot palavat | PÄÄLLÄ | lähikaistojen autot simuloinnissa: risteysverkko, kaari, pysähdys ennen suojatietä, jono; kaukana aika; AutoLiike.cs, KartanElama.Autot.cs | – | aecbd99f4 | PK | autot |
 | Ajavat skootterit ja pyörät autojen väleissä, myös jonossa ja valoissa | KYTKIN | ei kuljettajia; simuloidulla kaistalla autojen välissä, muuten aika; KaksipyoraisetAjossa.cs | kartanelama kaksipyoraiset ajavat 0\|1, oletus 0 | aecbd99f4 | NUI, PK | autot |
+| Valmisautojen maali, kromi ja lasi | PÄÄLLÄ | maali mallin omalla normaalilla, kromi metallina, lasi lukee kadun kuution kummassakin LODissa, myös lasiterassi (KatuHeijastus.hlsl, KalusteLasi.shader) | heijastus 0\|1, oletus 1 | 1416962898 | VS | katuheijastus |
 
 ## Puut ja kasvit
 
