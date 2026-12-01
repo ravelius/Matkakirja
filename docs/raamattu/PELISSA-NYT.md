@@ -353,6 +353,7 @@
 | Saapuessa isot kuvat tulevat ennen kuin kartta alkaa kallistua; kaupungissa ilman kallistusta perillä | PÄÄLLÄ | Kuvat kallistavan zoomauksen alussa samassa ruudussa lukon kanssa; LatausKuvaSaanto.KuvatEnnenKallistusta, PeliOhjain.KaupunginSynty.cs KuvatEnnen* | – | 07e9202f90 | PK | latausruutu |
 | Isoisän tarina alkaa 2 s viimeisen lento-osan alun jälkeen | PÄÄLLÄ | Peli/LennonLuentaAjoitus.cs, PeliOhjain.Saapumisluenta.cs | – | 0a85fc37b2 | PK | – |
 | Kysymys "Haluatko nähdä kadonneen palatsin?" aina isoisän ja Pulun jälkeen, myös ilman laskua maahan | PÄÄLLÄ | KohtausMaassa.MitenAlkaa (r. 82), KohtausMaassaOhjain.Alkaa (r. 93); data _loppunakyma.maassa.kadonnut | – | 26e5c4dd45 | PK | kadonnut-ihme |
+| Alku- ja saapumislennossa maa pysyy yhtenä pintana (ei välähdystä, ei sinistä suorakaidetta) | PÄÄLLÄ | lajikerros latauskuvan alla, aito maa pois matalalla kierroksella; Kartta/ElavaMaaLento.cs AlkulentoMaa | ElavaMaa.LentoKevennys 1 | 1b624f656f | NS | maa |
 
 ## Kartta
 
