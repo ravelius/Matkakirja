@@ -5,7 +5,7 @@
  },
  "AIHEET.md": {
   "sha": "92a4cbdae588684b",
-  "aika": "2026-12-01T14:50:58.504Z"
+  "aika": "2026-12-01T15:37:05.636Z"
  },
  "KIRJASTOT.md": {
   "sha": "00e902d3a32561d2",
@@ -44,8 +44,8 @@
   "aika": "2026-11-28T10:58:31.707Z"
  },
  "aiheet/valmiin-maaritelma.md": {
-  "sha": "9150c0ec382ff92e",
-  "aika": "2026-12-01T14:50:03.522Z"
+  "sha": "c69cf9bffb0d5913",
+  "aika": "2026-12-01T15:36:46.479Z"
  },
  "aiheet/lehti-ja-nostot.md": {
   "sha": "ab22428dceae61d2",
@@ -60,8 +60,8 @@
   "aika": "2026-11-12T13:44:04.203Z"
  },
  "C-talo.md": {
-  "sha": "f2bc7d2228289348",
-  "aika": "2026-12-01T14:50:47.682Z"
+  "sha": "6ea547451425bd38",
+  "aika": "2026-12-01T15:37:05.636Z"
  },
  "aiheet/isoisa-ja-tarina.md": {
   "sha": "2300e70e842ec694",
@@ -236,8 +236,8 @@
   "aika": "2026-11-12T16:10:52.198Z"
  },
  "pysyvat.json": {
-  "sha": "da0b5c173ed901b7",
-  "aika": "2026-12-01T14:49:31.969Z"
+  "sha": "1565be54b8617a52",
+  "aika": "2026-12-01T15:34:59.184Z"
  },
  "aihepyynnot.md": {
   "sha": "bda0f39e81ef43a3",
@@ -284,11 +284,11 @@
   "aika": "2026-11-27T14:55:35.305Z"
  },
  "PELISSA-NYT.md": {
-  "sha": "7055e0f6808f387e",
-  "aika": "2026-12-01T14:48:09.611Z"
+  "sha": "273adfebf987a93e",
+  "aika": "2026-12-01T15:35:05.411Z"
  },
  "paatokset/2026-12.md": {
-  "sha": "72eb0aa129021510",
-  "aika": "2026-12-01T14:49:31.969Z"
+  "sha": "fd5c2f2be93cce53",
+  "aika": "2026-12-01T15:34:59.184Z"
  }
 }

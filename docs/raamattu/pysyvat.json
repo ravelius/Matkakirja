@@ -1196,6 +1196,30 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-43",
+   "nimi": "Täsmätarkistus iPadilla nähdyn vian korjaukselle",
+   "roolit": [
+    "JU",
+    "KK",
+    "PT"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "1.12.2026",
+     "klo": "17.34",
+     "lahde": "P-261201-27",
+     "sanat": "Pitäisikö tehdä jollekin sessiolle työksi ajaa tällaisten korjausten täsmätarkistuksia koneella, jos koneella ei ole samaan aikaan muuten paljon kuormitusta. Eli lupa tehdä ajo tulisi vain tällaisissa tapauksissa, missä on korjattu jokin vika, joka on aiemmin ollut jo iPadilla. Mutta silloinkin vain siinä tapauksessa, että koneella ei ole muuten kovaa rasitusta. Muussa tapauksessa korjauksen tulos katsottaisiin vasta uuden julkaisun jälkeen iPadilta. Mitä olet mieltä? […] Hyvä, voit toteuttaa sitten",
+     "sha": "da0d81c50be2c3ba",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T15:34:59.184Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
