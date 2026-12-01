@@ -322,6 +322,7 @@
 | Kukkapenkit kasveina | PÄÄLLÄ | YMP1-istutusten kasvit kävelijän maassa, puksipuu ≥ 12 m² ja reiän reunalla, kasvit + puut ≤ kolmioraja; KartanElama.Istutukset.cs | ui kartanelama puukone istutus-1\|istutus-0, oletus 1 | 5de47a11a | NUI | puukone |
 | Puistojen leikatut puurivit | PÄÄLLÄ | Ruudukkopuut leikattuina; kadun varsi ja keskikaista vapaina, sukulistaa ei vaadita; PuuHoito.cs, KartanElama.PuuHoito.cs | ui kartanelama puukone hoito-1\|hoito-0, oletus 1 | 5de47a11a | NUI | puukone |
 | Pariisin puulajit lajikorteista | PÄÄLLÄ | 24 lajikorttia (15 uutta, 22 sukua + paju), rantapuu kupu; puut/lajit/, PuukoneKirjasto.cs, Lehtiarkki.cs | ui kartanelama puukone 1\|0, oletus 1 | 92936460e | NUI | puukone |
+| Pensaat ja pensasaidat lajeittain | PÄÄLLÄ | Leikatut aidan osat 5 lajista 60 m:n sisällä (laji viivalle, lyhyt suljettu 0,5 m reunus), pensaikot laikkuina; PensasLajit.cs | ui kartanelama puukone 1\|0, oletus 1 | cf1ac617c | NUI | puukone |
 
 ## Kävely ja kamera
 
