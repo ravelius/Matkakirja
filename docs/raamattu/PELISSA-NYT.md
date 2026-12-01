@@ -103,6 +103,7 @@
 | Markiisien kangas | TEKEMÄTTÄ | kirjastossa ei kangaskerrosta; uusi aine vaatii lähteen | – | – | VS | ainekirjasto |
 | Talo alkaa pylväikön, porttikäytävän ja holvikäytävän yläpuolelta | PÄÄLLÄ | talopalat leikataan datan kaistoista (katetut_kaistat.py); holvikäytävä talon alapintaan; merkin malli pois listalla | – | 9da4cb338d | KS | talojen-tyyliperheet |
 | Koekorttelin kivisaumat, katutason urat ja sinkkikaton poikkisaumat kolmiulotteisina | PÄÄLLÄ | koetaso 4: LahiTaloSaumat.cs osat/talo-kivi-harkko.json-arkista, maalattu sauma pois maskin bitillä 4 | pariisi.json lahitalo.koetaso 4 | 750a56ca82 | LAV | talojen-tyyliperheet |
+| Liput ja markiisit tuulessa | PÄÄLLÄ | lähimarkiisin helma ja lähiseinälipun kangas (alle 14 m) kaupungin tuulessa, tankoliput samasta tuulesta; KaupunginTuuli.cs, Tuuli.cs | ui kartanelama tuuli 1\|0\|tila, oletus 1 | 5c60a8f88 | NUI | puukone |
 
 ## Nähtävyydet
 
