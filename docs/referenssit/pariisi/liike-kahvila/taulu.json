@@ -5,6 +5,36 @@
   "suoja": "",
   "tuntomerkit": [
     {
+      "teksti": "pohjakerroksen yli ulottuva kangasmarkiisi, jonka etuliepeessä lukee CAFE (k1, k2, k4)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "jalkakäytävällä pienet pöydät ja tuolit julkisivun edessä (k1, k2, k3, k4)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "tumma puitteinen lasiseinä lähes maahan asti (k1, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kulmakahvilassa markiisi kiertää kulman (k1, k3, k4)",
+      "etaisyys_m": 30,
+      "pakollinen": false
+    },
+    {
+      "teksti": "pyöreät pikkupöydät ja punotut rottinkituolit (k1)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    },
+    {
+      "teksti": "markiisin yläpuolella kasviryöppy ja valaistu nimikyltti (k1, k4)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
       "teksti": "julkisivun osat omissa tauluissaan (ei muuteta): markiisi, terassi, rullakaihdin",
       "etaisyys_m": 30,
       "pakollinen": false
@@ -89,10 +119,112 @@
       "lahde": "1 lähde: Pariisin Règlement des étalages et terrasses (voimassa 13.12.2023 alkaen), https://dematpr.apps.paris.fr/dematpr/doc/Reglement_Etalages_Terrasses.pdf \"de la longueur est limitée à 2,25 mètres\" (29.11.2026). Sääntö, ei mitattu. Päälle saa tulla enintään 0,25 m bandeau."
     }
   ],
-  "varit": [],
-  "kuluma": [],
-  "sijoitus": [],
-  "kuvat": [],
+  "varit": [
+    {
+      "nimi": "markiisin valkoinen kangas",
+      "srgb": "#b2b1b1",
+      "lahde": "A: otos k1:sta, ruutu x 1390, y 330, w 40, h 30 (k1-tiedoston px); keskiarvo"
+    },
+    {
+      "nimi": "julkisivun tumma puuosa ikkunoiden alla",
+      "srgb": "#221f1b",
+      "lahde": "A: otos k1:sta, ruutu x 900, y 945, w 120, h 30 (k1-tiedoston px); keskiarvo"
+    },
+    {
+      "nimi": "markiisin vihreä kangas",
+      "srgb": "#477466",
+      "lahde": "A: otos k3:sta, ruutu x 820, y 700, w 80, h 24 (k3-tiedoston px); keskiarvo"
+    },
+    {
+      "nimi": "rottinkituolin punainen punos",
+      "srgb": "#946665",
+      "lahde": "A: otos k1:sta, ruutu x 812, y 850, w 24, h 24 (k1-tiedoston px); keskiarvo"
+    }
+  ],
+  "kuluma": [
+    "jalkakäytävän laatat ja asfaltti tummat ja läikikkäät kahvilan edessä (k1, k2)",
+    "sivumarkiisin muovi-ikkuna rypyssä ja samea (k2)"
+  ],
+  "sijoitus": [
+    {
+      "saanto": "kolme neljästä esimerkistä on kadunkulmassa, terassi kummankin kadun puolella",
+      "lahde": "A: k1, k3, k4"
+    },
+    {
+      "saanto": "pieni kahvila keskellä korttelia: markiisi ja muutama pöytä oven edessä",
+      "lahde": "A: k2"
+    }
+  ],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-cafe-de-flore-paris-france.jpg",
+      "rooli": "edestä",
+      "tiedosto_commons": "File:Cafe de Flore Paris France.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Cafe_de_Flore_Paris_France.jpg",
+      "tekija": "ayustety",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-12-01",
+      "sha256": "ede083ba004d97844cf5618bd0ad718a7ec395e784c04f32d023dd009a6b76c4",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-le-caf-62-rue-tiquetonne-paris.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Le Café, 62 Rue Tiquetonne (Paris).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Le_Caf%C3%A9,_62_Rue_Tiquetonne_(Paris).jpg",
+      "tekija": "Sali Sasaki",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-12-01",
+      "sha256": "63b86a764e9a678d768eb924eca2f0648e8a4ab2bc2f80db2752ada5ac8e6754",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1063
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-fa-ade-et-terrasse-d-angle-de-la-brasserie-le-ch.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Façade et terrasse d'angle de la brasserie Le Choupinet, boulevard Saint-Michel, Paris 6e.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_et_terrasse_d%27angle_de_la_brasserie_Le_Choupinet,_boulevard_Saint-Michel,_Paris_6e.jpg",
+      "tekija": "Artisbenjamin",
+      "lisenssi": "CC BY-SA 4.0",
+      "haettu": "2026-12-01",
+      "sha256": "2b17ac3ec0d9e27b14b5fa89593847ec4635f1168475542c2e275434bdee85af",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1280,
+      "korkeus": 1600
+    },
+    {
+      "id": "k4",
+      "tiedosto": "k4-caf-de-flore-paris-25-september-2019-02.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Café de Flore, Paris 25 September 2019 02.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore,_Paris_25_September_2019_02.jpg",
+      "tekija": "Cheng-en Cheng from Taichung City, Taiwan",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-12-01",
+      "sha256": "f9ca9ea7c4c6ed0cdef000c88eadf025941938f2c8d5c911241ee588a9d305c2",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    }
+  ],
   "pelipaikka": null,
   "kortti": null,
   "ei_tiedeta": [

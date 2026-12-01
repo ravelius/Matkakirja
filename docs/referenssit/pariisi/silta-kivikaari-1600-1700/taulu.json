@@ -3,7 +3,38 @@
   "laji": "silta-kivikaari-1600-1700",
   "nimi": "silta-kivikaari-1600-1700",
   "suoja": "",
-  "tuntomerkit": [],
+  "tuntomerkit": [
+    {
+      "teksti": "peräkkäiset matalat kivikaaret, jotka lähtevät pilareista läheltä vedenpintaa (k1, k2, k4)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "jokaisen välipilarin päässä veteen työntyvä kärki, jonka päällä porrastettu pyramidimainen kivihattu (k1, k2, k3, k4)",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "umpinainen kivikaide ja sen alla pyöristetty reunalista koko sillan pituudella (k1, k2, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "kaariotsan kiilakivet säteittäin kaaren ympäri (k3)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pilarin kyljessä rautarenkaat (k1, k2, k3)",
+      "etaisyys_m": 10,
+      "pakollinen": false
+    },
+    {
+      "teksti": "pilarissa vedenkorkeusasteikko (k3)",
+      "etaisyys_m": 3,
+      "pakollinen": false
+    }
+  ],
   "mitat": [
     {
       "nimi": "Pont Marie (1614-1635): pituus maatukien välillä",
@@ -76,15 +107,113 @@
       "lahde": "1 lähde: AFGC, https://www.afgc.asso.fr/history-heritage/pont-saint-michel-a-paris/ : \"dont deux arches latérales de 10m\" (haettu 29.11.2026). Purettu 1857."
     }
   ],
-  "varit": [],
-  "kuluma": [],
+  "varit": [
+    {
+      "nimi": "kivi auringossa (kaiteen kylki etualalla)",
+      "srgb": "#d8d6d4",
+      "lahde": "A: otos k1:sta, ruutu x 60, y 455, w 120, h 30 (k1-tiedoston px); keskiarvo"
+    },
+    {
+      "nimi": "pilarin kivi",
+      "srgb": "#64625f",
+      "lahde": "A: otos k1:sta, ruutu x 880, y 690, w 30, h 60 (k1-tiedoston px); keskiarvo"
+    },
+    {
+      "nimi": "kaaren holvi varjossa",
+      "srgb": "#201b15",
+      "lahde": "A: otos k1:sta, ruutu x 520, y 640, w 60, h 40 (k1-tiedoston px); keskiarvo"
+    },
+    {
+      "nimi": "Seinen vesi",
+      "srgb": "#4b635d",
+      "lahde": "A: otos k1:sta, ruutu x 1200, y 900, w 200, h 80 (k1-tiedoston px); keskiarvo"
+    }
+  ],
+  "kuluma": [
+    "tummia vedenjuovia ja nokiläikkiä pilarin yläosassa hatun alla (k1, k3)",
+    "vedenrajassa tumma tai rusehtava vyö (k2, k3)",
+    "pilarin hatun saumoissa vihreää sammalta (k3)"
+  ],
   "sijoitus": [
     {
       "saanto": "Pont Marie: Île Saint-Louisin ja quai de l'Hôtel-de-Villen välissä",
       "lahde": "1 lähde: fr.wikipedia Pont Marie, johdanto: \"Il relie l'île Saint-Louis au quai de l'Hôtel-de-Ville\" (29.11.2026)"
+    },
+    {
+      "saanto": "kuvien esimerkkikohde on Pont Royal (oma taulunsa silta-royal): silta ylittää Seinen kohtisuoraan, rannalla korkea kivimuuri",
+      "lahde": "A: k1, k4"
     }
   ],
-  "kuvat": [],
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-pont-royal-paris-2-august-2015.jpg",
+      "rooli": "sivulta",
+      "tiedosto_commons": "File:Pont Royal, Paris 2 August 2015.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal,_Paris_2_August_2015.jpg",
+      "tekija": "Norio NAKAYAMA from saitama, japan",
+      "lisenssi": "CC BY-SA 2.0",
+      "haettu": "2026-12-01",
+      "sha256": "4a7bb5a1d99fb94e18f8d90c1dd50c9f468bc3736a119c8e47c9e80080c9e22d",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-pont-royal-48219613531.jpg",
+      "rooli": "kadulla-10",
+      "tiedosto_commons": "File:Pont Royal (48219613531).jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal_(48219613531).jpg",
+      "tekija": "S. Faric from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-12-01",
+      "sha256": "d3c758220c83034227cfd71409c22cf2ebb919708009c9bc8da9e49db8ce9d7e",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-echelles-hydrographiques-pont-royal-paris.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Echelles hydrographiques Pont Royal Paris.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Echelles_hydrographiques_Pont_Royal_Paris.jpg",
+      "tekija": "Jebulon",
+      "lisenssi": "CC0",
+      "haettu": "2026-12-01",
+      "sha256": "2290dc9e0e3a42fa96e583aec34ee7095c41fbd3a7a63ac9191b5c82287dc570",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1065,
+      "korkeus": 1600
+    },
+    {
+      "id": "k4",
+      "tiedosto": "k4-pont-royal-and-mus-e-d-orsay-paris-10-july-2020.jpg",
+      "rooli": "yleiskuva",
+      "tiedosto_commons": "File:Pont Royal and Musée d'Orsay, Paris 10 July 2020.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Pont_Royal_and_Mus%C3%A9e_d%27Orsay,_Paris_10_July_2020.jpg",
+      "tekija": "Pierre Blaché from Paris, France",
+      "lisenssi": "CC0",
+      "haettu": "2026-12-01",
+      "sha256": "c3b1e8dfb8b45a9095e7f9cab3e86c0d5070cb0240b2000aaf0b3249700822f2",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": null,
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 903
+    }
+  ],
   "pelipaikka": {
     "lat": 48.852778,
     "lon": 2.3575,
