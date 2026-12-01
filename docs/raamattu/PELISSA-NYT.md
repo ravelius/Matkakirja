@@ -90,7 +90,7 @@
 | Lähi-ikkunoissa heijastuu taivas, osassa verho | PÄÄLLÄ | Fresnel-heijastus lasin pintalajilla 7 (LahiTalo.cs r. 805, LahiTaloKokoaja.cs r. 263); verhot TARKISTAMATTA | – | 224.248 | VS | – |
 | Parvekekaiteiden, ikkunoiden ja ovien rauta- ja puupinta | PÄÄLLÄ | TalonOsaPinnat.cs, oletus kortin pinnat (Pariisi) | pinnat talonosat 0\|1, oletus 1 Pariisissa | 224.249 | VS | ainekirjasto |
 | Liikkeiden sisätilat lasin takana: hyllyt, tiskit, oikea liiketyyppi | PÄÄLLÄ | piirretyt huonekuvat pinona (16 huonetta, 8 tyyppiä; kirjaselät), painot kortista (SisatilaKirjasto.cs r. 1–8, 87; kaupungit.json r. 15) | sisatilat 0\|1\|2, oletus 2 Pariisissa | 224.259, aaf2ed251 | VS, LAV, KS | – |
-| Näyteikkunoissa ja autoissa heijastuu taivas ja katu | PÄÄLLÄ | kuutio silmän korkeudelta, taivas ja talot, tahko kerrallaan (KatuHeijastus.cs r. 1–7, r. 72 kytkin = 1); 20261129-autot-ja-nayteikkunat-heijastavat-vs palautettu | heijastus 0\|1, oletus 1 | 224.265 (Kesken) | VS | – |
+| Näyteikkunoissa ja autoissa heijastuu taivas ja katu | PÄÄLLÄ | kuutio kävelijän paikasta, tahko laitetaulusta (128–512); lasi, ikkunat ja autot lukevat sen (OhjelmaKohde.shader r. 1492, TaloKerros.shader r. 1292) | heijastus 0\|1, oletus 1 | f290a6bf9e | VS | katuheijastus |
 | Auton maalipinnan heijastus puhtaaksi läheltä | TYÖN ALLA | 20261129-auton-heijastus-lahelta-puhtaaksi-vs (KK merkitsi 3f43a3330 KORJATTAVAKSI) | – | – | VS | – |
 | Kaupungin kattoväri jatkuu pohjan taloihin kauempana | PÄÄLLÄ | varjostimessa, lähiraja 1 500–3 000 m (KattoSavy.cs r. 23 Paalla = true, r. 32) | kattosavy paalle\|pois, oletus päällä | 224.226 | NS | – |
 | Lähitalon katon kuvapinta, markiisien kangas | TEKEMÄTTÄ | PN4b osa 2 JATKO 25.11. (A-luvun9 r. 15); onko myöhemmin tehty: TARKISTAMATTA | – | – | VS | ainekirjasto |
@@ -152,6 +152,7 @@
 | Kaupungin lähivesi liikkuu myös kameran levätessä | PÄÄLLÄ | Lahivesi.cs pitää kartan piirrossa pohja-animaationa (30 fps), kun EmaVettä on ruudun lähialueella | Lahivesi.Kaytossa, oletus true | 28087653bd | NS | elava-kerros |
 | Pont Royal: korikaaret, rengaskivet, porrastetut hatut, holvikivet, vesiraja, valumat, medaljonki, tulva-asteikot | PÄÄLLÄ | PS2–PS5; ikä kärkiväreinä kortista, myös rengaskivissä (rengas_savy 0,97) | – | 224.266; 7ae9929787 | KS, LAV, NR | sillat |
 | Laivat ja asuntoproomut joella | PÄÄLLÄ | todellisen kokoiset alukset väylällä siltojen aukkojen kautta, asuntoproomut muurin vieressä; Seine Grenelle–Pont Neuf, Thames; Jokialukset.cs | ui kartanelama jokialukset 1\|0\|tila, oletus 1 | d7bc0bfecd | PK | jokialukset |
+| Seinessä heijastuu taivas, ranta ja silta | PÄÄLLÄ | lähivesi lukee kadun kuution ilman vesipeiliä, kauko 300 m veden lähellä (ElavaMaa.hlsl r. 769); kaikki joet | heijastus 0\|1, oletus 1 | f290a6bf9e | VS | katuheijastus |
 
 ## Kalusteet, kilvet ja liikkeet
 
