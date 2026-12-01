@@ -229,6 +229,7 @@
 | Kahvilan lasiterassi lämmittimineen, oven lasikatos | PÄÄLLÄ | 52 moduuleina lasiterassit.json-pituudesta, läpinäkyvä lasi (KalusteLasi), pöydät sisällä; 54 lähteelliselle ovelle | kartanelama lasiterassit, oletus 1 | 422660d51a | LAV | kalusteet |
 | Metron sisäänkäynti asemansa lajilla, myös maanalaiseksi merkityt suut | PÄÄLLÄ | koodi 9:n muunnelma OSM-tunnisteesta tai asemarivistä; level −1 -suut mukana (51 uutta) | metrolajit 0\|1, oletus 1 | e456603f71 | LAV | kalusteet |
 | Kadunnimikilpi pelin oven ja ajoportin vieressä, katukalusteet irti julkisivuista | PÄÄLLÄ | KilpiOvet.cs, KatuSijoittelija.KilpiPelinAukoista; kalustepaketti julkisivusäännöllä, Pariisi | – | 8e1b3b868 | KS | sijoittelu |
+| Liikkeen ulkohylly (leipomo, kukkakauppa) | PÄÄLLÄ | katuosa-ulkohylly.json, 1–3 moduulia näyteikkunan edessä, liikejulkisivu.json hylly | ui liikkeet, katuosat, oletus 1 | fa5daf342 | LAV | kalusteet |
 
 ## Ihmiset
 
