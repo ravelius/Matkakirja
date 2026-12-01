@@ -139,6 +139,7 @@
 | Sacré-Cœurin kuuden kupolin ja lyhdyn liitokset umpinaisia, kannen alapinta ja rummun ikkunat suljettu | PÄÄLLÄ | ScKupoli_, OhjelmaKohdePariisiSacreCoeur.cs; KupoliTestit.cs | – | 98bea59509 | NR | nahtavyysmallit |
 | Orsay, Louvre ja Sainte-Chapelle + 12 muuta: kiven laikut, kuvatut katot, pölyinen lasi | PÄÄLLÄ | KirjastoPintaKohteet (OhjelmaKohdePariisiOpera.cs); ei Hôtel de Ville, Sacré-Cœur, Pont Neuf | pinnat sillat, oletus 1 | 7f009d744c | VS | nahtavyysmallit |
 | Orsay, Louvre ja Sainte-Chapelle + 14 muuta (korvaa rivin Orsay, Louvre ja Sainte-Chapelle + 12 muuta): kiven laikut, kuvatut katot, pölyinen lasi | PÄÄLLÄ | KirjastoPintaKohteet (OhjelmaKohdePariisiOpera.cs); ei Sacré-Cœur | pinnat sillat, oletus 1 | f145723dea | NR | nahtavyysmallit |
+| Nähtävyyksien kulta, pronssi, kupari ja lyijy kuluneina metalleina | PÄÄLLÄ | OhjelmaKohde.shader AinePinta 5, 8–10; taso 4: kullan ja pronssin SSR-paino | – | 1e8b91595b | VS | aineet |
 
 ## Sillat, rannat ja vesi
 
