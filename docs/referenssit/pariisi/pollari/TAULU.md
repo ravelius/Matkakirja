@@ -1,6 +1,6 @@
 # TAULU: pariisi/pollari — Pollari (potelet à boule)
 
-Suoja: vapaa (valurautainen vakiomalli); tarkistettava, ettei kyse ole Wilmotten Urbino-mallista (raitiotien nykymalli) · hyväksytty: EI VIELÄ
+Suoja: vapaa (valurautainen vakiomalli); perinteinen pallopäinen potelet, ei Wilmotten Urbino-malli · hyväksytty: KK 1.12.2026 klo 18.30: lähteeksi LAV:n katukaluste-erälle 8
 
 ## Tuntomerkit
 - pallopää omalla kauluksellaan (3 m, pakollinen)

@@ -1,6 +1,6 @@
 # TAULU: pariisi/pysakointiautomaatti — pysakointiautomaatti
 
-Suoja: vapaa (kaupungin maksuautomaatti, tavallinen katukaluste) · hyväksytty: EI VIELÄ
+Suoja: vapaa (kaupungin maksuautomaatti, tavallinen katukaluste) · hyväksytty: KK 1.12.2026 klo 18.30: lähteeksi LAV:n katukaluste-erälle 8
 
 ## Tuntomerkit
 - korkea kapea pystylaatikko, tummanvihreä (lähes musta varjossa), poikkileikkaus suorakaide (30 m, pakollinen)

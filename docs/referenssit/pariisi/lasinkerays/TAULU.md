@@ -1,6 +1,6 @@
 # TAULU: pariisi/lasinkerays — lasinkerays
 
-Suoja: vapaa (kunnan lasinkeräysastia, tavallinen katukaluste) · hyväksytty: EI VIELÄ
+Suoja: vapaa (kunnan lasinkeräysastia, tavallinen katukaluste) · hyväksytty: KK 1.12.2026 klo 18.30: lähteeksi LAV:n katukaluste-erälle 8
 
 ## Tuntomerkit
 - matala pyöreä vihreä säiliö, pystysuora lieriö pyöristetyllä yläreunalla ja litteällä katolla (30 m, pakollinen)
