@@ -72,7 +72,7 @@
 | Tien ja aukion pinta vaihtuu vain rajaa pitkin, pyörätielle oma pinta | TYÖN ALLA | 20261129-tien-pinta-vaihtuu-vain-rajaa-pitkin-ns (nyt aukion kiveys 4,5 m:n etäisyydestä ajoradasta, TEHTAVA.md) | – | – | NS | maa |
 | Maa läheltä lajeittain: asfaltti, reunakivi, kiveys, laatta, nurmi, hiekka, vesi; rajat suoria tai kaaria | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja lajipalan etäisyyskentästä (ElavaLaji.cs laji25) | valo maa 0\|1, oletus 1 | 435eac53b4 | NS, VS, KS | maa |
 | Katu reunakivestä reunakiveen asfalttia pyöräkaistoineen, puiston käytävät vaaleaa soraa | PÄÄLLÄ | lajipala laji26: katutila OSM-leveyksistä (ElavaLaji R, PY), sora EmaSora, asfaltti EmaAsfaltti 1:2,5 julkisivusta (avain -a3) | valo maa 0\|1, oletus 1 | 8d6079adc9 | KS | maa |
-| Kadun pienet merkit: asfaltin paikkaukset ja saumat, suorakaidekannet, palopostikannet ja metron tuuletusritilät | PÄÄLLÄ | maan varjostin, sääntökortti maan-pienet-merkit.json + OSM-data maakannet-pariisi.json (Maamerkinnat.PienetSaannot) | maa merkinnat paikat 0 | b598eb06d | KS | maa |
+| Kadun pienet merkit: asfaltin paikkaukset ja saumat, suorakaidekannet, palopostikannet ja metron tuuletusritilät | PÄÄLLÄ | maan varjostin, sääntökortti maan-pienet-merkit.json + OSM-data maakannet-pariisi.json (Maamerkinnat.PienetSaannot) | maa merkinnat paikat 0 | fab93d649 | KS | maa |
 
 ## Talot ja julkisivut
 
