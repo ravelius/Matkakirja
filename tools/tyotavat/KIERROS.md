@@ -27,6 +27,7 @@ YKSI ScheduleWakeup 3600 s, prompt: "Lue /Users/Shared/Claude/Matkakirja-posti/K
 - BUNDLE kerran yössä klo 02–05 (ei hiljaisella tunnilla): `zsh /Users/Shared/Claude/proto-3d/tyokalut/bundle-natiivi-nas.sh` (taustalle; NAS liitettynä). OK-rivi = ok; VIKA tai NAS puuttuu → rivi PT:lle. Ei launchctl-komentoja eikä plist-muutoksia.
 - ÄÄNIMASTERIT NAS:LLE (KK 12.11. 15.45, aaniluvat sääntö 8: raaka-PCM vain T7:llä; PT teki ensikopion 12.11. 15.5x, 9825 tdst / 24 Gt): yökierroksella kerran vuorokaudessa (klo 02–05, ei hiljaisella tunnilla), kun T7 ja NAS ovat liitettyinä: `rsync -a "/Volumes/T7 4TB/Matkakirja-aanimasterit/" /Volumes/NAS-Homes/samireivinen/Matkakirja-arkisto/aanimasterit/` (EI --deleteä). Rivi PT:lle vain virheestä tai jos levy puuttuu.
 
-## Tilinvaihtohälytys (KK 30.11. 09.42, P-261130-11; kertaluonteinen)
-- Viikko (kaikki mallit) 97 % → heti kk-postiin lajilla HETI (zsh /Users/Shared/Claude/julkaisija-tyokalut/kk-rivi.zsh), uudelleen 98 %:ssa. Vaihto tilille sami.reivinen@vvi.fi 98 %:ssa (omistaja 09.41). Uudelle tilille ei aloitusviestejä ennen PT:n sanaa. Ei kuittausta KK:lle.
-- Komento: zsh /Users/Shared/Claude/julkaisija-tyokalut/kk-rivi.zsh postivahti HETI "viikkokiintiö NN %: tilinvaihto 98 %:ssa" --syy P-261130-11. Tarkista % joka herätyksellä ja muissakin vuoroissa 95 %:sta alkaen.
+## Tilinvaihtohälytys (KK 1.12. 12.21, P-261201-16; korvaa P-261130-11 -kohdan)
+- Vaihto tältä tililtä (sami.reivinen@vvi.fi) tilille samireivinen@me.com 98 %:ssa (omistaja 12.21). RAJA 98 (ei 99).
+- Viikko (kaikki mallit) 96 % → heti kk-postiin lajilla HETI; uudelleen 98 %:ssa, ja 98 %:ssa lisäksi yksi rivi PT:lle (local_8d8ebf72), joka kirjoittaa siirtopromptin. Uudelle tilille ei aloitusviestejä ennen PT:n sanaa. Ei kuittausta KK:lle.
+- Komento: zsh /Users/Shared/Claude/julkaisija-tyokalut/kk-rivi.zsh postivahti HETI "viikkokiintiö NN %: tilinvaihto me.com-tilille 98 %:ssa" --syy P-261201-16. Tarkista % joka herätyksellä ja muissakin vuoroissa 94 %:sta alkaen.

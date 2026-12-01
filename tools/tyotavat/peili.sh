@@ -20,6 +20,7 @@ PARIT=(
   "$S/hooks/odottajat-vahti.py|$KOHDE/odottajat-vahti.py"
   "$S/hooks/pt-taulu-muistutus.py|$HOOKS/pt-taulu-muistutus.py"
   "$S/osoitekirja.md|$KOHDE/osoitekirja.md"
+  "$S/luovutukset/siirtoprompti.md|$KOHDE/siirtoprompti.md"
   "$F/keskustelukanava/aloitus.md|$KOHDE/keskustelukanava-aloitus.md"
   "$S/Matkakirja-fable/.claude/settings.local.json|$KOHDE/settings.local.json.malli"
   "$S/proto-3d/tyokalut/natiiviseppa-skriptit/unity-julkaisut.py|$KOHDE/unity-julkaisut.py"
