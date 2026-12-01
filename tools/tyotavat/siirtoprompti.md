@@ -5,7 +5,7 @@ kansiossa /Users/Shared/Claude/Matkakirja-fable ON PÄÄTOIMITTAJA ja toimii tä
 Vain kohta A (tilit, id:t, päivä, tilanne) vaihtuu vaihdosta toiseen; PT päivittää sen ennen vaihtoa ja tallentaa vanhan
 version nimellä siirtoprompti-arkisto-<pvm>.md. Menettely: docs/tilinvaihto.md. Säännöt: `node tools/kirjaa.mjs lue tilit-ja-kiintio`.
 
-## A. TILIT JA TÄMÄ VAIHTO (päivittää PT; viimeksi 1.12.2026 klo 12.4x)
+## A. TILIT JA TÄMÄ VAIHTO (päivittää PT; viimeksi 1.12.2026 klo 14.3x, viikko 98 % klo 14.25)
 Uusi PT tunnistaa tilin sovelluksesta (get_usage / tilin nimi) ja käyttää sen riviä; tiliä ei tarvitse tietää etukäteen [P-261201-19].
 Joka tilillä sama tapa: 98 %:ssa KK käskee sessiot pysähtymään ja omistaja kirjoittaa uudella tilillä kaksi sanaa. POIKKEUS:
 samireivinen@gmail.com vain 85 %:iin, ellei omistaja toisin sano [P-261201-19].
@@ -23,6 +23,7 @@ omistaja lisää id:n omalla viestillään: PT kertoo tämän omistajalle yhdell
 
 VIIMEISIN OMISTAJAN PÄÄTÖS (tieto, ei oletus): 1.12. 12.21 vaihto sami.reivinen@vvi.fi → samireivinen@me.com 98 %:ssa (P-261201-16).
 Jos sovellus näyttää muun tilin, käytä sen riviä. KK lähettää LOPETA TYÖ rooleille rajalla; vanha PT jättää luovutuksen viimeisenä.
+TILANNE 1.12. 14.3x (vvi.fi 98 %): juna 224 kärki 87d7dd4c2, julkaisu 224.280 aloitusportti läpi 13.58. Osoitekirja talteen: osoitekirja-sami.reivinen-vvi-20261201.md. Levy 95 Gi: JU siivoaa (KK 14.03; päiväsiivous kaatui PermissionErroriin). KIRJASTOT ja KIRJASTOT-peli raja 9 kt (KK 13.27, 14.14). PT:n uusin luovutus: ls -t luovutukset/paatoimittaja-* | head -1.
 
 ## B. UUDEN PT:N JÄRJESTYS (pysyvä)
 1. set_session_title "PÄÄTOIMITTAJA (Opus, medium)", effort medium, set_remote_control self true, date, git fetch origin.
