@@ -1038,6 +1038,30 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-37",
+   "nimi": "Ihmiset eivät synny eivätkä häviä ruudulla",
+   "roolit": [
+    "NUI",
+    "NS",
+    "KK"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "1.12.2026",
+     "klo": "10.58",
+     "lahde": "P-261201-10",
+     "sanat": "uudella ipadilla ihmiset syntyvät ja häviävät ruudulla vaikka niin ei koskaan saa tapahtua.",
+     "sha": "2aa370aac2fe993b",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T08:59:27.920Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
