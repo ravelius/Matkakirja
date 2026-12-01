@@ -26,7 +26,8 @@
 | Uuden iPadin ja perus-Macin kävely: syvät nurkat, kiveyksen syvyys, Seinen peili rantaan | PÄÄLLÄ | taso 3: GTAO puolikoko, SSR, parallaksi, peili 0,35 myös lähivedessä (TasoNeljaKuva.cs, ElavaMaa.hlsl) | laatutaso tehokas 2\|3\|4\|auto | 537bf2f0b4 | NS | laatutasot |
 | Kävelyalueilla taivaan valo koko korttelissa: kapeat kadut ja sisäpihat tummempia | PÄÄLLÄ | Macilla laskettu horisonttikartta 1 m, kärjessä, häive 50 m; alueet 3 ja 1 (AlueValo.cs, KatuTaivas.hlsl r. 94) | valo aluevalo 0\|1, oletus 1 | 676e2a2ed3 | VS | kaupungin-valo |
 | Lähitalojen osien oma varjo: syvennysten ja parvekkeiden nurkat tummempia | PÄÄLLÄ | kerran laskettu kärjen väriin kokoajassa, kaikki kaupungit (OsanOmaVarjo.cs, LahiTaloKokoaja.cs r. 300) | valo osavarjo 0\|1, oletus 1 | 676e2a2ed3 | VS | kaupungin-valo |
-| Uuden iPadin ja Macin kävely: talot ja nähtävyydet heijastuvat laseissa ja autoissa | PÄÄLLÄ | tasot 3–4: normaalikuvaan (TaloSyvyys.cs), SSR, kiilto lasille, autoille, pihan kivelle | laatutaso tehokas 2\|3\|4\|auto | 26d2fddb7c | NS | laatutasot |
+| Uuden iPadin ja Macin kävely: talot ja nähtävyydet heijastuvat laseissa ja autoissa | PÄÄLLÄ | tasot 3–4: normaalikuvaan (TaloSyvyys.cs), SSR (raja 0,8: terävä), kiilto lasille (vähintään 0,35), autoille, pihan kivelle | laatutaso tehokas 2\|3\|4\|auto | 54eedac665 | NS | laatutasot |
+| Kävelyalueilla taivaan valo koko korttelissa: kapeat kadut ja sisäpihat tummempia, myös mäessä | PÄÄLLÄ | Macilla laskettu 1 m kartta 27 kävelyalueelle, maa talojen juurista, häive 50 m (AlueValo.cs, KatuTaivas.hlsl r. 97) | valo aluevalo 0\|1, oletus 1 | ef79697511 | VS | kaupungin-valo |
 
 ## Taivas, utu ja kuva
 
@@ -355,6 +356,7 @@
 | Kysymys "Haluatko nähdä kadonneen palatsin?" aina isoisän ja Pulun jälkeen, myös ilman laskua maahan | PÄÄLLÄ | KohtausMaassa.MitenAlkaa (r. 82), KohtausMaassaOhjain.Alkaa (r. 93); data _loppunakyma.maassa.kadonnut | – | 26e5c4dd45 | PK | kadonnut-ihme |
 | Alku- ja saapumislennossa maa pysyy yhtenä pintana (ei välähdystä, ei sinistä suorakaidetta) | PÄÄLLÄ | lajikerros latauskuvan alla, aito maa pois matalalla kierroksella; Kartta/ElavaMaaLento.cs AlkulentoMaa | ElavaMaa.LentoKevennys 1 | 1b624f656f | NS | maa |
 | Uudessa pelissä aloituskaupungin oma isoisän teksti, Pulun Pöllö-sarja ja palatsikysymys; aarreteksti pois | PÄÄLLÄ | Peli/AloitusKaupunginKulku.cs, UI/Pulu/LivianPaljastus.cs, KohtausMaassa.PuluSarjaTulee | AloitusAarre.Kaytossa, oletus false | 2e30bfc55e | PK | – |
+| Pelin alku ei pysähdy: pelin tiedot luetaan taustalla ennen aloitusta | PÄÄLLÄ | Jäsennys taustasäikeessä, aloitus odottaa (Peli/PelinDataJasennys.cs, PeliOhjain.cs r. 633); nostot taustalla (NostoKerros.cs r. 523) | – | 7d3309af3b | PK | latausruutu |
 
 ## Kartta
 
