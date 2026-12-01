@@ -128,6 +128,8 @@
 | Louvren itäpääty Perrault'n kolonnadina: pylväsparit, loggia, palkisto ja kaide, päätykolmio | PÄÄLLÄ | OsaPylvaikko lohkojen kolonnadi, -keski ja -paaty mitoin, OhjelmaKohdePariisiLouvre.cs r. 455 | – | d5932c7503 | NR | nahtavyysmallit |
 | Pylväikkö kirjastossa: pylväät yksin tai pareittain suoran palkiston alla, loggia tai vapaa rivi | PÄÄLLÄ | OsaPylvaikko luvuin pylvaikko.*, OhjelmaKohdeOsatPaviljonki.cs r. 1103; seuraava käyttäjä Palais-Royal (H4) | – | d5932c7503 | NR | nahtavyysmallit |
 | Palais-Royalin pihan pylväiköt: pylväät, palkisto, kaide ja katto; sivuilla takaseinä ovineen | PÄÄLLÄ | OSM-viivat NR6:n OsaPylvaikkona, mitat lohkoista, OhjelmaKohdePylvaikot.cs; talon laatikko KS:n palaan asti | – | 6c09e6025c | NR | nahtavyysmallit |
+| Louvren Cour Carréen pihan sivut: 1. kerroksessa kolmio- ja kaarifrontonit vuorotellen, ylimpänä kaarifrontonit, päätykolmiot | PÄÄLLÄ | sivulohkon mitoin, frontoni.vuorottelu arkista; OhjelmaKohdeOsatPaviljonki.cs r. 715 | – | 99b629a68f | NR | nahtavyysmallit |
+| Louvren matalat kaari-ikkunat yhtenäisinä kaarina (Carrousel'n galleria, puisto, kolonnadin kivijalka) | PÄÄLLÄ | Suippokaari H < W/2 segmenttikaarena, OhjelmaKohdeOsatGootti.cs r. 22 | – | 99b629a68f | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
@@ -314,6 +316,7 @@
 | Katetun käytävän ja pylväikön alla voi kävellä, Péristyle de Chartres kadulta pihalle | PÄÄLLÄ | kattosääntö: alaraja ≥ 2,2 m ei estä, läpikulkuviiva avaa talon, KulkuKartta.cs | kulkukartta katto 0\|1, oletus 1 | 6c09e6025c | NR | kävely |
 | Risteilyaluksen kyyti: nousu kannelle, katse vapaa ja poistuminen yhtenä liikkeenä (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros-osa, KansiKyyti (katse, Pois), PalloKierto.KyytiNousu/KyytiPois | ui kartanelama jokialukset kyyti nouse\|pois\|katse\|tila | 4870829f16 | PK | kyytikierros |
 | Kamera liukuu museossa, taivaalla, ajattelijassa ja dioraamassa ilman hyppyjä; museon siirrot ≤ 12 s | PÄÄLLÄ | KameraKirjoittajan portti, Liikepohja ja kasiala museo.* | – | b5773ff068 | PK | kamera |
+| Laskeutumisen tähtäin ei osoita suljetun rakennuksen sisään vaan liukuu ulos, kaikissa kaupungeissa | PÄÄLLÄ | katettu alue ilman yhteyttä ulos ei ole kuljettavaa maata, KulkuKartta.cs r. 744 | kulkukartta katto 0\|1, oletus 1 | 99b629a68f | NR | kävely |
 
 ## Lento ja saapuminen
 
