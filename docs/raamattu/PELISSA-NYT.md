@@ -291,6 +291,7 @@
 | Valmisautojen maali, kromi ja lasi | PÄÄLLÄ | maali mallin omalla normaalilla, kromi metallina, lasi lukee kadun kuution kummassakin LODissa, myös lasiterassi (KatuHeijastus.hlsl, KalusteLasi.shader) | heijastus 0\|1, oletus 1 | 1416962898 | VS | katuheijastus |
 | Autot pysähtyvät kävelijälle | PÄÄLLÄ | Auto seisoo 8 m ennen kävelijää tai ennen raitoja; reitin seuraava ylitys ±3 s; KavelijaLiikenteessa.cs, KartanElama.Liikenne.Kavelija.cs | – (ei kytkintä) | ecd1603d2 | NUI | autot |
 | Lähimmät autot valmismalleilla (5 mallia, LOD0 ja LOD1, lasin läpi näkyvä ohjaamo, väri kortista) | PÄÄLLÄ | ValmisAutot, KartanElama.ValmisAutot, Resources/valmisautot | – | cd67393c0c | PK | autot |
+| Katukuvan ajoneuvolajit: crossover, mikroauto, jakelu, jäteauto, hälytys, avobussi; osuudet tilastosta | PÄÄLLÄ | Kortin lajit, laatikot ja laji_varit; AutoMittataulu, AutoRakentaja, kärki 20 t | – | 6634e0e8ee | PK | autot |
 
 ## Puut ja kasvit
 
