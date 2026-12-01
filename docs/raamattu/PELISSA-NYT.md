@@ -312,6 +312,7 @@
 | Kamera risteilyaluksen keulakannelle (kehittäjäkomento ja mittari) | KYTKIN | kamera liukuu kannelle ja kulkee aluksen mukana; ruutuaika p50/p95 ja lämpö lokiin; KansiKyyti.cs | ui kartanelama jokialukset kansi [lat lon] [s]\|pois\|tila | b42d75207b | PK | kamera |
 | Katetun käytävän ja pylväikön alla voi kävellä, Péristyle de Chartres kadulta pihalle | PÄÄLLÄ | kattosääntö: alaraja ≥ 2,2 m ei estä, läpikulkuviiva avaa talon, KulkuKartta.cs | kulkukartta katto 0\|1, oletus 1 | 6c09e6025c | NR | kävely |
 | Risteilyaluksen kyyti: nousu kannelle, katse vapaa ja poistuminen yhtenä liikkeenä (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros-osa, KansiKyyti (katse, Pois), PalloKierto.KyytiNousu/KyytiPois | ui kartanelama jokialukset kyyti nouse\|pois\|katse\|tila | 4870829f16 | PK | kyytikierros |
+| Kamera liukuu museossa, taivaalla, ajattelijassa ja dioraamassa ilman hyppyjä; museon siirrot ≤ 12 s | PÄÄLLÄ | KameraKirjoittajan portti, Liikepohja ja kasiala museo.* | – | b5773ff068 | PK | kamera |
 
 ## Lento ja saapuminen
 
