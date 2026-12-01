@@ -238,8 +238,8 @@
 | Metron sisäänkäynti asemansa lajilla, myös maanalaiseksi merkityt suut | PÄÄLLÄ | koodi 9:n muunnelma OSM-tunnisteesta tai asemarivistä; level −1 -suut mukana (51 uutta) | metrolajit 0\|1, oletus 1 | e456603f71 | LAV | kalusteet |
 | Kadunnimikilpi pelin oven ja ajoportin vieressä, katukalusteet irti julkisivuista | PÄÄLLÄ | KilpiOvet.cs, KatuSijoittelija.KilpiPelinAukoista; kalustepaketti julkisivusäännöllä, Pariisi | – | 8e1b3b868 | KS | sijoittelu |
 | Liikkeen ulkohylly (leipomo, kukkakauppa) | PÄÄLLÄ | katuosa-ulkohylly.json, 1–3 moduulia näyteikkunan edessä, liikejulkisivu.json hylly; hyllylaji aina auki (ei kaihdinta) | ui liikkeet, katuosat, oletus 1 | f6028be17 | LAV | kalusteet |
-| Pysäköintiautomaatit | PÄÄLLÄ | katuosa-pysakointiautomaatti.json, KaArkista (OhjelmaKohdeKalusteet.cs); OSM-automaatit | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
-| Lasinkeräysastiat | PÄÄLLÄ | katuosa-lasinkerays.json, KaArkista (OhjelmaKohdeKalusteet.cs) | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
+| Pysäköintiautomaatit | PÄÄLLÄ | KAL1 38/1 → katuosa-pysakointiautomaatti.json, KaArkista (OhjelmaKohdeKalusteet.cs); 727 paikkaa | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | f19265b90 | LAV | kalusteet |
+| Lasinkeräysastiat | PÄÄLLÄ | KAL1 40 → katuosa-lasinkerays.json, KaArkista (OhjelmaKohdeKalusteet.cs); 1182 paikkaa | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | f19265b90 | LAV | kalusteet |
 | Potelet (pallopäiset pollarit) | PÄÄLLÄ | katuosa-pollari.json, kalustelaji 3 pariisi.json-kortista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Valmiit 3D-mallit | PÄÄLLÄ | Resources/valmismallit/katu (Wallace 4 lähintä alle 40 m, Ajattelija), KartanElama.ValmisMallit.cs | ui kartanelama valmismallit 0\|1, oletus 1 | adb3bb13b | LAV | valmismallit |
 | Kadunnimikilpi piirretyssä seinässä ovien, porttien ja liikkeiden ohi | PÄÄLLÄ | KilpiOvet.cs, SeinaKysely.cs, KatuSijoittelija.KilpiPelinAukoista | – | cba7e1e81 | KS | sijoittelu |
