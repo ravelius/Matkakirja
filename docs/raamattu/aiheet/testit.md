@@ -3,7 +3,7 @@
 TAVOITE: Kone tarkistaa muutokset ennen junaa.
 
 SÄÄNNÖT:
-1. Junaan vain automaattiset testit ja virheetön käännös. Metal-variantit varjostinmuutoksen jälkeen ja ennen TF:ää; pieni virhe seuraavaan junaan. [R-9.1] [R-9.2]
+1. Junaan vain virheetön käännös; testit kerralla JU:lla julkaisun alkaessa (S-42). [P-261201-25] Metal-variantit varjostinmuutoksen jälkeen ja ennen TF:ää; pieni virhe seuraavaan junaan. [R-9.1] [R-9.2]
 2. Koneen valvottava sääntö kirjataan testiksi; työkalun alkukommentti = käyttöohje. [R-13.50]
 3. Simu vain uudelle tekniikalle (varjostin, valo, ohjaus, kosketus, laite, suorituskyky, muisti, käännösputki), pyydettyihin kuviin ja TF:n laitekierrokseen; muuten testit ja Mac-esikatselu. [R-9.11] [R-9.3]
 4. Laitteella ajetaan vain KK:n nimeämä valmis kokonaisuus; kokeita ei mitata. Laitemittaus ja -kuvat eivät ole junan ehto. Jono: kehitysajot (KEHITYS) ensin, sitten omistajan pyytämät kuvat; Tarkistusajot (julkaistun työn kuvat ja varmistukset) isolla iPadilla jokaisen julkaisun jälkeen asennussivun käännöksestä, kohteet erän KOHTA-riveistä; Macilla yöllä uusimman julkaisun Mac-kierros ja muut ajot. Vartija: julkaisun iPad-koukku ja ajoportin esto (JU); erä-ajo lämpimässä editorissa. [R-12.26] [R-2.209] [P-261114-6] [P-261114-8] [P-261114-15] [P-261116-14] [P-261116-26] [P-261116-27] [P-261117-83] [P-261118-7] [P-261123-57] [P-261123-58] [P-261123-62] [P-261124-23]
@@ -14,7 +14,7 @@ SÄÄNNÖT:
 9. Mittaus kuitataan avatusta raportista; muistiajo todistaa vain, jos loki näyttää korjatun haaran ja kaatumisehdon; kaatunut sarja toistetaan lyhentämättä. [R-9.6] [P-261112-8]
 10. Laiteajo alkaa nimetystä aloituksesta (ei intro) ja päättyy riviin OK/VIKA. [R-9.13]
 11. ENNEN-kuva-ajoja ei ole; esto ajo- ja tehtäväportissa. [P-261120-20]
-12. Mac-ajojen ja testipaikkojen määrä koneen muistista (JU), ei kellosta; kehitysajot heti, tarkistusajot yöllä. Palautuksessa aluetestit (testisarja.sh alue); koko sarja (testivuoro.sh) JU:lla ennen linkkiä ja yöllä; työpuissa esto. [P-261125-30] [P-261125-13] [P-261125-17] [P-261130-32]
+12. Mac-ajojen ja testipaikkojen määrä koneen muistista (JU), ei kellosta; kehitysajot heti, tarkistusajot yöllä. Palautuksessa ei testejä; koko sarja (testivuoro.sh) JU:lla; työpuissa esto. [P-261125-30] [P-261125-13] [P-261125-17] [P-261130-32]
 13. Ajo tilataan pienimmällä tasolla, joka vastaa kysymykseen (T1 toiminta, T2 liike, T3 ulkoasu, T4 omistajalle); nopeusvartijan rajat ovat estoja, eivät varoituksia. [P-261124-18] [P-261124-19]
 
 EI VIKA:
