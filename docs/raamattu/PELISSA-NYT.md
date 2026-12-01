@@ -29,7 +29,7 @@
 | Uuden iPadin ja Macin kävely: talot ja nähtävyydet heijastuvat laseissa ja autoissa | PÄÄLLÄ | tasot 3–4: normaalikuvaan (TaloSyvyys.cs), SSR (raja 0,8: terävä), kiilto lasille (vähintään 0,35), autoille, pihan kivelle | laatutaso tehokas 2\|3\|4\|auto | 54eedac665 | NS | laatutasot |
 | Kävelyalueilla taivaan valo koko korttelissa: kapeat kadut ja sisäpihat tummempia, myös mäessä | PÄÄLLÄ | Macilla laskettu 1 m kartta 27 kävelyalueelle, maa talojen juurista, häive 50 m (AlueValo.cs, KatuTaivas.hlsl r. 97) | valo aluevalo 0\|1, oletus 1 | 9af11a41d2 | VS | kaupungin-valo |
 | Uuden iPadin ja Macin kävely: talot heijastuvat laseissa ja autoissa, pehmeä ympäristövarjo | PÄÄLLÄ | tasot 3–4: SSR (TasoNeljaKuva), GTAO-koonti muille kuin maalle (GtaoKoonti.cs) | laatutaso tehokas 2\|3\|4\|auto | 6a7cadd61 | NS | laatutasot |
-| Latvusten valoläikät kadulla puiden alla | PÄÄLLÄ | maassa, rungoissa, kalusteissa, ihmisissä ja seinissä, lehvästön läpivalo: latvuskartta ja katuvarjo (KatuVarjo.hlsl, Puukone.shader) | katuvarjo latvus 0\|1\|auto, oletus auto (tasot 2–4) | dfb32930a7 | VS | kaupungin-valo |
+| Latvusten valoläikät kadulla puiden alla | PÄÄLLÄ | maassa, rungoissa, kalusteissa, ihmisissä, seinissä; lehvästön läpivalo: latvuskartta, joka puu (KatuVarjo.hlsl, Puukone.shader) | katuvarjo latvus 0\|1\|auto, oletus auto (tasot 2–4) | 6f14205254 | VS | kaupungin-valo |
 
 ## Taivas, utu ja kuva
 
@@ -151,6 +151,7 @@
 | Pariisin kuusi uutta nähtävyyttä | PÄÄLLÄ | OhjelmaKohteet.PariisiUudet.cs, OhjelmaKohdePariisi*.cs; OsaKierrepylvas; ei sisätiloja eikä aseman halleja | ohjelmakohteet, oletus 1 | 1a02795a48 | NR | nahtavyysmallit |
 | Saint-Eustachen, Saint-Sulpicen, Sainte-Chapellen ja Notre-Damen lyhdyt, kappelien katot ja tornihuiput umpinaisina | PÄÄLLÄ | Pyora-profiilit jatkuvat samasta säteestä; PyoraSaumaTestit | – | 88b4e45b47 | NR | nahtavyysmallit |
 | Fontaine Saint-Michelin suihkulähde tarkkana skannauksena | PÄÄLLÄ | Resources/valmismallit/nahtavyydet, LOD0 alle 25 m, näkyy 600 m; Place Saint-Michel | ui kartanelama valmismallit 0\|1, oletus 1 | ec28026779 | NR | valmismallit |
+| Isot seinät valossa: leivottu itsevarjo vaalenee näkyvän varjon mukaan, Hôtel de Villen valumat listojen alla | PÄÄLLÄ | OhjelmaKohdeItsevarjo.VaaleneIsot, HvValumanLahde (OhjelmaKohdeGeometria.cs) | valo nd 3 | 4372e707d | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
@@ -325,7 +326,7 @@
 | Puistojen leikatut puurivit | PÄÄLLÄ | Ruudukkopuut leikattuina; kadun varsi ja keskikaista vapaina, sukulistaa ei vaadita; PuuHoito.cs, KartanElama.PuuHoito.cs | ui kartanelama puukone hoito-1\|hoito-0, oletus 1 | 5de47a11a | NUI | puukone |
 | Pariisin puulajit lajikorteista | PÄÄLLÄ | 24 lajikorttia (15 uutta, 22 sukua + paju), rantapuu kupu; puut/lajit/, PuukoneKirjasto.cs, Lehtiarkki.cs | ui kartanelama puukone 1\|0, oletus 1 | 92936460e | NUI | puukone |
 | Pensaat ja pensasaidat lajeittain | PÄÄLLÄ | Leikatut aidan osat 5 lajista 60 m:n sisällä (laji viivalle, lyhyt suljettu 0,5 m reunus), pensaikot laikkuina; PensasLajit.cs | ui kartanelama puukone 1\|0, oletus 1 | cf1ac617c | NUI | puukone |
-| Lähipuiden lehvästö iPadilla | PÄÄLLÄ | Puukoneen väri jonossa 3090 talojen, taivaan ja mallien jälkeen, yksi hylkäys; Puukone.shader | ui kartanelama puukone 1\|0, oletus 1 | 347d6650a | NUI | puukone |
+| Lähipuiden lehvästö iPadilla | PÄÄLLÄ | Puukoneen väri jonossa 3090, yksi hylkäys; lähi- ja keskitason lehtikortti 1–6 kertaa, kopion koko muunnelmittain (LatvusTiheys, PkKopio); Puukone.shader | ui kartanelama puukone 1\|0, oletus 1 | abe3c038c | NUI | puukone |
 
 ## Kävely ja kamera
 
