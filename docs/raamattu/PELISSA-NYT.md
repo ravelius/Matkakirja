@@ -120,6 +120,8 @@
 | Louvren pihan kolme sivua ja Rivolin puoli kolmiulotteisina: arkadit, syvät ikkunat frontonein, kaiteet | PÄÄLLÄ | samat julkisivuosat sivulohkon mitoin; OhjelmaKohdePariisiLouvre.cs r. 352–363 | – | 0522d43420 | NR | nahtavyysmallit |
 | Orsay, Louvre ja Sainte-Chapelle kirjaston kivellä, liuske- ja sinkkikatot, pölyinen lasi | PÄÄLLÄ | kohdetunniste pintalajissa; KirjastoPinnat OhjelmaKohdePariisiOpera.cs r. 184, OhjelmaKohde.shader KohdeKivi, KohdePinta | pinnat sillat, oletus 1 | 5d27a0a6f8 | NR | nahtavyysmallit |
 | Louvren ulkokehä kadulta: Flore, Grande Galerie porttikaarineen, Rivolin siipi ja Marsan kolmiulotteisina | PÄÄLLÄ | pihan julkisivuosat sivulohkon mitoin, kaksi omaa verkkoa; OhjelmaKohdePariisiLouvre.cs r. 348–383 | – | 0619aeb845 | NR | nahtavyysmallit |
+| Louvren Cour Carréen pihan neljä sivua ikkunajulkisivuina, keskellä päätykolmiot, Horlogen pihan puoli | PÄÄLLÄ | pihan julkisivuosat sivulohkon mitoin, oma verkko; OhjelmaKohdePariisiLouvre.cs r. 352–441 | – | a63931a03a | NR | nahtavyysmallit |
+| Sainte-Chapellen ikkunat lasimaalauksina, ruusu säteittäisenä | PÄÄLLÄ | kortin lasimaalaus-sävy (laji 23), ruusulle kärkikohtainen pinta; OhjelmaKohdePariisiSainteChapelle.cs r. 28–125 | – | a63931a03a | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
