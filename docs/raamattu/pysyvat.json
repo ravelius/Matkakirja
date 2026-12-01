@@ -1142,6 +1142,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-41",
+   "nimi": "Julkaise ensin, korjaa sitten",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "1.12.2026",
+     "klo": "13.19",
+     "lahde": "P-261201-23",
+     "sanat": "idea on että opitaan tekemään koodi suoraan mahdollisimman hyvin ja koska peli ei ole vielä kenenkään pelattavissa, ei haittaa vaikka virheitä pääsee peliin. tämä nykyinen systeemi on oleellisesti nopeampi mikä on kaikkein tärkeintä. työtä on todella suuri määrä ja siksi uuden koodin kirjoittaminen on etusijalla. virheet korjataan sitten seuraavalla kierroksella uusien töiden ohessa. uudet korjaukset voidaan sitten ajaa kootusti yhdellä kertaa ipadilla kuten nyt tehdään myös jatkossa. mutta aina siis julkaistaan suoraan ensin ja vasta sitten korjataan.",
+     "sha": "f075daa7810b501c",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T11:19:42.743Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
