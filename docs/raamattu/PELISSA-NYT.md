@@ -147,6 +147,7 @@
 | Nähtävyyksien kulta, pronssi, kupari ja lyijy kuluneina metalleina | PÄÄLLÄ | OhjelmaKohde.shader AinePinta 5, 8–10; taso 4: kullan ja pronssin SSR-paino | – | 1e8b91595b | VS | aineet |
 | Orsay, Louvre ja Sainte-Chapelle + 20 muuta (korvaa rivit + 12 ja + 14 muuta): kiven laikut, katot, pölyinen lasi | PÄÄLLÄ | KirjastoPintaKohteet; Sacré-Cœur ilman valumia, Montparnassen lasi ennallaan, ei Concorde | pinnat sillat, oletus 1 | 97fae9333d | NR | nahtavyysmallit |
 | Pont de Bir-Hakeim ja Montmartren köysirata | PÄÄLLÄ | OhjelmaKohteet KaikkiKohteet; BirHakeim ja Koysirata, rataosat OhjelmaKohdeOsatRata.cs; ei kävelyä sillalla, ei vaunujen liikettä, ei veistoksia | ohjelmakohteet, oletus 1 | c70b790033 | NR | nahtavyysmallit |
+| Pariisin kuusi uutta nähtävyyttä | PÄÄLLÄ | OhjelmaKohteet.PariisiUudet.cs, OhjelmaKohdePariisi*.cs; OsaKierrepylvas; ei sisätiloja eikä aseman halleja | ohjelmakohteet, oletus 1 | 1a02795a48 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
