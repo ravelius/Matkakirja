@@ -6,7 +6,7 @@ SÄÄNNÖT:
 1. Omistajalla on useita Claude-tilejä vuorotellen; yksi kestää noin kolme päivää, päätilillä myös omistajan muuta käyttöä. [P-261110-10] [P-261128-21] [P-261128-25] Joka tilillä sama tapa: 98 %:ssa kaikki sessiot lopettavat ja tili vaihdetaan; tiliä ei tarvitse tietää etukäteen. [P-261130-11] [P-261201-16]
 2. Viikko- tai 5 h raja ei hidasta, laske tasoa eikä rajaa työtä. Kulutus pienenee tehostamalla: ei tiedoksi-kopioita eikä välitysviestejä. [P-261111-11] [P-261125-12]
 3. Vaihtoa ei valmistella eikä rooleja luovuteta ennen rajaa; raja ei hidasta työtä. Poikkeus: samireivinen@gmail.com vain 85 %:iin, ellei omistaja toisin sano. [P-261113-15] [P-261118-1] [P-261118-3] [P-261201-19]
-4. Omistaja kertoo uudella tilillä PT-sessiolle kahdella sanalla, että tili vaihtui; ohje kiinteässä luovutukset/siirtoprompti.md:ssä (kaikki tilit). Ei kirjautumisohjeita eikä komentorivin kirjautumispyyntöä. Valmis PT antaa projektin aloitusohjeen. [R-12.23] [P-261128-26] [P-261201-17] [P-261201-18]
+4. Omistaja kertoo uudella tilillä PT-sessiolle kahdella sanalla, että tili vaihtui; ohje kiinteässä luovutukset/siirtoprompti.md:ssä (kaikki tilit). Ei kirjautumisohjeita eikä komentorivin kirjautumispyyntöä. Valmis PT antaa projektin aloitusohjeen. [R-12.23] [P-261128-26] [P-261201-17] [P-261201-18] [P-261201-20] [P-261201-21]
 5. Uuden tilin käyttöraja kysytään vain tilinvaihdossa, ei nollauksessa eikä tiedon korjauksessa. [R-12.21]
 6. Vanhat sessiot jatkavat nollattuina samoilla tunnuksilla; muuten uudet luodaan ja vanhat arkistoidaan kysymättä. [R-12.23]
 7. Sallinnat ja hookit palautetaan, avaimia ei kysytä omistajalta, ja tilin yli siirtyvät vain Raamattuun kirjatut luvat. Vaihto kirjataan lokiin. [R-12.23] [P-261117-59]
