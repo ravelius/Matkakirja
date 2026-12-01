@@ -133,6 +133,7 @@
 | Palais-Royalin pihan pylväiköt: pylväät, palkisto, kaide ja katto; sivuilla takaseinä ovineen | PÄÄLLÄ | OSM-viivat NR6:n OsaPylvaikkona, mitat lohkoista, OhjelmaKohdePylvaikot.cs; talon laatikko KS:n palaan asti | – | 6c09e6025c | NR | nahtavyysmallit |
 | Louvren Cour Carréen pihan sivut: 1. kerroksessa kolmio- ja kaarifrontonit vuorotellen, ylimpänä kaarifrontonit, päätykolmiot | PÄÄLLÄ | sivulohkon mitoin, frontoni.vuorottelu arkista; OhjelmaKohdeOsatPaviljonki.cs r. 715 | – | 99b629a68f | NR | nahtavyysmallit |
 | Louvren matalat kaari-ikkunat yhtenäisinä kaarina (Carrousel'n galleria, puisto, kolonnadin kivijalka) | PÄÄLLÄ | Suippokaari H < W/2 segmenttikaarena, OhjelmaKohdeOsatGootti.cs r. 22 | – | 99b629a68f | NR | nahtavyysmallit |
+| Riemukaari kirjaston kalkkikivellä: lohkojen rae, laikut ja valumat listojen alla; veistokset, kohokuvat ja friisi ennallaan | PÄÄLLÄ | KirjastoPinnat-kääre, OhjelmaKohdePariisiEtoile.cs r. 55 | pinnat sillat, oletus 1 | 1ecbd5f2c6 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
