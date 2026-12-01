@@ -1086,6 +1086,29 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-39",
+   "nimi": "lyhyt sama siirtoprompti",
+   "roolit": [
+    "PT",
+    "KK"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "1.12.2026",
+     "klo": "12.22",
+     "lahde": "P-261201-17",
+     "sanat": "voiko prompti olla jatkossa aina mahdollisimman lyhyt ja periaatteessa sama?",
+     "sha": "61d44096f7e272bc",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-01T10:22:34.457Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }

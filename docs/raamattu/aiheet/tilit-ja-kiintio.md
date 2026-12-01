@@ -1,9 +1,9 @@
-# tilit-ja-kiintio · vastuu PT · tarkistettu 28.11.2026
+# tilit-ja-kiintio · vastuu PT · tarkistettu 1.12.2026
 
 TAVOITE: Peli etenee täyttä vauhtia joka päivä: kiintiö ei hidasta työtä, eikä tilin vaihto katkaise sitä. Jokainen rooli tekee työnsä kevyimmällä riittävällä mallilla, joten kiintiö riittää pidemmälle.
 
 SÄÄNNÖT:
-1. Omistajalla on kolme Claude-tiliä, joita käytetään vuorotellen; yksi tili kestää noin kolme päivää. Päätilillä on myös omistajan muuta käyttöä. [P-261110-10] Neljäs tili samireivinen@me.com [P-261128-21] [P-261128-25]: siitä sami.reivinen@vvi.fi:lle 98 %:ssa, kaikki sessiot lopettavat silloin. [P-261130-11]
+1. Omistajalla on kolme Claude-tiliä, joita käytetään vuorotellen; yksi tili kestää noin kolme päivää. Päätilillä on myös omistajan muuta käyttöä. [P-261110-10] Neljäs tili samireivinen@me.com [P-261128-21] [P-261128-25]: sen ja sami.reivinen@vvi.fi:n välillä vaihdetaan 98 %:ssa, kaikki sessiot lopettavat. [P-261130-11] [P-261201-16]
 2. Viikko- tai 5 h raja ei hidasta, laske tasoa eikä rajaa työtä. Kulutus pienenee tehostamalla: ei tiedoksi-kopioita eikä välitysviestejä. [P-261111-11] [P-261125-12]
 3. Tili käytetään 100 %:iin, kun omistajalla on sille reset; vaihtoa ei valmistella eikä rooleja luovuteta 90 %:ssa, vaan 99 %:ssa KK antaa omistajalle yhden rivin. [P-261113-15] Päätilin resetin jälkeen raja 92 % ei pysäytä: roolit jatkavat samalla tilillä, ja 99 %:ssa KK saa rivin, jos reset ei vielä näy. [P-261118-1] [P-261118-3]
 4. Tilin vaihtaa omistaja antamalla uuden tilin PT:lle siirtopromptin. Ei kirjautumisohjeita eikä komentorivin kirjautumispyyntöä. Valmis PT antaa projektin aloitusohjeen. [R-12.23] [P-261128-26]
@@ -11,7 +11,7 @@ SÄÄNNÖT:
 6. Vanhat sessiot jatkavat nollattuina samoilla tunnuksilla; muuten uudet luodaan ja vanhat arkistoidaan kysymättä. [R-12.23]
 7. Sallinnat ja hookit palautetaan, avaimia ei kysytä omistajalta, ja tilin yli siirtyvät vain Raamattuun kirjatut luvat. Vaihto kirjataan lokiin. [R-12.23] [P-261117-59]
 8. Vaihto on valmis vasta, kun tarkistus on puhdas ja ohjeiden koe läpi; silloin KK saa yhden rivin. [R-12.23]
-9. Koodaavat Opus-roolit ja Lavastaja ajetaan high-tasolla; Julkaisija ja PT medium. Postivahti, Sisältökirjuri, Laitetestaaja ja Äänittäjä ajetaan Sonnetilla. [R-7.9] [R-7.4] [P-261123-67]
+9. Koodaavat Opus-roolit ja Lavastaja highilla; Julkaisija ja PT medium. Postivahti, Sisältökirjuri, Laitetestaaja ja Äänittäjä Sonnetilla. [R-7.9] [R-7.4] [P-261123-67]
 10. Max vain uuden kokonaisuuden suunnitteluun ja juurisyyhyn, johon yksi yritys ei riittänyt; toteutus highilla. Julkaisija high vain CI-vian ajan. [R-7.9]
 11. KK:n mallin ja tason valitsee omistaja; taso säilyy nollausten yli. [P-261111-12] [P-261116-17]
 12. Lisäosat ovat apuna, Raamattu ja koodin tyyli voittavat. Unityn komentorivi vain Natiivisepän kautta; uusia lisäosia ja pilvisessioita vain omistajan päätöksellä. [R-7.13]
