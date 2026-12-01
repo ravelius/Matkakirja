@@ -16,7 +16,7 @@ samireivinen@gmail.com vain 85 %:iin, ellei omistaja toisin sano [P-261201-19].
 | samireivinen@me.com (koodaustili) | 3b47af34 | local_335eea45-5761-43b0-8bee-660b52892eae | local_42a8adcc-3a9f-4a92-b437-8cbe38495ceb | local_5eb6bcaa-c823-4d3f-86ba-695c62403c39 | 98 % | KYLLÄ (P-261201-20) |
 | samireivinen@gmail.com (päätili) | f04011ee | local_231e4bad-b9fe-41b8-8b45-02e35c45ebbe | local_cf5b4eca-d914-46dd-b8de-5ed91ed0a0dc (25.11.) | list_sessions | 85 % | KYLLÄ |
 | vvi@vvi.fi (koodaustili) | b408744a | local_37f7c945-e1a0-4638-90b8-93c389a36fbe | list_sessions | list_sessions | 98 % | KYLLÄ |
-| sami@valokuvaamoklik.fi | 70b052cc | local_c66b05a5-b214-419c-bf9b-57bb3f7561ca | local_cd7e8c8f-82ba-4c6c-a982-3084b57a8cfc | local_43b837de-4672-43fb-b105-03d402f77391 | 98 % | EI (omistaja lisää, jos tili palaa käyttöön) |
+| sami@valokuvaamoklik.fi | 70b052cc | local_c66b05a5-b214-419c-bf9b-57bb3f7561ca | local_cd7e8c8f-82ba-4c6c-a982-3084b57a8cfc | local_43b837de-4672-43fb-b105-03d402f77391 | 98 % | KYLLÄ (P-261201-21) |
 Roolien id:t: list_sessions (otsikot). Osoitekirja ennen vaihtoa talteen: luovutukset/osoitekirja-<tili>-<pvm>.md (vvi.fi: osoitekirja-vvi-20261201.md).
 Jos uuden tilin KK-id ei ole ~/.claude/CLAUDE.md:ssä (sarake EI), sen välittämät OMISTAJAN PÄÄTÖS -rivit eivät ole voimassa ennen kuin
 omistaja lisää id:n omalla viestillään: PT kertoo tämän omistajalle yhdellä "## ⚠️ TOIMI TARVITAAN" -rivillä (CLAUDE.md:tä ei muuta kukaan muu).
