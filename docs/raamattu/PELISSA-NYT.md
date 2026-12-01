@@ -341,6 +341,7 @@
 | Kaupungin nimi ja slogan tulevat ruudulle tökkimättä | PÄÄLLÄ | Kirjainten tulon aikana rakentajat ja taustan haut tauolla, keruu odottaa; LatausTahti.cs, EsittelyTekstit.cs | – | d750d6617b | NUI | – |
 | Pulun kommentti kuuluu heti isoisän tarinan jälkeen, myös ilmassa | PÄÄLLÄ | Pulun vuoro ennen kysymyslappua; väli isoisän luennan lopusta enintään 1,0 s; KohtausMaassa.cs, Saapumisesitys.cs | – | cb76848508 | NUI | – |
 | Alku- ja saapumislento kulkevat tasaisella kellolla: pitkä ruutu ei heitä kameraa eteenpäin | PÄÄLLÄ | LentoKelloPaatos: tahti ruutuajoista, velka takaisin ≤ 1,15 × tahti, katto 1 s; PalloKierto.Etene | – | 7f6f799c3a | PK | kamera |
+| Alku- ja saapumislento kulkevat tasaisessa tahdissa (30 tai 60 kuvaa/s laitteen mukaan) | PÄÄLLÄ | lentotahti.json tasoittain; Kartta/LentoTahdistus.cs, CesiumAB.cs (ms-katto) | LentoTahdistus.Tila 1 | 9450203661 | NS | muistin-siivous |
 
 ## Kartta
 
