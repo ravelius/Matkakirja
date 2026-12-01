@@ -123,6 +123,8 @@
 | Louvren ulkokehä kadulta: Flore, Grande Galerie porttikaarineen, Rivolin siipi ja Marsan kolmiulotteisina | PÄÄLLÄ | pihan julkisivuosat sivulohkon mitoin, kaksi omaa verkkoa; OhjelmaKohdePariisiLouvre.cs r. 348–383 | – | 0619aeb845 | NR | nahtavyysmallit |
 | Louvren Cour Carréen pihan neljä sivua ikkunajulkisivuina, keskellä päätykolmiot, Horlogen pihan puoli | PÄÄLLÄ | pihan julkisivuosat sivulohkon mitoin, oma verkko; OhjelmaKohdePariisiLouvre.cs r. 352–441 | – | a63931a03a | NR | nahtavyysmallit |
 | Sainte-Chapellen ikkunat lasimaalauksina, ruusu säteittäisenä | PÄÄLLÄ | kortin lasimaalaus-sävy (laji 23), ruusulle kärkikohtainen pinta; OhjelmaKohdePariisiSainteChapelle.cs r. 28–125 | – | a63931a03a | NR | nahtavyysmallit |
+| Louvren itäpääty Perrault'n kolonnadina: pylväsparit, loggia, palkisto ja kaide, päätykolmio | PÄÄLLÄ | OsaPylvaikko lohkojen kolonnadi, -keski ja -paaty mitoin, OhjelmaKohdePariisiLouvre.cs r. 455 | – | d5932c7503 | NR | nahtavyysmallit |
+| Pylväikkö kirjastossa: pylväät yksin tai pareittain suoran palkiston alla, loggia tai vapaa rivi | PÄÄLLÄ | OsaPylvaikko luvuin pylvaikko.*, OhjelmaKohdeOsatPaviljonki.cs r. 1103; seuraava käyttäjä Palais-Royal (H4) | – | d5932c7503 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
