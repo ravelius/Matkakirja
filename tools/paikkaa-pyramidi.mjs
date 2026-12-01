@@ -63,6 +63,7 @@ import {
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { avaaChromium } from './selain.mjs';
+import { vaadiKopioLupa } from './kopiovahti.mjs';
 
 const argv = process.argv.slice(2);
 const tila = argv[0];
@@ -75,7 +76,8 @@ const lippu = (nimi) => argv.includes(`--${nimi}`);
 const KAYTTO = `Käyttö:
   node tools/paikkaa-pyramidi.mjs suunnittele --luettelo <polku|-> \\
        --lahdeversio <versio> --versio <uusi versio> --alue lon0,lat0,lon1,lat1 \\
-       [--nostoversio <versio>] [--salli-eri-luettelo] [--ulos <tiedosto>]
+       [--nostoversio <versio>] [--salli-eri-luettelo] [--ulos <tiedosto>] [--omistajan-lupa P-…]
+       (paikkaus kopioi ämpärin sisällä: vain omistajan luvalla, --omistajan-lupa tai KOPIOVAHTI_LUPA)
   node tools/paikkaa-pyramidi.mjs vertaa --lahde <kansio|s3-listaus.json> \\
        --paikattu <kansio|s3-listaus.json> --lista <laatat.json>
        (listaus = aws s3api list-objects-v2 -tuloste; vertailu tehdään
@@ -210,8 +212,28 @@ function suunnittele() {
     NOSTOVERSIO: nostoversio,
   };
 
+  /*
+   * KOPIOVAHTI (S-34, P-261130-17; Tarkastaja ks-71fbf14f8 K3). Paikkaus (--alue) kopioi lähdeversion muuttumattomat
+   * laatat uuteen versiopolkuun ämpärin sisällä, joten suunnitelma pysähtyy tähän ilman omistajan lupaa
+   * (--omistajan-lupa P-… tai KOPIOVAHTI_LUPA, päätöslokista). Delta (--delta) ei kopioi: luettelon delta.perus osoittaa
+   * muuttumattomat perussarjaan (generoi-laattapyramidi --delta-lahde-luettelo, tools/vie-delta.mjs ketjuDelta).
+   */
+  const lupa = valitsin('omistajan-lupa') ?? (process.env.KOPIOVAHTI_LUPA || null);
+  if (alue) {
+    try {
+      vaadiKopioLupa({
+        lahde: `s3://<ampari>/julisteet/pyramidi/${lahdeversio}/`,
+        kohde: `s3://<ampari>/julisteet/pyramidi/${versio}/`,
+        lupa,
+      });
+    } catch (e) {
+      kuole(e.message);
+    }
+  }
+
   console.log('PAIKKAUSSUUNNITELMA');
-  console.log(`  lähdeversio     ${lahdeversio}  (kopioidaan ämpärin sisällä)`);
+  console.log(`  lähdeversio     ${lahdeversio}  `
+    + (alue ? `(kopioidaan ämpärin sisällä, omistajan lupa ${lupa})` : '(perussarja: muuttumattomat luetaan sieltä, ei kopiota)'));
   console.log(`  uusi versio     ${versio}`);
   if (alue) console.log(`  alue            lon ${lon0}..${lon1} lat ${lat0}..${lat1}`);
   else console.log(`  delta           ${delta}: piirretään laatat, joissa on ${delta === 'meri' ? 'vettä' : 'maata'} (tools/delta-luokitin.mjs)`);

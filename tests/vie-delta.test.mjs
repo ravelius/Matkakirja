@@ -132,26 +132,26 @@ test('pallon viennin kuiva-ajo ilman verkkoa: kirjoituksia = muuttuneet + 1, äm
   assert.equal(existsSync(join(lav, '2', '0', '0.jpg')), false);
 });
 
-// Maaston päällys (KK:N PÄÄTÖS 1.12. 01.27): KKPAALLYS2:n koekerros = Pariisin z13–15 (53) + esivanhemmat (15).
+// Maaston päällys (KK:N PÄÄTÖS 1.12. 01.27): KKPAALLYS2:n koekerros = yhden alueen z13–15 (53) + esivanhemmat (15).
 function maastoLaatat() {
   const ulos = [];
   const alue = (z, x0, x1, y0, y1) => { for (let x = x0; x <= x1; x += 1) for (let y = y0; y <= y1; y += 1) ulos.push(`${z}/${x}/${y}`); };
   alue(13, 8297, 8299, 6320, 6321); alue(14, 16595, 16598, 12640, 12642); alue(15, 33191, 33197, 25281, 25285);
   return ulos;
 }
-const PERUS_LAYER = { tilejson: '2.1.0', format: 'quantized-mesh-1.0', scheme: 'tms', tiles: ['{z}/{x}/{y}.terrain?v=2026-11-14-lontoo'],
+const PERUS_LAYER = { tilejson: '2.1.0', format: 'quantized-mesh-1.0', scheme: 'tms', tiles: ['{z}/{x}/{y}.terrain?v=2026-01-01-perus'],
   minzoom: 0, maxzoom: 15, available: [[{ startX: 0, startY: 0, endX: 1, endY: 0 }]], extensions: ['octvertexnormals'] };
 
 test('maaston päällys täydestä sarjasta: muuttuneet + esivanhemmat (KKPAALLYS2: 53 + 15), parentUrl perussarjaan', () => {
   const m = maastoLaatat();
   assert.equal(m.length, 53);
-  const p = maastoPaallys({ lahdeNimi: '2026-11-14-lontoo', lahdeLayer: PERUS_LAYER, muuttuneet: m, uusiNimi: 'V1' });
-  assert.equal(p.perus, '2026-11-14-lontoo');
+  const p = maastoPaallys({ lahdeNimi: '2026-01-01-perus', lahdeLayer: PERUS_LAYER, muuttuneet: m, uusiNimi: 'V1' });
+  assert.equal(p.perus, '2026-01-01-perus');
   assert.equal(p.esivanhemmat.length, 15);
   for (const k of ['0/0/0', '0/1/0', '11/2074/1580', '12/4148/3160', '12/4149/3160']) assert.ok(p.esivanhemmat.includes(k), k);
   assert.equal(p.kirjoituksia, 53 + 15 + 1);
   assert.equal(p.kopioita, 0);
-  assert.equal(p.layer.parentUrl, '../2026-11-14-lontoo/');
+  assert.equal(p.layer.parentUrl, '../2026-01-01-perus/');
   assert.deepEqual(p.layer.tiles, ['{z}/{x}/{y}.terrain?v=V1']);
   assert.deepEqual(p.layer.available[0], [{ startX: 0, startY: 0, endX: 1, endY: 0 }]);
   assert.deepEqual(p.layer.available[13], [{ startX: 8297, startY: 6320, endX: 8299, endY: 6320 }, { startX: 8297, startY: 6321, endX: 8299, endY: 6321 }]);
@@ -160,15 +160,15 @@ test('maaston päällys täydestä sarjasta: muuttuneet + esivanhemmat (KKPAALLY
 });
 
 test('toinen peräkkäinen maastopäällys: parentUrl = perussarja (syvyys 1), edellisen päällyksen laatat peritään', () => {
-  const v1 = maastoPaallys({ lahdeNimi: '2026-11-14-lontoo', lahdeLayer: PERUS_LAYER, muuttuneet: maastoLaatat(), uusiNimi: 'V1' });
+  const v1 = maastoPaallys({ lahdeNimi: '2026-01-01-perus', lahdeLayer: PERUS_LAYER, muuttuneet: maastoLaatat(), uusiNimi: 'V1' });
   const v2 = maastoPaallys({ lahdeNimi: 'V1', lahdeLayer: v1.layer, muuttuneet: ['13/8297/6320', '15/40000/20000'], uusiNimi: 'V2' });
-  assert.equal(v2.perus, '2026-11-14-lontoo');
-  assert.equal(v2.layer.parentUrl, '../2026-11-14-lontoo/');
+  assert.equal(v2.perus, '2026-01-01-perus');
+  assert.equal(v2.layer.parentUrl, '../2026-01-01-perus/');
   assert.equal(v2.levylta.length, 2);
   assert.equal(v2.perityt.length, 52, 'V1:n 53 omaa, joista 13/8297/6320 piirrettiin uudelleen');
   assert.equal(v2.layer.matkakirjaDelta.muuttuneet.length, 54);
   assert.equal(v2.kirjoituksia, 54 + v2.esivanhemmat.length + 1);
-  assert.throws(() => maastoPaallys({ lahdeNimi: 'V1', lahdeLayer: v1.layer, muuttuneet: [], uusiNimi: '2026-11-14-lontoo' }), /sama kuin uusi/);
+  assert.throws(() => maastoPaallys({ lahdeNimi: 'V1', lahdeLayer: v1.layer, muuttuneet: [], uusiNimi: '2026-01-01-perus' }), /sama kuin uusi/);
 });
 
 test('maaston kuiva-ajo ja lavastus ilman verkkoa: kirjoituksia = muuttuneet + esivanhemmat + 1, kopioita 0', () => {

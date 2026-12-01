@@ -120,6 +120,7 @@ import {
   lataaLuokitin, pyramidinDeltaSuunnitelma, tasonLuvut,
 } from './delta-luokitin.mjs';
 import { ketjuDelta } from './vie-delta.mjs';
+import { vaadiKopioLupa } from './kopiovahti.mjs';
 import { avaaChromium } from './selain.mjs';
 
 const TAALLA = dirname(fileURLToPath(import.meta.url));
@@ -590,6 +591,24 @@ if (DELTA && !(Number.isInteger(DELTA_TARKISTUS) && DELTA_TARKISTUS >= 0)) {
   console.error(`--delta-tarkistus ${valitsin('delta-tarkistus', '')}: kokonaisluku ≥ 0.`);
   process.exit(1);
 }
+/*
+ * KOPIOVAHTI (S-34, P-261130-17; Tarkastaja ks-71fbf14f8 K3): paikkaus kokoaa uuden version kopioimalla lähdeversion
+ * muuttumattomat laatat ämpärin sisällä (tools/paikkaa-pyramidi.mjs, generoi-pyramidi.yml), joten --paikkaus kulkee vain
+ * omistajan luvalla (--omistajan-lupa P-… tai KOPIOVAHTI_LUPA, päätöslokista). Delta ilman ketjua: ks. DELTA_LAHDE_LUETTELO.
+ */
+const OMISTAJAN_LUPA = valitsin('omistajan-lupa', null) ?? undefined;
+function vaadiPyramidinKopioLupa(lahde, syy) {
+  try {
+    vaadiKopioLupa({
+      lahde: `s3://<ampari>/julisteet/pyramidi/${lahde}/`, kohde: `s3://<ampari>/julisteet/pyramidi/${VERSIO}/`,
+      lupa: OMISTAJAN_LUPA,
+    });
+  } catch (e) {
+    console.error(`${e.message} [${syy}]`);
+    process.exit(1);
+  }
+}
+if (PAIKKAUS_LAHDE) vaadiPyramidinKopioLupa(PAIKKAUS_LAHDE, '--paikkaus');
 /** Nostotason matalin taso: kaukotasoilla nostolaattoja ei ole. */
 const NOSTO_ALIN = 5;
 /*
@@ -2705,6 +2724,14 @@ if (DELTA) {
     console.error('--delta koskee vain pohjaa: ei --nostotaso/--viivataso/'
       + '--rantataso/--nimiotaso/--vari eikä --syva-alue.');
     process.exit(1);
+  }
+  /*
+   * JULKAISTAVA LUETTELO ILMAN KETJUA (--vain-luettelo ilman --delta-lahde-luettelo) väittäisi uuden version polun
+   * täydeksi pyramidiksi, eli muuttumattomat pitäisi kopioida sinne ämpärin sisällä (vanha delta). Se kulkee vain
+   * omistajan luvalla; ketjullinen luettelo (delta.perus) ei kopioi mitään (KS 30.11.2026, S-34).
+   */
+  if (lippu('vain-luettelo') && !DELTA_LAHDE_LUETTELO) {
+    vaadiPyramidinKopioLupa(DELTA_LAHDE, '--delta --vain-luettelo ilman --delta-lahde-luettelo');
   }
   /*
    * `--alue` deltan kanssa on KOEAJO (vedos yhdestä kohdasta, jolla
