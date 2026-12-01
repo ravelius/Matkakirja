@@ -3,7 +3,7 @@
 TAVOITE: Pelaaja saa työtä, joka toimii ja näyttää kuten päätettiin; omistaja ei löydä ensimmäisenä vikaa, jonka olisimme nähneet.
 
 SÄÄNNÖT:
-1. Palautus: virheetön käännös, vihreät aluetestit (ALUETESTIT-rivi; koko sarja JU:lla ennen linkkiä ja yöllä), Shader error 0; ei kuva-ajoja (poikkeus: erän 279 valo, lehvästö, heijastus, kyltit: yksi iPad-ajo). KK katsoo silmin-rivit julkaisun iPad-ajosta (rooli antaa kohdan); erän vika = uusi tehtävä. Tiedetty puute = KESKEN (palautus.zsh). Testit eivät hyväksy ulkonäköä. [R-9.5] [R-7.28] [P-261125-8] [P-261130-18] [P-261130-32] [P-261201-22]
+1. Palautus: virheetön käännös, vihreät aluetestit (ALUETESTIT-rivi; koko sarja JU:lla ennen linkkiä ja yöllä), Shader error 0; ei kuva-ajoja korjauksillekaan: ensin julkaisu, korjaus uuden työn ohessa. KK katsoo silmin-rivit julkaisun iPad-ajosta (rooli antaa kohdan); erän vika = uusi tehtävä. Tiedetty puute = KESKEN (palautus.zsh). Testit eivät hyväksy ulkonäköä. [R-9.5] [R-7.28] [P-261125-8] [P-261130-18] [P-261130-32] [P-261201-22] [P-261201-23]
 2. Ilmoitus kertoo, mikä on todennettu; hiljainen loki ei todista ilman myönteistä riviä. [R-7.28] [P-261112-6]
 3. Roolin luvut tarkistetaan itse (skripti, loki); ehdotettu poikkeus on syöte, ei päätös. [P-261112-6] [R-7.4]
 4. Työ on valmis vasta, kun korvattu toteutus on poistettu; poikkeama ei kelpaa väliaikaisena. [P-261112-6] [R-7.27]
