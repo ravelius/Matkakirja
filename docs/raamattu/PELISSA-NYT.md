@@ -192,7 +192,7 @@
 | Turistialusten silmukka Alman mutkan läpi Iénan sillan eteen | PÄÄLLÄ | kohteet/pariisi.json keskiviiva, sillat/pariisi.json Debilly | – | c608daa0e | KS | jokialukset |
 | Seitsemän kivikaarta lähteen mukaan: Marien kiilapilarit ja syvennykset, Archevêchén lasikaide ja päätepylväät | PÄÄLLÄ | kortin malli sillat/pariisi.json; OhjelmaKohdeSillat.cs PilariKiila, PilarinSyvennys, PaaPylvas | – | 38031a02e | KS | sillat |
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): 13 kortin mallista, 6 KasinSillat-taulukosta | PÄÄLLÄ | kortti + KasinSillat (OhjelmaKohdeSillat.cs) | – | 38031a02e | KS | sillat |
-| Metron sillat kaduilla: kannet pylväillä, yläkansi ajosillalla, asemat, rampit | PÄÄLLÄ | OSM-radat viaduktit/pariisi.json + kortti viaduktit/eurooppa.json (MetroViaduktit) | – | 962358300 | KS | sillat |
+| Metron sillat kaduilla: kannet pylväillä, yläkansi ajosillalla, asemat, rampit | PÄÄLLÄ | OSM-radat viaduktit/pariisi.json + kortti viaduktit/eurooppa.json (MetroViaduktit); kannen alla ei taloa (talopaketti v39, viaduktin_talot.py) | – | 5e8b1f722 | KS | sillat |
 | Betonikaaret Carrousel ja Tournelle: kulmapatsaat jalustoilla, teleskooppilyhdyt, patsaspylväs | PÄÄLLÄ | kortin malli sillat/pariisi.json (patsaat, lyhdyt); SiltaLahiOsat.cs SillanKulmapatsaat, PatsasPylvas, Teleskooppilyhdyt | – | 494652e6f | KS | sillat |
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): 14 kortin mallista, 5 KasinSillat-taulukosta | PÄÄLLÄ | kortti + KasinSillat (OhjelmaKohdeSillat.cs) | – | 494652e6f | KS | sillat |
 | Rauta- ja terässillat: otsan täyte, maali ja puukansi kortista (kahdeksan siltaa) | PÄÄLLÄ | kortin malli sillat/pariisi.json (otsa_tayte, maali, kansi_aine); SiltaLahiOsat.cs OtsanTayte, OhjelmaKohdeSillat.cs SillanMetalli | – | 6f0c3db0e | KS | sillat |
@@ -335,6 +335,7 @@
 | Pariisin puulajit lajikorteista | PÄÄLLÄ | 24 lajikorttia (15 uutta, 22 sukua + paju), rantapuu kupu; puut/lajit/, PuukoneKirjasto.cs, Lehtiarkki.cs | ui kartanelama puukone 1\|0, oletus 1 | 92936460e | NUI | puukone |
 | Pensaat ja pensasaidat lajeittain | PÄÄLLÄ | Leikatut aidan osat 5 lajista 60 m:n sisällä (laji viivalle, lyhyt suljettu 0,5 m reunus), pensaikot laikkuina; PensasLajit.cs | ui kartanelama puukone 1\|0, oletus 1 | cf1ac617c | NUI | puukone |
 | Lähipuiden lehvästö iPadilla | PÄÄLLÄ | Puukoneen väri jonossa 3090, yksi hylkäys; lähi- ja keskitason lehtikortti 1–6 kertaa, kopion koko muunnelmittain (LatvusTiheys, PkKopio); Puukone.shader | ui kartanelama puukone 1\|0, oletus 1 | abe3c038c | NUI | puukone |
+| Kukkapenkit ja kalusteet ehjinä | PÄÄLLÄ | Penkin maa päättyy reunukseen, kaukopenkit kukkien värinä (ElavaMaa.hlsl); skootteri ja tuolipenkki yhtenäisiä (OhjelmaKohdeKalusteet.cs); alueen puut eivät Puukoneen sekaan | – | 9964e8a3e7 | NUI | puukone, kalusteet |
 
 ## Kävely ja kamera
 
