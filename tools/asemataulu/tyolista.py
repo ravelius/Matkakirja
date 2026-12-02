@@ -470,6 +470,10 @@ def etsi_rivi(tl, haku):
     tarkat = [r for r in rivit if avain(r.get("otsikko", "")) == h]
     if len(tarkat) == 1:
         return tarkat[0]
+    # PT 2.12. 12.1x: sama otsikko kahdesti (vanha valmis + uusi jonossa) → ainoa keskeneräinen
+    auki = [r for r in tarkat if not str(r.get("tila", "")).lower().startswith("valmis")]
+    if len(tarkat) > 1 and len(auki) == 1:
+        return auki[0]
     osumat = tarkat or [r for r in rivit if h in avain(r.get("otsikko", ""))]
     if len(osumat) == 1:
         return osumat[0]
