@@ -411,6 +411,7 @@
 | Alin 4/15 on kävelysauva (ylös eteen kunnes nousee, alas taakse, sivulle sivuttain), ylempi katse; kaksi sormea ei zoomaa | PÄÄLLÄ | poikkeama alkupisteestä / Sade, KavelyAlueVeto.cs; ohjain.json kavely.AlueVeto.Sade 0.07 | – | 2413590c37 | PK | kävely |
 | Siirron tai leikkauksen jälkeen autot, liput ja kadun elämä vaihtuvat uuteen paikkaan yhtä aikaa | PÄÄLLÄ | kuvan katkos (hyppy, QA, katkos, leikkaus) yhdestä lähteestä, lajit hakevat heti (KuvanKatkos.cs, Kameratila.cs) | – | 2a1e33b5d1 | PK | kamera |
 | kartan veto, kallistus ja kierto kaupungin yllä pehmeitä, kierto alkaa heti | PÄÄLLÄ | jousi sormen tavoitteeseen painolla lähisyydestä, kierto 2,5°:ssa; KartanElePehmennys.cs | ohjain.json kartta.Ele | 58688e6a71 | NUI | Kävely ja kamera |
+| Kävelysauva säteen yli eteenpäin kiihdyttää pehmeästi hölkäksi (2,8 → 4,5 m/s) | PÄÄLLÄ | KavelyAlueVeto.Holkka + Kavelija vetohaara (katto KulkuSaanto.JuoksuMS) | ohjain.json kavely.AlueVeto.HolkkaTaysi 1.6 | a9dc34f3bc | NUI | kävely |
 
 ## Lento ja saapuminen
 
