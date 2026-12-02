@@ -197,6 +197,7 @@
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): 14 kortin mallista, 5 KasinSillat-taulukosta | PÄÄLLÄ | kortti + KasinSillat (OhjelmaKohdeSillat.cs) | – | 494652e6f | KS | sillat |
 | Rauta- ja terässillat: otsan täyte, maali ja puukansi kortista (kahdeksan siltaa) | PÄÄLLÄ | kortin malli sillat/pariisi.json (otsa_tayte, maali, kansi_aine); SiltaLahiOsat.cs OtsanTayte, OhjelmaKohdeSillat.cs SillanMetalli | – | 6f0c3db0e | KS | sillat |
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): kaikki 18 kortin mallista, C#-taulukkoa ei ole | PÄÄLLÄ | kortti (OhjelmaKohdeSillat.cs SiltaMallista) | – | 6f0c3db0e | KS | sillat |
+| Metron sillat kaduilla: kannet pylväillä, asemat laitureineen ja katoksineen, rampit | PÄÄLLÄ | viaduktit/pariisi.json + viaduktit/eurooppa.json (MetroViaduktit); talopaketti v40: kannen alla ei taloa | – | 5f2954d9cc | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -380,6 +381,7 @@
 | Risteilyaluksen kyyti: nousu kannelle, katse vapaa ja poistuminen (komennolla; napit NUI:lta); kannella lähiorigo päällä | KYTKIN | Kyytikierros, KansiKyyti, LahiOrigo | ui kartanelama jokialukset kyyti nouse\|pois\|katse\|tila | 2aabe73498 | PK | kyytikierros |
 | Risteilyaluksen kyyti: nousu kannelle ja viideltä laiturilta (myös Eiffel-torni), katse vapaa, pois laiturilla (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros, Risteily, KansiKyyti | ui kartanelama jokialukset kyyti nouse\|pois [laituri N]\|katse\|tila | 8a2109090d | PK | kyytikierros |
 | ISS:n sauva, dioraaman veto, lentopelin näppäimet ja seikkailun katse kiihtyvät ja pysähtyvät samalla jousella kuin kartan sauvat | PÄÄLLÄ | Ohjainakseli ja Ohjainkaytos (ohjain.json), Peliohjain.cs | – | 1883e2949d | PK | kamera |
+| Tähtäin, lasku ja kävely eivät vie suljetun rakennuksen sisään (myös Louvre, Hôtel de Ville) | PÄÄLLÄ | katettu alue ilman yhteyttä ulos ei ole maata, kehää eikä laskuruutua, KulkuKartta.cs | kulkukartta katto 0\|1, oletus 1 | dc0be043a9 | NR | kävely |
 
 ## Lento ja saapuminen
 
