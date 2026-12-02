@@ -120,6 +120,7 @@
 | Talo alkaa pylväikön, porttikäytävän ja holvikäytävän yläpuolelta; käytävän vieressä aina seinä | PÄÄLLÄ | talopalat leikataan kaistoista (katetut_kaistat.py), reunoille seinä maasta kattoon (tee_palat.py), talot v41 | – | e337e3edd9 | KS | talojen-tyyliperheet |
 | Kävelyn heijastus ei näytä vanhaa paikkaa hypyn jälkeen | PÄÄLLÄ | kuutio kelpaa vain 200 m:n sisällä kävelijästä, leikkaava katkos pudottaa vanhan, vaihto odottaa häivytyksen (KatuHeijastus.cs) | heijastus 0\|1\|tila, oletus 1 | 71b673a567 | VS | katuheijastus |
 | Aidat, portinpylväät, muurit, patsaat ja kalusteet eivät katoa katsetta kääntäessä | PÄÄLLÄ | koko verkon pallo ruututestiin ja suuntaraja kaikista lähiosista (Patsaat.cs, Kalusteet.cs, ViivaSuunta.cs KaantoKarsinta) | – | ca04bb4d50 | KS | talojen-tyyliperheet |
+| Talojen pienet osat häipyvät tasovaihdossa | PÄÄLLÄ | kaistalla pois jäävä osa omana alueena, ruudun kuvio leikkaa (TaloLohkot.NaytaKaista) | TaloEtaisyys.KaistaPaalla, päällä | 7d2b8b9463 | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
@@ -325,6 +326,8 @@
 | Autot pysyvät kaistallaan mutkissa | PÄÄLLÄ | siirto paikallisella normaalilla ±8 m, suunta 25 m:n jänteestä, KartanAutot.cs Suunta/Normaali | – | 1fd8f1918e | PK | autot |
 | Autot eivät ilmesty tyhjästä eivätkä katoa keskeltä katua | PÄÄLLÄ | kuvassa tuleva auto kasvaa ja kuvassa poistuva kutistuu 0,8 s:ssa, reunan yli tuleva heti (AutoJoukko.Nakyvyys, KartanElama.Autot.cs) | – | 287355603b | PK | autot |
 | Kuvassa näkynyt auto ei katoa kesken kadun, kun maan kohta latautuu | PÄÄLLÄ | Edellinen maan asema pitää auton enintään 4 m:n päässä, kunnes uusi haetaan (AutoAsemat.Pito, KartanElama.Autot.cs AutonAsento) | – | 00187cd6c9 | PK | autot |
+| Kävellen autot liikkuvat tasaisesti, vaikka liike lasketaan joka toinen ruutu; lähimmät autot samat katseen suunnasta riippumatta | PÄÄLLÄ | liike joka toinen ruutu, piirto ennakolla; joukko kaistapisteestä (AutoLiike.cs Asento, Varalla) | – | 57f58477c5 | PK | autot |
+| Pysäköidyt autot tulevat kuvaan heti toisella käynnillä; kävellessä lähikaistojen autot heräävät muutamassa ruudussa nykimättä | PÄÄLLÄ | lasku levylle (avain lähteestä ja buildGUIDista), adoptio 24 kaistaa kutsua kohden (PysakoidytLevy.cs, AutoLiike.cs) | – | 13f621ace9 | PK | autot |
 
 ## Puut ja kasvit
 
