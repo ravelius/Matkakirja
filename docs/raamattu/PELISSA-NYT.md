@@ -161,6 +161,7 @@
 | Saint-Eustachen lyhtyjen pylväät lasia vasten, Hôtel de Villen patsaat pilasterien paikalla, Saint-Michel lähimallina 40 m:iin | PÄÄLLÄ | SePylvasKeha, Julkisivu patsaat, lod_raja_m 40 | – | 3ef1cb3647 | NR | nahtavyysmallit |
 | Tyyppikirkoissa suippoikkunat kokonaisina ja päädyissä | PÄÄLLÄ | ikkunat venytyksen jälkeen ≤ 7 m välein, päätyaukot (OhjelmaKohdeTyyppimallit.cs r. 138) | – | e42bafee42 | VS | kirkot |
 | Louvren porttikäytävät ja Hôtel de Villen läpikulku käveltävinä holveina (18) | PÄÄLLÄ | holviaukko molempiin seiniin + tunneli (OsaSyvaKaariaukko Avoin); OhjelmaKohdePariisiLouvre.cs, HotelDeVillePohja | – | 8c67257de5 | NR | nahtavyysmallit |
+| Sainte-Chapelle oikean pituisena (36 m) syvän eteisen kanssa | PÄÄLLÄ | laiva z −14,5…15 + kuori (fr.wiki 36 m), portiikki 15…20,9 (OSM 42); OhjelmaKohdePariisiSainteChapelle.cs r. 35 | koodimallit notre-dame:Sainte-Chapelle, oletus 1 | ada99cb0ec | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
