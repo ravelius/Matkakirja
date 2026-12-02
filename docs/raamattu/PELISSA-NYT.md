@@ -220,7 +220,7 @@
 | Liikkeet, ovet, porttikäytävät ja ikkunat kolmiulotteisina kävellessä | PÄÄLLÄ | Katutason seinät talopalasta, osat arkista taustalla, 45 m; LahiLiikkeet.cs r. 1–3, 27; portin kaari 16 osaa | liikkeet 0\|oletus\|1, oletus päällä Pariisissa | 224.247; 3727f1718c | KS, NR | talojen-tyyliperheet |
 | Raudan ja puun pinta liikkeiden julkisivuissa, ovissa ja kaiteissa läheltä | PÄÄLLÄ | Kuvapinnat lähitalon osiin; Kartta/TalonOsaPinnat.cs r. 2 (A-luvun9-tila PN4b osa 2) | pinnat talonosat 0\|1\|loki, oletus 1 Pariisissa | 224.249 | VS | ainekirjasto |
 | Liike oikealla paikallaan (kahvilan kohdalla kahvila, kirjakaupan kohdalla kirjakauppa) | PÄÄLLÄ | Paikat ja tyypit OpenStreetMap-paketista, ilman pakettia arpa; LahiLiikkeet.cs r. 658–660; sha 07f8b71e44 junassa | liikkeet paikat 0\|1, oletus 1 | 224.267 | KS | talojen-tyyliperheet |
-| Kadunnimet ja talonumerot kilpiin (teksti näkyy) | PÄÄLLÄ | Nimi katunauhasta, numero vain osoitetaulusta, kirjainarkki ja yksi tekstiverkko alle 40 m:n päässä (KartanElama.Kilvet.cs, LahiLiikkeet.Kilvet.cs, KilpiTeksti.shader) | – | 879f6e778c | LAV | kalusteet |
+| Kadunnimet ja talonumerot kilpiin (teksti näkyy) | PÄÄLLÄ | numero osoitetaulusta, tekstiverkko alle 40 m; kilpi väistää lasiterassin (LahiTaloSeinaosat.cs) | – | 20829a4c4a | LAV | kalusteet |
 | Erän 7 katuosat ja rantojen uudet osat Pariisin kaduille | TYÖN ALLA | Osa-arkit junassa (LAV3 9337be191b, 57 arkkia), peliin kytkentä 20261129-kilvet-ja-katuosat-peliin-asti-lav | – | 9337be191b (ei näy) | LAV | kalusteet, rannat |
 | Pehmeä viileä varjo kalusteiden alla maan tasalla | PÄÄLLÄ | Kosketusvarjo: ellipsi jalan alle yhdellä piirrolla, vain silmä alle 10 m, täysi 25 m, häipyy 60 m:iin; Kartta/Kosketusvarjot.cs r. 1–6, 17 | Kosketusvarjot.Kaytossa oletus true (r. 26) | TARKISTAMATTA | VS | kaupungin-valo |
 | Kadun osat omilla paikoillaan: ei osia ajoradalla, pyörätiellä eikä suojatiellä | PÄÄLLÄ | yhden lajitaulun kysely paketissa ja pelissä, vain Pariisi; kapea kaistale kahden ajoradan välissä on ajorataa (KatuSijoittelija.cs, sijoittelu-lajit.json kiila) | – | a9b3f0329 | KS | sijoittelu |
@@ -234,7 +234,7 @@
 | Aita aukeaa polun ja portin kohdalla, vieressä oleva muuri ei katoa | PÄÄLLÄ | Piirto ohittaa kulkukartan aukot; karsinta palan päistä ja harjalta | kulkukartta esteet, oletus 1 | 2ab3b25360 | NS | kävely |
 | Metron sisäänkäynti asemansa lajilla: Guimard, kivi tai moderni, kyltissä METROPOLITAIN, MÉTRO tai METRO | PÄÄLLÄ | koodi 9:n muunnelma OSM-tunnisteesta tai asemarivistä (metrolajit.json), kortin rivi; KaMetroSisaankaynti, Kilvet.cs | metrolajit 0\|1, oletus 1 | 1c095a7f73 | LAV | kalusteet |
 | Porraskadut askelmin, keskikaitein ja lyhdyin | PÄÄLLÄ | OSM-porrasviiva askelmina korkeimman maan mukaan koko leveydeltä, tasanteet, keskikaide, lyhdyt, kävely; Porraskatu.cs | ui kartanelama portaat, oletus 1 | cb524e9a3 | NUI | porraskatu |
-| Kahvilan lasiterassi lämmittimineen, oven lasikatos | PÄÄLLÄ | 52 moduuleina lasiterassit.json-pituudesta, kiinni piirretyssä seinässä, takana kahvila; läpinäkyvä lasi (KalusteLasi), pöydät sisällä; 54 lähteelliselle ovelle | kartanelama lasiterassit, oletus 1 | c706c2d90 | LAV | kalusteet |
+| Kahvilan lasiterassi lämmittimineen, oven lasikatos | PÄÄLLÄ | 52, 53 lasiterassit.json-rivistä, 54 pääovelle; kattolasi sävytetty (KalusteLasi.shader) | kartanelama lasiterassit, oletus 1 | 20829a4c4a | LAV | kalusteet |
 | Metron sisäänkäynti asemansa lajilla, myös maanalaiseksi merkityt suut | PÄÄLLÄ | koodi 9:n muunnelma OSM-tunnisteesta tai asemarivistä; level −1 -suut mukana (51 uutta) | metrolajit 0\|1, oletus 1 | e456603f71 | LAV | kalusteet |
 | Kadunnimikilpi pelin oven ja ajoportin vieressä, katukalusteet irti julkisivuista | PÄÄLLÄ | KilpiOvet.cs, KatuSijoittelija.KilpiPelinAukoista; kalustepaketti julkisivusäännöllä, Pariisi | – | 8e1b3b868 | KS | sijoittelu |
 | Liikkeen ulkohylly (leipomo, kukkakauppa) | PÄÄLLÄ | katuosa-ulkohylly.json, 1–3 moduulia näyteikkunan edessä, liikejulkisivu.json hylly; hyllylaji aina auki (ei kaihdinta) | ui liikkeet, katuosat, oletus 1 | f6028be17 | LAV | kalusteet |
@@ -245,6 +245,7 @@
 | Kadunnimikilpi piirretyssä seinässä ovien, porttien ja liikkeiden ohi | PÄÄLLÄ | KilpiOvet.cs + SeinaKysely.cs; seinäveto levylle ja tekstille kuten seinäkellolla (Patsaat.cs SeinaVeto, KilpiTekstit.Seinalla) | – | 5d41c91752 | KS | sijoittelu |
 | Lasiterassin tuolit | PÄÄLLÄ | KaLasiterassinPoydat + TuolinJalat (OhjelmaKohdeKalusteet.cs), lähi 4 jalkaa 2,4 cm | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | b251e80dc3 | LAV | kalusteet |
 | Katulyhdyt pyörätien vieressä, eivät pyörätien päällä eivätkä kiilassa | PÄÄLLÄ | Paketin paisto siirtää (pyoratie_tolpat.py, katu_sijoittelija.py kiila, kiila_pyora); PyoratieTolpat.cs | – | 0b5e08cbe9 | KS | kalusteet |
+| Wallace-kaivon valmis malli vihreänä valurautana | PÄÄLLÄ | skannaus + mallin sävy "savy" (valmismallit.json, _Savy); koodimalli kytkimellä 0 | kartanelama valmismallit 1\|0, oletus 1 | 20829a4c4a | LAV | valmismallit |
 
 ## Ihmiset
 
