@@ -413,7 +413,7 @@
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
 | Latausruutu: nimi, iskulause (William lukee), palkki ja isot kuvat; lento alkaa vasta valmiista kaupungista | PÄÄLLÄ | Kuumana lento alkaa nopeammin; noston 1. kuva vasta perillä; PeliOhjain.Latausruutu.cs r. 1–8 | TARKISTAMATTA | 015cfe8611 | PK, NUI | – |
-| Latausruudun alla muisti siivotaan, lennon aikana keruu odottaa | PÄÄLLÄ | Roskien keruu pois lennon ja alkulennon odotuksen ajaksi, pakotettu keruu lukitun latauskuvan alla; Kartta/LentoKeruu.cs r. 1–8 | TARKISTAMATTA | 224.208 | NS | muistin-siivous |
+| Latausruudun alla muisti siivotaan, lennon aikana keruu odottaa | PÄÄLLÄ | Keruu pois lennossa ja aloitusradalla, kerran lukitun latauskuvan alla; Kartta/LentoKeruu.cs r. 1–20 | – | cd309a37d6 | NS | muistin-siivous |
 | Kaupungin nimi ja iskulause jäävät näkyviin, kun lento alkaa, kamera lentää kirjainten läpi | PÄÄLLÄ | Versiorivit (3D-kirjaimet portiksi 224.206) | TARKISTAMATTA | 224.262 | NUI | – |
 | Saapumislento: matala esittelykierros nähtävyyksien yli (Pariisi, Lontoo, Amsterdam, Wien, Rooma) | PÄÄLLÄ | Versiorivit; yksi sulava rata ja looginen kallistus | TARKISTAMATTA | 224.206; sulava rata 224.222–224.223 | NS | kamera |
 | Esittelylennon kohdetekstit (nimi ja valmistumisvuosi) kohteen yllä, kuvat oikeassa reunassa | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.201; vuosi 224.239; kuvat 224.240; nimet pysyvät 224.259 | NUI | – |
