@@ -243,6 +243,7 @@
 | Potelet (pallopäiset pollarit) | PÄÄLLÄ | katuosa-pollari.json, kalustelaji 3 pariisi.json-kortista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Valmiit 3D-mallit | PÄÄLLÄ | Resources/valmismallit/katu (Wallace 4 lähintä alle 40 m, Ajattelija), KartanElama.ValmisMallit.cs | ui kartanelama valmismallit 0\|1, oletus 1 | adb3bb13b | LAV | valmismallit |
 | Kadunnimikilpi piirretyssä seinässä ovien, porttien ja liikkeiden ohi | PÄÄLLÄ | KilpiOvet.cs, SeinaKysely.cs, KatuSijoittelija.KilpiPelinAukoista | – | cba7e1e81 | KS | sijoittelu |
+| Lasiterassin tuolit | PÄÄLLÄ | KaLasiterassinPoydat + TuolinJalat (OhjelmaKohdeKalusteet.cs), lähi 4 jalkaa 2,4 cm | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | b251e80dc3 | LAV | kalusteet |
 
 ## Ihmiset
 
