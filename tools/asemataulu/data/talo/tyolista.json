@@ -2,16 +2,43 @@
  "kysymykset": [],
  "rivit": [
   {
-   "otsikko": "NS23 Nippu: muistivahdin VIKA tasolla 3 rajan alle + pilvien peitto vastaa lukua (NS)",
-   "teksti": "Tason 3 kävely pysyy muistivahdin rajan alla, ja pilvien varjojen peitto-luku tarkoittaa varjossa olevaa osuutta maasta; kuva ei muutu.",
+   "otsikko": "S-45 vähiten tyhjäkäyntiä: KK:n ehdotus työtavaksi",
+   "teksti": "OMISTAJAN PÄÄTÖS 09.16 [P-261202-10]: mitta on vähiten tyhjäkäyntiä ja nopein kokonaisuus korjauksineen; julkaisu saa myöhästyä. KK tekee ehdotuksen (taustatarkistus jonossa, tekijä ei odota, vika palaa tekijälle seuraavaksi työksi, versioon vain läpäisseet) ja kysyy kortilla; S-42 voimassa siihen asti. Kortti valmiin-maaritelma 16 (PR 7974).",
    "lisa": "",
    "edistys": 1,
    "tila": "jonossa",
+   "tekija": "KK",
+   "jarj": 100,
+   "omistajalle": "Ehdotus työtavasta, jossa odotusta on vähiten; päätät kortilla.",
+   "omistaja_vaihe": "ei aloitettu",
+   "pyynto": "P-261202-10",
+   "ts": 1796195884747
+  },
+  {
+   "otsikko": "NR:n nippu 7: Pariisin koodinähtävyyksien ulkomitat kohdekorttiin (lähde vai arvio) ja … (NR)",
+   "teksti": "Jokaisella Pariisin koodinähtävyydellä on kohdekortissa ulkomitat (korkeus, leveys, syvyys) ja niiden lähde tai merkintä arvio, ja testi huomaa, jos mallin korkeus tai jalanjälki muuttuu listasta.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "NR",
+   "jarj": 0,
+   "omistajalle": "NR:n nippu 7: Pariisin koodinähtävyyksien ulkomitat kohdekorttiin ja testi korkeudelle ja jalanjäljelle;",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1796195001929
+  },
+  {
+   "otsikko": "NS23 Nippu: muistivahdin VIKA tasolla 3 rajan alle + pilvien peitto vastaa lukua (NS)",
+   "teksti": "Tason 3 kävely pysyy muistivahdin rajan alla, ja pilvien varjojen peitto-luku tarkoittaa varjossa olevaa osuutta maasta; kuva ei muutu.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "NS",
    "jarj": -5,
    "omistajalle": "Nippu: muistivahdin vika tasolla 3 rajan alle + pilvien peitto vastaa lukua",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796192892655
+   "ts": 1796195359863,
+   "tilanne": "2.12. 09.0x: PALAUTUS OK ns (sha 880d828dd, 20261202-nippu-muistiraja-ja-pilvien-peitto-ns)",
+   "valmistui": "2.12."
   },
   {
    "otsikko": "Ihmisten harva täyttö, autojen vartija ja synty-loki kartion kanssa (NUI)",
@@ -22,9 +49,9 @@
    "tekija": "NUI",
    "jarj": 0,
    "omistajalle": "Ihmisten harva täyttö, autojen vartija ja synty-loki kartion kanssa",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796192858432,
-   "tilanne": "2.12. 08.2x: PALAUTUS OK nui (sha 6d2fb28f8, 20261202-ihmiset-ja-autot-harva-taytto-ja-synty-loki-nui)",
+   "omistaja_vaihe": "kesken",
+   "ts": 1796195810370,
+   "tilanne": "2.12. 09.1x: PALAUTUS OK nui (sha 2820ac903, 20261202-ihmiset-ja-autot-harva-taytto-ja-synty-loki-nui)\n\nAiempi: 2.12. 09.0x: TARKASTUS 6d2fb28f8 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 08.2x: PALAUTUS OK nui (sha 6d2fb28f8, 20261202-ihmiset-ja-autot-harva-taytto-ja-synty-loki-nui)",
    "valmistui": "2.12."
   },
   {
@@ -34,37 +61,39 @@
    "edistys": 5,
    "tila": "valmis",
    "tekija": "VS",
-   "jarj": 0,
+   "jarj": -1,
    "omistajalle": "N pienet viat ja Earth Online -rivit 36 ja 26 yhtenä nippuna",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796192840820,
-   "tilanne": "2.12. 08.2x: PALAUTUS OK vs (sha df0a16c3e, 20261202-pienet-viat-ja-earthonline-nippu-vs)",
+   "omistaja_vaihe": "kesken",
+   "ts": 1796195527456,
+   "tilanne": "2.12. 09.1x: PALAUTUS OK vs (sha 5d45bdc20, 20261202-pienet-viat-ja-earthonline-nippu-vs)\n\nAiempi: 2.12. 09.1x: TARKASTUS df0a16c3e KORJATTAVA: rivi auki\n\nAiempi: 2.12. 08.2x: PALAUTUS OK vs (sha df0a16c3e, 20261202-pienet-viat-ja-earthonline-nippu-vs)",
    "valmistui": "2.12."
   },
   {
    "otsikko": "LAV-nippu: kalusteiden hylkäyssyyt laskuriksi, vapaa kulkuväylä 1,35 m ja suojatien … (LAV)",
    "teksti": "Pariisin kapealla jalkakäytävällä kävelijälle jää aina vähintään 1,35 m vapaata kulkua kalusteen ja seinän välissä, eikä suojatien päässä ole lyhtyä, roskakoria eikä penkkiä luiskan edessä.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "LAV",
    "jarj": 0,
    "omistajalle": "Nippu: kalusteiden hylkäyssyyt laskuriksi, vapaa kulkuväylä 1,35 m ja suojatien luiskan vara",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796193265186
+   "ts": 1796195577404,
+   "tilanne": "2.12. 09.1x: PALAUTUS OK lav (sha 9cb20b445, 20261202-kalusteiden-kulkuvayla-ja-luiskavara-lav)",
+   "valmistui": "2.12."
   },
   {
    "otsikko": "PK Pienet viat nippu: autojen lasit (erän 282 pala 11) ja pysäköityjen autojen … (PK)",
    "teksti": "Pelaaja näkee jäteauton ja crossoverin lasit samanlaisina tummina, heijastavina laseina kuin muissa autoissa, ilman harmaata levyä ja läikkyvää viivakuviota; Pariisin pysäköidyt autot eivät seiso palopostin edessä, suojatien edessä eivätkä talon ajoportin edessä, Ranskan sääntöjen etäisyyksillä.",
    "lisa": "",
-   "edistys": 5,
-   "tila": "valmis",
+   "edistys": 4,
+   "tila": "työn alla",
    "tekija": "PK",
    "jarj": 0,
    "omistajalle": "Pienet viat nippu: autojen lasit ja pysäköityjen autojen kieltoikkunat Ranskan arvoilla",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796193194614,
-   "tilanne": "2.12. 08.3x: PALAUTUS OK pk (sha 85b98560b, 20261202-pienet-viat-nippu-pk)",
+   "omistaja_vaihe": "kesken",
+   "ts": 1796195392357,
+   "tilanne": "2.12. 09.0x: TARKASTUS 85b98560b KORJATTAVA: rivi auki\n\nAiempi: 2.12. 08.3x: PALAUTUS OK pk (sha 85b98560b, 20261202-pienet-viat-nippu-pk)",
    "valmistui": "2.12."
   },
   {
@@ -98,14 +127,14 @@
    "otsikko": "NS21 Käännöksen mittausreitti: komento maassa kaannos, 360° paikallaan tasaisella … (NS)",
    "teksti": "Yksi komento ja yksi rivi: 360°:n käännös paikallaan tasaisella kulmanopeudella antaa ruutuajan (p50, p95, huonoin, ≥ 50 ms), GPU-työn, vartijaluvut ja latauspyynnöt samalla rivillä, ajettavissa joka erässä samoissa kolmessa paikassa; vasta sen luvuilla päätetään, karsitaanko latauspyyntöjä näkymän mukaan (Earth Online -jonon rivi 13).",
    "lisa": "",
-   "edistys": 4,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "NS",
    "jarj": -4,
    "omistajalle": "Käännöksen mittausreitti: komento maassa kaannos, 360° paikallaan tasaisella nopeudella, ruutuaika, vartijat ja",
    "omistaja_vaihe": "kesken",
-   "ts": 1796192243429,
-   "tilanne": "2.12. 08.1x: TARKASTUS 20a9a4656 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 08.1x: PALAUTUS OK ns (sha b9b9635ee, 20261202-kaannoksen-mittausreitti-ns)\n\nAiempi: 2.12. 08.0x: TARKASTUS 7fedce3d2 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 07.3x: PALAUTUS OK ns (sha 7fedce3d2, 20261202-kaannoksen-mittausreitti-ns)",
+   "ts": 1796194888054,
+   "tilanne": "2.12. 09.0x: PALAUTUS OK ns (sha b9b9635ee, 20261202-kaannoksen-mittausreitti-ns)\n\nAiempi: 2.12. 08.1x: TARKASTUS 20a9a4656 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 08.1x: PALAUTUS OK ns (sha b9b9635ee, 20261202-kaannoksen-mittausreitti-ns)\n\nAiempi: 2.12. 08.0x: TARKASTUS 7fedce3d2 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 07.3x: PALAUTUS OK ns (sha 7fedce3d2, 20261202-kaannoksen-mittausreitti-ns)",
    "valmistui": "2.12."
   },
   {
@@ -229,8 +258,8 @@
    "tekija": "NUI",
    "jarj": 0,
    "omistajalle": "Ihmiset eivät ilmesty tyhjästä",
-   "omistaja_vaihe": "kesken",
-   "ts": 1796192990291,
+   "omistaja_vaihe": "seuraavaan",
+   "ts": 1796195108772,
    "tilanne": "2.12. 08.2x: PALAUTUS OK nui (sha a9f197b90, 20261202-ihmiset-eivat-ilmesty-tyhjasta-nui)\n\nAiempi: 2.12. 08.2x: TARKASTUS 36250ac1f KORJATTAVA: rivi auki\n\nAiempi: 2.12. 08.1x: PALAUTUS OK nui (sha 36250ac1f, 20261202-ihmiset-eivat-ilmesty-tyhjasta-nui)\n\nAiempi: 2.12. 08.0x: TARKASTUS 7f616d689 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 07.5x: PALAUTUS OK nui (sha 7f616d689, 20261202-ihmiset-eivat-ilmesty-tyhjasta-nui)\n\nAiempi: 2.12. 06.1x: TARKASTUS 8103af546 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 05.5x: PALAUTUS OK nui (sha 8103af546, 20261202-ihmiset-eivat-ilmesty-tyhjasta-nui)",
    "valmistui": "2.12."
   },
@@ -588,11 +617,11 @@
    "edistys": 5,
    "tila": "valmis",
    "tekija": "LAV",
-   "jarj": 0,
+   "jarj": -2,
    "omistajalle": "Erän 224.282 korjattavat yhtenä nippuna: Wallace-kaivon väri ja koodimallivertailu, lasiterassin talonumero ja",
-   "omistaja_vaihe": "kesken",
-   "ts": 1796192312982,
-   "tilanne": "2.12. 03.4x: PALAUTUS OK lav (sha 20829a4c4, 20261202-era282-korjattavat-nippu-lav)",
+   "omistaja_vaihe": "seuraavaan",
+   "ts": 1796196105171,
+   "tilanne": "2.12. 09.1x: PALAUTUS OK lav (sha 76a813e5e, 20261202-era282-korjattavat-nippu-lav)\n\nAiempi: 2.12. 09.0x: TARKASTUS e830ba952 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 03.4x: PALAUTUS OK lav (sha 20829a4c4, 20261202-era282-korjattavat-nippu-lav)",
    "valmistui": "2.12."
   },
   {
@@ -630,11 +659,11 @@
    "edistys": 5,
    "tila": "valmis",
    "tekija": "VS",
-   "jarj": -2,
+   "jarj": 0,
    "omistajalle": "Tehtävä: juna-224:n Kartta-testien käännösvika NurkkavarjoTestit.cs",
    "omistaja_vaihe": "kesken",
-   "ts": 1796192738785,
-   "tilanne": "2.12. 03.3x: PALAUTUS OK vs (sha 7742b5343, 20261202-nurkkavarjo-cs0136-junakorjaus-vs)",
+   "ts": 1796195754498,
+   "tilanne": "2.12. 09.1x: PALAUTUS OK vs (sha 37039ec3c, 20261202-nurkkavarjo-cs0136-junakorjaus-vs)\n\nAiempi: 2.12. 09.0x: TARKASTUS 84d356840 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 03.3x: PALAUTUS OK vs (sha 7742b5343, 20261202-nurkkavarjo-cs0136-junakorjaus-vs)",
    "valmistui": "2.12."
   },
   {
@@ -669,14 +698,14 @@
    "otsikko": "PK Kartan elämän ja liikenteen varaukset lennossa nollaan ja kaksi risteilyn pientä vikaa (PK)",
    "teksti": "Lennon aikana kartan elämän ja liikenteen koodi ei varaa keosta joka ruudussa, ja risteilyllä pelaaja näkee kannelta Eiffel-tornin ja Orsayn laiturilla pois jäätyään laiturin ja aluksen.",
    "lisa": "",
-   "edistys": 5,
-   "tila": "valmis",
+   "edistys": 4,
+   "tila": "jonossa",
    "tekija": "PK",
-   "jarj": -1,
+   "jarj": 0,
    "omistajalle": "Kartan elämän ja liikenteen varaukset lennossa nollaan ja kaksi risteilyn pientä vikaa",
    "omistaja_vaihe": "kesken",
-   "ts": 1796192177884,
-   "tilanne": "2.12. 03.1x: PALAUTUS OK pk (sha eee84e421, 20261202-kartan-elaman-varaukset-lennossa-pk)",
+   "ts": 1796195675577,
+   "tilanne": "2.12. 09.1x: TARKASTUS 3cfdb95c7 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 03.1x: PALAUTUS OK pk (sha eee84e421, 20261202-kartan-elaman-varaukset-lennossa-pk)",
    "valmistui": "2.12."
   },
   {
@@ -1558,12 +1587,12 @@
    "teksti": "Kun pelaaja kävelee Pariisissa, Wallace-kaivot, Rodinin Ajattelija Musée Rodinin puutarhassa ja Diana näkyvät läheltä tarkkoina luvallisina skannauksina, ja KK voi verrata jokaista samasta ajosta koodimalliin ja päättää, jääkö valmis malli peliin.",
    "lisa": "",
    "edistys": 4,
-   "tila": "jonossa",
+   "tila": "työn alla",
    "tekija": "LAV",
    "jarj": -1,
    "omistajalle": "Valmiiden 3D-mallien kokeilu: Wallace-kaivo, Ajattelija ja Diana luvallisina skannauksina Pariisiin ja vertailu",
    "omistaja_vaihe": "kesken",
-   "ts": 1796193265061,
+   "ts": 1796195577404,
    "tilanne": "2.12. 03.1x: TARKASTUS adb3bb13b KORJATTAVA: rivi auki\n\nAiempi: 1.12. 19.5x: PALAUTUS OK lav (sha adb3bb13b, 20261201-valmiit-mallit-wallace-ajattelija-diana-lav)\n\nAiempi: 1.12. 19.5x: TARKASTUS b214023a6 KORJATTAVA: rivi auki\n\nAiempi: 1.12. 19.4x: PALAUTUS OK lav (sha b214023a6, 20261201-valmiit-mallit-wallace-ajattelija-diana-lav)",
    "valmistui": "1.12."
   },
@@ -2657,11 +2686,11 @@
    "edistys": 1,
    "tila": "työn alla",
    "tekija": "NS",
-   "jarj": -3,
+   "jarj": -6,
    "omistajalle": "Eiffelin ympäristö ei enää välähdä eikä näytä sinistä laattaa",
    "omistaja_vaihe": "ei aloitettu",
    "pyynto": "P-261201-8",
-   "ts": 1796186853587
+   "ts": 1796195359863
   },
   {
    "otsikko": "Ihmiset: ei jalattomia kevennettyjä eikä ruudulla syntyviä tai häviäviä (NUI)",
@@ -30680,7 +30709,7 @@
    "paketti": "Julkaisu ja luvat"
   }
  ],
- "ts": 1796193265186,
+ "ts": 1796196105171,
  "vahti": "kunnossa",
  "asiat": [
   {
