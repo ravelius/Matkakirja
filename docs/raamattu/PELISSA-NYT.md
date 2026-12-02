@@ -31,6 +31,7 @@
 | Uuden iPadin ja Macin kävely: talot heijastuvat laseissa ja autoissa, pehmeä ympäristövarjo | PÄÄLLÄ | tasot 3–4: SSR (TasoNeljaKuva), GTAO-koonti muille kuin maalle (GtaoKoonti.cs) | laatutaso tehokas 2\|3\|4\|auto | 6a7cadd61 | NS | laatutasot |
 | Latvusten valoläikät kadulla puiden alla | PÄÄLLÄ | maassa, rungoissa, kalusteissa, ihmisissä, seinissä; lehvästön läpivalo: latvuskartta, joka puu (KatuVarjo.hlsl, Puukone.shader) | katuvarjo latvus 0\|1\|auto, oletus auto (tasot 2–4) | 6f14205254 | VS | kaupungin-valo |
 | Uuden iPadin ja perus-Macin kävely: Seinen tumma peilikuva siltojen ja rannan alla | PÄÄLLÄ | taso 3: peili 0,35 lähivedessä (uoman pohja painoon), kuva vain tummentaa (SeinePeili, StriimiVesiKerros) | laatutaso tehokas 3 | 4172ee4b9d | NS | laatutasot |
+| Puiden alla valoläikät, talon varjossa ei | PÄÄLLÄ | läikkä vain, kun heittäjä on ≤ 0,5 m latvuksen pinnan takana; kartta RG16 (KatuVarjo.hlsl r. 242) | – | e42bafee42 | VS | kaupungin-valo |
 
 ## Taivas, utu ja kuva
 
@@ -96,7 +97,7 @@
 | Lähi-ikkunoissa heijastuu taivas, osassa verho | PÄÄLLÄ | Fresnel-heijastus lasin pintalajilla 7 (LahiTalo.cs r. 805, LahiTaloKokoaja.cs r. 263); verhot TARKISTAMATTA | – | 224.248 | VS | – |
 | Parvekekaiteiden, ikkunoiden ja ovien rauta- ja puupinta | PÄÄLLÄ | TalonOsaPinnat.cs, oletus kortin pinnat (Pariisi) | pinnat talonosat 0\|1, oletus 1 Pariisissa | 224.249 | VS | ainekirjasto |
 | Liikkeiden sisätilat lasin takana: hyllyt, tiskit, oikea liiketyyppi | PÄÄLLÄ | piirretyt huonekuvat pinona (16 huonetta, 8 tyyppiä; kirjaselät), painot kortista (SisatilaKirjasto.cs r. 1–8, 87; kaupungit.json r. 15) | sisatilat 0\|1\|2, oletus 2 Pariisissa | 224.259, aaf2ed251 | VS, LAV, KS | – |
-| Näyteikkunoissa ja autoissa heijastuu taivas ja katu | PÄÄLLÄ | kuutio kävelijän paikasta (128–512); lasi ja ikkunat KatuHeijTasoLasi + KatuHeijLasiKoonti (KatuHeijastus.hlsl), autot KatuHeijAuto | heijastus 0\|1, oletus 1 | 5d436d56fd | VS | katuheijastus |
+| Näyteikkunoissa ja autoissa heijastuu taivas ja katu | PÄÄLLÄ | kuutio kävelijän paikasta; kaikki kadun lasit lukevat sen vastatalon tasona (KatuHeijastus.hlsl r. 84–91) | heijastus 0\|1, oletus 1 | e42bafee42 | VS | katuheijastus |
 | Auton maalipinnan heijastus puhtaaksi läheltä | TYÖN ALLA | 20261129-auton-heijastus-lahelta-puhtaaksi-vs (KK merkitsi 3f43a3330 KORJATTAVAKSI) | – | – | VS | – |
 | Kaupungin kattoväri jatkuu pohjan taloihin kauempana | PÄÄLLÄ | varjostimessa, lähiraja 1 500–3 000 m (KattoSavy.cs r. 23 Paalla = true, r. 32) | kattosavy paalle\|pois, oletus päällä | 224.226 | NS | – |
 | Lähitalon katon kuvapinta, markiisien kangas | TEKEMÄTTÄ | PN4b osa 2 JATKO 25.11. (A-luvun9 r. 15); onko myöhemmin tehty: TARKISTAMATTA | – | – | VS | ainekirjasto |
@@ -154,6 +155,7 @@
 | Fontaine Saint-Michelin suihkulähde tarkkana skannauksena | PÄÄLLÄ | Resources/valmismallit/nahtavyydet, LOD0 alle 25 m, näkyy 600 m; Place Saint-Michel | ui kartanelama valmismallit 0\|1, oletus 1 | ec28026779 | NR | valmismallit |
 | Isot seinät valossa: leivottu itsevarjo vaalenee näkyvän varjon mukaan, Hôtel de Villen valumat listojen alla | PÄÄLLÄ | OhjelmaKohdeItsevarjo.VaaleneIsot, HvValumanLahde (OhjelmaKohdeGeometria.cs) | valo nd 3 | 4372e707d | NR | nahtavyysmallit |
 | Saint-Eustachen lyhtyjen pylväät lasia vasten, Hôtel de Villen patsaat pilasterien paikalla, Saint-Michel lähimallina 40 m:iin | PÄÄLLÄ | SePylvasKeha, Julkisivu patsaat, lod_raja_m 40 | – | 3ef1cb3647 | NR | nahtavyysmallit |
+| Tyyppikirkoissa suippoikkunat kokonaisina ja päädyissä | PÄÄLLÄ | ikkunat venytyksen jälkeen ≤ 7 m välein, päätyaukot (OhjelmaKohdeTyyppimallit.cs r. 138) | – | e42bafee42 | VS | kirkot |
 
 ## Sillat, rannat ja vesi
 
