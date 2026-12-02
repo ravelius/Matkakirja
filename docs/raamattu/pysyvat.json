@@ -1280,6 +1280,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-46",
+   "nimi": "TAUSTATARKISTUS HETI, VERSIOON VAIN LÄPÄISSEET",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "2.12.2026",
+     "klo": "09.19",
+     "lahde": "P-261202-11",
+     "sanat": "Kyllä",
+     "sha": "466e0ba6e6985881",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-02T07:19:11.298Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
