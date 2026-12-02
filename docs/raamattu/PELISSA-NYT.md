@@ -164,6 +164,7 @@
 | Tyyppikirkoissa suippoikkunat kokonaisina ja päädyissä | PÄÄLLÄ | ikkunat venytyksen jälkeen ≤ 7 m välein, päätyaukot (OhjelmaKohdeTyyppimallit.cs r. 138) | – | e42bafee42 | VS | kirkot |
 | Louvren porttikäytävät ja Hôtel de Villen läpikulku käveltävinä holveina (18) | PÄÄLLÄ | holviaukko molempiin seiniin + tunneli (OsaSyvaKaariaukko Avoin); OhjelmaKohdePariisiLouvre.cs, HotelDeVillePohja | – | 8c67257de5 | NR | nahtavyysmallit |
 | Sainte-Chapelle oikean pituisena (36 m) syvän eteisen kanssa | PÄÄLLÄ | laiva z −14,5…15 + kuori (fr.wiki 36 m), portiikki 15…20,9 (OSM 42); OhjelmaKohdePariisiSainteChapelle.cs r. 35 | koodimallit notre-dame:Sainte-Chapelle, oletus 1 | ada99cb0ec | NR | nahtavyysmallit |
+| Sainte-Chapellen flèche laivan keskellä | PÄÄLLÄ | flèchen paikka lasketaan laivan päistä (SchZ0 + SchZ1) / 2 = 0,25 m; OhjelmaKohdePariisiSainteChapelle.cs r. 37 ja 104 | koodimallit notre-dame:Sainte-Chapelle, oletus 1 | a2e95d47a2 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
