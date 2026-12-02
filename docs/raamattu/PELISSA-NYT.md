@@ -177,7 +177,7 @@
 | Rintamuuri ylärannalla, aukot rantaportaille | PÄÄLLÄ | JokiAlasRintamuuri.cs r. 1–3 (RantaRintamuuri, arkki ranta-rintamuuri-kivi) | joki alas | 224.261 | KS | rannat |
 | Rantaportaat kadulta laiturille | PÄÄLLÄ | OhjelmaKohdeRantaPortaat.cs | joki alas | 224.258, 224.260 | KS | rannat |
 | Alalaiturien kiveys, reunakivirivi, kivipollarit ja kiinnitysrenkaat | PÄÄLLÄ | JokiAlasLaituri.cs lukee arkit ranta-laituri-reunakivi, -kiinnitysrengas (pyöreä levy, tappi, silmukka), -pollari-kivi | joki alas | 879f6e778c | KS, LAV | rannat |
-| Puurivi alalaiturilla muurin edessä | PÄÄLLÄ | KartanElama.Puut.cs r. 661 RANTAPUUT joki alas -tilassa | joki alas | 224.264 | KS | rannat |
+| Puurivi alalaiturilla muurin edessä | PÄÄLLÄ | KartanElama.Puut.cs r. 661 RANTAPUUT joki alas; latvus ei sillan kannen yli (RantaPuutHaku.LatvusSillalla) | joki alas | 893eb99a1d | KS | rannat |
 | Laiturin hiekkakaista | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | joki alas | 224.260 | KS | rannat |
 | Seinen vesi: pehmeä väreily ja auringonvälke | PÄÄLLÄ | StriimiVesi, välke yhteisen auringon suunnasta (Valopohja, StriimiVesiKerros.shader) | – | 224.226, suunta b0c31b4a7f | KS, VS | rannat |
 | Vesi jatkuu siltojen kaarien alta | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | – | 224.245 | KS | sillat |
@@ -435,3 +435,4 @@
 | Aloitusnäkymässä ei äänipainiketta; äänet oletuksena päällä | PÄÄLLÄ | nappi poistettu portilta, äänimaisema asetuksen mukaan (Aloitusnakyma.cs, Asetukset Kytkin.Aanimaisema) | asetukset Äänimaisema, oletus päällä | 2222f6259 | NUI | – |
 | Aloitusruutu ja Jatka peliä näkyvät käynnistyksessä (musta ruutu korjattu) | PÄÄLLÄ | Assets/link.xml säilyttää URP:n MetalFX-skaalaimet (karsinta kaatoi putken); vahti LinkXmlTestit | ei kytkintä | 8afb0934da | NS | ei kirjastoa |
 | Aloitusnäkymässä ei esittelynappia; esittely nettisivulla | PÄÄLLÄ | nappi poistettu portilta, esittelykortti avautuu yhä komennolla (Aloitusnakyma.cs, Apuraha.cs) | ui apuraha auki, pelaajalla ei nappia | 2b932906f | NUI | – |
+| Etusivun otsikko näkyy kokonaan | PÄÄLLÄ | Rivien merkit fonttiin jo rakennettaessa, harva fontti alusta (Aloitusnakyma.cs r. 494); esilämmitys odottaa aloituksen ajan (Kirjasimet.cs r. 238) | – | b6c2fffd3e | NUI | kirjasimet |
