@@ -198,6 +198,7 @@
 | Rauta- ja terässillat: otsan täyte, maali ja puukansi kortista (kahdeksan siltaa) | PÄÄLLÄ | kortin malli sillat/pariisi.json (otsa_tayte, maali, kansi_aine); SiltaLahiOsat.cs OtsanTayte, OhjelmaKohdeSillat.cs SillanMetalli | – | 6f0c3db0e | KS | sillat |
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): kaikki 18 kortin mallista, C#-taulukkoa ei ole | PÄÄLLÄ | kortti (OhjelmaKohdeSillat.cs SiltaMallista) | – | 6f0c3db0e | KS | sillat |
 | Metron sillat kaduilla: kannet pylväillä, asemat laitureineen ja katoksineen, rampit | PÄÄLLÄ | viaduktit/pariisi.json + viaduktit/eurooppa.json (MetroViaduktit); talopaketti v40: kannen alla ei taloa | – | 5f2954d9cc | KS | sillat |
+| Katulyhdyt, siltalyhdyt ja penkit eivät seiso pelin vedessä ilman siltakantta (Pont Neufin puolikuuparveke) | PÄÄLLÄ | tee_kalusteet.py PELIN VESI: pelin vesimaski + pelin kannet, Pariisin paketti −82 riviä | – | 62edd94680 | NR | sijoittelu |
 
 ## Kalusteet, kilvet ja liikkeet
 
