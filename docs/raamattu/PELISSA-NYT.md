@@ -153,6 +153,7 @@
 | Saint-Eustachen, Saint-Sulpicen, Sainte-Chapellen ja Notre-Damen lyhdyt, kappelien katot ja tornihuiput umpinaisina | PÄÄLLÄ | Pyora-profiilit jatkuvat samasta säteestä; PyoraSaumaTestit | – | 88b4e45b47 | NR | nahtavyysmallit |
 | Fontaine Saint-Michelin suihkulähde tarkkana skannauksena | PÄÄLLÄ | Resources/valmismallit/nahtavyydet, LOD0 alle 25 m, näkyy 600 m; Place Saint-Michel | ui kartanelama valmismallit 0\|1, oletus 1 | ec28026779 | NR | valmismallit |
 | Isot seinät valossa: leivottu itsevarjo vaalenee näkyvän varjon mukaan, Hôtel de Villen valumat listojen alla | PÄÄLLÄ | OhjelmaKohdeItsevarjo.VaaleneIsot, HvValumanLahde (OhjelmaKohdeGeometria.cs) | valo nd 3 | 4372e707d | NR | nahtavyysmallit |
+| Saint-Eustachen lyhtyjen pylväät lasia vasten, Hôtel de Villen patsaat pilasterien paikalla, Saint-Michel lähimallina 40 m:iin | PÄÄLLÄ | SePylvasKeha, Julkisivu patsaat, lod_raja_m 40 | – | 3ef1cb3647 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
