@@ -121,6 +121,7 @@
 | Kävelyn heijastus ei näytä vanhaa paikkaa hypyn jälkeen | PÄÄLLÄ | kuutio kelpaa vain 200 m:n sisällä kävelijästä, leikkaava katkos pudottaa vanhan, vaihto odottaa häivytyksen (KatuHeijastus.cs) | heijastus 0\|1\|tila, oletus 1 | 71b673a567 | VS | katuheijastus |
 | Aidat, portinpylväät, muurit, patsaat ja kalusteet eivät katoa katsetta kääntäessä | PÄÄLLÄ | koko verkon pallo ruututestiin ja suuntaraja kaikista lähiosista (Patsaat.cs, Kalusteet.cs, ViivaSuunta.cs KaantoKarsinta) | – | ca04bb4d50 | KS | talojen-tyyliperheet |
 | Talojen pienet osat häipyvät tasovaihdossa | PÄÄLLÄ | kaistalla pois jäävä osa omana alueena, ruudun kuvio leikkaa (TaloLohkot.NaytaKaista) | TaloEtaisyys.KaistaPaalla, päällä | 7d2b8b9463 | VS | talojen-tyyliperheet |
+| Pariisin talon tyyli rakennusiän mukaan (Marais vanhaa, bulevardit Haussmannia) | PÄÄLLÄ | talo ilman omaa rakennusvuotta saa 50 m:n ruutunsa Apur-rakennuskauden (talotyypit.valitse sääntö 2), leivottu palan tyyppitavuun; talopaketti pariisi v42 | – | c5f96ae830 | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
