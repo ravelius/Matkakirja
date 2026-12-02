@@ -267,7 +267,7 @@
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
-| Ihmisiä kävelee kadulla ympärilläsi (24 uudella, 6 vanhalla laitteella) | PÄÄLLÄ | Enintään 2 kävelijää kuvassa, mieluummin kaukana; uusi tulee vain peitosta tai kuvan ulkopuolelta; KadunKulkijat.Nakyma.cs r. 215 | ihmiset koe 0\|1\|2, oletus 2 | fdcd0009d1 | NUI, LAV | kadun-ihmiset |
+| Ihmisiä kävelee kadulla ympärilläsi (24 uudella, 6 vanhalla laitteella) | PÄÄLLÄ | Enintään 2 kuvassa; ei muurin läpi missään siirrossa (vino siirto estetään kuten reitinhaussa), jalka askelmalla; katu nauhaan tunnuksella | ihmiset koe 0\|1\|2, oletus 2 | 19cf6b16c1 | NUI, LAV | kadun-ihmiset |
 | Neljäkymmentä ihmistä kadulla (lähellä nykyiset hahmot, kauempana kevyet leivotut) | POIS | Omistaja: ihmisiä on liikaa (P-261130-7) | – | 12cc163f2b | NUI | kadun-ihmiset |
 | Pehmeä pysähtyminen ilman jarrutusliukua | TYÖN ALLA | IH3:n M14 samassa kansiossa; nyt kiihtyvyys 1,4 ja jarrutus 2,2 m/s² (KadunKulkijat.cs r. 138) | – | – | NUI | ihmiset |
 | Ihmisillä eriväriset asut, istuvat vaatteet, farkkujen kulumat läheltä | PÄÄLLÄ | LAV:n 24 ohikulkija-asua (IhmisAsut), muotokartta sävyttää vaatteen; KartanElama.Kulkijat.cs r. 11–14 | ihmiset koe kartta 0\|1, oletus 1 (KadunKulkijat.cs r. 106) | 224.245; 224.253; 224.257 | LAV, NUI | ihmiset |
