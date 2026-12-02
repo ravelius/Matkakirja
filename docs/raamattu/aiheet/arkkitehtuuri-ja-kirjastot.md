@@ -1,4 +1,4 @@
-# arkkitehtuuri-ja-kirjastot · vastuu NS · tarkistettu 29.11.2026
+# arkkitehtuuri-ja-kirjastot · vastuu NS · tarkistettu 2.12.2026
 
 TAVOITE: Natiivi iOS-peli yhteisistä osista: sama osa kartalla, kaupungeissa, museoissa ja peleissä; uusi peli niistä.
 
@@ -27,5 +27,5 @@ EI VIKA:
 - Säännöt 5–9: uusi ja uudelleen kirjoitettava.
 
 TEKOTAPA:
-- Osat: KIRJASTOT.md; rajapinnat: RAJAPINTA.md; suunnitelmat/20261121-kirjastojen-kokonaisuus.md.
+- Osat: KIRJASTOT(-peli,-data).md; rajapinnat RAJAPINTA.md; suunnitelmat/20261121-kirjastojen-kokonaisuus.md.
 - Malli: suunnitelmat/20261111-juoksupeli-tavoiterakenne.md.
