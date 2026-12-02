@@ -111,6 +111,7 @@
 | Pintojen suuret sävy- ja kiiltolaikut | PÄÄLLÄ | Aine.hlsl AineVaihtelu, AineVaihtelu.cs, AineVaihteluSaanto.cs | pinnat vaihtelu 0\|1\|loki, oletus 1 | 2473b7170f | VS | ainekirjasto |
 | Kattoantennit piippujen kyljessä | PÄÄLLÄ | katuosa-kattoantenni.json, LahiTaloKatto.Antenni, 35 % lähitalojen piipuista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Talo pois koodimallin paikalta (talopaketti v38) | PÄÄLLÄ | leivonnan poisOsm ja merkkitalot.py koodimallit() talona-listasta; paketti v38, osoitin talot/pariisi.json | – | dfb362f08 | KS | talojen-tyyliperheet |
+| Talot, sillat, suojatiet, muurit ja aidat eivät välähdä pois katsetta kääntäessä | PÄÄLLÄ | piilotus vasta vahvistettuna, säde koko laatikosta; viivoille suuntaraja (SiltaLahiOsat.cs PeittoKaytto, ViivaSuunta.cs) | – | 87bb544959 | KS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
