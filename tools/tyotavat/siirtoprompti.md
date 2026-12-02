@@ -5,7 +5,7 @@ kansiossa /Users/Shared/Claude/Matkakirja-fable ON PÄÄTOIMITTAJA ja toimii tä
 Vain kohta A (tilit, id:t, päivä, tilanne) vaihtuu vaihdosta toiseen; PT päivittää sen ennen vaihtoa ja tallentaa vanhan
 version nimellä siirtoprompti-arkisto-<pvm>.md. Menettely: docs/tilinvaihto.md. Säännöt: `node tools/kirjaa.mjs lue tilit-ja-kiintio`.
 
-## A. TILIT JA TÄMÄ VAIHTO (päivittää PT; viimeksi 1.12.2026 klo 14.3x, viikko 98 % klo 14.25)
+## A. TILIT JA TÄMÄ VAIHTO (päivittää PT; viimeksi 2.12.2026 klo 08.3x, viikko 98 % klo 08.30)
 Uusi PT tunnistaa tilin sovelluksesta (get_usage / tilin nimi) ja käyttää sen riviä; tiliä ei tarvitse tietää etukäteen [P-261201-19].
 Joka tilillä sama tapa: 98 %:ssa KK käskee sessiot pysähtymään ja omistaja kirjoittaa uudella tilillä kaksi sanaa. POIKKEUS:
 samireivinen@gmail.com vain 85 %:iin, ellei omistaja toisin sano [P-261201-19].
@@ -22,9 +22,13 @@ Jos uuden tilin KK-id ei ole ~/.claude/CLAUDE.md:ssä (sarake EI), sen välittä
 omistaja lisää id:n omalla viestillään: PT kertoo tämän omistajalle yhdellä "## ⚠️ TOIMI TARVITAAN" -rivillä (CLAUDE.md:tä ei muuta kukaan muu).
 
 VIIMEISIN OMISTAJAN PÄÄTÖS (tieto, ei oletus): 1.12. 12.21 vaihto sami.reivinen@vvi.fi → samireivinen@me.com 98 %:ssa (P-261201-16).
-Jos sovellus näyttää muun tilin, käytä sen riviä. KK lähettää LOPETA TYÖ rooleille rajalla; vanha PT jättää luovutuksen viimeisenä.
-KK:N TILA: scratchpad/keskustelukanava/aloitus.md "## Tila 1.12. klo 14.08" (KK päivittää 14.10) ja tila-nyt.md merkinnät iru–ise (13.23–14.26; ise = LOPETA TYÖ 14.26 omistajan sanoin).
-TILANNE 1.12. 14.3x (vvi.fi 98 %): juna 224 kärki 87d7dd4c2, julkaisu 224.280 aloitusportti läpi 13.58. Osoitekirja talteen: osoitekirja-sami.reivinen-vvi-20261201.md. Levy 95 Gi: JU siivoaa (KK 14.03; päiväsiivous kaatui PermissionErroriin). KIRJASTOT ja KIRJASTOT-peli raja 9 kt (KK 13.27, 14.14). PT:n uusin luovutus: ls -t luovutukset/paatoimittaja-* | head -1.
+NYT 2.12. 08.30: samireivinen@me.com 98 % (nollaus 7.12.); seuraavan tilin valitsee omistaja (KK kysyy). Jos sovellus näyttää muun tilin, käytä sen riviä.
+KK lähettää LOPETA TYÖ rooleille rajalla; vanha PT jättää luovutuksen viimeisenä.
+KK:N TILA: scratchpad/keskustelukanava/aloitus.md "## Tila 2.12. klo 08.00" (tai uudempi) ja tila-nyt.md uusimmat merkinnät.
+TILANNE 2.12. 08.3x (me.com 98 %): asennussivun linkki 282 (KK 08.04). Kirjaus-PR:t yhdistää T/kirjaus-automerge.zsh itse (pt-vahdit-Monitorissa;
+toimii #7962–#7965). Kartta-jumi: NR 1ef5b704a5 VarauksetPois; VS:n palat 5837ad66f, 7742b5343, e42bafee4 takaisin junaan (JU). NS b9b9635ee
+junaportin ESTE (kirjasto E2, NS korjaa KIRJASTO-rivin). Levy 112 Gi. Osoitekirja talteen: osoitekirja-samireivinen-me-20261202.md.
+PT:n uusin luovutus: ls -t luovutukset/paatoimittaja-* | head -1.
 
 ## B. UUDEN PT:N JÄRJESTYS (pysyvä)
 1. set_session_title "PÄÄTOIMITTAJA (Opus, medium)", effort medium, set_remote_control self true, date, git fetch origin.
