@@ -17,7 +17,7 @@ SÄÄNNÖT:
 12. Lisäosat ovat apuna, Raamattu ja koodin tyyli voittavat. Unity-komentorivi vain Natiivisepän kautta; uudet lisäosat ja pilvisessiot vain omistajan päätöksellä. [R-7.13]
 13. Voimassa olevan tilauksen käyttö ei ole ostamista. Generointiluvat: omistajan-kanssa ja grafiikan-tuotanto. [R-12.24]
 14. Omistajan pyytämien korjausten julkaisuun asti 90 %:n raja ei pysäytä työtä eikä vaihda tiliä; julkaisun jälkeen raja palaa. [P-261119-34]
-15. Kulutus on enimmäkseen kontekstin uudelleenlukua: tuloste rajattuna (agentit-ja-komennot 13), pohjat lyhyinä, haku Sonnetilla; käyttämättömät taidot ja liittimet pois työsessioilta. Mittari: julkaisija-tyokalut/kulutus/. [P-261202-18] [P-261202-19]
+15. Kulutus on lähinnä kontekstin uudelleenlukua: tuloste rajattuna (agentit-ja-komennot 13), pohjat lyhyinä, haku Sonnetilla; turhat taidot ja liittimet pois; tilin taidot eivät synkkaudu sessioihin. Mittari: julkaisija-tyokalut/kulutus/. [P-261202-18] [P-261202-19] [P-261202-20]
 
 EI VIKA:
 - Työtahti viikon lopulla, vaikka viikkokiintiö hupenee.
