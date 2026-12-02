@@ -12,7 +12,7 @@ const ajo = (juuri, ...a) => spawnSync('node', [join(REPO, 'tools/kirjaa.mjs'), 
   { encoding: 'utf8', env: { ...process.env, KIRJAA_LUKULOKI: '/dev/null', KIRJAA_MUISTI: '/dev/null' } });
 
 test('sanat --rooli KK: S-01…S-10 sanatarkasti, P-lähteet täsmäävät päätöslokiin', () => {
-  const r = ajo(REPO, 'sanat', '--rooli', 'KK');
+  const r = ajo(REPO, 'sanat', '--taysi', '--rooli', 'KK');
   assert.equal(r.status, 0, r.stdout + r.stderr);
   const ytimet = r.stdout.split('\n').filter((x) => /^S-\d\d /.test(x)).map((x) => x.slice(0, 4));
   // Ytimiä vain lisätään (S-11 17.11.2026 →): S-01…S-10 alussa järjestyksessä, uudet perässä juoksevin numeroin.
@@ -22,7 +22,7 @@ test('sanat --rooli KK: S-01…S-10 sanatarkasti, P-lähteet täsmäävät pää
   assert.ok(r.stdout.includes('"ei koskaan odoteta mittausta vaan lisätään kaikki aina heti peliin ilman mittausta. yöllä vain mitataan paljonko muutokset aiheuttivat kuormaa jne. ja sen jälkeen reagoidaan tarpeen mukaan. mutta aina tehdään muutos ja tuodaan se heti peliin ilman että jäädään odottamaan mittausta. mielestäni sanoin tämän jo aiemminkin"'));
   assert.match(r.stdout, /^S-02 PELIIN ILMAN KOETTA/m);  // S-01 ja S-02 erikseen (KK, luku 11 kohta 1)
   assert.doesNotMatch(r.stdout, /KK:n toimeenpano|→ SÄÄNTÖ|🔴/);
-  const aa = ajo(REPO, 'sanat', '--rooli', 'ÄÄ').stdout;  // roolisuodatus: ÄÄ ei saa S-04/S-06/S-08
+  const aa = ajo(REPO, 'sanat', '--taysi', '--rooli', 'ÄÄ').stdout;  // roolisuodatus: ÄÄ ei saa S-04/S-06/S-08
   assert.match(aa, /^S-07 /m);
   assert.doesNotMatch(aa, /^S-0[468] /m);
 });
@@ -64,7 +64,7 @@ test('pysyvät sanat väliaikaisessa repossa: --pysyva, --toisto, toimeenpano er
   r = k('paatos', 'juna-ja-julkaisu', '--klo', '13.05', '--kuka', 'KK', '--toisto', 'S-01', 'mittausta ei odoteta, sanoin jo');
   assert.equal(r.status, 0, r.stdout + r.stderr); assert.match(r.stdout, /TOISTO S-01 .*kertoja 2, toistoja 1/);
   assert.match(k('sanat', '--toistot', '--viikko').stdout, /TOISTOT 7 vrk: 1/);
-  r = k('sanat', '--rooli', 'KK');
+  r = k('sanat', '--taysi', '--rooli', 'KK');
   assert.equal(r.status, 0, r.stdout + r.stderr);
   assert.match(r.stdout, /S-01 MITTAUSTA EI ODOTETA · sanottu 2 kertaa/);
   assert.doesNotMatch(r.stdout, /junasana ilman mittausta/);  // tuloste näyttää vain omistajan sanat
@@ -72,7 +72,7 @@ test('pysyvät sanat väliaikaisessa repossa: --pysyva, --toisto, toimeenpano er
   // käsin muokattu sana pysyvat.json:ssa hylätään tulosteessa (ja tila näyttää ohi oven)
   const p = join(T, 'docs/raamattu/pysyvat.json'), alkup = readFileSync(p, 'utf8');
   writeFileSync(p, alkup.replace('vaan lisätään kaikki aina heti peliin', 'vaan lisätään kaikki heti peliin'));
-  r = k('sanat', '--rooli', 'KK');
+  r = k('sanat', '--taysi', '--rooli', 'KK');
   assert.equal(r.status, 1); assert.match(r.stdout, /🔴 HYLÄTTY .*MUOKATTU/); assert.doesNotMatch(r.stdout, /kaikki heti peliin/);
   assert.match(k('tila').stdout, /🔴 kirjauksia ohi oven: .*pysyvat\.json/);
   writeFileSync(p, alkup);
@@ -83,10 +83,10 @@ test('pysyvät sanat väliaikaisessa repossa: --pysyva, --toisto, toimeenpano er
   k('paatos', 'juna-ja-julkaisu', '--klo', '14.00', '--kuka', 'KK', 'mittaus saa odottaa vain yöllä');
   r = k('pysyva-korvaa', 'S-01', '--omistajan-sana', P(3));
   assert.equal(r.status, 0, r.stdout + r.stderr);
-  r = k('sanat');
+  r = k('sanat', '--taysi');
   assert.ok(r.stdout.includes(`viimeksi ${pv} klo 14.00 [${P(3)}]`) && /\n  "mittaus saa odottaa vain yöllä"\n(?!  aiemmin)/.test(r.stdout), r.stdout);
   assert.match(k('sanat', '--kaikki', 'S-01').stdout, new RegExp(`KORVATTU ${P(3)}`));
   assert.equal(k('pysyva-pois', 'S-01', '--omistajan-sana', P(3)).status, 0);
-  assert.match(k('sanat').stdout, /: 0 ydintä/);
+  assert.match(k('sanat', '--taysi').stdout, /: 0 ydintä/);
   assert.match(k('sanat', '--kaikki', 'S-01').stdout, new RegExp(`POIS: ${P(3)}`));
 });
