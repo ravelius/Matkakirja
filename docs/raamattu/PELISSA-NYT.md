@@ -161,6 +161,7 @@
 | Saint-Eustachen lyhtyjen pylväät lasia vasten, Hôtel de Villen patsaat pilasterien paikalla, Saint-Michel lähimallina 40 m:iin | PÄÄLLÄ | SePylvasKeha, Julkisivu patsaat, lod_raja_m 40 | – | 3ef1cb3647 | NR | nahtavyysmallit |
 | Tyyppikirkoissa suippoikkunat kokonaisina ja päädyissä | PÄÄLLÄ | ikkunat venytyksen jälkeen ≤ 7 m välein, päätyaukot (OhjelmaKohdeTyyppimallit.cs r. 138) | – | e42bafee42 | VS | kirkot |
 | Louvren porttikäytävät ja Hôtel de Villen läpikulku käveltävinä holveina (18) | PÄÄLLÄ | holviaukko molempiin seiniin + tunneli (OsaSyvaKaariaukko Avoin); OhjelmaKohdePariisiLouvre.cs, HotelDeVillePohja | – | 8c67257de5 | NR | nahtavyysmallit |
+| Sainte-Chapelle oikean pituisena (36 m) syvän eteisen kanssa | PÄÄLLÄ | laiva z −14,5…15 + kuori (fr.wiki 36 m), portiikki 15…20,9 (OSM 42); OhjelmaKohdePariisiSainteChapelle.cs r. 35 | koodimallit notre-dame:Sainte-Chapelle, oletus 1 | ada99cb0ec | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
@@ -275,7 +276,7 @@
 | Ihmisen varjo kadulla (haalenee päätä kohti, tulee esiin pehmeästi) | PÄÄLLÄ | Toinen aine kulkijaan (KulkijaVarjo), enintään 5 lähintä 25 m:n sisällä; KartanElama.Kulkijat.cs r. 58–80 | ihmiset.varjo: koodissa 0, kuva-oletukset.json r. 2: 1 | 224.255; 224.263 | VS, NUI | ihmiset |
 | Ihmiset kävelevät maan päällä myös pihoilla ja rinteillä, kengät näkyvissä | PÄÄLLÄ | Kaltevuus kulkusuuntaan ja pihan nosto (KartanElama.Kulkijat.cs r. 42–43), yhteinen maan asento; sha 66e3dc90cd ja 16418f6557 junassa | – | 224.264; mäki 224.267 | NUI, PK | ihmiset, maan-korkeus |
 | Paikallaan pysyvä ihminen seisoo (ei kävele paikallaan) | PÄÄLLÄ | Seisovaa ei työnnetä liukuen; häneen törmäävä jarruttaa askelin ja kääntyy, seisoja lähtee tauolta; juuri liikkuu vain askelvauhdissa; KadunKulkijat.cs r. 1211 | – | fdcd0009d1 | NUI | kadun-ihmiset |
-| Pienet ihmiset kartalla lähelle zoomatessa ja lennokilla | PÄÄLLÄ | L2- ja L3-hahmot astuvat jaloin (KartanIhmiset.cs r. 336); täysikokoisia; pysyvät, kunnes poistuvat kuvasta tai peittyvät (Pito.Koko) | ui kartanelama ihmiset 1\|0, oletus 1 | 284c32ba0d | NUI, LAV | ihmiset, lahikeha |
+| Pienet ihmiset kartalla lähelle zoomatessa ja lennokilla | PÄÄLLÄ | L2/L3 jaloin, täysikokoisia; pysyvät, kunnes poistuvat kuvasta, peittyvät tai kamera hyppää (Pito.Koko, KuvaLeikattu) | ui kartanelama ihmiset 1\|0, oletus 1 | d8756e326c | NUI, LAV | ihmiset, lahikeha |
 | Kartan pienet ihmiset väistyvät kävelijän lähellä uusien tieltä | PÄÄLLÄ | Kartan ihmiset pois 60 m:n säteeltä, kun kadun kulkijat ovat voimassa; KadunKulkijat.cs r. 93; KartanElama.Kulkijat.cs r. 6–7 | – | TARKISTAMATTA | NUI | ihmiset |
 | Ihmisiä 40 kpl myös kauempana (kevyet leivotut hahmot) ja reitit suojateiden kautta | TEKEMÄTTÄ | Kevyet kaukohahmot tulevat IH3:ssa; katuväen reitinhaku sääntötaululla (IH1) odottaa KV11–KV12:ta (suunnitelma 20261124-kavely-vapaasti-ja-reitit.md r. 246, 270) | – | – | NUI, PK | ihmiset |
 | Puiston penkillä istuu ihmisiä (yhdellä 2, toisella 1) ja kahvilan pöydissä istuja | PÄÄLLÄ | Lähimmät penkit 15–60 m:ssä, terassilla enintään 2; yhden pöydän kahvila ja Pulun pöytä jäävät tyhjiksi; KadunIstujat.cs r. 25–29, KartanElama.Istujat.cs | – | 12cc163f2b | NUI | kadun-ihmiset |
