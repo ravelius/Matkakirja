@@ -77,7 +77,7 @@
 | Maa läheltä lajeittain: asfaltti, reunakivi, kiveys, laatta, nurmi, hiekka, vesi; rajat suoria tai kaaria | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja lajipalan etäisyyskentästä (ElavaLaji.cs laji25) | valo maa 0\|1, oletus 1 | 435eac53b4 | NS, VS, KS | maa |
 | Katu reunakivestä reunakiveen asfalttia pyöräkaistoineen, puiston käytävät vaaleaa soraa | PÄÄLLÄ | lajipala laji26: katutila OSM-leveyksistä (ElavaLaji R, PY), sora EmaSora, asfaltti EmaAsfaltti 1:2,5 julkisivusta (avain -a3) | valo maa 0\|1, oletus 1 | 8d6079adc9 | KS | maa |
 | Kadun pienet merkit: asfaltin paikkaukset ja saumat, suorakaidekannet, palopostikannet ja metron tuuletusritilät | PÄÄLLÄ | maan varjostin, sääntökortti maan-pienet-merkit.json + OSM-data maakannet-pariisi.json (Maamerkinnat.PienetSaannot) | maa merkinnat paikat 0 | fab93d649 | KS | maa |
-| Tarkka maa kauempaa ja lennossa uudemmilla iPadeilla (taso 3–4; ARVIO kunnes mitattu) | PÄÄLLÄ | laatutaulun rivit maa.* (laatutasot-kaupunki.json), ValoKerrokset.MaanRajatTasolle, ElavaMaa.KaytaLaatutaso | laatutaso tehokas 2\|3 | 14b0a2c8a6 | VS | maa |
+| Tarkka maa kauempaa ja lennossa uudemmilla iPadeilla (taso 3–4; ARVIO kunnes mitattu) | PÄÄLLÄ | laatutaulun rivit maa.* (laatutasot-kaupunki.json), ValoKerrokset.MaanRajatTasolle, ElavaMaa.KaytaLaatutaso | laatutaso tehokas 2\|3 | f173f6fa03 | VS | maa |
 | Maa kaukaa samanvärinen kuin läheltä: nurmi vihreä, hiekka ja puiston käytävät jo karttakuvassa | PÄÄLLÄ | karttakuvan pintavärit aidon maan vakioista ja sama luokittelu (MaanPinnat.KarttaVari, ElavaTyyli.cs; tyyli e27; Pariisin paketti e27) | – | 03ec2f222b | VS | maa |
 
 ## Talot ja julkisivut
@@ -472,6 +472,7 @@
 | Kartta lepää paikallaan: nimet, 3D-merkit ja nostot lasketaan vain liikkeestä; vuosilapun rivit vaihtuvat muutaman ruudun aikana | PÄÄLLÄ | NimiLepo.cs, MerkkiPaikkaMuisti.cs, NakymaMuutosPaatos.cs; UI/VuosilappuPaatos.cs | – | ac8b042026 | NUI | nakyvyys |
 | Kartan nimet ja 3D-merkit lepäävät, kun kartta seisoo, ja heräävät heti muutokseen | PÄÄLLÄ | Laskenta vain syötteen tai paikan muuttuessa, levossa piirto välimuistista; Kartta/NimiLepo.cs, PiirrosKerros.Tahdet.cs | – | ad9a1c48a | NUI | kartan-lepo |
 | Kaupungin kartan kohteet ilman omaa merkkiä näkyvät nimikylttinä, ei pyöreitä kuvapalloja | PÄÄLLÄ | nimi keskellä nostokortin pistettä, napautusala ≥ 44 pt, kaikki kaupungit (NostotKartalla.cs) | – | ba7bd5e3b | NUI | noston-kuvat |
+| Kaupunkinäkymän kierto kahdella sormella alkaa pienestä kulmasta, myös kun toinen sormi pysyy paikallaan | PÄÄLLÄ | pieni kynnys; kallistus (lukko 4°) tai keskipisteen siirto odottaa; Kartta/KameraEleet.cs r. 39–73 | ohjain.json kartta.Ele | bbd96cc00e | NUI | – |
 
 ## Käyttöliittymä
 
