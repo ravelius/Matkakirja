@@ -3,8 +3,11 @@
 työnsä rajalla."). Asennus: bash tools/hooks/asenna-kontekstivahti-hook.sh (omistaja ajaa itse; käyttäjätaso
 ~/.claude/settings.json, joten koskee myös roolien worktreitä).
 
-Rooli päätellään session kansiosta (cwd), rajat kortti nollaus-ja-luovutus 1 (pehmeä–kova) todellisina prosentteina
-mallin ikkunasta (KK:N PÄÄTÖS 2.12. 09.48; ikkuna 400 k kaikilla malleilla): Postivahti 30–40, muut roolit 40–50.
+Rooli päätellään session kansiosta (cwd), rajat kortti nollaus-ja-luovutus 1 (pehmeä–kova) TOKENEINA (KK:N PÄÄTÖS 2.12. 09.52,
+P-261202-15: samat kohdat kuin ennen ikkunan vaihtoa 1 M → 400 k, ei prosentteja): Postivahti 130–200 k; muut 10 k × 2/3 × (aloituksen
+lukema +15 / +25), kuitenkin vähintään 10 k × (lukema +5 / +10) (lukema = vanha % 1 M:n ikkunasta, Matkakirja-posti/aloituslukemat.json,
+KK 14.11. 16.15; kolmannes alas KK 1.12. 21.55); lukema puuttuu → Laitetestaaja ja Äänittäjä 200–270 k, muut 170–230 k.
+Viesti näyttää tokenit ja osuuden mallin ikkunasta (IKKUNAT).
 APULAISET (KK 1.12. 21.55): apulaisen oma konteksti ≥ 170 k → käsky palata ennen 200 k:ta, myös Matkakirja-fablessa. Päätoimittajan ja Keskustelukanavan
 yhteinen kansio Matkakirja-fable ohitetaan: sillä on oma vahti (pt-taulu-muistutus.py). Koskee vain kansioita
 /Users/Shared/Claude/Matkakirja-* ja /Users/Shared/Claude/wt/* (ei omistajan muita projekteja).
@@ -23,19 +26,63 @@ KOSKEE = ("/Users/Shared/Claude/Matkakirja-", "/Users/Shared/Claude/wt/")  # KK 
 MITTAUSVALI = 120
 VALI = 600
 APULAISRAJA = 170_000  # KK 1.12. 21.55: apulainen palaa ennen 200 k:ta
-IKKUNAT = {"claude-opus": 400_000, "claude-fable": 400_000, "claude-sonnet": 400_000}  # get_usage 2.12. 09.5x: contextWindow 400000 (KK:N PÄÄTÖS 09.48)
+IKKUNAT = {"claude-opus": 400_000, "claude-fable": 400_000, "claude-sonnet": 400_000}  # vain %-näyttöön (get_usage 2.12. 09.5x: contextWindow 400000)
 IKKUNA = 400_000  # oletus, jos mallia ei tunnisteta
 
 
 def ikkuna(malli):
     return next((v for k, v in IKKUNAT.items() if str(malli or "").startswith(k)), IKKUNA)
 LOPPU_TAVUT = 3_000_000
+ALOITUSLUKEMAT = "/Users/Shared/Claude/Matkakirja-posti/aloituslukemat.json"  # Postivahti mittaa nollauksen jälkeen
+# Kansion (tai työpuun) nimen alku → avain aloituslukemat.json:ssa (osoitekirja.md)
+ROOLIAVAIMET = (
+    ("matkakirja-3d-selvittaja", "NS"), ("ns-", "NS"),
+    ("matkakirja-natiivi-ui", "NUI"), ("nui-", "NUI"),
+    ("matkakirja-pelikoodari", "PK"), ("pk-", "PK"),
+    ("matkakirja-karttaseppa", "KS"), ("ks-", "KS"),
+    ("matkakirja-linnanrakentaja", "LAV"), ("lav-", "LAV"),
+    ("matkakirja-sisaltokirjuri", "SK"),
+    ("matkakirja-julkaisija", "JU"),
+    ("matkakirja-valoseppa", "VS"), ("valoseppa-", "VS"),
+    ("proto-kk-nayttamo", "Näyttämöseppä"),
+    ("matkakirja-asemataulu", "Näyttämöseppä"),  # NSe:n ikkuna on Asemataulun kansiossa (osoitekirja 13.11.; KK 15.11. 11.14)
+)
+
+PITKAT = {"NS": "Natiiviseppä", "KS": "Karttaseppä", "VS": "Valoseppä", "ÄÄ": "Äänittäjä"}
+
+
+def aloituslukema(cwd):
+    """Roolin aloituksen lukema (%) Postivahdin tiedostosta, tai None. Avain kansion nimestä (ROOLIAVAIMET)."""
+    nimi = os.path.basename(cwd.rstrip("/")).lower()
+    avain = next((a for alku, a in ROOLIAVAIMET if nimi.startswith(alku)), None)
+    if not avain:
+        return None
+    try:
+        with open(ALOITUSLUKEMAT, encoding="utf-8") as f:
+            data = json.load(f)
+        # Postivahti kirjoittaa osin pitkillä nimillä (Natiiviseppä, Karttaseppä): pitkä nimi ensin, sitten lyhenne
+        luku = next((data[k].get("luku") for k in (PITKAT.get(avain), avain) if k and isinstance(data.get(k), dict)
+                     and data[k].get("luku") is not None), None)
+        return int(luku) if luku is not None else None  # merkkijono ("ei luettu") → ValueError → None
+    except (OSError, ValueError, TypeError, AttributeError):
+        return None
+
+
 def rajat(cwd):
-    """Todelliset prosentit (KK:N PÄÄTÖS 2.12. 09.48, kortti nollaus-ja-luovutus 1): Postivahti 30/40, muut roolit 40/50."""
+    """Pehmeä ja kova raja tokeneina (KK:N PÄÄTÖS 2.12. 09.52, P-261202-15; kortti nollaus-ja-luovutus 1). Vanhat %-luvut olivat 1 M:n
+    ikkunasta, joten 1 % = 10 k."""
     nimi = os.path.basename(cwd.rstrip("/")).lower()
     if "posti" in nimi:
-        return "Postivahti", 30, 40
-    return "rooli", 40, 50
+        return "Postivahti", 130_000, 200_000
+    luku = aloituslukema(cwd)
+    if luku is not None:  # kortti nollaus-ja-luovutus 1 (KK 1.12. 21.55)
+        return (f"rooli, aloitus {luku * 10} k", 10_000 * max(round((luku + 15) * 2 / 3), luku + 5),
+                10_000 * max(round((luku + 25) * 2 / 3), luku + 10))
+    if "laitetestaaja" in nimi:
+        return "Laitetestaaja", 200_000, 270_000
+    if "aanittaja" in nimi:
+        return "Äänittäjä", 200_000, 270_000
+    return "rooli", 170_000, 230_000
 
 
 def lue_tila():
@@ -91,9 +138,8 @@ def viimeinen_malli(polku):
         return None
 
 
-def konteksti_prosentti(polku):
-    tokenit = konteksti_tokenit(polku)
-    return None if tokenit is None else round(100 * tokenit / ikkuna(viimeinen_malli(polku)))
+def k(n):
+    return f"{round(n / 1000)} k"
 
 
 def tulosta(d, teksti):
@@ -143,20 +189,21 @@ def main():
     if nyt - float(t.get(f"mittaus:{sessio}", 0)) < MITTAUSVALI:
         return
     t[f"mittaus:{sessio}"] = nyt
-    p = konteksti_prosentti(polku)
+    tokenit = konteksti_tokenit(polku)
     rooli, pehmea, kova = rajat(cwd)
     teksti = None
-    if p is not None and p >= pehmea:
-        laji = "kova" if p >= kova else "pehmea"
+    if tokenit is not None and tokenit >= pehmea:
+        laji = "kova" if tokenit >= kova else "pehmea"
+        p = f"{k(tokenit)} ({round(100 * tokenit / ikkuna(viimeinen_malli(polku)))} % ikkunasta)"
         if nyt - float(t.get(f"{laji}:{sessio}", 0)) >= VALI:
             t[f"{laji}:{sessio}"] = nyt
             if laji == "kova":
-                teksti = (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ {kova} % : KOVA RAJA ({rooli}, kortti nollaus-ja-luovutus 1). Lopeta uudet "
+                teksti = (f"KONTEKSTIVAHTI (hook): konteksti {p} ≥ {k(kova)}: KOVA RAJA ({rooli}, kortti nollaus-ja-luovutus 1). Lopeta uudet "
                           "työt, vie vaihe turvalliseen kohtaan, kirjoita luovutus (/Users/Shared/Claude/luovutukset/<rooli>-<pvm>-<klo>.md) "
                           "ja nollaa itsesi (clear_session self), ei viestiä Postivahdille. Toistuu 10 min välein.")
             else:
-                teksti = (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ {pehmea} % : pehmeä raja ({rooli}, kortti nollaus-ja-luovutus 1). Ei uusia "
-                          f"isoja tehtäviä; luovutus ja nollaus ensimmäisellä luontevalla tauolla, viimeistään {kova} %:ssa.")
+                teksti = (f"KONTEKSTIVAHTI (hook): konteksti {p} ≥ {k(pehmea)}: pehmeä raja ({rooli}, kortti nollaus-ja-luovutus 1). Ei uusia "
+                          f"isoja tehtäviä; luovutus ja nollaus ensimmäisellä luontevalla tauolla, viimeistään {k(kova)}:ssa.")
     kirjoita_tila(t)
     if teksti:
         tulosta(d, teksti)

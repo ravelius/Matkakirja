@@ -9,7 +9,8 @@ Hook (vain Päätoimittajan checkout, Matkakirja-fable/.claude/settings.local.js
 - UserPromptSubmit: kun omistaja kirjoittaa (ei roolien viestit eikä ajastukset), muistutus lisätä uusi
   pyyntö työlistaan.
 - KONTEKSTIVAHTI (molemmat tapahtumat, myös roolien viestit): lukee session oman tallenteen viimeisen
-  mallikutsun kontekstin ja muistuttaa 40/50 %:ssa todellisesta ikkunasta (PT ja KK: 40 pehmeä / 50 kova = nollaus; KK:N PÄÄTÖS 2.12. 09.48, kortti nollaus-ja-luovutus 1).
+  mallikutsun kontekstin TOKENEINA (KK:N PÄÄTÖS 2.12. 09.52, P-261202-15, kortti nollaus-ja-luovutus 1: samat kohdat kuin ennen ikkunan
+  vaihtoa 1 M → 400 k): PT pehmeä 200 k / kova 270 k; KK ennakko omistajalle 220 k, nollaus 250 k.
   Viesti kertoo kummankin säännön, koska koukku ei tiedä roolia. Ei riipu Postivahdista.
 - KK:N VÄLITTÄMÄT OMISTAJAN PÄÄTÖKSET (2.11.2026): UserPromptSubmit-viesti KK:lta (from=KK:n id), jonka rivi alkaa
   "OMISTAJAN PÄÄTÖS|OMISTAJAN PYYNTÖ|OMISTAJA klo", muistuttaa kirjaamaan sen työlistaan tools/asemataulu/tyolista.py:llä
@@ -38,7 +39,8 @@ OMISTAJAN_VIESTI = re.compile(r"(?m)^\s*(OMISTAJAN PÄÄTÖS|OMISTAJAN PYYNTÖ|O
 TYOLISTA_KOMENTO = "python3 -I tools/asemataulu/tyolista.py"
 VANHA_H = 3
 JUNA = re.compile(r"KUITATTU|LUKITSE|OMISTAJA PYYSI|BUILD 1\d\d|TF 1\d\d|juna(an)? 1\d\d", re.I)
-IKKUNA = 400_000  # get_usage 2.12. 09.5x: contextWindow 400000 sekä Opus (PT) että Fable (KK) (KK:N PÄÄTÖS 09.48)
+IKKUNA = 400_000  # vain %-näyttöön (get_usage 2.12. 09.5x: contextWindow 400000 sekä Opus (PT) että Fable (KK))
+PT_PEHMEA, PT_KOVA, KK_ENNAKKO, KK_NOLLAUS = 200_000, 270_000, 220_000, 250_000  # P-261202-15
 LOPPU_TAVUT = 3_000_000  # viimeinen mallikutsu löytyy tallenteen lopusta
 
 
@@ -72,8 +74,8 @@ def saa_muistuttaa(laji, sessio="", vali=VALI):
     return True
 
 
-def konteksti_prosentti(polku):
-    """Viimeisen pääkeskustelun mallikutsun konteksti prosentteina, tai None."""
+def konteksti_tokenit(polku):
+    """Viimeisen pääkeskustelun mallikutsun konteksti tokeneina, tai None."""
     with open(polku, "rb") as f:
         f.seek(0, os.SEEK_END)
         koko = f.tell()
@@ -91,7 +93,7 @@ def konteksti_prosentti(polku):
         u = (e.get("message") or {}).get("usage") or {}
         tokenit = u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0) + u.get("cache_creation_input_tokens", 0)
         if tokenit:
-            return round(100 * tokenit / IKKUNA)
+            return tokenit
     return None
 
 
@@ -100,19 +102,20 @@ def kontekstivahti(d, sessio):
     polku = str(d.get("transcript_path") or "")
     if not polku or not os.path.exists(polku):
         return None
-    p = konteksti_prosentti(polku)
-    if p is None or p < 40:
+    tokenit = konteksti_tokenit(polku)
+    if tokenit is None or tokenit < PT_PEHMEA:
         return None
+    p = f"{round(tokenit / 1000)} k ({round(100 * tokenit / IKKUNA)} % ikkunasta)"
     LUOV = ("luovutus tiedostoksi /Users/Shared/Claude/luovutukset/<rooli>-<pvm>-<klo>.md (≤ 8 kt, ei työpuuta/haaraa/PR:ää), "
             "tallenne (python3 tools/tallenna-keskustelu.py <keskustelu-uuid> <Rooli>), nollaus (clear_session self), ei viestiä Postivahdille")
-    if p >= 50:
-        if not saa_muistuttaa("konteksti-50", sessio, VALI):
+    if tokenit >= PT_KOVA:
+        if not saa_muistuttaa("konteksti-kova", sessio, VALI):
             return None
-        return (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ 50 % (ikkuna 400 k): KOVA RAJA (kortti nollaus-ja-luovutus 1 ja 10). "
-                f"PÄÄTOIMITTAJA: lopeta uudet työt: {LUOV}; toistuu 10 min välein. KESKUSTELUKANAVA: aloitus.md, nollaa itsesi heti.")
-    return (f"KONTEKSTIVAHTI (hook): konteksti {p} % ≥ 40 % (ikkuna 400 k): pehmeä raja (kortti nollaus-ja-luovutus 1). Ei uusia isoja "
-            f"tehtäviä; PÄÄTOIMITTAJA: ensimmäisellä luontevalla tauolla, viimeistään 50 %:ssa: {LUOV}. KESKUSTELUKANAVA: aloitus.md ajan tasalle, "
-            f"nollaus työn rajalla ilman korttia (kortti nollaus-ja-luovutus 3).") if saa_muistuttaa("konteksti-40", sessio, 2 * VALI) else None
+        return (f"KONTEKSTIVAHTI (hook): konteksti {p} ≥ 270 k: KOVA RAJA (kortti nollaus-ja-luovutus 1 ja 10). "
+                f"PÄÄTOIMITTAJA: lopeta uudet työt: {LUOV}; toistuu 10 min välein. KESKUSTELUKANAVA (nollaus 250 k): aloitus.md, nollaa itsesi heti.")
+    return (f"KONTEKSTIVAHTI (hook): konteksti {p} ≥ 200 k (kortti nollaus-ja-luovutus 1). PÄÄTOIMITTAJA: pehmeä raja, ei uusia isoja "
+            f"tehtäviä; ensimmäisellä luontevalla tauolla, viimeistään 270 k:ssa: {LUOV}. KESKUSTELUKANAVA: 220 k:ssa ennakko omistajalle ja aloitus.md "
+            f"ajan tasalle, nollaus 250 k:ssa työn rajalla ilman korttia (kortti nollaus-ja-luovutus 3).") if saa_muistuttaa("konteksti-pehmea", sessio, 2 * VALI) else None
 
 
 def taulumuistutus(d, tapahtuma, sessio):
