@@ -115,6 +115,7 @@
 | Talot tulevat saapuessa näkyviin vähitellen keskeltä | PÄÄLLÄ | porras jakaa palat tasan aikarajaan, raja pelin kamerasta (fov, kuvakorkeus · renderScale), TaloSaapumisPorras.cs, TaloLohkot.cs | TaloKerros.PorrasPaalla, oletus päällä | 131efa3bd6 | VS | talojen-tyyliperheet |
 | Kiiltolaikut talojen kiviseinissä ja katoissa | PÄÄLLÄ | ainekirjaston sileät laikut kiilloksi (Aine.hlsl AineKiiltoLaikku), myös lähitalo; lasissa ei | aineet vaihtelu 0\|1, oletus 1 | df0a16c3e2 | VS | ainekirjasto |
 | Talot tulevat näkyviin vähitellen keskeltä saapuessa, laskeutuessa, hypyssä ja kävellessä | PÄÄLLÄ | porras katon alla joka polulla, maassa kuvassa oleva ja lähin ensin, TaloSaapumisPorras.cs r. 255 | TaloKerros.PorrasPaalla, oletus päällä | 3c1901e4bf | VS | talojen-tyyliperheet |
+| Talo alkaa pylväikön, porttikäytävän ja holvikäytävän yläpuolelta; käytävän vieressä aina seinä | PÄÄLLÄ | talopalat leikataan kaistoista (katetut_kaistat.py), reunoille seinä maasta kattoon (tee_palat.py), talot v41 | – | e337e3edd9 | KS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
