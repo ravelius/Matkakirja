@@ -21,8 +21,8 @@ Päivitetty: 1.12.2026 klo 14.3x (PT local_cd7e8c8f): TILINVAIHTO tilille samire
 | Lavastaja (ent. Linnanrakentaja) | local_f46ab45e-b4c4-4153-ad30-b72c93a11c49 | /Users/Shared/Claude/Matkakirja-linnanrakentaja | Opus, high (omistaja 23.11. 21.25, P-261123-67) | Codexin mallien kokoaminen kohtauksiksi (Louvre, linnan huoneet), museon kehysten pinnat |
 | Projektiseppä (ent. Siirtoseppä) | – (levossa: ei sessiota tällä tilillä; PT luo tarvittaessa) | /Users/Shared/Claude/Matkakirja-siirtoseppa | Opus, high | yksi projekti alusta loppuun: nyt Olavinlinna (logiikka, botti, Tripo-pilotin kokoaminen) |
 | Työkaluseppä | – (levossa: ei sessiota tällä tilillä; PT luo tarvittaessa) | /Users/Shared/Claude/Matkakirja-tyokaluseppa | Opus, high | tuotantoputken tarkistukset: Codex-tuontitarkistus, kameratesti, nykäysvahti, botin putki |
-| Sisältökirjuri | local_38896b88-8b73-48f1-8f32-713e0582f8b7 | /Users/Shared/Claude/Matkakirja-sisaltokirjuri | Sonnet 5.5, high | tekstit, esittelyt, kerronta |
-| Äänittäjä | local_aa7b9c09-5023-4878-9b5b-56c7eb90d17e | /Users/Shared/Claude/Matkakirja-aanittaja | Sonnet 5.5, high | musiikki ja äänet (auto-tila) |
+| Sisältökirjuri | local_d1a7a7c5-e88b-4440-828d-644feb038b3a | /Users/Shared/Claude/Matkakirja-sisaltokirjuri | Sonnet 5.5, high | tekstit, esittelyt, kerronta |
+| Äänittäjä | local_e82980d8-c56b-43cd-b826-190ec299256b | /Users/Shared/Claude/Matkakirja-aanittaja | Sonnet 5.5, high | musiikki ja äänet (auto-tila) |
 | Laitetestaaja | – (levossa: ei sessiota tällä tilillä; PT luo tarvittaessa) | /Users/Shared/Claude/Matkakirja-laitetestaaja | Sonnet 5.5, high | laitetestit |
 | TARKASTAJA (omistaja 20.11. 20.52, P-261120-23) | local_208cbf2c-cdb3-43e5-bbd4-0c5e348b6b7f (omistaja loi 20.11. 22.1x, KK; vanha b64d4189 arkistoitu; aloitusviesti /Users/Shared/Claude/luovutukset/tarkastaja-aloitus.md) | /Users/Shared/Claude/Matkakirja-fable (vain luku) | Opus, high | roolien palautusten tarkistus KK:lle (kelpaa / korjattava) |
 | Postivahti | local_43b837de-4672-43fb-b105-03d402f77391 | /Users/Shared/Claude/Matkakirja-posti | Sonnet 5.5, medium | mittarit, hälytykset, roolien nollaukset |
