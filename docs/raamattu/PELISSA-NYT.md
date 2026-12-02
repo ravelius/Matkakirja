@@ -77,6 +77,7 @@
 | Maa läheltä lajeittain: asfaltti, reunakivi, kiveys, laatta, nurmi, hiekka, vesi; rajat suoria tai kaaria | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja lajipalan etäisyyskentästä (ElavaLaji.cs laji25) | valo maa 0\|1, oletus 1 | 435eac53b4 | NS, VS, KS | maa |
 | Katu reunakivestä reunakiveen asfalttia pyöräkaistoineen, puiston käytävät vaaleaa soraa | PÄÄLLÄ | lajipala laji26: katutila OSM-leveyksistä (ElavaLaji R, PY), sora EmaSora, asfaltti EmaAsfaltti 1:2,5 julkisivusta (avain -a3) | valo maa 0\|1, oletus 1 | 8d6079adc9 | KS | maa |
 | Kadun pienet merkit: asfaltin paikkaukset ja saumat, suorakaidekannet, palopostikannet ja metron tuuletusritilät | PÄÄLLÄ | maan varjostin, sääntökortti maan-pienet-merkit.json + OSM-data maakannet-pariisi.json (Maamerkinnat.PienetSaannot) | maa merkinnat paikat 0 | fab93d649 | KS | maa |
+| Tarkka maa kauempaa ja lennossa uudemmilla iPadeilla (taso 3–4; ARVIO kunnes mitattu) | PÄÄLLÄ | laatutaulun rivit maa.* (laatutasot-kaupunki.json), ValoKerrokset.MaanRajatTasolle, ElavaMaa.KaytaLaatutaso | laatutaso tehokas 2\|3 | 14b0a2c8a6 | VS | maa |
 
 ## Talot ja julkisivut
 
@@ -121,6 +122,10 @@
 | Kävelyn heijastus ei näytä vanhaa paikkaa hypyn jälkeen | PÄÄLLÄ | kuutio kelpaa vain 200 m:n sisällä kävelijästä, leikkaava katkos pudottaa vanhan, vaihto odottaa häivytyksen (KatuHeijastus.cs) | heijastus 0\|1\|tila, oletus 1 | 71b673a567 | VS | katuheijastus |
 | Aidat, portinpylväät, muurit, patsaat ja kalusteet eivät katoa katsetta kääntäessä | PÄÄLLÄ | koko verkon pallo ruututestiin ja suuntaraja kaikista lähiosista (Patsaat.cs, Kalusteet.cs, ViivaSuunta.cs KaantoKarsinta) | – | ca04bb4d50 | KS | talojen-tyyliperheet |
 | Talojen pienet osat häipyvät tasovaihdossa | PÄÄLLÄ | kaistalla pois jäävä osa omana alueena, ruudun kuvio leikkaa (TaloLohkot.NaytaKaista) | TaloEtaisyys.KaistaPaalla, päällä | 7d2b8b9463 | VS | talojen-tyyliperheet |
+| Pariisin talon tyyli rakennusiän mukaan (Marais vanhaa, bulevardit Haussmannia) | PÄÄLLÄ | talo ilman omaa rakennusvuotta saa 50 m:n ruutunsa Apur-rakennuskauden (talotyypit.valitse sääntö 2), leivottu palan tyyppitavuun; talopaketti pariisi v42 | – | c5f96ae830 | VS | talojen-tyyliperheet |
+| Talot jatkuvat lennossa datan reunaan kortteleina | PÄÄLLÄ | Talosäteen takana korttelit prismoina, kaista ja litteä 1 km:n ulkoreuna; Kartta/KaukotasoKerros.cs; Pariisi, Rooma | talot.kaukotasoM, oletus 20000 | d3b95a277f | NS | kaukotaso |
+| Pariisin talon tyyppi korjattavissa tiedostolla, sama lähellä ja kaukana | KYTKIN | tee_palat.py 5. arg → tyyppi tavuun; paketti v43 ämpärissä | osoitin v42 → v43 omistajan sanalla | 8d6565f80 | VS | talojen-tyyliperheet |
+| Lähitalot istuvat rinteessä maahan: ovi kadun tasossa, perustus sokkelin linjassa | PÄÄLLÄ | yksi lattia taloa kohden, LahiTaloRinne.Jalka (LahiTaloPala.cs); perustus sokkelin ulkonemalla | liikkeet talo rinne | c458ada656 | LAV | lahikeha |
 
 ## Nähtävyydet
 
@@ -328,6 +333,7 @@
 | Kuvassa näkynyt auto ei katoa kesken kadun, kun maan kohta latautuu | PÄÄLLÄ | Edellinen maan asema pitää auton enintään 4 m:n päässä, kunnes uusi haetaan (AutoAsemat.Pito, KartanElama.Autot.cs AutonAsento) | – | 00187cd6c9 | PK | autot |
 | Kävellen autot liikkuvat tasaisesti, vaikka liike lasketaan joka toinen ruutu; lähimmät autot samat katseen suunnasta riippumatta | PÄÄLLÄ | liike joka toinen ruutu, piirto ennakolla; joukko kaistapisteestä (AutoLiike.cs Asento, Varalla) | – | 57f58477c5 | PK | autot |
 | Pysäköidyt autot tulevat kuvaan heti toisella käynnillä; kävellessä lähikaistojen autot heräävät muutamassa ruudussa nykimättä | PÄÄLLÄ | lasku levylle (avain lähteestä ja buildGUIDista), adoptio 24 kaistaa kutsua kohden (PysakoidytLevy.cs, AutoLiike.cs) | – | 13f621ace9 | PK | autot |
+| Autojen liike taustasäikeessä (ei näkyvää muutosta) | KYTKIN | askel taustasäikeessä, pääsäie jättää syötteen ja lukee tilannekuvan vaihtopuskurista, AutoTausta.cs | autot saie 0/1, oletus 0 | 97c23ae2fc | PK | autot, vaihtopuskuri |
 
 ## Puut ja kasvit
 
@@ -363,6 +369,8 @@
 | Lähipuiden lehvästö iPadilla | PÄÄLLÄ | Puukoneen väri jonossa 3090, yksi hylkäys; lähi- ja keskitason lehtikortti 1–6 kertaa, kopion koko muunnelmittain (LatvusTiheys, PkKopio); Puukone.shader | ui kartanelama puukone 1\|0, oletus 1 | abe3c038c | NUI | puukone |
 | Kukkapenkit ja kalusteet ehjinä | PÄÄLLÄ | Penkin maa päättyy reunukseen, kaukopenkit kukkien värinä (ElavaMaa.hlsl); skootteri ja tuolipenkki yhtenäisiä (OhjelmaKohdeKalusteet.cs); alueen puut eivät Puukoneen sekaan | – | 9964e8a3e7 | NUI | puukone, kalusteet |
 | Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa | PÄÄLLÄ | kaukoraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja, KehaLaskuri paino = ruudun puut), ei kartion PuuMax-täyttymästä; KartanElama.Puut.cs RakennaPuut | – | f3a46c9fcc | PK | lahikeha |
+| Puut jatkuvat ryhminä talojen kaukotason reunaan lennossa | PÄÄLLÄ | Kantaman takana latvuskortti 62,5 m lohkoa kohden, kun KaukotasoReuna.UlkoM > 0; KartanElama.PuuRyhmat.cs | puut.ryhmat, oletus 1 | 37dbb76ec6 | NUI | puukone |
+| Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa, myös lennossa korkealta | PÄÄLLÄ | vaakaraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja), piirron raja √(vaaka² + korkeus²) (PiirtoKauko); KartanElama.Puut.cs RakennaPuut | – | 391e219671 | PK | lahikeha |
 
 ## Kävely ja kamera
 
@@ -453,6 +461,7 @@
 | Nähtävyysalueet ja ohjelmakohteet rakentuvat lennossa vuorotellen | PÄÄLLÄ | yhteinen latausvuoro: vaihe kysyy vuoron, toteuma kirjataan; Nahtavyysalue.cs r. 2680, OhjelmaKohteet.cs | lentorauha uusi/vanha, oletus uusi | ec09cba658 | NR | nahtavyysalue |
 | Nähtävyysalue syntyy lennossa vaihe kerrallaan, mallit ja puut luetaan taustalla; rikkinäinen tiedosto haetaan uudelleen | PÄÄLLÄ | jäsennys taustasäikeessä, odottava vaihe ei vie ruutua; Nahtavyysalue.cs r. 2688, 3789 | lentorauha uusi/vanha, oletus uusi | 1a88eff9cb | NR | nahtavyysalue |
 | Aloituslennon introkuvat tulevat lennon lopussa ennen latauksen nykäyksiä | PÄÄLLÄ | Väliruutu 2,5 s ennen perilletuloa, raskas työ odottaa kuvaa 1; lentoääni ja -repliikki valmiiksi aloituksessa; PeliOhjain.KaupunginSynty.cs | – | 00a479d918 | PK | latausruutu |
+| Kysymys "Haluatko nähdä kadonneen palatsin?" isoisän ja Pulun jälkeen joka tulotavalla, myös kartalta napauttaen, kerran kunnes vastattu | PÄÄLLÄ | KohtausMaassa.MitenAlkaa (r. 106), SaavuLehteen r. 2045 | ui lp2 vastattu | 08ac4bc937 | PK | kadonnut-ihme |
 
 ## Kartta
 
@@ -460,6 +469,8 @@
 |---|---|---|---|---|---|---|
 | Kartan veto noston kuvan päältä: pystyveto liikuttaa karttaa, vaaka selaa kuvia, napautus suurentaa | PÄÄLLÄ | KarttaPortti.KuvanVetoKartalle → PalloKierto.EleKartalle (UI/PinnausJaksot.cs) | – | 226d821f09 | PK | kävely |
 | Kartta lepää paikallaan: nimet, 3D-merkit ja nostot lasketaan vain liikkeestä; vuosilapun rivit vaihtuvat muutaman ruudun aikana | PÄÄLLÄ | NimiLepo.cs, MerkkiPaikkaMuisti.cs, NakymaMuutosPaatos.cs; UI/VuosilappuPaatos.cs | – | ac8b042026 | NUI | nakyvyys |
+| Kartan nimet ja 3D-merkit lepäävät, kun kartta seisoo, ja heräävät heti muutokseen | PÄÄLLÄ | Laskenta vain syötteen tai paikan muuttuessa, levossa piirto välimuistista; Kartta/NimiLepo.cs, PiirrosKerros.Tahdet.cs | – | ad9a1c48a | NUI | kartan-lepo |
+| Kaupungin kartan kohteet ilman omaa merkkiä näkyvät nimikylttinä, ei pyöreitä kuvapalloja | PÄÄLLÄ | nimi keskellä nostokortin pistettä, napautusala ≥ 44 pt, kaikki kaupungit (NostotKartalla.cs) | – | ba7bd5e3b | NUI | noston-kuvat |
 
 ## Käyttöliittymä
 
