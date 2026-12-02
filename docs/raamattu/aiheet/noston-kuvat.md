@@ -1,4 +1,4 @@
-# noston-kuvat · vastuu NUI · tarkistettu 18.11.2026
+# noston-kuvat · vastuu NUI · tarkistettu 2.12.2026
 
 TAVOITE: Noston kuvat ovat oikeita, kerronnan mukana tulevia ja oikeassa paikassa; kartalla kuvan päällä näkyy vain kohde.
 
@@ -15,6 +15,7 @@ SÄÄNNÖT:
 10. Noston kuva on valoisa: ei mustaa taustaa eikä yökuvaa. Mitta: harmaasävyn keskiarvo vähintään 60/255 ja tummia pikseleitä (< 40) alle 50 %; mittaus 24.11.2026: docs/raportit/nostokuvien-kirkkaus-20261124.md. [P-261124-5]
 11. Kaupungin kartalla kuvapallo pois kohteelta, jolla on jo muu symboli; kohteen nimi symbolin alle. Symboli ei liiku: se on kiinteästi samassa maailmanpisteessä, josta nostokortti aukeaa. [P-261128-9]
 
+12. Kaupungin kartalla merkittömät kohteet näytetään nimikyltillä ilman kuvapalloa, kaikissa kaupungeissa. [P-261202-36]
 EI VIKA:
 - Ei vielä merkittyjä.
 
