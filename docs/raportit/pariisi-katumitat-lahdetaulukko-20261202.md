@@ -1,6 +1,6 @@
-# Pariisin katumitat: lähdetaulukko v2 (haettu 2.12.2026)
+# Pariisin katumitat: lähdetaulukko v3 (haettu 2.12.2026)
 
-Rivejä 69: A=24, B=18, C=3, PUUTTUU=24. Täysi aineisto: katumitat.tsv (sama kansio). v1: ../katumitat.tsv (61 riviä: A=15, B=15, C=1, PUUTTUU=30).
+Rivejä 72: A=24, B=18, C=3, PUUTTUU=27. Täysi aineisto: katumitat.tsv (sama kansio). v2: ../v2/katumitat.tsv (69 riviä: A=24, B=18, C=3, PUUTTUU=24). v1: ../katumitat.tsv (61 riviä: A=15, B=15, C=1, PUUTTUU=30).
 
 ## Rivit (arvolliset)
 
@@ -78,6 +78,22 @@ Rivejä 69: A=24, B=18, C=3, PUUTTUU=24. Täysi aineisto: katumitat.tsv (sama ka
 - R06b pysäköintiruudun mitat (pituus x leveys), pitkittäinen (kaikki): IISR ei anna mittoja; Pariisin/AFNOR-normi ei löytynyt | v2: Wikipedia fr Stationnement, Stationnement en France, en épi, en créneau, en bataille ei anna pituutta eikä viistoruudun mittoja; leveys 2,30 m rivillä R06e (C)
 - R06c pysäköintiruudun mitat, viisto- ja kohtisuora (kaikki): Sama | v2: katso R06b; viisto-/kohtisuoran ruudun mitat eivät löytyneet haetuista Wikipedia-artikkeleista
 - R07j pysäytysviivan etäisyys suojatiestä (kaikki): IISR-teksti ei anna etäisyyttä (viiva 'ennen suojatietä') | v2: IISR 7 art. 113/118 ei anna etäisyyttä numerona; ei muuta lähdettä haettu
+
+- R10a01 risteyksen kulmasäde (reunakiven kaarres... (kapea katu): Haettu 2.12.2026, ei lukuarvoa: fr.wikipedia Rayon_de_braquage (ajoneuvon kääntösäde, ei risteyksen reunakivi), fr.wikipedia Intersection_(voie), Carrefour (kauppaketju), Avancée_de_trottoir (ei lukuja), en.wikipedia Curb_extension (vain laadullinen: 'reducing the turning radius of drivers', ei lukua), Intersection_(road), Curb_cut, Turning_radius; Cerema: boutique/dtrf ja boutique-haku 'carrefour' (dynaaminen, ohjaa doc.cerema.fr:iin, jonka robots.txt kieltää kaikki); Cerema-opasten (Carrefours urbains, Conception des carrefours, Aménagement des carrefours à feux) PDF-osoitteita ei löydy sallituilla sivuilla; NACTO (Corner radii) robots.txt 403. Pelin oletus 2/3/5 m on pelin oma, ei lähteestä
+- R10a02 risteyksen kulmasäde (reunakiven kaarres... (tavallinen katu): Haettu 2.12.2026, ei lukuarvoa: fr.wikipedia Rayon_de_braquage (ajoneuvon kääntösäde, ei risteyksen reunakivi), fr.wikipedia Intersection_(voie), Carrefour (kauppaketju), Avancée_de_trottoir (ei lukuja), en.wikipedia Curb_extension (vain laadullinen: 'reducing the turning radius of drivers', ei lukua), Intersection_(road), Curb_cut, Turning_radius; Cerema: boutique/dtrf ja boutique-haku 'carrefour' (dynaaminen, ohjaa doc.cerema.fr:iin, jonka robots.txt kieltää kaikki); Cerema-opasten (Carrefours urbains, Conception des carrefours, Aménagement des carrefours à feux) PDF-osoitteita ei löydy sallituilla sivuilla; NACTO (Corner radii) robots.txt 403. Pelin oletus 2/3/5 m on pelin oma, ei lähteestä
+- R10a03 risteyksen kulmasäde (reunakiven kaarres... (bulevardi/leveä katu): Haettu 2.12.2026, ei lukuarvoa: fr.wikipedia Rayon_de_braquage (ajoneuvon kääntösäde, ei risteyksen reunakivi), fr.wikipedia Intersection_(voie), Carrefour (kauppaketju), Avancée_de_trottoir (ei lukuja), en.wikipedia Curb_extension (vain laadullinen: 'reducing the turning radius of drivers', ei lukua), Intersection_(road), Curb_cut, Turning_radius; Cerema: boutique/dtrf ja boutique-haku 'carrefour' (dynaaminen, ohjaa doc.cerema.fr:iin, jonka robots.txt kieltää kaikki); Cerema-opasten (Carrefours urbains, Conception des carrefours, Aménagement des carrefours à feux) PDF-osoitteita ei löydy sallituilla sivuilla; NACTO (Corner radii) robots.txt 403. Pelin oletus 2/3/5 m on pelin oma, ei lähteestä
+
+## Mikä muuttui v2:sta
+
+Uudet rivit (3 kpl, kaikki PUUTTUU): R10a01 (kapea katu), R10a02 (tavallinen katu), R10a03 (bulevardi/leveä katu): risteyksen kulmasäde eli reunakiven kaarresäde kadunkulmassa (fr. rayon de raccordement / rayon de bordure; en. curb return radius). Tunnus R10a, koska R09a-e on jo käytössä (rakennusten korkeus yms.).
+
+Mikään haettu lähde ei antanut lukua. Pelin oletus 2 / 3 / 5 m (kapea / tavallinen / bulevardi) on pelin oma, ei lähteestä, eikä sitä ole kirjattu lähteeksi. Vanhoja rivejä ei muutettu.
+
+Haetut sivut (lahteet3/): fr.wikipedia Rayon_de_braquage, Intersection_(voie) [tiedostonimi wp_fr_Intersection_route.html], Carrefour, Avancée_de_trottoir; en.wikipedia Curb_extension, Intersection_(road), Curb_cut, Turning_radius; cerema.fr boutique/dtrf ja boutique-haku 'carrefour'. Yhdessäkään ei kulmasädeluvuja.
+
+Kielletty tai virhe (v3, ei kierretty): https://nacto.org/... corner-radii (robots.txt HTTP 403); https://doc.cerema.fr/ (robots.txt estää kaikki, joten Cerema-oppaat Carrefours urbains / Conception des carrefours / Aménagement des carrefours à feux eivät avaudu; cerema.fr/system/files-polut sallittuja, mutta tarkkoja PDF-osoitteita ei löydy ilman hakua); http://voiriepourtous.cerema.fr/ (robots.txt 404 ohjauksen jälkeen); fr.wikipedia Carrefour_(voirie) ja Carrefour_(route) (404); fr.wikipedia Oreille_de_trottoir (404); cerema.fr/.../amenagement-voirie-eclairage-public/carrefours (404). Hakukonetta ei käytetty (ei sallittu).
+
+Jatkoon: Cerema-opas Carrefours urbains tai ITUR/CERTU-julkaisu tarvitsee täsmällisen PDF-osoitteen (omistajan tai KK:n antama) tai muun sallitun lähteen.
 
 ## Mikä muuttui v1:stä
 
