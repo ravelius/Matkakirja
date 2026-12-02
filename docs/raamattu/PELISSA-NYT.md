@@ -383,6 +383,7 @@
 | Risteilyaluksen kyyti: nousu kannelle ja viideltä laiturilta (myös Eiffel-torni), katse vapaa, pois laiturilla (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros, Risteily, KansiKyyti | ui kartanelama jokialukset kyyti nouse\|pois [laituri N]\|katse\|tila | 8a2109090d | PK | kyytikierros |
 | ISS:n sauva, dioraaman veto, lentopelin näppäimet ja seikkailun katse kiihtyvät ja pysähtyvät samalla jousella kuin kartan sauvat | PÄÄLLÄ | Ohjainakseli ja Ohjainkaytos (ohjain.json), Peliohjain.cs | – | 1883e2949d | PK | kamera |
 | Tähtäin, lasku ja kävely eivät vie suljetun rakennuksen sisään (myös Louvre, Hôtel de Ville) | PÄÄLLÄ | katettu alue ilman yhteyttä ulos ei ole maata, kehää eikä laskuruutua, KulkuKartta.cs | kulkukartta katto 0\|1, oletus 1 | dc0be043a9 | NR | kävely |
+| Alin 4/15 on kävelysauva (ylös eteen kunnes nousee, alas taakse, sivulle sivuttain), ylempi katse; kaksi sormea ei zoomaa | PÄÄLLÄ | poikkeama alkupisteestä / Sade, KavelyAlueVeto.cs; ohjain.json kavely.AlueVeto.Sade 0.07 | – | 2413590c37 | PK | kävely |
 
 ## Lento ja saapuminen
 
