@@ -5254,6 +5254,17 @@ export const NAHTAVYYSJUTUT = {
           korkeus: 800,
         },
         {
+          osoite: 'https://media.matkakirja.app/kuvat/riemukaari-kaiverrus.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Kohokuva Riemukaaren seinässä',
+          selite: 'Kohokuva Riemukaaren seinässä',
+          lahde: 'Jebulon, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Jebulon',
+          lisenssi: 'CC0',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
           osoite: 'https://media.matkakirja.app/kuvat/riemukaari-godefroy.jpg',
           laji: 'valokuva',
           lyhyt: 'Godefroyn kaksitaso kaaren alla 1919',
