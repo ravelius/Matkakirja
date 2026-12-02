@@ -1258,6 +1258,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-45",
+   "nimi": "VÄHITEN TYHJÄKÄYNTIÄ, KOKONAISUUS NOPEIMMIN",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "2.12.2026",
+     "klo": "09.16",
+     "lahde": "P-261202-10",
+     "sanat": "tai auttaisiko jokin työtapa muutos sessioille, jotta vastaavia vikoja tulisi jatkossa vähemmän? se ei periaatteessa ole ongelma jos julkaisu myöhästyy. ainut mikä merkitsee on löytää tapa jossa ns. tyhjäkäyntiä on vähiten ja kokonaisuus vikojen korjauksineen etenee nopeimmalla mahdollisella tavalla.",
+     "sha": "9146a32d90f37982",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-02T07:16:12.158Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
