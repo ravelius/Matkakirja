@@ -158,6 +158,7 @@
 | Isot seinät valossa: leivottu itsevarjo vaalenee näkyvän varjon mukaan, Hôtel de Villen valumat listojen alla | PÄÄLLÄ | OhjelmaKohdeItsevarjo.VaaleneIsot, HvValumanLahde (OhjelmaKohdeGeometria.cs) | valo nd 3 | 4372e707d | NR | nahtavyysmallit |
 | Saint-Eustachen lyhtyjen pylväät lasia vasten, Hôtel de Villen patsaat pilasterien paikalla, Saint-Michel lähimallina 40 m:iin | PÄÄLLÄ | SePylvasKeha, Julkisivu patsaat, lod_raja_m 40 | – | 3ef1cb3647 | NR | nahtavyysmallit |
 | Tyyppikirkoissa suippoikkunat kokonaisina ja päädyissä | PÄÄLLÄ | ikkunat venytyksen jälkeen ≤ 7 m välein, päätyaukot (OhjelmaKohdeTyyppimallit.cs r. 138) | – | e42bafee42 | VS | kirkot |
+| Louvren porttikäytävät ja Hôtel de Villen läpikulku käveltävinä holveina (18) | PÄÄLLÄ | holviaukko molempiin seiniin + tunneli (OsaSyvaKaariaukko Avoin); OhjelmaKohdePariisiLouvre.cs, HotelDeVillePohja | – | 8c67257de5 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
