@@ -516,10 +516,15 @@ if (komento === 'hae') {
   // Rivivahti (KK:N PÄÄTÖS 23.11.2026 klo 19.32): karsittu kirjastorivi = rooli rakentaa saman osan uudelleen (C-talo 8).
   let poistoviesti = '';
   if (a.startsWith('KIRJASTOT')) {
-    const rivit = (t) => (t || '').split('\n').filter((l) => l.startsWith('| ') && !l.startsWith('| Nimi |')).length;
+    // Nimet, ei määrä (PT 2.12. 11.2x): rivin siirto toiseen KIRJASTOT-tiedostoon ei ole poisto (KIRJASTOT-data.md, KK:N PÄÄTÖS 11.11).
+    const nimet = (t) => (t || '').split('\n').filter((l) => l.startsWith('| ') && !l.startsWith('| Nimi |'))
+      .map((l) => l.split('|')[1].trim().toLowerCase());
     const avaimet = Object.keys(PERUSTA).filter((x) => x.startsWith('KIRJASTOT'));
-    const ennen = avaimet.reduce((n, x) => n + rivit(lue(korttiPolku(x))), 0);
-    const jalkeen = ennen - rivit(lue(korttiPolku(a))) + rivit(teksti);
+    const muut = new Set(avaimet.filter((x) => x !== a).flatMap((x) => nimet(lue(korttiPolku(x)))));
+    const kaikki = new Set([...muut, ...nimet(lue(korttiPolku(a)))]);
+    const uudet = new Set([...muut, ...nimet(teksti)]);
+    const kadonneet = [...kaikki].filter((n) => !uudet.has(n));   // nimi, joka katoaa kaikista KIRJASTOT-tiedostoista
+    const ennen = kaikki.size, jalkeen = ennen - kadonneet.length;
     if (jalkeen < ennen) {
       if (!poisto || !/^[PR]-\d{6}-\d+$/.test(poisto)) viat.push(`RIVIVAHTI: kirjastorivejä ${ennen} → ${jalkeen}; poisto vaatii --poisto <P-…|R-…> (poistopäätöksen tunnus). Siirrossa lisää rivi ensin toiseen tiedostoon.`);
       else poistoviesti = ` (rivejä ${ennen} → ${jalkeen}, poisto ${poisto})`;
