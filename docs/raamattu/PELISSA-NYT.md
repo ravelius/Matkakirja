@@ -357,6 +357,7 @@
 | Pensaat ja pensasaidat lajeittain | PÄÄLLÄ | Leikatut aidan osat 5 lajista 60 m:n sisällä (laji viivalle, lyhyt suljettu 0,5 m reunus), pensaikot laikkuina; PensasLajit.cs | ui kartanelama puukone 1\|0, oletus 1 | cf1ac617c | NUI | puukone |
 | Lähipuiden lehvästö iPadilla | PÄÄLLÄ | Puukoneen väri jonossa 3090, yksi hylkäys; lähi- ja keskitason lehtikortti 1–6 kertaa, kopion koko muunnelmittain (LatvusTiheys, PkKopio); Puukone.shader | ui kartanelama puukone 1\|0, oletus 1 | abe3c038c | NUI | puukone |
 | Kukkapenkit ja kalusteet ehjinä | PÄÄLLÄ | Penkin maa päättyy reunukseen, kaukopenkit kukkien värinä (ElavaMaa.hlsl); skootteri ja tuolipenkki yhtenäisiä (OhjelmaKohdeKalusteet.cs); alueen puut eivät Puukoneen sekaan | – | 9964e8a3e7 | NUI | puukone, kalusteet |
+| Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa | PÄÄLLÄ | kaukoraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja, KehaLaskuri paino = ruudun puut), ei kartion PuuMax-täyttymästä; KartanElama.Puut.cs RakennaPuut | – | f3a46c9fcc | PK | lahikeha |
 
 ## Kävely ja kamera
 
