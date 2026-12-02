@@ -12,10 +12,11 @@ SÄÄNNÖT:
 7. Kävelyssä näkyy kerralla 1–2 kävelijää, mieluummin kaukana; puistoissa penkeillä 2 + 1 istujaa. Kaukaiset autot eivät piirry puiden tai talojen päälle. [P-261130-7]
 8. Kahvilan edustan pöydissä istuu ihmisiä, mutta yksi pöytä on aina vapaana, jotta Pulu voi lentää siihen. Pöydillä ja tuoleilla on varjot. [P-261130-10]
 9. Ihmistä ei näytetä väärin: liikkuva ihminen ilman jalkojen liikettä ei piirry millään laitetasolla; kevennys karsii ihmisen ennemmin kokonaan pois. [P-261201-12]
-10. Ihmiset eivät synny eivätkä häviä ruudulla: tulo ja poistuminen vain kuvan ulkopuolella tai peitossa, kaikilla laitteilla. [P-261201-10]
+10. Ihmiset eivät synny eivätkä häviä ruudulla: tulo ja poistuminen vain kuvan ulkopuolella tai peitossa, kaikilla laitteilla, myös kävellessä ja liikkuessa; omistaja näki yhä tyhjästä ilmestyviä (versio 282). [P-261201-10] [P-261202-6]
 
 EI VIKA:
 - Ei vielä merkittyjä.
 
 TEKOTAPA:
 - Valo ja pinnat yleensä: valo-ja-materiaalit.
+
