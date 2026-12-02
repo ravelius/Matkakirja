@@ -113,6 +113,7 @@
 | Talo pois koodimallin paikalta (talopaketti v38) | PÄÄLLÄ | leivonnan poisOsm ja merkkitalot.py koodimallit() talona-listasta; paketti v38, osoitin talot/pariisi.json | – | dfb362f08 | KS | talojen-tyyliperheet |
 | Talot, sillat, suojatiet, muurit ja aidat eivät välähdä pois katsetta kääntäessä | PÄÄLLÄ | piilotus vasta vahvistettuna, säde koko laatikosta; viivoille suuntaraja (SiltaLahiOsat.cs PeittoKaytto, ViivaSuunta.cs) | – | 87bb544959 | KS | talojen-tyyliperheet |
 | Talot tulevat saapuessa näkyviin vähitellen keskeltä | PÄÄLLÄ | porras jakaa palat tasan aikarajaan, raja pelin kamerasta (fov, kuvakorkeus · renderScale), TaloSaapumisPorras.cs, TaloLohkot.cs | TaloKerros.PorrasPaalla, oletus päällä | 131efa3bd6 | VS | talojen-tyyliperheet |
+| Kiiltolaikut talojen kiviseinissä ja katoissa | PÄÄLLÄ | ainekirjaston sileät laikut kiilloksi (Aine.hlsl AineKiiltoLaikku), myös lähitalo; lasissa ei | aineet vaihtelu 0\|1, oletus 1 | df0a16c3e2 | VS | ainekirjasto |
 
 ## Nähtävyydet
 
