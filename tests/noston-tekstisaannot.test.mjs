@@ -186,8 +186,10 @@ test('erä 3 (L5-5, 14 nähtävyysjuttua): kolme kappaletta, 700–1 000 merkki�
     const nimi = id.slice(2);
     const j = nj[nimi];
     const k = j.teksti.split('\n\n');
-    // Riemukaari (P-261202-25, omistaja 2.12.2026 klo 14.21): viisi kappaletta = viisi kuvaa (kuva osuu kappaleelle 1:1, natiivi ei lue nähtävyysjutun jaksoja).
-    if (k.length !== (nimi === 'Riemukaari' ? 5 : 3)) virheet.push(`${nimi}: ${k.length} kappaletta`);
+    // Kappaleita 3 TAI yhtä monta kuin kuvia (KK 2.12.2026, P-261202-25): natiivi ei lue nähtävyysjutun jaksoja, vaan jakaa kuvat kappaleille
+    // tasavälein (Nostokortti.KuvaJaksot, NostonJaksot.KuvienOsat); kun kappaleita on yhtä monta kuin kuvia, kuva i osuu kappaleelle i.
+    const kuvia = (j.kuvat ?? []).length;
+    if (k.length !== 3 && k.length !== kuvia) virheet.push(`${nimi}: ${k.length} kappaletta, ${kuvia} kuvaa (sallittu 3 tai yhtä monta kuin kuvia)`);
     const m = merkkeja(j.teksti);
     if (m < 700 || m > PITUUS_MAX) virheet.push(`${nimi}: ${m} merkkiä`);
     const rivit = (j.vuodet ?? []).length;
@@ -205,4 +207,22 @@ test('erä 3 (L5-5, 14 nähtävyysjuttua): kolme kappaletta, 700–1 000 merkki�
   assert.equal(metro.lunastus.join('\n\n'), nj['Metro 1900'].teksti, 'Metron kaksi tekstiä eroavat');
   assert.ok(metro.lunastus.join(' ').includes('meni pois muodista'), 'Guimard-visan vastaus ei ole tekstissä');
   assert.ok(!/isoisä/i.test(JSON.stringify(metro)), 'isoisä Metron takynostossa');
+});
+
+test('Riemukaari (P-261202-25, KK 2.12.2026): kuva i osuu kappaleelle i (sama jako kuin Nostokortti.KuvaJaksot), kuva vasta kohdassa jossa siitä puhutaan', async () => {
+  const { NAHTAVYYSJUTUT } = await import('../js/packs/nahtavyysjutut.js');
+  const j = NAHTAVYYSJUTUT.pariisi.Riemukaari;
+  const k = j.teksti.split('\n\n');
+  assert.equal(j.kuvat.length, k.length, 'kuvia pitää olla yhtä monta kuin kappaleita');
+  // NostonJaksot.KuvienOsat(kuvia, osia) = min(osia - 1, i * osia / kuvia)
+  const osat = j.kuvat.map((_, i) => Math.min(k.length - 1, Math.floor((i * k.length) / j.kuvat.length)));
+  assert.deepEqual(osat, j.kuvat.map((_, i) => i));
+  const avain = ['1890', 'kaiverrus', 'godefroy', 'hauta1921', 'liekki'];
+  const sana = ['rakentaa', 'kaiverrettu', 'lensi', 'haudattiin', 'liekki'];
+  j.kuvat.forEach((kuva, i) => {
+    assert.ok(kuva.osoite.includes(`riemukaari-${avain[i]}`), `kuva ${i + 1}: ${kuva.osoite} ei ole riemukaari-${avain[i]}`);
+    assert.ok(k[i].includes(sana[i]), `kappale ${i + 1} ei puhu kuvasta ${avain[i]} ("${sana[i]}")`);
+  });
+  // Hautauksesta vain vuosi (omistaja 2.12.2026 klo 14.21).
+  assert.ok(!/marraskuuta|tammikuuta|\b28\./.test(JSON.stringify(j)), 'hautauksen päivä tai kuukausi näkyy');
 });
