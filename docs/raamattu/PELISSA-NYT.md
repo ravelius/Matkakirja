@@ -447,6 +447,7 @@
 | Alkulennossa isot kuvat tulevat heti, kartta valmistuu niiden alla, ja kuvien jälkeen lento alkaa zoomauksesta alusta | PÄÄLLÄ | kuva 1 ennen kameraa, zoomaus alusta kuvan alla; LatausKuvaSaanto.cs, MatalaKierros.Esilento | – | 646d5753ad | PK | latausruutu |
 | Nähtävyysalueet ja ohjelmakohteet rakentuvat lennossa vuorotellen | PÄÄLLÄ | yhteinen latausvuoro: vaihe kysyy vuoron, toteuma kirjataan; Nahtavyysalue.cs r. 2680, OhjelmaKohteet.cs | lentorauha uusi/vanha, oletus uusi | ec09cba658 | NR | nahtavyysalue |
 | Nähtävyysalue syntyy lennossa vaihe kerrallaan, mallit ja puut luetaan taustalla; rikkinäinen tiedosto haetaan uudelleen | PÄÄLLÄ | jäsennys taustasäikeessä, odottava vaihe ei vie ruutua; Nahtavyysalue.cs r. 2688, 3789 | lentorauha uusi/vanha, oletus uusi | 1a88eff9cb | NR | nahtavyysalue |
+| Aloituslennon introkuvat tulevat lennon lopussa ennen latauksen nykäyksiä | PÄÄLLÄ | Väliruutu 2,5 s ennen perilletuloa, raskas työ odottaa kuvaa 1; lentoääni ja -repliikki valmiiksi aloituksessa; PeliOhjain.KaupunginSynty.cs | – | 00a479d918 | PK | latausruutu |
 
 ## Kartta
 
