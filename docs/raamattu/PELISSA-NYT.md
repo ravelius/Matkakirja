@@ -259,6 +259,7 @@
 | Lasiterassin tuolit | PÄÄLLÄ | KaLasiterassinPoydat + TuolinJalat (OhjelmaKohdeKalusteet.cs), lähi 4 jalkaa 2,4 cm | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | b251e80dc3 | LAV | kalusteet |
 | Katulyhdyt pyörätien vieressä, eivät pyörätien päällä eivätkä kiilassa | PÄÄLLÄ | Paketin paisto siirtää (pyoratie_tolpat.py, katu_sijoittelija.py kiila, kiila_pyora); PyoratieTolpat.cs | – | 0b5e08cbe9 | KS | kalusteet |
 | Wallace-kaivon valmis malli vihreänä valurautana | PÄÄLLÄ | skannaus + mallin sävy "savy" (valmismallit.json, _Savy); koodimalli kytkimellä 0 | kartanelama valmismallit 1\|0, oletus 1 | 97dfe48a6d | LAV | valmismallit |
+| Kadun osat jättävät kulkutilan jalkakäytävälle ja suojatien päät vapaiksi | PÄÄLLÄ | lajitaulun kulkuvayla 1,35 m ja luiska 1,5 m paketissa (katu_sijoittelija.py talotiedolla) ja luiska pelin täydennyksessä (KatuSijoittelija.Luiskalla), vain Pariisin paketti | – | fe6d1626e8 | LAV | sijoittelu |
 
 ## Ihmiset
 
