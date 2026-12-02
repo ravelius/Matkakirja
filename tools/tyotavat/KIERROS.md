@@ -29,5 +29,5 @@ YKSI ScheduleWakeup 3600 s, prompt: "Lue /Users/Shared/Claude/Matkakirja-posti/K
 
 ## Tilinvaihtohälytys (KK 1.12. 12.21, P-261201-16; korvaa P-261130-11 -kohdan)
 - Vaihto tältä tililtä (sami.reivinen@vvi.fi) tilille samireivinen@me.com 98 %:ssa (omistaja 12.21). RAJA 98 (ei 99).
-- Viikko (kaikki mallit) 96 % → heti kk-postiin lajilla HETI; uudelleen 98 %:ssa, ja 98 %:ssa lisäksi yksi rivi PT:lle (local_42a8adcc), joka kirjoittaa siirtopromptin. Uudelle tilille ei aloitusviestejä ennen PT:n sanaa. Ei kuittausta KK:lle.
+- Viikko (kaikki mallit) 96 % → heti kk-postiin lajilla HETI; uudelleen 98 %:ssa, ja 98 %:ssa lisäksi yksi rivi PT:lle (local_cd7e8c8f), joka kirjoittaa siirtopromptin. Uudelle tilille ei aloitusviestejä ennen PT:n sanaa. Ei kuittausta KK:lle.
 - Komento: zsh /Users/Shared/Claude/julkaisija-tyokalut/kk-rivi.zsh postivahti HETI "viikkokiintiö NN %: tilinvaihto me.com-tilille 98 %:ssa" --syy P-261201-16. Tarkista % joka herätyksellä ja muissakin vuoroissa 94 %:sta alkaen.
