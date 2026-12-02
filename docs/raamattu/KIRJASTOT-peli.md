@@ -12,6 +12,7 @@ Uusi toteutus nimeää rivin, jota se jatkaa; valmis sisältää vanhan toteutuk
 | janaselain | UI/Janaselain.cs + Peli/JanaSaannot.cs | Kosketettava jana: luennan kelaus nostopalkin viivasta | – | NUI |
 | nakyvyys | Kartta/Horisonttiusva, NakyvyysLoki, PalloKierto | Nimien ja merkkien yksi näkyvyyssääntö usvassa (`ui nakyvyys`) | – | NUI |
 | tarinarivi | UI/TarinariviSaanto, TarinariviLista, NostoSisalto | Noston tarinarivi nimen alle ja merkistä avatun kortin otsikko (`ui tarinarivit`) | – | NUI |
+| kirjasimet | UI/Kirjasimet, Peli/KirjasinEsilammitys | Pelin fontit järjestelmästä, merkit valmiiksi ennen näkyviin tuloa (esilämmitys levossa) ja aloitusjulisteen oma fontti (`Kirjasimet.Aseta`) | aloitusnäyttö, kaikki UI-teksti | NUI |
 | kohdekortit | tyyliperheet/kohteet/<solmu>.json | Pääkohteiden (K1) tyyli korttina: pinnat, piha, sokkeli ja portaat; tarkistus KohdekortitTestit | – | LAV (kortit), KS (Kohdetyyli) |
 | korttilukija | Kartta/KorttiLukija, KorttiLukijaLataus + tyyliperheet/puu.json | Yhteinen korttien lukija: ketju juureen, lähin solmu voittaa; tarkistus KorttiLukijaTestit | – | KS |
 | kävely | Jalan.Kavelija + IKulkualue (Kehaalue, KulkuKartta) + IKulkupinnat; Kartta.KulkuPinnat | Nauhat (sillan kansi, rantamuurin harja; KS Aseta); vain kävelijä lukee Kulkupinta (edellisestä korkeudesta, askel 0,5 m), MaanPinta.Hae = maa; testit JalanTestit, KulkuPinnatTestit, KulkuPinnatKavelijaTestit | – | PK (kävely), NS (KulkuPinnat) |
