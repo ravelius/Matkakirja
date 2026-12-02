@@ -124,6 +124,7 @@
 | Pariisin talon tyyli rakennusiän mukaan (Marais vanhaa, bulevardit Haussmannia) | PÄÄLLÄ | talo ilman omaa rakennusvuotta saa 50 m:n ruutunsa Apur-rakennuskauden (talotyypit.valitse sääntö 2), leivottu palan tyyppitavuun; talopaketti pariisi v42 | – | c5f96ae830 | VS | talojen-tyyliperheet |
 | Talot jatkuvat lennossa datan reunaan kortteleina | PÄÄLLÄ | Talosäteen takana korttelit prismoina, kaista ja litteä 1 km:n ulkoreuna; Kartta/KaukotasoKerros.cs; Pariisi, Rooma | talot.kaukotasoM, oletus 20000 | d3b95a277f | NS | kaukotaso |
 | Pariisin talon tyyppi korjattavissa tiedostolla, sama lähellä ja kaukana | KYTKIN | tee_palat.py 5. arg → tyyppi tavuun; paketti v43 ämpärissä | osoitin v42 → v43 omistajan sanalla | 8d6565f80 | VS | talojen-tyyliperheet |
+| Lähitalot istuvat rinteessä maahan: ovi kadun tasossa, perustus sokkelin linjassa | PÄÄLLÄ | yksi lattia taloa kohden, LahiTaloRinne.Jalka (LahiTaloPala.cs); perustus sokkelin ulkonemalla | liikkeet talo rinne | c458ada656 | LAV | lahikeha |
 
 ## Nähtävyydet
 
