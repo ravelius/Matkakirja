@@ -3,9 +3,8 @@
 työnsä rajalla."). Asennus: bash tools/hooks/asenna-kontekstivahti-hook.sh (omistaja ajaa itse; käyttäjätaso
 ~/.claude/settings.json, joten koskee myös roolien worktreitä).
 
-Rooli päätellään session kansiosta (cwd), rajat kortti nollaus-ja-luovutus 1 (pehmeä–kova): Postivahti 13–20;
-muut 2/3 × (aloituksen lukema +15 / +25), kuitenkin vähintään lukema +5 / +10 (Matkakirja-posti/aloituslukemat.json,
-KK 14.11. 16.15; kolmannes alas KK 1.12. 21.55); lukema puuttuu → Laitetestaaja ja Äänittäjä 20–27, muut 17–23.
+Rooli päätellään session kansiosta (cwd), rajat kortti nollaus-ja-luovutus 1 (pehmeä–kova) todellisina prosentteina
+mallin ikkunasta (KK:N PÄÄTÖS 2.12. 09.48; ikkuna 400 k kaikilla malleilla): Postivahti 30–40, muut roolit 40–50.
 APULAISET (KK 1.12. 21.55): apulaisen oma konteksti ≥ 170 k → käsky palata ennen 200 k:ta, myös Matkakirja-fablessa. Päätoimittajan ja Keskustelukanavan
 yhteinen kansio Matkakirja-fable ohitetaan: sillä on oma vahti (pt-taulu-muistutus.py). Koskee vain kansioita
 /Users/Shared/Claude/Matkakirja-* ja /Users/Shared/Claude/wt/* (ei omistajan muita projekteja).
@@ -14,6 +13,7 @@ Mittaus enintään kerran 2 minuutissa ja muistutus enintään kerran 10 minuuti
 """
 import json
 import os
+import re
 import sys
 import time
 
@@ -23,55 +23,19 @@ KOSKEE = ("/Users/Shared/Claude/Matkakirja-", "/Users/Shared/Claude/wt/")  # KK 
 MITTAUSVALI = 120
 VALI = 600
 APULAISRAJA = 170_000  # KK 1.12. 21.55: apulainen palaa ennen 200 k:ta
-IKKUNA = 1_000_000  # get_usage: contextWindow 1000000
+IKKUNAT = {"claude-opus": 400_000, "claude-fable": 400_000, "claude-sonnet": 400_000}  # get_usage 2.12. 09.5x: contextWindow 400000 (KK:N PÄÄTÖS 09.48)
+IKKUNA = 400_000  # oletus, jos mallia ei tunnisteta
+
+
+def ikkuna(malli):
+    return next((v for k, v in IKKUNAT.items() if str(malli or "").startswith(k)), IKKUNA)
 LOPPU_TAVUT = 3_000_000
-ALOITUSLUKEMAT = "/Users/Shared/Claude/Matkakirja-posti/aloituslukemat.json"  # Postivahti mittaa nollauksen jälkeen
-# Kansion (tai työpuun) nimen alku → avain aloituslukemat.json:ssa (osoitekirja.md)
-ROOLIAVAIMET = (
-    ("matkakirja-3d-selvittaja", "NS"), ("ns-", "NS"),
-    ("matkakirja-natiivi-ui", "NUI"), ("nui-", "NUI"),
-    ("matkakirja-pelikoodari", "PK"), ("pk-", "PK"),
-    ("matkakirja-karttaseppa", "KS"), ("ks-", "KS"),
-    ("matkakirja-linnanrakentaja", "LAV"), ("lav-", "LAV"),
-    ("matkakirja-sisaltokirjuri", "SK"),
-    ("matkakirja-julkaisija", "JU"),
-    ("matkakirja-valoseppa", "VS"), ("valoseppa-", "VS"),
-    ("proto-kk-nayttamo", "Näyttämöseppä"),
-    ("matkakirja-asemataulu", "Näyttämöseppä"),  # NSe:n ikkuna on Asemataulun kansiossa (osoitekirja 13.11.; KK 15.11. 11.14)
-)
-
-PITKAT = {"NS": "Natiiviseppä", "KS": "Karttaseppä", "VS": "Valoseppä", "ÄÄ": "Äänittäjä"}
-
-
-def aloituslukema(cwd):
-    """Roolin aloituksen lukema (%) Postivahdin tiedostosta, tai None. Avain kansion nimestä (ROOLIAVAIMET)."""
-    nimi = os.path.basename(cwd.rstrip("/")).lower()
-    avain = next((a for alku, a in ROOLIAVAIMET if nimi.startswith(alku)), None)
-    if not avain:
-        return None
-    try:
-        with open(ALOITUSLUKEMAT, encoding="utf-8") as f:
-            data = json.load(f)
-        # Postivahti kirjoittaa osin pitkillä nimillä (Natiiviseppä, Karttaseppä): pitkä nimi ensin, sitten lyhenne
-        luku = next((data[k].get("luku") for k in (PITKAT.get(avain), avain) if k and isinstance(data.get(k), dict)
-                     and data[k].get("luku") is not None), None)
-        return int(luku) if luku is not None else None  # merkkijono ("ei luettu") → ValueError → None
-    except (OSError, ValueError, TypeError, AttributeError):
-        return None
-
-
 def rajat(cwd):
+    """Todelliset prosentit (KK:N PÄÄTÖS 2.12. 09.48, kortti nollaus-ja-luovutus 1): Postivahti 30/40, muut roolit 40/50."""
     nimi = os.path.basename(cwd.rstrip("/")).lower()
     if "posti" in nimi:
-        return "Postivahti", 13, 20
-    luku = aloituslukema(cwd)
-    if luku is not None:  # kortti nollaus-ja-luovutus 1 (KK 1.12. 21.55)
-        return f"rooli, aloitus {luku} %", max(round((luku + 15) * 2 / 3), luku + 5), max(round((luku + 25) * 2 / 3), luku + 10)
-    if "laitetestaaja" in nimi:
-        return "Laitetestaaja", 20, 27
-    if "aanittaja" in nimi:
-        return "Äänittäjä", 20, 27
-    return "rooli", 17, 23
+        return "Postivahti", 30, 40
+    return "rooli", 40, 50
 
 
 def lue_tila():
@@ -115,9 +79,21 @@ def konteksti_tokenit(polku, apulainen=False):
     return None
 
 
+def viimeinen_malli(polku):
+    """Viimeisen mallikutsun malli tallenteen lopusta (ikkuna mallin mukaan), tai None."""
+    try:
+        with open(polku, "rb") as f:
+            f.seek(0, os.SEEK_END)
+            f.seek(max(0, f.tell() - LOPPU_TAVUT))
+            mallit = re.findall(rb'"model":"(claude-[a-z0-9.-]+)"', f.read())
+        return mallit[-1].decode() if mallit else None
+    except OSError:
+        return None
+
+
 def konteksti_prosentti(polku):
     tokenit = konteksti_tokenit(polku)
-    return None if tokenit is None else round(100 * tokenit / IKKUNA)
+    return None if tokenit is None else round(100 * tokenit / ikkuna(viimeinen_malli(polku)))
 
 
 def tulosta(d, teksti):
