@@ -112,6 +112,7 @@
 | Kattoantennit piippujen kyljessä | PÄÄLLÄ | katuosa-kattoantenni.json, LahiTaloKatto.Antenni, 35 % lähitalojen piipuista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Talo pois koodimallin paikalta (talopaketti v38) | PÄÄLLÄ | leivonnan poisOsm ja merkkitalot.py koodimallit() talona-listasta; paketti v38, osoitin talot/pariisi.json | – | dfb362f08 | KS | talojen-tyyliperheet |
 | Talot, sillat, suojatiet, muurit ja aidat eivät välähdä pois katsetta kääntäessä | PÄÄLLÄ | piilotus vasta vahvistettuna, säde koko laatikosta; viivoille suuntaraja (SiltaLahiOsat.cs PeittoKaytto, ViivaSuunta.cs) | – | 87bb544959 | KS | talojen-tyyliperheet |
+| Talot tulevat saapuessa näkyviin vähitellen keskeltä | PÄÄLLÄ | porras jakaa palat tasan aikarajaan, raja pelin kamerasta (fov, kuvakorkeus · renderScale), TaloSaapumisPorras.cs, TaloLohkot.cs | TaloKerros.PorrasPaalla, oletus päällä | 131efa3bd6 | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
@@ -200,6 +201,7 @@
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): kaikki 18 kortin mallista, C#-taulukkoa ei ole | PÄÄLLÄ | kortti (OhjelmaKohdeSillat.cs SiltaMallista) | – | 6f0c3db0e | KS | sillat |
 | Metron sillat kaduilla: kannet pylväillä, asemat laitureineen ja katoksineen, rampit | PÄÄLLÄ | viaduktit/pariisi.json + viaduktit/eurooppa.json (MetroViaduktit); talopaketti v40: kannen alla ei taloa | – | 5f2954d9cc | KS | sillat |
 | Katulyhdyt, siltalyhdyt ja penkit eivät seiso pelin vedessä ilman siltakantta (Pont Neufin puolikuuparveke) | PÄÄLLÄ | tee_kalusteet.py PELIN VESI: pelin vesimaski + pelin kannet, Pariisin paketti −82 riviä | – | 62edd94680 | NR | sijoittelu |
+| Joen vesi ulottuu tasaisesti laiturin reunakiveen asti | PÄÄLLÄ | vesikerroksen rantaetäisyys muurin rakentajan reunasta (laiturin etureuna tai muurin juuri), StriimiVesi.cs, OhjelmaKohdeRantaMuuri.cs VesiReuna | joki alas 1 (oletus Pariisissa); pois → vanha kenttä | f39b0535a1 | VS | rannat |
 
 ## Kalusteet, kilvet ja liikkeet
 
