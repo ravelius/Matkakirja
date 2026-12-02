@@ -11,7 +11,7 @@ MITÄ TEHDÄÄN
 6. Työ alkaa vain kolmessa kärjessä (Kaupungit, Tekninen kunto, Juoksupeli) ja työlistan järjestyksessä; uusi pyyntö työlistaan KK:n antamaan paikkaan, kärkeen vain kiireellisenä [P-261123-50]. Kortti: tyolista-ja-karjet.
 7. Muutostyö ajatellaan ensin läpi ja rajataan: tiedostot, mitä ei tehdä, miltä valmis näyttää.
 8. Ennen uutta toteutusta katsotaan KIRJASTOT; portti estää muun (KIRJASTO-rivi). Uusi jatkaa nykyistä osaa, valmis sisältää vanhan poiston. Kortti: arkkitehtuuri-ja-kirjastot.
-9. Palautus: ei käännöstä, testejä, kuva-ajoja; JU kääntää ja testaa julkaisussa; iPadilla nähdyn vian korjaus: täsmätarkistus, jos kone vapaa (S-43). [P-261130-18] [P-261130-32] [P-261201-25] [P-261201-26] [P-261201-27] Kortti valmiin-maaritelma.
+9. Palautus: ei käännöstä, testejä, kuva-ajoja; nimeää omat testit, tarkistus heti taustalla, HYLÄTTY = seuraava työ (S-46); iPadilla nähdyn vian korjaus: täsmätarkistus, jos kone vapaa (S-43). [P-261130-18] [P-261130-32] [P-261201-25] [P-261201-26] [P-261201-27] [P-261202-11]
 10. Muutokset kulkevat yhteen avoimeen junaan; lukitus ja TestFlight vain omistajan pyynnöstä. Kortti: juna-ja-julkaisu.
 
 MITEN KIRJATAAN
@@ -34,4 +34,4 @@ KONE JA TURVA
 23. Tilit: kortti tilit-ja-kiintio. Laitteet: kortti laitteet-ja-simulaattorit.
 
 JUNA JA KK:N TARKISTUS
-24. Junasanaa ei ole: PALAUTUS OK -palan vie junaan ohjelma (roolit-ja-viestit 4). KK merkitsee näkyvän julkaisun iPad-ajosta (era-merkitse); edellisen erän merkitsemätön pysäyttää linkin. Versiorivi tekijältä, KK oikaisee. Kiirepyyntö kertoo, mitä se ei saa pysäyttää. Hiljaisuus ei ole etenemistä. Palautus: M-, VALINTA- ja KATSOIN-rivit (valmiin-maaritelma 15).
+24. Junasanaa ei ole: PALAUTUS OK -palan vie junaan ohjelma (roolit-ja-viestit 4). KK merkitsee näkyvän julkaisun iPad-ajosta (era-merkitse); edellisen erän merkitsemätön pysäyttää linkin. Versiorivi tekijältä, KK oikaisee. Kiirepyyntö kertoo, mitä se ei saa pysäyttää. Hiljaisuus ei ole etenemistä. Palautus: valmiin-maaritelma 15.
