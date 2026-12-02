@@ -118,6 +118,7 @@
 | Kiiltolaikut talojen kiviseinissä ja katoissa | PÄÄLLÄ | ainekirjaston sileät laikut kiilloksi (Aine.hlsl AineKiiltoLaikku), myös lähitalo; lasissa ei | aineet vaihtelu 0\|1, oletus 1 | df0a16c3e2 | VS | ainekirjasto |
 | Talot tulevat näkyviin vähitellen keskeltä saapuessa, laskeutuessa, hypyssä ja kävellessä | PÄÄLLÄ | porras katon alla joka polulla, maassa kuvassa oleva ja lähin ensin, TaloSaapumisPorras.cs r. 255 | TaloKerros.PorrasPaalla, oletus päällä | 3c1901e4bf | VS | talojen-tyyliperheet |
 | Talo alkaa pylväikön, porttikäytävän ja holvikäytävän yläpuolelta; käytävän vieressä aina seinä | PÄÄLLÄ | talopalat leikataan kaistoista (katetut_kaistat.py), reunoille seinä maasta kattoon (tee_palat.py), talot v41 | – | e337e3edd9 | KS | talojen-tyyliperheet |
+| Kävelyn heijastus ei näytä vanhaa paikkaa hypyn jälkeen | PÄÄLLÄ | kuutio kelpaa vain 200 m:n sisällä kävelijästä, leikkaava katkos pudottaa vanhan, vaihto odottaa häivytyksen (KatuHeijastus.cs) | heijastus 0\|1\|tila, oletus 1 | 71b673a567 | VS | katuheijastus |
 
 ## Nähtävyydet
 
