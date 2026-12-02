@@ -5225,17 +5225,21 @@ export const NAHTAVYYSJUTUT = {
   pariisi: {
     Riemukaari: {
       aika: '1806–1836',
-      teksti: 'Pariisin Riemukaari on lähes 50 metriä korkea voitonmerkki, jonka keisari Napoleon ei koskaan nähnyt valmiina. Hän käski rakentaa sen vuonna 1806 juhlistamaan Austerlitzin taistelun voittoa, mutta kaari saatiin valmiiksi vasta vuonna 1836. Sen pintoihin on kaiverrettu yli sadan taistelun ja satojen sotapäälliköiden nimet.'
+      teksti: 'Pariisin Riemukaari on lähes 50 metriä korkea voitonmerkki, jonka keisari Napoleon ei koskaan nähnyt valmiina. Hän käski rakentaa sen vuonna 1806 juhlistamaan Austerlitzin taistelun voittoa, mutta kaari saatiin valmiiksi vasta vuonna 1836.'
         + '\n\n'
-        + 'Vuonna 1919 lentäjä Charles Godefroy lensi kaksitasokoneellaan kaaren läpi. Temppu oli uskomaton, sillä aukko on vain reilut 14 metriä leveä. Reilua vuotta myöhemmin kaaren alle haudattiin nimetön ranskalaissotilas muistoksi sodassa kaatuneista: hänet tuotiin sinne 11. marraskuuta 1920 ja haudattiin 28. tammikuuta 1921.'
+        + 'Sen pintoihin on kaiverrettu yli sadan taistelun ja satojen sotapäälliköiden nimet.'
+        + '\n\n'
+        + 'Vuonna 1919 lentäjä Charles Godefroy lensi kaksitasokoneellaan kaaren läpi. Temppu oli uskomaton, sillä aukko on vain reilut 14 metriä leveä.'
+        + '\n\n'
+        + 'Reilua vuotta myöhemmin kaaren alle haudattiin nimetön ranskalaissotilas muistoksi sodassa kaatuneista: hänet tuotiin sinne vuonna 1920 ja haudattiin vuonna 1921.'
         + '\n\n'
         + 'Tuntemattoman sotilaan haudalla palaa ikuinen liekki, joka sytytetään uudelleen joka ilta.',
       vuodet: [
         { kohta: 'vuonna 1806', vuosi: '1806', selite: 'Napoleonin käsky' },
         { kohta: 'vasta vuonna 1836', vuosi: '1836', selite: 'valmistui' },
         { kohta: 'Vuonna 1919', vuosi: '1919', selite: 'lento kaaren läpi' },
-        { kohta: 'marraskuuta 1920', vuosi: '1920', selite: 'sotilas tuotiin' },
-        { kohta: 'tammikuuta 1921', vuosi: '1921', selite: 'haudattiin' },
+        { kohta: 'vuonna 1920', vuosi: '1920', selite: 'sotilas tuotiin' },
+        { kohta: 'vuonna 1921', vuosi: '1921', selite: 'haudattiin' },
       ],
       kuvat: [
         {
@@ -5246,6 +5250,17 @@ export const NAHTAVYYSJUTUT = {
           lahde: 'Detroit Publishing Co. (tuntematon tekijä), Library of Congress / Wikimedia Commons (Public domain), rajattu',
           tekija: 'Tuntematon tekijä (Commonsin kuvaus: Library of Congress, fotokromi)',
           lisenssi: 'Public domain',
+          leveys: 1200,
+          korkeus: 800,
+        },
+        {
+          osoite: 'https://media.matkakirja.app/kuvat/riemukaari-kaiverrus.jpg',
+          laji: 'valokuva',
+          lyhyt: 'Kohokuva Riemukaaren seinässä',
+          selite: 'Kohokuva Riemukaaren seinässä',
+          lahde: 'Jebulon, Wikimedia Commons (CC0), rajattu',
+          tekija: 'Jebulon',
+          lisenssi: 'CC0',
           leveys: 1200,
           korkeus: 800,
         },
@@ -5263,8 +5278,8 @@ export const NAHTAVYYSJUTUT = {
         {
           osoite: 'https://media.matkakirja.app/kuvat/riemukaari-hauta1921.jpg',
           laji: 'valokuva',
-          lyhyt: 'Tuntemattoman sotilaan hautaus 28. tammikuuta 1921',
-          selite: 'Tuntemattoman sotilaan hautaus 28. tammikuuta 1921',
+          lyhyt: 'Tuntemattoman sotilaan hautaus 1921',
+          selite: 'Tuntemattoman sotilaan hautaus 1921',
           lahde: 'Agence Rol / Gallica (BnF), Wikimedia Commons (Public domain), rajattu',
           tekija: 'Agence Rol (Gallica, Bibliothèque nationale de France)',
           lisenssi: 'Public domain',
@@ -5283,7 +5298,7 @@ export const NAHTAVYYSJUTUT = {
           korkeus: 800,
         },
       ],
-      lahde: 'Wikipedia ja Le Figaro (28.1.2021)',
+      lahde: 'Wikipedia ja Le Figaro (2021)',
     },
     'Concorden aukio': {
       aika: '1757–1772',

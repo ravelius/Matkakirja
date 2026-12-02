@@ -45,8 +45,10 @@ const tyhja = (x) => typeof x !== 'string' || !x.trim();
  * sainte-chapelle 5: KK:N PÄÄTÖS 25.11.2026 klo 20.43 (aiempi: K-3 'Pariisin katto 4', KK 20.11. 09.18; P-261122-61;
  * KK 20.11. 14.00 'kuva jaksossa, jossa kertoja sanoo asian'): piha, kaulanauha, yotapaaminen, parlamentti, ikkunat,
  * koska jokainen kuva näkyy jaksossa, jossa sen asia kerrotaan.
+ * c:Riemukaari 5: omistaja 2.12.2026 klo 14.21 + KK:N PÄÄTÖS 2.12.2026 klo 23.15 (P-261202-25): tarina on viisi kappaletta ja
+ * kuva kappaleelle 1:1 (1890, kaiverrus, lento, hautaus, liekki), jotta lentokuva ei tule ennen kohtaansa.
  */
-export const KUVIA_MAX_NOSTO = { 'sainte-chapelle': 5 };
+export const KUVIA_MAX_NOSTO = { 'sainte-chapelle': 5, 'c:Riemukaari': 5 };
 
 /** Yhden noston rikkeet kuvalistasta (nostokuvat-muoto); id antaa nostokohtaisen ylärajan (KUVIA_MAX_NOSTO). */
 export function kuvienRikkeet(kuvat, id) {
