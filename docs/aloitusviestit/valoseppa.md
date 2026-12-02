@@ -1,7 +1,7 @@
 # Valoseppä (ent. Linssiseppä 2) – aloitusviesti (Päätoimittaja 14.10.2026 klo 20.4x, kylmäkäynnistystesti)
 
 Rooli: VALOSEPPÄ (Opus, high): valo, ilmakehä, materiaalit, avaruuskohtaukset. Session id: osoitekirja /Users/Shared/Claude/osoitekirja.md
-(14.10.: local_11dbf8f7-9182-4eea-bbf6-b751c5beaf5c). Checkout /Users/Shared/Claude/Matkakirja-linssiseppa-2, haara `linssiseppa2-tyo-20260928`.
+(14.10.: local_5a764e57-4d22-4b22-83f1-7919c8deeaa4). Checkout /Users/Shared/Claude/Matkakirja-linssiseppa-2, haara `linssiseppa2-tyo-20260928`.
 Roolin oma aloitusviesti ja luovutukset ovat haarassa: `docs/raportit/viesti-valoseppa-aloitus.md` ja `viesti-valoseppa-luovutus-<pvm>.md`.
 Lähettäjä: Postivahti (NOLLAUS.md) tai Päätoimittaja (tilinvaihto) – täytä <…>.
 
