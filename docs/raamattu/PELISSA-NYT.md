@@ -326,6 +326,7 @@
 | Autot eivät ilmesty tyhjästä eivätkä katoa keskeltä katua | PÄÄLLÄ | kuvassa tuleva auto kasvaa ja kuvassa poistuva kutistuu 0,8 s:ssa, reunan yli tuleva heti (AutoJoukko.Nakyvyys, KartanElama.Autot.cs) | – | 287355603b | PK | autot |
 | Kuvassa näkynyt auto ei katoa kesken kadun, kun maan kohta latautuu | PÄÄLLÄ | Edellinen maan asema pitää auton enintään 4 m:n päässä, kunnes uusi haetaan (AutoAsemat.Pito, KartanElama.Autot.cs AutonAsento) | – | 00187cd6c9 | PK | autot |
 | Kävellen autot liikkuvat tasaisesti, vaikka liike lasketaan joka toinen ruutu; lähimmät autot samat katseen suunnasta riippumatta | PÄÄLLÄ | liike joka toinen ruutu, piirto ennakolla; joukko kaistapisteestä (AutoLiike.cs Asento, Varalla) | – | 57f58477c5 | PK | autot |
+| Pysäköidyt autot tulevat kuvaan heti toisella käynnillä; kävellessä lähikaistojen autot heräävät muutamassa ruudussa nykimättä | PÄÄLLÄ | lasku levylle (avain lähteestä ja buildGUIDista), adoptio 24 kaistaa kutsua kohden (PysakoidytLevy.cs, AutoLiike.cs) | – | 13f621ace9 | PK | autot |
 
 ## Puut ja kasvit
 
