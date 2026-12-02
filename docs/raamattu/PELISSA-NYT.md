@@ -463,6 +463,7 @@
 | Nähtävyysalue syntyy lennossa vaihe kerrallaan, mallit ja puut luetaan taustalla; rikkinäinen tiedosto haetaan uudelleen | PÄÄLLÄ | jäsennys taustasäikeessä, odottava vaihe ei vie ruutua; Nahtavyysalue.cs r. 2688, 3789 | lentorauha uusi/vanha, oletus uusi | 1a88eff9cb | NR | nahtavyysalue |
 | Aloituslennon introkuvat tulevat lennon lopussa ennen latauksen nykäyksiä | PÄÄLLÄ | Väliruutu 2,5 s ennen perilletuloa, raskas työ odottaa kuvaa 1; lentoääni ja -repliikki valmiiksi aloituksessa; PeliOhjain.KaupunginSynty.cs | – | 00a479d918 | PK | latausruutu |
 | Kysymys "Haluatko nähdä kadonneen palatsin?" isoisän ja Pulun jälkeen joka tulotavalla, myös kartalta napauttaen, kerran kunnes vastattu | PÄÄLLÄ | KohtausMaassa.MitenAlkaa (r. 106), SaavuLehteen r. 2045 | ui lp2 vastattu | 08ac4bc937 | PK | kadonnut-ihme |
+| Lentotilassa kamera pääsee lähemmäs (väli rakennuksiin 40 m, silmä 60 m) ja väistää katot pehmeästi | PÄÄLLÄ | Matalakulma.Kattovahti, KameranRajat (RakennusVali.cs), laatutasot kamera.* | lento raja | b67389fab1 | PK | kamera |
 
 ## Kartta
 
