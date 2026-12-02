@@ -461,6 +461,7 @@
 | Kartan veto noston kuvan päältä: pystyveto liikuttaa karttaa, vaaka selaa kuvia, napautus suurentaa | PÄÄLLÄ | KarttaPortti.KuvanVetoKartalle → PalloKierto.EleKartalle (UI/PinnausJaksot.cs) | – | 226d821f09 | PK | kävely |
 | Kartta lepää paikallaan: nimet, 3D-merkit ja nostot lasketaan vain liikkeestä; vuosilapun rivit vaihtuvat muutaman ruudun aikana | PÄÄLLÄ | NimiLepo.cs, MerkkiPaikkaMuisti.cs, NakymaMuutosPaatos.cs; UI/VuosilappuPaatos.cs | – | ac8b042026 | NUI | nakyvyys |
 | Kartan nimet ja 3D-merkit lepäävät, kun kartta seisoo, ja heräävät heti muutokseen | PÄÄLLÄ | Laskenta vain syötteen tai paikan muuttuessa, levossa piirto välimuistista; Kartta/NimiLepo.cs, PiirrosKerros.Tahdet.cs | – | ad9a1c48a | NUI | kartan-lepo |
+| Kaupungin kartan kohteet ilman omaa merkkiä näkyvät nimikylttinä, ei pyöreitä kuvapalloja | PÄÄLLÄ | nimi keskellä nostokortin pistettä, napautusala ≥ 44 pt, kaikki kaupungit (NostotKartalla.cs) | – | ba7bd5e3b | NUI | noston-kuvat |
 
 ## Käyttöliittymä
 
