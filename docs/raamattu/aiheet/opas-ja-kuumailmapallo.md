@@ -11,13 +11,13 @@ SÄÄNNÖT:
 6. Pysähdyksellä pallo laskeutuu spiraalina kohteen ympäri katse kohteessa; koko rakennus näkyy korin yläpuolella. Reitti lyhin, kääntöä vähän, väli rakennuksiin aina selvä; lähtö päivänvalossa. [R-2.96] [R-2.82] [P-261118-38]
 7. Kierroksella vain tauko (pysäyttää kerronnan ja lennon); lopetus kysyy vahvistuksen. Tapit vain vapaassa lennossa; Palaa kierrokselle jatkaa keskeytyskohdasta. [R-2.84] [R-2.86]
 8. Alareunan Kysy, Liiku, mikrofoni ja näppäimistö toimivat vain kaupungissa. [R-2.81] [R-2.78]
-9. Korin reunalla messinkikompassi näyttää oikean pohjoisen, merkki seuraavan kohteen. Kori keinuu, kaupunki pysyy vakaana; kuva ei täri eikä ole rakeinen (Suunnittelu karsii efektit lentoradan jälkeen). [R-2.79] [R-2.80] [P-261118-36]
-10. Esittelyt tehdään ja tarkistetaan etukäteen; livenä vain pelaajan kysymyksiin. Wikipedian tekstejä ja Googlen paikkatietoja ei käytetä. [R-2.76] [R-2.81]
+9. Korin reunalla messinkikompassi näyttää oikean pohjoisen, merkki seuraavan kohteen. Kori keinuu, kaupunki pysyy vakaana; kuva ei täri eikä ole rakeinen (Suunnittelu karsii efektit lentoradan jälkeen). Vain kori vaihtaa väriä, kohde ei. [R-2.79] [R-2.80] [P-261118-36] [P-261202-40]
+10. Esittelyt valmiina ja tarkistettuina; livenä vain pelaajan kysymykset. Wikipedian tekstejä ja Googlen paikkatietoja ei käytetä. [R-2.76] [R-2.81]
 11. Palloon viitataan oikein termein harvoin, ei kuvauksen keskellä. [R-2.97]
-12. Kuvat vain ämpärin tarkistetusta kuvalistasta; ei ajonaikaista kuvahakua. [R-2.83]
+12. Kuvat vain ämpärin tarkistetusta listasta; ei ajonaikaista hakua. [R-2.83]
 13. Google-version ja Cesiumin säännöt: → kortti pallo-google-versio. [R-2.87] [R-2.88] [R-2.89] [R-2.90] [R-2.86]
-14. Pallo leijuu kaupungin yllä lukitussa paikassa ja on poissa vain lennon ajan; kun kartan sisälle on zoomattu, se näkyy. [P-261117-27] [P-261118-23]
-15. Pariisissa pallon napautus kysyy version: Googlen laatat tai pelin oma kartta (reitti ja muu ennallaan); kummallakin pallo ja kori näkyvät ilman kuvavirheitä. [P-261118-13] [P-261118-28]
+14. Pallo leijuu kaupungin yllä lukitussa paikassa, poissa vain lennon ajan; näkyy kartan sisällä zoomattuna. [P-261117-27] [P-261118-23]
+15. Pariisissa pallon napautus kysyy version: Googlen laatat tai pelin oma kartta (muu ennallaan); kummassakin pallo ja kori ilman kuvavirheitä. [P-261118-13] [P-261118-28]
 
 EI VIKA:
 - Googlen sumentama kohde ohitetaan korkeammalta.
