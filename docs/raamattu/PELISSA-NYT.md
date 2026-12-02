@@ -366,6 +366,7 @@
 | Lähipuiden lehvästö iPadilla | PÄÄLLÄ | Puukoneen väri jonossa 3090, yksi hylkäys; lähi- ja keskitason lehtikortti 1–6 kertaa, kopion koko muunnelmittain (LatvusTiheys, PkKopio); Puukone.shader | ui kartanelama puukone 1\|0, oletus 1 | abe3c038c | NUI | puukone |
 | Kukkapenkit ja kalusteet ehjinä | PÄÄLLÄ | Penkin maa päättyy reunukseen, kaukopenkit kukkien värinä (ElavaMaa.hlsl); skootteri ja tuolipenkki yhtenäisiä (OhjelmaKohdeKalusteet.cs); alueen puut eivät Puukoneen sekaan | – | 9964e8a3e7 | NUI | puukone, kalusteet |
 | Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa | PÄÄLLÄ | kaukoraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja, KehaLaskuri paino = ruudun puut), ei kartion PuuMax-täyttymästä; KartanElama.Puut.cs RakennaPuut | – | f3a46c9fcc | PK | lahikeha |
+| Puut jatkuvat ryhminä talojen kaukotason reunaan lennossa | PÄÄLLÄ | Kantaman takana latvuskortti 62,5 m lohkoa kohden, kun KaukotasoReuna.UlkoM > 0; KartanElama.PuuRyhmat.cs | puut.ryhmat, oletus 1 | 37dbb76ec6 | NUI | puukone |
 
 ## Kävely ja kamera
 
