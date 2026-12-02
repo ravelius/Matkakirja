@@ -120,6 +120,7 @@
 | Talo alkaa pylväikön, porttikäytävän ja holvikäytävän yläpuolelta; käytävän vieressä aina seinä | PÄÄLLÄ | talopalat leikataan kaistoista (katetut_kaistat.py), reunoille seinä maasta kattoon (tee_palat.py), talot v41 | – | e337e3edd9 | KS | talojen-tyyliperheet |
 | Kävelyn heijastus ei näytä vanhaa paikkaa hypyn jälkeen | PÄÄLLÄ | kuutio kelpaa vain 200 m:n sisällä kävelijästä, leikkaava katkos pudottaa vanhan, vaihto odottaa häivytyksen (KatuHeijastus.cs) | heijastus 0\|1\|tila, oletus 1 | 71b673a567 | VS | katuheijastus |
 | Aidat, portinpylväät, muurit, patsaat ja kalusteet eivät katoa katsetta kääntäessä | PÄÄLLÄ | koko verkon pallo ruututestiin ja suuntaraja kaikista lähiosista (Patsaat.cs, Kalusteet.cs, ViivaSuunta.cs KaantoKarsinta) | – | ca04bb4d50 | KS | talojen-tyyliperheet |
+| Talojen pienet osat häipyvät tasovaihdossa | PÄÄLLÄ | kaistalla pois jäävä osa omana alueena, ruudun kuvio leikkaa (TaloLohkot.NaytaKaista) | TaloEtaisyys.KaistaPaalla, päällä | 7d2b8b9463 | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
