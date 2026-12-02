@@ -114,6 +114,7 @@
 | Talot, sillat, suojatiet, muurit ja aidat eivät välähdä pois katsetta kääntäessä | PÄÄLLÄ | piilotus vasta vahvistettuna, säde koko laatikosta; viivoille suuntaraja (SiltaLahiOsat.cs PeittoKaytto, ViivaSuunta.cs) | – | 87bb544959 | KS | talojen-tyyliperheet |
 | Talot tulevat saapuessa näkyviin vähitellen keskeltä | PÄÄLLÄ | porras jakaa palat tasan aikarajaan, raja pelin kamerasta (fov, kuvakorkeus · renderScale), TaloSaapumisPorras.cs, TaloLohkot.cs | TaloKerros.PorrasPaalla, oletus päällä | 131efa3bd6 | VS | talojen-tyyliperheet |
 | Kiiltolaikut talojen kiviseinissä ja katoissa | PÄÄLLÄ | ainekirjaston sileät laikut kiilloksi (Aine.hlsl AineKiiltoLaikku), myös lähitalo; lasissa ei | aineet vaihtelu 0\|1, oletus 1 | df0a16c3e2 | VS | ainekirjasto |
+| Talot tulevat näkyviin vähitellen keskeltä saapuessa, laskeutuessa, hypyssä ja kävellessä | PÄÄLLÄ | porras katon alla joka polulla, maassa kuvassa oleva ja lähin ensin, TaloSaapumisPorras.cs r. 255 | TaloKerros.PorrasPaalla, oletus päällä | 3c1901e4bf | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
