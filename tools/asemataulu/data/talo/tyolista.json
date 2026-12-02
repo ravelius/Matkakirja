@@ -46,24 +46,26 @@
    "teksti": "Pariisin kapealla jalkakäytävällä kävelijälle jää aina vähintään 1,35 m vapaata kulkua kalusteen ja seinän välissä, eikä suojatien päässä ole lyhtyä, roskakoria eikä penkkiä luiskan edessä.",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "työn alla",
    "tekija": "LAV",
    "jarj": 0,
    "omistajalle": "Nippu: kalusteiden hylkäyssyyt laskuriksi, vapaa kulkuväylä 1,35 m ja suojatien luiskan vara",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796191819552
+   "ts": 1796193265186
   },
   {
    "otsikko": "PK Pienet viat nippu: autojen lasit (erän 282 pala 11) ja pysäköityjen autojen … (PK)",
    "teksti": "Pelaaja näkee jäteauton ja crossoverin lasit samanlaisina tummina, heijastavina laseina kuin muissa autoissa, ilman harmaata levyä ja läikkyvää viivakuviota; Pariisin pysäköidyt autot eivät seiso palopostin edessä, suojatien edessä eivätkä talon ajoportin edessä, Ranskan sääntöjen etäisyyksillä.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "PK",
    "jarj": 0,
    "omistajalle": "Pienet viat nippu: autojen lasit ja pysäköityjen autojen kieltoikkunat Ranskan arvoilla",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1796191792509
+   "ts": 1796193194614,
+   "tilanne": "2.12. 08.3x: PALAUTUS OK pk (sha 85b98560b, 20261202-pienet-viat-nippu-pk)",
+   "valmistui": "2.12."
   },
   {
    "otsikko": "NS22 Näkymän ennakko käännökseen: Cesium pyytää laatat käännöksen suunnasta 0,3 s … (NS)",
@@ -1556,12 +1558,12 @@
    "teksti": "Kun pelaaja kävelee Pariisissa, Wallace-kaivot, Rodinin Ajattelija Musée Rodinin puutarhassa ja Diana näkyvät läheltä tarkkoina luvallisina skannauksina, ja KK voi verrata jokaista samasta ajosta koodimalliin ja päättää, jääkö valmis malli peliin.",
    "lisa": "",
    "edistys": 4,
-   "tila": "työn alla",
+   "tila": "jonossa",
    "tekija": "LAV",
    "jarj": -1,
    "omistajalle": "Valmiiden 3D-mallien kokeilu: Wallace-kaivo, Ajattelija ja Diana luvallisina skannauksina Pariisiin ja vertailu",
    "omistaja_vaihe": "kesken",
-   "ts": 1796174083377,
+   "ts": 1796193265061,
    "tilanne": "2.12. 03.1x: TARKASTUS adb3bb13b KORJATTAVA: rivi auki\n\nAiempi: 1.12. 19.5x: PALAUTUS OK lav (sha adb3bb13b, 20261201-valmiit-mallit-wallace-ajattelija-diana-lav)\n\nAiempi: 1.12. 19.5x: TARKASTUS b214023a6 KORJATTAVA: rivi auki\n\nAiempi: 1.12. 19.4x: PALAUTUS OK lav (sha b214023a6, 20261201-valmiit-mallit-wallace-ajattelija-diana-lav)",
    "valmistui": "1.12."
   },
@@ -30678,7 +30680,7 @@
    "paketti": "Julkaisu ja luvat"
   }
  ],
- "ts": 1796192990291,
+ "ts": 1796193265186,
  "vahti": "kunnossa",
  "asiat": [
   {
