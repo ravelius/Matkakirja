@@ -472,6 +472,7 @@
 | Kartta lepää paikallaan: nimet, 3D-merkit ja nostot lasketaan vain liikkeestä; vuosilapun rivit vaihtuvat muutaman ruudun aikana | PÄÄLLÄ | NimiLepo.cs, MerkkiPaikkaMuisti.cs, NakymaMuutosPaatos.cs; UI/VuosilappuPaatos.cs | – | ac8b042026 | NUI | nakyvyys |
 | Kartan nimet ja 3D-merkit lepäävät, kun kartta seisoo, ja heräävät heti muutokseen | PÄÄLLÄ | Laskenta vain syötteen tai paikan muuttuessa, levossa piirto välimuistista; Kartta/NimiLepo.cs, PiirrosKerros.Tahdet.cs | – | ad9a1c48a | NUI | kartan-lepo |
 | Kaupungin kartan kohteet ilman omaa merkkiä näkyvät nimikylttinä, ei pyöreitä kuvapalloja | PÄÄLLÄ | nimi keskellä nostokortin pistettä, napautusala ≥ 44 pt, kaikki kaupungit (NostotKartalla.cs) | – | ba7bd5e3b | NUI | noston-kuvat |
+| Kaupunkinäkymän kierto kahdella sormella alkaa pienestä kulmasta, myös kun toinen sormi pysyy paikallaan | PÄÄLLÄ | pieni kynnys; kallistus (lukko 4°) tai keskipisteen siirto odottaa; Kartta/KameraEleet.cs r. 39–73 | ohjain.json kartta.Ele | bbd96cc00e | NUI | – |
 
 ## Käyttöliittymä
 
