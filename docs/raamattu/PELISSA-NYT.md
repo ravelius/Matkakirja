@@ -30,6 +30,7 @@
 | Kävelyalueilla taivaan valo koko korttelissa: kapeat kadut ja sisäpihat tummempia, myös mäessä | PÄÄLLÄ | Macilla laskettu 1 m kartta 27 kävelyalueelle, maa talojen juurista, häive 50 m (AlueValo.cs, KatuTaivas.hlsl r. 97) | valo aluevalo 0\|1, oletus 1 | 9af11a41d2 | VS | kaupungin-valo |
 | Uuden iPadin ja Macin kävely: talot heijastuvat laseissa ja autoissa, pehmeä ympäristövarjo | PÄÄLLÄ | tasot 3–4: SSR (TasoNeljaKuva), GTAO-koonti muille kuin maalle (GtaoKoonti.cs) | laatutaso tehokas 2\|3\|4\|auto | 6a7cadd61 | NS | laatutasot |
 | Latvusten valoläikät kadulla puiden alla | PÄÄLLÄ | maassa, rungoissa, kalusteissa, ihmisissä, seinissä; lehvästön läpivalo: latvuskartta, joka puu (KatuVarjo.hlsl, Puukone.shader) | katuvarjo latvus 0\|1\|auto, oletus auto (tasot 2–4) | 6f14205254 | VS | kaupungin-valo |
+| Uuden iPadin ja perus-Macin kävely: Seinen tumma peilikuva siltojen ja rannan alla | PÄÄLLÄ | taso 3: peili 0,35 lähivedessä (uoman pohja painoon), kuva vain tummentaa (SeinePeili, StriimiVesiKerros) | laatutaso tehokas 3 | 4172ee4b9d | NS | laatutasot |
 
 ## Taivas, utu ja kuva
 
