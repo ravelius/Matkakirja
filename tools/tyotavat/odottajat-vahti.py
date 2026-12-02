@@ -223,7 +223,11 @@ def keskeneraiset(nyt, hetki):
         if minuutit < KESKEN_TEHTAVA_MIN:
             continue
         k = uusin_tehtava(paate)
-        if k and not os.path.exists(os.path.join(k, "PALAUTUS.md")):
+        try:   # PT 2.12.: KK:n tuore jako (TEHTAVA.md kirjoitettu levon alun jälkeen) ei ole kesken jäänyt työ
+            uusi = os.path.getmtime(os.path.join(k, "TEHTAVA.md")) > alku if k else False
+        except OSError:
+            uusi = False
+        if k and not uusi and not os.path.exists(os.path.join(k, "PALAUTUS.md")):
             tulos.append((r, minuutit, time.strftime("%H.%M", time.localtime(alku)), k, alku))
     return tulos
 
