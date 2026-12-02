@@ -11,7 +11,7 @@ SÄÄNNÖT:
 6. Pelaaja panoroi ja loitontaa vapaasti koko pallolla ja pääsee joka kaupungissa yhtä lähelle; nipistyksen alle 15–20°:n kierto ohitetaan. [R-2.15] [R-6.11] [P-261121-12]
 7. Kartan sauvat ovat Ohjain-napin takana ja palaavat sinne 10 s käyttämättöminä. Nappi näkyy, ei syki. Sauvat rauhalliset, eteen-taakse nopea; kulman säätö käänteinen ja hitaampi. [P-261113-19] [P-261122-8] [P-261122-16]
 8. Kävelyssä hidas sormiveto kääntää näkymää yksi yhteen: sormi pysyy kohteen päällä; vain nopea veto kiihdyttää. [P-261128-6]
-9. Kävelyn vetoalue: ruudun alin 4/15 (noin; kolmanneksen matalampi kuin aiempi 2/5) kävelyttää kuten lennon kartan vieritys: veto ylös/alas kulkee eteen/taakse, sivulle kävelee sivuttain. Ylempi osa kääntää katsetta kuten ennen; napautus kävelee kohtaan kuten ennen. Vedon aikana rajalla hento katkoviiva, vasemmassa reunassa hennosti yläpuolella teksti katse ja alapuolella kävely: hahmottuvat tarkemmin katsottaessa, eivät häiritse. [P-261130-12] [P-261130-15] [P-261201-11]
+9. Kävelyn vetoalue: ruudun alin 4/15 (noin) toimii sauvana: poikkeama alkupisteestä on suunta ja vauhti (ylös eteen, alas taakse, sivulle sivuttain), ja kävely jatkuu, kunnes sormi nousee; ei vieritä matkaa. Ylempi osa kääntää katsetta, napautus kävelee kohtaan kuten ennen. Vedon aikana rajalla hento katkoviiva, vasemmassa reunassa hennosti teksti katse yläpuolella ja kävely alapuolella; eivät häiritse. [P-261202-2] [P-261130-12] [P-261130-15] [P-261201-11]
 
 EI VIKA:
 - Sauvan päästön jälkeen kuva liukuu hetken ja pysähtyy pehmeästi.
@@ -20,3 +20,4 @@ TEKOTAPA:
 - Data tyylikirja/ohjain.json, koodi KAM/Ohjainkaytos.cs ja vastaavuustesti (kuten kasiala.json).
 - Testit: OhjainkaytosTestit jokaiselle profiilille ja akselille. Kameravahdin luokka ohjainlähteet: lähtötaso vain pienenee.
 - Suunnitelma: scratchpad/keskustelukanava/suunnitelmat/20261122-kamera-aina-pehmeasti.md luku 5.
+
