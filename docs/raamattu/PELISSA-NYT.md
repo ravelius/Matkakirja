@@ -435,6 +435,7 @@
 | Pelin alku ei pysähdy: pelin tiedot luetaan taustalla ennen aloitusta | PÄÄLLÄ | Jäsennys taustasäikeessä, aloitus odottaa (Peli/PelinDataJasennys.cs, PeliOhjain.cs r. 633); nostot taustalla (NostoKerros.cs r. 523) | – | 7d3309af3b | PK | latausruutu |
 | Alku- ja saapumislennossa maa pysyy yhtenä pintana (ei välähdystä, ei sinistä suorakaidetta); kadulla aito maa täytenä | PÄÄLLÄ | lajikerros latauskuvan alla, aito maa pois vain MatalaKierroksella; Kartta/ElavaMaaLento.cs AlkulentoMaa | ElavaMaa.LentoKevennys 1 | 285d936e8c | NS | maa |
 | Alkulennossa isot kuvat tulevat heti, kartta valmistuu niiden alla, ja kuvien jälkeen lento alkaa zoomauksesta alusta | PÄÄLLÄ | kuva 1 ennen kameraa, zoomaus alusta kuvan alla; LatausKuvaSaanto.cs, MatalaKierros.Esilento | – | 646d5753ad | PK | latausruutu |
+| Nähtävyysalueet ja ohjelmakohteet rakentuvat lennossa vuorotellen | PÄÄLLÄ | yhteinen latausvuoro: vaihe kysyy vuoron, toteuma kirjataan; Nahtavyysalue.cs r. 2680, OhjelmaKohteet.cs | lentorauha uusi/vanha, oletus uusi | ec09cba658 | NR | nahtavyysalue |
 
 ## Kartta
 
