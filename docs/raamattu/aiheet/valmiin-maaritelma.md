@@ -3,7 +3,7 @@
 TAVOITE: Pelaaja saa työtä, joka toimii ja näyttää kuten päätettiin; omistaja ei löydä ensimmäisenä vikaa, jonka olisimme nähneet.
 
 SÄÄNNÖT:
-1. Palautus ILMAN käännöstä ja testejä; heti seuraava työ. JU kääntää ja testaa julkaisun alkaessa, kääntymätön pala pois versiosta (S-42) [P-261201-25] [P-261201-26]; rikki jääneen korjauksen saa testata; iPadilla nähdyn vian korjaus: JU:n täsmätarkistus, kuormassa jonoon (S-43, S-44) [P-261201-27]. Ei kuva-ajoja. Erän vika = uusi tehtävä. Tiedetty puute = KESKEN. [R-9.5] [R-7.28] [P-261125-8] [P-261130-18] [P-261130-32] [P-261201-22] [P-261201-23]
+1. Palautus ILMAN käännöstä ja testejä, nimeää omat testit; heti seuraava työ. Tarkistus heti taustalla, HYLÄTTY = seuraava työ, versioon vain läpäisseet (S-46) [P-261202-11] [P-261201-25] [P-261201-26]; iPadilla nähdyn vian korjaus: JU:n täsmätarkistus, kuormassa jonoon (S-43, S-44) [P-261201-27]. Ei kuva-ajoja. Erän vika = uusi tehtävä. Tiedetty puute = KESKEN. [R-9.5] [R-7.28] [P-261125-8] [P-261130-18] [P-261130-32] [P-261201-22] [P-261201-23]
 2. Ilmoitus kertoo, mikä on todennettu; hiljainen loki ei todista ilman myönteistä riviä. [R-7.28] [P-261112-6]
 3. Roolin luvut tarkistetaan itse (skripti, loki); ehdotettu poikkeus ei ole päätös. [P-261112-6] [R-7.4]
 4. Työ on valmis vasta, kun korvattu toteutus on poistettu; ei väliaikaista poikkeamaa. [P-261112-6] [R-7.27]
