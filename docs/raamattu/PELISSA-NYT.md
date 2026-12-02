@@ -111,6 +111,8 @@
 | Pintojen suuret sävy- ja kiiltolaikut | PÄÄLLÄ | Aine.hlsl AineVaihtelu, AineVaihtelu.cs, AineVaihteluSaanto.cs | pinnat vaihtelu 0\|1\|loki, oletus 1 | 2473b7170f | VS | ainekirjasto |
 | Kattoantennit piippujen kyljessä | PÄÄLLÄ | katuosa-kattoantenni.json, LahiTaloKatto.Antenni, 35 % lähitalojen piipuista | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | 81f28e742 | LAV | kalusteet |
 | Talo pois koodimallin paikalta (talopaketti v38) | PÄÄLLÄ | leivonnan poisOsm ja merkkitalot.py koodimallit() talona-listasta; paketti v38, osoitin talot/pariisi.json | – | dfb362f08 | KS | talojen-tyyliperheet |
+| Talot, sillat, suojatiet, muurit ja aidat eivät välähdä pois katsetta kääntäessä | PÄÄLLÄ | piilotus vasta vahvistettuna, säde koko laatikosta; viivoille suuntaraja (SiltaLahiOsat.cs PeittoKaytto, ViivaSuunta.cs) | – | 87bb544959 | KS | talojen-tyyliperheet |
+| Talot tulevat saapuessa näkyviin vähitellen keskeltä | PÄÄLLÄ | porras jakaa palat tasan aikarajaan, raja pelin kamerasta (fov, kuvakorkeus · renderScale), TaloSaapumisPorras.cs, TaloLohkot.cs | TaloKerros.PorrasPaalla, oletus päällä | 131efa3bd6 | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
@@ -199,6 +201,8 @@
 | Keskustan käsin mitatut sillat (korvaa saman nimisen rivin): kaikki 18 kortin mallista, C#-taulukkoa ei ole | PÄÄLLÄ | kortti (OhjelmaKohdeSillat.cs SiltaMallista) | – | 6f0c3db0e | KS | sillat |
 | Metron sillat kaduilla: kannet pylväillä, asemat laitureineen ja katoksineen, rampit | PÄÄLLÄ | viaduktit/pariisi.json + viaduktit/eurooppa.json (MetroViaduktit); talopaketti v40: kannen alla ei taloa | – | 5f2954d9cc | KS | sillat |
 | Katulyhdyt, siltalyhdyt ja penkit eivät seiso pelin vedessä ilman siltakantta (Pont Neufin puolikuuparveke) | PÄÄLLÄ | tee_kalusteet.py PELIN VESI: pelin vesimaski + pelin kannet, Pariisin paketti −82 riviä | – | 62edd94680 | NR | sijoittelu |
+| Joen vesi ulottuu tasaisesti laiturin reunakiveen asti | PÄÄLLÄ | vesikerroksen rantaetäisyys muurin rakentajan reunasta (laiturin etureuna tai muurin juuri), StriimiVesi.cs, OhjelmaKohdeRantaMuuri.cs VesiReuna | joki alas 1 (oletus Pariisissa); pois → vanha kenttä | f39b0535a1 | VS | rannat |
+| Kademuurin veneet vedenpinnalla | PÄÄLLÄ | Joki alas: laituri- ja muuriveneen Y = katu + 1,5 − JokiAlas.VedenLasku (veden tila), tila 0 ennallaan, vaihdossa uudelleen; Laatat.cs VeneetKehykseen | – | f961a69e01 | NUI | lahikeha |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -383,6 +387,7 @@
 | Risteilyaluksen kyyti: nousu kannelle ja viideltä laiturilta (myös Eiffel-torni), katse vapaa, pois laiturilla (komennolla; napit NUI:lta) | KYTKIN | Kyytikierros, Risteily, KansiKyyti | ui kartanelama jokialukset kyyti nouse\|pois [laituri N]\|katse\|tila | 8a2109090d | PK | kyytikierros |
 | ISS:n sauva, dioraaman veto, lentopelin näppäimet ja seikkailun katse kiihtyvät ja pysähtyvät samalla jousella kuin kartan sauvat | PÄÄLLÄ | Ohjainakseli ja Ohjainkaytos (ohjain.json), Peliohjain.cs | – | 1883e2949d | PK | kamera |
 | Tähtäin, lasku ja kävely eivät vie suljetun rakennuksen sisään (myös Louvre, Hôtel de Ville) | PÄÄLLÄ | katettu alue ilman yhteyttä ulos ei ole maata, kehää eikä laskuruutua, KulkuKartta.cs | kulkukartta katto 0\|1, oletus 1 | dc0be043a9 | NR | kävely |
+| Alin 4/15 on kävelysauva (ylös eteen kunnes nousee, alas taakse, sivulle sivuttain), ylempi katse; kaksi sormea ei zoomaa | PÄÄLLÄ | poikkeama alkupisteestä / Sade, KavelyAlueVeto.cs; ohjain.json kavely.AlueVeto.Sade 0.07 | – | 2413590c37 | PK | kävely |
 
 ## Lento ja saapuminen
 
@@ -420,6 +425,7 @@
 | Uudessa pelissä aloituskaupungin oma isoisän teksti, Pulun Pöllö-sarja ja palatsikysymys; aarreteksti pois | PÄÄLLÄ | Peli/AloitusKaupunginKulku.cs, UI/Pulu/LivianPaljastus.cs, KohtausMaassa.PuluSarjaTulee | AloitusAarre.Kaytossa, oletus false | 2e30bfc55e | PK | – |
 | Pelin alku ei pysähdy: pelin tiedot luetaan taustalla ennen aloitusta | PÄÄLLÄ | Jäsennys taustasäikeessä, aloitus odottaa (Peli/PelinDataJasennys.cs, PeliOhjain.cs r. 633); nostot taustalla (NostoKerros.cs r. 523) | – | 7d3309af3b | PK | latausruutu |
 | Alku- ja saapumislennossa maa pysyy yhtenä pintana (ei välähdystä, ei sinistä suorakaidetta); kadulla aito maa täytenä | PÄÄLLÄ | lajikerros latauskuvan alla, aito maa pois vain MatalaKierroksella; Kartta/ElavaMaaLento.cs AlkulentoMaa | ElavaMaa.LentoKevennys 1 | 285d936e8c | NS | maa |
+| Alkulennossa isot kuvat tulevat heti, kartta valmistuu niiden alla, ja kuvien jälkeen lento alkaa zoomauksesta alusta | PÄÄLLÄ | kuva 1 ennen kameraa, zoomaus alusta kuvan alla; LatausKuvaSaanto.cs, MatalaKierros.Esilento | – | 646d5753ad | PK | latausruutu |
 
 ## Kartta
 
