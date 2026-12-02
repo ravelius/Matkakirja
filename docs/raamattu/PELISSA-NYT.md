@@ -279,6 +279,7 @@
 | Puiston penkillä istuu ihmisiä (yhdellä 2, toisella 1) ja kahvilan pöydissä istuja | PÄÄLLÄ | Lähimmät penkit 15–60 m:ssä, terassilla enintään 2; yhden pöydän kahvila ja Pulun pöytä jäävät tyhjiksi; KadunIstujat.cs r. 25–29, KartanElama.Istujat.cs | – | 12cc163f2b | NUI | kadun-ihmiset |
 | Ihmiset eivät ilmesty eivätkä katoa kuvassa | PÄÄLLÄ | Synty vain kääntövaran (74,5°) ja näkymähistorian ulkopuolelle tai alle 2 px; laskeutuessa piiloon; loki syineen 2 s välein; IhmisNakyvyys.cs r. 38 | – | 8103af546b | NUI | kadun-ihmiset |
 | Kadun kävelijät kulkevat reittiä kohteeseen (talot, muurit ja kalusteet kiertäen, kadun yli suojatieltä) | PÄÄLLÄ | Kohde 30–150 m, yhteinen KavelyReitinhaku KatuAlueella; KadunKulkijat.Reitti.cs | ReittiKytkin, oletus 1 | f831319920 | PK | kadun-ihmiset |
+| Kävelijät täyttyvät vain katseen ollessa paikallaan; autot vartijassa | PÄÄLLÄ | Täyttö kun katse < 40 °/s 0,25 s; autot omin luvuin; loki: paikka ja kartio; ylhaalta.py; KadunKulkijat.Keha.cs r. 60 | – | 6d2fb28f83 | NUI | kadun-ihmiset |
 
 ## Autot ja liikenne
 
