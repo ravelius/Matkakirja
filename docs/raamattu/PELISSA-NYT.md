@@ -323,6 +323,7 @@
 | Autot pysyvät paikallaan ja samankokoisina katsetta käännettäessä eivätkä kutistu tai kasva keskellä katua | PÄÄLLÄ | lähimmät etäisyydestä kaikista suunnista, koko etäisyydestä; kutistus, paluu ja väistö vain katsevaran ulkopuolella (AutoJoukko.cs, KuvanReuna.cs) | – | 45cb1851f5 | PK | autot |
 | autot pysyvät kuvassa oppaan pehmeässä kameran siirrossa; hyppy ja siirto hakevat autot heti uudesta paikasta | PÄÄLLÄ | kuvan katkoksen syy päättää haun: oppaan saumattu katkos ei pakota hakua, KuvanKatkos.UusiLeikkaus, KartanElama.Autot.cs r. 623 | – | 7e2c22ceae | PK | kamera |
 | Autot pysyvät kaistallaan mutkissa | PÄÄLLÄ | siirto paikallisella normaalilla ±8 m, suunta 25 m:n jänteestä, KartanAutot.cs Suunta/Normaali | – | 1fd8f1918e | PK | autot |
+| Autot eivät ilmesty tyhjästä eivätkä katoa keskeltä katua | PÄÄLLÄ | kuvassa tuleva auto kasvaa ja kuvassa poistuva kutistuu 0,8 s:ssa, reunan yli tuleva heti (AutoJoukko.Nakyvyys, KartanElama.Autot.cs) | – | 287355603b | PK | autot |
 
 ## Puut ja kasvit
 
