@@ -11,7 +11,8 @@
  *        --toimeenpano: KK:n/PT:n toteutus omaan kenttäänsä, EI omistajan sanoihin. --pysyva: uusi ydin S-nn omistajan
  *        pysyviin sanoihin; --toisto S-nn: sama asia sanottu uudelleen (kerta ytimeen + toistolaskuri). --lahde: sanojen pitää
  *        löytyä tallenteesta sanatarkasti, muuten HYLÄTTY.
- *   node tools/kirjaa.mjs sanat [--rooli X] [--kaikki S-nn] [--toistot --viikko]   pysyvät sanat sanatarkasti (KK: kaikki)
+ *   node tools/kirjaa.mjs sanat [--rooli X] [--taysi] [--kaikki S-nn] [--toistot --viikko]   pysyvät sanat: oletus luettelo (≤ 1,5 k, P-261202-18),
+ *        --taysi tai --kaikki S-nn sanatarkasti (KK: kaikki)
  *   node tools/kirjaa.mjs pysyva-liita <S-nn | --pysyva "<nimi>" --roolit …> --lahde <P-tunnus|tallenne> [--pvm --klo] "<sanat>"
  *        aiempi kerta ilman uutta P-riviä (siirto); sanat tarkistetaan lähteestä sanatarkasti, muuten HYLÄTTY
  *   node tools/kirjaa.mjs pysyva-pois S-nn --omistajan-sana P-…      ydin pois (vain omistajan sanalla)
@@ -444,7 +445,7 @@ if (komento === 'hae') {
   console.log(`PÄIVITÄ KORTTI ${a} SAMASSA VUOROSSA (sääntöön [${tunnus}]); muuten kirjaa tila näyttää punaista.\n`);
   console.log(lue(korttiPolku(a)) || `(kortti ${a} on vielä kirjoittamatta)`);
 } else if (komento === 'sanat') {
-  const rooli = lippu('--rooli'), yksi = lippu('--kaikki'), toistot = kytkin('--toistot'), viikko = kytkin('--viikko');
+  const rooli = lippu('--rooli'), yksi = lippu('--kaikki'), toistot = kytkin('--toistot'), viikko = kytkin('--viikko'), taysi = kytkin('--taysi') || !!yksi;
   const j = pysyvat(), viat = [];
   if (toistot) {
     const raja = +pvm(new Date(nyt.getTime() - (viikko ? 7 : 3650) * 864e5)).split('.').reverse().map((x) => x.padStart(2, '0')).join('') * 1e4;
@@ -460,6 +461,15 @@ if (komento === 'hae') {
   const nakyy = (y) => (yksi ? y.tunnus === yksi : y.tila === 'voimassa' && (!rooli || rooli === 'KK' || y.roolit.includes('kaikki') || y.roolit.includes(rooli)));
   const valitut = j.ytimet.filter(nakyy);
   if (yksi && !valitut.length) kuolema(`ydintä ${yksi} ei ole`);
+  if (!taysi) {   // PT 2.12. (KK:N PÄÄTÖS 12.2x, P-261202-18): oletus vain luettelo; sanat sanatarkasti --taysi tai --kaikki S-nn (ei lyhennetä)
+    const r = valitut.map((y) => { const u = y.kerrat.filter((k) => !k.korvattu).sort((a, b) => aikaLuku(b) - aikaLuku(a))[0];
+      y.kerrat.forEach((k) => { const v = kertaVika(k); if (v) viat.push(`${y.tunnus} ${k.pvm} klo ${k.klo}: ${v}`); });
+      return `${y.tunnus} ${y.nimi.toUpperCase()} ${y.kerrat.length}×${u ? ' ' + u.pvm.replace(/\d{4}$/, '') : ''}`; });
+    console.log(`PYSYVÄT SANAT${rooli ? ' ' + rooli : ''}: ${valitut.length} (sanatarkasti: sanat --kaikki S-nn tai --taysi)`);
+    console.log(r.join(' · '));
+    if (viat.length) { console.error(`HYLÄTTY: ${viat.length} sanaa ei ole sanatarkka: ${viat.join('; ')}`); process.exit(1); }
+    process.exit(0);
+  }
   console.log(`OMISTAJAN PYSYVÄT SANAT${rooli ? ` (rooli ${rooli}${rooli === 'KK' ? ': kaikki ytimet' : ''})` : ''}: ${valitut.length} ydintä; sanatarkasti, uusin ensin; ei lyhennetä`);
   for (const y of valitut) {
     const kerrat = y.kerrat.filter((k) => yksi || !k.korvattu).sort((a, b) => aikaLuku(b) - aikaLuku(a));
