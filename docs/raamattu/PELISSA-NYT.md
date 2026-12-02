@@ -244,6 +244,7 @@
 | Valmiit 3D-mallit | PÄÄLLÄ | Resources/valmismallit/katu (Wallace 4 lähintä alle 40 m, Ajattelija), KartanElama.ValmisMallit.cs | ui kartanelama valmismallit 0\|1, oletus 1 | adb3bb13b | LAV | valmismallit |
 | Kadunnimikilpi piirretyssä seinässä ovien, porttien ja liikkeiden ohi | PÄÄLLÄ | KilpiOvet.cs + SeinaKysely.cs; seinäveto levylle ja tekstille kuten seinäkellolla (Patsaat.cs SeinaVeto, KilpiTekstit.Seinalla) | – | 5d41c91752 | KS | sijoittelu |
 | Lasiterassin tuolit | PÄÄLLÄ | KaLasiterassinPoydat + TuolinJalat (OhjelmaKohdeKalusteet.cs), lähi 4 jalkaa 2,4 cm | ui kartanelama kalusteet pariisi-osat 0\|1, oletus 1 | b251e80dc3 | LAV | kalusteet |
+| Katulyhdyt pyörätien vieressä, eivät pyörätien päällä eivätkä kiilassa | PÄÄLLÄ | Paketin paisto siirtää (pyoratie_tolpat.py, katu_sijoittelija.py kiila, kiila_pyora); PyoratieTolpat.cs | – | 0b5e08cbe9 | KS | kalusteet |
 
 ## Ihmiset
 
