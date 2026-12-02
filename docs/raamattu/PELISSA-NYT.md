@@ -33,6 +33,7 @@
 | Uuden iPadin ja perus-Macin kävely: Seinen tumma peilikuva siltojen ja rannan alla | PÄÄLLÄ | taso 3: peili 0,35 lähivedessä (uoman pohja painoon), kuva vain tummentaa (SeinePeili, StriimiVesiKerros) | laatutaso tehokas 3 | 4172ee4b9d | NS | laatutasot |
 | Puiden alla valoläikät, talon varjossa ei | PÄÄLLÄ | läikkä vain, kun heittäjä on ≤ 0,5 m latvuksen pinnan takana; kartta RG16 (KatuVarjo.hlsl r. 242) | – | e42bafee42 | VS | kaupungin-valo |
 | Ihmiset, autot, puut ja maa tummempia kapealla kadulla, aukiolla ennallaan | POIS | paikan valo kadun kuutioista (KatuHeijastus.cs, ElavaLuotainValo.hlsl) | luotainvalo 0\|1\|tila, oletus 0 | f9e4f47312 | VS | katuheijastus |
+| Yön valot ja kohteen korostus jäävät kaukotalojen taakse | PÄÄLLÄ | valot ja korostus lukevat täyden syvyyden (kaukotalot ja nähtävyysmallit mukana) kävelyssä ja lennossa; jaettu kopio, ei lisäkopiota (KaupunkiPassi.cs SyvyysVaihe 591) | opas yovalot 0 (tila) | 33a9e13238 | NS | taivas |
 
 ## Taivas, utu ja kuva
 
