@@ -2,6 +2,44 @@
  "kysymykset": [],
  "rivit": [
   {
+   "otsikko": "Kadut uudella rakenteella, vaihe K1: kadun pinta ja kortteli yhdestä katuasettelusta … (KS)",
+   "teksti": "Pariisissa reunakiven linja on ehjä ja sama maalle, kalusteille ja merkinnöille, risteys on yksi alue pyöristetyin kulmin ja jalkakäytävä kiertää korttelin katkeamatta talon seinään asti.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "KS",
+   "jarj": 0,
+   "omistajalle": "Kadut uudella rakenteella, vaihe kadun pinta ja kortteli yhdestä katuasettelusta, Pariisi",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1796198322257
+  },
+  {
+   "otsikko": "Aihevalot: takaverkon rakennus yhteisen latausvuoron kautta (latausvuoron jatkokutsu … (NUI)",
+   "teksti": "Kun pelaaja saapuu maahan, aihevalojen takaverkot rakentuvat vain silloin, kun ruudun yhteisessä latausbudjetissa on tilaa (tai nälkärajalla), joten ne eivät osu samaan saapumisruutuun muiden kertatöiden kanssa; valot vaihtuvat yhä kerralla samoihin paikkoihin kuin ennen.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "NUI",
+   "jarj": 0,
+   "omistajalle": "Aihevalot: takaverkon rakennus yhteisen latausvuoron kautta",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1796198255127
+  },
+  {
+   "otsikko": "NS25 Selvät viat -nippu: AjaPari yleiseksi, muistivahdin ylitys alle, Eiffelin välähdys … (NS)",
+   "teksti": "Kolme selvää vikaa pois yhdellä palautuksella: pari-mittaus kaikille rooleille samoilla luvuilla, iPadin muisti tasolla 3 VIKA-rajan alle, Eiffelin alkulento todettu ehjäksi tai korjattu.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "NS",
+   "jarj": -2,
+   "omistajalle": "Selvät viat -nippu: AjaPari yleiseksi, muistivahdin ylitys alle, Eiffelin välähdys todettu",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1796198154407,
+   "tilanne": "2.12. 09.5x: PALAUTUS OK ns (sha 19698d9e9, 20261202-selvat-viat-nippu-ns)",
+   "valmistui": "2.12."
+  },
+  {
    "otsikko": "Puiden nuppitikkaat dataksi (NUI)",
    "teksti": "Yksi taulu, jossa jokaisella puunupilla on nimi, nykyarvo, kiristetty arvo, arvioitu ms ja mitattu ms, ja yksi komento, joka vaihtaa nupin ja tulostaa mitatun parin.",
    "lisa": "",
@@ -756,14 +794,14 @@
    "otsikko": "TEHTÄVÄ: juna-224:n Kartta-testien käännösvika CS0136 NurkkavarjoTestit.cs (VS 2.12.2026; … (VS)",
    "teksti": "Kartta-testit kääntyvät junassa taas, jotta palautusportin koe ja testivuoro toimivat kaikille rooleille.",
    "lisa": "",
-   "edistys": 4,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "VS",
    "jarj": 0,
    "omistajalle": "Tehtävä: juna-224:n Kartta-testien käännösvika NurkkavarjoTestit.cs",
    "omistaja_vaihe": "kesken",
-   "ts": 1796197492049,
-   "tilanne": "2.12. 09.4x: TARKASTUS 37039ec3c KORJATTAVA: rivi auki\n\nAiempi: 2.12. 09.4x: PALAUTUS OK vs (sha b03c951fc, 20261202-nurkkavarjo-cs0136-junakorjaus-vs)\n\nAiempi: 2.12. 09.3x: TARKASTUS 37039ec3c KORJATTAVA: rivi auki\n\nAiempi: 2.12. 09.1x: PALAUTUS OK vs (sha 37039ec3c, 20261202-nurkkavarjo-cs0136-junakorjaus-vs)\n\nAiempi: 2.12. 09.0x: TARKASTUS 84d356840 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 03.3x: PALAUTUS OK vs (sha 7742b5343, 20261202-nurkkavarjo-cs0136-junakorjaus-vs)",
+   "ts": 1796198308244,
+   "tilanne": "2.12. 09.5x: junassa 70c129e07 (JUNAPORTTI, sha d2bda5330)\n\nAiempi: 2.12. 09.4x: TARKASTUS 37039ec3c KORJATTAVA: rivi auki\n\nAiempi: 2.12. 09.4x: PALAUTUS OK vs (sha b03c951fc, 20261202-nurkkavarjo-cs0136-junakorjaus-vs)\n\nAiempi: 2.12. 09.3x: TARKASTUS 37039ec3c KORJATTAVA: rivi auki\n\nAiempi: 2.12. 09.1x: PALAUTUS OK vs (sha 37039ec3c, 20261202-nurkkavarjo-cs0136-junakorjaus-vs)\n\nAiempi: 2.12. 09.0x: TARKASTUS 84d356840 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 03.3x: PALAUTUS OK vs (sha 7742b5343, 20261202-nurkkavarjo-cs0136-junakorjaus-vs)",
    "valmistui": "2.12."
   },
   {
@@ -803,8 +841,8 @@
    "tekija": "PK",
    "jarj": 0,
    "omistajalle": "Kartan elämän ja liikenteen varaukset lennossa nollaan ja kaksi risteilyn pientä vikaa",
-   "omistaja_vaihe": "kesken",
-   "ts": 1796196350603,
+   "omistaja_vaihe": "seuraavaan",
+   "ts": 1796197859086,
    "tilanne": "2.12. 09.2x: PALAUTUS OK pk (sha 986fc586f, 20261202-kartan-elaman-varaukset-lennossa-pk)\n\nAiempi: 2.12. 09.1x: TARKASTUS 3cfdb95c7 KORJATTAVA: rivi auki\n\nAiempi: 2.12. 03.1x: PALAUTUS OK pk (sha eee84e421, 20261202-kartan-elaman-varaukset-lennossa-pk)",
    "valmistui": "2.12."
   },
@@ -30809,7 +30847,7 @@
    "paketti": "Julkaisu ja luvat"
   }
  ],
- "ts": 1796197773312,
+ "ts": 1796198322257,
  "vahti": "kunnossa",
  "asiat": [
   {
