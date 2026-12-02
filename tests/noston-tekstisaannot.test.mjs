@@ -186,7 +186,8 @@ test('erä 3 (L5-5, 14 nähtävyysjuttua): kolme kappaletta, 700–1 000 merkki�
     const nimi = id.slice(2);
     const j = nj[nimi];
     const k = j.teksti.split('\n\n');
-    if (k.length !== 3) virheet.push(`${nimi}: ${k.length} kappaletta`);
+    // Riemukaari (P-261202-25, omistaja 2.12.2026 klo 14.21): viisi kappaletta = viisi kuvaa (kuva osuu kappaleelle 1:1, natiivi ei lue nähtävyysjutun jaksoja).
+    if (k.length !== (nimi === 'Riemukaari' ? 5 : 3)) virheet.push(`${nimi}: ${k.length} kappaletta`);
     const m = merkkeja(j.teksti);
     if (m < 700 || m > PITUUS_MAX) virheet.push(`${nimi}: ${m} merkkiä`);
     const rivit = (j.vuodet ?? []).length;

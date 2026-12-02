@@ -37,7 +37,6 @@ ad0a13e8981db8488dce23fe2bad9383	pariisi	nahtavyysjutut	Monet 1874	4	2026-11-20
 12cc37f65dab1c8f9d44f133c080d995	pariisi	takynostot	pariisi-soi	2	2026-11-20
 f7844585410c5480a1164f5154b93b6b	pariisi	takynostot	pariisi-soi	3	2026-11-20
 41400da668832125a7aafa0b4ed35731	pariisi	nahtavyysjutut	Bukinistit 1859	3	2026-11-20
-1d72a2172ee3e549006c57db2abb09de	pariisi	nahtavyysjutut	Riemukaari	2	2026-11-20
 e0eb17bf2b8e1c80469495522b6ce288	pariisi	nahtavyysjutut	Riemukaari	3	2026-11-20
 6e1345311c69deb8de36aadcece5cf96	pariisi	nahtavyysjutut	Concorden aukio	2	2026-11-20
 091d3979adb9a21c5b23e04cd3069178	pariisi	nahtavyysjutut	Concorden aukio	3	2026-11-20
@@ -421,7 +420,6 @@ bedce964f9003f0de75c28e6a7eb3333	oslo	nahtavyysjutut	Kaupungintalo	1	2026-11-22
 f60586e5340b34ddcc3c929b3c63f554	oslo	nahtavyysjutut	Akershus	1	2026-11-22
 6e5494fa88088c1aea6602351115e44d	oslo	nahtavyysjutut	Huudon varkaus	1	2026-11-22
 5761636cb3aa6a290b381067f8f3548b	oslo	nahtavyysjutut	Boheemikirja	1	2026-11-22
-8d861319bc0ffe9bacd8ef666edcfc71	pariisi	nahtavyysjutut	Riemukaari	1	2026-11-22
 62620c7bc2dcc4f66becc46007524c5b	pariisi	nahtavyysjutut	Concorden aukio	1	2026-11-22
 5242a53c90e6ca073c3946b3de71fc18	pariisi	nahtavyysjutut	Luxembourgin puisto	1	2026-11-22
 c7d9a4e2345a248d3a113cc245b66c6e	pariisi	nahtavyysjutut	Sacré-Cœur	1	2026-11-22
@@ -2493,15 +2491,13 @@ e1a877a205867a11bf597672a312a70a	GBR	hahmotelma	hahmotelma-newgate	4	2026-11-22
 49f4beee6824442566329fe637479ba6	GBR	hahmotelma	hahmotelma-whitehall	2	2026-11-22
 67d5c2bdeab2d363d18a105c61e4a9d1	GBR	hahmotelma	hahmotelma-whitehall	3	2026-11-22
 57cf0fd3c73d2c350d2274faa9e5c280	GBR	hahmotelma	hahmotelma-whitehall	4	2026-11-22
-f98d8699fb98a9ce6e1294eb5a7368f3	pariisi	nahtavyysjutut	Petit Palais	1	2026-11-22
-94be47252c65d7aaed2824bfbf0c9690	pariisi	nahtavyysjutut	Petit Palais	2	2026-11-22
-b1fb5d261338f435cd6d1efebd6e095f	pariisi	nahtavyysjutut	Petit Palais	3	2026-11-22
-c1cc5c562b671a04d37430ba183f6733	pariisi	nahtavyysjutut	Vrain-Lucas	1	2026-11-22
-3c76546c9d99fe98533a38055034ec7c	pariisi	nahtavyysjutut	Vrain-Lucas	2	2026-11-22
-83c3667b02365374902e6e49fa2c3718	pariisi	nahtavyysjutut	Vrain-Lucas	3	2026-11-22
 8f86e6a24eff36a51c0e7c3e21eff477	pariisi	takynostot	maalehti-tour-de-france-1903	1	2026-11-22
 26046c50a66cf1a6aa67eb20e068a725	pariisi	takynostot	maalehti-tour-de-france-1903	2	2026-11-22
 fda73f49f7ec2df3bc6b08d4b49604bf	FRA	skandaalit	vrain-lucas-kirjevaarennokset	1	2026-11-23
 ef7e6fabf3a800f0cbbfb7516f67fc81	FRA	skandaalit	vrain-lucas-kirjevaarennokset	2	2026-11-23
 05390cc6f38bf17462a13672b262386e	pariisi	nahtavyysjutut	Panthéon	1	2026-11-30
 49e4ce9bc75aa5e5f08f3b95882fd483	pariisi	nahtavyysjutut	Panthéon	2	2026-11-30
+e68d3270ff82ce25173a952579bf9fd9	pariisi	nahtavyysjutut	Riemukaari	1	2026-12-02
+9ec792d7f06d3190f6f8e0efb7ff8d08	pariisi	nahtavyysjutut	Riemukaari	2	2026-12-02
+bbd08e16c1f455900984a7097cc4e868	pariisi	nahtavyysjutut	Riemukaari	3	2026-12-02
+01af0c854c7603170c4210e0e7ab6e03	pariisi	nahtavyysjutut	Riemukaari	4	2026-12-02
