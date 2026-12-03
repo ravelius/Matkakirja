@@ -473,6 +473,7 @@
 | Kysymys "Haluatko nähdä kadonneen palatsin?" isoisän ja Pulun jälkeen joka tulotavalla, myös kartalta napauttaen, kerran kunnes vastattu | PÄÄLLÄ | KohtausMaassa.MitenAlkaa (r. 106), SaavuLehteen r. 2045 | ui lp2 vastattu | 08ac4bc937 | PK | kadonnut-ihme |
 | Lentotilassa kamera pääsee lähemmäs (väli rakennuksiin 40 m, silmä 60 m) ja väistää katot pehmeästi | PÄÄLLÄ | Matalakulma.Kattovahti, KameranRajat (RakennusVali.cs), laatutasot kamera.* | lento raja | b67389fab1 | PK | kamera |
 | Lennossa isot ohjainalueet alakulmissa, ei tappeja eikä Ohjain-nappia; heikko katkoviivaympyrä vain aluksi | PÄÄLLÄ | OpasTapit.Tappi alue-tila, kosketus = keskipiste, 0,36 × lyhyt sivu (150–300 pt); OhjainalueLaskenta.cs | kartta.Alueet.Kaytossa 1 | b0b979a6f6 | NUI | lento-ohjaus |
+| Kuumailmapallossa vain kori vaihtaa väriä, kohde näkyy omissa väreissään | PÄÄLLÄ | pallon filmi ilman sävyä (valot ja varjot neutraalit), kori sävyttyy omilla arvoillaan (KaupunkiFilmiArvot.cs, PalloKori.cs) | – | 03fa0a55a2 | VS | – |
 
 ## Kartta
 
