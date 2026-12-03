@@ -1326,6 +1326,33 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-48",
+   "nimi": "NOSTOT ANIMAATIOINA ILMAN VALOKUVIA",
+   "roolit": [
+    "KK",
+    "SUUNNITTELU",
+    "SK",
+    "NUI",
+    "NR",
+    "VS"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "3.12.2026",
+     "klo": "08.25",
+     "lahde": "P-261203-2",
+     "sanat": "Tätä ei ole vielä pakko aloittaa, mutta sopivalla hetkellä riemukaaren nostossa, kun on kohta, missä kerrotaan kun lentokone lentää sen ali, niin sen voisi näyttää animaationa, eli tehdään vanhanmallinen lentokone, joka oikeasti lentää riemukaaren ali. En tiedä, oliko silloin käytössä savuvanaa, mutta siinä voisi joku pieni mennä perässä. Ja lisäksi kokeillaan muuttaa näkymä siksi aikaa mustavalkoiseksi. Ja tehdään mahdollisesti muutamia muitakin efektejä. Kuvan reunalle ainakin voisi tehdä kromaattista aberraatiota sekä muuttaa kontrastia ja raetta vanhan videon näköiseksi. Riemukaaren ympärille voisi myös lisätä ihmisjoukon. Niidenhän ei tarvitse juurikaan kävellä, joten ne varmaan pystytään tekemään aika kevyenä kuvana esimerkiksi. Ja jatkossa yritetään kuvittaa muitakin nostojen tapahtumia suoraan päänäkymässä ilman valokuvia. Riemukaareen esimerkiksi voisi myös tehdä tarkemmat mallit niistä kaiverruksista, mistä siinä nostossakin puhutaan, jolloin kamera voisi lentää lähelle riemukaarta ja näyttää oikeasti ne kaiverrukset. Jos siihen menee enemmän polygoneja, niin käytetään, koska se riittää, että tarkemmat kuvat tulevat vasta lähietäisyydellä ja ne otetaan pois piirrosta heti sen jälkeen, kun kamera palautuu kauemmaksi. Samaa ideaa voisi käyttää muissakin kohteissa, jos niistä on joko jo valmiina saatavilla korkeampi polygoninen versio, niin ladataan se automaattisesti, kun kamera vain menee tarpeeksi lähelle. Pitää miettiä muutenkin Pariisin nostoista, varsinkin niistä tärkeimmistä, että mitä asioita voitaisiin näyttää ilman valokuvia. Sitten kun ensimmäinen mustavalkoinen testi on saatu tehtyä, niin sitä voisi kokeilla myös Tuilersin palatsiin niin, että kun se rakentuu, niin kokeillaan miltä näyttäisi, että näkymä muuttuisi siinäkin kohtaa mustavalkoiseksi. En ole varma, toimiiko se, niin testataan asiaa ensin sillä riemukaarella. Mitä olet mieltä? Mietin, että koska kaupunkeja ja maita on todella paljon, niin meille todennäköisesti riittää, että saadaan tehtyä vain tärkeimmistä kohteista mahdollisimman hienot nostot animaatioineen, koska todennäköisesti pelaaja kuitenkin katsoo vain muutamia nostoja per kaupunki. Ja silloin juuri ne on hyvä tehdä mahdollisimman viimeisen päälle. Mutta voidaan sitten muut nostot jättää vielä nykyiselleen, missä tulee se kuva. Mutta se, kun nostossa näkyy kuva, on hieman sekava, joten parempi, jos niistä pystytään luopumaan pikkuhiljaa.",
+     "sha": "21360903dfb28d67",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-03T06:27:12.207Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
