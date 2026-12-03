@@ -1,4 +1,4 @@
-# noston-kuvat · vastuu NUI · tarkistettu 2.12.2026
+# noston-kuvat · vastuu NUI · tarkistettu 3.12.2026
 
 TAVOITE: Noston kuvat ovat oikeita, kerronnan mukana tulevia ja oikeassa paikassa; kartalla kuvan päällä näkyy vain kohde.
 
@@ -16,7 +16,8 @@ SÄÄNNÖT:
 11. Kaupungin kartalla kuvapallo pois kohteelta, jolla on jo muu symboli; kohteen nimi symbolin alle. Symboli ei liiku: se on kiinteästi samassa maailmanpisteessä, josta nostokortti aukeaa. [P-261128-9]
 
 12. Kaupungin kartalla merkittömät kohteet näytetään nimikyltillä ilman kuvapalloa, kaikissa kaupungeissa. [P-261202-36]
-13. Tärkeimpien nostojen tapahtumat näytetään päänäkymässä animaationa ilman valokuvaa (ensin Riemukaaren lento); muut nostot ennallaan, kuvista luovutaan vähitellen. [P-261203-2] Kamera voi laskeutua kävelijän tasolle ilman kävelytilaa; näytetään vain kohteen oleellisimmat yksityiskohdat. [P-261203-3]
+13. Tärkeimpien nostojen tapahtumat näytetään päänäkymässä 3D-animaationa (järjestys: lehti-ja-nostot 6); muut nostot ennallaan, kuvista luovutaan vähitellen. [P-261203-2] [P-261203-13] Kamera voi laskeutua kävelijän tasolle ilman kävelytilaa; näytetään vain kohteen oleellisimmat yksityiskohdat. [P-261203-3] Lähimalli luvallinen tai generoitu; omistaja katsoo ennen peliä. [P-261203-4]
+14. Animaationostossa oikeat valokuvat ja havainnekuvat säilyvät tekstin yhteydessä; kohtauksen aikana ne näkyvät pieninä oikeassa yläreunassa reunat häivytettyinä, nousten ja kasvaen nostopalkin kohdalta, jotta 3D saa täyden huomion. Vuorokaudenaika saa vaihtua (palo pimeässä illassa, kaupungin valot himmeämmät); värillinen oletus, mustavalko rakeella ja kromaattisella aberraatiolla kytkimellä kokeiltavaksi. [P-261203-12] [P-261203-14]
 EI VIKA:
 - Ei vielä merkittyjä.
 
