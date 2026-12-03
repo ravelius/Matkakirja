@@ -58,6 +58,7 @@
 | Hehku ja halaatio kartalla, kävellen pois | PÄÄLLÄ | KarttaFilmin passiin hehku 0,15 ja halaatio 0,2 vain kartalla; kävellen 0 (kortti valo-ja-materiaalit 5) | kuva-oletukset.json kartta.* 0.15/0.2, kavely.* 0 | 73072080af | VS | – |
 | Kuvan laatu laitetasoittain ja valinta Kuvan laatu | PÄÄLLÄ | 4 tasoa yhdestä taulusta Kartta/Resources/laatutasot.json (LaatuTaulu.cs); Mac kävely 1,0 TAA | päävalikko Kuvan laatu, oletus Automaattinen | 17db8afa3 | NS | laatutasot |
 | Sade, lumi ja sumu myös ilman opasta | PÄÄLLÄ | ☾-sää yhdellä ajolla, opas samalla; alle 12 km; selkeällä ei ajoa (SaaAjo.cs r. 37) | ui opasvalikko aika sade, oletus Pois | 1412536f4e | NS | saan-markyys |
+| Kohtauksen vanha filmi: mustavalko, rae, värivirhe | KYTKIN | KarttaFilmin samassa passissa Vanha-voima; data J1 "lasipyramidia" 1, J6 "nyt" 0 (PinnausKohtaus case vanha) | kohtaus.vanha 0\|1 oletus 0; vanha.* | 50b904c9f3 | VS | karttafilmi |
 
 ## Maa ja kadun pinta
 
@@ -182,6 +183,7 @@
 | Louvren pyramidit omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko, OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | 2a9ff34def | NR | kadonnut-ihme |
 | Louvren ja Carrousel'n pihan nurmi rakennusten viereen asti; siipien välissä vain Cour Napoléonin kiveys | PÄÄLLÄ | sisäkaistat pois, vartija NahtavyydenAlustaNRTestit; OhjelmaKohdePariisiLouvre.cs r. 116–126 | – | 159134411f | NR | nahtavyysmallit |
 | Tuileries'n noston kohtaus: kamera kertojan mukana, pyramidi uppoaa, palatsi nousee ja puretaan, ilta | PÄÄLLÄ | Kohtaukset/tuileries.json, UI/PinnausKohtaus.cs, Peli/NostoKohtaus.cs | pinnaus kohtaus tila | 7b4eec7e8a | NUI | noston-kohtaus |
+| Tuileries'n palatsi palaa kohtauksessa ja jää raunioksi | PÄÄLLÄ | Koodimallin aineen palohaara (hehku, noki, katto, raunio) + ≤ 40 liekkiä yhdessä verkossa ja 3 savupatsasta; data J3 "sytyttivät"/"Tuli", J4 "katto" (PinnausKohtaus.cs r. 229) | – | 73fe2b6409 | VS | kadonnut-ihme |
 
 ## Sillat, rannat ja vesi
 
@@ -384,6 +386,7 @@
 | Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa, myös lennossa korkealta | PÄÄLLÄ | vaakaraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja), piirron raja √(vaaka² + korkeus²) (PiirtoKauko); KartanElama.Puut.cs RakennaPuut | – | 391e219671 | PK | lahikeha |
 | Puiden latvukset umpeen, ei aukkoja kävellen eikä lennossa | PÄÄLLÄ | Sisäosa ei aukea, pinta pitää siluetin: KaupunkiPuu.shader PuuUmpiNosto, PuukoneYhteinen.hlsl PkUmpiTaytto | valo lehtisyvyys umpi 0\|1, oletus 1 | ce3952aa35 | NUI | puukone |
 | Lähipuut vaihtuvat kaukopuiksi pehmeästi myös tiheässä puistossa | PÄÄLLÄ | Vaihtovyö rajatun piirin reunalla: PuukoneJako.RajattuVyo, KaupunkiPuu.shader _PuuKehaKartio | valo lehtisyvyys liuku 0\|1\|2, oletus 1 | 98da8482cc | NUI | puukone, lahikeha |
+| Latvusten raot lehtien värillä: ei mustaa kohtaa puun keskellä (myös iso iPad) | PÄÄLLÄ | umpitäytön rako saa lajin valosävyn tai lehtien keskivärin; KorttiSujuvuus.UmpiVari/UmpiRaonVari, KaupunkiPuu.shader, PuukoneYhteinen.hlsl | valo lehtisyvyys umpi 1\|0, oletus 1 | 456327c058 | NUI | puukone |
 
 ## Kävely ja kamera
 
