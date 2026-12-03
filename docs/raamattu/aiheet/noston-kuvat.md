@@ -15,7 +15,7 @@ SÄÄNNÖT:
 
 12. Kaupungin kartalla merkittömät kohteet näytetään nimikyltillä ilman kuvapalloa, kaikissa kaupungeissa. [P-261202-36]
 13. Tärkeimpien nostojen tapahtumat näytetään päänäkymässä 3D-animaationa (järjestys: lehti-ja-nostot 6); muut nostot ennallaan, kuvista luovutaan vähitellen. [P-261203-2] [P-261203-13] Kamera voi laskeutua kävelijän tasolle ilman kävelytilaa; näytetään vain kohteen oleellisimmat yksityiskohdat. [P-261203-3] Lähimalli luvallinen tai generoitu; omistaja katsoo ennen peliä. [P-261203-4]
-14. Animaationostossa oikeat valokuvat ja havainnekuvat säilyvät tekstin yhteydessä (näytöllä: tarinan-kuvat 5). Vuorokaudenaika saa vaihtua (palo pimeässä illassa, kaupungin valot himmeämmät); värillinen oletus, mustavalko rakeella ja kromaattisella aberraatiolla kytkimellä kokeiltavaksi. [P-261203-12] [P-261203-14]
+14. Animaationostossa oikeat valokuvat ja havainnekuvat säilyvät tekstin yhteydessä (näytöllä: tarinan-kuvat 5). Vuorokaudenaika saa vaihtua (palo pimeässä illassa, kaupungin valot himmeämmät); värillinen oletus, mustavalko rakeella ja kromaattisella aberraatiolla kytkimellä kokeiltavaksi. [P-261203-12] [P-261203-14] Tuileries'n raunioissa aito valokuva raunioista 1871 (Carnavalet PH4379, lupa SK), ei havainnekuvaa. [P-261203-18]
 EI VIKA:
 - Ei vielä merkittyjä.
 
