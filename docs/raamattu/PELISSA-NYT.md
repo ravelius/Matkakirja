@@ -129,6 +129,7 @@
 | Lähitalot istuvat rinteessä maahan: ovi kadun tasossa, perustus sokkelin linjassa | PÄÄLLÄ | yksi lattia taloa kohden, LahiTaloRinne.Jalka (LahiTaloPala.cs); perustus sokkelin ulkonemalla | liikkeet talo rinne | c458ada656 | LAV | lahikeha |
 | Liikkeiden puitteet ja ovet pysyvät terävinä heijastuksen valmistuttua | PÄÄLLÄ | maalattu puite, sokkeli, ovi ja markiisi eivät saa lasin heijastusta, vain lasiruudut (Julkisivu.hlsl r. 414–428) | heijastus 0\|1\|tila, oletus 1 | 10a7361964 | VS | katuheijastus |
 | Sateella katot ja seinät tummuvat ja kiiltävät, kaukotalot samoin, katu märkä ja lätäköitä, kalusteet ja autot märkiä | KYTKIN | yhteinen märkyys SaaMarkyys.hlsl r. 35 neljässä varjostimessa | vain LIVE-sää tai sääkomento, oletus kuiva | 79863506be | VS | saan-markyys |
+| Kulmatalon katusivu ja harja pääkadun mukaan | PÄÄLLÄ | KatuSivu = pienin etäisyys + katuluokan sakko (LaatikkoTalot.KatuSakkoM: minor 12 m, service/track 30 m); laattarivi kulmataloja N (katusivu vaihtui M) | – (aina) | 5c24f2f0a2 | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
@@ -300,6 +301,7 @@
 | Ihmiset eivät ilmesty eivätkä katoa kuvassa | PÄÄLLÄ | Synty vain kääntövaran (74,5°) ja näkymähistorian ulkopuolelle tai alle 2 px; laskeutuessa piiloon; loki syineen 2 s välein; IhmisNakyvyys.cs r. 38 | – | 8103af546b | NUI | kadun-ihmiset |
 | Kadun kävelijät kulkevat reittiä kohteeseen (talot, muurit ja kalusteet kiertäen, kadun yli suojatieltä) | PÄÄLLÄ | Kohde 30–150 m, yhteinen KavelyReitinhaku KatuAlueella; KadunKulkijat.Reitti.cs | ReittiKytkin, oletus 1 | f831319920 | PK | kadun-ihmiset |
 | Kävelijät täyttyvät vain katseen ollessa paikallaan; autot vartijassa | PÄÄLLÄ | Täyttö kun katse < 40 °/s 0,25 s; autot omin luvuin; loki: paikka ja kartio; ylhaalta.py; KadunKulkijat.Keha.cs r. 60 | – | 6d2fb28f83 | NUI | kadun-ihmiset |
+| Ihmisen varjo kadulla (haalenee päätä kohti; maassa myös portailla) | PÄÄLLÄ | KulkijaVarjo, 5 lähintä ≤ 25 m, taso maan kaltevuudesta; KartanElama.Kulkijat.cs | ihmiset.varjo: 0, kuva-oletukset.json: 1 | 224.255; 224.263 | VS, NUI | ihmiset |
 
 ## Autot ja liikenne
 
@@ -472,6 +474,7 @@
 | Kysymys "Haluatko nähdä kadonneen palatsin?" isoisän ja Pulun jälkeen joka tulotavalla, myös kartalta napauttaen, kerran kunnes vastattu | PÄÄLLÄ | KohtausMaassa.MitenAlkaa (r. 106), SaavuLehteen r. 2045 | ui lp2 vastattu | 08ac4bc937 | PK | kadonnut-ihme |
 | Lentotilassa kamera pääsee lähemmäs (väli rakennuksiin 40 m, silmä 60 m) ja väistää katot pehmeästi | PÄÄLLÄ | Matalakulma.Kattovahti, KameranRajat (RakennusVali.cs), laatutasot kamera.* | lento raja | b67389fab1 | PK | kamera |
 | Lennossa isot ohjainalueet alakulmissa, ei tappeja eikä Ohjain-nappia; heikko katkoviivaympyrä vain aluksi | PÄÄLLÄ | OpasTapit.Tappi alue-tila, kosketus = keskipiste, 0,36 × lyhyt sivu (150–300 pt); OhjainalueLaskenta.cs | kartta.Alueet.Kaytossa 1 | b0b979a6f6 | NUI | lento-ohjaus |
+| Kuumailmapallossa vain kori vaihtaa väriä, kohde näkyy omissa väreissään | PÄÄLLÄ | pallon filmi ilman sävyä (valot ja varjot neutraalit), kori sävyttyy omilla arvoillaan (KaupunkiFilmiArvot.cs, PalloKori.cs) | – | 03fa0a55a2 | VS | – |
 
 ## Kartta
 
