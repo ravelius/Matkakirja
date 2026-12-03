@@ -34,26 +34,26 @@ test('pysyvät sanat väliaikaisessa repossa: --pysyva, --toisto, toimeenpano er
   mkdirSync(join(T, 'docs/raamattu'), { recursive: true });
   copyFileSync(join(REPO, 'docs/raamattu/aiheet.json'), join(T, 'docs/raamattu/aiheet.json'));
   const tallenne = join(T, 'tallenne.md');
-  writeFileSync(tallenne, '**Omistaja (12.26):**\n\nei koskaan odoteta mittausta vaan lisätään\nkaikki aina heti peliin\n');
+  writeFileSync(tallenne, '**Omistaja (00.00):**\n\nei koskaan odoteta mittausta vaan lisätään\nkaikki aina heti peliin\n');
   const k = (...a) => ajo(T, ...a);
   const d = new Date(), kk = String(d.getMonth() + 1).padStart(2, '0');
   const P = (n) => `P-${String(d.getFullYear()).slice(2)}${kk}${String(d.getDate()).padStart(2, '0')}-${n}`;
   const pv = `${d.getDate()}.${d.getMonth() + 1}.${d.getFullYear()}`;
 
-  let r = k('paatos', 'juna-ja-julkaisu', '--klo', '12.26', '--kuka', 'KK', '--pysyva', 'Mittausta ei odoteta',
+  let r = k('paatos', 'juna-ja-julkaisu', '--klo', '00.00', '--kuka', 'KK', '--pysyva', 'Mittausta ei odoteta',
     '--roolit', 'kaikki', '--vartija', 'mittausehto-vahti', '--toimeenpano', 'KK: junasana ilman mittausta', '--lahde', tallenne,
     'ei koskaan odoteta mittausta vaan lisätään kaikki aina heti peliin');
   assert.equal(r.status, 0, r.stdout + r.stderr);
   assert.match(r.stdout, /UUSI YDIN S-01/);
   const loki = readFileSync(join(T, `docs/raamattu/paatokset/${d.getFullYear()}-${kk}.md`), 'utf8');
-  assert.ok(loki.includes(`- [${P(1)}] ${pv} klo 12.26 · juna-ja-julkaisu · kirjasi KK · PYSYVÄ S-01: "ei koskaan odoteta mittausta vaan lisätään kaikki aina heti peliin" · toimeenpano: "KK: junasana ilman mittausta"`), loki);
+  assert.ok(loki.includes(`- [${P(1)}] ${pv} klo 00.00 · juna-ja-julkaisu · kirjasi KK · PYSYVÄ S-01: "ei koskaan odoteta mittausta vaan lisätään kaikki aina heti peliin" · toimeenpano: "KK: junasana ilman mittausta"`), loki);
 
   // muokattu sana (yksi sana vaihdettu) hylätään tallennetta vasten
-  r = k('paatos', 'juna-ja-julkaisu', '--klo', '13.00', '--kuka', 'KK', '--toisto', 'S-01', '--lahde', tallenne,
+  r = k('paatos', 'juna-ja-julkaisu', '--klo', '00.01', '--kuka', 'KK', '--toisto', 'S-01', '--lahde', tallenne,
     'ei koskaan odoteta mittausta vaan lisätään kaikki aina nopeasti peliin');
   assert.equal(r.status, 2); assert.match(r.stderr, /HYLÄTTY \(ei sanatarkka\)/);
   // toimeenpano omistajan sanoissa hylätään
-  r = k('paatos', 'juna-ja-julkaisu', '--klo', '13.00', '--kuka', 'KK', '--toisto', 'S-01', 'ei odoteta [KK 13.01: junaan heti]');
+  r = k('paatos', 'juna-ja-julkaisu', '--klo', '00.01', '--kuka', 'KK', '--toisto', 'S-01', 'ei odoteta [KK 13.01: junaan heti]');
   assert.equal(r.status, 2); assert.match(r.stderr, /toimeenpanoa/);
   // P-lähteestä liitetty muokattu sana hylätään; tarkka kelpaa
   r = k('pysyva-liita', 'S-01', '--lahde', P(1), 'ei koskaan odoteta mittausta vaan lisätään kaikki aina peliin');
@@ -61,7 +61,7 @@ test('pysyvät sanat väliaikaisessa repossa: --pysyva, --toisto, toimeenpano er
   r = k('pysyva-liita', 'S-01', '--lahde', P(1), 'junasana ilman mittausta');  // toimeenpanon teksti ei ole omistajan sana
   assert.equal(r.status, 2);
   // toisto oikein: kerta ytimeen ja toistolaskuri
-  r = k('paatos', 'juna-ja-julkaisu', '--klo', '13.05', '--kuka', 'KK', '--toisto', 'S-01', 'mittausta ei odoteta, sanoin jo');
+  r = k('paatos', 'juna-ja-julkaisu', '--klo', '00.02', '--kuka', 'KK', '--toisto', 'S-01', 'mittausta ei odoteta, sanoin jo');
   assert.equal(r.status, 0, r.stdout + r.stderr); assert.match(r.stdout, /TOISTO S-01 .*kertoja 2, toistoja 1/);
   assert.match(k('sanat', '--toistot', '--viikko').stdout, /TOISTOT 7 vrk: 1/);
   r = k('sanat', '--taysi', '--rooli', 'KK');
@@ -80,11 +80,11 @@ test('pysyvät sanat väliaikaisessa repossa: --pysyva, --toisto, toimeenpano er
   // korvaus ja poisto vain omistajan sanalla
   assert.equal(k('pysyva-korvaa', 'S-01').status, 2);
   assert.equal(k('pysyva-pois', 'S-01', '--omistajan-sana', P(99)).status, 2);
-  k('paatos', 'juna-ja-julkaisu', '--klo', '14.00', '--kuka', 'KK', 'mittaus saa odottaa vain yöllä');
+  k('paatos', 'juna-ja-julkaisu', '--klo', '00.03', '--kuka', 'KK', 'mittaus saa odottaa vain yöllä');
   r = k('pysyva-korvaa', 'S-01', '--omistajan-sana', P(3));
   assert.equal(r.status, 0, r.stdout + r.stderr);
   r = k('sanat', '--taysi');
-  assert.ok(r.stdout.includes(`viimeksi ${pv} klo 14.00 [${P(3)}]`) && /\n  "mittaus saa odottaa vain yöllä"\n(?!  aiemmin)/.test(r.stdout), r.stdout);
+  assert.ok(r.stdout.includes(`viimeksi ${pv} klo 00.03 [${P(3)}]`) && /\n  "mittaus saa odottaa vain yöllä"\n(?!  aiemmin)/.test(r.stdout), r.stdout);
   assert.match(k('sanat', '--kaikki', 'S-01').stdout, new RegExp(`KORVATTU ${P(3)}`));
   assert.equal(k('pysyva-pois', 'S-01', '--omistajan-sana', P(3)).status, 0);
   assert.match(k('sanat', '--taysi').stdout, /: 0 ydintä/);
