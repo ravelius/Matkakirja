@@ -301,6 +301,7 @@
 | Ihmiset eivät ilmesty eivätkä katoa kuvassa | PÄÄLLÄ | Synty vain kääntövaran (74,5°) ja näkymähistorian ulkopuolelle tai alle 2 px; laskeutuessa piiloon; loki syineen 2 s välein; IhmisNakyvyys.cs r. 38 | – | 8103af546b | NUI | kadun-ihmiset |
 | Kadun kävelijät kulkevat reittiä kohteeseen (talot, muurit ja kalusteet kiertäen, kadun yli suojatieltä) | PÄÄLLÄ | Kohde 30–150 m, yhteinen KavelyReitinhaku KatuAlueella; KadunKulkijat.Reitti.cs | ReittiKytkin, oletus 1 | f831319920 | PK | kadun-ihmiset |
 | Kävelijät täyttyvät vain katseen ollessa paikallaan; autot vartijassa | PÄÄLLÄ | Täyttö kun katse < 40 °/s 0,25 s; autot omin luvuin; loki: paikka ja kartio; ylhaalta.py; KadunKulkijat.Keha.cs r. 60 | – | 6d2fb28f83 | NUI | kadun-ihmiset |
+| Ihmisen varjo kadulla (haalenee päätä kohti; maassa myös portailla) | PÄÄLLÄ | KulkijaVarjo, 5 lähintä ≤ 25 m, taso maan kaltevuudesta; KartanElama.Kulkijat.cs | ihmiset.varjo: 0, kuva-oletukset.json: 1 | 224.255; 224.263 | VS, NUI | ihmiset |
 
 ## Autot ja liikenne
 
