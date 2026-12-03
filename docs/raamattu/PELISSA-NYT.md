@@ -181,6 +181,7 @@
 | Sainte-Chapellen flèche laivan keskellä | PÄÄLLÄ | flèchen paikka lasketaan laivan päistä (SchZ0 + SchZ1) / 2 = 0,25 m; OhjelmaKohdePariisiSainteChapelle.cs r. 37 ja 104 | koodimallit notre-dame:Sainte-Chapelle, oletus 1 | a2e95d47a2 | NR | nahtavyysmallit |
 | Louvren pyramidit omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko, OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | 2a9ff34def | NR | kadonnut-ihme |
 | Louvren ja Carrousel'n pihan nurmi rakennusten viereen asti; siipien välissä vain Cour Napoléonin kiveys | PÄÄLLÄ | sisäkaistat pois, vartija NahtavyydenAlustaNRTestit; OhjelmaKohdePariisiLouvre.cs r. 116–126 | – | 159134411f | NR | nahtavyysmallit |
+| Tuileries'n noston kohtaus: kamera kertojan mukana, pyramidi uppoaa, palatsi nousee ja puretaan, ilta | PÄÄLLÄ | Kohtaukset/tuileries.json, UI/PinnausKohtaus.cs, Peli/NostoKohtaus.cs | pinnaus kohtaus tila | 7b4eec7e8a | NUI | noston-kohtaus |
 
 ## Sillat, rannat ja vesi
 
