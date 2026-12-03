@@ -57,6 +57,7 @@
 | Sävykoe: luonnollisemmat maan, veden, puiden ja nähtävyyksien värit ja kevyt filmi | KYTKIN | yksi teho albedoon ja filmiin, 0 = ennallaan (SavyRealismi.hlsl) | savy realismi 0..1 tai kortin savyRealismi, oletus 0 | 69ceb04bbe | NS | savy-realismi |
 | Hehku ja halaatio kartalla, kävellen pois | PÄÄLLÄ | KarttaFilmin passiin hehku 0,15 ja halaatio 0,2 vain kartalla; kävellen 0 (kortti valo-ja-materiaalit 5) | kuva-oletukset.json kartta.* 0.15/0.2, kavely.* 0 | 73072080af | VS | – |
 | Kuvan laatu laitetasoittain ja valinta Kuvan laatu | PÄÄLLÄ | 4 tasoa yhdestä taulusta Kartta/Resources/laatutasot.json (LaatuTaulu.cs); Mac kävely 1,0 TAA | päävalikko Kuvan laatu, oletus Automaattinen | 17db8afa3 | NS | laatutasot |
+| Sade, lumi ja sumu myös ilman opasta | PÄÄLLÄ | ☾-sää yhdellä ajolla, opas samalla; alle 12 km; selkeällä ei ajoa (SaaAjo.cs r. 37) | ui opasvalikko aika sade, oletus Pois | 1412536f4e | NS | saan-markyys |
 
 ## Maa ja kadun pinta
 
