@@ -54,6 +54,7 @@ test('tarkistus: hyvä sarja läpi, jokainen rike erikseen', () => {
   assert.deepEqual(kuvienRikkeet([kuva('maalaus'), ...hyva], 'sainte-chapelle'), []);
   assert.deepEqual(kuvienRikkeet([kuva('maalaus'), kuva('maalaus'), ...hyva], 'sainte-chapelle'), ['liikaa']);
   assert.deepEqual(kuvienRikkeet([kuva('maalaus'), ...hyva], 'louvre'), ['liikaa']);
+  assert.deepEqual(kuvienRikkeet([kuva('maalaus'), ...hyva], 'tuileries'), [], 'tuileries 5 (KK 3.12. 15.1x)');
   assert.deepEqual(kuvienRikkeet([...hyva.slice(0, 3), kuva('maalaus')]), ['viimeinen']);
   assert.deepEqual(kuvienRikkeet([kuva('juliste'), ...hyva.slice(1)]), ['laji']);
   for (const k of ['lyhyt', 'lahde', 'tekija', 'lisenssi']) {
