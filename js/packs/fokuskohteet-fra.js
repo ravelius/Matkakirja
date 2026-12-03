@@ -216,10 +216,9 @@ export const FOKUSKOHTEET_FRA = [
         korkeus: 800,
       },
       rauniot: {
-        // Aito valokuva (omistaja P-261203-18, KK 3.12. 15.1x). Rajattu 1200 × 800 (tools/sisalto/nostokuva.mjs);
-        // tiedostot kuvat/tuileries-rauniot.jpg ja -2048.jpg ladataan ämpäriin (JU); siihen asti tulossa ja osoite null.
-        osoite: null,
-        tulossa: true,
+        // Aito valokuva (omistaja P-261203-18, KK 3.12. 15.1x). Rajattu 1200 × 800 (tools/sisalto/nostokuva.mjs; lähde 1200 px
+        // leveä, joten -2048-suurennos on rajauksen oma koko).
+        osoite: 'https://media.matkakirja.app/kuvat/tuileries-rauniot.jpg',
         laji: 'valokuva',
         lyhyt: 'Tuileries\'n palatsin rauniot 1871',
         lahde: 'Alphonse J. Liébert, 1871, Metropolitan Museum of Art (Open Access, CC0), rajattu',
