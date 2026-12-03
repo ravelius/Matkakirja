@@ -423,6 +423,8 @@
 | kartan veto, kallistus ja kierto kaupungin yllä pehmeitä, kierto alkaa heti | PÄÄLLÄ | jousi sormen tavoitteeseen painolla lähisyydestä, kierto 2,5°:ssa; KartanElePehmennys.cs | ohjain.json kartta.Ele | 58688e6a71 | NUI | Kävely ja kamera |
 | Kävelysauva säteen yli eteenpäin kiihdyttää pehmeästi hölkäksi (2,8 → 4,5 m/s) | PÄÄLLÄ | KavelyAlueVeto.Holkka + Kavelija vetohaara (katto KulkuSaanto.JuoksuMS) | ohjain.json kavely.AlueVeto.HolkkaTaysi 1.6 | a9dc34f3bc | NUI | kävely |
 | Kävely tasaisessa tahdissa; raskaassa kohdassa 24 kuvaa/s ennen 20:tä | PÄÄLLÄ | porras 60→30→24→20 ruutuvälistä, paluu kokeillen; 24 vain 120 Hz; KavelyTahtiPaatos.cs | kuva kavely.tahti24, oletus 1 | f11e0b40c2 | NS | kavelyn-tahti |
+| Yläosan sormiveto kääntää katsetta kuin sauva: oikealle → oikealle, pidempi → nopeampi | PÄÄLLÄ | Poikkeama / 0,12 × korkeus → 90 °/s, 60 °/s; KavelyAlueVeto.cs, PalloKierto.Kavely.cs | kavely.AlueVeto.KatseSauva 1 | b0b979a6f6 | NUI | lento-ohjaus |
+| Ruudun alin 4/15 kävelee sormen vedolla, ylempi kääntää katsetta; raja ja tekstit vain aluksi | PÄÄLLÄ | KavelyAlueVeto.cs, KavelyVetoRaja.cs; raja 6 s alusta ja vedossa, kunnes 3 käyttöä | kavely.AlueVeto.Osuus 0.2667 | b0b979a6f6 | NUI, PK | kävely |
 
 ## Lento ja saapuminen
 
@@ -466,6 +468,7 @@
 | Aloituslennon introkuvat tulevat lennon lopussa ennen latauksen nykäyksiä | PÄÄLLÄ | Väliruutu 2,5 s ennen perilletuloa, raskas työ odottaa kuvaa 1; lentoääni ja -repliikki valmiiksi aloituksessa; PeliOhjain.KaupunginSynty.cs | – | 00a479d918 | PK | latausruutu |
 | Kysymys "Haluatko nähdä kadonneen palatsin?" isoisän ja Pulun jälkeen joka tulotavalla, myös kartalta napauttaen, kerran kunnes vastattu | PÄÄLLÄ | KohtausMaassa.MitenAlkaa (r. 106), SaavuLehteen r. 2045 | ui lp2 vastattu | 08ac4bc937 | PK | kadonnut-ihme |
 | Lentotilassa kamera pääsee lähemmäs (väli rakennuksiin 40 m, silmä 60 m) ja väistää katot pehmeästi | PÄÄLLÄ | Matalakulma.Kattovahti, KameranRajat (RakennusVali.cs), laatutasot kamera.* | lento raja | b67389fab1 | PK | kamera |
+| Lennossa isot ohjainalueet alakulmissa, ei tappeja eikä Ohjain-nappia; heikko katkoviivaympyrä vain aluksi | PÄÄLLÄ | OpasTapit.Tappi alue-tila, kosketus = keskipiste, 0,36 × lyhyt sivu (150–300 pt); OhjainalueLaskenta.cs | kartta.Alueet.Kaytossa 1 | b0b979a6f6 | NUI | lento-ohjaus |
 
 ## Kartta
 
