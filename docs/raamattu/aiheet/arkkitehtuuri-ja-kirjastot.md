@@ -1,4 +1,4 @@
-# arkkitehtuuri-ja-kirjastot · vastuu NS · tarkistettu 2.12.2026
+# arkkitehtuuri-ja-kirjastot · vastuu NS · tarkistettu 3.12.2026
 
 TAVOITE: Natiivi iOS-peli yhteisistä osista: sama osa kartalla, kaupungeissa, museoissa ja peleissä; uusi peli niistä.
 
@@ -6,21 +6,21 @@ SÄÄNNÖT:
 1. Unity ja Cesium omin laatoin. Selain ylläpidossa (media-ja-ampari). [R-6.3]
 2. Unity LTS:ään ilmestyessä, sitä ennen uusin beeta heti; App Storeen vain lopullisella, edellinen ketju säilyy. [R-6.3] [P-261122-45]
 3. Osa kerran yhteiseksi erityylisiin peleihin: tyyli asetuksista, ei kopiosta. Ero yhteiseen osaan. [P-261112-1] [R-2.201]
-4. Kaikki rakentuu kirjaston kautta; uusi tarve kasvattaa sitä. Luettelo syntyy koodista (osan otsake), 7 tasoa; sessio löytää osan yhdellä haulla. Siihen asti KIRJASTOT-rivi muutoksessa. Portti: kirjasto-portti.py. Mitä pelissä on ja miten se on tehty: PELISSA-NYT.md, rivi per asia. [P-261129-24] [P-261112-1] [P-261129-8] [P-261129-9] [P-261129-11] [P-261129-13] [P-261129-14]
+4. Kaikki kirjaston kautta; tarve kasvattaa sitä. Luettelo osien otsakkeista, 7 tasoa; osa löytyy yhdellä haulla. Sitä ennen KIRJASTOT-rivi muutoksessa. Portti: kirjasto-portti.py. Pelin sisältö ja tekotapa: PELISSA-NYT.md, rivi/asia. [P-261129-24] [P-261112-1] [P-261129-8] [P-261129-9] [P-261129-11] [P-261129-13] [P-261129-14]
 5. Tiedolla ja suureella yksi paikka ja yksi kirjoittaja; muut lukevat. [P-261112-18] [P-261111-3]
 6. Moduulilla yksi vastuu, kirjattu rajapinta ja hyväksymistesti; riippuvuus yhteen suuntaan: säännöt eivät tunne näkymää, näkymä piirtää tilan, sisältö dataa. [R-6.18] [P-261111-3]
 7. Asetukset osalle luonnissa; ei muuttuvia staattisia kytkimiä. Kuvaparin toinen haarassa tai testikomennolla; hylätty pois. [P-261112-20]
 8. Ruudulla lasketaan vain muuttuva; paikallaan pysyvä etukäteen. [P-261112-19]
-9. Mittarit, testikomennot ja lokit omiin tiedostoihin silmukan ulkopuolelle; testi rajapintaa vasten koodin mukana. [P-261112-19]
+9. Mittarit, testikomennot ja lokit omiin tiedostoihin, ei silmukkaan; rajapintatesti koodin mukana. [P-261112-19]
 10. Paketit: Unityn omat ensin; maksullinen vain omistajan ostona. [R-2.125] [R-11.5]
-11. Natiivissa ei web-koodia/-näkymää: lehdet UI Toolkitilla sisältöpaketin datasta. [R-6.4]
+11. Natiivissa ei web-koodia/-näkymää: lehdet UI Toolkitilla sisältöpaketista. [R-6.4]
 12. → lataus-ja-kaynnistys 14 [R-2.41]
 13. Paremman käsityön palautus: mitä kirjastoon tai miksi ei. [P-261121-8]
 14. Yksi kokonaissuunnitelma. Parannettu osa kaikkiin kaupunkeihin; hyväksytyistä vertailu, selvä muutos omistajalle. Vartija: valintataulujen kultaiset testit. [P-261121-24] [P-261121-26] [P-261121-30] [P-261122-20]
 15. Järjestys: talot ja katot maittain, puut ja puistot, äänimaisema. UI:n osat myöhemmin (nyt huononemisen esto); pelien runko Juoksupelissä. [P-261121-31] [P-261121-32]
 16. → aika-ja-ulkoasu 9 [P-261123-12]
 17. Osan tunnus = rakennusosa ja muoto; tyylilaji (muotokielen alla), aikakausi, termi arkin kentät, tyylilaji tiedostona tyyliperheet/tyylilajit/. Monistus S | L | J (johdettu_osasta, yksi porras) | U; ensin yksi malli, lisää vain tunnusosaan. Uudelleenkäytön koe on seuraavan kohteen valmiin ehto. [P-261124-13] [P-261124-14] [P-261124-17]
-18. Ennen yhden lajin tai kaupungin korjausta tarkistetaan, onko asia yleinen; yleinen kerralla yhteiseksi osaksi. [P-261129-7]
+18. Ennen lajin/kaupungin korjausta: onko asia yleinen? Yleinen kerralla yhteiseksi osaksi; vanhat yksittäiskorjaukset inventoidaan ja yleistetään ennen toista kaupunkia. [P-261129-7] [P-261203-23]
 
 EI VIKA:
 - Natiivissa ei turvatilaa.
