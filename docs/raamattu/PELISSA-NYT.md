@@ -180,6 +180,7 @@
 | Sainte-Chapelle oikean pituisena (36 m) syvän eteisen kanssa | PÄÄLLÄ | laiva z −14,5…15 + kuori (fr.wiki 36 m), portiikki 15…20,9 (OSM 42); OhjelmaKohdePariisiSainteChapelle.cs r. 35 | koodimallit notre-dame:Sainte-Chapelle, oletus 1 | ada99cb0ec | NR | nahtavyysmallit |
 | Sainte-Chapellen flèche laivan keskellä | PÄÄLLÄ | flèchen paikka lasketaan laivan päistä (SchZ0 + SchZ1) / 2 = 0,25 m; OhjelmaKohdePariisiSainteChapelle.cs r. 37 ja 104 | koodimallit notre-dame:Sainte-Chapelle, oletus 1 | a2e95d47a2 | NR | nahtavyysmallit |
 | Louvren pyramidit omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko, OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | 2a9ff34def | NR | kadonnut-ihme |
+| Louvren ja Carrousel'n pihan nurmi rakennusten viereen asti; siipien välissä vain Cour Napoléonin kiveys | PÄÄLLÄ | sisäkaistat pois, vartija NahtavyydenAlustaNRTestit; OhjelmaKohdePariisiLouvre.cs r. 116–126 | – | c44edf4ff4 | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
@@ -381,6 +382,7 @@
 | Puut jatkuvat ryhminä talojen kaukotason reunaan lennossa | PÄÄLLÄ | Kantaman takana latvuskortti 62,5 m lohkoa kohden, kun KaukotasoReuna.UlkoM > 0; KartanElama.PuuRyhmat.cs | puut.ryhmat, oletus 1 | 37dbb76ec6 | NUI | puukone |
 | Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa, myös lennossa korkealta | PÄÄLLÄ | vaakaraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja), piirron raja √(vaaka² + korkeus²) (PiirtoKauko); KartanElama.Puut.cs RakennaPuut | – | 391e219671 | PK | lahikeha |
 | Puiden latvukset umpeen, ei aukkoja kävellen eikä lennossa | PÄÄLLÄ | Sisäosa ei aukea, pinta pitää siluetin: KaupunkiPuu.shader PuuUmpiNosto, PuukoneYhteinen.hlsl PkUmpiTaytto | valo lehtisyvyys umpi 0\|1, oletus 1 | ce3952aa35 | NUI | puukone |
+| Lähipuut vaihtuvat kaukopuiksi pehmeästi myös tiheässä puistossa | PÄÄLLÄ | Vaihtovyö rajatun piirin reunalla: PuukoneJako.RajattuVyo, KaupunkiPuu.shader _PuuKehaKartio | valo lehtisyvyys liuku 0\|1\|2, oletus 1 | 98da8482cc | NUI | puukone, lahikeha |
 
 ## Kävely ja kamera
 
@@ -397,7 +399,7 @@
 | Kiikari nipistyksellä (kuvakulma 58° → 15°) | PÄÄLLÄ | Fov kapenee nipistyksellä, rullalla ja + / −; MaassaKavely.cs r. 5, 14 | – | TARKISTAMATTA | PK | kamera |
 | Liike- ja kameratappi sekä näppäimet (vauhti 1,4 m/s, reipas 2,8 m/s) | PÄÄLLÄ | Vasen tappi liike, oikea katse 67,5°/s, nuolet ja WASD (shift reipas); Kavelija.cs r. 69–72; PalloKierto.Kavely.cs r. 7 | – | TARKISTAMATTA | PK, NUI | kävely |
 | Napautuskävely: napauta katua tai seinää, kävelijä kulkee reittiä pitkin (enintään 150 m) | PÄÄLLÄ | Reitinhaku kulkukartalla (0,5 m:n ruutu, irti seinistä, suosii väljää), yli 100 m:n reitillä vauhti enintään 5,6 m/s; KavelyReitinhaku.cs r. 1–17; Kavelija.cs r. 81 | – | 224.242 | PK | kävely |
-| Kohdepiste ja kevyt katkoviiva maassa reitistä | PÄÄLLÄ | Musteen täplä paperireunalla reitin päähän, katkoviiva lyhenee kävellessä, katoaa perillä; Kartta/PalloKierto.KavelyViiva.cs r. 1–9 | – | 224.245 | PK | kävely |
+| Kohdepiste ja kevyt katkoviiva maassa reitistä | PÄÄLLÄ | Täplä reitin päähän, viiva lyhenee kävellessä; portailla askelmia pitkin; Kartta/PalloKierto.KavelyViiva.cs + Linssit/Ydin/Kavely/KavelyViiva.cs | – | 72afc95727 | PK, NUI | kävely |
 | Reitti suojateiden kautta, vilkas ajorata vain ylityksenä | KYTKIN | Kulkusääntö (kulkusaanto.json: jalkakäytävä 1, hiljainen 2, vilkas 40); KavelyReitinhaku.cs r. 18–25 | kulkukartta saanto 0\|1, oletus 0 (KulkuSaanto.cs r. 31; KulkuKarttaKomento.cs r. 55) | – | PK, NS | kävely |
 | Kävely ilman näkymättömiä seiniä (kartta seuraa kävelijää) | PÄÄLLÄ | Liukuva kehä: uusi ±150 m:n kulkukartta taustalla reunan lähestyessä; Linssit/Ydin/Kulku/LiukuvaKeha.cs r. 23 | LiukuvaKeha.Paalla oletus true (r. 23) | 224.242 | NS, PK | kävely |
 | Siltojen yli kävellen kantta pitkin, kaide pysäyttää, silloilta suoraan kadulle | PÄÄLLÄ | Kulkupinnat (kansi, rantamuurin harja) vain kävelijälle; KIRJASTOT-peli rivi kävely | – | 224.240; kaide 224.243; kadulle 224.245 | PK, KS | kävely, sillat |
@@ -501,5 +503,6 @@
 | Aloitusruutu ja Jatka peliä näkyvät käynnistyksessä (musta ruutu korjattu) | PÄÄLLÄ | Assets/link.xml säilyttää URP:n MetalFX-skaalaimet (karsinta kaatoi putken); vahti LinkXmlTestit | ei kytkintä | 8afb0934da | NS | ei kirjastoa |
 | Aloitusnäkymässä ei esittelynappia; esittely nettisivulla | PÄÄLLÄ | nappi poistettu portilta, esittelykortti avautuu yhä komennolla (Aloitusnakyma.cs, Apuraha.cs) | ui apuraha auki, pelaajalla ei nappia | 2b932906f | NUI | – |
 | Etusivun otsikko näkyy kokonaan | PÄÄLLÄ | Rivien merkit fonttiin jo rakennettaessa, harva fontti alusta (Aloitusnakyma.cs r. 494); esilämmitys odottaa aloituksen ajan (Kirjasimet.cs r. 238) | – | b6c2fffd3e | NUI | kirjasimet |
-| Aloitusnäytön otsikko ehjänä heti käynnistyksen jälkeen | PÄÄLLÄ | julisteen oma fontti lukitaan; glyyfivartija korjaa tai vaihtaa varafonttiin; lokirivillä mitat ja glyyfit | ei kytkintä, aina päällä | 6784f148f7 | NUI | osa kirjasimet |
+| Aloitusnäytön otsikko ehjänä heti käynnistyksen jälkeen | PÄÄLLÄ | julisteen oma fontti täytetään uusille merkeille (Dynamic); glyyfivartija korjaa tai vaihtaa varafonttiin; lokirivillä mitat ja glyyfit | ei kytkintä, aina päällä | be524b8fff | NUI | osa kirjasimet |
 | Noston + ja − napit 44 pt, merkki napin keskellä | PÄÄLLÄ | NostonZoomPino.NappiIso/NappiPuhelin 44; ohjausnappi.uss .mk-nappi.mk-zoomnapit__nappi > .mk-ikoni margin 0; loki merkin poikkeama | ui nostonzoom tila | 054fa3316e | NUI | ui-pohjat |
+| Kehittäjätilan portilla Palaa samaan kohtaan: peli jatkuu kohdasta, jossa se meni taustalle | PÄÄLLÄ | kohta talteen taustalle (PaluuVahti.cs), kamera kohtaan tai lasku kävelijälle (PalloKierto.Paluu.cs) | vain kehittäjätila | 26dce667b7 | NS | kamera |
