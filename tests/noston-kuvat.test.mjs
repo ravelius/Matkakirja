@@ -80,18 +80,23 @@ test('Tuileries: jaksokuvat ensin jaksojen järjestyksessä (karttavalo ja kohte
   const valo = kokoelma('karttavalot').find((v) => v.tunnus === 'tuileries');
   assert.ok(valo, 'tuileries ei ole karttavalo');
   const raaka = Object.values(lue('moduulit/js/packs/fokuskohteet-fra.json').exportit).flat().find((k) => k?.id === 'tuileries');
-  const avaimet = [...new Set(raaka.jaksot.flatMap((x) => [x.kuva, x.lisakuva?.kuva]).filter(Boolean))];
-  assert.equal(avaimet.length, 4); // K-4 (20.11.2026): loisto, palo, purku, päätykolmio
+  const kaikki = [...new Set(raaka.jaksot.flatMap((x) => [x.kuva, x.lisakuva?.kuva]).filter(Boolean))];
+  // K-4 (20.11.2026) + P-261203-18 (3.12.2026): loisto, palo, rauniot (Liébert 1871), purku, päätykolmio.
+  assert.deepEqual(kaikki, ['loisto', 'palo', 'rauniot', 'purku', 'paatykolmio']);
+  // Tulossa-kuva (osoite null) ei tule karttavaloon ennen kuin tiedosto on ämpärissä.
+  const avaimet = kaikki.filter((a) => raaka.jaksokuvat[a].osoite || !raaka.jaksokuvat[a].tulossa);
   const alku = valo.nostokuvat.slice(0, avaimet.length);
   assert.deepEqual(alku.map((k) => k.lyhyt), avaimet.map((a) => raaka.jaksokuvat[a].lyhyt));
   assert.deepEqual(alku.map((k) => k.laji), avaimet.map((a) => raaka.jaksokuvat[a].laji));
   assert.ok(alku.every((k) => k.mista === 'nosto'));
-  // K-4 (20.11.2026): kuvat rajattu 1200 × 800 -kopioiksi; ihmekuva on sama kuin jakson 1 kuva (ei viidettä kuvaa).
-  assert.equal(alku[0].osoite, 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-tuileries-loistoaika-v2-3x2.jpg');
-  assert.equal(alku[1].osoite, 'https://media.matkakirja.app/kuvat/tuileries-palo.jpg');
-  assert.equal(alku[2].osoite, 'https://media.matkakirja.app/kuvat/tuileries-purku.jpg');
-  assert.equal(alku[3].laji, 'valokuva');
-  assert.ok(alku[3].lisenssi?.startsWith('CC BY'), 'päätykolmion (valokuva) lisenssi luetaan datasta');
+  // K-4 (20.11.2026): kuvat rajattu 1200 × 800 -kopioiksi; ihmekuva on sama kuin jakson 1 kuva (ei erillistä kuvaa).
+  const kuva = (a) => alku[avaimet.indexOf(a)];
+  assert.equal(kuva('loisto').osoite, 'https://media.matkakirja.app/kohtaamiset/ihmeet/ihme-tuileries-loistoaika-v2-3x2.jpg');
+  assert.equal(kuva('palo').osoite, 'https://media.matkakirja.app/kuvat/tuileries-palo.jpg');
+  assert.equal(kuva('purku').osoite, 'https://media.matkakirja.app/kuvat/tuileries-purku.jpg');
+  if (avaimet.includes('rauniot')) assert.equal(kuva('rauniot').laji, 'valokuva');
+  assert.equal(kuva('paatykolmio').laji, 'valokuva');
+  assert.ok(kuva('paatykolmio').lisenssi?.startsWith('CC BY'), 'päätykolmion (valokuva) lisenssi luetaan datasta');
 });
 
 test('kaikki jaksolliset nostot: jaksokuvat ensimmäisinä', () => {

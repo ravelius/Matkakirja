@@ -47,8 +47,10 @@ const tyhja = (x) => typeof x !== 'string' || !x.trim();
  * koska jokainen kuva näkyy jaksossa, jossa sen asia kerrotaan.
  * c:Riemukaari 5: omistaja 2.12.2026 klo 14.21 + KK:N PÄÄTÖS 2.12.2026 klo 23.15 (P-261202-25): tarina on viisi kappaletta ja
  * kuva kappaleelle 1:1 (1890, kaiverrus, lento, hautaus, liekki), jotta lentokuva ei tule ennen kohtaansa.
+ * tuileries 5: KK:N PÄÄTÖS 3.12.2026 klo 15.1x (omistaja P-261203-18; TUILERIES-PALA5.md kohta 9): J4:n kuvaksi Liébertin
+ * rauniovalokuva 1871 ja J5 pitää purkukuvan, joten kuva on jaksossa, jossa sen asia kerrotaan.
  */
-export const KUVIA_MAX_NOSTO = { 'sainte-chapelle': 5, 'c:Riemukaari': 5 };
+export const KUVIA_MAX_NOSTO = { 'sainte-chapelle': 5, 'c:Riemukaari': 5, tuileries: 5 };
 
 /** Yhden noston rikkeet kuvalistasta (nostokuvat-muoto); id antaa nostokohtaisen ylärajan (KUVIA_MAX_NOSTO). */
 export function kuvienRikkeet(kuvat, id) {

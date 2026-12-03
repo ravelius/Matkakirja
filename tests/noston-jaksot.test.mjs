@@ -78,8 +78,9 @@ test('vienti tuo Tuileries\'n jaksot natiivin raakamoduuliin (luku 8)', () => {
   assert.deepEqual(t.n.jaksot.map((x) => `${x.osa}${x.aani ? `/${x.aani}` : ''}`),
     ['tapahtuma', 'tapahtuma', 'tapahtuma', 'kaanne', 'tanaan']);
   assert.ok(t.n.jaksot[0].teksti.startsWith('Tuileries\'n palatsi oli'), 'ensimmäisen jakson lauseessa paikan nimi');
-  // K-4 (20.11.2026): 4 kuvaa (loisto, palo, purku 3–4, päätykolmio); purku jatkuu kahden jakson yli.
-  assert.equal(new Set(t.n.jaksot.flatMap(jaksonKuvat)).size, 4);
+  // K-4 (20.11.2026) + P-261203-18 (3.12.2026): 5 kuvaa (loisto, palo, rauniot = Liébertin valokuva 1871,
+  // purku, päätykolmio).
+  assert.equal(new Set(t.n.jaksot.flatMap(jaksonKuvat)).size, 5);
   assert.equal(t.n.jaksot[3].hologrammi, 'sammuu', 'hologrammi sammuu kaanne-jaksossa');
   assert.equal(t.n.visa.kysymys, 'Mitä Tuileries\'n palatsista jäi pystyyn palon jälkeen?');
   assert.equal(t.n.kysymykset.length, 3);
