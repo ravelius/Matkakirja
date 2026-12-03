@@ -351,6 +351,7 @@
 | Kävellen autot liikkuvat tasaisesti, vaikka liike lasketaan joka toinen ruutu; lähimmät autot samat katseen suunnasta riippumatta | PÄÄLLÄ | liike joka toinen ruutu, piirto ennakolla; joukko kaistapisteestä (AutoLiike.cs Asento, Varalla) | – | 57f58477c5 | PK | autot |
 | Pysäköidyt autot tulevat kuvaan heti toisella käynnillä; kävellessä lähikaistojen autot heräävät muutamassa ruudussa nykimättä | PÄÄLLÄ | lasku levylle (avain lähteestä ja buildGUIDista), adoptio 24 kaistaa kutsua kohden (PysakoidytLevy.cs, AutoLiike.cs) | – | 13f621ace9 | PK | autot |
 | Autojen liike taustasäikeessä (ei näkyvää muutosta) | KYTKIN | askel taustasäikeessä, pääsäie jättää syötteen ja lukee tilannekuvan vaihtopuskurista, AutoTausta.cs | autot saie 0/1, oletus 0 | 97c23ae2fc | PK | autot, vaihtopuskuri |
+| Koodiautojen osat ja kolojen varjo | PÄÄLLÄ | Yhteiset osat AutoOsat.cs (3 vannetyyppiä, umpiot, peili, säleikkö, kilpi), luokat kärjen alfassa, leivottu varjo taustalla | – | e749d002a7 | PK | autot |
 
 ## Puut ja kasvit
 
