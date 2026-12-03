@@ -497,3 +497,4 @@
 | Aloitusnäkymässä ei esittelynappia; esittely nettisivulla | PÄÄLLÄ | nappi poistettu portilta, esittelykortti avautuu yhä komennolla (Aloitusnakyma.cs, Apuraha.cs) | ui apuraha auki, pelaajalla ei nappia | 2b932906f | NUI | – |
 | Etusivun otsikko näkyy kokonaan | PÄÄLLÄ | Rivien merkit fonttiin jo rakennettaessa, harva fontti alusta (Aloitusnakyma.cs r. 494); esilämmitys odottaa aloituksen ajan (Kirjasimet.cs r. 238) | – | b6c2fffd3e | NUI | kirjasimet |
 | Aloitusnäytön otsikko ehjänä heti käynnistyksen jälkeen | PÄÄLLÄ | julisteen oma fontti lukitaan; glyyfivartija korjaa tai vaihtaa varafonttiin; lokirivillä mitat ja glyyfit | ei kytkintä, aina päällä | 6784f148f7 | NUI | osa kirjasimet |
+| Noston + ja − napit 44 pt, merkki napin keskellä | PÄÄLLÄ | NostonZoomPino.NappiIso/NappiPuhelin 44; ohjausnappi.uss .mk-nappi.mk-zoomnapit__nappi > .mk-ikoni margin 0; loki merkin poikkeama | ui nostonzoom tila | 054fa3316e | NUI | ui-pohjat |
