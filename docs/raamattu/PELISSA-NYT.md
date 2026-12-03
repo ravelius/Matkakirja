@@ -494,6 +494,7 @@
 | Kartan nimet ja 3D-merkit lepäävät, kun kartta seisoo, ja heräävät heti muutokseen | PÄÄLLÄ | Laskenta vain syötteen tai paikan muuttuessa, levossa piirto välimuistista; Kartta/NimiLepo.cs, PiirrosKerros.Tahdet.cs | – | ad9a1c48a | NUI | kartan-lepo |
 | Kaupungin kartan kohteet ilman omaa merkkiä näkyvät nimikylttinä, ei pyöreitä kuvapalloja | PÄÄLLÄ | nimi keskellä nostokortin pistettä, napautusala ≥ 44 pt, kaikki kaupungit (NostotKartalla.cs) | – | ba7bd5e3b | NUI | noston-kuvat |
 | Kaupunkinäkymän kierto kahdella sormella alkaa pienestä kulmasta, myös kun toinen sormi pysyy paikallaan | PÄÄLLÄ | pieni kynnys; kallistus (lukko 4°) tai keskipisteen siirto odottaa; Kartta/KameraEleet.cs r. 39–73 | ohjain.json kartta.Ele | bbd96cc00e | NUI | – |
+| Kaupungin yllä veto ja kahden sormen kierto pitävät alun kohdan sormen alla, myös kallistettuna | PÄÄLLÄ | ankkuri eleen alusta, Panorointi.AnkkuriSiirto; PalloKierto.cs | ohjain.json kartta.Ele.VetoAnkkuri 1 | e3a1dc73e6 | NUI | lento-ohjaus |
 
 ## Käyttöliittymä
 
@@ -507,3 +508,5 @@
 | Aloitusnäytön otsikko ehjänä heti käynnistyksen jälkeen | PÄÄLLÄ | julisteen oma fontti täytetään uusille merkeille (Dynamic); glyyfivartija korjaa tai vaihtaa varafonttiin; lokirivillä mitat ja glyyfit | ei kytkintä, aina päällä | be524b8fff | NUI | osa kirjasimet |
 | Noston + ja − napit 44 pt, merkki napin keskellä | PÄÄLLÄ | NostonZoomPino.NappiIso/NappiPuhelin 44; ohjausnappi.uss .mk-nappi.mk-zoomnapit__nappi > .mk-ikoni margin 0; loki merkin poikkeama | ui nostonzoom tila | 054fa3316e | NUI | ui-pohjat |
 | Kehittäjätilan portilla Palaa samaan kohtaan: peli jatkuu kohdasta, jossa se meni taustalle | PÄÄLLÄ | kohta talteen taustalle (PaluuVahti.cs), kamera kohtaan tai lasku kävelijälle (PalloKierto.Paluu.cs) | vain kehittäjätila | 26dce667b7 | NS | kamera |
+| Lennossa lähellä kaupunkia Liiku-nappi pois orresta (noppa ja aarre ennallaan) | PÄÄLLÄ | Kävele käytössä → Liiku piilossa, jako ilman sitä; OrsiSaanto.LiikuPoisKaupungissa, Matkavalinta.cs | ui orsi liiku kaupunki 0\|1, oletus 1 | e3a1dc73e6 | NUI | lento-ohjaus |
+| Ohjain-nappi orressa myös aluetilassa: painettuna ohjainalueet himmeinä koko ajan, pois 10 s ilman kosketusta | PÄÄLLÄ | OhjainalueLaskenta.Napilla/Esilla/RengasNakyy/PiiloonNyt, KameraTappi.cs | ohjain.json kartta.Alueet.Nappi 1 | e3a1dc73e6 | NUI | lento-ohjaus |
