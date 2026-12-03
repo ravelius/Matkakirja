@@ -162,7 +162,7 @@ export const FOKUSKOHTEET_FRA = [
       {
         osa: 'tapahtuma',
         aanite: 'kertoja-3-jakso3',
-        kuva: 'purku',
+        kuva: 'rauniot',
         teksti: 'Palon jälkeen kivimuurit jäivät pystyyn, vaikka katto ja sisustus olivat poissa. Poltettu '
           + 'kaupungintalo rakennettiin uudelleen, Tuileries\'ta ei. Rauniot seisoivat katottomina yli '
           + 'kymmenen vuotta.',
@@ -214,6 +214,19 @@ export const FOKUSKOHTEET_FRA = [
         lisenssi: 'Matkakirjan oma; referenssit CC0',
         leveys: 1200,
         korkeus: 800,
+      },
+      rauniot: {
+        // Aito valokuva (omistaja P-261203-18, KK 3.12. 15.1x). Tiedosto ladataan ämpäriin
+        // nimellä kuvat/tuileries-rauniot-1871.jpg (JU); siihen asti tulossa ja osoite null.
+        osoite: null,
+        tulossa: true,
+        laji: 'valokuva',
+        lyhyt: 'Tuileries\'n palatsin rauniot 1871',
+        lahde: 'Alphonse J. Liébert, 1871, Metropolitan Museum of Art (Open Access, CC0), rajattu',
+        tekija: 'Alphonse J. Liébert',
+        lisenssi: 'CC0 (Metropolitan Museum of Art Open Access)',
+        leveys: 1200,
+        korkeus: 922,
       },
       purku: {
         osoite: 'https://media.matkakirja.app/kuvat/tuileries-purku.jpg',
