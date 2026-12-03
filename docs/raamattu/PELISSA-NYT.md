@@ -369,7 +369,7 @@
 | Lähipuut verkkopuina kävellessä (oikea koko) | PÄÄLLÄ | Puukoneen lajimallit NS4:n mitoin, piiri lajeittain, kehän reunalla korttipuu; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | 4e96a566d6 | NUI | lahikeha, puukone |
 | Pensasaidat ja ruukkupuut lehtinä | PÄÄLLÄ | Pensasaidat puksipuuna 60 m:n sisällä (vanha laatikko pois 50 m), ruukkupuun latvus puksipuuna; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | 4e96a566d6 | NUI | puukone |
 | Kaukopuut lajeittain (yli 150 m) | PÄÄLLÄ | Kartan korttipuu Puukoneen lajista: vaippa, lehtiarkin oksakortti, lajin väri, runko ja PkTuuli; lähipuiden syvyys vain väripassista; KartanElama.PuukoneKauko.cs | ui kartanelama puukone 1\|0, oletus 1 | bffe591f0 | NUI | puukone |
-| Ruohotupsut nurmella kävellessä | PÄÄLLÄ | nurmimaski MaanPinnoista, KartanElama.Ruoho.cs + Ruoho.shader; säde taso 2 4 m, 3 8 m, 4 12 m; iPhone ei; väri ja valo maasta, reuna hiipuu 45 %:lla | ui kartanelama ruoho, oletus 1 | f51536c75 | NS | ruoho |
+| Ruohotupsut nurmella kävellessä | PÄÄLLÄ | KartanElama.Ruoho.cs + Ruoho.shader; harvenee (r_f/r)³ ulkosäteelle 3 × säde (12/24/36 m), reuna hiipuu; iPhone ei | ruoho kauko 1\|0, oletus 1 | 59e29fdc79 | NUI | ruoho |
 | Kukkapenkit kasveina | PÄÄLLÄ | YMP1-istutusten kasvit kävelijän maassa, puksipuu ≥ 12 m² ja reiän reunalla, kasvit + puut ≤ kolmioraja; KartanElama.Istutukset.cs | ui kartanelama puukone istutus-1\|istutus-0, oletus 1 | 5de47a11a | NUI | puukone |
 | Puistojen leikatut puurivit | PÄÄLLÄ | Ruudukkopuut leikattuina; kadun varsi ja keskikaista vapaina, sukulistaa ei vaadita; PuuHoito.cs, KartanElama.PuuHoito.cs | ui kartanelama puukone hoito-1\|hoito-0, oletus 1 | 5de47a11a | NUI | puukone |
 | Pariisin puulajit lajikorteista | PÄÄLLÄ | 24 lajikorttia (15 uutta, 22 sukua + paju), rantapuu kupu; puut/lajit/, PuukoneKirjasto.cs, Lehtiarkki.cs | ui kartanelama puukone 1\|0, oletus 1 | 92936460e | NUI | puukone |
@@ -379,6 +379,7 @@
 | Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa | PÄÄLLÄ | kaukoraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja, KehaLaskuri paino = ruudun puut), ei kartion PuuMax-täyttymästä; KartanElama.Puut.cs RakennaPuut | – | f3a46c9fcc | PK | lahikeha |
 | Puut jatkuvat ryhminä talojen kaukotason reunaan lennossa | PÄÄLLÄ | Kantaman takana latvuskortti 62,5 m lohkoa kohden, kun KaukotasoReuna.UlkoM > 0; KartanElama.PuuRyhmat.cs | puut.ryhmat, oletus 1 | 37dbb76ec6 | NUI | puukone |
 | Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa, myös lennossa korkealta | PÄÄLLÄ | vaakaraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja), piirron raja √(vaaka² + korkeus²) (PiirtoKauko); KartanElama.Puut.cs RakennaPuut | – | 391e219671 | PK | lahikeha |
+| Puiden latvukset umpeen, ei aukkoja kävellen eikä lennossa | PÄÄLLÄ | Sisäosa ei aukea, pinta pitää siluetin: KaupunkiPuu.shader PuuUmpiNosto, PuukoneYhteinen.hlsl PkUmpiTaytto | valo lehtisyvyys umpi 0\|1, oletus 1 | ce3952aa35 | NUI | puukone |
 
 ## Kävely ja kamera
 
@@ -431,6 +432,7 @@
 | Kävely tasaisessa tahdissa; raskaassa kohdassa 24 kuvaa/s ennen 20:tä | PÄÄLLÄ | porras 60→30→24→20 ruutuvälistä, paluu kokeillen; 24 vain 120 Hz; KavelyTahtiPaatos.cs | kuva kavely.tahti24, oletus 1 | f11e0b40c2 | NS | kavelyn-tahti |
 | Yläosan sormiveto kääntää katsetta kuin sauva: oikealle → oikealle, pidempi → nopeampi | PÄÄLLÄ | Poikkeama / 0,12 × korkeus → 90 °/s, 60 °/s; KavelyAlueVeto.cs, PalloKierto.Kavely.cs | kavely.AlueVeto.KatseSauva 1 | b0b979a6f6 | NUI | lento-ohjaus |
 | Ruudun alin 4/15 kävelee sormen vedolla, ylempi kääntää katsetta; raja ja tekstit vain aluksi | PÄÄLLÄ | KavelyAlueVeto.cs, KavelyVetoRaja.cs; raja 6 s alusta ja vedossa, kunnes 3 käyttöä | kavely.AlueVeto.Osuus 0.2667 | b0b979a6f6 | NUI, PK | kävely |
+| Esittelylennon jälkeen lasku kävelemään Tuileries'n kadonneen palatsin eteen avoimelle hiekalle (korvaa saman nimisen rivin) | KYTKIN | vain laskun kytkimellä | ui kaupunginsynty lasku paalle, oletus pois | 1efe3bdd16 | NS, PK | kävely |
 
 ## Lento ja saapuminen
 
@@ -476,6 +478,7 @@
 | Lentotilassa kamera pääsee lähemmäs (väli rakennuksiin 40 m, silmä 60 m) ja väistää katot pehmeästi | PÄÄLLÄ | Matalakulma.Kattovahti, KameranRajat (RakennusVali.cs), laatutasot kamera.* | lento raja | b67389fab1 | PK | kamera |
 | Lennossa isot ohjainalueet alakulmissa, ei tappeja eikä Ohjain-nappia; heikko katkoviivaympyrä vain aluksi | PÄÄLLÄ | OpasTapit.Tappi alue-tila, kosketus = keskipiste, 0,36 × lyhyt sivu (150–300 pt); OhjainalueLaskenta.cs | kartta.Alueet.Kaytossa 1 | b0b979a6f6 | NUI | lento-ohjaus |
 | Kuumailmapallossa vain kori vaihtaa väriä, kohde näkyy omissa väreissään | PÄÄLLÄ | pallon filmi ilman sävyä (valot ja varjot neutraalit), kori sävyttyy omilla arvoillaan (KaupunkiFilmiArvot.cs, PalloKori.cs) | – | 03fa0a55a2 | VS | – |
+| Pariisin esittelylento päättyy ilmaan palatsin paikan ylle; kysymys, Kyllä avaa noston (korvaa "Pariisin esittelylento päättyy …") | PÄÄLLÄ | kohtaus IlmanSyntya, KohtausMaassa.LaskuMaahan | ui kaupunginsynty lasku, oletus pois | 1efe3bdd16 | PK | kohtaus-maassa |
 
 ## Kartta
 
