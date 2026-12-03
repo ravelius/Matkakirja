@@ -486,4 +486,4 @@
 | Aloitusruutu ja Jatka peliä näkyvät käynnistyksessä (musta ruutu korjattu) | PÄÄLLÄ | Assets/link.xml säilyttää URP:n MetalFX-skaalaimet (karsinta kaatoi putken); vahti LinkXmlTestit | ei kytkintä | 8afb0934da | NS | ei kirjastoa |
 | Aloitusnäkymässä ei esittelynappia; esittely nettisivulla | PÄÄLLÄ | nappi poistettu portilta, esittelykortti avautuu yhä komennolla (Aloitusnakyma.cs, Apuraha.cs) | ui apuraha auki, pelaajalla ei nappia | 2b932906f | NUI | – |
 | Etusivun otsikko näkyy kokonaan | PÄÄLLÄ | Rivien merkit fonttiin jo rakennettaessa, harva fontti alusta (Aloitusnakyma.cs r. 494); esilämmitys odottaa aloituksen ajan (Kirjasimet.cs r. 238) | – | b6c2fffd3e | NUI | kirjasimet |
-| Aloitusnäytön otsikko ehjänä heti käynnistyksen jälkeen | PÄÄLLÄ | julisteella oma fontti, jota esilämmitys ja muut tekstit eivät muuta; mittavartija lokirivillä | ei kytkintä, aina päällä | b98e07f64 | NUI | osa kirjasimet |
+| Aloitusnäytön otsikko ehjänä heti käynnistyksen jälkeen | PÄÄLLÄ | julisteen oma fontti lukitaan; glyyfivartija korjaa tai vaihtaa varafonttiin; lokirivillä mitat ja glyyfit | ei kytkintä, aina päällä | 6784f148f7 | NUI | osa kirjasimet |
