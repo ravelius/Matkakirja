@@ -412,6 +412,12 @@ if (komento === 'hae') {
   const [a, ...sanat] = argv.slice(1); vaadiAihe(a);
   if (PERUSTA[a] && a !== 'B') kuolema('päätös kirjataan aiheelle tai B:lle');
   if (!klo || !/^\d{1,2}\.\d{2}x?$/.test(klo)) kuolema('--klo HH.MM puuttuu');
+  // Kelloesto (KK:N PÄÄTÖS 3.12.2026 klo 08.33, C 14): tämän päivän --klo ei saa olla yli 1 min koneen kellon edellä.
+  if (!p || p.split('.').map(Number).join('.') === `${nyt.getDate()}.${nyt.getMonth() + 1}.${nyt.getFullYear()}`) {
+    const [hh, mm] = klo.replace('x', '').split('.').map(Number);
+    if (hh * 60 + mm > nyt.getHours() * 60 + nyt.getMinutes() + 1)
+      kuolema(`HYLÄTTY: --klo ${klo} on tulevaisuudessa (kone ${String(nyt.getHours()).padStart(2, '0')}.${String(nyt.getMinutes()).padStart(2, '0')}): aja date ensin`);
+  }
   if (!['KK', 'PT'].includes(kuka)) kuolema('omistajan päätökset kirjaa vain KK tai PT (--kuka KK|PT)');
   if (!sanat.length) kuolema('omistajan sanat puuttuvat');
   const d = p ? new Date(p.split('.').reverse().join('-')) : nyt;
