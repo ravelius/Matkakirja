@@ -220,6 +220,7 @@
 | Katulyhdyt, siltalyhdyt ja penkit eivät seiso pelin vedessä ilman siltakantta (Pont Neufin puolikuuparveke) | PÄÄLLÄ | tee_kalusteet.py PELIN VESI: pelin vesimaski + pelin kannet, Pariisin paketti −82 riviä | – | 62edd94680 | NR | sijoittelu |
 | Joen vesi ulottuu tasaisesti laiturin reunakiveen asti | PÄÄLLÄ | vesikerroksen rantaetäisyys muurin rakentajan reunasta (laiturin etureuna tai muurin juuri), StriimiVesi.cs, OhjelmaKohdeRantaMuuri.cs VesiReuna | joki alas 1 (oletus Pariisissa); pois → vanha kenttä | f39b0535a1 | VS | rannat |
 | Kademuurin veneet vedenpinnalla | PÄÄLLÄ | Joki alas: laituri- ja muuriveneen Y = katu + 1,5 − JokiAlas.VedenLasku (veden tila), tila 0 ennallaan, vaihdossa uudelleen; Laatat.cs VeneetKehykseen | – | f961a69e01 | NUI | lahikeha |
+| Siltojen lyhdyt kannella kaiteen linjassa (ei vedessä), kaikki keskustan sillat | PÄÄLLÄ | KorttiLukijaLataus kokoaa KeskustanSillat pääsäikeessä; OhjelmaKohdeGeometria.KansiRuudukko vanhenee keskustan taulusta (bbf21946ea) | – | bbf21946ea | LAV | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
