@@ -57,6 +57,7 @@
 | Sävykoe: luonnollisemmat maan, veden, puiden ja nähtävyyksien värit ja kevyt filmi | KYTKIN | yksi teho albedoon ja filmiin, 0 = ennallaan (SavyRealismi.hlsl) | savy realismi 0..1 tai kortin savyRealismi, oletus 0 | 69ceb04bbe | NS | savy-realismi |
 | Hehku ja halaatio kartalla, kävellen pois | PÄÄLLÄ | KarttaFilmin passiin hehku 0,15 ja halaatio 0,2 vain kartalla; kävellen 0 (kortti valo-ja-materiaalit 5) | kuva-oletukset.json kartta.* 0.15/0.2, kavely.* 0 | 73072080af | VS | – |
 | Kuvan laatu laitetasoittain ja valinta Kuvan laatu | PÄÄLLÄ | 4 tasoa yhdestä taulusta Kartta/Resources/laatutasot.json (LaatuTaulu.cs); Mac kävely 1,0 TAA | päävalikko Kuvan laatu, oletus Automaattinen | 17db8afa3 | NS | laatutasot |
+| Sade, lumi ja sumu myös ilman opasta | PÄÄLLÄ | ☾-sää yhdellä ajolla, opas samalla; alle 12 km; selkeällä ei ajoa (SaaAjo.cs r. 37) | ui opasvalikko aika sade, oletus Pois | 1412536f4e | NS | saan-markyys |
 
 ## Maa ja kadun pinta
 
@@ -496,3 +497,4 @@
 | Aloitusnäkymässä ei esittelynappia; esittely nettisivulla | PÄÄLLÄ | nappi poistettu portilta, esittelykortti avautuu yhä komennolla (Aloitusnakyma.cs, Apuraha.cs) | ui apuraha auki, pelaajalla ei nappia | 2b932906f | NUI | – |
 | Etusivun otsikko näkyy kokonaan | PÄÄLLÄ | Rivien merkit fonttiin jo rakennettaessa, harva fontti alusta (Aloitusnakyma.cs r. 494); esilämmitys odottaa aloituksen ajan (Kirjasimet.cs r. 238) | – | b6c2fffd3e | NUI | kirjasimet |
 | Aloitusnäytön otsikko ehjänä heti käynnistyksen jälkeen | PÄÄLLÄ | julisteen oma fontti lukitaan; glyyfivartija korjaa tai vaihtaa varafonttiin; lokirivillä mitat ja glyyfit | ei kytkintä, aina päällä | 6784f148f7 | NUI | osa kirjasimet |
+| Noston + ja − napit 44 pt, merkki napin keskellä | PÄÄLLÄ | NostonZoomPino.NappiIso/NappiPuhelin 44; ohjausnappi.uss .mk-nappi.mk-zoomnapit__nappi > .mk-ikoni margin 0; loki merkin poikkeama | ui nostonzoom tila | 054fa3316e | NUI | ui-pohjat |
