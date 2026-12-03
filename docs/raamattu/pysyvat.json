@@ -1302,6 +1302,30 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-47",
+   "nimi": "AAMUN LINKKI KLO 6",
+   "roolit": [
+    "KK",
+    "PT",
+    "JU"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "3.12.2026",
+     "klo": "07.58",
+     "lahde": "P-261203-1",
+     "sanat": "Aamun käännös täytyy ajastaa tuntia aikaisemmaksi jotta se ehtii jatkossa kääntyä ajoissa",
+     "sha": "cea166eb36481026",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-03T05:59:11.067Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
