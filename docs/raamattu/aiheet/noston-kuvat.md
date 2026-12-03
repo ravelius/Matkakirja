@@ -16,6 +16,7 @@ SÄÄNNÖT:
 11. Kaupungin kartalla kuvapallo pois kohteelta, jolla on jo muu symboli; kohteen nimi symbolin alle. Symboli ei liiku: se on kiinteästi samassa maailmanpisteessä, josta nostokortti aukeaa. [P-261128-9]
 
 12. Kaupungin kartalla merkittömät kohteet näytetään nimikyltillä ilman kuvapalloa, kaikissa kaupungeissa. [P-261202-36]
+13. Tärkeimpien nostojen tapahtumat näytetään päänäkymässä animaationa ilman valokuvaa (ensin Riemukaaren lento); muut nostot ennallaan, kuvista luovutaan vähitellen. [P-261203-2]
 EI VIKA:
 - Ei vielä merkittyjä.
 
