@@ -1,4 +1,4 @@
-# saapuminen-ja-intro · vastuu NUI · tarkistettu 2.12.2026
+# saapuminen-ja-intro · vastuu NUI · tarkistettu 3.12.2026
 
 TAVOITE: Lontoosta lento valittuun kaupunkiin; lyhyen intron jälkeen valmiina.
 
@@ -11,7 +11,7 @@ SÄÄNNÖT:
 6. Kortti latausruutu. [P-261117-77] [P-261118-12] [P-261118-15]
 7. Aloituskaupungeissa ja Pariisissa intro aina saapuessa; kuvina nykyrakennukset ~koko ruudun, nimi ja vuosi keskellä, ei isoisän kuvia. [R-2.153] [P-261111-9]
 8. Kuvia ~3 s: aloituskaupungissa 6, Pariisissa 5, muissa 3. William lukee nimen ja iskulauseen kuvien ajan. [R-2.161] [P-261111-10] [P-261111-8]
-9. Pariisin aloituslento korkealla, kierto päättäväinen, vino; kuvat ennen kallistusta, nykiminen niiden alle, latausta pidentämättä; lento alusta [P-261201-1] [P-261202-4] [P-261202-27]; lopuksi Tuileries'hin Louvren siipien väliin, → tarina, ripeä lähestyminen ja lasku. Reitti sama joka laitteella. [R-2.210] [P-261123-22] [P-261123-45] [P-261123-48] [P-261128-5] [P-261201-5]
+9. Pariisin aloituslento korkealla, kierto päättäväinen, vino; kuvat ennen kallistusta, nykiminen niiden alle, latausta pidentämättä; lento alusta [P-261201-1] [P-261202-4] [P-261202-27]; lopuksi ilmaan Tuileries'n ylle (17), → tarina. Reitti sama joka laitteella. [R-2.210] [P-261123-22] [P-261123-45] [P-261123-48] [P-261128-5] [P-261201-5]
 10. Lennon ja intron ajan vain Ohita (lopettaa äänineen heti); ei Pulua, ohjainnappeja, paneelia, itseaukeavaa korttia; kartta terävä. [R-2.153] [R-3.7] [R-2.151] [P-261128-5] [P-261128-35]
 11. Isoisän luenta ~2 s intron jälkeen; teksti samalla, kuva taitettuna. [P-261111-9] [P-261128-5] [P-261201-6]
 12. Aloituskaupungissa oma luenta, aarreteksti vain omistajan sanalla; Pulu kertoo Pöllön katoamisesta, viimeinen repliikki ohje. [R-2.161] [P-261201-15]
@@ -19,7 +19,7 @@ SÄÄNNÖT:
 14. Lisäkuvat pieninä oikealla alla, napautus suurentaa; kuumailmapallo ilman esittelyä, yksi/kohta. [R-4.25] [R-2.152] [P-261123-44]
 15. Otsikkoruudun reunaviiva ohut, ei peitä kirjainta. [P-261117-106] [P-261117-107]
 16. Nimi ja iskulause lennon alussa kohtisuoraan kameraa (Eiffelin alempana); kamera lentää kirjainten läpi, leijuminen paljastuu. [P-261116-34] [P-261118-37] [P-261128-5] [P-261128-35]
-17. Koe (kytkin pois): lento → kävely Tuileries'n eteen; isoisän jälkeen kysymys kadonneesta palatsista, kyllä → nosto. [P-261123-23] [P-261123-24] [P-261201-9] [P-261202-42] [P-261202-43] [P-261202-44]
+17. Tarinan jälkeen ilmassa kysymys: Kyllä → Tuileries'n kohtaus (lehti-ja-nostot 6), Ei nyt → vapaa kartta, kävely vasta itse laskeutuen. [KK 3.12.2026] [P-261123-23] [P-261123-24] [P-261201-9] [P-261202-42] [P-261202-43] [P-261202-44]
 
 EI VIKA:
 - Näköala-, kaupunginosa- ja katukuvassa ei vuotta.
