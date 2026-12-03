@@ -185,6 +185,7 @@
 | Tuileries'n noston kohtaus: kamera kertojan mukana, pyramidi uppoaa, palatsi nousee ja puretaan, ilta | PÄÄLLÄ | Kohtaukset/tuileries.json, UI/PinnausKohtaus.cs, Peli/NostoKohtaus.cs | pinnaus kohtaus tila | 7b4eec7e8a | NUI | noston-kohtaus |
 | Tuileries'n palatsi palaa kohtauksessa ja jää raunioksi | PÄÄLLÄ | Koodimallin aineen palohaara (hehku, noki, katto, raunio) + ≤ 40 liekkiä yhdessä verkossa ja 3 savupatsasta; data J3 "sytyttivät"/"Tuli", J4 "katto" (PinnausKohtaus.cs r. 229) | – | 73fe2b6409 | VS | kadonnut-ihme |
 | Eiffel-tornin nosto: torni nousee maasta kerroksittain kertojan sanoilla | PÄÄLLÄ | Kohtaukset/eiffel-torni.json, Kartta/OhjelmaKohdeRakentuu.cs | pinnaus kohtaus aja 2 | 00cd494397 | NUI | kadonnut-ihme |
+| Tuileries'n noston kohtauksen äänet: nykypäivä vaikenee, palo ja kupolin sortuminen, rauniot tuulessa, Pariisi palaa lopussa | PÄÄLLÄ | Kohtaukset/tuileries.json "aanet", Peli/KohtausAani.cs, UI/PinnausKohtausAani.cs | pinnaus kohtaus aani tila | 7c88e70ea0 | NUI | kohtausaani |
 
 ## Sillat, rannat ja vesi
 
