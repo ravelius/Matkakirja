@@ -479,6 +479,7 @@
 | Lennossa isot ohjainalueet alakulmissa, ei tappeja eikä Ohjain-nappia; heikko katkoviivaympyrä vain aluksi | PÄÄLLÄ | OpasTapit.Tappi alue-tila, kosketus = keskipiste, 0,36 × lyhyt sivu (150–300 pt); OhjainalueLaskenta.cs | kartta.Alueet.Kaytossa 1 | b0b979a6f6 | NUI | lento-ohjaus |
 | Kuumailmapallossa vain kori vaihtaa väriä, kohde näkyy omissa väreissään | PÄÄLLÄ | pallon filmi ilman sävyä (valot ja varjot neutraalit), kori sävyttyy omilla arvoillaan (KaupunkiFilmiArvot.cs, PalloKori.cs) | – | 03fa0a55a2 | VS | – |
 | Pariisin esittelylento päättyy ilmaan palatsin paikan ylle; kysymys, Kyllä avaa noston (korvaa "Pariisin esittelylento päättyy …") | PÄÄLLÄ | kohtaus IlmanSyntya, KohtausMaassa.LaskuMaahan | ui kaupunginsynty lasku, oletus pois | 1efe3bdd16 | PK | kohtaus-maassa |
+| Kahden sormen kierto kaupunkinäkymässä kiertää sormien välistä kohtaa | PÄÄLLÄ | Sormien alla ollut maa palautetaan paikalleen joka kierron askeleessa (myös pehmennys ja häntä); PalloKierto.KierraPisteenYmpari | – | 193d1f084b | NUI | lento-ohjaus |
 
 ## Kartta
 
