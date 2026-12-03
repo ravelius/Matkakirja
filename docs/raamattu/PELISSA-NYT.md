@@ -382,6 +382,7 @@
 | Puut jatkuvat ryhminä talojen kaukotason reunaan lennossa | PÄÄLLÄ | Kantaman takana latvuskortti 62,5 m lohkoa kohden, kun KaukotasoReuna.UlkoM > 0; KartanElama.PuuRyhmat.cs | puut.ryhmat, oletus 1 | 37dbb76ec6 | NUI | puukone |
 | Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa, myös lennossa korkealta | PÄÄLLÄ | vaakaraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja), piirron raja √(vaaka² + korkeus²) (PiirtoKauko); KartanElama.Puut.cs RakennaPuut | – | 391e219671 | PK | lahikeha |
 | Puiden latvukset umpeen, ei aukkoja kävellen eikä lennossa | PÄÄLLÄ | Sisäosa ei aukea, pinta pitää siluetin: KaupunkiPuu.shader PuuUmpiNosto, PuukoneYhteinen.hlsl PkUmpiTaytto | valo lehtisyvyys umpi 0\|1, oletus 1 | ce3952aa35 | NUI | puukone |
+| Lähipuut vaihtuvat kaukopuiksi pehmeästi myös tiheässä puistossa | PÄÄLLÄ | Vaihtovyö rajatun piirin reunalla: PuukoneJako.RajattuVyo, KaupunkiPuu.shader _PuuKehaKartio | valo lehtisyvyys liuku 0\|1\|2, oletus 1 | 98da8482cc | NUI | puukone, lahikeha |
 
 ## Kävely ja kamera
 
