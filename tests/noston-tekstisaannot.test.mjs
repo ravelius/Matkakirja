@@ -78,6 +78,19 @@ test('4. jokaisella sanotulla vuodella vuosirivi ja jokaisella rivillä vuosi te
   assert.ok(!tarkista({ ...n, vuodet: [{ vuosi: '1900' }] }).includes('rivit'));
 });
 
+test('3b. takauma (KK:N PÄÄTÖS 3.12.2026, vuosijärjestys A): kehysjakson vuosi ennen aiempaa vuotta sallitaan vain TAKAUMAT-nostolle, tarinan sisältä', () => {
+  const teksti = 'X vuonna 1870 paloi.\n\nVuonna 1564 X rakennettiin. Se paloi 1871 ja purettiin 1883.';
+  const vuodet = [{ vuosi: '1870' }, { vuosi: '1564' }, { vuosi: '1871' }, { vuosi: '1883' }];
+  const n = { id: 'x', nimi: 'X', teksti, vuodet, jaksollinen: true };
+  assert.deepEqual(tarkista(n).filter((r) => r === 'jarjestys' || r === 'rivit'), ['jarjestys', 'rivit'], 'ilman takaumaa rike');
+  assert.deepEqual(tarkista({ ...n, takauma: { vuosia: 1, riveja: 1 } }), [], 'takauma kehysjaksossa sallittu');
+  assert.ok(tarkista({ ...n, teksti: teksti.replace('1870', '1950'), vuodet: [{ vuosi: '1950' }, ...vuodet.slice(1)], takauma: { vuosia: 1, riveja: 1 } }).includes('jarjestys'),
+    'takauman vuosi muun tekstin ulkopuolella');
+  assert.ok(tarkista({ ...n, teksti: teksti.replace('1883', '1700'), vuodet: [...vuodet.slice(0, 3), { vuosi: '1700' }], takauma: { vuosia: 1, riveja: 1 } }).includes('jarjestys'),
+    'kehyksen jälkeinen järjestys tarkistetaan yhä');
+  assert.ok(tarkista({ ...n, vuodet: vuodet.slice(1), takauma: { vuosia: 1, riveja: 0 } }).includes('rivit'), 'takauman vuosi ilman riviä');
+});
+
 test('5. sana isoisä ei esiinny', () => {
   assert.deepEqual(uudetRikkeet('isoisa'), []);
   assert.ok(tarkista({ id: 'x', nimi: 'X', teksti: 'X, jonka isoisäsi mittasi.' }).includes('isoisa'));
