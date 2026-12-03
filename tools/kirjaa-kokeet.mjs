@@ -63,7 +63,7 @@ koe(5, 'virke ≥ 0,8 sama kuin toisessa kortissa → hylätään, kertoo kortin
   PELI.replace('Juoksu kestää enintään kaksi minuuttia ja päättyy aina maaliin.',
     'Kamera liikkuu pehmeästi usealla akselilla yhtä aikaa, kevyesti kallistaen eikä nyökkää.'))),
   (t, s) => s === 1 && t.includes('PÄÄLLEKKÄIN kortin kamera'));
-const p6 = kirjaa('paatos', 'kamera', '--klo', '09.12', '--kuka', 'KK', 'kamera liikkuu elokuvamaisesti');
+const p6 = kirjaa('paatos', 'kamera', '--klo', '00.00', '--kuka', 'KK', 'kamera liikkuu elokuvamaisesti');
 const t6 = kirjaa('tila');
 koe(6, 'paatos ilman korttipäivitystä → punainen tila-rivi', { stdout: p6.stdout + '\n--- kirjaa tila:\n' + t6.stdout, stderr: '', status: p6.status },
   (t) => /🔴 päätöksiä ilman korttipäivitystä: 1/.test(t));
@@ -89,4 +89,11 @@ koe(13, 'pelissa: tyhjä tiedosto ja kortti-komento → hylätään', { ...kirja
 koe(14, 'pelissa --osa ja hae löytävät rivin', { ...kirjaa('pelissa', '--osa', 'Valo ja varjot'), stderr: kirjaa('hae', 'pehmeä varjo').stdout },
   (t, s) => s === 0 && t.includes('## Valo ja varjot (1)') && /KORTIT JA PERUSTA \([1-9]/.test(t));
 console.log(`\n${ok ? 'KAIKKI 14 KOETTA ODOTETUSTI' : 'VIRHE: jokin koe ei toiminut odotetusti'} (koerepo ${T})`);
+// Kelloesto (KK:N PÄÄTÖS 3.12.2026 klo 08.33): tämän päivän --klo yli 1 min koneen kellon edellä hylätään.
+{ const d = new Date(Date.now() + 5 * 60000);
+  if (d.getDate() === new Date().getDate()) {
+    const klo = `${String(d.getHours()).padStart(2, '0')}.${String(d.getMinutes()).padStart(2, '0')}`;
+    const r = kirjaa('paatos', 'kamera', '--klo', klo, '--kuka', 'KK', 'tulevaisuuden kello');
+    koe(15, 'paatos: tulevaisuuden --klo hylätään (aja date ensin)', { ...r, stdout: r.stdout + r.stderr }, (t) => /aja date ensin/.test(t) && r.status !== 0);
+  } }
 process.exit(ok ? 0 : 1);
