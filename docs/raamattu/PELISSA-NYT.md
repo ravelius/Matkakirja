@@ -384,6 +384,7 @@
 | Kaukaiset puut pysyvät, kun katse kääntyy samassa paikassa, myös lennossa korkealta | PÄÄLLÄ | vaakaraja kaikista lähiruuduista suunnasta riippumatta (PuuSuuntaRaja), piirron raja √(vaaka² + korkeus²) (PiirtoKauko); KartanElama.Puut.cs RakennaPuut | – | 391e219671 | PK | lahikeha |
 | Puiden latvukset umpeen, ei aukkoja kävellen eikä lennossa | PÄÄLLÄ | Sisäosa ei aukea, pinta pitää siluetin: KaupunkiPuu.shader PuuUmpiNosto, PuukoneYhteinen.hlsl PkUmpiTaytto | valo lehtisyvyys umpi 0\|1, oletus 1 | ce3952aa35 | NUI | puukone |
 | Lähipuut vaihtuvat kaukopuiksi pehmeästi myös tiheässä puistossa | PÄÄLLÄ | Vaihtovyö rajatun piirin reunalla: PuukoneJako.RajattuVyo, KaupunkiPuu.shader _PuuKehaKartio | valo lehtisyvyys liuku 0\|1\|2, oletus 1 | 98da8482cc | NUI | puukone, lahikeha |
+| Latvusten raot lehtien värillä: ei mustaa kohtaa puun keskellä (myös iso iPad) | PÄÄLLÄ | umpitäytön rako saa lajin valosävyn tai lehtien keskivärin; KorttiSujuvuus.UmpiVari/UmpiRaonVari, KaupunkiPuu.shader, PuukoneYhteinen.hlsl | valo lehtisyvyys umpi 1\|0, oletus 1 | 456327c058 | NUI | puukone |
 
 ## Kävely ja kamera
 
