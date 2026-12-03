@@ -4,8 +4,8 @@
   "aika": "2026-12-03T12:12:00.485Z"
  },
  "AIHEET.md": {
-  "sha": "36306f65c1715962",
-  "aika": "2026-12-03T12:12:19.422Z"
+  "sha": "11e8a8556fab9a97",
+  "aika": "2026-12-03T12:12:28.838Z"
  },
  "KIRJASTOT.md": {
   "sha": "7cca3c845a5c4b94",
@@ -294,5 +294,9 @@
  "KIRJASTOT-data.md": {
   "sha": "ff1934c217a6a36a",
   "aika": "2026-12-02T09:14:20.243Z"
+ },
+ "aiheet/tarinan-kuvat.md": {
+  "sha": "19a2e1b1afa0dc95",
+  "aika": "2026-12-03T12:12:28.838Z"
  }
 }
