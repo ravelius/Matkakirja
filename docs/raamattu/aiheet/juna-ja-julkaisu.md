@@ -8,7 +8,7 @@ SÄÄNNÖT:
 3. KK:n ehto vain kokeille ja kuvina näytettävälle, kirjanpitoon EHTO lähteineen; numero pois linkistä ennen näyttöä. [P-261112-5]
 4. Ennen linkkiä: käännös virheetön (testit: 2), laitteen aloitusruudusta ei-tyhjä kuva, sisältö ja media palvelimella, selkeä Uutta-rivi. [P-261112-5] [P-261201-3]
 5. Linkistä rivi tekijälle ja PT:lle; KK:lle, jos sen ehto tai omistajan asia. Omistajalle kerran/versio, vain sisältö. Asennussivu kokonaan läpi. [P-261112-5] [P-261117-110] [P-261129-32]
-6. Linkki KK:n sanalla 7, 14, 19 ja 22 (omistaja siirtää: odottaa korjaukset tai punaiset pois); korjauslinkki vain omistajan sanalla. TF ≤ 2/pv, ellei omistaja pyydä. [R-10.2] [P-261114-9] [P-261123-69] [P-261128-34] [P-261129-16] [P-261130-16] [P-261130-31] [P-261201-37] [P-261201-39]
+6. Linkki KK:n sanalla 6, 14, 19 ja 22 (omistaja siirtää: odottaa korjaukset tai punaiset pois); korjauslinkki vain omistajan sanalla. TF ≤ 2/pv, ellei omistaja pyydä. [R-10.2] [P-261114-9] [P-261123-69] [P-261128-34] [P-261129-16] [P-261203-1] [P-261130-31] [P-261201-37] [P-261201-39]
 7. TF, lukitus ja Mac-paketti vain omistajan pyynnöstä; Mac ei synny linkistä. [R-10.2] [P-261111-5] [P-261118-43]
 8. Osittaista julkaisua ei ehdoteta; viivästävä osa kärkeen. "Heti" ohittaa ehdot, ilman testejä ajot; ehdollinen käsky ehdon toteuduttua; suoraan peliin = ilman kuvia, linkki omalla käskyllä. Pyydetyt korjaukset NYT-kuvissa: KK kertoo heti; korjattavaksi merkitty Kesken-rivinä. [P-261024-1] [P-261117-109] [P-261118-5] [P-261118-33] [P-261118-41] [P-261118-42] [P-261119-29] [P-261119-30] [P-261119-35]
 9. Versio haetusta päähaarasta, nostaa juna. [R-10.1]
