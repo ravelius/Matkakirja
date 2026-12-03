@@ -13,6 +13,7 @@ SÄÄNNÖT:
 8. Kävelyssä hidas sormiveto kääntää näkymää yksi yhteen: sormi pysyy kohteen päällä; vain nopea veto kiihdyttää. [P-261128-6]
 9. Kävelyn vetoalue: ruudun alin 4/15 (noin) toimii sauvana: poikkeama alkupisteestä on suunta ja vauhti (ylös eteen, alas taakse, sivulle sivuttain), ja kävely jatkuu, kunnes sormi nousee; ei vieritä matkaa. Ylempi osa kääntää katsetta, napautus kävelee kohtaan kuten ennen. Vedon aikana rajalla hento katkoviiva, vasemmassa reunassa hennosti teksti katse yläpuolella ja kävely alapuolella; eivät häiritse. [P-261202-2] [P-261130-12] [P-261130-15] [P-261201-11]
 10. Kävelyssä ei kahden sormen nipistystä (zoomausta); kartan ja lennon nipistys ennallaan. [P-261202-5]
+11. Kävelyssä pitkä veto kiihdyttää hölkän kovemmaksi tai juoksuksi; napautuksella paikasta toiseen nopea juoksu. [P-261203-9]
 
 EI VIKA:
 - Sauvan päästön jälkeen kuva liukuu hetken ja pysähtyy pehmeästi.
