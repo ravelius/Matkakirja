@@ -4,7 +4,7 @@
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
-| Talojen varjot kadulla kävellessä | PÄÄLLÄ | oma syvyyskartta auringosta kävelijän ympäriltä: tasot 1–2 100 m, häive 30–38 m; tasot 3–4 200 m, häive 68–76 m (KatuVarjoSaanto.cs r. 148) | valo katuvarjo kartta, oletus 1 | c04b15bdea | VS | kaupungin-valo |
+| Talojen varjot kadulla kävellessä | PÄÄLLÄ | oma syvyyskartta auringosta, 100 m (tasot 3–4 200 m); luetaan vain kartan sisällä, hypyn jälkeen kattamaton pois (KatuVarjoSaanto.Kattaa) | valo katuvarjo kartta, oletus 1 | 6fb858e937 | VS | kaupungin-valo |
 | Kadun varjon pituus auringon korkeudesta | PÄÄLLÄ | varjon pituus auringon korkeuden kotangentista (Kosketusvarjot.cs r. 34 KatuPitka) | valo katuvarjo pitka 0\|1, oletus 1 | 224.250 | VS | kaupungin-valo |
 | Taivaan valo seinillä: kapean kadun alakerrat tummempia, aurinkoinen katu lämmittää varjon puolta | PÄÄLLÄ | talojen korkeuskartta ylhäältä 256², 160 m, luetaan kärjessä, loppuu 38 m:ssä (KatuVarjoKartta.cs r. 9–10, 36) | … kartta taivas-0\|taivas-1, oletus 1 | 224.258 | VS | kaupungin-valo |
 | Seinän juuren ja räystään alustan tummennus | PÄÄLLÄ | maalatulla seinällä TaloKerros.shader LiitosTummennus, vain kävellen (KuvaSaadotRivitVS.cs r. 24–32) | kuva-oletukset.json kavely.liitostummennus 0.6 (koodin oletus 0) | TARKISTAMATTA | VS | kaupungin-valo |
