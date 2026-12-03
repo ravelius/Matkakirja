@@ -440,6 +440,7 @@
 | Yläosan sormiveto kääntää katsetta kuin sauva: oikealle → oikealle, pidempi → nopeampi | PÄÄLLÄ | Poikkeama / 0,12 × korkeus → 90 °/s, 60 °/s; KavelyAlueVeto.cs, PalloKierto.Kavely.cs | kavely.AlueVeto.KatseSauva 1 | b0b979a6f6 | NUI | lento-ohjaus |
 | Ruudun alin 4/15 kävelee sormen vedolla, ylempi kääntää katsetta; raja ja tekstit vain aluksi | PÄÄLLÄ | KavelyAlueVeto.cs, KavelyVetoRaja.cs; raja 6 s alusta ja vedossa, kunnes 3 käyttöä | kavely.AlueVeto.Osuus 0.2667 | b0b979a6f6 | NUI, PK | kävely |
 | Esittelylennon jälkeen lasku kävelemään Tuileries'n kadonneen palatsin eteen avoimelle hiekalle (korvaa saman nimisen rivin) | KYTKIN | vain laskun kytkimellä | ui kaupunginsynty lasku paalle, oletus pois | 1efe3bdd16 | NS, PK | kävely |
+| Kävelyn piirtokoko joustaa raskaissa kohdissa | KYTKIN | GPU-aika portaittain 0,55→0,41, pito 8 s; paikallaan ja lennossa 0,55; PiirtokokoVahti.cs | kavely.piirtokoko, oletus 0 | 96847ee44c | NS | piirtokoko |
 
 ## Lento ja saapuminen
 
