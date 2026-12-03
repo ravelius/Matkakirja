@@ -129,6 +129,7 @@
 | Lähitalot istuvat rinteessä maahan: ovi kadun tasossa, perustus sokkelin linjassa | PÄÄLLÄ | yksi lattia taloa kohden, LahiTaloRinne.Jalka (LahiTaloPala.cs); perustus sokkelin ulkonemalla | liikkeet talo rinne | c458ada656 | LAV | lahikeha |
 | Liikkeiden puitteet ja ovet pysyvät terävinä heijastuksen valmistuttua | PÄÄLLÄ | maalattu puite, sokkeli, ovi ja markiisi eivät saa lasin heijastusta, vain lasiruudut (Julkisivu.hlsl r. 414–428) | heijastus 0\|1\|tila, oletus 1 | 10a7361964 | VS | katuheijastus |
 | Sateella katot ja seinät tummuvat ja kiiltävät, kaukotalot samoin, katu märkä ja lätäköitä, kalusteet ja autot märkiä | KYTKIN | yhteinen märkyys SaaMarkyys.hlsl r. 35 neljässä varjostimessa | vain LIVE-sää tai sääkomento, oletus kuiva | 79863506be | VS | saan-markyys |
+| Kulmatalon katusivu ja harja pääkadun mukaan | PÄÄLLÄ | KatuSivu = pienin etäisyys + katuluokan sakko (LaatikkoTalot.KatuSakkoM: minor 12 m, service/track 30 m); laattarivi kulmataloja N (katusivu vaihtui M) | – (aina) | 5c24f2f0a2 | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
