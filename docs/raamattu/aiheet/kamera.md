@@ -3,7 +3,7 @@
 TAVOITE: Kamera kuin elokuvassa, ei nykäyksiä; käsiala sama kaikkialla, vain tahti vaihtuu.
 
 SÄÄNNÖT:
-1. Yksi kamerakirjasto: uudet kohtaukset heti, vanhat työlistan mukaan; ei omaa liike- tai pehmennyskoodia. Kuvan tekee Kameralaite, kohtaus vain tavoitteen. [P-261112-1]
+1. Yksi kamerakirjasto: uudet kohtaukset heti, vanhat työlistalla; ei omaa liike- tai pehmennyskoodia. Kuvan tekee Kameralaite, kohtaus vain tavoitteen. [P-261112-1]
 3. Tavoitteen antaa yksi ajuri: ohjaaja, seuraaja tai pelaajan ote. [R-4.24]
 4. Paikka, nopeus ja kiihtyvyys jatkuvia vaihdossakin; uusi liike edellisen vauhdilla; lennosta kävelyyn suoraan alas, katse valintahetken suuntaan [P-261128-11] [P-261130-13]. Leikkaus vain nimetystä syystä (peite, U-käännös, esityksen otos). [R-4.24] [P-261112-2] [P-261122-15]
 5. Kameraan, myös kuvakulmaan, kirjoittaa vain KameraKirjoittaja. [R-4.24]
@@ -17,14 +17,14 @@ SÄÄNNÖT:
 13. Kertoja, tehosteet, kamera yhdellä aikajanalla; tauko pysäyttää kertojan. [R-4.23]
 14. Lähtönäkymä valmiina alussa; yli 20 ms:n liikeruutu hylkää ajon. [R-4.24] [P-261123-70]
 15. Ohjaus: ohjain. [P-261122-17] Pitkä kävelyveto: hölkkä. Kaupungissa veto, kallistus ja heti alkava kierto kiihtyen ja jarruttaen. [P-261202-28]
-16. Lennon katse kuin kävelyssä: veto oikealle = katse oikealle, vedon pituus = nopeus, kääntyy niin kauan kuin sormi pohjassa. Lennossa ohjain aina päällä: isot heikot katkoviivaympyrät alakulmissa, vain aluksi, ei tappeja; kävelyn katkoviivat myös vain aluksi; kävelyssä eri ruudunjako. [P-261202-47]
+16. Lennon katse kuin kävelyssä: veto oikealle = katse oikealle, vedon pituus = nopeus, kääntyy, kun sormi on pohjassa. Lennossa ohjain aina päällä, veto voimakas, reitti pehmeä [P-261203-8]: isot heikot katkoviivaympyrät alakulmissa, ei tappeja; katkoviivat vain aluksi (myös kävely); kävelyssä eri ruudunjako. [P-261202-47]
 17. Pulun silmin (laajakulma, linnunlento) kävelyssä; PS1–PS5 kävelyn ja ihmisten jälkeen. [P-261123-16]
-18. Kävelykatse vedon nopeudesta: hidas 0,5×, tavallinen 0,6–0,85×, nopea 1,6×. [P-261124-32] [P-261124-38]
+18. Kävelykatse vedon nopeudesta: hidas 0,5×, normaali 0,6–0,85×, nopea 1,6×. [P-261124-32] [P-261124-38]
 19. Laskutähtäin: napauta/vieritä, ✓/✗ palkissa, kelvoton punertava; tarttuu katuun kerran, pieni ohinapautus korjautuu. [P-261124-39] [P-261124-40]
-20. Käy paikan päällä: ei alle eikä rataa kohteen läpi; kohde saa rajautua. [P-261128-12] [P-261128-17]
+20. Käy paikalla: ei alle eikä rataa kohteen läpi; kohde saa rajautua. [P-261128-12] [P-261128-17]
 
 EI VIKA:
 - Ei nyökkää kiihdytyksessä; kisko hidastaa mutkissa; kartta liukuu hetken sormen alle; käsikirjoitettu liike asettuu pienellä viiveellä.
 
 TEKOTAPA:
-- KIRJASTOT.md: kamera. Vahdit: kamera-, liike-, pehmeysvahti. Testit: KamerasaumaTestit; radan rajat Kameratarkastus, Linssit-testit, käsialamittari.
+- KIRJASTOT.md: kamera. Vahdit: kamera, liike, pehmeys. Testit: KamerasaumaTestit; radan rajat Kameratarkastus, Linssit-testit, käsialamittari.
