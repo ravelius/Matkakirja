@@ -183,6 +183,7 @@
 | Louvren pyramidit omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko, OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | 2a9ff34def | NR | kadonnut-ihme |
 | Louvren ja Carrousel'n pihan nurmi rakennusten viereen asti; siipien välissä vain Cour Napoléonin kiveys | PÄÄLLÄ | sisäkaistat pois, vartija NahtavyydenAlustaNRTestit; OhjelmaKohdePariisiLouvre.cs r. 116–126 | – | 159134411f | NR | nahtavyysmallit |
 | Tuileries'n noston kohtaus: kamera kertojan mukana, pyramidi uppoaa, palatsi nousee ja puretaan, ilta | PÄÄLLÄ | Kohtaukset/tuileries.json, UI/PinnausKohtaus.cs, Peli/NostoKohtaus.cs | pinnaus kohtaus tila | 7b4eec7e8a | NUI | noston-kohtaus |
+| Tuileries'n palatsi palaa kohtauksessa ja jää raunioksi | PÄÄLLÄ | Koodimallin aineen palohaara (hehku, noki, katto, raunio) + ≤ 40 liekkiä yhdessä verkossa ja 3 savupatsasta; data J3 "sytyttivät"/"Tuli", J4 "katto" (PinnausKohtaus.cs r. 229) | – | 73fe2b6409 | VS | kadonnut-ihme |
 
 ## Sillat, rannat ja vesi
 
