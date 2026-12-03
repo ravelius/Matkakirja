@@ -233,6 +233,7 @@
 | Joen vesi ulottuu tasaisesti laiturin reunakiveen asti | PÄÄLLÄ | vesikerroksen rantaetäisyys muurin rakentajan reunasta (laiturin etureuna tai muurin juuri), StriimiVesi.cs, OhjelmaKohdeRantaMuuri.cs VesiReuna | joki alas 1 (oletus Pariisissa); pois → vanha kenttä | f39b0535a1 | VS | rannat |
 | Kademuurin veneet vedenpinnalla | PÄÄLLÄ | Joki alas: laituri- ja muuriveneen Y = katu + 1,5 − JokiAlas.VedenLasku (veden tila), tila 0 ennallaan, vaihdossa uudelleen; Laatat.cs VeneetKehykseen | – | f961a69e01 | NUI | lahikeha |
 | Siltojen lyhdyt kannella kaiteen linjassa (ei vedessä), kaikki keskustan sillat | PÄÄLLÄ | KorttiLukijaLataus kokoaa KeskustanSillat pääsäikeessä; OhjelmaKohdeGeometria.KansiRuudukko vanhenee keskustan taulusta (bbf21946ea) | – | bbf21946ea | LAV | sillat |
+| Ajosillan kansi on katua: asfalttiajorata, kerman jalkakäytävä ja penger katuun (16 keskustan siltaa ja generoidut) | PÄÄLLÄ | sääntö sillan datasta (ajo_puoli > 0, ei rata), OhjelmaKohdeSillat.cs KansiKatuna r. 370; kävelysillat ennallaan | – | d637838ff5 | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
