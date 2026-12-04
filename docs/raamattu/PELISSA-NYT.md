@@ -250,6 +250,7 @@
 | Iéna, Invalides, Alma, Austerlitz, Bercy, Mirabeau ja Debilly siltakortin malleina | PÄÄLLÄ | KeskustanSillat kortista; generoitu ohitetaan (GeneroidutSillat.Jasenna) | – | 167358165d | KS | sillat |
 | Siltojen kaide erottuu, kannella kaistaviivat (myös bussi-/pyöräkaistan rajalla), kaide päättyy pylvääseen | PÄÄLLÄ | viivat kaistadatasta ja ajoalueen reunasta (tee_ymparisto.sillan_reunaviivat), OhjelmaKohdeSillat.cs | – | ea34556bcf | KS | sillat |
 | Generoidun sillan pää rantamuurissa, kansi laskee kadun reunakiveen | PÄÄLLÄ | sillan_maatuki.py: joen väli vesirajaan + 2 m, kärki poikkitien reunakiveen, Kayra uudelleen | – | fd96122b3a | KS | sillat |
+| Ylikulut ja rampit kansina: alittava katu ehjä, autot ja kävelijät kannella | PÄÄLLÄ | katuasettelun kansi-kappaleet → viaduktit.json tiekannet (TieKannet.cs; penger, laatta pilareilla) | – | 8e6e7778e3 | KS | siltaluettelo |
 
 ## Kalusteet, kilvet ja liikkeet
 
