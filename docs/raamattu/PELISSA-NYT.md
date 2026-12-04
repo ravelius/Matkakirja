@@ -46,7 +46,7 @@
 | Horisonttiusva kallistetulla kartalla ja viisto usva matalissa kulmissa | PÄÄLLÄ | Aurinko.cs r. 87 UsvaSallittu = true; Matalakulma.cs r. 143–144 ja 172 (kauko 1 500–16 000 m, ViistoPaalla = true) | usva pois\|paalle, viistousva 0\|1, usvakauas; oletus päällä | ennen 224.226 | VS | – |
 | Kartan filmi: vinjetti, sävy, terävöinti ja rae | PÄÄLLÄ | yksi materiaalipassi ennen jälkikäsittelyä kartan kameroille, rae vaihtuu vain kameran liikkuessa (KarttaFilmi.cs r. 12–28, 181–182) | karttafilmi 0\|1, oletus 1 | ennen 224.226 | VS | – |
 | Sävytys ja hillitty bloom kaupunkinäkymässä | PÄÄLLÄ | URP-volyymi Neutral-tonemappaus ja hillitty bloom kaupunkinäkymän ajan (KaupunkiKuva.cs r. 10–11); kävelyssä TARKISTAMATTA | Documents/kaupunki-kuva-pois.txt (A/B) | ennen 224.226 | VS | – |
-| Hehku ja halaatio kävellessä ja kartalla | PÄÄLLÄ | KarttaFilmin passiin hehku 0,15 ja punainen halaatio 0,2 (KuvaSaadotRivitVS.cs r. 49–66; koodin oletus 0) | kuva-oletukset.json kavely.hehku.voima 0.15, kavely.halaatio.voima 0.2, samat kartta.* | 224.250 | VS | – |
+| Hehku ja halaatio kävellessä ja kartalla | POIS | korvattu: Hehku ja halaatio lennossa ja kävellen samat (5de4510e7c, P-261204-28) | kuva-oletukset.json kavely.hehku.voima 0.15, kavely.halaatio.voima 0.2, samat kartta.* | 224.250 | VS | – |
 | HDR-kuva | PÄÄLLÄ | URP-assettien SupportsHDR 1, kameran HDR (LampoSaadot.cs r. 36 HdrOletus = true) | hdr pois\|paalle\|oletus, oletus päällä | ennen 224.226 | VS | – |
 | Reunanpehmennys laitteittain | PÄÄLLÄ | MSAA 4 Ultra-tasolla (iPad), 1 Mobile- ja PC-tasolla, Ultralla kuumana ja lentäen 1 (Ultra_RPAsset.asset, Ruudunpaivitys.cs r. 565); TAA vain seikkailussa (Laatutaso.cs r. 20–25) | PlayerPrefs laatutaso | ennen 224.226 | NS | – |
 | Kuvan tarkkuus laitteittain | PÄÄLLÄ | piirtoskaala Mobile 0,8, PC ja Ultra 1 (Settings/*_RPAsset.asset m_RenderScale), lämpö pienentää (Ruudunpaivitys.cs r. 560–585); taso valitaan käynnistyksessä laitemallista (Laatutaso.cs Valitse) | PlayerPrefs laatutaso, oletus auto | ennen 224.226 | NS | – |
@@ -55,12 +55,13 @@
 | Lentokoneen lennon kuvasävy | PÄÄLLÄ | URP-volyymi Filmipino: hehku 0,3, kontrasti +8, saturaatio −6, lämpö +7, vinjetti 0,24, rae 0,22 (KuvaSaadotRivitVS.cs r. 69–79) | kehittäjän Kuvan efektit -paneeli (lento.*) | ennen 224.226 | VS | – |
 | Iltataivas ja purppura kajo | KYTKIN | ei pelaajalle | kehittäjän säädin ilta.osuus tai talot ilta, oletus 0 | 8ee470e525 | VS | taivas |
 | Sävykoe: luonnollisemmat maan, veden, puiden ja nähtävyyksien värit ja kevyt filmi | KYTKIN | yksi teho albedoon ja filmiin, 0 = ennallaan (SavyRealismi.hlsl) | savy realismi 0..1 tai kortin savyRealismi, oletus 0 | 69ceb04bbe | NS | savy-realismi |
-| Hehku ja halaatio kartalla, kävellen pois | PÄÄLLÄ | KarttaFilmin passiin hehku 0,15 ja halaatio 0,2 vain kartalla; kävellen 0 (kortti valo-ja-materiaalit 5) | kuva-oletukset.json kartta.* 0.15/0.2, kavely.* 0 | 73072080af | VS | – |
+| Hehku ja halaatio kartalla, kävellen pois | POIS | korvattu: Hehku ja halaatio lennossa ja kävellen samat (5de4510e7c, P-261204-28) | kuva-oletukset.json kartta.* 0.15/0.2, kavely.* 0 | 73072080af | VS | – |
 | Kuvan laatu laitetasoittain ja valinta Kuvan laatu | PÄÄLLÄ | 4 tasoa yhdestä taulusta Kartta/Resources/laatutasot.json (LaatuTaulu.cs); Mac kävely 1,0 TAA | päävalikko Kuvan laatu, oletus Automaattinen | 17db8afa3 | NS | laatutasot |
 | Sade, lumi ja sumu myös ilman opasta | PÄÄLLÄ | ☾-sää yhdellä ajolla, opas samalla; alle 12 km; selkeällä ei ajoa (SaaAjo.cs r. 37) | ui opasvalikko aika sade, oletus Pois | 1412536f4e | NS | saan-markyys |
 | Kohtauksen vanha filmi: mustavalko, rae, värivirhe | KYTKIN | KarttaFilmin samassa passissa Vanha-voima; data J1 "lasipyramidia" 1, J6 "nyt" 0 (PinnausKohtaus case vanha) | kohtaus.vanha 0\|1 oletus 0; vanha.* | 50b904c9f3 | VS | karttafilmi |
 | Sää vain nostossa: Tuileries'n rauniot pilvisenä, paluu sanassa "nyt" | PÄÄLLÄ | kohde saa:TILA → Saatila.PyydaTunnelma; peli PeliSaa ilman LIVEä | tuileries.json | b2a6a00cc8 | NS | saan-markyys |
 | Rae näytön tarkkuudella ja soikea reunakevennys | KYTKIN | rae ja reunapehmennys kävelyn suurennuksen jälkeisessä piirrossa (pistesuoto tai terävöinti), rakeen tekseli näytön kuvapisteestä | kuva.rae 0, kuva.reunakevennys 0 | 72d135bf99 | VS | nayton-rae |
+| Hehku ja halaatio lennossa ja kävellen samat | PÄÄLLÄ | KarttaFilmin passiin hehku 0,15 ja halaatio 0,2 efektitaulusta molemmissa tiloissa; kävellen URP:n hehku ja vinjetti 0 (Kartta/Resources/kuva-efektit.json, Valopohja.cs) | kuva.efektit.vanha 0\|1, oletus 0 | 5de4510e7c | VS | kaupungin-valo |
 
 ## Maa ja kadun pinta
 
