@@ -507,6 +507,7 @@
 | Kahden sormen kierto kaupunkinäkymässä kiertää sormien välistä kohtaa | PÄÄLLÄ | Sormien alla ollut maa palautetaan paikalleen joka kierron askeleessa (myös pehmennys ja häntä); PalloKierto.KierraPisteenYmpari | – | 193d1f084b | NUI | lento-ohjaus |
 | Kaupungin yllä sormiveto lähtee pehmeästi liikkeelle (kallistettuna pehmeämmin), sitten 1:1 ankkurilla | PÄÄLLÄ | alun ikkuna 0,30 s, kallistettuna 0,60 s; KartanElePehmennys.AlkuIkkunaS | kuva kartta.vetoalku 6 | 9fc089eb2f | NUI | lento-ohjaus |
 | Kallistus vasemman reunan viivasta (veto ylös/alas), kahden sormen kallistus pois | PÄÄLLÄ | viiva 2 pt, peitto 0,45 → 0,12, vedossa 0,85; 0,20 °/pt | — | 5797e2cd0e | NUI | lento-ohjaus |
+| Saapumiskierroksen nähtävyydet ja koodimallit pysyvät valmiina koko kierroksen, myös kun alkulento alkaa korkealta | PÄÄLLÄ | pito ei riipu kameran etäisyydestä; OhjelmaKohteet.cs r. 3379, Nahtavyysalue.cs r. 2683 | – | 929c4ab2cf | NR | nahtavyysalue |
 
 ## Kartta
 
