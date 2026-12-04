@@ -3,7 +3,7 @@
 TAVOITE: Pelaaja tunnistaa kaupungin nähtävyydet kaukaa ja näkee ne oikean kokoisina ja muotoisina keskellä elävää kaupunkia. Malli kestää esityslennon lähikuvankin.
 
 SÄÄNNÖT:
-1. Nähtävyys kaikissa kaupungeissa todellisessa koossa ja muodossa, ei liioittelua; kaukaa erottuu värillä, ääriviivalla ja kyltillä, ei koolla. [R-2.204]
+1. Nähtävyys kaikissa kaupungeissa todellisessa koossa ja muodossa; kaukaa erottuu värillä, ääriviivalla ja kyltillä, ei koolla. [R-2.204]
 2. Raivaus vain mallin pohjan kokoinen; kartan talot heti sen ulkopuolelle. [R-2.204]
 3. Jokaisella nähtävyydellä oma malli yhteiselläkin pohjalla, jotta yhden voi tehdä uudelleen koskematta toiseen. [R-2.206]
 4. Lähimaasto ei kuulu malliin, puut omia mallejaan; omalla mäellä tai kalliolla seisovan kohteen maa kuuluu. Puu ei jää talon alle. [R-2.206] [P-261124-12] [P-261201-7]
@@ -18,7 +18,7 @@ SÄÄNNÖT:
 13. Seine 6–8 m kadun alle: kivimuurit, alalaiturit, portaat; kadun pinnan ja talosyvyyden jälkeen. [P-261122-50]
 14. Sillat: ensin Pont Royal rinnakkaiskuvana: pilarien lisäkkeille hattu porrastetuista kivilaatoista, kiveen lika ja ikä, kaaren alapinta holvikiviksi. Kelvattua samat muihin siltoihin. [P-261130-27]
 15. Tarinan kuva vasta puheena olevan kohdan kohdalla; mainitusta (esim. kaiverrukset) kuva. Yleisesittelyssä ei turhan tarkkoja tietoja (hautauspäivät). [P-261202-25]
-16. Kohteen teksti ja lisätieto heti näkyviin ilman napautusta, myös haetulle kohteelle (maksu: oikeudet-ja-ansainta 3). [P-261204-14]
+16. Kohteen teksti ja lisätieto heti näkyviin ilman napautusta, myös haetulle kohteelle (maksu: oikeudet-ja-ansainta 3). [P-261204-14] [P-261204-18]
 
 EI VIKA:
 - Vanhan Tripo-mallin muoto, kuten Notre-Damen levenevät tornit, säilyy korvaamiseen asti.
