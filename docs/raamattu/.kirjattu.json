@@ -5,7 +5,7 @@
  },
  "AIHEET.md": {
   "sha": "fbac6126046fc10d",
-  "aika": "2026-12-04T08:18:52.481Z"
+  "aika": "2026-12-04T08:24:23.122Z"
  },
  "KIRJASTOT.md": {
   "sha": "6b3c46b21e31a97d",
@@ -298,5 +298,9 @@
  "aiheet/tarinan-kuvat.md": {
   "sha": "19a2e1b1afa0dc95",
   "aika": "2026-12-03T12:12:28.838Z"
+ },
+ "KIRJASTOT-tekniikka.md": {
+  "sha": "530ac4e6d50d931e",
+  "aika": "2026-12-04T08:24:23.122Z"
  }
 }
