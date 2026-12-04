@@ -366,6 +366,7 @@
 | Automaali: terävä lakka, pohjakiilto, metallin sävy kulman mukaan; lennossa taivas maalissa ja lasissa | PÄÄLLÄ | KatuHeijastus.hlsl, ElavaKohde.shader lentohaara 0 näytettä; metalli kortin värin 4. arvo | heijastus hileet1\|hileet0, oletus 0 | 69bae076e5 | VS | katuheijastus |
 | Koodiautojen näyttötaso ja paikan sääntö | PÄÄLLÄ | Lähin auto lajista riippumatta paikalle: valmis malli tai näyttötaso (sisus geometriana, lasi valmiiden aineella), ajavien keskiverkko paikkojen verran | – | 1fbcccb6fb | PK | autot, valmisautot |
 | Koodiautojen muotolinjat ja saumat | PÄÄLLÄ | Kyljessä kova olka- ja helmalinja (kortin linjat), ovien, konepellin ja takaluukun saumat urina, lokasuojan reunus; lähi- ja näyttötasolla, AutoRakentaja.cs UraVali/Linjoille | AutoTarkkuus.Urat, lähellä päällä | 14bb573531 | PK | autot |
+| Pysäköintikyljet kaupungin avoimesta aineistosta | PÄÄLLÄ | järjestys OSM-tagi → kaupungin aineisto → oletus; Pariisi Ville de Paris ODbL 7 784 kylkeä; pysakointilahde.py, katunauhat.py lähdebitti 8 | – | 0de1547eec | KS | katunauhat, autot |
 
 ## Puut ja kasvit
 
