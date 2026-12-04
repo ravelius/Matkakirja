@@ -90,7 +90,7 @@ body.paivittyy .app { visibility: hidden; }
   .paivitysruutu.latausruutu-haipyy { transition: none; }
 }
 
-/* TYYLIKIRJA ALKU — generoitu tiedostosta tyylikirja/tyylikirja.json (node tools/tyylikirja.mjs); ÄLÄ MUOKKAA KÄSIN. lähde 0e417083f83b */
+/* TYYLIKIRJA ALKU — generoitu tiedostosta tyylikirja/tyylikirja.json (node tools/tyylikirja.mjs); ÄLÄ MUOKKAA KÄSIN. lähde d85ecb6500d0 */
 :root {
   --bg: #1d1610;
   --panel: #2a1f16;
@@ -131,6 +131,10 @@ body.paivittyy .app { visibility: hidden; }
   --tk-liike-kortti-avaus-kayra: cubic-bezier(0.22, 0.9, 0.24, 1);
   --tk-liike-kortti-sulku-kesto: 200ms;
   --tk-liike-kortti-sulku-kayra: cubic-bezier(0.4, 0, 1, 1);
+  --tk-liike-kuvan-nousu-kesto: 2100ms;
+  --tk-liike-kuvan-nousu-kayra: cubic-bezier(0.45, 0, 0.2, 1);
+  --tk-liike-kuvan-paluu-kesto: 900ms;
+  --tk-liike-kuvan-paluu-kayra: cubic-bezier(0.45, 0, 0.2, 1);
   --font-type: "Matkakirja Punta", "American Typewriter", "Courier Prime", "Courier New", Courier, monospace;
   --font-luku: "Matkakirja Punta", "Iowan Old Style", Charter, "Palatino Linotype", Palatino,
     Georgia, "Times New Roman", serif;

@@ -764,7 +764,9 @@
       "suurennus": { "kesto": 450, "kayra": "pehmea" },
       "katseen-kaanto": { "kesto": 1000, "kayra": "pehmea" },
       "kortti-avaus": { "kesto": 220, "kayra": "sisaan", "ui": true },
-      "kortti-sulku": { "kesto": 200, "kayra": "ulos", "ui": true }
+      "kortti-sulku": { "kesto": 200, "kayra": "ulos", "ui": true },
+      "kuvan-nousu": { "_selite": "Isoisän ja Pulun kuvan suurennus kartalta (NousukuvaLiike, OMISTAJAN PÄÄTÖS 4.12. 13.39, P-261204-23): yksi liike, pehmeä kiihdytys ja jarrutus; pidon hidas kasvu samalla käyrällä koko pidon yli. ENNEN kaksi Hermite-pätkää (0→0,97 1,1 s:ssa, nopeus liitoksessa 0,045/s) + hidas kasvu nollasta.", "kesto": 2100, "kayra": "pehmea" },
+      "kuvan-paluu": { "_selite": "Kuvan pienennys takaisin kartalle (P-261204-23): yksi liike. ENNEN hidas alku 0,3 s 0,97:ään + nopea loppu.", "kesto": 900, "kayra": "pehmea" }
     }
   },
   "pohjat": {
