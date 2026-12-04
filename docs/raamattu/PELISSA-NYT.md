@@ -60,6 +60,7 @@
 | Sade, lumi ja sumu myös ilman opasta | PÄÄLLÄ | ☾-sää yhdellä ajolla, opas samalla; alle 12 km; selkeällä ei ajoa (SaaAjo.cs r. 37) | ui opasvalikko aika sade, oletus Pois | 1412536f4e | NS | saan-markyys |
 | Kohtauksen vanha filmi: mustavalko, rae, värivirhe | KYTKIN | KarttaFilmin samassa passissa Vanha-voima; data J1 "lasipyramidia" 1, J6 "nyt" 0 (PinnausKohtaus case vanha) | kohtaus.vanha 0\|1 oletus 0; vanha.* | 50b904c9f3 | VS | karttafilmi |
 | Sää vain nostossa: Tuileries'n rauniot pilvisenä, paluu sanassa "nyt" | PÄÄLLÄ | kohde saa:TILA → Saatila.PyydaTunnelma; peli PeliSaa ilman LIVEä | tuileries.json | b2a6a00cc8 | NS | saan-markyys |
+| Rae näytön tarkkuudella ja soikea reunakevennys | KYTKIN | rae ja reunapehmennys kävelyn suurennuksen jälkeisessä piirrossa (pistesuoto tai terävöinti), rakeen tekseli näytön kuvapisteestä | kuva.rae 0, kuva.reunakevennys 0 | 72d135bf99 | VS | nayton-rae |
 
 ## Maa ja kadun pinta
 
@@ -82,7 +83,7 @@
 | Kadun pienet merkit: asfaltin paikkaukset ja saumat, suorakaidekannet, palopostikannet ja metron tuuletusritilät | PÄÄLLÄ | maan varjostin, sääntökortti maan-pienet-merkit.json + OSM-data maakannet-pariisi.json (Maamerkinnat.PienetSaannot) | maa merkinnat paikat 0 | fab93d649 | KS | maa |
 | Tarkka maa kauempaa ja lennossa uudemmilla iPadeilla (taso 3–4; ARVIO kunnes mitattu) | PÄÄLLÄ | laatutaulun rivit maa.* (laatutasot-kaupunki.json), ValoKerrokset.MaanRajatTasolle, ElavaMaa.KaytaLaatutaso | laatutaso tehokas 2\|3 | f173f6fa03 | VS | maa |
 | Maa kaukaa samanvärinen kuin läheltä: nurmi vihreä, hiekka ja puiston käytävät jo karttakuvassa | PÄÄLLÄ | karttakuvan pintavärit aidon maan vakioista ja sama luokittelu (MaanPinnat.KarttaVari, ElavaTyyli.cs; tyyli e27; Pariisin paketti e27) | – | 03ec2f222b | VS | maa |
-| Katu reunakivestä reunakiveen, Pariisissa ajorata, risteykset ja käytävä yhdestä katuasettelusta | PÄÄLLÄ | laji29: Pariisi YMP1:n asettelusta, KAT2 lasketulla puolileveydellä; muut OSM-leveyksistä | valo maa 0\|1, oletus 1 | 0fcb75e0ba | KS | maa, katunauhat |
+| Katu reunakivestä reunakiveen, Pariisissa ajorata, risteykset ja käytävä yhdestä katuasettelusta | PÄÄLLÄ | laji29: Pariisi YMP1:n asettelusta, KAT2 lasketulla puolileveydellä; muut OSM-leveyksistä | valo maa 0\|1, oletus 1 | 0f08707a00 | KS | maa, katunauhat |
 
 ## Talot ja julkisivut
 
@@ -235,6 +236,9 @@
 | Kademuurin veneet vedenpinnalla | PÄÄLLÄ | Joki alas: laituri- ja muuriveneen Y = katu + 1,5 − JokiAlas.VedenLasku (veden tila), tila 0 ennallaan, vaihdossa uudelleen; Laatat.cs VeneetKehykseen | – | f961a69e01 | NUI | lahikeha |
 | Siltojen lyhdyt kannella kaiteen linjassa (ei vedessä), kaikki keskustan sillat | PÄÄLLÄ | KorttiLukijaLataus kokoaa KeskustanSillat pääsäikeessä; OhjelmaKohdeGeometria.KansiRuudukko vanhenee keskustan taulusta (bbf21946ea) | – | bbf21946ea | LAV | sillat |
 | Ajosillan kansi on katua: asfalttiajorata, kerman jalkakäytävä ja penger katuun (16 keskustan siltaa ja generoidut) | PÄÄLLÄ | sääntö sillan datasta (ajo_puoli > 0, ei rata), OhjelmaKohdeSillat.cs KansiKatuna r. 370; kävelysillat ennallaan | – | d637838ff5 | KS | sillat |
+| Sillan pää liittyy katuun ilman kiilaa | PÄÄLLÄ | kortin lasku päättyy rantakadun reunakiveen kannen levyisenä, ajorata liukuu tulokadun leveyteen (sillan_paat_kadulle.py, OhjelmaKohdeSillat.cs AjoPuoliKohdassa) | – | d44556c501 | KS | sillat |
+| Siltojen kaide erottuu, kannella kaistaviivat, kaide päättyy pylvääseen | PÄÄLLÄ | varjonauha kaiteen juurella, viivat kadun kaistadatasta, pylväs laskun kärjessä (OhjelmaKohdeSillat.cs) | – | 9e525a8f54 | KS | sillat |
+| Siltojen lyhdyt kaiteen vieressä katulyhdyn kokoisina | PÄÄLLÄ | Yksi sääntö: jalka kaiteen vieressä jalkakäytävällä, korkeus ≤ 5,2 m (arkki skaalataan); SiltaLahiOsat.cs SillanLyhdynZ | – | 5da866266e | LAV | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -290,6 +294,7 @@
 | Wallace-kaivon valmis malli vihreänä valurautana | PÄÄLLÄ | savy (valmismallit.json): lähimalli _Savy, kaukomuoto kärkiväreihin (KaukoSavy) | kartanelama valmismallit 1\|0, oletus 1 | b8f062cc4b | LAV | valmismallit |
 | Kadun osat jättävät kulkutilan jalkakäytävälle ja suojatien päät vapaiksi | PÄÄLLÄ | paketissa kulkuväylä 1,35 m, luiska 1,5 m, lyhdyn sama_vali 8 m; siirto kaistalla ja 1,0 m luiskasta (katu_sijoittelija.py); vain Pariisi | – | 58b6e43e28 | LAV | sijoittelu |
 | Leipomon ulkohyllyllä skannatut croissantit ja patongit | PÄÄLLÄ | leipäkuorma (6 000 / 1 500 kolmiota) hyllyn moduulin päälle, koodileivät pois; KartanElama.ValmisMallit.cs VmPaallaPiirra | ui kartanelama valmismallit 0\|1, oletus 1 | 5acea600d2 | NR | valmismallit |
+| Pariisin katukalusteet reunakiven vieressä | PÄÄLLÄ | Paistossa veto K1:n reunakiveen yhdellä rajalla reunaraja(r) (katu_sijoittelija.py; lyhty ≤ 10 m, penkki ≤ 3 m); pelin täydennys pitää lajin sama_vali | – | 076500771a | LAV, KS | sijoittelu |
 
 ## Ihmiset
 
@@ -499,6 +504,7 @@
 | Pariisin esittelylento päättyy ilmaan palatsin paikan ylle; kysymys, Kyllä avaa noston (korvaa "Pariisin esittelylento päättyy …") | PÄÄLLÄ | kohtaus IlmanSyntya, KohtausMaassa.LaskuMaahan | ui kaupunginsynty lasku, oletus pois | 1efe3bdd16 | PK | kohtaus-maassa |
 | Kahden sormen kierto kaupunkinäkymässä kiertää sormien välistä kohtaa | PÄÄLLÄ | Sormien alla ollut maa palautetaan paikalleen joka kierron askeleessa (myös pehmennys ja häntä); PalloKierto.KierraPisteenYmpari | – | 193d1f084b | NUI | lento-ohjaus |
 | Kaupungin yllä sormiveto lähtee pehmeästi liikkeelle (kallistettuna pehmeämmin), sitten 1:1 ankkurilla | PÄÄLLÄ | alun ikkuna 0,30 s, kallistettuna 0,60 s; KartanElePehmennys.AlkuIkkunaS | kuva kartta.vetoalku 6 | 9fc089eb2f | NUI | lento-ohjaus |
+| Kallistus vasemman reunan viivasta (veto ylös/alas), kahden sormen kallistus pois | PÄÄLLÄ | viiva 2 pt, peitto 0,45 → 0,12, vedossa 0,85; 0,20 °/pt | — | 5797e2cd0e | NUI | lento-ohjaus |
 
 ## Kartta
 
@@ -511,6 +517,7 @@
 | Kaupunkinäkymän kierto kahdella sormella alkaa pienestä kulmasta, myös kun toinen sormi pysyy paikallaan | PÄÄLLÄ | pieni kynnys; kallistus (lukko 4°) tai keskipisteen siirto odottaa; Kartta/KameraEleet.cs r. 39–73 | ohjain.json kartta.Ele | bbd96cc00e | NUI | – |
 | Kaupungin yllä veto ja kahden sormen kierto pitävät alun kohdan sormen alla, myös kallistettuna | PÄÄLLÄ | ankkuri eleen alusta, Panorointi.AnkkuriSiirto; PalloKierto.cs | ohjain.json kartta.Ele.VetoAnkkuri 1 | e3a1dc73e6 | NUI | lento-ohjaus |
 | Kadunnimet ja kaupunginosien nimet pois läheltä kaupungin yllä | PÄÄLLÄ | pallotasolta 15 kytkimistä riippumatta; kylät ja kohteet jäävät (NimiLahiraja.cs) | ui kerros lahiraja 14–18, oletus 15 | 49b7bf76a2 | PK | nimien-rajaus |
+| Nähtävyyden nimikyltti katon yllä | PÄÄLLÄ | lähellä (≤ 1 200 m) ja ruudun keskellä, enintään 4, pito 0,3 s, vaihto 25 % / 0,5 s; säädin kyltit.nahtavyydet | kaikki | 116509166e | NUI | nahtavyyksien-nimikyltit |
 
 ## Käyttöliittymä
 
@@ -526,3 +533,5 @@
 | Kehittäjätilan portilla Palaa samaan kohtaan: peli jatkuu kohdasta, jossa se meni taustalle | PÄÄLLÄ | kohta talteen taustalle (PaluuVahti.cs), kamera kohtaan tai lasku kävelijälle (PalloKierto.Paluu.cs) | vain kehittäjätila | 16fcc5d6da | NS | kamera |
 | Lennossa lähellä kaupunkia Liiku-nappi pois orresta (noppa ja aarre ennallaan) | PÄÄLLÄ | Kävele käytössä → Liiku piilossa, jako ilman sitä; OrsiSaanto.LiikuPoisKaupungissa, Matkavalinta.cs | ui orsi liiku kaupunki 0\|1, oletus 1 | e3a1dc73e6 | NUI | lento-ohjaus |
 | Ohjain-nappi orressa myös aluetilassa: painettuna ohjainalueet himmeinä koko ajan, pois 10 s ilman kosketusta | PÄÄLLÄ | OhjainalueLaskenta.Napilla/Esilla/RengasNakyy/PiiloonNyt, KameraTappi.cs | ohjain.json kartta.Alueet.Nappi 1 | e3a1dc73e6 | NUI | lento-ohjaus |
+| Kohteen tietokortti | PÄÄLLÄ | lyhyt teksti ja lisätieto yhdessä heti ilman nappia, tekoälymerkintä ja lähderivi; uusi teksti live-oikeudella (palvelin liveLupa, katot 20/vrk ja 2 000/kk) | ui tietokortti live 0\|1, oletus kaikilla | 7ce97addd0 + palvelin 00911fa6e6 | PK | live-oikeus |
+| Kehittäjän säätimet etusivulla, säätötila | PÄÄLLÄ kehittäjällä | valikon alin: Säätimet ja 4 uusinta (uusimmat-saatimet.txt); napautus: UI pois, veto, Peruuta/OK (Saatotila) | kehittäjätila | e76ea5978c | NUI | kehittajan-saatimet |

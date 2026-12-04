@@ -3,7 +3,7 @@
 TAVOITE: Kone täydessä käytössä, ellei omistaja kiellä. Levyllä väljästi tilaa, siivous ei hävitä mitään.
 
 SÄÄNNÖT:
-1. Ajot, paistot, käännökset täydellä teholla kellon ympäri, myös omistajan ollessa koneella. Ei GUI-automaatiota hänen ruudulleen; ajot optimoitu. Kun omistaja tarvitsee koneen, ajot väistävät (nice 20, konekatto) ja Macin nopeusmittaukset odottavat. [P-261202-22] [P-261125-30] [P-261130-5] [P-261130-6] [P-261125-25] [R-12.13]
+1. Ajot, paistot, käännökset täydellä teholla kellon ympäri, myös omistajan ollessa koneella. Ei GUI-automaatiota hänen ruudulleen; ajot optimoitu. Omistajan tarvitessa koneen ajot väistävät (nice 20, MAC-TAUKO), Mac-mittaukset odottavat. [P-261204-16] [P-261202-22] [P-261125-30] [P-261130-5] [P-261130-6] [P-261125-25] [R-12.13]
 2. Muuten ei alennettua prioriteettia. Rinnakkaisajojen määrä vain muistista ja mittauksen pätevyydestä (JU); paisto, kun muisti ja käännöslukko vapaina. Kuvattoman ajon tarkkuus saa olla pieni, jos se tuo kolmannen rinnakkaisen. [P-261125-30] [P-261129-28] [R-12.12]
 3. Mittausikkunassa ei pushata eikä ajeta savukkeita; commit jää paikalliseksi. [R-12.13]
 4. Toisen prosessia ei pysäytetä jumissakaan; prioriteetin saa laskea, pid omistajalle. [R-12.13]
