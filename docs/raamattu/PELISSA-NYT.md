@@ -59,6 +59,7 @@
 | Kuvan laatu laitetasoittain ja valinta Kuvan laatu | PÄÄLLÄ | 4 tasoa yhdestä taulusta Kartta/Resources/laatutasot.json (LaatuTaulu.cs); Mac kävely 1,0 TAA | päävalikko Kuvan laatu, oletus Automaattinen | 17db8afa3 | NS | laatutasot |
 | Sade, lumi ja sumu myös ilman opasta | PÄÄLLÄ | ☾-sää yhdellä ajolla, opas samalla; alle 12 km; selkeällä ei ajoa (SaaAjo.cs r. 37) | ui opasvalikko aika sade, oletus Pois | 1412536f4e | NS | saan-markyys |
 | Kohtauksen vanha filmi: mustavalko, rae, värivirhe | KYTKIN | KarttaFilmin samassa passissa Vanha-voima; data J1 "lasipyramidia" 1, J6 "nyt" 0 (PinnausKohtaus case vanha) | kohtaus.vanha 0\|1 oletus 0; vanha.* | 50b904c9f3 | VS | karttafilmi |
+| Sää vain nostossa: Tuileries'n rauniot pilvisenä, paluu sanassa "nyt" | PÄÄLLÄ | kohde saa:TILA → Saatila.PyydaTunnelma; peli PeliSaa ilman LIVEä | tuileries.json | b2a6a00cc8 | NS | saan-markyys |
 
 ## Maa ja kadun pinta
 
