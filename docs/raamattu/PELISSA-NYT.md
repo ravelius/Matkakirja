@@ -243,6 +243,7 @@
 | Siltojen kaide erottuu, kannella kaistaviivat, kaide päättyy pylvääseen | PÄÄLLÄ | varjonauha kaiteen juurella, viivat kadun kaistadatasta, pylväs laskun kärjessä (OhjelmaKohdeSillat.cs) | – | 9e525a8f54 | KS | sillat |
 | Siltojen lyhdyt kaiteen vieressä katulyhdyn kokoisina | PÄÄLLÄ | Yksi sääntö: jalka kaiteen vieressä jalkakäytävällä, korkeus ≤ 5,2 m (arkki skaalataan); SiltaLahiOsat.cs SillanLyhdynZ | – | 5da866266e | LAV | sillat |
 | Pont Neuf ja Alexandre III omina malleina: asfalttikansi, pää jatkuu kadulle, lyhdyt kirjastosta | PÄÄLLÄ | OhjelmaKohdeGeometria.cs; lasku kortin siltojen kaavalla (OmanLaskunAsemat); paikka pariisi.json omamalli | – | f55af044be | KS | sillat |
+| Iéna, Invalides, Alma, Austerlitz, Bercy, Mirabeau ja Debilly siltakortin malleina | PÄÄLLÄ | KeskustanSillat kortista; generoitu ohitetaan (GeneroidutSillat.Jasenna) | – | 167358165d | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
