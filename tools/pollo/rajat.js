@@ -303,6 +303,57 @@ export function tarkistaRajat({
   return { ok: true, syy: null, viesti: null };
 }
 
+/*
+ * LIVE-OIKEUS (KK:N PÄÄTÖS 4.12.2026 klo 09.5x; omistaja 4.12. klo 09.47, P-261204-14: tekoälyn uusi teksti tulee myöhemmin vain
+ * maksulliseen versioon, nyt se on kaikilla päällä). Yksi lupa uudelle tekoälytekstille: kartan tietokortin teksti ja Pulun vapaa
+ * vastaus. Tallessa oleva teksti ei kysy lupaa eikä kuluta kattoja (kutsuja palauttaa sen ennen tätä).
+ *
+ * Katot ovat tässä yhdessä paikassa; workerin ympäristömuuttuja (nimi kentässä env) ylikirjoittaa luvun.
+ * Tietoteksti (KK 29.11. K3): 20 uutta kohdetta päivässä verkko-osoitetta kohden ja 2 000 kuukaudessa koko palvelulle.
+ * Pulu: 30 ja 1 500 ennallaan omilla laskureillaan (PAIVARAJA_OLETUS, KUUKAUSIRAJA_OLETUS).
+ */
+export const LIVE_KATOT = Object.freeze({
+  tietoteksti: Object.freeze({ paiva: 20, kuukausi: 2000, envPaiva: 'TIETOTEKSTI_PAIVARAJA', envKuukausi: 'TIETOTEKSTI_KUUKAUSIRAJA' }),
+  pulu: Object.freeze({ paiva: PAIVARAJA_OLETUS, kuukausi: KUUKAUSIRAJA_OLETUS, envPaiva: 'POLLO_PAIVARAJA', envKuukausi: 'POLLO_KUUKAUSIRAJA' }),
+});
+
+/** Ympäristömuuttuja, joka kääntää live-oikeuden vaatimuksen päälle ("1"). Oletus pois; päälle vain omistajan sanalla. */
+export const LIVE_OIKEUS_VAADITAAN = 'LIVE_OIKEUS_VAADITAAN';
+
+/** Tietotekstin laskuriavaimet: oma etuliite, eivät sekoitu Pulun kysymyslaskureihin. */
+export async function tietotekstiPaivaAvain(ip, nyt = new Date(), suola = '') {
+  return `tietoteksti:p:${nyt.toISOString().slice(0, 10)}:${await ipTiiviste(ip, suola)}`;
+}
+export function tietotekstiKuukausiAvain(nyt = new Date()) {
+  return `tietoteksti:k:${nyt.toISOString().slice(0, 7)}`;
+}
+
+/**
+ * Saako tekoäly kirjoittaa uuden tekstin? Järjestys: kehittäjäkoodi → vaaditaanko live-oikeus → katot. Palauttaa saman muotoisen
+ * olion kuin tarkistaRajat ({ ok, syy, viesti }); syy 'live-oikeus', 'paivaraja' tai 'kuukausiraja'.
+ * laji 'tietoteksti' | 'pulu'; oikeus = pyynnöllä on todettu live-oikeus (nyt ei mitään todettavaa, kehittäjäkoodi ohittaa).
+ */
+export function liveLupa({
+  laji = 'pulu', kehittaja = false, vaaditaan = false, oikeus = false, paiva = 0, kuukausi = 0, paivaraja = null, kuukausiraja = null,
+} = {}) {
+  if (kehittaja) return { ok: true, syy: null, viesti: null };
+  if (vaaditaan && !oikeus) {
+    return {
+      ok: false,
+      syy: 'live-oikeus',
+      viesti: laji === 'tietoteksti'
+        ? 'Uusia tekstejä kirjoitetaan vain pelin täysversiossa.'
+        : 'Vapaat kysymykset Livialle kuuluvat pelin täysversioon.',
+    };
+  }
+  const katto = LIVE_KATOT[laji] ?? LIVE_KATOT.pulu;
+  const pr = paivaraja ?? katto.paiva, kr = kuukausiraja ?? katto.kuukausi;
+  if (laji !== 'tietoteksti') return tarkistaRajat({ paiva, kuukausi, paivaraja: pr, kuukausiraja: kr });
+  if (kr > 0 && kuukausi >= kr) return { ok: false, syy: 'kuukausiraja', viesti: 'Tämän kuukauden uudet tekstit on kirjoitettu.' };
+  if (pr > 0 && paiva >= pr) return { ok: false, syy: 'paivaraja', viesti: 'Päivän uudet tekstit on kirjoitettu.' };
+  return { ok: true, syy: null, viesti: null };
+}
+
 /**
  * Onko pyynnön origin sallittu?
  *
