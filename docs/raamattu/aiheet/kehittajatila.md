@@ -13,3 +13,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Laiteajot käyttävät suoria aloituksia (kortti testit 10).
+- Uuden säätimen avain lisätään ylimmäksi tiedostoon Assets/Matkakirja/UI/Resources/uusimmat-saatimet.txt (sääntö 4; NUI e76ea5978). [P-261204-15]
