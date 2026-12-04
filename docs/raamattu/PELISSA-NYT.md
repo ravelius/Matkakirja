@@ -86,6 +86,8 @@
 | Maa kaukaa samanvärinen kuin läheltä: nurmi vihreä, hiekka ja puiston käytävät jo karttakuvassa | PÄÄLLÄ | karttakuvan pintavärit aidon maan vakioista ja sama luokittelu (MaanPinnat.KarttaVari, ElavaTyyli.cs; tyyli e27; Pariisin paketti e27) | – | 03ec2f222b | VS | maa |
 | Katu reunakivestä reunakiveen, Pariisissa ajorata, risteykset ja käytävä yhdestä katuasettelusta | PÄÄLLÄ | laji29: Pariisi YMP1:n asettelusta, KAT2 lasketulla puolileveydellä; muut OSM-leveyksistä | valo maa 0\|1, oletus 1 | 0f08707a00 | KS | maa, katunauhat |
 | Laattojen reunahelmat peittävät raot tasatullakin maalla | PÄÄLLÄ | helmat laatan luonnissa (UV2.z), varjostin laskee alakärjen viimeisenä; PallonHelmat.cs, Helmat.hlsl | ei kytkintä | 21e562f4bc | NS | helmat |
+| Kadun pienet merkit: paikkaukset, saumat, kannet ja ritilät; neliöpaikka vain kaivonkannen ympärillä | PÄÄLLÄ | maan-pienet-merkit.json + maakannet-pariisi.json (Maamerkinnat.PienetSaannot) | maa merkinnat paikat 0 | ea34556bcf | KS | maa |
+| Maa ja autojen renkaat tarkalla paikalla myös mäessä; kaikki osat rinteen reiässä piirretyn maan tasalla | PÄÄLLÄ | MaanPinta.Hae antaa reiässä piirretyn ruudukon korkeuden kaikille (MaanPinta.cs r. 137) | – | ea34556bcf | NS, KS | maan-korkeus |
 
 ## Talot ja julkisivut
 
@@ -244,6 +246,7 @@
 | Siltojen lyhdyt kaiteen vieressä katulyhdyn kokoisina | PÄÄLLÄ | Yksi sääntö: jalka kaiteen vieressä jalkakäytävällä, korkeus ≤ 5,2 m (arkki skaalataan); SiltaLahiOsat.cs SillanLyhdynZ | – | 5da866266e | LAV | sillat |
 | Pont Neuf ja Alexandre III omina malleina: asfalttikansi, pää jatkuu kadulle, lyhdyt kirjastosta | PÄÄLLÄ | OhjelmaKohdeGeometria.cs; lasku kortin siltojen kaavalla (OmanLaskunAsemat); paikka pariisi.json omamalli | – | f55af044be | KS | sillat |
 | Iéna, Invalides, Alma, Austerlitz, Bercy, Mirabeau ja Debilly siltakortin malleina | PÄÄLLÄ | KeskustanSillat kortista; generoitu ohitetaan (GeneroidutSillat.Jasenna) | – | 167358165d | KS | sillat |
+| Siltojen kaide erottuu, kannella kaistaviivat (myös bussi-/pyöräkaistan rajalla), kaide päättyy pylvääseen | PÄÄLLÄ | viivat kaistadatasta ja ajoalueen reunasta (tee_ymparisto.sillan_reunaviivat), OhjelmaKohdeSillat.cs | – | ea34556bcf | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -261,7 +264,7 @@
 | Kahvilaterassit, aurinkovarjot, lasiseinät, vihreät jäteastiat | PÄÄLLÄ | Koodit 12 KahvilaTerassi (tuolit vastakkain tai kolme), 50 TerassiVarjo, 47 TerassiLasiseina, 49 Jateastia; pariisi.json | kalusteet, oletus 1 | 224.211; varjot ja astiat 224.244; lasi 224.245 | KS, LAV, NUI | kalusteet |
 | Wallace-lähteet, postilaatikot, bussikatokset ja -pysäkit, roska-astiat, bukinistit | PÄÄLLÄ | Koodit 10/1, 13, 14, 29, 22, 27 (pariisi.json); tiheyssääntö lisää puuttuvia (roska-astia 20–30 m, bukinisti 14 m) | kalusteet, oletus 1 | 224.211 (lajeittain TARKISTAMATTA) | KS, LAV | kalusteet |
 | Pyöräasemat, apteekin ristit, latauspylväät, historia- ja opastekilvet, seinäkellot, puun kuopat | PÄÄLLÄ | Koodit 36, 41, 42, 43, 44, 45 ja ApteekinRisti kortista (pariisi.json) | kalusteet, oletus 1 | 224.240 (pyörät, ristit); kellot 224.245; muut TARKISTAMATTA | KS, LAV | kalusteet |
-| Suihkulähteet (pieni tai iso, vesi nousee ja laskee) | PÄÄLLÄ | Paketin pisteet (Pariisi 689) L1-osista, koko YMP1-aineistosta; Linssit/Unity/KartanElama.Suihkut.cs r. 1–9 | ui kartanelama suihkut 1\|0, oletus 1 (Piirtoluokat.cs r. 132) | TARKISTAMATTA | NUI, LAV, KS | lahikeha |
+| Suihkulähteet (pieni tai iso, vesi nousee ja laskee) | PÄÄLLÄ | YMP1-pisteet (Pariisi 689); valinta suuntarajalla kuten muilla osilla (KartanElama.Suihkut.cs) | ui kartanelama suihkut 1\|0, oletus 1 | ea34556bcf | NUI, LAV, KS | lahikeha |
 | Patsaat (seisova, ratsastaja, rintakuva) ja ulkoportaat | PÄÄLLÄ | patsaat YMP1-pisteistä, muunnelma tyypistä; portaat porraskatuina (Porraskatu.cs) | ui kartanelama patsaat/portaat, oletus 1 | eab2fcd656 | NUI, LAV, KS | lahikeha |
 | Pollarit suojateiden pielissä, yksisuuntaisen kadun merkit, kadunnimikyltit kulmissa (ilman tekstiä) | PÄÄLLÄ | Sääntöosat katunauhoista taustatehtävänä; KartanElama.Saannot.cs r. 1–12 | ui kartanelama saannot, oletus 1 KOKEILUVERSIO (r. 33) | TARKISTAMATTA | PK, KS | kalusteet |
 | Katulyhdyt pyörätien vieressä, eivät pyörätien päällä | PÄÄLLÄ | Tolpat siirretään pyörätien reunaviivojen ulkopuolelle paketin paistossa (pyoratie_tolpat.py), laskuri PyoratieTolpat.cs; sha 1f85311660 junassa | – | 224.266 | KS | kalusteet, katunauhat |
