@@ -524,6 +524,7 @@
 | Kaupungin yllä veto ja kahden sormen kierto pitävät alun kohdan sormen alla, myös kallistettuna | PÄÄLLÄ | ankkuri eleen alusta, Panorointi.AnkkuriSiirto; PalloKierto.cs | ohjain.json kartta.Ele.VetoAnkkuri 1 | e3a1dc73e6 | NUI | lento-ohjaus |
 | Kadunnimet ja kaupunginosien nimet pois läheltä kaupungin yllä | PÄÄLLÄ | pallotasolta 15 kytkimistä riippumatta; kylät ja kohteet jäävät (NimiLahiraja.cs) | ui kerros lahiraja 14–18, oletus 15 | 49b7bf76a2 | PK | nimien-rajaus |
 | Nähtävyyden nimikyltti katon yllä | PÄÄLLÄ | lähellä (≤ 1 200 m) ja ruudun keskellä, enintään 4, pito 0,3 s, vaihto 25 % / 0,5 s; säädin kyltit.nahtavyydet | kaikki | 116509166e | NUI | nahtavyyksien-nimikyltit |
+| Selvitetyillä kohteilla pieni nimikyltti katolla lähellä ja ruudun keskellä; kyltistä tarkistettu kortti ilman verkkoa | PÄÄLLÄ | lento 350 m, enintään 2/4; kävellen 80 m ja näkölinja (MalliKyltit.cs); Pariisi | kyltit.selvitetyt 0\|1, oletus 1 | 85b77768db | NUI | kohdetiedot |
 
 ## Käyttöliittymä
 
