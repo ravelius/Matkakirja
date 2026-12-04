@@ -401,7 +401,7 @@
 | Lähipuut verkkopuina kävellessä (oikea koko) | PÄÄLLÄ | Puukoneen lajimallit NS4:n mitoin, piiri lajeittain, kehän reunalla korttipuu; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | 4e96a566d6 | NUI | lahikeha, puukone |
 | Pensasaidat ja ruukkupuut lehtinä | PÄÄLLÄ | Pensasaidat puksipuuna 60 m:n sisällä (vanha laatikko pois 50 m), ruukkupuun latvus puksipuuna; KartanElama.Puukone.cs | ui kartanelama puukone 1\|0, oletus 1 | 4e96a566d6 | NUI | puukone |
 | Kaukopuut lajeittain (yli 150 m) | PÄÄLLÄ | Kartan korttipuu Puukoneen lajista: vaippa, lehtiarkin oksakortti, lajin väri, runko ja PkTuuli; lähipuiden syvyys vain väripassista; KartanElama.PuukoneKauko.cs | ui kartanelama puukone 1\|0, oletus 1 | bffe591f0 | NUI | puukone |
-| Ruohotupsut nurmella kävellessä | PÄÄLLÄ | KartanElama.Ruoho.cs + Ruoho.shader; harvenee (r_f/r)³ ulkosäteelle 3 × säde (12/24/36 m), reuna hiipuu; iPhone ei | ruoho kauko 1\|0, oletus 1 | 59e29fdc79 | NUI | ruoho |
+| Ruohotupsut nurmella kävellessä | PÄÄLLÄ | KartanElama.Ruoho.cs + Ruoho.shader; harvenee (r_f/r)³ ulkosäteelle 3 × säde (12/24/36 m), kaukotilassa reuna hiipuu vain viimeisellä 20 %:lla ja tupsut korkeampina; iPhone ei | ruoho kauko 1\|0, oletus 1 | f7a25f2746 | NUI | ruoho |
 | Kukkapenkit kasveina | PÄÄLLÄ | YMP1-istutusten kasvit kävelijän maassa, puksipuu ≥ 12 m² ja reiän reunalla, kasvit + puut ≤ kolmioraja; KartanElama.Istutukset.cs | ui kartanelama puukone istutus-1\|istutus-0, oletus 1 | 5de47a11a | NUI | puukone |
 | Puistojen leikatut puurivit | PÄÄLLÄ | Ruudukkopuut leikattuina; kadun varsi ja keskikaista vapaina, sukulistaa ei vaadita; PuuHoito.cs, KartanElama.PuuHoito.cs | ui kartanelama puukone hoito-1\|hoito-0, oletus 1 | 5de47a11a | NUI | puukone |
 | Pariisin puulajit lajikorteista | PÄÄLLÄ | 24 lajikorttia (15 uutta, 22 sukua + paju), rantapuu kupu; puut/lajit/, PuukoneKirjasto.cs, Lehtiarkki.cs | ui kartanelama puukone 1\|0, oletus 1 | 92936460e | NUI | puukone |
@@ -414,6 +414,7 @@
 | Puiden latvukset umpeen, ei aukkoja kävellen eikä lennossa | PÄÄLLÄ | Sisäosa ei aukea, pinta pitää siluetin: KaupunkiPuu.shader PuuUmpiNosto, PuukoneYhteinen.hlsl PkUmpiTaytto | valo lehtisyvyys umpi 0\|1, oletus 1 | ce3952aa35 | NUI | puukone |
 | Lähipuut vaihtuvat kaukopuiksi pehmeästi myös tiheässä puistossa | PÄÄLLÄ | Vaihtovyö rajatun piirin reunalla: PuukoneJako.RajattuVyo, KaupunkiPuu.shader _PuuKehaKartio | valo lehtisyvyys liuku 0\|1\|2, oletus 1 | 98da8482cc | NUI | puukone, lahikeha |
 | Latvusten raot lehtien värillä: ei mustaa kohtaa puun keskellä (myös iso iPad) | PÄÄLLÄ | umpitäytön rako saa lajin valosävyn tai lehtien keskivärin; KorttiSujuvuus.UmpiVari/UmpiRaonVari, KaupunkiPuu.shader, PuukoneYhteinen.hlsl | valo lehtisyvyys umpi 1\|0, oletus 1 | 456327c058 | NUI | puukone |
+| Puusto ohenee talon katon ympärillä pehmeästi | PÄÄLLÄ | 3 m:n kaistalla osuus 1 − d/3 pois, puun indeksistä (TaloPohjaRuudukko.ReunaltaPois, LaskeTalot) | – | a3c20a587e | NUI | puukone |
 
 ## Kävely ja kamera
 
@@ -554,3 +555,4 @@
 | Kohteen tietokortti | PÄÄLLÄ | lyhyt teksti ja lisätieto yhdessä heti ilman nappia, tekoälymerkintä ja lähderivi; uusi teksti live-oikeudella (palvelin liveLupa, katot 20/vrk ja 2 000/kk) | ui tietokortti live 0\|1, oletus kaikilla | 7ce97addd0 + palvelin 00911fa6e6 | PK | live-oikeus |
 | Kehittäjän säätimet etusivulla, säätötila | PÄÄLLÄ kehittäjällä | valikon alin: Säätimet ja 4 uusinta (uusimmat-saatimet.txt); napautus: UI pois, veto, Peruuta/OK (Saatotila) | kehittäjätila | e76ea5978c | NUI | kehittajan-saatimet |
 | Koealueen kehitysmittari (taso, kolmiot, kuvaa/s) vasemmassa alakulmassa | KYTKIN | QA:n lappu Bd Saint-Germainin koealueella vain kytkimellä; päätös LahiTaloKoeSaanto.MittariNakyy, lappu UI/Koemittari.cs Paivita | ui koemittari 1\|0\|tila, oletus 0 | eb87fc5282 | NR | talojen-tyyliperheet |
+| Aloitusjulisteen otsikko näkyy kaikilla laitteilla sovelluksen omalla fontilla (EB Garamond SemiBold) | PÄÄLLÄ | sovelluksen TTF + piirretyn rivin vartija varafonttiin (UI/Kirjasimet.cs JulisteVartija, Aloitusnakyma.cs) | ei kytkintä | 38aebcf91e | NUI | kirjasimet |
