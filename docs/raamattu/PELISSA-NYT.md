@@ -139,6 +139,8 @@
 | Liikkeiden puitteet ja ovet pysyvät terävinä heijastuksen valmistuttua | PÄÄLLÄ | maalattu puite, sokkeli, ovi ja markiisi eivät saa lasin heijastusta, vain lasiruudut (Julkisivu.hlsl r. 414–428) | heijastus 0\|1\|tila, oletus 1 | 10a7361964 | VS | katuheijastus |
 | Sateella katot ja seinät tummuvat ja kiiltävät, kaukotalot samoin, katu märkä ja lätäköitä, kalusteet ja autot märkiä | KYTKIN | yhteinen märkyys SaaMarkyys.hlsl r. 35 neljässä varjostimessa | vain LIVE-sää tai sääkomento, oletus kuiva | 79863506be | VS | saan-markyys |
 | Kulmatalon katusivu ja harja pääkadun mukaan | PÄÄLLÄ | KatuSivu = pienin etäisyys + katuluokan sakko (LaatikkoTalot.KatuSakkoM: minor 12 m, service/track 30 m); laattarivi kulmataloja N (katusivu vaihtui M) | – (aina) | 5c24f2f0a2 | VS | talojen-tyyliperheet |
+| Pariisissa ei kahta taloa samassa paikassa | KYTKIN | leivonta karsii päällekkäiset pohjat (paallekkaiset_pohjat.py tee_palat.py:n lisaa()-silmukan jälkeen), talopaketti v45 ämpärissä | osoitin v42 → v45 KK:n tai omistajan sanalla | 32644bda6c | KS | talojen-tyyliperheet |
+| Kaukaiset näkymättömät talot jäävät piirtämättä (kuva sama) | PÄÄLLÄ | lohko pois, kun lähin piste ≥ ulkosäde + 1 m ja varjopassi pois (TaloLohkot.cs r. 215, TaloUlkoKarsinta.cs) | talot.ulkokarsinta 0\|1, oletus 1 | d4f06f515d | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
@@ -304,6 +306,7 @@
 | Kadun osat jättävät kulkutilan jalkakäytävälle ja suojatien päät vapaiksi | PÄÄLLÄ | paketissa kulkuväylä 1,35 m, luiska 1,5 m, lyhdyn sama_vali 8 m; siirto kaistalla ja 1,0 m luiskasta (katu_sijoittelija.py); vain Pariisi | – | 58b6e43e28 | LAV | sijoittelu |
 | Leipomon ulkohyllyllä skannatut croissantit ja patongit | PÄÄLLÄ | leipäkuorma (6 000 / 1 500 kolmiota) hyllyn moduulin päälle, koodileivät pois; KartanElama.ValmisMallit.cs VmPaallaPiirra | ui kartanelama valmismallit 0\|1, oletus 1 | 5acea600d2 | NR | valmismallit |
 | Pariisin katukalusteet reunakiven vieressä | PÄÄLLÄ | Paistossa veto K1:n reunakiveen yhdellä rajalla reunaraja(r) (katu_sijoittelija.py; lyhty ≤ 10 m, penkki ≤ 3 m); pelin täydennys pitää lajin sama_vali | – | 076500771a | LAV, KS | sijoittelu |
+| Katulyhdyt, merkit ja pollarit vähintään metrin päässä julkisivusta | PÄÄLLÄ | paistossa reunakaistan pylväät ≥ 1,0 m talosta, kapealla käytävällä reunakiven puolelle tai pois (katu_sijoittelija.py talosta()) | – | fe5dc0cba3 | LAV | sijoittelu |
 
 ## Ihmiset
 
