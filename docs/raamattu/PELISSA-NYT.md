@@ -240,6 +240,7 @@
 | Sillan pää liittyy katuun ilman kiilaa | PÄÄLLÄ | kortin lasku päättyy rantakadun reunakiveen kannen levyisenä, ajorata liukuu tulokadun leveyteen (sillan_paat_kadulle.py, OhjelmaKohdeSillat.cs AjoPuoliKohdassa) | – | d44556c501 | KS | sillat |
 | Siltojen kaide erottuu, kannella kaistaviivat, kaide päättyy pylvääseen | PÄÄLLÄ | varjonauha kaiteen juurella, viivat kadun kaistadatasta, pylväs laskun kärjessä (OhjelmaKohdeSillat.cs) | – | 9e525a8f54 | KS | sillat |
 | Siltojen lyhdyt kaiteen vieressä katulyhdyn kokoisina | PÄÄLLÄ | Yksi sääntö: jalka kaiteen vieressä jalkakäytävällä, korkeus ≤ 5,2 m (arkki skaalataan); SiltaLahiOsat.cs SillanLyhdynZ | – | 5da866266e | LAV | sillat |
+| Pont Neuf ja Alexandre III omina malleina: asfalttikansi, pää jatkuu kadulle, lyhdyt kirjastosta | PÄÄLLÄ | OhjelmaKohdeGeometria.cs; lasku kortin siltojen kaavalla (OmanLaskunAsemat); paikka pariisi.json omamalli | – | f55af044be | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
