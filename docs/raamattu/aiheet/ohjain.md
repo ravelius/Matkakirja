@@ -10,12 +10,12 @@ SÄÄNNÖT:
 5. Vaihto ohjaimesta kameran omaan liikkeeseen jatkaa sauvan vauhdista. [P-261122-15]
 6. Pelaaja panoroi ja loitontaa vapaasti koko pallolla ja pääsee joka kaupungissa yhtä lähelle; nipistyksen alle 15–20°:n kierto ohitetaan. [R-2.15] [R-6.11] [P-261121-12]
 7. Kartan sauvat ovat Ohjain-napin takana ja palaavat sinne 10 s käyttämättöminä. Nappi näkyy, ei syki. Sauvat rauhalliset, eteen-taakse nopea; kulman säätö käänteinen ja hitaampi. [P-261113-19] [P-261122-8] [P-261122-16]
-8. Kävelyssä hidas sormiveto kääntää näkymää yksi yhteen: sormi pysyy kohteen päällä; vain nopea veto kiihdyttää. [P-261128-6]
+8. Kävelyssä hidas sormiveto kääntää näkymää yksi yhteen: sormi pysyy kohteen päällä; vain nopea veto kiihdyttää. [P-261128-6] [P-261204-20]
 9. Kävelyn vetoalue: ruudun alin 4/15 (noin) toimii sauvana: poikkeama alkupisteestä on suunta ja vauhti (ylös eteen, alas taakse, sivulle sivuttain), ja kävely jatkuu, kunnes sormi nousee; ei vieritä matkaa. Ylempi osa kääntää katsetta, napautus kävelee kohtaan kuten ennen. Vedon aikana rajalla hento katkoviiva, vasemmassa reunassa hennosti teksti katse yläpuolella ja kävely alapuolella; eivät häiritse. [P-261202-2] [P-261130-12] [P-261130-15] [P-261201-11]
 10. Kävelyssä ei kahden sormen nipistystä (zoomausta); kartan ja lennon nipistys ennallaan. [P-261202-5]
 11. Kävelyssä pitkä veto kiihdyttää hölkän kovemmaksi tai juoksuksi; napautuksella paikasta toiseen nopea juoksu. [P-261203-9]
 12. Lennossa kahden sormen kierron keskipiste on sormien välissä: sormien välinen alue pysyy paikallaan ja muu näkymä kiertää sitä. [P-261203-16]
-13. Lennossa kallistus vasemman reunan viivasta (veto ylös/alas); kahden sormen kallistus pois (kaksi sormea = kierto, zoom, siirto). Katse ja veto: pehmennys vain alussa ja hienovarainen, ei kuminauhaa. [P-261204-8]
+13. Lennossa kallistus vasemman reunan viivasta (veto ylös/alas); kahden sormen kallistus pois (kaksi sormea = kierto, zoom, siirto). Katse ja veto: pehmennys vain alussa ja hienovarainen, ei kuminauhaa. [P-261204-8] [P-261204-20]
 
 EI VIKA:
 - Sauvan päästön jälkeen kuva liukuu hetken ja pysähtyy pehmeästi.
