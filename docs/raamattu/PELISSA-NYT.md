@@ -140,6 +140,7 @@
 | Sateella katot ja seinät tummuvat ja kiiltävät, kaukotalot samoin, katu märkä ja lätäköitä, kalusteet ja autot märkiä | KYTKIN | yhteinen märkyys SaaMarkyys.hlsl r. 35 neljässä varjostimessa | vain LIVE-sää tai sääkomento, oletus kuiva | 79863506be | VS | saan-markyys |
 | Kulmatalon katusivu ja harja pääkadun mukaan | PÄÄLLÄ | KatuSivu = pienin etäisyys + katuluokan sakko (LaatikkoTalot.KatuSakkoM: minor 12 m, service/track 30 m); laattarivi kulmataloja N (katusivu vaihtui M) | – (aina) | 5c24f2f0a2 | VS | talojen-tyyliperheet |
 | Pariisissa ei kahta taloa samassa paikassa | KYTKIN | leivonta karsii päällekkäiset pohjat (paallekkaiset_pohjat.py tee_palat.py:n lisaa()-silmukan jälkeen), talopaketti v45 ämpärissä | osoitin v42 → v45 KK:n tai omistajan sanalla | 32644bda6c | KS | talojen-tyyliperheet |
+| Kaukaiset näkymättömät talot jäävät piirtämättä (kuva sama) | PÄÄLLÄ | lohko pois, kun lähin piste ≥ ulkosäde + 1 m ja varjopassi pois (TaloLohkot.cs r. 215, TaloUlkoKarsinta.cs) | talot.ulkokarsinta 0\|1, oletus 1 | d4f06f515d | VS | talojen-tyyliperheet |
 
 ## Nähtävyydet
 
