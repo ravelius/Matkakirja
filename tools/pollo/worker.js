@@ -36,6 +36,7 @@ import {
   korttiAvain, tekstiAvain, linkitaWikidata, haeEntiteetti, korjausPalaute, korttiFaktat, wikiLahde, pulunViesti, TIETOKORTTI_TTL_S, KARTAN_TIETOKORTTI_KEHOTE,
   tarkistaTeksti, EI_LAHDETTA, kohdeTyyppi, osaAvain, JOHDANTO_KEHOTE, LISAA_KEHOTE, lisaaViesti, tarkistaJohdanto, tarkistaLisaa, hylkayksenVakavuus,
   KYSYMYS_KEHOTE, kysymysViesti, tarkistaKysymykset, kelvollisetKysymykset, vaihdaKysymykset, jasennaLisaa, siistiLisaa, siivoaMeta,
+  TIETOTEKSTI_TURVAPROFIILI,
 } from './tietokortti.js';
 import {
   KOHTEET_KEHOTE, kohteidenViesti, jasennaKohteet, kohdeAvain, paivaUtc, eilenUtc, MAAILMAN_SUOSIKKEJA, maailmanSuosikitAvain, neutraalitKohteet, lyhytAlarivi, jerusalemissa, ilmanMaanNimea,
@@ -86,6 +87,11 @@ import {
   lueLuku,
   luoJatkoSuodatin,
   paivaAvain,
+  liveLupa as liveLupaPaatos,
+  LIVE_KATOT,
+  LIVE_OIKEUS_VAADITAAN,
+  tietotekstiPaivaAvain,
+  tietotekstiKuukausiAvain,
   poimiEhdotukset,
   poimiJatkot,
   siivoaTaustatieto,
@@ -3851,6 +3857,49 @@ async function tietoRajaYlittyy(pyynto, env, ctx) {
   return false;
 }
 
+/**
+ * LIVE-OIKEUS (KK:N PÄÄTÖS 4.12.2026 klo 09.5x, rajat.js liveLupa): yksi lupa uudelle tekoälytekstille. Kutsujat: hoidaTietotekstiOsa
+ * (vain kun tekstiä ei ole tallessa) ja Pulun vapaa vastaus. Järjestys kehittäjäkoodi → vaaditaanko live-oikeus (env
+ * LIVE_OIKEUS_VAADITAAN = "1", oletus pois) → katot (LIVE_KATOT). Palauttaa { ok, syy, viesti, pAvain, kAvain }; laskurit kasvattaa
+ * kutsuja (Pulu ennallaan, tietoteksti tietotekstiLaskuri).
+ */
+async function liveLupa(pyynto, env, laji) {
+  const kv = env.POLLO_KV ?? null, nyt = new Date(), ip = pyynto.headers.get('cf-connecting-ip');
+  const katto = LIVE_KATOT[laji] ?? LIVE_KATOT.pulu;
+  const tieto = laji === 'tietoteksti';
+  const pAvain = tieto ? await tietotekstiPaivaAvain(ip, nyt, env.IP_SUOLA) : await paivaAvain(ip, nyt, env.IP_SUOLA);
+  const kAvain = tieto ? tietotekstiKuukausiAvain(nyt) : kuukausiAvain(nyt);
+  const kehittaja = kehittajaOhitus(pyynto, env);
+  const paatos = liveLupaPaatos({
+    laji, kehittaja, vaaditaan: String(env[LIVE_OIKEUS_VAADITAAN] ?? '') === '1', oikeus: false,
+    paiva: kehittaja || testitunnusOhitus(pyynto, env) ? 0 : await lueLaskuri(kv, pAvain),
+    kuukausi: kehittaja ? 0 : await lueHarvaLaskuri(kv, kAvain),
+    paivaraja: lueLuku(env[katto.envPaiva], katto.paiva),
+    kuukausiraja: lueLuku(env[katto.envKuukausi], katto.kuukausi),
+  });
+  return { ...paatos, pAvain, kAvain };
+}
+
+/** Tekoälyn lennossa kirjoittama teksti ei ole ihmisen tarkistama (tehtävä M2): peli näyttää merkinnän, kun tämä on epätosi. */
+const TEKSTI_TARKISTETTU = false;
+/** "Lähdettä ei ole" muistetaan 30 päivää (tehtävä M6): ei uutta lähdehakua eikä mallikutsua. */
+const EI_LAHDETTA_TTL_S = 30 * 24 * 3600;
+/** Jaettu tietoteksti kirjoitetaan jaetulla turvaprofiililla (JAETTU_TURVAPROFIILI): kehotteessa on alaikäisten turvaosio. */
+function tietotekstiTurvallinen(kehote) {
+  return TIETOTEKSTI_TURVAPROFIILI === JAETTU_TURVAPROFIILI && String(kehote ?? '').includes(ALAIKAISTEN_TURVAOSIO);
+}
+
+/** Uuden tietotekstin laskurit (yksi uusi kohde = johdanto; kehittäjä ei kuluta, testitunnus vain kuukausikattoa). */
+function tietotekstiLaskuri(pyynto, env, lupa, ctx) {
+  if (kehittajaOhitus(pyynto, env)) return;
+  const kv = env.POLLO_KV ?? null;
+  const kirjoitukset = Promise.all([
+    testitunnusOhitus(pyynto, env) ? null : kasvataLaskuri(kv, lupa.pAvain, 36 * 3600),
+    kasvataHarvaLaskuri(kv, lupa.kAvain, 60 * 60 * 24 * 40, 1, { kynnys: 20 }),
+  ]);
+  if (ctx?.waitUntil) ctx.waitUntil(kirjoitukset); else return kirjoitukset;
+}
+
 /** Kortin faktat R2:sta tai Wikidatasta: { kortti } tai { virhe }. */
 async function tietokorttiFaktat(pyynto, env, paikka, ctx) {
   const avain = korttiAvain(paikka);
@@ -4061,18 +4110,33 @@ async function hoidaTietotekstiOsa(pyynto, env, kors, runko, ctx) {
   const avain = osaAvain(tunnus, 'fi', osa);
   const lahdeRiviTalletettu = kortti.lahdeRivi ?? null;
   const valmis = await pysyvaLue(env.PUHE_R2, avain);
-  if (valmis) return valmisStriimi(kors, { vastaus: valmis, valmiina: true, lahde: lahdeRiviTalletettu, osa });
+  // Tallessa oleva teksti palautetaan aina: ei lupaa eikä kattoa (KK 4.12.). tarkistettu: ihmisen tarkistama (nyt aina epätosi).
+  if (valmis) return valmisStriimi(kors, { vastaus: valmis, valmiina: true, lahde: lahdeRiviTalletettu, osa, tarkistettu: TEKSTI_TARKISTETTU });
+  // Pelin live-oikeus (LiveOikeus.cs): ilman sitä peli pyytää vain tallessa olevaa tekstiä (live: false).
+  if (runko.live === false) {
+    return vastaa({ virhe: 'live-oikeus', syy: 'live-oikeus', viesti: 'Uusia tekstejä kirjoitetaan vain pelin täysversiossa.' }, { status: 403, ...kors });
+  }
   // Sama lähde kuin vanhassa reitissä: koko artikkeli ja englanninkielinen rinnalle (fi-johdannon virheet, KK 27.10.: Windsorin saksit).
   const lahde = await wikiLahde((url, o) => fetch(url, o), kortti.wiki, true);
   const lahdeRivi = !lahde ? 'Wikidata' : lahde.kielet ? `Wikidata, Wikipedia (${lahde.kielet.join(', ')})` : 'Wikidata, Wikipedia';
-  if (!lahde && !kortti.rivit?.length) return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi, osa });
-  let johdanto = '';
-  if (osa === 'lisaa') {
-    johdanto = (await pysyvaLue(env.PUHE_R2, osaAvain(tunnus, 'fi', 'johdanto'))) ?? String(runko.johdanto ?? '').slice(0, 1200);
-    if (johdanto.trim() === EI_LAHDETTA) return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi, osa });
+  // LÄHDETTÄ EI OLE (ei Wikidata-tunnusta eikä artikkelia, tehtävä M6): ei mallikutsua eikä kattoa; tieto muistetaan 30 päivää.
+  if (!lahde && !kortti.rivit?.length) {
+    await pysyvaKirjoita(env.PUHE_R2, avain, EI_LAHDETTA, EI_LAHDETTA_TTL_S);
+    return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi, osa, tarkistettu: TEKSTI_TARKISTETTU });
   }
-  if (await tietoRajaYlittyy(pyynto, env, ctx)) return vastaa({ virhe: 'raja', viesti: 'Päivän uudet tekstit on käytetty.' }, { status: 429, ...kors });
+  let johdanto = '', johdantoTallessa = false;
+  if (osa === 'lisaa') {
+    const talletettu = await pysyvaLue(env.PUHE_R2, osaAvain(tunnus, 'fi', 'johdanto'));
+    johdantoTallessa = talletettu != null;
+    johdanto = talletettu ?? String(runko.johdanto ?? '').slice(0, 1200);
+    if (johdanto.trim() === EI_LAHDETTA) return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi, osa, tarkistettu: TEKSTI_TARKISTETTU });
+  }
+  // LIVE-OIKEUS (KK 4.12.): uusi teksti vain luvalla (liveLupa); kielto samassa muodossa kuin Pulun rajat (syy).
+  const lupa = await liveLupa(pyynto, env, 'tietoteksti');
+  if (!lupa.ok) return vastaa({ virhe: lupa.syy, syy: lupa.syy, viesti: lupa.viesti }, { status: lupa.syy === 'live-oikeus' ? 403 : 429, ...kors });
   if (!env.ANTHROPIC_API_KEY && !env.TIETOTEKSTI_VALITYS) return vastaa({ virhe: 'nukkuu', viesti: 'Pulu nukkuu.' }, { status: 503, ...kors });
+  // Yksi uusi kohde = johdanto; lisätieto kuluttaa vain, jos kohteen johdantoa ei ole tallessa. Laskuri ennen kutsua: keskeytynytkin maksaa.
+  if (osa === 'johdanto' || !johdantoTallessa) await tietotekstiLaskuri(pyynto, env, lupa, ctx);
   const kehote = osa === 'lisaa' ? LISAA_KEHOTE : JOHDANTO_KEHOTE;
   const syote = osa === 'lisaa' ? lisaaViesti(kortti, lahde, johdanto) : pulunViesti(kortti, lahde);
   const tarkista = (x) => (osa === 'lisaa' ? tarkistaLisaa(x, syote, kortti.nimi, johdanto) : tarkistaJohdanto(x, syote, kortti.nimi));
@@ -4134,7 +4198,7 @@ async function hoidaTietotekstiOsa(pyynto, env, kors, runko, ctx) {
       if (osa === 'lisaa') teksti = siistiLisaa(teksti);
       const tarkistus = tarkista(teksti);
       if (virhe) await laheta('virhe', { viesti: virhe });
-      if (striimaa) await laheta('loppu', { vastaus: teksti.trim(), valmiina: false, lahde: lahdeRivi, osa, tarkistus: tarkistus.ok ? 'ok' : tarkistus.syy });
+      if (striimaa) await laheta('loppu', { vastaus: teksti.trim(), valmiina: false, lahde: lahdeRivi, osa, tarkistus: tarkistus.ok ? 'ok' : tarkistus.syy, tarkistettu: TEKSTI_TARKISTETTU });
       console.log(`pollo: tietoteksti ${osa} ${tunnus}: ${tarkistus.ok ? 'hyväksytty' : `hylätty (${tarkistus.syy})`}`);
       let talteen = !virhe && stop === 'end_turn' && tarkistus.ok ? teksti.trim() : null;
       let edellinen = teksti.trim(), syy = tarkistus.syy;
@@ -4198,7 +4262,12 @@ async function hoidaTietotekstiOsa(pyynto, env, kors, runko, ctx) {
       if (!striimaa) {
         // Varaversiosta lähdettä koskevat ilmaukset pois ennen näyttämistä (KK 27.10.); hyväksytyssä niitä ei ole (KIELLETYT).
         await laheta('loppu', { vastaus: talteen ?? siivoaMeta(naytettava?.teksti ?? teksti.trim()), valmiina: false, lahde: lahdeRivi, osa,
-          tarkistus: talteen ? 'ok' : (naytettava?.syy ?? 'hylätty') });
+          tarkistus: talteen ? 'ok' : (naytettava?.syy ?? 'hylätty'), tarkistettu: TEKSTI_TARKISTETTU });
+      }
+      // Jaettu teksti vain jaetulla turvaprofiililla (M8): ilman kehotteen turvaosiota ei tallenneta kaikille.
+      if (talteen && !tietotekstiTurvallinen(kehote)) {
+        console.log(`pollo: tietoteksti ${osa} ${tunnus}: kehotteesta puuttuu turvaosio, ei tallenneta`);
+        talteen = null;
       }
       if (talteen) {
         await pysyvaKirjoita(env.PUHE_R2, avain, talteen, TIETOKORTTI_TTL_S);
@@ -4399,18 +4468,13 @@ export default {
     }
 
     // --- käyttörajat -------------------------------------------------
+    // LIVE-OIKEUS (KK 4.12.2026 klo 09.5x): Pulun vapaa vastaus kysyy saman luvan kuin tietoteksti (liveLupa: kehittäjäkoodi →
+    // vaaditaanko live-oikeus → Pulun katot 30 ja 1 500 omilla laskureillaan, ennallaan).
     const kv = env.POLLO_KV ?? null;
-    const nyt = new Date();
-    const pAvain = await paivaAvain(pyynto.headers.get('cf-connecting-ip'), nyt, env.IP_SUOLA);
-    const kAvain = kuukausiAvain(nyt);
-    const raja = kehittaja ? { ok: true } : tarkistaRajat({
-      paiva: testitunnusOhitus(pyynto, env) ? 0 : await lueLaskuri(kv, pAvain),
-      kuukausi: await lueHarvaLaskuri(kv, kAvain),
-      paivaraja: lueLuku(env.POLLO_PAIVARAJA, PAIVARAJA_OLETUS),
-      kuukausiraja: lueLuku(env.POLLO_KUUKAUSIRAJA, KUUKAUSIRAJA_OLETUS),
-    });
+    const raja = await liveLupa(pyynto, env, 'pulu');
+    const { pAvain, kAvain } = raja;
     if (!raja.ok) {
-      return vastaa({ virhe: raja.syy, viesti: raja.viesti }, { status: 429, ...kors });
+      return vastaa({ virhe: raja.syy, syy: raja.syy, viesti: raja.viesti }, { status: raja.syy === 'live-oikeus' ? 403 : 429, ...kors });
     }
     /*
      * Laskurit kasvavat ennen kutsua: keskeytynytkin kutsu on maksanut.

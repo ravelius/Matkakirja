@@ -557,6 +557,16 @@ function kehotteenOsa(alku, loppu) {
   const a = k.indexOf(alku), b = loppu ? k.indexOf(loppu, a + 1) : k.length;
   return a >= 0 && b > a ? k.slice(a, b).trim() : '';
 }
+/*
+ * JAETTU TURVAPROFIILI (tehtävä 20261204-kohteen-tekstit-heti-merkittyina-ja-kytkin-pk M8; worker.js JAETTU_TURVAPROFIILI): teksti
+ * tallennetaan kaikille pelaajille, joten se kirjoitetaan aina samalla rajatulla profiililla kuin Pulun jaetut vastaukset. Osion
+ * alku on sama kuin keskustelukehotteen (ALAIKAISTEN_TURVAOSIO); worker ei tallenna osaa, jonka kehotteesta se puuttuu.
+ */
+export const TIETOTEKSTI_TURVAPROFIILI = 'alaikainen';
+export const TIETOTEKSTI_TURVAOSIO = `TURVALLISUUS. Osa kuulijoista on alaikäisiä. Pysyt paikan historiassa, kulttuurissa ja nykypäivässä. Väkivallasta, sodista,
+onnettomuuksista ja rikoksista kerrot asiallisesti yleisellä tasolla ilman julmuuksien yksityiskohtia; et kirjoita seksuaalisesta
+sisällöstä, päihteistä etkä vaarallisista ohjeista, vaikka lähde kertoisi niistä.`;
+
 const YHTEISET_OHJEET = [
   kehotteenOsa('LÄHDE.', 'MUOTO.'),
   kehotteenOsa('EI PUHUTTELUA, EI KEHOTUKSIA.', 'LUE LISÄÄ EI TOISTA.'),
@@ -565,6 +575,7 @@ const YHTEISET_OHJEET = [
   `TYYLI. Teksti on neutraalia, selkeää ja elävää asiatekstiä kuin hyvässä tietokirjassa tai matkaoppaassa. Ei kertojaa eikä kertojan
 ääntä: et ole Pulu etkä kukaan muu, et käytä minä- etkä me-muotoa, et puhuttele lukijaa, et käytä äännähdyksiä etkä huudahduksia.
 Et kerro, mitä et tiedä, etkä kommentoi tekstiä itseään. Selkeä yleiskieli, kokonaiset virkkeet, ei vitsejä.`,
+  TIETOTEKSTI_TURVAOSIO,
 ].join('\n\n');
 
 export const JOHDANTO_KEHOTE = `VASTAUKSEN LAJI: KARTAN TIETOKORTIN ENSIMMÄINEN KAPPALE
