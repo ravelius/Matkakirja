@@ -4,7 +4,7 @@
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
-| Talojen varjot kadulla kävellessä | PÄÄLLÄ | oma syvyyskartta auringosta, 100 m (tasot 3–4 200 m); luetaan vain kartan sisällä, hypyn jälkeen kattamaton pois (KatuVarjoSaanto.Kattaa) | valo katuvarjo kartta, oletus 1 | 6fb858e937 | VS | kaupungin-valo |
+| Talojen varjot kadulla kävellessä | PÄÄLLÄ | oma syvyyskartta auringosta, 100 m (tasot 3–4 200 m); luetaan vain kartan sisällä (reuna 1 m, KatuVarjoSaanto.Kattavuus 0,49), hypyn jälkeen kattamaton pois (KatuVarjoSaanto.Kattaa) | valo katuvarjo kartta, oletus 1 | d3ac84299f | VS | kaupungin-valo |
 | Kadun varjon pituus auringon korkeudesta | PÄÄLLÄ | varjon pituus auringon korkeuden kotangentista (Kosketusvarjot.cs r. 34 KatuPitka) | valo katuvarjo pitka 0\|1, oletus 1 | 224.250 | VS | kaupungin-valo |
 | Taivaan valo seinillä: kapean kadun alakerrat tummempia, aurinkoinen katu lämmittää varjon puolta | PÄÄLLÄ | talojen korkeuskartta ylhäältä 256², 160 m, luetaan kärjessä, loppuu 38 m:ssä (KatuVarjoKartta.cs r. 9–10, 36) | … kartta taivas-0\|taivas-1, oletus 1 | 224.258 | VS | kaupungin-valo |
 | Seinän juuren ja räystään alustan tummennus | PÄÄLLÄ | maalatulla seinällä TaloKerros.shader LiitosTummennus, vain kävellen (KuvaSaadotRivitVS.cs r. 24–32) | kuva-oletukset.json kavely.liitostummennus 0.6 (koodin oletus 0) | TARKISTAMATTA | VS | kaupungin-valo |
@@ -59,6 +59,7 @@
 | Kuvan laatu laitetasoittain ja valinta Kuvan laatu | PÄÄLLÄ | 4 tasoa yhdestä taulusta Kartta/Resources/laatutasot.json (LaatuTaulu.cs); Mac kävely 1,0 TAA | päävalikko Kuvan laatu, oletus Automaattinen | 17db8afa3 | NS | laatutasot |
 | Sade, lumi ja sumu myös ilman opasta | PÄÄLLÄ | ☾-sää yhdellä ajolla, opas samalla; alle 12 km; selkeällä ei ajoa (SaaAjo.cs r. 37) | ui opasvalikko aika sade, oletus Pois | 1412536f4e | NS | saan-markyys |
 | Kohtauksen vanha filmi: mustavalko, rae, värivirhe | KYTKIN | KarttaFilmin samassa passissa Vanha-voima; data J1 "lasipyramidia" 1, J6 "nyt" 0 (PinnausKohtaus case vanha) | kohtaus.vanha 0\|1 oletus 0; vanha.* | 50b904c9f3 | VS | karttafilmi |
+| Sää vain nostossa: Tuileries'n rauniot pilvisenä, paluu sanassa "nyt" | PÄÄLLÄ | kohde saa:TILA → Saatila.PyydaTunnelma; peli PeliSaa ilman LIVEä | tuileries.json | b2a6a00cc8 | NS | saan-markyys |
 
 ## Maa ja kadun pinta
 
@@ -352,6 +353,9 @@
 | Pysäköidyt autot tulevat kuvaan heti toisella käynnillä; kävellessä lähikaistojen autot heräävät muutamassa ruudussa nykimättä | PÄÄLLÄ | lasku levylle (avain lähteestä ja buildGUIDista), adoptio 24 kaistaa kutsua kohden (PysakoidytLevy.cs, AutoLiike.cs) | – | 13f621ace9 | PK | autot |
 | Autojen liike taustasäikeessä (ei näkyvää muutosta) | KYTKIN | askel taustasäikeessä, pääsäie jättää syötteen ja lukee tilannekuvan vaihtopuskurista, AutoTausta.cs | autot saie 0/1, oletus 0 | 97c23ae2fc | PK | autot, vaihtopuskuri |
 | Koodiautojen osat ja kolojen varjo | PÄÄLLÄ | Yhteiset osat AutoOsat.cs (3 vannetyyppiä, umpiot, peili, säleikkö, kilpi), luokat kärjen alfassa, leivottu varjo taustalla | – | e749d002a7 | PK | autot |
+| Automaali: terävä lakka, pohjakiilto, metallin sävy kulman mukaan; lennossa taivas maalissa ja lasissa | PÄÄLLÄ | KatuHeijastus.hlsl, ElavaKohde.shader lentohaara 0 näytettä; metalli kortin värin 4. arvo | heijastus hileet1\|hileet0, oletus 0 | 69bae076e5 | VS | katuheijastus |
+| Koodiautojen näyttötaso ja paikan sääntö | PÄÄLLÄ | Lähin auto lajista riippumatta paikalle: valmis malli tai näyttötaso (sisus geometriana, lasi valmiiden aineella), ajavien keskiverkko paikkojen verran | – | 1fbcccb6fb | PK | autot, valmisautot |
+| Koodiautojen muotolinjat ja saumat | PÄÄLLÄ | Kyljessä kova olka- ja helmalinja (kortin linjat), ovien, konepellin ja takaluukun saumat urina, lokasuojan reunus; lähi- ja näyttötasolla, AutoRakentaja.cs UraVali/Linjoille | AutoTarkkuus.Urat, lähellä päällä | 14bb573531 | PK | autot |
 
 ## Puut ja kasvit
 
