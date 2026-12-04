@@ -85,6 +85,7 @@
 | Tarkka maa kauempaa ja lennossa uudemmilla iPadeilla (taso 3–4; ARVIO kunnes mitattu) | PÄÄLLÄ | laatutaulun rivit maa.* (laatutasot-kaupunki.json), ValoKerrokset.MaanRajatTasolle, ElavaMaa.KaytaLaatutaso | laatutaso tehokas 2\|3 | f173f6fa03 | VS | maa |
 | Maa kaukaa samanvärinen kuin läheltä: nurmi vihreä, hiekka ja puiston käytävät jo karttakuvassa | PÄÄLLÄ | karttakuvan pintavärit aidon maan vakioista ja sama luokittelu (MaanPinnat.KarttaVari, ElavaTyyli.cs; tyyli e27; Pariisin paketti e27) | – | 03ec2f222b | VS | maa |
 | Katu reunakivestä reunakiveen, Pariisissa ajorata, risteykset ja käytävä yhdestä katuasettelusta | PÄÄLLÄ | laji29: Pariisi YMP1:n asettelusta, KAT2 lasketulla puolileveydellä; muut OSM-leveyksistä | valo maa 0\|1, oletus 1 | 0f08707a00 | KS | maa, katunauhat |
+| Laattojen reunahelmat peittävät raot tasatullakin maalla | PÄÄLLÄ | helmat laatan luonnissa (UV2.z), varjostin laskee alakärjen viimeisenä; PallonHelmat.cs, Helmat.hlsl | ei kytkintä | 21e562f4bc | NS | helmat |
 
 ## Talot ja julkisivut
 
