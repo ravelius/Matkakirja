@@ -5,7 +5,7 @@ TAVOITE: Noston kuvat ovat oikeita, kerronnan mukana tulevia ja oikeassa paikass
 SÄÄNNÖT:
 1. Nostolla oikeita kuvia, kerronnan aikana kaikissa [P-261117-119]; havainnekuva vain kadonneen pääkuvana, rappeutuneen parina tai selvänä lisänä. [R-2.146] [R-11.16]
 2. Eläinkohteen kuvassa eläin lähikuvassa, tarvittaessa muualta. [R-11.18]
-3. Noston kuvat kartalla kohteen yläpuolella ja takana (kohde alhaalla); palkissa ei pikkukuvaa, vaakassa keskellä. [P-261117-123] [P-261118-14] Animaationostossa pieni kuva oikeassa yläkulmassa (tarinan-kuvat 5). [KK 3.12.2026]
+3. Noston kuvat kartalla kohteen yläpuolella ja takana (kohde alhaalla); palkissa ei pikkukuvaa, vaakassa keskellä. [P-261117-123] [P-261118-14] Animaationostossa pieni kuva oikeassa yläkulmassa (tarinan-kuvat 5). [KK 3.12.2026] [P-261204-37]
 4. Kuvan päällä näkyy ainoastaan kohderakennus, ei muita rakennuksia eikä muuta. [P-261118-24]
 7. Avatussa kortissa ylhäällä vain pääkuva; muut kuvat tekstissä oman jaksonsa kohdalla. Liike ja koko näytöllä: tarinan-kuvat. Kuvan zoomaus alkaa ja päättyy kortissa näkyvän kuvan koosta ja paikasta, ei hyppyä. [P-261123-9] [P-261120-5] [P-261120-10] [P-261122-43] [P-261204-32]
 8. Kuvateksti ja lähderivi näkyvät vain koko näytölle napautetussa kuvassa (avattu nosto, tarinanostot, nähtävyysarkki); Lehden jutut ennallaan. [P-261123-13]
