@@ -247,6 +247,7 @@
 | Pont Neuf ja Alexandre III omina malleina: asfalttikansi, pää jatkuu kadulle, lyhdyt kirjastosta | PÄÄLLÄ | OhjelmaKohdeGeometria.cs; lasku kortin siltojen kaavalla (OmanLaskunAsemat); paikka pariisi.json omamalli | – | f55af044be | KS | sillat |
 | Iéna, Invalides, Alma, Austerlitz, Bercy, Mirabeau ja Debilly siltakortin malleina | PÄÄLLÄ | KeskustanSillat kortista; generoitu ohitetaan (GeneroidutSillat.Jasenna) | – | 167358165d | KS | sillat |
 | Siltojen kaide erottuu, kannella kaistaviivat (myös bussi-/pyöräkaistan rajalla), kaide päättyy pylvääseen | PÄÄLLÄ | viivat kaistadatasta ja ajoalueen reunasta (tee_ymparisto.sillan_reunaviivat), OhjelmaKohdeSillat.cs | – | ea34556bcf | KS | sillat |
+| Generoidun sillan pää rantamuurissa, kansi laskee kadun reunakiveen | PÄÄLLÄ | sillan_maatuki.py: joen väli vesirajaan + 2 m, kärki poikkitien reunakiveen, Kayra uudelleen | – | fd96122b3a | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
