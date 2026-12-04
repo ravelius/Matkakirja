@@ -237,6 +237,7 @@
 | Siltojen lyhdyt kannella kaiteen linjassa (ei vedessä), kaikki keskustan sillat | PÄÄLLÄ | KorttiLukijaLataus kokoaa KeskustanSillat pääsäikeessä; OhjelmaKohdeGeometria.KansiRuudukko vanhenee keskustan taulusta (bbf21946ea) | – | bbf21946ea | LAV | sillat |
 | Ajosillan kansi on katua: asfalttiajorata, kerman jalkakäytävä ja penger katuun (16 keskustan siltaa ja generoidut) | PÄÄLLÄ | sääntö sillan datasta (ajo_puoli > 0, ei rata), OhjelmaKohdeSillat.cs KansiKatuna r. 370; kävelysillat ennallaan | – | d637838ff5 | KS | sillat |
 | Sillan pää liittyy katuun ilman kiilaa | PÄÄLLÄ | kortin lasku päättyy rantakadun reunakiveen kannen levyisenä, ajorata liukuu tulokadun leveyteen (sillan_paat_kadulle.py, OhjelmaKohdeSillat.cs AjoPuoliKohdassa) | – | d44556c501 | KS | sillat |
+| Siltojen kaide erottuu, kannella kaistaviivat, kaide päättyy pylvääseen | PÄÄLLÄ | varjonauha kaiteen juurella, viivat kadun kaistadatasta, pylväs laskun kärjessä (OhjelmaKohdeSillat.cs) | – | 9e525a8f54 | KS | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
