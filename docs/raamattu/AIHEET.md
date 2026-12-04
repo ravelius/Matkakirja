@@ -60,7 +60,7 @@ Aiheita 60 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | noston-kuvat | Noston kuvat | NUI | 2.7 kt | 3.12.2026 |
 | ohjain | Ohjain | PK | 3.0 kt | 4.12.2026 |
 | referenssit | Referenssit | SK | 2.6 kt | 30.11.2026 |
-| kehittajatila | Kehittäjä- ja testaajatila | NS | 0.9 kt | 24.11.2026 |
+| kehittajatila | Kehittäjä- ja testaajatila | NS | 1.2 kt | 24.11.2026 |
 | kadun-ihmiset | Kadun ihmiset | NUI | 2.3 kt | 29.11.2026 |
 | roolin-paatosvalta | Roolin päätösvalta | KK | 1.6 kt | 27.11.2026 |
 | tarinan-kuvat | Tarinan kuvat | NUI | 1.3 kt | 3.12.2026 |
