@@ -497,6 +497,7 @@
 | Kuumailmapallossa vain kori vaihtaa väriä, kohde näkyy omissa väreissään | PÄÄLLÄ | pallon filmi ilman sävyä (valot ja varjot neutraalit), kori sävyttyy omilla arvoillaan (KaupunkiFilmiArvot.cs, PalloKori.cs) | – | 03fa0a55a2 | VS | – |
 | Pariisin esittelylento päättyy ilmaan palatsin paikan ylle; kysymys, Kyllä avaa noston (korvaa "Pariisin esittelylento päättyy …") | PÄÄLLÄ | kohtaus IlmanSyntya, KohtausMaassa.LaskuMaahan | ui kaupunginsynty lasku, oletus pois | 1efe3bdd16 | PK | kohtaus-maassa |
 | Kahden sormen kierto kaupunkinäkymässä kiertää sormien välistä kohtaa | PÄÄLLÄ | Sormien alla ollut maa palautetaan paikalleen joka kierron askeleessa (myös pehmennys ja häntä); PalloKierto.KierraPisteenYmpari | – | 193d1f084b | NUI | lento-ohjaus |
+| Kaupungin yllä sormiveto lähtee pehmeästi liikkeelle (kallistettuna pehmeämmin), sitten 1:1 ankkurilla | PÄÄLLÄ | alun ikkuna 0,30 s, kallistettuna 0,60 s; KartanElePehmennys.AlkuIkkunaS | kuva kartta.vetoalku 6 | 9fc089eb2f | NUI | lento-ohjaus |
 
 ## Kartta
 
