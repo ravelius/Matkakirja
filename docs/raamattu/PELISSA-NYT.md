@@ -459,6 +459,7 @@
 | Kävelyn piirtokoko joustaa raskaissa kohdissa | KYTKIN | GPU-aika portaittain 0,55→0,41, pito 8 s; paikallaan ja lennossa 0,55; PiirtokokoVahti.cs | kavely.piirtokoko, oletus 0 | 2b6cf24661 | NS | piirtokoko |
 | Yläosan sormiveto kääntää katsetta kuin sauva, ei jälkiliukua | PÄÄLLÄ | 90 °/s, 60 °/s; jousi 0,03 s, kamera 0,036 s (KatsePehmeysSaato.cs) | kuva kavely.katsepehmeys 3 | fbbd2fe32c | NUI | lento-ohjaus |
 | Noston kamera ei käänny alkulentoa nopeammin eikä jakson loppu hyppää | PÄÄLLÄ | Siirtymä pitenee, kunnes vauhti mahtuu kattoon (40 °/s); ylös katsova loppu laskeutuu 85°:een; KohtausKamera.cs Venyta | – | 1403cc72a5 | PK | kamera |
+| Lennon veto ja liuku yhdenmukaisia, kallistusviiva lyhyt yläpalkin alla | PÄÄLLÄ | veto ≤ 1,5 × sormi, liuku ≤ 1,5 ruutua; Panorointi.cs, Kallistusviiva.cs | ohjain.json kartta.Ele, kartta.Viiva | 8cba0e2283 | NUI | lento-ohjaus |
 
 ## Lento ja saapuminen
 
