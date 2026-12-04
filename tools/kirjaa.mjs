@@ -17,9 +17,10 @@
  *        aiempi kerta ilman uutta P-riviä (siirto); sanat tarkistetaan lähteestä sanatarkasti, muuten HYLÄTTY
  *   node tools/kirjaa.mjs pysyva-pois S-nn --omistajan-sana P-…      ydin pois (vain omistajan sanalla)
  *   node tools/kirjaa.mjs pysyva-korvaa S-nn --omistajan-sana P-…    uusin sana voittaa: P-rivin sanat uusimmaksi, vanhat korvatuiksi
- *   node tools/kirjaa.mjs kortti <aihe|A|B|C|KIRJASTOT|KIRJASTOT-PELI|KIRJASTOT-DATA> <tiedosto> [--ei-commit] [--poisto P-…]   korvaa koko kortin (portti)
+ *   node tools/kirjaa.mjs kortti <aihe|A|B|C|KIRJASTOT|KIRJASTOT-PELI|KIRJASTOT-DATA|KIRJASTOT-TEKNIIKKA> <tiedosto> [--ei-commit] [--poisto P-…]   korvaa koko kortin (portti)
  *        KIRJASTOT = kartta ja kaupunki, KIRJASTOT-PELI = peli, käyttöliittymä ja sisältö (KK 23.11.2026 klo 19.32),
- *        KIRJASTOT-DATA = paisto- ja lähdeosat: raakasyötteet, lähdelukko, offline-työkalut (KK:N PÄÄTÖS 2.12.2026 klo 11.11). Kirjastorivien
+ *        KIRJASTOT-DATA = paisto- ja lähdeosat: raakasyötteet, lähdelukko, offline-työkalut (KK:N PÄÄTÖS 2.12.2026 klo 11.11),
+ *        KIRJASTOT-TEKNIIKKA = suorituskyky, lataus, muisti ja elävä kaupunki (KK:N PÄÄTÖS 4.12.2026 klo 10.23: KIRJASTOT-peli.md täynnä). Kirjastorivien
  *        yhteismäärä ei pienene ilman --poisto <poistopäätöksen tunnus>; siirrä rivi ensin uuteen tiedostoon, sitten pois vanhasta.
  *   node tools/kirjaa.mjs pelissa <tiedosto> [--ei-commit]    PELISSA-NYT.md:n rivit (S-32, P-261129-24): tiedostossa "## <otsikko>" ja
  *        taulukkorivejä; sama Asia korvataan paikallaan, uusi lisätään otsikkonsa alle; mitään ei poisteta (POIS on tila)
@@ -30,7 +31,7 @@
  *   node tools/kirjaa.mjs alusta                             kerran: rakenteen rekisteröinti (vain ilman rekisteriä)
  *   node tools/kirjaa.mjs tila [--json]                       mittarit (myös kuntotarkastus, luku 13)
  *
- * Kodit: docs/raamattu/{A-peli.md, B-linjaukset.md, C-talo.md, KIRJASTOT.md, KIRJASTOT-peli.md, KIRJASTOT-data.md, aiheet/<tunnus>.md, AIHEET.md (generoitu),
+ * Kodit: docs/raamattu/{A-peli.md, B-linjaukset.md, C-talo.md, KIRJASTOT.md, KIRJASTOT-peli.md, KIRJASTOT-data.md, KIRJASTOT-tekniikka.md, aiheet/<tunnus>.md, AIHEET.md (generoitu),
  * aiheet.json (luettelo), paatokset/<VVVV-KK>.md (loki), pysyvat.json (omistajan pysyvät sanat, vain lisätään), .kirjattu.json
  * (oven tarkiste)}. Lukuloki ei ole gitissä. PYSYVÄT SANAT (KK 17.11.2026, suunnitelma 20261117-muisti-ilman-uudelleenkertomista.md
  * luvut 4 ja 9 pala 1): ydin S-nn = nimi (hakusana, ei sääntö), roolit, vartija, tila (voimassa | pois: P-…) ja kerrat (pvm, klo,
@@ -60,7 +61,8 @@ const MUISTI = process.env.KIRJAA_MUISTI ||
   '/Users/koodaus/.claude/projects/-Users-Shared-Claude-Matkakirja-fable/memory/MEMORY.md';
 // KIRJASTOT-raja 9216 per tiedosto; paisto- ja lähdeosat KIRJASTOT-data.md:ssä (KK:N PÄÄTÖS 2.12. 11.11).
 const PERUSTA = { A: ['A-peli.md', 2048], B: ['B-linjaukset.md', 4096], C: ['C-talo.md', 4096], KIRJASTOT: ['KIRJASTOT.md', 9216],
-  'KIRJASTOT-PELI': ['KIRJASTOT-peli.md', 9216], 'KIRJASTOT-DATA': ['KIRJASTOT-data.md', 9216], 'PELISSA-NYT': ['PELISSA-NYT.md', 128 * 1024] };
+  'KIRJASTOT-PELI': ['KIRJASTOT-peli.md', 9216], 'KIRJASTOT-DATA': ['KIRJASTOT-data.md', 9216],
+  'KIRJASTOT-TEKNIIKKA': ['KIRJASTOT-tekniikka.md', 9216], 'PELISSA-NYT': ['PELISSA-NYT.md', 128 * 1024] };
 // PELISSÄ NYT (omistaja 29.11.2026 klo 16.41, S-32, P-261129-24): mitä pelaaja näkee ja miten se on tehty; muoto KK 16.42.
 const PELI_OTSIKOT = ['Valo ja varjot', 'Taivas, utu ja kuva', 'Maa ja kadun pinta', 'Talot ja julkisivut', 'Nähtävyydet', 'Sillat, rannat ja vesi',
   'Kalusteet, kilvet ja liikkeet', 'Ihmiset', 'Autot ja liikenne', 'Puut ja kasvit', 'Kävely ja kamera', 'Lento ja saapuminen',
