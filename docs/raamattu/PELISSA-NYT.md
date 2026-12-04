@@ -60,6 +60,7 @@
 | Sade, lumi ja sumu myös ilman opasta | PÄÄLLÄ | ☾-sää yhdellä ajolla, opas samalla; alle 12 km; selkeällä ei ajoa (SaaAjo.cs r. 37) | ui opasvalikko aika sade, oletus Pois | 1412536f4e | NS | saan-markyys |
 | Kohtauksen vanha filmi: mustavalko, rae, värivirhe | KYTKIN | KarttaFilmin samassa passissa Vanha-voima; data J1 "lasipyramidia" 1, J6 "nyt" 0 (PinnausKohtaus case vanha) | kohtaus.vanha 0\|1 oletus 0; vanha.* | 50b904c9f3 | VS | karttafilmi |
 | Sää vain nostossa: Tuileries'n rauniot pilvisenä, paluu sanassa "nyt" | PÄÄLLÄ | kohde saa:TILA → Saatila.PyydaTunnelma; peli PeliSaa ilman LIVEä | tuileries.json | b2a6a00cc8 | NS | saan-markyys |
+| Rae näytön tarkkuudella ja soikea reunakevennys | KYTKIN | rae ja reunapehmennys kävelyn suurennuksen jälkeisessä piirrossa (pistesuoto tai terävöinti), rakeen tekseli näytön kuvapisteestä | kuva.rae 0, kuva.reunakevennys 0 | 72d135bf99 | VS | nayton-rae |
 
 ## Maa ja kadun pinta
 
