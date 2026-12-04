@@ -458,6 +458,7 @@
 | Esittelylennon jälkeen lasku kävelemään Tuileries'n kadonneen palatsin eteen avoimelle hiekalle (korvaa saman nimisen rivin) | KYTKIN | vain laskun kytkimellä | ui kaupunginsynty lasku paalle, oletus pois | 1efe3bdd16 | NS, PK | kävely |
 | Kävelyn piirtokoko joustaa raskaissa kohdissa | KYTKIN | GPU-aika portaittain 0,55→0,41, pito 8 s; paikallaan ja lennossa 0,55; PiirtokokoVahti.cs | kavely.piirtokoko, oletus 0 | 2b6cf24661 | NS | piirtokoko |
 | Yläosan sormiveto kääntää katsetta kuin sauva, ei jälkiliukua | PÄÄLLÄ | 90 °/s, 60 °/s; jousi 0,03 s, kamera 0,036 s (KatsePehmeysSaato.cs) | kuva kavely.katsepehmeys 3 | fbbd2fe32c | NUI | lento-ohjaus |
+| Noston kamera ei käänny alkulentoa nopeammin eikä jakson loppu hyppää | PÄÄLLÄ | Siirtymä pitenee, kunnes vauhti mahtuu kattoon (40 °/s); ylös katsova loppu laskeutuu 85°:een; KohtausKamera.cs Venyta | – | 1403cc72a5 | PK | kamera |
 
 ## Lento ja saapuminen
 
