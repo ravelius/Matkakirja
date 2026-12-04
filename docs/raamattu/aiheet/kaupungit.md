@@ -1,10 +1,10 @@
 # kaupungit · vastuu KS · tarkistettu 4.12.2026
 
-TAVOITE: Kaupungin tunnistaa tavallisista taloista; kirkko, asema ja palatsi näyttävät itseltään. Kaukaa rauhallinen lämmin kuvakartta.
+TAVOITE: Kaupungin tunnistaa tavallisista taloista; kirkko, asema, palatsi näyttävät itseltään. Kaukaa rauhallinen, lämmin kuvakartta.
 
 SÄÄNNÖT:
 1. Koodilla: talokone taloille, tyyppimallit merkkirakennuksille, tunnetuimmat erikseen. Uudet Tripo-/Codex-mallit vain omistajan sanalla; tehdyt jäävät. [P-261109-2] [P-261111-13]
-2. Uusi kaupunki: pohja komennolla, merkkirakennukset tyypittäen, sama vakioajo; ei kaupunkiehtoja (kaupunkinimi-portti), vain taulurivi. [P-261111-13]
+2. Uusi kaupunki: pohja komennolla, merkkirakennukset tyypittäen, sama vakioajo; ei kaupunkiehtoja, vain taulurivi. [P-261111-13]
 3. Talojen korkeus GHSL:stä kertoimella, nimetyt tornit korkeustaulusta. Katukuvat lähimmältä tasolta lähes vaakaan. [P-261112-12]
 4. Uusi tekotapa ensin pienelle alalle, hyväksyttynä kaikkialle. [P-261109-2]
 6. Viisi ensin: Pariisi, Lontoo, Amsterdam, Wien, Rooma, kartta ensin; muut läpipeluun jälkeen. Pariisiin ei uusia käsintehtyjä kohteita; keskeneräiset valmiiksi; 2. kierros odottaa. [P-261114-14] [R-2.215] [P-261112-13] [P-261112-35] [P-261113-2] [P-261113-3] [P-261113-8]
@@ -16,10 +16,10 @@ SÄÄNNÖT:
 5., 14.–17. Tekstit → tekstit-ja-kieli 17; kävely, autot → kadun-ihmiset 5–6; pohja, lähikartat, maasto (9) → kaupungin-pohja [R-2.204] [P-261115-1] [P-261124-15] [P-261129-6] [P-261129-12] [P-261129-17]
 18. Merkit, tolpat, kalusteet eivät ajoradalla, pysäköintiruudussa, pyörätiellä. Pinta vaihtuu vain reunakivellä tai saumassa, ei liukuen eikä siksakkina. [P-261129-19] [P-261130-2] Mikään ei katoa käännössä tai liikkeessä. [P-261129-33] [P-261202-3] [P-261202-45] [P-261202-46] Ajoneuvot, pulu, tolpat eivät näy ikkunoista. [P-261202-48]
 19. Rakennus, silta ja muu kohde napautettava [P-261129-36] [P-261129-37] [P-261204-39]
-21. Muiden projektien opit SUUNNITTELUN jonoon, ei kärkeen; ensin sujuvuus, sitten sillat. [P-261202-7] [P-261202-49]
+21. Muiden projektien opit SUUNNITTELUN jonoon (ei kärki); ensin sujuvuus, sitten sillat. [P-261202-7] [P-261202-49] Kadut K2–K4 hidastuksen jälkeen [P-261204-40]
 
 EI VIKA:
 - Natiivin kaupunkikortin pieni herokuva.
 
 TEKOTAPA:
-- Koodi docs/moduulit/kaupungit.md; työkalut docs/suunnitelmat/20261111-kolme-tyokalua-tehtavananto.md.
+- Koodi docs/moduulit/kaupungit.md; työkalut suunnitelmat/20261111-kolme-tyokalua*.
