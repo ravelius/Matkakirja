@@ -13,9 +13,9 @@ SÄÄNNÖT:
 8. Joen vesi elää kävelyssä ja alle 40 m:n lennossa, ilmakuvissa ennallaan; ei ostoja. Koe: nykyinen, oma aaltokenttä, Stylized Water 3.3.4; omistaja valitsee videosta; toteutus ihmisten jälkeen. [P-261123-15] [P-261123-14] [P-261123-10]
 9. Kaikki maassa oleva (auto, pyörä, ihminen, kaluste, kamera) saa korkeuden ja kaltevuuden yhteisestä maan osasta, myös maaston muuttuessa; lajin mukaan auto ja pyörä kallistuvat, ihminen ja tolppa pystyssä. [P-261129-2] [P-261129-6]
 10. Valotolppa ei pyörätiellä eikä pyörätien merkintä tolpan kohdalla. [P-261129-3]
-11. Pintojen raja (katu, jalkakäytävä, nurmi, vesi, aukio, varjo) on aina sileä viiva, kaari tai reunakivi ilman portaita tai siksakkia miltään etäisyydeltä. [P-261130-3] [P-261130-4]
-12. Katumitat: docs/kohteet-tyyli/pariisi-katumitat.md (arvo, yksikkö, lähde, luottamus); tarkistamaton mitta virhe; mittaus voittaa standardin. Kaistoja vain todellinen määrä, liittymässä ei kaistaviuhkaa. [P-261202-32] [P-261204-34]
-13. Kävely ja lento yhdeksi näkymäksi, vain etäisyys ratkaisee: selvityksessä, sääntö omistajan päätöksestä suunnitelman jälkeen; ensin laskeutuminen ja nousu, sitten vapaa matala lento. [P-261204-7] [P-261204-29]
+11. Pintojen raja (katu, jalkakäytävä, nurmi, vesi, aukio, varjo) aina sileä viiva, kaari tai reunakivi ilman portaita tai siksakkia miltään etäisyydeltä. [P-261130-3] [P-261130-4]
+12. Katumitat: docs/kohteet-tyyli/pariisi-katumitat.md (arvo, yksikkö, lähde, luottamus); tarkistamaton mitta virhe; mittaus voittaa standardin. Kaistoja vain todellinen määrä; ylikulku ja silta eivät piirry maan ajorataan eivätkä risteä sitä tasossa. [P-261202-32] [P-261204-34]
+13. Kävely ja lento yhdeksi näkymäksi, vain etäisyys ratkaisee: selvityksessä; ensin laskeutuminen ja nousu, sitten vapaa matala lento. [P-261204-7] [P-261204-29]
 
 EI VIKA:
 - Ei merkittyjä.
