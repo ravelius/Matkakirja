@@ -7,7 +7,7 @@ SÄÄNNÖT:
 2. Päällekkäisistä nimistä vähemmän tärkeä pois, aina sama: pysäkit, kaupungit, nostotasot 1–3, pääkaupunkipisteet. Nimi ei jää merkin alle. [R-2.216] [R-2.144] [R-1.13]
 3. Nimet vain näkyvän kartan päällä. Pohjalla vain pysyvät nimet; vuoden 1873 poliittiset nimet ja rajat vain 1873-linssissä. [R-2.215] [R-2.143]
 4. Oletuksena kylien, nähtävyyksien ja jokien nimet; kadut, kaupunginosat ja pienet vedet Kartta-välilehdeltä. [P-261110-2] [R-2.73]
-5. Maan ja Euroopan näkymissä kaupunki:  piste ja nimi, pääkaupunki kaksoisrenkaalla. [R-2.137] [R-4.38] [R-1.13]
+5. Maan ja Euroopan näkymissä kaupunki: piste ja nimi, pääkaupunki kaksoisrenkaalla. [R-2.137] [R-4.38] [R-1.13]
 6. Merkki vain kohteella, jossa pelattavaa tai kohdelinssi. Kohteet paikkoja samalla kontrastilla: kaupungissa nähtävyys, kadonnut ihme, tarinapaikka ja taidemuseo. [R-2.167] [R-2.139] [P-261110-3]
 7. Kuvamerkit ovat pieniä pyöreitä, yksi per kohde; napautus suurentaa nopeasti. Nostomerkki on värikiekko; omaa muotoa vain vuori, vesi, skandaali, tassu ja ihme. Löydetty ja löytämätön samanlaiset. [R-2.205] [R-4.38] [R-4.39]
 8. Symbolin alla nimi, ei kuvakylttiä. Kadonnut ihme: kultatähti, pyörii paikallaan, kiinteästi; toinen nimi pois. [P-261102-1] [P-261110-4] [P-261128-9] [P-261128-16]
