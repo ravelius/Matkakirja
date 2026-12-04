@@ -305,6 +305,7 @@
 | Kadun osat jättävät kulkutilan jalkakäytävälle ja suojatien päät vapaiksi | PÄÄLLÄ | paketissa kulkuväylä 1,35 m, luiska 1,5 m, lyhdyn sama_vali 8 m; siirto kaistalla ja 1,0 m luiskasta (katu_sijoittelija.py); vain Pariisi | – | 58b6e43e28 | LAV | sijoittelu |
 | Leipomon ulkohyllyllä skannatut croissantit ja patongit | PÄÄLLÄ | leipäkuorma (6 000 / 1 500 kolmiota) hyllyn moduulin päälle, koodileivät pois; KartanElama.ValmisMallit.cs VmPaallaPiirra | ui kartanelama valmismallit 0\|1, oletus 1 | 5acea600d2 | NR | valmismallit |
 | Pariisin katukalusteet reunakiven vieressä | PÄÄLLÄ | Paistossa veto K1:n reunakiveen yhdellä rajalla reunaraja(r) (katu_sijoittelija.py; lyhty ≤ 10 m, penkki ≤ 3 m); pelin täydennys pitää lajin sama_vali | – | 076500771a | LAV, KS | sijoittelu |
+| Katulyhdyt, merkit ja pollarit vähintään metrin päässä julkisivusta | PÄÄLLÄ | paistossa reunakaistan pylväät ≥ 1,0 m talosta, kapealla käytävällä reunakiven puolelle tai pois (katu_sijoittelija.py talosta()) | – | fe5dc0cba3 | LAV | sijoittelu |
 
 ## Ihmiset
 
