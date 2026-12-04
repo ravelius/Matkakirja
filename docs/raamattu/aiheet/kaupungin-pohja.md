@@ -15,7 +15,7 @@ SÄÄNNÖT:
 10. Valotolppa ei pyörätiellä, eikä pyörätien merkintä tolpan kohdalla. [P-261129-3]
 11. Pintojen raja (katu, jalkakäytävä, nurmi, vesi, aukio, varjo) on aina sileä viiva, kaari tai reunakivi ilman portaita tai siksakkia miltään etäisyydeltä. [P-261130-3] [P-261130-4]
 12. Katumitat: docs/kohteet-tyyli/pariisi-katumitat.md (arvo, yksikkö, lähde, luottamus); tarkistamaton mitta on virhe; mittaus voittaa standardin. [P-261202-32]
-13. Kävely ja lento yhdeksi näkymäksi, vain etäisyys ratkaisee: selvityksessä, sääntö omistajan päätöksestä suunnitelman jälkeen. [P-261204-7]
+13. Kävely ja lento yhdeksi näkymäksi, vain etäisyys ratkaisee: selvityksessä, sääntö omistajan päätöksestä suunnitelman jälkeen; ensin laskeutuminen ja nousu, sitten vapaa matala lento. [P-261204-7] [P-261204-29]
 
 EI VIKA:
 - Ei merkittyjä.
