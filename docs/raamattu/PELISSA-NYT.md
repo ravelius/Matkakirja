@@ -497,6 +497,7 @@
 | Kuumailmapallossa vain kori vaihtaa väriä, kohde näkyy omissa väreissään | PÄÄLLÄ | pallon filmi ilman sävyä (valot ja varjot neutraalit), kori sävyttyy omilla arvoillaan (KaupunkiFilmiArvot.cs, PalloKori.cs) | – | 03fa0a55a2 | VS | – |
 | Pariisin esittelylento päättyy ilmaan palatsin paikan ylle; kysymys, Kyllä avaa noston (korvaa "Pariisin esittelylento päättyy …") | PÄÄLLÄ | kohtaus IlmanSyntya, KohtausMaassa.LaskuMaahan | ui kaupunginsynty lasku, oletus pois | 1efe3bdd16 | PK | kohtaus-maassa |
 | Kahden sormen kierto kaupunkinäkymässä kiertää sormien välistä kohtaa | PÄÄLLÄ | Sormien alla ollut maa palautetaan paikalleen joka kierron askeleessa (myös pehmennys ja häntä); PalloKierto.KierraPisteenYmpari | – | 193d1f084b | NUI | lento-ohjaus |
+| Kaupungin yllä sormiveto lähtee pehmeästi liikkeelle (kallistettuna pehmeämmin), sitten 1:1 ankkurilla | PÄÄLLÄ | alun ikkuna 0,30 s, kallistettuna 0,60 s; KartanElePehmennys.AlkuIkkunaS | kuva kartta.vetoalku 6 | 9fc089eb2f | NUI | lento-ohjaus |
 
 ## Kartta
 
@@ -508,6 +509,7 @@
 | Kaupungin kartan kohteet ilman omaa merkkiä näkyvät nimikylttinä, ei pyöreitä kuvapalloja | PÄÄLLÄ | nimi keskellä nostokortin pistettä, napautusala ≥ 44 pt, kaikki kaupungit (NostotKartalla.cs) | – | ba7bd5e3b | NUI | noston-kuvat |
 | Kaupunkinäkymän kierto kahdella sormella alkaa pienestä kulmasta, myös kun toinen sormi pysyy paikallaan | PÄÄLLÄ | pieni kynnys; kallistus (lukko 4°) tai keskipisteen siirto odottaa; Kartta/KameraEleet.cs r. 39–73 | ohjain.json kartta.Ele | bbd96cc00e | NUI | – |
 | Kaupungin yllä veto ja kahden sormen kierto pitävät alun kohdan sormen alla, myös kallistettuna | PÄÄLLÄ | ankkuri eleen alusta, Panorointi.AnkkuriSiirto; PalloKierto.cs | ohjain.json kartta.Ele.VetoAnkkuri 1 | e3a1dc73e6 | NUI | lento-ohjaus |
+| Kadunnimet ja kaupunginosien nimet pois läheltä kaupungin yllä | PÄÄLLÄ | pallotasolta 15 kytkimistä riippumatta; kylät ja kohteet jäävät (NimiLahiraja.cs) | ui kerros lahiraja 14–18, oletus 15 | 49b7bf76a2 | PK | nimien-rajaus |
 
 ## Käyttöliittymä
 
