@@ -390,7 +390,9 @@ export const NATIIVIT_OLETUS = Object.freeze(['app.matkakirja.proto3d', 'app.mat
 // 'realtime' (Pulun äänikeskustelun koe, Fable 28.9.2026): natiivikin vain kehittäjäkoodilla (hoidaRealtime).
 // 'kaynti' (nimetön kävijälaskuri, omistaja 30.9.2026) ja 'kaynnit' (luku, vain kehittäjäkoodilla).
 // 'tietokortti' ja 'tietoteksti': kartan tietokortit (Raamattu 2.203, omistaja 26.10.2026); 'tietokortti-kuvat': kortin galleria (P-261205-5).
-export const NATIIVIN_TEHTAVAT = Object.freeze(['puhe', 'vastaus', 'ehdotukset', 'sahke', 'realtime', 'kaynti', 'kaynnit', 'opas', 'opaskysy', 'tietokortti', 'tietoteksti', 'tietokortti-kuvat']);
+// 'kohdetieto-tallenna' ja 'kohdetieto-uusi': uuden kohteen rivi pelin ämpäriin ja sieltä takaisin (P-261205-13 M7).
+export const NATIIVIN_TEHTAVAT = Object.freeze(['puhe', 'vastaus', 'ehdotukset', 'sahke', 'realtime', 'kaynti', 'kaynnit', 'opas', 'opaskysy', 'tietokortti', 'tietoteksti', 'tietokortti-kuvat',
+  'kohdetieto-tallenna', 'kohdetieto-uusi']);
 
 /** Saako natiivi tehdä pyynnön tehtävän? */
 export function natiivilleSallittu(tehtava) {

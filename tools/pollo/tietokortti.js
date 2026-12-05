@@ -377,6 +377,14 @@ export const GALLERIA_MIN_PX = 300;
 /** Galleriahakujen väli (ms); testit voivat lyhentää (vrt. opas.js HAKU_UUSINTA_MS). */
 export const GALLERIA_VUORO_MS = { vali: 1000 };
 export const galleriaAvain = (kortinAvain) => `${kortinAvain}:kuvat:${GALLERIA_VERSIO}`;
+
+/*
+ * UUDEN KOHTEEN RIVI ÄMPÄRIIN (P-261205-13 M7): pelaajan avaaman kohteen valmis kortti omana objektinaan kaupungin kansiossa,
+ * ilman TTL-käärettä (pysyvaKirjoita ei käy: rivi ei vanhene). Kaupunki vain [a-z0-9-], 1–40 merkkiä (polun osa, ei nimiä koodissa).
+ */
+export const KOHDETIEDOT_UUDET = 'kohdetiedot-uudet';
+export const kohdeKaupunki = (k) => (typeof k === 'string' && /^[a-z0-9-]{1,40}$/.test(k) ? k : null);
+export const uusiKohdeAvain = (kaupunki, tunnus) => `kaupungit/${kaupunki}/${KOHDETIEDOT_UUDET}/${encodeURIComponent(tunnus)}.json`;
 const GALLERIA_PAATE = /\.(jpe?g|png|webp)$/i;
 const EI_GALLERIAAN = /(^|[^a-z])(logo|logos|flag|icon|icons|ico|coat[ _]of[ _]arms|emblem|seal|symbol|pictogram|signature|locator|location[ _]map|map|wikidata|commons)([^a-z]|$)/i;
 
@@ -1006,7 +1014,8 @@ export function vaihdaKysymykset(lisaaTeksti, kysymykset) {
 
 /** Kysymysten merkkirivi myös mallin poikkeavissa muodoissa ("Kysymyksiä:", "KYSYMYKSET", vedos 27.10.). */
 export const KYSYMYS_RIVI = /^\s*(?:#{1,3}\s*)?kysymyks(?:et|iä)\s*:?\s*(?:#{1,3})?\s*$/imu;
-function jaaKysymykset(t) {
+/** Teksti ja kysymysosa erikseen: [runko, kysymykset tai null] (myös uuden kohteen rivi, P-261205-13 M7). */
+export function jaaKysymykset(t) {
   const m = KYSYMYS_RIVI.exec(t);
   return m ? [t.slice(0, m.index), t.slice(m.index + m[0].length)] : [t, null];
 }

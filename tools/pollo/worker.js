@@ -37,6 +37,7 @@ import {
   tarkistaTeksti, EI_LAHDETTA, kohdeTyyppi, osaAvain, JOHDANTO_KEHOTE, LISAA_KEHOTE, lisaaViesti, tarkistaJohdanto, tarkistaLisaa, hylkayksenVakavuus,
   KYSYMYS_KEHOTE, kysymysViesti, tarkistaKysymykset, kelvollisetKysymykset, vaihdaKysymykset, jasennaLisaa, siistiLisaa, siivoaMeta,
   TIETOTEKSTI_TURVAPROFIILI, yleinenPaikka, pisteFaktat, pisteLahdeRivi, kortinArtikkeli, artikkelinKuvat, galleriaAvain,
+  jaaKysymykset, kohdeKaupunki, uusiKohdeAvain,
 } from './tietokortti.js';
 import { nominatimReverse } from './nominatim.js';
 import {
@@ -3949,6 +3950,17 @@ async function tietokorttiFaktat(pyynto, env, paikka, ctx) {
   try { return await tyo; } finally { tietoKaynnissa.delete(avain); }
 }
 
+/** Kortin tyyppi ja alarivi (tietokortti ja uuden kohteen rivi, P-261205-13 M7). */
+function kortinTyyppi(paikka, kortti) {
+  // Kohdetyyppi (omistaja 27.10. 13.23): kortin lajista, myös jo tallennetuille korteille (ei uutta avainta).
+  // Maailmanperintömerkin kortti (UNESCO-koe 14.15): tyyppi Maailmanperintö.
+  const perinto = paikka.luokka === 'perinto';
+  const tyyppi = perinto ? { id: 'maailmanperinto', nimi: 'Maailmanperintö' } : kortti.tyyppi ?? kohdeTyyppi(kortti.laji);
+  // Alarivi "Maailmanperintökohde · Maa" (Akropoliksen Wikidata-luokka tulkittiin kaupungiksi, 27.10.).
+  const alarivi = perinto ? ['Maailmanperintökohde', kortti.sijainti].filter(Boolean).join(' · ') : kortti.alarivi;
+  return { tyyppi, alarivi };
+}
+
 async function hoidaTietokortti(pyynto, env, kors, runko, ctx) {
   const paikka = tietoPaikka(runko);
   if (!paikka) return vastaa({ virhe: 'kysely', viesti: 'Nimi, lat, lon ja luokka puuttuvat.' }, { status: 400, ...kors });
@@ -3960,13 +3972,7 @@ async function hoidaTietokortti(pyynto, env, kors, runko, ctx) {
     if (t.virhe === 'eiloydy') return vastaa({ virhe: 'eiloydy', nimi: paikka.nimi, rivit: [], kuva: null, valmiina: true }, kors);
     // Pistehaun lähde ei vastannut (K1): sama 502 kuin Wikidatan kaatuessa → natiivi "Tietoja ei juuri nyt saatu."
     if (t.virhe === 'lahde') return vastaa({ virhe: 'lahde', viesti: 'Paikan tietoja ei juuri nyt saatu.' }, { status: 502, ...kors });
-    // Kohdetyyppi (omistaja 27.10. 13.23): kortin lajista, myös jo tallennetuille korteille (ei uutta avainta).
-    // Maailmanperintömerkin kortti (UNESCO-koe 14.15): tyyppi Maailmanperintö.
-    const perinto = paikka.luokka === 'perinto';
-    const tyyppi = perinto ? { id: 'maailmanperinto', nimi: 'Maailmanperintö' } : t.kortti.tyyppi ?? kohdeTyyppi(t.kortti.laji);
-    // Alarivi "Maailmanperintökohde · Maa" (Akropoliksen Wikidata-luokka tulkittiin kaupungiksi, 27.10.).
-    const alarivi = perinto ? ['Maailmanperintökohde', t.kortti.sijainti].filter(Boolean).join(' · ') : t.kortti.alarivi;
-    return vastaa({ ...t.kortti, tyyppi, alarivi, valmiina: t.valmiina }, kors);
+    return vastaa({ ...t.kortti, ...kortinTyyppi(paikka, t.kortti), valmiina: t.valmiina }, kors);
   } catch (virhe) {
     console.log(`pollo: tietokortti ${paikka.nimi}: ${virhe?.message ?? virhe}`);
     return vastaa({ virhe: 'lahde', viesti: 'Wikidata ei vastannut.' }, { status: 502, ...kors });
@@ -3999,6 +4005,107 @@ async function hoidaTietokorttiKuvat(pyynto, env, kors, runko, ctx) {
   } catch (virhe) {
     console.log(`pollo: tietokortti-kuvat ${paikka.nimi}: ${virhe?.message ?? virhe}`);
     return vastaa({ virhe: 'lahde', viesti: 'Kuvia ei juuri nyt saatu.' }, { status: 502, ...kors });
+  }
+}
+
+/*
+ * UUDEN KOHTEEN TIEDOT PELIN ÄMPÄRIIN (OMISTAJAN PÄÄTÖS 5.12.2026 klo 15.03, P-261205-13 M7; KK:N PÄÄTÖS 15.06 vaihtoehto a):
+ * pelaajan avaaman kohteen valmis kortti tallentuu omaksi objektikseen kaupungin kansioon (uusiKohdeAvain:
+ * kaupungit/<kaupunki>/kohdetiedot-uudet/<tunnus>.json) kohdetiedot-rivin muodossa, jotta tietokanta kasvaa itsestään.
+ *   - kohdetieto-tallenna: worker kokoaa rivin ITSE omista välimuisteistaan (kortti, hyväksytty johdanto ja lisätieto, galleria);
+ *     pelin lähettämää tekstiä ei käytetä, joten jaettuun tietokantaan päätyy vain workerin tarkistuksen läpäissyt teksti.
+ *     Ei tekoälykutsua eikä live-lupaa (ei uutta tekstiä). Olemassa olevaa ei ylikirjoiteta (head ennen put).
+ *   - kohdetieto-uusi: lukee saman objektin → 200 { rivi } tai 404 { rivi: null }; ei tekoälykutsua.
+ * Etukäteen selvitettyä kohdetiedot.json:ia ei kosketa; yhdistäminen siihen on kokoajan työ (ei tässä).
+ */
+
+/** Kortti välimuistista (ei uutta hakua): olio tai null. */
+async function valmisKortti(env, paikka) {
+  const raaka = await pysyvaLue(env.PUHE_R2, korttiAvain(paikka));
+  try { return raaka ? JSON.parse(raaka) : null; } catch { return null; }
+}
+
+/** Uuden kohteen pyynnön paikka ja kaupunki; virheellisestä 400. */
+function uudenKohteenPyynto(runko, kors, tyhja) {
+  const paikka = tietoPaikka(runko);
+  const kaupunki = kohdeKaupunki(runko?.kaupunki);
+  if (paikka && kaupunki) return { paikka, kaupunki };
+  const viesti = paikka ? 'Kaupunki puuttuu tai on virheellinen.' : 'Nimi, lat, lon ja luokka puuttuvat.';
+  return { vastaus: vastaa({ ...tyhja, virhe: 'kysely', syy: 'kysely', viesti }, { status: 400, ...kors }) };
+}
+
+async function hoidaKohdetietoTallenna(env, kors, runko) {
+  const p = uudenKohteenPyynto(runko, kors, { tallennettu: false });
+  if (p.vastaus) return p.vastaus;
+  const { paikka, kaupunki } = p;
+  const ei = (syy, status = 200) => vastaa({ tallennettu: false, syy }, { status, ...kors });
+  const r2 = env.PUHE_R2;
+  if (!r2) return ei('ei-amparia', 503);
+  const kortti = await valmisKortti(env, paikka);
+  if (!kortti || kortti.eiloydy) return ei('kortti-puuttuu');
+  if (kortti.hetkellinen) return ei('hetkellinen');
+  const tunnus = kortti.qid ?? korttiAvain(paikka);
+  const johdanto = (await pysyvaLue(r2, osaAvain(tunnus, 'fi', 'johdanto')))?.trim() ?? '';
+  const lisaa = (await pysyvaLue(r2, osaAvain(tunnus, 'fi', 'lisaa')))?.trim() ?? '';
+  if (johdanto === EI_LAHDETTA || lisaa === EI_LAHDETTA) return ei('ei-lahdetta');
+  if (!johdanto) return ei('johdanto-puuttuu');
+  if (!lisaa) return ei('lisatieto-puuttuu');
+  // Lähderivi tallentuu korttiin hyväksytyn tekstin yhteydessä; ilman sitä rivillä ei olisi lähdettä (lahteet ei saa olla tyhjä).
+  if (!kortti.lahdeRivi) return ei('lahderivi-puuttuu');
+  const avain = uusiKohdeAvain(kaupunki, tunnus);
+  try {
+    if (await (typeof r2.head === 'function' ? r2.head(avain) : r2.get(avain))) return ei('olemassa');
+    const galleria = await pysyvaLue(r2, galleriaAvain(korttiAvain(paikka)));
+    let kuvat = [];
+    try { kuvat = galleria ? JSON.parse(galleria).kuvat ?? [] : []; } catch { kuvat = []; }
+    const { tyyppi, alarivi } = kortinTyyppi(paikka, kortti);
+    const k = kortti.kuva;
+    const rivi = {
+      tunnus,
+      qid: kortti.qid ?? null,
+      nimi: kortti.nimi || paikka.nimi,
+      laji: kortti.laji ?? null,
+      lat: paikka.lat,
+      lon: paikka.lon,
+      lyhyt: johdanto,
+      // Lisätieto väliotsikkoineen (## ) ilman kysymysosaa; kysymykset omana kenttänään (kortti ei näytä ###KYSYMYKSET###-riviä).
+      lisatieto: jaaKysymykset(lisaa)[0].trim(),
+      kysymykset: jasennaLisaa(lisaa).kysymykset,
+      lahteet: [kortti.lahdeRivi],
+      lahderivi: kortti.lahdeRivi,
+      tarkistettu: false,
+      // Tekoälyn kokoama -merkintä säilyy (ihminen ei ole tarkistanut).
+      tekoaly: true,
+      faktat: { alarivi: alarivi ?? null, rivit: kortti.rivit ?? [], tyyppi: tyyppi ?? null },
+      kuva: k ? { url: k.url ?? null, tekija: k.tekija ?? null, lisenssi: k.lisenssi ?? null, kuvaus: k.kuvaus ?? null } : null,
+      kuvat,
+      luotu: new Date().toISOString(),
+      lahde: 'pelaaja',
+    };
+    await r2.put(avain, JSON.stringify(rivi), { httpMetadata: { contentType: 'application/json; charset=utf-8' } });
+    console.log(`pollo: kohdetieto-tallenna ${kaupunki} ${tunnus}: tallennettu`);
+    return vastaa({ tallennettu: true, syy: 'uusi', tunnus }, kors);
+  } catch (virhe) {
+    console.log(`pollo: kohdetieto-tallenna ${kaupunki} ${tunnus}: ${virhe?.message ?? virhe}`);
+    return ei('ampari-virhe', 502);
+  }
+}
+
+async function hoidaKohdetietoUusi(env, kors, runko) {
+  const p = uudenKohteenPyynto(runko, kors, { rivi: null });
+  if (p.vastaus) return p.vastaus;
+  const { paikka, kaupunki } = p;
+  if (!env.PUHE_R2) return vastaa({ rivi: null }, { status: 404, ...kors });
+  // Tunnus kuten tallennuksessa: qid suoraan, muuten välimuistin kortin qid tai kortin avain.
+  const tunnus = paikka.qid ?? (await valmisKortti(env, paikka))?.qid ?? korttiAvain(paikka);
+  try {
+    const olio = await env.PUHE_R2.get(uusiKohdeAvain(kaupunki, tunnus));
+    if (!olio) return vastaa({ rivi: null }, { status: 404, ...kors });
+    const teksti = typeof olio.text === 'function' ? await olio.text() : await new Response(olio.body).text();
+    return vastaa({ rivi: JSON.parse(teksti) }, kors);
+  } catch (virhe) {
+    console.log(`pollo: kohdetieto-uusi ${kaupunki} ${tunnus}: ${virhe?.message ?? virhe}`);
+    return vastaa({ rivi: null, virhe: 'lahde' }, { status: 502, ...kors });
   }
 }
 
@@ -4454,6 +4561,9 @@ export default {
     if (runko?.tehtava === 'tietokortti') return hoidaTietokortti(pyynto, env, kors, runko, ctx);
     if (runko?.tehtava === 'tietoteksti') return hoidaTietoteksti(pyynto, env, kors, runko, ctx);
     if (runko?.tehtava === 'tietokortti-kuvat') return hoidaTietokorttiKuvat(pyynto, env, kors, runko, ctx);
+    // Uuden kohteen rivi pelin ämpäriin ja sieltä takaisin (P-261205-13 M7): ei tekoälykutsua.
+    if (runko?.tehtava === 'kohdetieto-tallenna') return hoidaKohdetietoTallenna(env, kors, runko);
+    if (runko?.tehtava === 'kohdetieto-uusi') return hoidaKohdetietoUusi(env, kors, runko);
 
     /*
      * Nimetön kävijälaskuri (kaynnit.js): ping ei koskaan kaada pyyntöä ja
