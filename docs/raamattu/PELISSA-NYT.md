@@ -88,6 +88,7 @@
 | Laattojen reunahelmat peittävät raot tasatullakin maalla | PÄÄLLÄ | helmat laatan luonnissa (UV2.z), varjostin laskee alakärjen viimeisenä; PallonHelmat.cs, Helmat.hlsl | ei kytkintä | 21e562f4bc | NS | helmat |
 | Kadun pienet merkit: paikkaukset, saumat, kannet ja ritilät; neliöpaikka vain kaivonkannen ympärillä | PÄÄLLÄ | maan-pienet-merkit.json + maakannet-pariisi.json (Maamerkinnat.PienetSaannot) | maa merkinnat paikat 0 | ea34556bcf | KS | maa |
 | Maa ja autojen renkaat tarkalla paikalla myös mäessä; kaikki osat rinteen reiässä piirretyn maan tasalla | PÄÄLLÄ | MaanPinta.Hae antaa reiässä piirretyn ruudukon korkeuden kaikille (MaanPinta.cs r. 137) | – | ea34556bcf | NS, KS | maan-korkeus |
+| Portaat vain siellä, missä maa oikeasti nousee: tasaisella maalla ei irtoaskelmaa eikä kaidetta | PÄÄLLÄ | Porraskatu.TasainenM 0,3 m päiden korkeuserosta (Porraskatu.cs r. 83–88, 252) | – | 7c5e7bbd98 | KS | – |
 
 ## Talot ja julkisivut
 
@@ -309,6 +310,7 @@
 | Leipomon ulkohyllyllä skannatut croissantit ja patongit | PÄÄLLÄ | leipäkuorma (6 000 / 1 500 kolmiota) hyllyn moduulin päälle, koodileivät pois; KartanElama.ValmisMallit.cs VmPaallaPiirra | ui kartanelama valmismallit 0\|1, oletus 1 | 5acea600d2 | NR | valmismallit |
 | Pariisin katukalusteet reunakiven vieressä | PÄÄLLÄ | Paistossa veto K1:n reunakiveen yhdellä rajalla reunaraja(r) (katu_sijoittelija.py; lyhty ≤ 10 m, penkki ≤ 3 m); pelin täydennys pitää lajin sama_vali | – | 076500771a | LAV, KS | sijoittelu |
 | Katulyhdyt, merkit ja pollarit vähintään metrin päässä julkisivusta | PÄÄLLÄ | paistossa reunakaistan pylväät ≥ 1,0 m talosta, kapealla käytävällä reunakiven puolelle tai pois (katu_sijoittelija.py talosta()) | – | fe5dc0cba3 | LAV | sijoittelu |
+| Aidat eivät kulje katetun pylväskäytävän läpi; muurit seisovat maassa jyrkälläkin askelmalla | PÄÄLLÄ | katetut-kenttä ymparisto-viivat.py → KartanViivat.Lisaa leikkaa aidat; KartanViivat.PalanAsento (KartanElama.Viivat.cs r. 456) | – | 7c5e7bbd98 | KS | – |
 
 ## Ihmiset
 
