@@ -12,7 +12,7 @@ SÄÄNNÖT:
 7. Chat sama kaikkialla, värit linssin mukaan. Uusi paikka: puhdas keskustelu, 2 valmista kysymystä. [R-2.31]
 8. Kohteella ≥ 5 valmista kysymystä, täkyillä (nosto, fokusvirta) tasan 3 (≤ 70 merkkiä, pelaajan äänellä, ei juonipaljastuksia); 2 näkyy, muut vierittäen, sisennys tasainen; vastauksen perään 2 jatkokysymystä. [R-2.31] [R-2.39]
 9. Valmiisiin vastaus etukäteen, vapaaseen livenä. Kohdetiedot: nahtavyydet 16. [R-2.31] [R-2.33] [P-261204-14]
-10. Syntymävuosi kerran; tallessa aikuinen kyllä/ei, vain tiukempaan. Alle 18 ja tuntematon: kuratoitu Pulu; ikkunassa maininta tekoälystä ilman mallin nimeä; ongelman ilmoitus vain valikossa. [R-2.33] [R-2.34] [P-261205-9]
+10. Syntymävuosi kerran; tallessa aikuinen kyllä/ei, vain tiukempaan. Alle 18 ja tuntematon: kuratoitu Pulu; Pulun ikkunassa ei tekoälyriviä; ongelman ilmoitus vain valikossa. [R-2.33] [R-2.34] [P-261205-10]
 11. Vaikeasta nykyaiheesta asiallisesti ja puolueettomasti; ei sotaan oma-aloitteisesti. [R-2.39]
 12. Ei kerro visan vastauksia eikä juonen salaisuuksia; myöntää, kun ei tiedä. Poikkeus: tuuripalkinto Pulun apu (1–2 väärää pois). [R-2.39] [P-261116-32]
 13. Pöllön arvonimi kohteen maan mukaan. [R-2.170]
