@@ -9,6 +9,7 @@ import { tyhjennaReunamuisti } from '../tools/pollo/reuna.js';
 import { korttiAvain } from '../tools/pollo/tietokortti.js';
 import {
   osmTunnus, ehdokasLista, pisteAlueessa, kohdeRivista, valitseKohteet, aariviiva, kohdeTunnuksista, tyhjennaKohdemuisti, KOHDETUNNUS_VERSIO,
+  taloReversesta,
 } from '../tools/pollo/kohdetunnus.js';
 
 const LOOKUP = JSON.parse(readFileSync(new URL('./fixtures/kohdetunnus/lookup.json', import.meta.url), 'utf8'));
@@ -37,7 +38,7 @@ function ymparisto() {
 }
 
 /** Valeverkko: lookup tallennetuista vastauksista (pyydetyt tunnukset), Wikidata, kaikki muu tyhjänä. */
-function verkko({ lookupStatus = 200 } = {}) {
+function verkko({ lookupStatus = 200, reverse = null } = {}) {
   const kutsut = [];
   const fetchi = async (u) => {
     const s = String(u);
@@ -47,7 +48,7 @@ function verkko({ lookupStatus = 200 } = {}) {
       const ids = decodeURIComponent(/osm_ids=([^&]+)/.exec(s)[1]).split(',');
       return new Response(JSON.stringify(LOOKUP.filter((d) => ids.includes(`${d.osm_type[0].toUpperCase()}${d.osm_id}`))));
     }
-    if (s.includes('/reverse?')) return new Response(JSON.stringify({ error: 'Unable to geocode' }));
+    if (s.includes('/reverse?')) return new Response(JSON.stringify(reverse ?? { error: 'Unable to geocode' }));
     if (s.includes('props=sitelinks&ids=')) {
       return new Response(JSON.stringify({ entities: { Q1075988: { sitelinks: { a: 1, b: 1 } }, Q19675: { sitelinks: { a: 1, b: 1, c: 1 } } } }));
     }
@@ -215,4 +216,47 @@ test('varatie osm-tunnuksella (TARKASTUS-0ec98cb6f K1): lookup 503 → toipumine
   assert.equal(d.tunnus, 'R7515426', 'toipumisen jälkeen kortti tunnuksella');
   assert.ok(d.nimi && !d.eiloydy, 'kortti, ei eiloydy-tulosta');
   assert.ok(r2.has(tunnusAvain), 'kortti R2:ssa tunnuksen avaimella');
+});
+
+// KK:N PÄÄTÖS 6.12. 01.21 (P-261205-19 C): varatien reverse kelpaa tunnukseksi vain pisteen sisältävänä rakennuksen alueena.
+const KORTTELITALO = { lat: 48.86400, lon: 2.33700 };
+const TALON_ALUE = { type: 'Polygon', coordinates: [[[2.33690, 48.86390], [2.33712, 48.86390], [2.33712, 48.86410], [2.33690, 48.86410], [2.33690, 48.86390]]] };
+const REVERSE_TALO = {
+  osm_type: 'way', osm_id: 123456789, category: 'building', type: 'yes', addresstype: 'building', name: '',
+  address: { house_number: '12', road: 'Rue Montesquieu', city: 'Paris', country: 'Ranska', country_code: 'fr' },
+  extratags: {}, geojson: TALON_ALUE,
+};
+
+test('C: taloReversesta hyväksyy vain pisteen sisältävän rakennuksen alueen', () => {
+  const { lat, lon } = KORTTELITALO;
+  const r = { ...REVERSE_TALO };
+  const t = taloReversesta(r, lat, lon);
+  assert.equal(t?.tunnus, 'W123456789');
+  assert.ok(Array.isArray(t.aariviiva) && t.aariviiva.length >= 4, 'ääriviiva samasta vastauksesta');
+  assert.equal(taloReversesta(r, 48.86420, 2.33700), null, 'piste alueen ulkopuolella');
+  assert.equal(taloReversesta({ ...r, osm_type: 'node', geojson: null }, lat, lon), null, 'piste (node) ei kelpaa');
+  assert.equal(taloReversesta({ ...r, category: 'place', type: 'house', addresstype: 'place', geojson: null, osm_type: 'node' }, lat, lon), null, 'osoitenumero ei kelpaa');
+  assert.equal(taloReversesta({ ...r, category: 'highway', type: 'residential', addresstype: 'road' }, lat, lon), null, 'katu ei kelpaa');
+  assert.equal(taloReversesta({ ...r, category: 'amenity', type: 'school', addresstype: 'amenity', extratags: {} }, lat, lon), null, 'alue ilman rakennusta ei kelpaa');
+  assert.equal(taloReversesta({ ...r, category: 'tourism', type: 'museum', addresstype: 'tourism', extratags: { building: 'yes', wikidata: 'Q1' } }, lat, lon)?.wikidata, 'Q1', 'nähtävyys rakennuksessa kelpaa');
+  assert.equal(taloReversesta({ virhe: true }, lat, lon), null);
+});
+
+test('C: korttelin talo ilman ehdokkaita → tunnus ja ääriviiva reversestä, yksi reverse, kortti tunnuksen avaimella', async () => {
+  const { env, r2 } = ymparisto();
+  const v = verkko({ reverse: REVERSE_TALO });
+  const d = await (await verkossa(v, () => pyynto(env, { tehtava: 'tietokortti', nimi: '', luokka: 'elava-kohde', ...KORTTELITALO }))).json();
+  assert.equal(d.tunnus, 'W123456789');
+  assert.ok(Array.isArray(d.aariviiva) && d.aariviiva.length >= 4, 'ääriviiva korostukseen');
+  assert.equal(v.kutsut.filter((u) => u.includes('/reverse?')).length, 1, 'yksi reverse');
+  assert.equal(v.kutsut.filter((u) => u.includes('/lookup?')).length, 0, 'ei lookupia');
+  assert.ok(r2.has(`tila/${encodeURIComponent(korttiAvain({ osm: 'W123456789' }))}.json`), 'kortti tunnuksen avaimella');
+});
+
+test('C: reverse antaa kadun tai osoitepisteen → nykyinen osoitehaku ilman tunnusta', async () => {
+  const { env } = ymparisto();
+  const v = verkko({ reverse: { ...REVERSE_TALO, osm_type: 'node', category: 'place', type: 'house', addresstype: 'place', geojson: null } });
+  const d = await (await verkossa(v, () => pyynto(env, { tehtava: 'tietokortti', nimi: '', luokka: 'elava-kohde', ...KORTTELITALO }))).json();
+  assert.equal(d.tunnus ?? null, null);
+  assert.equal(v.kutsut.filter((u) => u.includes('/reverse?')).length, 1, 'yksi reverse (sama tulos osoitehaulle)');
 });

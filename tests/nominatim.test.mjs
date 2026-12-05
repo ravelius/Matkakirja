@@ -45,7 +45,7 @@ test('nominatimReverse (P-261205-3): zoom 18, osoitteen osat suomeksi, sama UA j
   const env = { POLLO_KV: m.POLLO_KV, NOMINATIM_OSOITE: 'https://oma.nominatim.example/' };
   const a = await nominatimReverse(haku, env, 52.3745, 4.8984);
   assert.deepEqual([a.name, a.address.country_code, a.osm], ['Oude Kerk', 'nl', 'way3']);
-  assert.equal(kutsut[0].url, 'https://oma.nominatim.example/reverse?format=jsonv2&zoom=18&addressdetails=1&accept-language=fi&lat=52.374500&lon=4.898400');
+  assert.equal(kutsut[0].url, 'https://oma.nominatim.example/reverse?format=jsonv2&zoom=18&addressdetails=1&accept-language=fi&lat=52.374500&lon=4.898400&extratags=1&polygon_geojson=1&polygon_threshold=0.00002');
   assert.doesNotMatch(kutsut[0].ua, /@/);
   assert.match(kutsut[0].ua, /Matkakirja/);
   await nominatimReverse(haku, env, 52.374501, 4.898401);

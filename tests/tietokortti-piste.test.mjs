@@ -260,7 +260,7 @@ test('K1: reverse 503 → kortti vastaukseen, ei R2:een; seuraava pyyntö hakee 
   assert.equal(d1.hetkellinen, true);
   assert.match(d1.lahdeRivi, /kieli arvattu \(en\)/, 'reversen kaatuessa kieli arvattiin');
   assert.deepEqual(tietokortit(y.r2), [], 'hetkellistä korttia ei kirjoitettu R2:een');
-  assert.equal([...y.kv.keys()].filter((a) => a.startsWith('nominatim:v1:r:')).length, 0, 'reverse 503 ei Nominatimin välimuistiin');
+  assert.equal([...y.kv.keys()].filter((a) => a.startsWith('nominatim:v2:r:')).length, 0, 'reverse 503 ei Nominatimin välimuistiin');
   // Tekstireitti hetkellisellä kortilla: teksti näytetään, mutta ei tallenneta kaikille.
   const sse = await verkossa(v1, async () => (await pyynto(y.env, { tehtava: 'tietoteksti', osa: 'johdanto', ...KIRKKO(k) })).text());
   assert.ok(tapahtumat(sse).some((t) => t.laji === 'pala'));

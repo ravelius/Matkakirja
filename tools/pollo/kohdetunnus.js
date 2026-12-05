@@ -152,6 +152,29 @@ async function kieliversioMaarat(haku, qidit) {
   }
 }
 
+const EI_RAKENNUS = new Set(['highway', 'place', 'railway', 'waterway', 'boundary', 'landuse', 'natural']);
+
+/**
+ * TALO VARATIEN REVERSESTÄ (KK:N PÄÄTÖS 6.12. 01.21, P-261205-19 C): nominatimReverse-tulos kelpaa tunnukseksi vain, kun se on
+ * rakennuksen ALUE (way tai relaatio, Polygon/MultiPolygon, ≤ ALUE_ENINTAAN_M2), joka sisältää napautuspisteen; ei piste, osoitenumero
+ * eikä katu. Palauttaa { tunnus, nimi, wikidata, wikipedia, rakennus, aariviiva, valinnat: [] } tai null (nykyinen osoitehaku).
+ */
+export function taloReversesta(r, lat, lon) {
+  if (!r || r.virhe || !r.geojson) return null;
+  const t = String(r.osm_type ?? '').toLowerCase();
+  if (t !== 'way' && t !== 'relation') return null;
+  const rakennus = r.category === 'building' || r.addresstype === 'building' || Boolean(r.extratags?.building);
+  if (!rakennus || EI_RAKENNUS.has(r.category)) return null;
+  if (!pisteAlueessa(Number(lat), Number(lon), r.geojson)) return null;
+  const ala = alueenAla(r.geojson);
+  if (!(ala > 0 && ala <= ALUE_ENINTAAN_M2)) return null;
+  const tunnus = osmTunnus(`${t[0]}${r.osm_id}`);
+  if (!tunnus) return null;
+  const wd = /^Q\d{1,12}$/.test(String(r.extratags?.wikidata ?? '')) ? String(r.extratags.wikidata) : null;
+  return { tunnus, nimi: r.name || null, wikidata: wd, wikipedia: r.extratags?.wikipedia ?? null, rakennus: true,
+    aariviiva: aariviiva(r.geojson), valinnat: [] };
+}
+
 /** Välimuistin avain: tunnus tai pisteruutu (5 desimaalia ≈ 1 m) + ehdokkaat. */
 export function kohdeAvain({ lat, lon, osm, ehdokkaat }) {
   if (osm) return `kohdetunnus:${KOHDETUNNUS_VERSIO}:t:${osm}`;
