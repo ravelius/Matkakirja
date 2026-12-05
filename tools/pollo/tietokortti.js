@@ -335,12 +335,15 @@ export function metaArvo(kentta) {
   if (v == null || typeof v !== 'object') return v ?? '';
   return v.en ?? Object.entries(v).find(([k]) => k !== '_type')?.[1] ?? '';
 }
-/** Kuvan suomenkielinen kuvaus (ImageDescription.fi tai yksikielinen fi-merkitty) siistittynä; null = ei suomeksi. */
+/** Kuvan suomenkielinen kuvaus (ImageDescription.fi) siistittynä; null = ei suomeksi. Kielimerkitön merkkijono → null (kieli tuntematon). */
+/** Numeerinen HTML-entiteetti merkiksi; virheellinen → välilyönti. */
+const merkki = (n) => (n > 0 && n < 0x110000 ? String.fromCodePoint(n) : ' ');
 export function kuvaKuvaus(meta) {
   const v = meta?.ImageDescription?.value;
   const fi = v && typeof v === 'object' ? v.fi : null;
   if (typeof fi !== 'string') return null;
-  const t = fi.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&quot;/gi, '"').replace(/&#0?39;/g, "'")
+  const t = fi.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&quot;/gi, '"')
+    .replace(/&#(\d{1,7});/g, (_, n) => merkki(Number(n))).replace(/&#x([0-9a-f]{1,6});/gi, (_, h) => merkki(parseInt(h, 16)))
     .replace(/\s+/g, ' ').trim();
   if (!t) return null;
   if (t.length <= KUVAUS_ENINTAAN) return t;

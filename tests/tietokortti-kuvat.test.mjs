@@ -252,7 +252,7 @@ test('M2: monta kuvaa → ≤ 20 tiedostoa yhdellä Commons-kutsulla → ≤ 12 
   assert.equal(GALLERIA_ENINTAAN, 12);
   assert.equal(new Set(d.kuvat.map((x) => x.url)).size, d.kuvat.length, 'ei päällekkäisiä');
   for (const x of d.kuvat) {
-    assert.deepEqual(Object.keys(x).sort(), ['lahde', 'lisenssi', 'tekija', 'url']);
+    assert.deepEqual(Object.keys(x).sort(), ['kuvaus', 'lahde', 'lisenssi', 'tekija', 'url']);
     assert.ok(x.url && x.lahde && x.lisenssi, JSON.stringify(x));
     assert.ok(lisenssiVapaa(x.lisenssi), x.lisenssi);
     assert.equal(x.tekija, 'Kuvaaja Esimerkki', 'kuvaaja-HTML siivottu');
@@ -389,6 +389,8 @@ test('nippu 13 M8: Commonsin suomenkielinen kuvaus kuvatekstiksi, muuten null; m
   assert.equal(vapaaKuva(t({ value: 'Only English' })).kuvaus, null);
   assert.equal(vapaaKuva(t(undefined)).kuvaus, null);
   assert.equal(kuvaKuvaus({ ImageDescription: monikielinen('   ') }), null, 'tyhjä');
+  // Numeeriset entiteetit (desimaali ja heksa) puretaan kuten kuvaajalle (TARKASTUS-60169b8d1 V2).
+  assert.equal(kuvaKuvaus({ ImageDescription: monikielinen('Tuomiokirkko kes&#228;ll&#xE4; &#39;12') }), "Tuomiokirkko kesällä '12");
   // Pitkä kuvaus katkaistaan sanan rajalta.
   const pitka = kuvaKuvaus({ ImageDescription: monikielinen('sana '.repeat(60)) });
   assert.ok(pitka.length <= KUVAUS_ENINTAAN + 1 && pitka.endsWith('…') && !pitka.includes('  '), pitka);
