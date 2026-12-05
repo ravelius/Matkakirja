@@ -37,7 +37,7 @@ import {
   tarkistaTeksti, EI_LAHDETTA, kohdeTyyppi, osaAvain, JOHDANTO_KEHOTE, LISAA_KEHOTE, lisaaViesti, tarkistaJohdanto, tarkistaLisaa, hylkayksenVakavuus,
   KYSYMYS_KEHOTE, kysymysViesti, tarkistaKysymykset, kelvollisetKysymykset, vaihdaKysymykset, jasennaLisaa, siistiLisaa, siivoaMeta,
   TIETOTEKSTI_TURVAPROFIILI, yleinenPaikka, pisteFaktat, pisteLahdeRivi, kortinArtikkeli, artikkelinKuvat, galleriaAvain,
-  jaaKysymykset, kohdeKaupunki, uusiKohdeAvain,
+  jaaKysymykset, kohdeKaupunki, uusiKohdeAvain, uusiKohdeTunnus,
 } from './tietokortti.js';
 import { nominatimReverse } from './nominatim.js';
 import {
@@ -4044,9 +4044,11 @@ async function hoidaKohdetietoTallenna(env, kors, runko) {
   const kortti = await valmisKortti(env, paikka);
   if (!kortti || kortti.eiloydy) return ei('kortti-puuttuu');
   if (kortti.hetkellinen) return ei('hetkellinen');
-  const tunnus = kortti.qid ?? korttiAvain(paikka);
-  const johdanto = (await pysyvaLue(r2, osaAvain(tunnus, 'fi', 'johdanto')))?.trim() ?? '';
-  const lisaa = (await pysyvaLue(r2, osaAvain(tunnus, 'fi', 'lisaa')))?.trim() ?? '';
+  // Tekstit välimuistin avaimella (versioineen); ämpärin rivi versiottomalla tunnuksella (V1).
+  const osaTunnus = kortti.qid ?? korttiAvain(paikka);
+  const tunnus = kortti.qid ?? uusiKohdeTunnus(paikka);
+  const johdanto = (await pysyvaLue(r2, osaAvain(osaTunnus, 'fi', 'johdanto')))?.trim() ?? '';
+  const lisaa = (await pysyvaLue(r2, osaAvain(osaTunnus, 'fi', 'lisaa')))?.trim() ?? '';
   if (johdanto === EI_LAHDETTA || lisaa === EI_LAHDETTA) return ei('ei-lahdetta');
   if (!johdanto) return ei('johdanto-puuttuu');
   if (!lisaa) return ei('lisatieto-puuttuu');
@@ -4096,8 +4098,8 @@ async function hoidaKohdetietoUusi(env, kors, runko) {
   if (p.vastaus) return p.vastaus;
   const { paikka, kaupunki } = p;
   if (!env.PUHE_R2) return vastaa({ rivi: null }, { status: 404, ...kors });
-  // Tunnus kuten tallennuksessa: qid suoraan, muuten välimuistin kortin qid tai kortin avain.
-  const tunnus = paikka.qid ?? (await valmisKortti(env, paikka))?.qid ?? korttiAvain(paikka);
+  // Tunnus kuten tallennuksessa: qid suoraan, muuten välimuistin kortin qid tai versioton kohteen tunnus (V1).
+  const tunnus = paikka.qid ?? (await valmisKortti(env, paikka))?.qid ?? uusiKohdeTunnus(paikka);
   try {
     const olio = await env.PUHE_R2.get(uusiKohdeAvain(kaupunki, tunnus));
     if (!olio) return vastaa({ rivi: null }, { status: 404, ...kors });
