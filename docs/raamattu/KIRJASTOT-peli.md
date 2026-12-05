@@ -21,3 +21,4 @@ Uusi toteutus nimeää rivin, jota se jatkaa; valmis sisältää vanhan toteutuk
 | pulun-nakyvyys | Peli/PulunNakyvyys | Milloin 3D-Pulu saa tulla kaupunkiin: vain pelaajan pyynnöstä (Pyynnot-lista); uusi pyyntö lisätään listaan | KavelyPulu, liike-esittely; kaikki kaupungit | NUI |
 | kohtaus-maassa | Peli/KohtausMaassa, UI/KohtausMaassaOhjain, Scripts/Peli/PeliOhjain.KohtausMaassa | Saapumisen kohtaus: luenta, Pulu, kadonneen kysymys, nosto | saapuminen | NUI, PK |
 | kohtausaani | Peli/KohtausAani, UI/PinnausKohtausAani | Noston kohtauksen äänet luennan mukaan | – | NUI |
+| rakennus-napautus | Linssit/Ydin/Kartta/RakennusNapautus + UI/NostotKartalla (RakennusNapautusLopuksi) + UI/Tietokortit (Id, `ui tietokortti rakennus`) | Napautussäde rakennukseen tai maapiste → paikan tiedot pisteestä; järjestys ja kaksoisesto | kaikki kaupungit: talot, sillat | NUI |
