@@ -11,6 +11,7 @@ import { tyhjennaReunamuisti } from '../tools/pollo/reuna.js';
 import { HAKU_UUSINTA_MS } from '../tools/pollo/opas.js';
 import {
   pisteFaktat, artikkelinKuvat, kortinArtikkeli, lisenssiVapaa, vapaaKuva, GALLERIA_VUORO_MS, GALLERIA_ENINTAAN, GALLERIA_TIEDOSTOJA,
+  korttiAvain, PISTE_VERSIO,
 } from '../tools/pollo/tietokortti.js';
 
 GALLERIA_VUORO_MS.vali = 0;
@@ -155,6 +156,27 @@ test('M1: paikkanoston kuva = artikkelin pageimage Commonsista vapaalla lisenssi
   // Public domain → PD (sama muoto kuin P18-kuvalla).
   const v2 = verkko(k, { commons: { [k.pageimage]: tieto(k.pageimage, { lisenssi: 'Public domain', tekija: 'Tuntematon' }) } });
   assert.equal((await pisteFaktat(v2.haku, reverse(k), KIRKKO(k))).kuva.lisenssi, 'PD');
+});
+
+test('K1 (TARKASTUS-48e2d8826): julkaisuikkunan v5-pistekortti kuva: null R2:ssa → uusi pyyntö hakee kuvan uudella avaimella', async () => {
+  const k = KAUPUNGIT.pariisi;
+  const v = verkko(k, { commons: { [k.pageimage]: tieto(k.pageimage) } });
+  const uusi = korttiAvain({ ...KIRKKO(k), luokka: 'elavakohde' });   // worker siistii luokan (elava-kohde → elavakohde)
+  const vanha = uusi.replace(`:piste:${PISTE_VERSIO}:`, ':piste:');
+  assert.notEqual(uusi, vanha, 'pistekortilla oma versio avaimessa');
+  // 596498850:n tallentama kortti: sama sisältö, kuva null, vanhalla avaimella (reuna.js pysyvaAvain).
+  const y0 = ymparisto();
+  await verkossa(v, () => pyynto(y0.env, { tehtava: 'tietokortti', ...KIRKKO(k) }));
+  const r2Avain = (a) => `tila/${encodeURIComponent(a)}.json`;
+  assert.ok(y0.r2.has(r2Avain(uusi)), 'kortti R2:ssa uudella avaimella');
+  const tallessa = JSON.parse(y0.r2.get(r2Avain(uusi)));   // { a: kortti-JSON, v: vanhenemishetki }
+  const y = ymparisto();
+  y.r2.set(r2Avain(vanha), JSON.stringify({ ...tallessa, a: JSON.stringify({ ...JSON.parse(tallessa.a), kuva: null }) }));
+  const ennen = v.kutsut.length;
+  const d = await verkossa(v, async () => (await pyynto(y.env, { tehtava: 'tietokortti', ...KIRKKO(k) })).json());
+  assert.equal(v.kutsut.slice(ennen).filter((u) => u.includes('prop=pageimages')).length, 1, 'kuva haetaan uudelleen');
+  assert.equal(d.kuva?.url, `https://upload.wikimedia.org/thumb/${encodeURIComponent(k.pageimage)}/800px.jpg`);
+  assert.ok(y.r2.has(r2Avain(uusi)), 'kuvallinen kortti tallessa uudella avaimella');
 });
 
 test('M1: ei artikkelia, ei pageimagea tai tiedosto ei Commonsissa → kuva null (kortti ennallaan, ei tyhjää kehystä)', async () => {

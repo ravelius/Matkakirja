@@ -34,12 +34,19 @@ const ASUTUSLUOKAT = new Set(['city', 'town', 'village', 'hamlet', 'suburb', 'qu
  * (yleinenPaikka: "Kirkko", tyhjä nimi, elävän kartan kohde) saa pistekohtaisen avaimen 5 desimaalilla (~1 m; P-261205-3 M4:
  * yleisnimi + 2 desimaalia yhdisti saman kilometrin kirkot yhdeksi kortiksi).
  */
+/**
+ * Pistekorttien oma versio (TARKASTUS-48e2d8826 K1): worker 596498850 (5.12.2026 klo 11.13) tallensi pistekortit kentällä
+ * kuva: null vuodeksi; artikkelin kuvan (artikkelinKuva) tuova versio lukee ne uudella avaimella, joten jokainen paikka haetaan
+ * kerran uudelleen kuvan kanssa. Nosta, kun pistekortin sisältö muuttuu (TIETOKORTTI_VERSIO koskee kaikkia kortteja).
+ */
+export const PISTE_VERSIO = 'k2';
+
 export function korttiAvain({ nimi, lat, lon, luokka, qid }) {
   // Maailmanperintömerkki (UNESCO-koe 27.10.2026): kohde tunnuksella, oma avain (nimihaulla tallennettu kortti ei jää voimaan).
   if (qid) return `tietokortti:${TIETOKORTTI_VERSIO}:${luokka}:${qid}`;
   const n = String(nimi ?? '').trim().toLowerCase().normalize('NFC');
   if (yleinenPaikka({ nimi, luokka, qid })) {
-    return `tietokortti:${TIETOKORTTI_VERSIO}:piste:${luokka}:${n}:${Number(lat).toFixed(5)}:${Number(lon).toFixed(5)}`;
+    return `tietokortti:${TIETOKORTTI_VERSIO}:piste:${PISTE_VERSIO}:${luokka}:${n}:${Number(lat).toFixed(5)}:${Number(lon).toFixed(5)}`;
   }
   return `tietokortti:${TIETOKORTTI_VERSIO}:${luokka}:${n}:${Number(lat).toFixed(2)}:${Number(lon).toFixed(2)}`;
 }
