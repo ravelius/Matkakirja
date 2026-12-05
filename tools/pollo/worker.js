@@ -36,8 +36,9 @@ import {
   korttiAvain, tekstiAvain, linkitaWikidata, haeEntiteetti, korjausPalaute, korttiFaktat, wikiLahde, pulunViesti, TIETOKORTTI_TTL_S, KARTAN_TIETOKORTTI_KEHOTE,
   tarkistaTeksti, EI_LAHDETTA, kohdeTyyppi, osaAvain, JOHDANTO_KEHOTE, LISAA_KEHOTE, lisaaViesti, tarkistaJohdanto, tarkistaLisaa, hylkayksenVakavuus,
   KYSYMYS_KEHOTE, kysymysViesti, tarkistaKysymykset, kelvollisetKysymykset, vaihdaKysymykset, jasennaLisaa, siistiLisaa, siivoaMeta,
-  TIETOTEKSTI_TURVAPROFIILI,
+  TIETOTEKSTI_TURVAPROFIILI, yleinenPaikka, pisteFaktat, pisteLahdeRivi,
 } from './tietokortti.js';
+import { nominatimReverse } from './nominatim.js';
 import {
   KOHTEET_KEHOTE, kohteidenViesti, jasennaKohteet, kohdeAvain, paivaUtc, eilenUtc, MAAILMAN_SUOSIKKEJA, maailmanSuosikitAvain, neutraalitKohteet, lyhytAlarivi, jerusalemissa, ilmanMaanNimea,
   LAHELLA_OLETUS_M, LAHELLA_LAAJA_M, LAHELLA_ENINTAAN, LAHELLA_HAKUSADE_M, lahellaRuutu,
@@ -2032,8 +2033,10 @@ async function jatkaKeskenJaanyt(env, { jarjestelma, viestit }, raaka) {
 }
 
 /** Valmis vastaus asiakkaan SSE-muodossa (kuratoidun liven suodatus): yksi pala + loppu, kuten mallin virrassa. */
-function valmisStriimi(kors, data) {
-  const runko = `event: pala\ndata: ${JSON.stringify({ teksti: data.vastaus })}\n\n`
+function valmisStriimi(kors, data, osoite = null) {
+  // Paikka pisteestä (P-261205-3 M5): osoite-tapahtuma ennen tekstiä, kuten generoidussa virrassa.
+  const runko = (osoite ? `event: osoite\ndata: ${JSON.stringify({ osoite })}\n\n` : '')
+    + `event: pala\ndata: ${JSON.stringify({ teksti: data.vastaus })}\n\n`
     + `event: loppu\ndata: ${JSON.stringify(data)}\n\n`;
   return new Response(runko, { status: 200, headers: { ...SSE_OTSAKKEET, ...korsOtsakkeet(kors.origin, kors.sallitut) } });
 }
@@ -3842,9 +3845,11 @@ function tietoPaikka(runko) {
   const nimi = String(runko?.nimi ?? '').trim().slice(0, 120);
   const lat = Number(runko?.lat), lon = Number(runko?.lon);
   const luokka = String(runko?.luokka ?? '').replace(/[^a-z_]/g, '').slice(0, 24) || 'place';
-  if (!nimi || !Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) return null;
+  if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) return null;
   // Maailmanperintömerkki (OMISTAJAN PÄÄTÖS 27.10.2026 klo 14.15, UNESCO-koe): kohde suoraan Wikidatan tunnuksella, ei nimihakua.
   const qid = /^Q\d{1,12}$/.test(String(runko?.qid ?? '')) ? String(runko.qid) : null;
+  // Tyhjä nimi kelpaa vain pistehaulle (P-261205-3: nimeämätön paikka haetaan napautuspisteestä).
+  if (!nimi && !yleinenPaikka({ nimi, luokka, qid })) return null;
   return qid ? { nimi, lat, lon, luokka, qid } : { nimi, lat, lon, luokka };
 }
 
@@ -3900,15 +3905,35 @@ function tietotekstiLaskuri(pyynto, env, lupa, ctx) {
   if (ctx?.waitUntil) ctx.waitUntil(kirjoitukset); else return kirjoitukset;
 }
 
+/**
+ * Tekstin lähderivi. Paikka pisteestä (P-261205-3 M3): OSM-maininta, Wikipedian kieli ja otsikko, suomennosmerkintä
+ * (pisteLahdeRivi); muuten ennallaan "Wikidata, Wikipedia".
+ */
+function tietoLahdeRivi(kortti, lahde) {
+  if (kortti?.piste) return pisteLahdeRivi({ osoite: kortti.osoite, wiki: lahde, vara: kortti.kieliVara });
+  return !lahde ? 'Wikidata' : lahde.kielet ? `Wikidata, Wikipedia (${lahde.kielet.join(', ')})` : 'Wikidata, Wikipedia';
+}
+
 /** Kortin faktat R2:sta tai Wikidatasta: { kortti } tai { virhe }. */
 async function tietokorttiFaktat(pyynto, env, paikka, ctx) {
   const avain = korttiAvain(paikka);
   const valmis = await pysyvaLue(env.PUHE_R2, avain);
-  if (valmis) return { kortti: JSON.parse(valmis), valmiina: true };
+  if (valmis) {
+    const k = JSON.parse(valmis);
+    return k.eiloydy ? { virhe: 'eiloydy' } : { kortti: k, valmiina: true };
+  }
   if (tietoKaynnissa.has(avain)) return tietoKaynnissa.get(avain);
   const tyo = (async () => {
     if (await tietoRajaYlittyy(pyynto, env, ctx)) return { virhe: 'raja' };
     const haku = (url, o) => fetch(url, o);
+    // PAIKKA PISTEESTÄ (P-261205-3): nimeämätön paikka (Kirkko, elävän kartan kohde) haetaan pisteestä joka maassa samalla
+    // polulla: Nominatim reverse → maan kieli → Wikipedian geohaku. Ei mitään → 'eiloydy' (muistetaan 30 päivää).
+    if (yleinenPaikka(paikka)) {
+      const k = await pisteFaktat(haku, (la, lo) => nominatimReverse(haku, env, la, lo), paikka);
+      const kortti = k ? { ...k, paikka } : { eiloydy: true, paikka };
+      await pysyvaKirjoita(env.PUHE_R2, avain, JSON.stringify(kortti), k ? TIETOKORTTI_TTL_S : EI_LAHDETTA_TTL_S);
+      return kortti.eiloydy ? { virhe: 'eiloydy' } : { kortti, valmiina: false };
+    }
     const e = paikka.qid ? await haeEntiteetti(haku, paikka.qid) : await linkitaWikidata(haku, paikka);
     const kortti = e ? await korttiFaktat(haku, e, paikka.nimi) : { qid: null, nimi: paikka.nimi, rivit: [], kuva: null, wiki: {} };
     kortti.paikka = paikka;
@@ -3925,6 +3950,9 @@ async function hoidaTietokortti(pyynto, env, kors, runko, ctx) {
   try {
     const t = await tietokorttiFaktat(pyynto, env, paikka, ctx);
     if (t.virhe === 'raja') return vastaa({ virhe: 'raja', viesti: 'Päivän uudet kortit on käytetty.' }, { status: 429, ...kors });
+    // Pisteestä ei osoitetta eikä artikkelia (P-261205-3 M3): onnistunut vastaus ilman faktoja → natiivi (NapautusTiedot) näyttää
+    // "Tästä paikasta ei vielä ole tietoja." (virhetila 502 näyttäisi "Tietoja ei juuri nyt saatu.").
+    if (t.virhe === 'eiloydy') return vastaa({ virhe: 'eiloydy', nimi: paikka.nimi, rivit: [], kuva: null, valmiina: true }, kors);
     // Kohdetyyppi (omistaja 27.10. 13.23): kortin lajista, myös jo tallennetuille korteille (ei uutta avainta).
     // Maailmanperintömerkin kortti (UNESCO-koe 14.15): tyyppi Maailmanperintö.
     const perinto = paikka.luokka === 'perinto';
@@ -3958,16 +3986,19 @@ async function hoidaTietoteksti(pyynto, env, kors, runko, ctx) {
   const paikka = tietoPaikka(runko);
   if (!paikka) return vastaa({ virhe: 'kysely', viesti: 'Nimi, lat, lon ja luokka puuttuvat.' }, { status: 400, ...kors });
   const t = await tietokorttiFaktat(pyynto, env, paikka, ctx).catch(() => ({ virhe: 'lahde' }));
+  if (t.virhe === 'eiloydy') return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: true, lahde: null });
   if (t.virhe) return vastaa({ virhe: t.virhe, viesti: 'Korttia ei saatu.' }, { status: t.virhe === 'raja' ? 429 : 502, ...kors });
   const kortti = t.kortti;
+  const osoiteEnsin = kortti.osoite ?? null;
   const avain = tekstiAvain(kortti.qid ?? korttiAvain(paikka), 'fi');
   const valmis = await pysyvaLue(env.PUHE_R2, avain);
-  if (valmis) return valmisStriimi(kors, { vastaus: valmis, valmiina: true, lahde: kortti.lahdeRivi ?? null });
+  if (valmis) return valmisStriimi(kors, { vastaus: valmis, valmiina: true, lahde: kortti.lahdeRivi ?? null }, osoiteEnsin);
   const lahde = await wikiLahde((url, o) => fetch(url, o), kortti.wiki, true);
   // Resepti 1.1 kohta 5: "Lähde: Wikidata, Wikipedia" (Wikipedian teksti CC BY-SA 4.0, Pulun teksti omaa sanamuotoa).
   // Suomenkielinen tynkä + englanninkielinen artikkeli: molemmat lähderivillä (SK 27.10., kaksi CC BY-SA -lähdettä).
-  const lahdeRivi = !lahde ? 'Wikidata' : lahde.kielet ? `Wikidata, Wikipedia (${lahde.kielet.join(', ')})` : 'Wikidata, Wikipedia';
-  if (!lahde && !kortti.rivit?.length) return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi });
+  const lahdeRivi = tietoLahdeRivi(kortti, lahde);
+  // Paikka pisteestä ilman artikkelia: kortissa on osoite, tekstiä ei kirjoiteta (P-261205-3 M3).
+  if (!lahde && (kortti.piste || !kortti.rivit?.length)) return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi }, osoiteEnsin);
   if (await tietoRajaYlittyy(pyynto, env, ctx)) return vastaa({ virhe: 'raja', viesti: 'Päivän uudet tekstit on käytetty.' }, { status: 429, ...kors });
   const syote = pulunViesti(kortti, lahde);
   const { readable, kirjoitin, laheta } = sseVirta();
@@ -4001,6 +4032,8 @@ async function hoidaTietoteksti(pyynto, env, kors, runko, ctx) {
     const purkaja = new TextDecoder();
     let jono = '', teksti = '', stop = null, virhe = null;
     try {
+      // Paikka pisteestä (P-261205-3 M5): osoite ennen mallin ensimmäistä palaa (kirjoitus vasta tässä: virta on jo palautettu).
+      if (osoiteEnsin) await laheta('osoite', { osoite: osoiteEnsin, lahde: lahdeRivi });
       for (;;) {
         const { value, done } = await lukija.read();
         if (done) break;
@@ -4104,25 +4137,29 @@ async function hoidaTietotekstiOsa(pyynto, env, kors, runko, ctx) {
   if (!paikka) return vastaa({ virhe: 'kysely', viesti: 'Nimi, lat, lon ja luokka puuttuvat.' }, { status: 400, ...kors });
   const osa = runko.osa;
   const t = await tietokorttiFaktat(pyynto, env, paikka, ctx).catch(() => ({ virhe: 'lahde' }));
+  if (t.virhe === 'eiloydy') return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: true, lahde: null, osa, tarkistettu: TEKSTI_TARKISTETTU });
   if (t.virhe) return vastaa({ virhe: t.virhe, viesti: 'Korttia ei saatu.' }, { status: t.virhe === 'raja' ? 429 : 502, ...kors });
   const kortti = t.kortti;
   const tunnus = kortti.qid ?? korttiAvain(paikka);
+  // Osoite-tapahtuma vain johdannon virtaan (Lue lisää tulee taustalla vasta tarkistuksen jälkeen).
+  const osoiteEnsin = osa === 'johdanto' ? kortti.osoite ?? null : null;
   const avain = osaAvain(tunnus, 'fi', osa);
   const lahdeRiviTalletettu = kortti.lahdeRivi ?? null;
   const valmis = await pysyvaLue(env.PUHE_R2, avain);
   // Tallessa oleva teksti palautetaan aina: ei lupaa eikä kattoa (KK 4.12.). tarkistettu: ihmisen tarkistama (nyt aina epätosi).
-  if (valmis) return valmisStriimi(kors, { vastaus: valmis, valmiina: true, lahde: lahdeRiviTalletettu, osa, tarkistettu: TEKSTI_TARKISTETTU });
+  if (valmis) return valmisStriimi(kors, { vastaus: valmis, valmiina: true, lahde: lahdeRiviTalletettu, osa, tarkistettu: TEKSTI_TARKISTETTU }, osoiteEnsin);
   // Pelin live-oikeus (LiveOikeus.cs): ilman sitä peli pyytää vain tallessa olevaa tekstiä (live: false).
   if (runko.live === false) {
     return vastaa({ virhe: 'live-oikeus', syy: 'live-oikeus', viesti: 'Uusia tekstejä kirjoitetaan vain pelin täysversiossa.' }, { status: 403, ...kors });
   }
   // Sama lähde kuin vanhassa reitissä: koko artikkeli ja englanninkielinen rinnalle (fi-johdannon virheet, KK 27.10.: Windsorin saksit).
   const lahde = await wikiLahde((url, o) => fetch(url, o), kortti.wiki, true);
-  const lahdeRivi = !lahde ? 'Wikidata' : lahde.kielet ? `Wikidata, Wikipedia (${lahde.kielet.join(', ')})` : 'Wikidata, Wikipedia';
+  const lahdeRivi = tietoLahdeRivi(kortti, lahde);
   // LÄHDETTÄ EI OLE (ei Wikidata-tunnusta eikä artikkelia, tehtävä M6): ei mallikutsua eikä kattoa; tieto muistetaan 30 päivää.
-  if (!lahde && !kortti.rivit?.length) {
+  // Paikka pisteestä ilman artikkelia: kortissa on osoite ja lähderivi, tekstiä ei kirjoiteta (P-261205-3 M3).
+  if (!lahde && (kortti.piste || !kortti.rivit?.length)) {
     await pysyvaKirjoita(env.PUHE_R2, avain, EI_LAHDETTA, EI_LAHDETTA_TTL_S);
-    return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi, osa, tarkistettu: TEKSTI_TARKISTETTU });
+    return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi, osa, tarkistettu: TEKSTI_TARKISTETTU }, osoiteEnsin);
   }
   let johdanto = '', johdantoTallessa = false;
   if (osa === 'lisaa') {
@@ -4169,6 +4206,8 @@ async function hoidaTietotekstiOsa(pyynto, env, kors, runko, ctx) {
     const purkaja = new TextDecoder();
     let jono = '', teksti = '', stop = null, virhe = null;
     try {
+      // Paikka pisteestä (P-261205-3 M5): osoite ennen mallin ensimmäistä palaa (kirjoitus vasta tässä: virta on jo palautettu).
+      if (osoiteEnsin) await laheta('osoite', { osoite: osoiteEnsin, lahde: lahdeRivi });
       for (;;) {
         const { value, done } = await lukija.read();
         if (done) break;

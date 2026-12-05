@@ -81,6 +81,47 @@ export async function nominatimHaku(haku, env, kysely, { geometria = false, osmT
   return tulos;
 }
 
+/** Reverse-haun osoite (zoom 18 = rakennus, osoitteen osat, nimet suomeksi). */
+export function reverseOsoite(juuri, lat, lon) {
+  return `${String(juuri || NOMINATIM_OLETUS).replace(/\/+$/, '')}/reverse?format=jsonv2&zoom=18&addressdetails=1&accept-language=fi`
+    + `&lat=${Number(lat).toFixed(6)}&lon=${Number(lon).toFixed(6)}`;
+}
+
+/**
+ * Paikka pisteestä (P-261205-3, tietokortti.js pisteFaktat): Nominatim reverse samalla vuorolla (≤ 1/s), UA:lla ja
+ * KV-välimuistilla kuin nominatimHaku; avain piste 5 desimaalilla (~1 m). Palauttaa { name, address, osm } tai null
+ * (tyhjä tulos välimuistiin 7 vrk; palvelinvirhettä ei välimuisteta).
+ */
+export async function nominatimReverse(haku, env, lat, lon) {
+  if (!Number.isFinite(Number(lat)) || !Number.isFinite(Number(lon))) return null;
+  const kv = env?.POLLO_KV ?? null;
+  const avain = `nominatim:v1:r:${Number(lat).toFixed(5)},${Number(lon).toFixed(5)}`;
+  if (kv) {
+    const talletettu = await kv.get(avain).catch(() => null);
+    if (talletettu) {
+      const t = JSON.parse(talletettu);
+      return t.tyhja ? null : t;
+    }
+  }
+  await vuoro(kv);
+  let tulos = null;
+  try {
+    const v = await haku(reverseOsoite(env?.NOMINATIM_OSOITE, lat, lon),
+      { headers: { 'user-agent': UA, accept: 'application/json' }, signal: AbortSignal.timeout?.(5000) });
+    if (!v.ok) return null;
+    const d = await v.json();
+    if (d && !d.error && d.address) {
+      tulos = { name: d.name || null, address: d.address, osm: `${d.osm_type ?? ''}${d.osm_id ?? ''}` };
+    }
+  } catch {
+    return null;
+  }
+  if (kv) {
+    await kv.put(avain, JSON.stringify(tulos ?? { tyhja: true }), tulos ? {} : { expirationTtl: TYHJA_TTL_S }).catch(() => {});
+  }
+  return tulos;
+}
+
 function etaisyys(a, b) {
   const r = Math.PI / 180, R = 6371000;
   const dLat = (b[0] - a[0]) * r, dLon = (b[1] - a[1]) * r;
