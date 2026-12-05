@@ -36,7 +36,7 @@ import {
   korttiAvain, tekstiAvain, linkitaWikidata, haeEntiteetti, korjausPalaute, korttiFaktat, wikiLahde, pulunViesti, TIETOKORTTI_TTL_S, KARTAN_TIETOKORTTI_KEHOTE,
   tarkistaTeksti, EI_LAHDETTA, kohdeTyyppi, osaAvain, JOHDANTO_KEHOTE, LISAA_KEHOTE, lisaaViesti, tarkistaJohdanto, tarkistaLisaa, hylkayksenVakavuus,
   KYSYMYS_KEHOTE, kysymysViesti, tarkistaKysymykset, kelvollisetKysymykset, vaihdaKysymykset, jasennaLisaa, siistiLisaa, siivoaMeta,
-  TIETOTEKSTI_TURVAPROFIILI, yleinenPaikka, pisteFaktat, pisteLahdeRivi,
+  TIETOTEKSTI_TURVAPROFIILI, yleinenPaikka, pisteFaktat, pisteLahdeRivi, kortinArtikkeli, artikkelinKuvat, galleriaAvain,
 } from './tietokortti.js';
 import { nominatimReverse } from './nominatim.js';
 import {
@@ -3973,6 +3973,35 @@ async function hoidaTietokortti(pyynto, env, kors, runko, ctx) {
   }
 }
 
+/*
+ * PAIKKANOSTON GALLERIA (OMISTAJAN PÄÄTÖS 5.12.2026 klo 10.28, P-261205-5; KK:N PÄÄTÖS 10.38): tehtävä tietokortti-kuvat, jonka natiivi
+ * pyytää vasta kuvan napautuksesta (kerran korttia kohden). Sama paikka kuin tietokortissa → kortti R2:sta (ei uutta geohakua) → kortin
+ * oma artikkeli (kortinArtikkeli: wiki-kenttä, kieli lahdeKieli) → artikkelinKuvat (≤ 12 vapaata kuvaa, tekijä ja lisenssi jokaisella).
+ * Tulos R2:een kortin avaimen viereen (galleriaAvain); hetkellinen virhe (haku kaatui, kortti hetkellinen) ei tallennu (TARKASTUS-d0ecd8c53 K1).
+ */
+async function hoidaTietokorttiKuvat(pyynto, env, kors, runko, ctx) {
+  const paikka = tietoPaikka(runko);
+  if (!paikka) return vastaa({ virhe: 'kysely', viesti: 'Nimi, lat, lon ja luokka puuttuvat.' }, { status: 400, ...kors });
+  const avain = galleriaAvain(korttiAvain(paikka));
+  const valmis = await pysyvaLue(env.PUHE_R2, avain);
+  if (valmis) return vastaa({ ...JSON.parse(valmis), valmiina: true }, kors);
+  try {
+    const t = await tietokorttiFaktat(pyynto, env, paikka, ctx);
+    if (t.virhe === 'raja') return vastaa({ virhe: 'raja', viesti: 'Päivän uudet kortit on käytetty.' }, { status: 429, ...kors });
+    if (t.virhe === 'eiloydy') return vastaa({ kuvat: [], valmiina: true }, kors);
+    if (t.virhe) return vastaa({ virhe: 'lahde', viesti: 'Kuvia ei juuri nyt saatu.' }, { status: 502, ...kors });
+    const artikkeli = kortinArtikkeli(t.kortti);
+    const kuvat = artikkeli ? await artikkelinKuvat((url, o) => fetch(url, o), artikkeli) : [];
+    if (!t.kortti.hetkellinen) {
+      await pysyvaKirjoita(env.PUHE_R2, avain, JSON.stringify({ kuvat }), kuvat.length ? TIETOKORTTI_TTL_S : EI_LAHDETTA_TTL_S);
+    }
+    return vastaa({ kuvat, valmiina: false }, kors);
+  } catch (virhe) {
+    console.log(`pollo: tietokortti-kuvat ${paikka.nimi}: ${virhe?.message ?? virhe}`);
+    return vastaa({ virhe: 'lahde', viesti: 'Kuvia ei juuri nyt saatu.' }, { status: 502, ...kors });
+  }
+}
+
 /** SSE-virta asiakkaalle: kirjoitin ja laheta(laji, data). */
 function sseVirta() {
   const koodaaja = new TextEncoder();
@@ -4424,6 +4453,7 @@ export default {
     // Kartan tietokortit (Raamattu 2.203): faktat heti, Pulun teksti striimataan; molemmat R2:een kaikille pelaajille.
     if (runko?.tehtava === 'tietokortti') return hoidaTietokortti(pyynto, env, kors, runko, ctx);
     if (runko?.tehtava === 'tietoteksti') return hoidaTietoteksti(pyynto, env, kors, runko, ctx);
+    if (runko?.tehtava === 'tietokortti-kuvat') return hoidaTietokorttiKuvat(pyynto, env, kors, runko, ctx);
 
     /*
      * Nimetön kävijälaskuri (kaynnit.js): ping ei koskaan kaada pyyntöä ja
