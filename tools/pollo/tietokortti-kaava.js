@@ -168,12 +168,13 @@ export function viitatut(e, ryhma) {
 
 /**
  * 1.4 faktarivit "Otsikko: arvo" lajin ryhmälle (enintään viisi). nimi(q) = suomenkielinen nimi viitatulle kohteelle (1.7).
- * alue: P131-ketjun alin ei-maa-taso (kutsuja antaa nimen); pois, jos sama kuin maa.
+ * alue: P131-ketjun alin ei-maa-taso (kutsuja antaa nimen); pois, jos sama kuin maa. nimiFi(q) = vain suomenkielinen nimiö (Tyyli; ilman
+ * sitä rivi pois, nippu 13 M2); henkilö- ja paikannimet nimi(q):llä en-varoineen.
  */
-export function faktarivit(e, { nimi: lajiNimi, ryhma }, nimi = () => null, maa = null) {
+export function faktarivit(e, { nimi: lajiNimi, ryhma }, nimi = () => null, maa = null, nimiFi = () => null) {
   const r = [];
   const lisaa = (otsikko, arvo) => { if (arvo) r.push(`${otsikko}: ${arvo}`); };
-  const ensim = (p) => viitteet(e, p).map(nimi).find(Boolean) ?? null;
+  const ensim = (p, n = nimi) => viitteet(e, p).map(n).find(Boolean) ?? null;
   const kaksi = (p) => viitteet(e, p).map(nimi).filter(Boolean).slice(0, 2).join(', ') || null;
   const alue = () => { const a = ensim('P131'); return a && a !== maa ? a : null; };
   const as = valitseAsukkaat(e);
@@ -214,7 +215,7 @@ export function faktarivit(e, { nimi: lajiNimi, ryhma }, nimi = () => null, maa 
       lisaa('Rakennettu', aika(e, 'P571'));
       lisaa('Avattu', aika(e, 'P1619'));
       lisaa('Arkkitehti', kaksi('P84'));
-      lisaa('Tyyli', ensim('P149'));
+      lisaa('Tyyli', ensim('P149', nimiFi));   // nippu 13 M2: tyyli vain suomenkielisestä nimiöstä, ei englantia
       lisaa('Korkeus', korkeus(metreina(suure(e, 'P2048'))));
       break;
     case 'torni':
