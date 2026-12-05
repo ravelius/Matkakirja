@@ -2,7 +2,7 @@
 // palvelin env:stä, geometria → reittipisteet (ketjutus, Douglas–Peucker ≤ 30, alueen keskilinja).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { nominatimHaku, geometriaPisteiksi, harvenna, NOMINATIM_OLETUS } from '../tools/pollo/nominatim.js';
+import { nominatimHaku, nominatimReverse, REVERSE_VIRHE, geometriaPisteiksi, harvenna, NOMINATIM_OLETUS } from '../tools/pollo/nominatim.js';
 import { paikanKorostus, paikanKoordinaatit } from '../tools/pollo/opas.js';
 
 function muisti() {
@@ -31,6 +31,57 @@ test('nominatimHaku: oma UA ilman sähköpostia, palvelin env:stä, pysyvä väl
   assert.equal(await nominatimHaku(haku, env, 'Tuntematon', {}), null);
   assert.equal(kutsut.length, 2, 'tyhjä tulos välimuistissa');
   assert.equal(NOMINATIM_OLETUS, 'https://nominatim.openstreetmap.org');
+});
+
+test('nominatimReverse (P-261205-3): zoom 18, osoitteen osat suomeksi, sama UA ja välimuisti; tyhjäkin välimuistiin', async () => {
+  const kutsut = [];
+  const haku = async (url, init) => {
+    kutsut.push({ url, ua: init.headers['user-agent'] });
+    if (url.includes('lat=10.000000')) return new Response(JSON.stringify({ error: 'Unable to geocode' }), { status: 200 });
+    return new Response(JSON.stringify({ name: 'Oude Kerk', osm_type: 'way', osm_id: 3,
+      address: { road: 'Oudekerksplein', house_number: '23', city: 'Amsterdam', country_code: 'nl' } }), { status: 200 });
+  };
+  const m = muisti();
+  const env = { POLLO_KV: m.POLLO_KV, NOMINATIM_OSOITE: 'https://oma.nominatim.example/' };
+  const a = await nominatimReverse(haku, env, 52.3745, 4.8984);
+  assert.deepEqual([a.name, a.address.country_code, a.osm], ['Oude Kerk', 'nl', 'way3']);
+  assert.equal(kutsut[0].url, 'https://oma.nominatim.example/reverse?format=jsonv2&zoom=18&addressdetails=1&accept-language=fi&lat=52.374500&lon=4.898400');
+  assert.doesNotMatch(kutsut[0].ua, /@/);
+  assert.match(kutsut[0].ua, /Matkakirja/);
+  await nominatimReverse(haku, env, 52.374501, 4.898401);
+  assert.equal(kutsut.length, 1, 'välimuistista (piste 5 desimaalilla)');
+  assert.equal(await nominatimReverse(haku, env, 10, 10), null);
+  assert.equal(await nominatimReverse(haku, env, 10, 10), null);
+  assert.equal(kutsut.length, 2, 'tyhjä tulos välimuistissa');
+  assert.equal(await nominatimReverse(haku, env, NaN, 1), null);
+  assert.equal(kutsut.length, 2);
+});
+
+test('nominatimReverse (K1, TARKASTUS-d0ecd8c53): 503, 429 ja verkkovirhe → REVERSE_VIRHE (erottuu tyhjästä), ei välimuistiin', async () => {
+  let tila = 503;
+  const kutsut = [];
+  const haku = async (url) => {
+    kutsut.push(url);
+    if (tila === 'verkko') throw new TypeError('fetch failed');
+    if (tila !== 200) return new Response('virhe', { status: tila });
+    return new Response(JSON.stringify({ name: 'Oude Kerk', osm_type: 'way', osm_id: 3, address: { road: 'Oudekerksplein', country_code: 'nl' } }));
+  };
+  const m = muisti();
+  const env = { POLLO_KV: m.POLLO_KV };
+  const a = await nominatimReverse(haku, env, 52.3745, 4.8984);
+  assert.equal(a, REVERSE_VIRHE);
+  assert.equal(a.virhe, true);
+  assert.notEqual(a, null, 'virhe erottuu tyhjästä');
+  assert.equal(m.kv.size, 0, '503 ei välimuistiin');
+  tila = 429;
+  assert.equal((await nominatimReverse(haku, env, 52.3745, 4.8984)).virhe, true);
+  tila = 'verkko';
+  assert.equal((await nominatimReverse(haku, env, 52.3745, 4.8984)).virhe, true);
+  assert.equal(m.kv.size, 0);
+  tila = 200;
+  assert.equal((await nominatimReverse(haku, env, 52.3745, 4.8984)).name, 'Oude Kerk', 'toipuu: uusi haku');
+  assert.equal(kutsut.length, 4);
+  assert.equal(m.kv.size, 1, 'onnistunut välimuistiin');
 });
 
 test('nominatimHaku: enintään 1 haku sekunnissa (isolaatin vuoro)', async () => {

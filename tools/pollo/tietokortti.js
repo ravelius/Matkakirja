@@ -29,12 +29,167 @@ const LUONTO = new Set(['Q8502', 'Q54050', 'Q207326', 'Q23397', 'Q4022', 'Q165',
   'Q46831', 'Q34763', 'Q45776', 'Q133056', 'Q35666', 'Q47521', 'Q8072', 'Q6017969']);
 const ASUTUSLUOKAT = new Set(['city', 'town', 'village', 'hamlet', 'suburb', 'quarter', 'neighbourhood', 'isolated_dwelling']);
 
-/** Välimuistin avain: luokka, nimi ja piste 0,01°:n tarkkuudella (sama paikka eri palasta = sama kortti). */
+/**
+ * Välimuistin avain: luokka, nimi ja piste 0,01°:n tarkkuudella (sama paikka eri palasta = sama kortti). Nimeämätön paikka
+ * (yleinenPaikka: "Kirkko", tyhjä nimi, elävän kartan kohde) saa pistekohtaisen avaimen 5 desimaalilla (~1 m; P-261205-3 M4:
+ * yleisnimi + 2 desimaalia yhdisti saman kilometrin kirkot yhdeksi kortiksi).
+ */
 export function korttiAvain({ nimi, lat, lon, luokka, qid }) {
   // Maailmanperintömerkki (UNESCO-koe 27.10.2026): kohde tunnuksella, oma avain (nimihaulla tallennettu kortti ei jää voimaan).
   if (qid) return `tietokortti:${TIETOKORTTI_VERSIO}:${luokka}:${qid}`;
   const n = String(nimi ?? '').trim().toLowerCase().normalize('NFC');
+  if (yleinenPaikka({ nimi, luokka, qid })) {
+    return `tietokortti:${TIETOKORTTI_VERSIO}:piste:${luokka}:${n}:${Number(lat).toFixed(5)}:${Number(lon).toFixed(5)}`;
+  }
   return `tietokortti:${TIETOKORTTI_VERSIO}:${luokka}:${n}:${Number(lat).toFixed(2)}:${Number(lon).toFixed(2)}`;
+}
+
+/*
+ * PAIKKA PISTEESTÄ (OMISTAJAN PÄÄTÖS 5.12.2026 klo 08.28, P-261205-3; P-261129-37, P-261204-14, P-261204-39): nimeämätön paikka
+ * (tyyppimerkki "Kirkko", elävän kartan kohde, tyhjä nimi) haetaan napautuspisteestä, ei nimellä, sama koodipolku joka maassa:
+ *   1. Nominatim reverse (nominatim.js nominatimReverse) → osoiterivi ja maakoodi,
+ *   2. maakoodi → Wikipedian kieli (MAA_KIELI; tuntematon → en ja lähderiville merkintä),
+ *   3. Wikipedian geohaku (list=geosearch, säde PISTE_SADE_M) maan kielellä → lähin artikkeli (nimen täsmäys ensin).
+ * Artikkeli luetaan tekstireitillä (wikiLahde) ja suomennetaan mallilla (pulunViesti); lähderivi pisteLahdeRivi.
+ */
+
+/** Yleisnimet, joilla nimihaku ei löydä mitään (natiivin MerkkiTiedosto.TyyppiNimi ja sillat). */
+export const YLEISNIMET = new Set(['kirkko', 'temppeli', 'palatsi', 'asema', 'rakennus', 'silta', 'paikka']);
+/** Elävän kartan kohteen luokka (natiivi "elava-kohde"; tietoPaikka siistii väliviivan pois). */
+const ELAVA_LUOKAT = new Set(['elava-kohde', 'elavakohde']);
+
+/** Haetaanko paikka pisteestä: ei Wikidata-tunnusta ja (elävän kartan kohde, yleisnimi tai tyhjä nimi). */
+export function yleinenPaikka({ nimi, luokka, qid }) {
+  if (qid) return false;
+  const n = String(nimi ?? '').trim().toLowerCase();
+  return !n || ELAVA_LUOKAT.has(String(luokka ?? '')) || YLEISNIMET.has(n);
+}
+
+/** Geohaun säde metreinä (tehtävä: ≤ 150 m; 100 m pitää naapurikorttelin artikkelit poissa). */
+export const PISTE_SADE_M = 100;
+
+/**
+ * Maakoodi (ISO 3166-1, Nominatimin country_code) → Wikipedian kielikoodi: maan pääkieli, jolla paikallinen artikkeli on
+ * todennäköisimmin. Monikielisissä maissa suurin kieli (be → nl, ch → de, ca → en). Ei kaupunkeja; uusi maa = uusi rivi.
+ */
+export const MAA_KIELI = Object.freeze({
+  fi: 'fi', se: 'sv', no: 'no', dk: 'da', is: 'is', ee: 'et', lv: 'lv', lt: 'lt',
+  gb: 'en', ie: 'en', us: 'en', ca: 'en', au: 'en', nz: 'en', za: 'en', in: 'en', sg: 'en', ng: 'en', ke: 'en', gh: 'en',
+  fr: 'fr', be: 'nl', lu: 'fr', mc: 'fr', sn: 'fr', ci: 'fr', ma: 'fr', tn: 'fr', dz: 'fr',
+  nl: 'nl', de: 'de', at: 'de', ch: 'de', li: 'de',
+  it: 'it', sm: 'it', va: 'it', es: 'es', ad: 'ca', pt: 'pt', br: 'pt', ao: 'pt', mz: 'pt',
+  mx: 'es', ar: 'es', cl: 'es', co: 'es', pe: 'es', ve: 'es', cu: 'es', uy: 'es', ec: 'es', bo: 'es', py: 'es',
+  pl: 'pl', cz: 'cs', sk: 'sk', hu: 'hu', si: 'sl', hr: 'hr', rs: 'sr', ba: 'bs', me: 'sr', mk: 'mk', al: 'sq',
+  ro: 'ro', md: 'ro', bg: 'bg', gr: 'el', cy: 'el', mt: 'en', tr: 'tr', ua: 'uk', by: 'be', ru: 'ru',
+  ge: 'ka', am: 'hy', az: 'az', kz: 'kk', uz: 'uz',
+  il: 'he', eg: 'ar', sa: 'ar', ae: 'ar', jo: 'ar', lb: 'ar', iq: 'ar', sy: 'ar', ir: 'fa', pk: 'ur',
+  cn: 'zh', tw: 'zh', hk: 'zh', jp: 'ja', kr: 'ko', vn: 'vi', th: 'th', id: 'id', my: 'ms', ph: 'en', kh: 'km', np: 'ne',
+  et: 'am', tz: 'sw',
+});
+
+/** Maakoodista kieli: { kieli, vara } (vara = tuntematon maa, käytettiin englantia). */
+export function maaKieli(maakoodi) {
+  const k = MAA_KIELI[String(maakoodi ?? '').trim().toLowerCase()];
+  return k ? { kieli: k, vara: false } : { kieli: 'en', vara: true };
+}
+
+/** Wikipedian geohaun osoite: KIELI.wikipedia.org, list=geosearch, gscoord lat|lon, säde ≤ 150 m. */
+export function geohakuOsoite(kieli, lat, lon, sade = PISTE_SADE_M) {
+  return `https://${kieli}.wikipedia.org/w/api.php?action=query&format=json&list=geosearch`
+    + `&gscoord=${Number(lat).toFixed(6)}%7C${Number(lon).toFixed(6)}&gsradius=${Math.min(150, Math.max(10, Math.round(sade)))}`
+    + '&gslimit=10&gsnamespace=0';
+}
+
+const vertaa = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+/**
+ * Lähin artikkeli pisteestä maan kielellä: { kieli, otsikko, etaisyys } tai null. Jos jokin osuma täsmää paikan nimeen
+ * (Nominatimin nimi, esim. "Église Saint-Paul-Saint-Louis"), se voittaa lähimmän.
+ */
+export async function geohaku(haku, kieli, lat, lon, nimet = []) {
+  const d = await haeJson(haku, geohakuOsoite(kieli, lat, lon));
+  const osumat = (d?.query?.geosearch ?? []).filter((g) => g?.title && Number.isFinite(Number(g.dist)))
+    .sort((a, b) => Number(a.dist) - Number(b.dist));
+  if (!osumat.length) return null;
+  const n = nimet.map(vertaa).filter((x) => x.length >= 4);
+  // Lyhyt otsikko ("Paris") ei täsmää pitkään nimeen, joka vain sisältää sen (TARKASTUS-d0ecd8c53 V3): otsikko ≥ puolet nimestä.
+  const tasma = osumat.find((g) => {
+    const t = vertaa(g.title);
+    return n.some((x) => t.includes(x) || (t.length >= 4 && 2 * t.length >= x.length && x.includes(t)));
+  });
+  const g = tasma ?? osumat[0];
+  return { kieli, otsikko: g.title, etaisyys: Math.round(Number(g.dist)) };
+}
+
+/** Nominatim reverse -vastauksen osoite → "Tie numero, postinumero Kaupunki" (suomeksi, accept-language=fi); null, jos ei tietä. */
+export function osoiteRivi(osoite) {
+  const a = osoite ?? {};
+  const tie = a.road ?? a.pedestrian ?? a.footway ?? a.square ?? a.place ?? null;
+  const kaupunki = a.city ?? a.town ?? a.village ?? a.municipality ?? a.suburb ?? null;
+  const osat = [tie ? [tie, a.house_number].filter(Boolean).join(' ') : null, [a.postcode, kaupunki].filter(Boolean).join(' ') || null];
+  return osat.some(Boolean) ? osat.filter(Boolean).join(', ') : null;
+}
+
+/** Yleisnimen laji kortin tyyppiä varten (KOHDETYYPIT): Asema → Rautatieasema, tuntematon → Paikka. */
+function pisteLaji(nimi) {
+  const n = String(nimi ?? '').trim();
+  const iso = n.charAt(0).toUpperCase() + n.slice(1).toLowerCase();
+  if (iso === 'Asema') return 'Rautatieasema';
+  return KOHDETYYPIT.some((k) => k.lajit.includes(iso)) ? iso : 'Paikka';
+}
+
+/**
+ * Lähderivi (M3): OSM-maininta (ODbL), Wikipedian kieli ja otsikko, suomennosmerkintä vieraskieliselle lähteelle ja
+ * kielen arvaus, jos maa oli tuntematon.
+ */
+export function pisteLahdeRivi({ osoite, wiki, vara }) {
+  const osat = [];
+  if (osoite) osat.push('© OpenStreetMap-tekijät');
+  if (wiki?.otsikko) {
+    osat.push(`Wikipedia (${wiki.kieli}): ${wiki.otsikko}${wiki.kieli !== 'fi' ? ', suomennettu automaattisesti' : ''}`);
+  }
+  if (vara) osat.push('kieli arvattu (en)');
+  return osat.join(' · ');
+}
+
+/**
+ * Nimeämättömän paikan kortti pisteestä: reverse (osoite, maa) → kieli → geohaku. reverse = (lat, lon) → Nominatimin
+ * jsonv2-vastaus, null (aidosti tyhjä) tai { virhe: true } (nominatim.js REVERSE_VIRHE). Palauttaa:
+ *   - kortin; hetkellinen: true, jos reverse tai geohaku kaatui virheeseen (worker ei tallenna pysyvästi, TARKASTUS-d0ecd8c53 K1),
+ *   - null, jos molemmat haut onnistuivat ja olivat tyhjiä (worker: virhe 'eiloydy', muistetaan 30 vrk),
+ *   - { virhe: 'lahde' }, jos tietoja ei saatu ja jokin haku kaatui virheeseen (ei eiloydy-kirjausta).
+ */
+export async function pisteFaktat(haku, reverse, paikka) {
+  const r0 = await reverse(paikka.lat, paikka.lon).catch(() => ({ virhe: true }));
+  const reverseVirhe = Boolean(r0?.virhe);
+  const r = reverseVirhe ? null : r0;
+  const osoite = osoiteRivi(r?.address);
+  const { kieli, vara } = maaKieli(r?.address?.country_code);
+  const omaNimi = String(paikka.nimi ?? '').trim();
+  let geoVirhe = false;
+  const wiki = await geohaku(haku, kieli, paikka.lat, paikka.lon, [r?.name, YLEISNIMET.has(omaNimi.toLowerCase()) ? null : omaNimi]
+    .filter(Boolean)).catch(() => { geoVirhe = true; return null; });
+  const hetkellinen = reverseVirhe || geoVirhe;
+  if (!osoite && !wiki) return hetkellinen ? { virhe: 'lahde' } : null;
+  const laji = pisteLaji(omaNimi || 'Paikka');
+  const maa = r?.address?.country ?? null;
+  return {
+    qid: null,
+    piste: true,
+    nimi: r?.name || wiki?.otsikko || omaNimi || osoite,
+    laji,
+    alarivi: alarivi(laji, maa ? [maa] : []),
+    rivit: osoite ? [`Osoite: ${osoite}`] : [],
+    osoite,
+    sijainti: maa,
+    kuva: null,
+    // Artikkeli maan kielellä (wikiLahde lukee muunkin kuin fi/en, kun avain on kieli).
+    wiki: wiki ? { [wiki.kieli]: wiki.otsikko } : {},
+    lahdeKieli: wiki?.kieli ?? null,
+    kieliVara: vara,
+    lahdeRivi: pisteLahdeRivi({ osoite, wiki, vara }),
+    ...(hetkellinen ? { hetkellinen: true } : {}),
+  };
 }
 /** Tekstin oma versio: nosto uusii kaikki tallennetut tekstit (t2 27.10.: KK:n päätös, kortin faktat eivät toistu Pulun tekstissä). */
 export const TEKSTI_VERSIO = 't2';
@@ -232,7 +387,9 @@ export async function wikiLahde(haku, wiki, pitka) {
     const fiOsa = en.teksti.length >= 2 * fi.teksti.length ? fi.teksti.split(/\n/)[0].slice(0, 800) : fi.teksti.slice(0, 2400);
     return { ...fi, kielet: ['fi', 'en'], teksti: `${fiOsa}\n\nEnglanninkielinen artikkeli:\n${en.teksti}`.slice(0, 4000) };
   }
-  const l = fi ?? en;
+  // Paikka pisteestä (P-261205-3): artikkeli maan kielellä (wiki = { fr: 'Église …' }); malli suomentaa (pulunViesti, kehote).
+  const muuKieli = !fi && !en ? Object.keys(wiki ?? {}).find((k) => k !== 'fi' && k !== 'en' && /^[a-z]{2,3}$/.test(k) && wiki[k]) : null;
+  const l = fi ?? en ?? (muuKieli ? await hae(muuKieli, wiki[muuKieli]) : null);
   return l ? { ...l, teksti: l.teksti.slice(0, 4000) } : null;
 }
 
