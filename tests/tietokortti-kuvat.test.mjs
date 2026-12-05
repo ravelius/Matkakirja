@@ -11,7 +11,7 @@ import { tyhjennaReunamuisti } from '../tools/pollo/reuna.js';
 import { HAKU_UUSINTA_MS } from '../tools/pollo/opas.js';
 import {
   pisteFaktat, artikkelinKuvat, kortinArtikkeli, lisenssiVapaa, vapaaKuva, GALLERIA_VUORO_MS, GALLERIA_ENINTAAN, GALLERIA_TIEDOSTOJA,
-  korttiAvain, PISTE_VERSIO,
+  korttiAvain, PISTE_VERSIO, kuvaKuvaus, metaArvo, KUVAUS_ENINTAAN, GALLERIA_VERSIO, FAKTA_VERSIO,
 } from '../tools/pollo/tietokortti.js';
 
 GALLERIA_VUORO_MS.vali = 0;
@@ -143,6 +143,7 @@ test('M1: paikkanoston kuva = artikkelin pageimage Commonsista vapaalla lisenssi
     tekija: 'Kuvaaja Esimerkki',
     lisenssi: 'CC BY-SA 4.0',
     lahde: `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(k.pageimage)}`,
+    kuvaus: null,
   });
   assert.equal(kortti.hetkellinen, undefined, 'onnistunut kuvahaku ei tee kortista hetkellistä');
   const pi = v.kutsut.filter((u) => u.includes('prop=pageimages'));
@@ -370,4 +371,34 @@ test('M3: uusissa funktioissa ei kaupungin nimiä eikä kiinteää kieltä (\'fr
   const k = vapaaKuva(tieto('A.jpg', { tekija: '<span class="x"><a href="/u">Anna&nbsp;M&#228;ki</a></span> (<a href="/w">website</a>)' }));
   assert.equal(k.tekija, 'Anna Mäki');
   assert.equal(vapaaKuva(tieto('A.svg', { mime: 'image/svg+xml' })), null, 'svg pois');
+});
+
+// --- Nippu 13 M8 (OMISTAJAN PÄÄTÖS 5.12.2026 klo 12.53): kuvan oma kuvaus suomeksi kuvatekstiksi -----------------------------------
+
+test('nippu 13 M8: Commonsin suomenkielinen kuvaus kuvatekstiksi, muuten null; monikieliset kentät luetaan', async () => {
+  const monikielinen = (fi, en = 'The Panthéon from the east') => ({ value: { ...(fi != null ? { fi } : {}), en, _type: 'lang' } });
+  const t = (kuvaus) => ({ ...tieto('Pantheon.jpg'), extmetadata: {
+    LicenseShortName: { value: { en: 'CC BY-SA 4.0', _type: 'lang' } }, Artist: { value: 'Anna Mäki' }, ImageDescription: kuvaus } });
+  // Suomenkielinen kuvaus siistittynä (HTML ja entiteetit pois).
+  const k = vapaaKuva(t(monikielinen('<p>Panthéon&nbsp;idästä &amp; <a href="x">Soufflot’n</a> kupoli</p>')));
+  assert.equal(k.kuvaus, 'Panthéon idästä & Soufflot’n kupoli');
+  assert.equal(k.lisenssi, 'CC BY-SA 4.0', 'monikielinen lisenssi luetaan (metaArvo)');
+  assert.equal(k.tekija, 'Anna Mäki');
+  // Ei suomeksi (vain englanti tai yksikielinen merkkijono) → null: peli näyttää paikan nimen.
+  assert.equal(vapaaKuva(t(monikielinen(null))).kuvaus, null);
+  assert.equal(vapaaKuva(t({ value: 'Only English' })).kuvaus, null);
+  assert.equal(vapaaKuva(t(undefined)).kuvaus, null);
+  assert.equal(kuvaKuvaus({ ImageDescription: monikielinen('   ') }), null, 'tyhjä');
+  // Pitkä kuvaus katkaistaan sanan rajalta.
+  const pitka = kuvaKuvaus({ ImageDescription: monikielinen('sana '.repeat(60)) });
+  assert.ok(pitka.length <= KUVAUS_ENINTAAN + 1 && pitka.endsWith('…') && !pitka.includes('  '), pitka);
+  assert.equal(metaArvo({ value: 'PD' }), 'PD');
+  assert.equal(metaArvo(undefined), '');
+  // Commons-kutsut pyytävät monikielisen metadatan (kortin kuva ja galleria), ja vanhat välimuistit luetaan uudella avaimella.
+  const lahde = readFileSync(new URL('../tools/pollo/tietokortti.js', import.meta.url), 'utf8');
+  assert.match(lahde, /const KUVAUS_KIELI = '&iiextmetadatalanguage=fi&iiextmetadatamultilang=1';/);
+  assert.equal((lahde.match(/iiurlwidth=800\$\{KUVAUS_KIELI\}/g) ?? []).length, 2, 'P18-kuva ja commonsOsoite');
+  assert.equal(GALLERIA_VERSIO, 'g2');
+  assert.equal(FAKTA_VERSIO, 'f2');
+  assert.equal(PISTE_VERSIO, 'k3');
 });
