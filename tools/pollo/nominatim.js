@@ -15,7 +15,7 @@
 import { reunaLue, reunaKirjoita } from './reuna.js';
 
 export const NOMINATIM_OLETUS = 'https://nominatim.openstreetmap.org';
-const UA = 'Matkakirja-opas/1.0 (+https://matkakirja.app)';
+export const UA = 'Matkakirja-opas/1.0 (+https://matkakirja.app)';
 const VALI_MS = 1000;
 const TYHJA_TTL_S = 7 * 24 * 60 * 60;
 let viimeisin = 0;
@@ -31,7 +31,7 @@ async function tiiviste(teksti) {
  * Odottaa vuoroa: ≤ 1 haku/s isolaatissa ja (paras mahdollinen) PoP:ssa reunamuistin aikaleimalla. Ennen 6.10. aikaleima
  * oli KV:ssä, ja jokainen haku kulutti KV:n 1 000 kirjoituksen päiväkiintiötä (reuna.js).
  */
-async function vuoro(kv, kello = Date.now) {
+export async function vuoro(kv, kello = Date.now) {
   const oma = Math.max(0, viimeisin + VALI_MS - kello());
   viimeisin = kello() + oma;
   if (oma) await nuku(oma);

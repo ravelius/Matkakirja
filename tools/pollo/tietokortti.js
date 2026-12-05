@@ -10,6 +10,7 @@
  *
  * Suomenkielinen kaava on LUONNOS (Sisältökirjuri tekee lopullisen, PT 26.10. 22.13).
  */
+import { KOHDETUNNUS_VERSIO } from './kohdetunnus.js';
 import { haeJson, siistiTekija } from './opas.js';
 import { laji, LAJI_QIDS, faktarivit, alarivi, viitatut, valitseAsukkaat } from './tietokortti-kaava.js';
 
@@ -48,7 +49,9 @@ export const PISTE_VERSIO = 'k3';
  */
 export const FAKTA_VERSIO = 'f2';
 
-export function korttiAvain({ nimi, lat, lon, luokka, qid }) {
+export function korttiAvain({ nimi, lat, lon, luokka, qid, osm }) {
+  // Kohde kartan tunnuksella (P-261205-19 M1, M3): sama OSM-kohde → sama kortti riippumatta nimestä, luokasta ja napautuspisteestä.
+  if (osm && !qid) return `tietokortti:${TIETOKORTTI_VERSIO}:osm:${KOHDETUNNUS_VERSIO}:${osm}`;
   // Maailmanperintömerkki (UNESCO-koe 27.10.2026): kohde tunnuksella, oma avain (nimihaulla tallennettu kortti ei jää voimaan).
   if (qid) return `tietokortti:${TIETOKORTTI_VERSIO}:${FAKTA_VERSIO}:${luokka}:${qid}`;
   const n = String(nimi ?? '').trim().toLowerCase().normalize('NFC');
