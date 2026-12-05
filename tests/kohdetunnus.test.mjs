@@ -167,7 +167,8 @@ test('M1: eri kohta samassa talossa → sama kortti (avain tunnuksella)', async 
     }
   });
   assert.deepEqual([...new Set(otsikot)], [`${t.tunnus} ${t.nimi}`]);
-  assert.ok(r2.has(korttiAvain({ osm: t.tunnus })), 'kortti R2:ssa tunnuksen avaimella');
+  // R2:n pysyvä avain on tila/<encodeURIComponent(avain)>.json (reuna.js pysyvaAvain).
+  assert.ok(r2.has(`tila/${encodeURIComponent(korttiAvain({ osm: t.tunnus }))}.json`), 'kortti R2:ssa tunnuksen avaimella');
   assert.equal(v.kutsut.filter((u) => u.includes('props=claims|labels|sitelinks')).length, 1, 'Wikidata kerran');
 });
 
