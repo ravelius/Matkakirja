@@ -3928,10 +3928,15 @@ async function tietokorttiFaktat(pyynto, env, paikka, ctx) {
     const haku = (url, o) => fetch(url, o);
     // PAIKKA PISTEESTÄ (P-261205-3): nimeämätön paikka (Kirkko, elävän kartan kohde) haetaan pisteestä joka maassa samalla
     // polulla: Nominatim reverse → maan kieli → Wikipedian geohaku. Ei mitään → 'eiloydy' (muistetaan 30 päivää).
+    // Hetkellinen virhe (TARKASTUS-d0ecd8c53 K1): reverse tai geohaku kaatui → kortti vain tälle vastaukselle, ei R2:een; ei
+    // tietoja ja virhe → 'lahde' (natiivi: "Tietoja ei juuri nyt saatu."). eiloydy vain, kun molemmat haut onnistuivat tyhjinä.
     if (yleinenPaikka(paikka)) {
       const k = await pisteFaktat(haku, (la, lo) => nominatimReverse(haku, env, la, lo), paikka);
+      if (k?.virhe) return { virhe: 'lahde' };
       const kortti = k ? { ...k, paikka } : { eiloydy: true, paikka };
-      await pysyvaKirjoita(env.PUHE_R2, avain, JSON.stringify(kortti), k ? TIETOKORTTI_TTL_S : EI_LAHDETTA_TTL_S);
+      if (!kortti.hetkellinen) {
+        await pysyvaKirjoita(env.PUHE_R2, avain, JSON.stringify(kortti), k ? TIETOKORTTI_TTL_S : EI_LAHDETTA_TTL_S);
+      }
       return kortti.eiloydy ? { virhe: 'eiloydy' } : { kortti, valmiina: false };
     }
     const e = paikka.qid ? await haeEntiteetti(haku, paikka.qid) : await linkitaWikidata(haku, paikka);
@@ -3953,6 +3958,8 @@ async function hoidaTietokortti(pyynto, env, kors, runko, ctx) {
     // Pisteestä ei osoitetta eikä artikkelia (P-261205-3 M3): onnistunut vastaus ilman faktoja → natiivi (NapautusTiedot) näyttää
     // "Tästä paikasta ei vielä ole tietoja." (virhetila 502 näyttäisi "Tietoja ei juuri nyt saatu.").
     if (t.virhe === 'eiloydy') return vastaa({ virhe: 'eiloydy', nimi: paikka.nimi, rivit: [], kuva: null, valmiina: true }, kors);
+    // Pistehaun lähde ei vastannut (K1): sama 502 kuin Wikidatan kaatuessa → natiivi "Tietoja ei juuri nyt saatu."
+    if (t.virhe === 'lahde') return vastaa({ virhe: 'lahde', viesti: 'Paikan tietoja ei juuri nyt saatu.' }, { status: 502, ...kors });
     // Kohdetyyppi (omistaja 27.10. 13.23): kortin lajista, myös jo tallennetuille korteille (ei uutta avainta).
     // Maailmanperintömerkin kortti (UNESCO-koe 14.15): tyyppi Maailmanperintö.
     const perinto = paikka.luokka === 'perinto';
@@ -4081,7 +4088,8 @@ async function hoidaTietoteksti(pyynto, env, kors, runko, ctx) {
           if (t2.ok && u.stop === 'end_turn' && u.teksti.trim()) talteen = u.teksti.trim();
         } catch { break; }
       }
-      if (talteen) {
+      // Hetkellisen pistekortin (K1: reverse tai geohaku kaatui) teksti näytetään, mutta ei tallenneta kaikille.
+      if (talteen && !kortti.hetkellinen) {
         await pysyvaKirjoita(env.PUHE_R2, avain, talteen, TIETOKORTTI_TTL_S);
         if (!kortti.lahdeRivi) { kortti.lahdeRivi = lahdeRivi; await pysyvaKirjoita(env.PUHE_R2, korttiAvain(paikka), JSON.stringify(kortti), TIETOKORTTI_TTL_S); }
       }
@@ -4157,8 +4165,9 @@ async function hoidaTietotekstiOsa(pyynto, env, kors, runko, ctx) {
   const lahdeRivi = tietoLahdeRivi(kortti, lahde);
   // LÄHDETTÄ EI OLE (ei Wikidata-tunnusta eikä artikkelia, tehtävä M6): ei mallikutsua eikä kattoa; tieto muistetaan 30 päivää.
   // Paikka pisteestä ilman artikkelia: kortissa on osoite ja lähderivi, tekstiä ei kirjoiteta (P-261205-3 M3).
+  // Hetkellinen pistekortti (K1): EI_LAHDETTA vain tälle vastaukselle, ei 30 päiväksi.
   if (!lahde && (kortti.piste || !kortti.rivit?.length)) {
-    await pysyvaKirjoita(env.PUHE_R2, avain, EI_LAHDETTA, EI_LAHDETTA_TTL_S);
+    if (!kortti.hetkellinen) await pysyvaKirjoita(env.PUHE_R2, avain, EI_LAHDETTA, EI_LAHDETTA_TTL_S);
     return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi, osa, tarkistettu: TEKSTI_TARKISTETTU }, osoiteEnsin);
   }
   let johdanto = '', johdantoTallessa = false;
@@ -4308,6 +4317,8 @@ async function hoidaTietotekstiOsa(pyynto, env, kors, runko, ctx) {
         console.log(`pollo: tietoteksti ${osa} ${tunnus}: kehotteesta puuttuu turvaosio, ei tallenneta`);
         talteen = null;
       }
+      // Hetkellisen pistekortin (K1: reverse tai geohaku kaatui) teksti näytettiin, mutta sitä ei tallenneta kaikille.
+      if (talteen && kortti.hetkellinen) talteen = null;
       if (talteen) {
         await pysyvaKirjoita(env.PUHE_R2, avain, talteen, TIETOKORTTI_TTL_S);
         if (!kortti.lahdeRivi || (osa === 'lisaa' && kortti.lahdeRivi !== lahdeRivi)) {

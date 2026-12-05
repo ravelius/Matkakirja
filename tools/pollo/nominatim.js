@@ -89,9 +89,12 @@ export function reverseOsoite(juuri, lat, lon) {
 
 /**
  * Paikka pisteestä (P-261205-3, tietokortti.js pisteFaktat): Nominatim reverse samalla vuorolla (≤ 1/s), UA:lla ja
- * KV-välimuistilla kuin nominatimHaku; avain piste 5 desimaalilla (~1 m). Palauttaa { name, address, osm } tai null
- * (tyhjä tulos välimuistiin 7 vrk; palvelinvirhettä ei välimuisteta).
+ * KV-välimuistilla kuin nominatimHaku; avain piste 5 desimaalilla (~1 m). Palauttaa { name, address, osm }, null (aidosti tyhjä
+ * tulos, välimuistiin 7 vrk) tai REVERSE_VIRHE (5xx/429/muu ei-ok, aikakatkaisu, verkko- tai jäsennysvirhe; ei välimuistiin), jotta
+ * hetkellinen virhe ei tallennu pysyväksi tyhjäksi (TARKASTUS-d0ecd8c53 K1).
  */
+export const REVERSE_VIRHE = Object.freeze({ virhe: true });
+
 export async function nominatimReverse(haku, env, lat, lon) {
   if (!Number.isFinite(Number(lat)) || !Number.isFinite(Number(lon))) return null;
   const kv = env?.POLLO_KV ?? null;
@@ -108,13 +111,13 @@ export async function nominatimReverse(haku, env, lat, lon) {
   try {
     const v = await haku(reverseOsoite(env?.NOMINATIM_OSOITE, lat, lon),
       { headers: { 'user-agent': UA, accept: 'application/json' }, signal: AbortSignal.timeout?.(5000) });
-    if (!v.ok) return null;
+    if (!v.ok) return REVERSE_VIRHE;
     const d = await v.json();
     if (d && !d.error && d.address) {
       tulos = { name: d.name || null, address: d.address, osm: `${d.osm_type ?? ''}${d.osm_id ?? ''}` };
     }
   } catch {
-    return null;
+    return REVERSE_VIRHE;
   }
   if (kv) {
     await kv.put(avain, JSON.stringify(tulos ?? { tyhja: true }), tulos ? {} : { expirationTtl: TYHJA_TTL_S }).catch(() => {});

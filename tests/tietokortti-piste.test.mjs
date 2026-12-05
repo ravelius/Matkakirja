@@ -233,3 +233,96 @@ test('vartija: nimetty kohde ilman qid:tä kulkee nimihakuun kuten ennen (ei rev
   assert.ok(v.kutsut.some((u) => u.includes('wbsearchentities')));
   assert.equal(v.kutsut.filter((u) => u.includes('/reverse?') || u.includes('list=geosearch')).length, 0);
 });
+
+// K1 (TARKASTUS-d0ecd8c53): hetkellinen virhe (Nominatim 503/429/aikakatkaisu, Wikipedian geohaku kaatuu) ei tallennu pysyväksi
+// korttiin (365 vrk) eikä eiloydy-kirjaukseksi (30 vrk); eiloydy vain, kun molemmat haut onnistuivat tyhjinä.
+/** Verkko, jossa reverse ja/tai geohaku vastaa 503 (laskurit: montako kertaa kumpaakin kysyttiin). */
+function virheverkko(k, { reverse503 = false, geo503 = false, ...muut } = {}) {
+  const v = verkko(k, muut);
+  const alku = v.fetchi;
+  v.fetchi = async (u, init) => {
+    const s = String(u);
+    if (reverse503 && s.includes('/reverse?')) { v.kutsut.push(s); return new Response('Service Unavailable', { status: 503 }); }
+    if (geo503 && s.includes('list=geosearch')) { v.kutsut.push(s); return new Response('Service Unavailable', { status: 503 }); }
+    return alku(u, init);
+  };
+  return v;
+}
+const tietokortit = (r2) => [...r2.keys()].filter((a) => decodeURIComponent(a).includes(`tietokortti:${TIETOKORTTI_VERSIO}:piste:`));
+
+test('K1: reverse 503 → kortti vastaukseen, ei R2:een; seuraava pyyntö hakee uudelleen ja tallentaa ehjän (ei pysyvää "kieli arvattu")', async () => {
+  const k = KAUPUNGIT.pariisi;
+  const y = ymparisto();
+  const v1 = virheverkko(k, { reverse503: true });
+  const r1 = await verkossa(v1, () => pyynto(y.env, { tehtava: 'tietokortti', ...KIRKKO(k) }));
+  assert.equal(r1.status, 200, 'pelaaja saa silti kortin');
+  const d1 = await r1.json();
+  assert.equal(d1.hetkellinen, true);
+  assert.match(d1.lahdeRivi, /kieli arvattu \(en\)/, 'reversen kaatuessa kieli arvattiin');
+  assert.deepEqual(tietokortit(y.r2), [], 'hetkellistä korttia ei kirjoitettu R2:een');
+  assert.equal([...y.kv.keys()].filter((a) => a.startsWith('nominatim:v1:r:')).length, 0, 'reverse 503 ei Nominatimin välimuistiin');
+  // Tekstireitti hetkellisellä kortilla: teksti näytetään, mutta ei tallenneta kaikille.
+  const sse = await verkossa(v1, async () => (await pyynto(y.env, { tehtava: 'tietoteksti', osa: 'johdanto', ...KIRKKO(k) })).text());
+  assert.ok(tapahtumat(sse).some((t) => t.laji === 'pala'));
+  assert.equal([...y.r2.keys()].filter((a) => decodeURIComponent(a).includes(':piste:')).length, 0, 'hetkellisen kortin tekstiä ei R2:een');
+  // Nominatim toipuu: seuraava pyyntö hakee reversen uudelleen ja tallentaa ranskankielisen kortin.
+  const v2 = virheverkko(k);
+  const d2 = await verkossa(v2, async () => (await pyynto(y.env, { tehtava: 'tietokortti', ...KIRKKO(k) })).json());
+  assert.equal(v2.kutsut.filter((u) => u.includes('/reverse?')).length, 1, 'uusi reverse-haku');
+  assert.equal(d2.hetkellinen, undefined);
+  assert.equal(d2.nimi, 'Église Saint-Paul-Saint-Louis');
+  assert.doesNotMatch(d2.lahdeRivi, /kieli arvattu/);
+  assert.equal(tietokortit(y.r2).length, 1, 'ehjä kortti tallessa');
+});
+
+test('K1: reverse ja geohaku molemmat virheessä → 502 virhe lahde, ei eiloydy-kirjausta; tekstireitit eivät kirjoita EI_LAHDETTA', async () => {
+  const k = KAUPUNGIT.amsterdam;
+  const y = ymparisto();
+  const v = virheverkko(k, { reverse503: true, geo503: true });
+  const r = await verkossa(v, () => pyynto(y.env, { tehtava: 'tietokortti', ...KIRKKO(k) }));
+  assert.equal(r.status, 502);
+  assert.equal((await r.json()).virhe, 'lahde', 'natiivi: "Tietoja ei juuri nyt saatu."');
+  for (const runko of [{ tehtava: 'tietoteksti', osa: 'johdanto' }, { tehtava: 'tietoteksti' }]) {
+    const t = await verkossa(v, () => pyynto(y.env, { ...runko, ...KIRKKO(k) }));
+    assert.equal(t.status, 502, JSON.stringify(runko));
+  }
+  assert.equal(y.r2.size, 0, 'ei eiloydy-korttia eikä EI_LAHDETTA-osaa R2:ssa');
+  // Toinen haku kaatuu, toinen aidosti tyhjä: ei tietoja → myös lahde (ei eiloydy).
+  const v2 = virheverkko(k, { reverse503: true, geo: [] });
+  const r2 = await verkossa(v2, () => pyynto(y.env, { tehtava: 'tietokortti', ...KIRKKO(k) }));
+  assert.equal(r2.status, 502);
+  assert.equal(y.r2.size, 0);
+});
+
+test('K1: hetkellinen kortti ilman artikkelia (geohaku 503): EI_LAHDETTA-osaa ei kirjoiteta 30 päiväksi', async () => {
+  const k = KAUPUNGIT.amsterdam;
+  const y = ymparisto();
+  const v = virheverkko(k, { geo503: true });
+  const d = await verkossa(v, async () => (await pyynto(y.env, { tehtava: 'tietokortti', ...KIRKKO(k) })).json());
+  assert.deepEqual(d.rivit, ['Osoite: Oudekerksplein 23, 1012 GX Amsterdam']);
+  assert.equal(d.hetkellinen, true);
+  const t = await verkossa(v, async () => (await pyynto(y.env, { tehtava: 'tietoteksti', osa: 'johdanto', ...KIRKKO(k) })).text());
+  assert.equal(tapahtumat(t).find((x) => x.laji === 'loppu').data.vastaus, EI_LAHDETTA);
+  assert.equal(y.r2.size, 0, 'ei korttia eikä EI_LAHDETTA-osaa R2:ssa');
+});
+
+test('K1: aidosti tyhjä (reverse ja geohaku onnistuvat tyhjinä) → eiloydy tallessa kuten ennen', async () => {
+  const y = ymparisto();
+  const v = verkko(null, { reverse: null, geo: [] });
+  const p = KIRKKO({ lat: 11.5, lon: 21.5 });
+  const e = await verkossa(v, async () => (await pyynto(y.env, { tehtava: 'tietokortti', ...p })).json());
+  assert.equal(e.virhe, 'eiloydy');
+  assert.equal(tietokortit(y.r2).length, 1, 'eiloydy-kortti R2:ssa');
+  assert.match(JSON.parse(y.r2.get(tietokortit(y.r2)[0])).a, /"eiloydy":true/);
+  await verkossa(v, () => pyynto(y.env, { tehtava: 'tietokortti', ...p }));
+  assert.equal(v.kutsut.filter((u) => u.includes('/reverse?')).length, 1, 'muistetaan');
+});
+
+test('V3: lyhyt geohaun otsikko ei voita lähempää osumaa pelkällä sisältymisellä pitkään nimeen', async () => {
+  const k = { ...KAUPUNGIT.pariisi, reverse: { ...KAUPUNGIT.pariisi.reverse, name: 'Église Saint-Gervais de Paris' },
+    geo: [{ title: 'Église Saint-Gervais-Saint-Protais', dist: 10 }, { title: 'Paris', dist: 40 }] };
+  const v = verkko(k);
+  const { env } = ymparisto();
+  const d = await verkossa(v, async () => (await pyynto(env, { tehtava: 'tietokortti', ...KIRKKO(k) })).json());
+  assert.match(d.lahdeRivi, /Wikipedia \(fr\): Église Saint-Gervais-Saint-Protais/);
+});

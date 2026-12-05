@@ -112,7 +112,11 @@ export async function geohaku(haku, kieli, lat, lon, nimet = []) {
     .sort((a, b) => Number(a.dist) - Number(b.dist));
   if (!osumat.length) return null;
   const n = nimet.map(vertaa).filter((x) => x.length >= 4);
-  const tasma = osumat.find((g) => n.some((x) => vertaa(g.title).includes(x) || x.includes(vertaa(g.title))));
+  // Lyhyt otsikko ("Paris") ei täsmää pitkään nimeen, joka vain sisältää sen (TARKASTUS-d0ecd8c53 V3): otsikko ≥ puolet nimestä.
+  const tasma = osumat.find((g) => {
+    const t = vertaa(g.title);
+    return n.some((x) => t.includes(x) || (t.length >= 4 && 2 * t.length >= x.length && x.includes(t)));
+  });
   const g = tasma ?? osumat[0];
   return { kieli, otsikko: g.title, etaisyys: Math.round(Number(g.dist)) };
 }
@@ -149,17 +153,24 @@ export function pisteLahdeRivi({ osoite, wiki, vara }) {
 }
 
 /**
- * Nimeämättömän paikan kortti pisteestä: reverse (osoite, maa) → kieli → geohaku. Palauttaa kortin tai null, jos pisteestä ei
- * löydy osoitetta eikä artikkelia (worker: virhe 'eiloydy'). reverse = (lat, lon) → Nominatimin jsonv2-vastaus tai null.
+ * Nimeämättömän paikan kortti pisteestä: reverse (osoite, maa) → kieli → geohaku. reverse = (lat, lon) → Nominatimin
+ * jsonv2-vastaus, null (aidosti tyhjä) tai { virhe: true } (nominatim.js REVERSE_VIRHE). Palauttaa:
+ *   - kortin; hetkellinen: true, jos reverse tai geohaku kaatui virheeseen (worker ei tallenna pysyvästi, TARKASTUS-d0ecd8c53 K1),
+ *   - null, jos molemmat haut onnistuivat ja olivat tyhjiä (worker: virhe 'eiloydy', muistetaan 30 vrk),
+ *   - { virhe: 'lahde' }, jos tietoja ei saatu ja jokin haku kaatui virheeseen (ei eiloydy-kirjausta).
  */
 export async function pisteFaktat(haku, reverse, paikka) {
-  const r = await reverse(paikka.lat, paikka.lon).catch(() => null);
+  const r0 = await reverse(paikka.lat, paikka.lon).catch(() => ({ virhe: true }));
+  const reverseVirhe = Boolean(r0?.virhe);
+  const r = reverseVirhe ? null : r0;
   const osoite = osoiteRivi(r?.address);
   const { kieli, vara } = maaKieli(r?.address?.country_code);
   const omaNimi = String(paikka.nimi ?? '').trim();
+  let geoVirhe = false;
   const wiki = await geohaku(haku, kieli, paikka.lat, paikka.lon, [r?.name, YLEISNIMET.has(omaNimi.toLowerCase()) ? null : omaNimi]
-    .filter(Boolean)).catch(() => null);
-  if (!osoite && !wiki) return null;
+    .filter(Boolean)).catch(() => { geoVirhe = true; return null; });
+  const hetkellinen = reverseVirhe || geoVirhe;
+  if (!osoite && !wiki) return hetkellinen ? { virhe: 'lahde' } : null;
   const laji = pisteLaji(omaNimi || 'Paikka');
   const maa = r?.address?.country ?? null;
   return {
@@ -177,6 +188,7 @@ export async function pisteFaktat(haku, reverse, paikka) {
     lahdeKieli: wiki?.kieli ?? null,
     kieliVara: vara,
     lahdeRivi: pisteLahdeRivi({ osoite, wiki, vara }),
+    ...(hetkellinen ? { hetkellinen: true } : {}),
   };
 }
 /** Tekstin oma versio: nosto uusii kaikki tallennetut tekstit (t2 27.10.: KK:n päätös, kortin faktat eivät toistu Pulun tekstissä). */

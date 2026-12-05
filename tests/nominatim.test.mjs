@@ -2,7 +2,7 @@
 // palvelin env:stä, geometria → reittipisteet (ketjutus, Douglas–Peucker ≤ 30, alueen keskilinja).
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { nominatimHaku, nominatimReverse, geometriaPisteiksi, harvenna, NOMINATIM_OLETUS } from '../tools/pollo/nominatim.js';
+import { nominatimHaku, nominatimReverse, REVERSE_VIRHE, geometriaPisteiksi, harvenna, NOMINATIM_OLETUS } from '../tools/pollo/nominatim.js';
 import { paikanKorostus, paikanKoordinaatit } from '../tools/pollo/opas.js';
 
 function muisti() {
@@ -55,6 +55,33 @@ test('nominatimReverse (P-261205-3): zoom 18, osoitteen osat suomeksi, sama UA j
   assert.equal(kutsut.length, 2, 'tyhjä tulos välimuistissa');
   assert.equal(await nominatimReverse(haku, env, NaN, 1), null);
   assert.equal(kutsut.length, 2);
+});
+
+test('nominatimReverse (K1, TARKASTUS-d0ecd8c53): 503, 429 ja verkkovirhe → REVERSE_VIRHE (erottuu tyhjästä), ei välimuistiin', async () => {
+  let tila = 503;
+  const kutsut = [];
+  const haku = async (url) => {
+    kutsut.push(url);
+    if (tila === 'verkko') throw new TypeError('fetch failed');
+    if (tila !== 200) return new Response('virhe', { status: tila });
+    return new Response(JSON.stringify({ name: 'Oude Kerk', osm_type: 'way', osm_id: 3, address: { road: 'Oudekerksplein', country_code: 'nl' } }));
+  };
+  const m = muisti();
+  const env = { POLLO_KV: m.POLLO_KV };
+  const a = await nominatimReverse(haku, env, 52.3745, 4.8984);
+  assert.equal(a, REVERSE_VIRHE);
+  assert.equal(a.virhe, true);
+  assert.notEqual(a, null, 'virhe erottuu tyhjästä');
+  assert.equal(m.kv.size, 0, '503 ei välimuistiin');
+  tila = 429;
+  assert.equal((await nominatimReverse(haku, env, 52.3745, 4.8984)).virhe, true);
+  tila = 'verkko';
+  assert.equal((await nominatimReverse(haku, env, 52.3745, 4.8984)).virhe, true);
+  assert.equal(m.kv.size, 0);
+  tila = 200;
+  assert.equal((await nominatimReverse(haku, env, 52.3745, 4.8984)).name, 'Oude Kerk', 'toipuu: uusi haku');
+  assert.equal(kutsut.length, 4);
+  assert.equal(m.kv.size, 1, 'onnistunut välimuistiin');
 });
 
 test('nominatimHaku: enintään 1 haku sekunnissa (isolaatin vuoro)', async () => {
