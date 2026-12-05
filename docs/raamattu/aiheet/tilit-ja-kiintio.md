@@ -3,7 +3,7 @@
 TAVOITE: Peli etenee joka päivä, eikä tilin vaihto katkaise työtä. Kevyin riittävä malli venyttää kiintiötä.
 
 SÄÄNNÖT:
-1. Omistajalla on useita tilejä vuorotellen, kukin noin kolme päivää. [P-261110-10] [P-261128-21] [P-261128-25] Joka tilillä sama tapa: 98 %:ssa kaikki sessiot lopettavat ja tili vaihdetaan; tiliä ei tarvitse tietää etukäteen. [P-261130-11] [P-261201-16] Julkaisu viimeistään 97 %:ssa (ehtii kääntyä); 96 %:ssa HETI-rivi KK:lle. [P-261205-2]
+1. Omistajalla on useita tilejä vuorotellen, kukin noin kolme päivää. [P-261110-10] [P-261128-21] [P-261128-25] Joka tilillä sama tapa: 98 %:ssa kaikki sessiot lopettavat ja tili vaihdetaan; tiliä ei tarvitse tietää etukäteen. [P-261130-11] [P-261201-16] Julkaisu vain omistajan sanalla, ei 97 %:n linkkiä. [P-261205-4]
 2. Viikkoraja ei hidasta, ellei omistaja pyydä (silloin vain nimetty työ). 5 h:n nollauduttua normaali tahti: roolilla kaksi tehtävää, yksi apulainen kerrallaan; vain vikojen korjausta ja sujuvuutta, ei uutta grafiikkaa eikä ominaisuuksia. Ei tiedoksi-kopioita eikä välitysviestejä. [P-261111-11] [P-261125-12] [P-261201-36] [P-261201-38] [P-261204-36]
 3. Vaihtoa ei valmistella eikä rooleja luovuteta ennen rajaa. Poikkeus: samireivinen@gmail.com vain 85 %:iin. [P-261113-15] [P-261118-1] [P-261118-3] [P-261201-19]
 4. Omistaja kertoo PT:lle kahdella sanalla, että tili vaihtui (ohje luovutukset/siirtoprompti.md); ei kirjautumisohjeita. PT antaa aloitusohjeen. [R-12.23] [P-261128-26] [P-261201-17] [P-261201-18] [P-261201-20] [P-261201-21] [P-261201-24]
