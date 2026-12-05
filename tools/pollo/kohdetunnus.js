@@ -27,6 +27,13 @@ const AIKAKATKO_MS = 4000;
 const TYHJA_TTL_S = 7 * 24 * 60 * 60;
 const muisti = new Map();
 
+const MUISTI_ENINTAAN = 2000;
+/** Isolaatin muisti rajattuna (TARKASTUS-0ec98cb6f H2): täynnä → vanhin pois. */
+function muistiin(avain, tulos) {
+  if (muisti.size >= MUISTI_ENINTAAN && !muisti.has(avain)) muisti.delete(muisti.keys().next().value);
+  muisti.set(avain, tulos);
+}
+
 /** Testeille: isolaatin muisti tyhjäksi. */
 export function tyhjennaKohdemuisti() { muisti.clear(); }
 
@@ -168,7 +175,7 @@ export async function kohdeTunnuksista(haku, env, paikka) {
     if (t) {
       const k = JSON.parse(t);
       const tulos = k.tyhja ? null : k;
-      muisti.set(avain, tulos);
+      muistiin(avain, tulos);
       return tulos;
     }
   }
@@ -204,7 +211,7 @@ export async function kohdeTunnuksista(haku, env, paikka) {
         aariviiva: aariviiva(talo.geojson), valinnat };
     }
   }
-  muisti.set(avain, tulos);
+  muistiin(avain, tulos);
   if (kv) await kv.put(avain, JSON.stringify(tulos ?? { tyhja: true }), tulos ? {} : { expirationTtl: TYHJA_TTL_S }).catch(() => {});
   return tulos;
 }

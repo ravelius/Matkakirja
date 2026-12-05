@@ -3931,8 +3931,10 @@ async function tietokorttiFaktat(pyynto, env, paikka, ctx) {
   if (paikka.osm || paikka.ehdokkaat?.length) {
     kohde = await kohdeTunnuksista((url, o) => fetch(url, o), env, paikka).catch(() => ({ virhe: true }));
     if (kohde?.virhe) kohde = null;
-    if (kohde?.tunnus) paikka = { ...paikka, osm: kohde.tunnus };
-    else if (!kohde && paikka.ehdokkaat?.length) { const { ehdokkaat, ...p } = paikka; paikka = p; }
+    // Tunnus ohjaa kortin avainta vasta, kun lookup on vahvistanut sen (TARKASTUS-0ec98cb6f K1): virhe, aikakatko tai tyhjä tulos →
+    // osm ja ehdokkaat pois, joten varatien pistekortti tallentuu pisteen avaimella eikä myrkytä tunnusavainta.
+    if (kohde?.tunnus) { const { ehdokkaat, ...p } = paikka; paikka = { ...p, osm: kohde.tunnus }; }
+    else { const { ehdokkaat, osm, ...p } = paikka; paikka = p; }
   }
   const avain = korttiAvain(paikka);
   const valmis = await pysyvaLue(env.PUHE_R2, avain);

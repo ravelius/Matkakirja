@@ -202,3 +202,17 @@ test('varatie: lookup kaatuu → nykyinen pistehaku, ei virhettä pelaajalle eik
   assert.equal(v.kutsut.filter((u) => u.includes('/reverse?')).length, 1, 'osoitehaku varatienä');
   assert.equal([...kv.keys()].filter((k) => k.startsWith('kohdetunnus:')).length, 0, 'virhe ei välimuistiin');
 });
+
+test('varatie osm-tunnuksella (TARKASTUS-0ec98cb6f K1): lookup 503 → toipuminen → tunnus ja nimi tulevat samalla avaimella', async () => {
+  const { env, r2 } = ymparisto();
+  const tunnusAvain = `tila/${encodeURIComponent(korttiAvain({ osm: 'R7515426' }))}.json`;
+  const runko = { tehtava: 'tietokortti', nimi: 'Musée du Louvre', luokka: 'elava-kohde', lat: LOUVRE.lat, lon: LOUVRE.lon, osm: 'R7515426' };
+  const kaatuu = verkko({ lookupStatus: 503 });
+  await verkossa(kaatuu, () => pyynto(env, runko));
+  assert.equal(r2.has(tunnusAvain), false, 'varatien kortti ei tallennu vahvistamattoman tunnuksen avaimella');
+  const toimii = verkko();
+  const d = await (await verkossa(toimii, () => pyynto(env, runko))).json();
+  assert.equal(d.tunnus, 'R7515426', 'toipumisen jälkeen kortti tunnuksella');
+  assert.ok(d.nimi && !d.eiloydy, 'kortti, ei eiloydy-tulosta');
+  assert.ok(r2.has(tunnusAvain), 'kortti R2:ssa tunnuksen avaimella');
+});
