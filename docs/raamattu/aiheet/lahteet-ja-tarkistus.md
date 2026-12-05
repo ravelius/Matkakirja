@@ -9,7 +9,7 @@ SÄÄNNÖT:
 4. Tarkka luku kirjoitetaan vain, kun se kantaa tarinaa; koristeluvut jätetään pois. Ajankohtaiseen lukuun liitetään vuosi. [P-261112-3] [R-2.203]
 5. Superlatiivi (suurin, ensimmäinen) vain kahdella lähteellä ja omana varovaisena virkkeenään, ei perusteluna. Legenda kerrotaan legendana, ja vieraskielinen lainaus käännetään suomeksi. [P-261112-3]
 6. Isoisän oma kokemus saa olla fiktiota, mutta paikkaa ja historiaa koskevan väitteen on pädettävä vuonna 1873. Pulun nykyhetken väite pätee nykyään. [R-3.6]
-7. Kertoja ei lue Wikipedian tekstejä vaan pelin tarkistettuja tekstejä. Kartan tietokortti ja Pulu kertovat vain lähteessä olevia faktoja; puuttuva tieto jätetään pois. [R-2.81] [R-2.203]
+7. Kertoja ei lue Wikipedian tekstejä vaan pelin tarkistettuja tekstejä. Kartan tietokortti ja Pulu kertovat vain lähteen faktoja; puuttuva tieto jätetään pois. [R-2.81] [R-2.203] Poikkeus: paikkanoston suomenkielinen verkkoteksti luetaan luentanapilla; lähderivi ja tekoälymerkintä jäävät. [P-261205-5]
 8. Faktatehtävässä on aito tarkistettu valokuva; havainnekuva ei käy todisteeksi. [R-4.47]
 9. Kuvan ja aineiston lähde ja tunnus tallennetaan metatietoihin. Uusi datalähde otetaan käyttöön vasta, kun sen lisenssi ja ehdot on tarkistettu. [R-2.116] [R-2.121]
 10. Tarkistus tehdään käsikirjoituksesta ennen ääntä. Riippumaton tarkistaja vertaa tekstiä lähteisiin, ja KK hyväksyy faktatekstit omistajan puolesta. [R-2.76] [R-2.123] [P-261110-1]
