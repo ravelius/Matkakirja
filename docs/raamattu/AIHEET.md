@@ -19,7 +19,7 @@ Aiheita 60 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | iss-ja-avaruus | ISS ja avaruus | VS | 2.6 kt | 12.11.2026 |
 | isoisa-ja-tarina | Isoisä ja tarina | SK | 3.0 kt | 17.11.2026 |
 | pulu-ja-kysymykset | Pulu ja kysymykset | SK | 3.0 kt | 17.11.2026 |
-| lehti-ja-nostot | Lehti ja nostot | NUI | 2.9 kt | 3.12.2026 |
+| lehti-ja-nostot | Lehti ja nostot | NUI | 3.0 kt | 3.12.2026 |
 | saapuminen-ja-intro | Saapuminen ja intro | NUI | 3.0 kt | 3.12.2026 |
 | matkustus-ja-reitit | Matkustus ja reitit | PK | 3.0 kt | 12.11.2026 |
 | aarteet | Aarteet | PK | 3.0 kt | 17.11.2026 |
@@ -29,7 +29,7 @@ Aiheita 60 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | ui-pohjat | UI-pohjat | NUI | 3.0 kt | 12.11.2026 |
 | tyylikirja | Tyylikirja | NUI | 3.0 kt | 12.11.2026 |
 | tekstit-ja-kieli | Tekstit ja kieli | SK | 2.8 kt | 12.11.2026 |
-| lahteet-ja-tarkistus | Lähteet ja tarkistus | SK | 2.9 kt | 12.11.2026 |
+| lahteet-ja-tarkistus | Lähteet ja tarkistus | SK | 3.0 kt | 12.11.2026 |
 | kertojaaanet | Kertojaäänet | ÄÄ | 3.0 kt | 12.11.2026 |
 | aaniluvat-ja-aaniportti | Ääniluvat ja ääniportti | ÄÄ | 3.0 kt | 21.11.2026 |
 | musiikki-ja-tehosteet | Musiikki ja tehosteet | ÄÄ | 3.0 kt | 12.11.2026 |
