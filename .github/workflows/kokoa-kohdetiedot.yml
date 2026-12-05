@@ -1,0 +1,39 @@
+# Uudet nostokohteet ämpäristä julkaisua varten (P-261205-13, KK 5.12.2026 klo 15.06). Pollo-worker kirjoittaa pelaajan avaamat
+# uudet kohteet R2:een (matkakirja-puhe: kaupungit/<kaupunki>/kohdetiedot-uudet/*.json). Tämä ajaa kokoajan kuivana --r2-tilassa
+# (vain luku: tarkistaa objektit) ja tallentaa ne artefaktiksi kansiorakenteessa <kaupunki>/kohdetiedot-uudet/*.json, jotta
+# julkaisu voi ajaa kokoajan paikallisesti --lahde-tilassa ilman avaimia. Avaimia ei tulosteta.
+# Käsin: gh workflow run kokoa-kohdetiedot.yml
+#        gh run download <ajo> -n kohdetiedot-uudet -D <kansio>
+
+name: Kokoa kohdetiedot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  kokoa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Hae uudet kohteet ja tarkista (kuiva)
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          mkdir -p kohdetiedot-uudet
+          node tools/vienti/kokoa-kohdetiedot.mjs --r2 --kuiva --peili kohdetiedot-uudet | tee yhteenveto.txt
+          { echo "## Uudet nostokohteet"; echo; echo '```'; cat yhteenveto.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kohdetiedot-uudet
+          path: kohdetiedot-uudet/
+          if-no-files-found: warn
+          retention-days: 30
