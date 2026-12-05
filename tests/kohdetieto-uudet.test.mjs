@@ -7,7 +7,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../tools/pollo/worker.js';
 import { tyhjennaReunamuisti, pysyvaKirjoita } from '../tools/pollo/reuna.js';
-import { korttiAvain, osaAvain, galleriaAvain, uusiKohdeAvain, EI_LAHDETTA, TIETOKORTTI_TTL_S } from '../tools/pollo/tietokortti.js';
+import { korttiAvain, osaAvain, galleriaAvain, uusiKohdeAvain, uusiKohdeTunnus, EI_LAHDETTA, TIETOKORTTI_TTL_S, TIETOKORTTI_VERSIO, FAKTA_VERSIO } from '../tools/pollo/tietokortti.js';
 
 const KAUPUNKI = 'koekaupunki';
 const PAIKKA = { nimi: 'Koekirkko', luokka: 'place', lat: 10.5, lon: 20.25, qid: 'Q4242' };
@@ -171,4 +171,25 @@ test('kohdetieto-tallenna: ei kirjoitusta ilman lisätietoa, EI_LAHDETTA:lla, he
     assert.equal(u.status, 400, String(kaupunki));
     assert.equal(u.data.rivi, null);
   }
+});
+
+test('kohdetieto-tallenna ja -uusi ilman qid:tä: tunnus ilman välimuistiversioita (Tarkastajan V1)', async () => {
+  const paikka = { nimi: 'Koekirkko', luokka: 'place', lat: 10.5, lon: 20.25 };
+  const kortti = { ...KORTTI, qid: undefined };
+  const tunnus = uusiKohdeTunnus(paikka);
+  assert.ok(tunnus.startsWith('kohde:place:koekirkko:'), tunnus);
+  assert.ok(!tunnus.includes(TIETOKORTTI_VERSIO) && !tunnus.includes(FAKTA_VERSIO) && !tunnus.includes('tietokortti'), tunnus);
+  assert.equal(uusiKohdeTunnus({ ...paikka, qid: 'Q7' }), 'Q7');
+  const v = ymparisto();
+  await siemen(v, { kortti, paikka });
+  const r = await pyynto(v, { tehtava: 'kohdetieto-tallenna', ...paikka, kaupunki: KAUPUNKI });
+  assert.deepEqual(r.data, { tallennettu: true, syy: 'uusi', tunnus });
+  const avain = uusiKohdeAvain(KAUPUNKI, tunnus);
+  assert.deepEqual(v.kirjoitukset, [avain]);
+  assert.equal(JSON.parse(v.r2.get(avain)).tunnus, tunnus);
+  tyhjennaReunamuisti();
+  const u = await pyynto(v, { tehtava: 'kohdetieto-uusi', ...paikka, kaupunki: KAUPUNKI });
+  assert.equal(u.status, 200);
+  assert.equal(u.data.rivi.tunnus, tunnus);
+  assert.equal(u.kutsut.length, 0);
 });

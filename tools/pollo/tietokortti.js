@@ -385,6 +385,17 @@ export const galleriaAvain = (kortinAvain) => `${kortinAvain}:kuvat:${GALLERIA_V
 export const KOHDETIEDOT_UUDET = 'kohdetiedot-uudet';
 export const kohdeKaupunki = (k) => (typeof k === 'string' && /^[a-z0-9-]{1,40}$/.test(k) ? k : null);
 export const uusiKohdeAvain = (kaupunki, tunnus) => `kaupungit/${kaupunki}/${KOHDETIEDOT_UUDET}/${encodeURIComponent(tunnus)}.json`;
+/**
+ * Uuden kohteen rivin tunnus ilman välimuistiversioita (Tarkastajan V1, nui-f6f7c8895): qid, muuten luokka + nimi + piste samalla
+ * pyöristyksellä kuin korttiAvain (yleinen paikka 5 desimaalia, muu 2). Versionnosto (TIETOKORTTI/FAKTA/PISTE_VERSIO) ei muuta tunnusta,
+ * joten sama kohde ei tule ämpäriin toista kertaa uudella tunnuksella.
+ */
+export function uusiKohdeTunnus({ nimi, lat, lon, luokka, qid }) {
+  if (qid) return qid;
+  const n = String(nimi ?? '').trim().toLowerCase().normalize('NFC');
+  const d = yleinenPaikka({ nimi, luokka, qid }) ? 5 : 2;
+  return `kohde:${luokka}:${n}:${Number(lat).toFixed(d)}:${Number(lon).toFixed(d)}`;
+}
 const GALLERIA_PAATE = /\.(jpe?g|png|webp)$/i;
 const EI_GALLERIAAN = /(^|[^a-z])(logo|logos|flag|icon|icons|ico|coat[ _]of[ _]arms|emblem|seal|symbol|pictogram|signature|locator|location[ _]map|map|wikidata|commons)([^a-z]|$)/i;
 
