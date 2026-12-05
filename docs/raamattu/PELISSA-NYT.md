@@ -542,6 +542,7 @@
 | Nähtävyyden nimikyltti katon yllä | PÄÄLLÄ | lähellä (≤ 1 200 m) ja ruudun keskellä, enintään 4, pito 0,3 s, vaihto 25 % / 0,5 s; säädin kyltit.nahtavyydet | kaikki | 116509166e | NUI | nahtavyyksien-nimikyltit |
 | Selvitetyillä kohteilla pieni nimikyltti katolla lähellä ja ruudun keskellä; kyltistä tarkistettu kortti ilman verkkoa | PÄÄLLÄ | lento 350 m, enintään 2/4; kävellen 80 m ja näkölinja (MalliKyltit.cs); Pariisi | kyltit.selvitetyt 0\|1, oletus 1 | 85b77768db | NUI | kohdetiedot |
 | Nähtävyyden nimikyltti piirretyn mallin huipun päällä (kupoli, torni) lähellä ja ruudun keskellä | PÄÄLLÄ | lento 1 200 m huippuun, enintään 4; huippu mallin kärjistä (MalliKyltit.HuippuMaailmassa); Pariisi | kyltit.nahtavyydet 0\|1, oletus 1 | 1c90dc2b7d | NUI | nimikyltit |
+| Napautettu talo, katu, silta, vesi tai puisto korostuu musteviivalla ja avaa aina saman kortin; monen nähtävyyden talossa valintaruutu | PÄÄLLÄ | OSM-tunnus elävän kartan palasta, talo workerilta; KohdeViiva.cs | – | ed266304b2 | NUI | rakennus-napautus |
 
 ## Käyttöliittymä
 
