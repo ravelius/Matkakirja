@@ -40,15 +40,21 @@ const ASUTUSLUOKAT = new Set(['city', 'town', 'village', 'hamlet', 'suburb', 'qu
  * kerran uudelleen kuvan kanssa. Nosta, kun pistekortin sisältö muuttuu (TIETOKORTTI_VERSIO koskee kaikkia kortteja).
  */
 export const PISTE_VERSIO = 'k2';
+/**
+ * Wikidata-korttien (qid ja nimihaku) faktarivien versio (nippu 13 M2, OPITTU 2): Tyyli-rivi vain suomenkielisestä nimiöstä, joten
+ * englanninkielisen tyylin tallentaneet kortit luetaan uudella avaimella. Tekstien avaimet (tekstiAvain, osaAvain) eivät muutu.
+ * Nosta, kun Wikidata-kortin faktarivit muuttuvat.
+ */
+export const FAKTA_VERSIO = 'f1';
 
 export function korttiAvain({ nimi, lat, lon, luokka, qid }) {
   // Maailmanperintömerkki (UNESCO-koe 27.10.2026): kohde tunnuksella, oma avain (nimihaulla tallennettu kortti ei jää voimaan).
-  if (qid) return `tietokortti:${TIETOKORTTI_VERSIO}:${luokka}:${qid}`;
+  if (qid) return `tietokortti:${TIETOKORTTI_VERSIO}:${FAKTA_VERSIO}:${luokka}:${qid}`;
   const n = String(nimi ?? '').trim().toLowerCase().normalize('NFC');
   if (yleinenPaikka({ nimi, luokka, qid })) {
     return `tietokortti:${TIETOKORTTI_VERSIO}:piste:${PISTE_VERSIO}:${luokka}:${n}:${Number(lat).toFixed(5)}:${Number(lon).toFixed(5)}`;
   }
-  return `tietokortti:${TIETOKORTTI_VERSIO}:${luokka}:${n}:${Number(lat).toFixed(2)}:${Number(lon).toFixed(2)}`;
+  return `tietokortti:${TIETOKORTTI_VERSIO}:${FAKTA_VERSIO}:${luokka}:${n}:${Number(lat).toFixed(2)}:${Number(lon).toFixed(2)}`;
 }
 
 /*
@@ -450,6 +456,8 @@ export async function korttiFaktat(haku, e, osmNimi) {
   const maaQ = p17ens.map((c) => c?.mainsnak?.datavalue?.value?.id).filter(Boolean).slice(0, 4);
   const L = await nimiot(haku, [...new Set([...maaQ, ...viitatut(e, lj.ryhma)])].slice(0, 50));
   const nimi = (q) => L[q]?.fi ?? L[q]?.en ?? null;
+  // Nippu 13 M2: luokan nimi (Tyyli) vain suomeksi; henkilö- ja paikannimet saavat en-varan.
+  const nimiFi = (q) => L[q]?.fi ?? null;
   const maat = maaQ.map(nimi).filter(Boolean);
   const v = valitseAsukkaat(e);
   // Wikidatan "town" (Q3957) on suomeksi pikkukaupunki vain pienelle: 20 000 asukkaasta Kaupunki (KK 27.10.: Windsor).
@@ -461,7 +469,7 @@ export async function korttiFaktat(haku, e, osmNimi) {
     laji: lj.nimi,
     alarivi: alarivi(lj.nimi, maat),
     // Alue ei ole kaupunki itse (resepti 1.4: Cambridgen P131 on Cambridgen piirikunta, sama nimi).
-    rivit: faktarivit(e, lj, nimi, maat.length === 1 ? maat[0] : null).filter((r) => r !== `Alue: ${kohteenNimi}`),
+    rivit: faktarivit(e, lj, nimi, maat.length === 1 ? maat[0] : null, nimiFi).filter((r) => r !== `Alue: ${kohteenNimi}`),
     sijainti: maat.join(', ') || null,
     asukkaat: v,
     kuva: await commonsKuva(haku, arvot(e, 'P18')[0]),

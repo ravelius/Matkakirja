@@ -5,7 +5,8 @@ import {
   KOHDETYYPIT, kohdeTyyppi, osaAvain, tekstiAvain, JOHDANTO_KEHOTE, LISAA_KEHOTE, jasennaLisaa, tarkistaJohdanto, tarkistaLisaa,
   KYSYMYKSET, EI_LAHDETTA, lisaaViesti,
 } from '../tools/pollo/tietokortti.js';
-import { LAJIT } from '../tools/pollo/tietokortti-kaava.js';
+import { LAJIT, faktarivit } from '../tools/pollo/tietokortti-kaava.js';
+import { readFileSync } from 'node:fs';
 
 const syote = JSON.stringify({ kohde: 'Q1', nimi: 'Windsor', laji: 'Kaupunki', faktat: ['Alue: Berkshire'], wikipedia: { kieli: 'en', teksti:
   'Windsor is a town on the River Thames. Windsor Castle was built by William the Conqueror around 1070. The castle is a royal residence. '
@@ -175,8 +176,29 @@ test('neutraali asiateksti: minä- ja me-muoto hylätään', () => {
 
 test('maailmanperintö: oma kortin avain tunnuksella; vesilähde ei ole kielletty sana', async () => {
   const { korttiAvain, tarkistaTeksti } = await import('../tools/pollo/tietokortti.js');
-  assert.equal(korttiAvain({ nimi: 'Akropolis', lat: 37.97, lon: 23.72, luokka: 'perinto', qid: 'Q131013' }), 'tietokortti:v5:perinto:Q131013');
+  assert.equal(korttiAvain({ nimi: 'Akropolis', lat: 37.97, lon: 23.72, luokka: 'perinto', qid: 'Q131013' }), 'tietokortti:v5:f1:perinto:Q131013');
   const s2 = JSON.stringify({ nimi: 'Akropolis', faktat: [], wikipedia: { kieli: 'fi', teksti: 'Akropolis on Ateenan linnavuori. Rinteillä oli lähteitä, joiden ansiosta linnoitus kesti piirityksen. Parthenon valmistui.' } });
   assert.equal(tarkistaJohdanto('Akropolis on Ateenan linnavuori, ja sen rinteillä oli lähteitä. Niiden ansiosta linnoitus kesti pitkänkin piirityksen, ja kukkula pysyi asuttuna.', s2, 'Akropolis').ok, true);
   assert.match(tarkistaJohdanto('Akropolis on Ateenan linnavuori, ja lähteen mukaan se kesti piirityksen. Kukkula pysyi asuttuna pitkään, ja sinne rakennettiin temppeleitä.', s2, 'Akropolis').syy, /sana/);
+});
+
+test('nippu 13 M2: Tyyli vain suomenkielisestä nimiöstä, Arkkitehti saa en-varan; kortin avaimen faktaversio', async () => {
+  const { korttiAvain, FAKTA_VERSIO } = await import('../tools/pollo/tietokortti.js');
+  const viite = (q) => [{ mainsnak: { datavalue: { value: { id: q } } } }];
+  const e = { claims: { P149: viite('Q1'), P84: viite('Q2') } };
+  const rakennus = { nimi: 'Tuomiokirkko', ryhma: 'rakennus' };
+  // Samat nimifunktiot kuin korttiFaktat: nimi = fi ?? en, nimiFi = vain fi.
+  const kortti = (L) => faktarivit(e, rakennus, (q) => L[q]?.fi ?? L[q]?.en ?? null, null, (q) => L[q]?.fi ?? null);
+  const fi = kortti({ Q1: { fi: 'uusklassinen arkkitehtuuri', en: 'Neoclassical architecture' }, Q2: { en: 'Jacques-Germain Soufflot' } });
+  assert.ok(fi.includes('Tyyli: uusklassinen arkkitehtuuri'), fi.join(' | '));
+  assert.ok(fi.includes('Arkkitehti: Jacques-Germain Soufflot'), 'arkkitehti en-nimellä säilyy');
+  const en = kortti({ Q1: { en: 'English Baroque' }, Q2: { en: 'Christopher Wren' } });
+  assert.equal(en.filter((r) => r.startsWith('Tyyli')).length, 0, 'vain en-nimiö → ei Tyyli-riviä: ' + en.join(' | '));
+  assert.ok(en.includes('Arkkitehti: Christopher Wren'));
+  // Kytkentä: korttiFaktat antaa nimiFi:n faktariveille; Wikidata-kortin avain vaihtui (vanha englanninkielinen tyyli ei jää välimuistiin).
+  const lahde = readFileSync(new URL('../tools/pollo/tietokortti.js', import.meta.url), 'utf8');
+  assert.match(lahde, /const nimiFi = \(q\) => L\[q\]\?\.fi \?\? null;/);
+  assert.match(lahde, /faktarivit\(e, lj, nimi, maat\.length === 1 \? maat\[0\] : null, nimiFi\)/);
+  assert.equal(FAKTA_VERSIO, 'f1');
+  assert.equal(korttiAvain({ nimi: 'Kirkko', lat: 1, lon: 2, luokka: 'rakennus', qid: 'Q4' }), 'tietokortti:v5:f1:rakennus:Q4');
 });

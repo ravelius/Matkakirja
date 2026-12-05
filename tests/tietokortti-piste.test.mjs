@@ -9,7 +9,7 @@ import worker from '../tools/pollo/worker.js';
 import { tyhjennaReunamuisti } from '../tools/pollo/reuna.js';
 import {
   korttiAvain, yleinenPaikka, maaKieli, geohakuOsoite, osoiteRivi, pisteLahdeRivi, PISTE_SADE_M, EI_LAHDETTA, KARTAN_TIETOKORTTI_KEHOTE,
-  TIETOKORTTI_VERSIO,
+  TIETOKORTTI_VERSIO, FAKTA_VERSIO,
 } from '../tools/pollo/tietokortti.js';
 
 /** Tallennetut vastaukset: Nominatimin reverse (jsonv2, accept-language=fi) ja Wikipedian geohaku kolmessa kaupungissa. */
@@ -207,8 +207,8 @@ test('M4: nimeämättömällä paikalla pistekohtainen avain; nimetyn ja qid-koh
   assert.notEqual(a, b, 'kaksi kirkkoa 100 m:n päässä eri avaimella');
   assert.match(a, /:48\.85300:2\.36900$/);
   assert.equal(korttiAvain({ nimi: 'Richmond', luokka: 'town', lat: 51.4613, lon: -0.3037 }),
-    `tietokortti:${TIETOKORTTI_VERSIO}:town:richmond:51.46:-0.30`);
-  assert.equal(korttiAvain({ nimi: 'Akropolis', luokka: 'perinto', lat: 1, lon: 2, qid: 'Q131013' }), `tietokortti:${TIETOKORTTI_VERSIO}:perinto:Q131013`);
+    `tietokortti:${TIETOKORTTI_VERSIO}:${FAKTA_VERSIO}:town:richmond:51.46:-0.30`);
+  assert.equal(korttiAvain({ nimi: 'Akropolis', luokka: 'perinto', lat: 1, lon: 2, qid: 'Q131013' }), `tietokortti:${TIETOKORTTI_VERSIO}:${FAKTA_VERSIO}:perinto:Q131013`);
 });
 
 test('M5: paloina: osoite-tapahtuma ennen mallin ensimmäistä palaa, sitten palat, sitten loppu (johdanto ja vanha reitti)', async () => {
