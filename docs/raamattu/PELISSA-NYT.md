@@ -88,6 +88,7 @@
 | Laattojen reunahelmat peittävät raot tasatullakin maalla | PÄÄLLÄ | helmat laatan luonnissa (UV2.z), varjostin laskee alakärjen viimeisenä; PallonHelmat.cs, Helmat.hlsl | ei kytkintä | 21e562f4bc | NS | helmat |
 | Kadun pienet merkit: paikkaukset, saumat, kannet ja ritilät; neliöpaikka vain kaivonkannen ympärillä | PÄÄLLÄ | maan-pienet-merkit.json + maakannet-pariisi.json (Maamerkinnat.PienetSaannot) | maa merkinnat paikat 0 | ea34556bcf | KS | maa |
 | Maa ja autojen renkaat tarkalla paikalla myös mäessä; kaikki osat rinteen reiässä piirretyn maan tasalla | PÄÄLLÄ | MaanPinta.Hae antaa reiässä piirretyn ruudukon korkeuden kaikille (MaanPinta.cs r. 137) | – | ea34556bcf | NS, KS | maan-korkeus |
+| Portaat vain siellä, missä maa oikeasti nousee: tasaisella maalla ei irtoaskelmaa eikä kaidetta | PÄÄLLÄ | Porraskatu.TasainenM 0,3 m päiden korkeuserosta (Porraskatu.cs r. 83–88, 252) | – | 7c5e7bbd98 | KS | – |
 
 ## Talot ja julkisivut
 
@@ -309,6 +310,7 @@
 | Leipomon ulkohyllyllä skannatut croissantit ja patongit | PÄÄLLÄ | leipäkuorma (6 000 / 1 500 kolmiota) hyllyn moduulin päälle, koodileivät pois; KartanElama.ValmisMallit.cs VmPaallaPiirra | ui kartanelama valmismallit 0\|1, oletus 1 | 5acea600d2 | NR | valmismallit |
 | Pariisin katukalusteet reunakiven vieressä | PÄÄLLÄ | Paistossa veto K1:n reunakiveen yhdellä rajalla reunaraja(r) (katu_sijoittelija.py; lyhty ≤ 10 m, penkki ≤ 3 m); pelin täydennys pitää lajin sama_vali | – | 076500771a | LAV, KS | sijoittelu |
 | Katulyhdyt, merkit ja pollarit vähintään metrin päässä julkisivusta | PÄÄLLÄ | paistossa reunakaistan pylväät ≥ 1,0 m talosta, kapealla käytävällä reunakiven puolelle tai pois (katu_sijoittelija.py talosta()) | – | fe5dc0cba3 | LAV | sijoittelu |
+| Aidat eivät kulje katetun pylväskäytävän läpi; muurit seisovat maassa jyrkälläkin askelmalla | PÄÄLLÄ | katetut-kenttä ymparisto-viivat.py → KartanViivat.Lisaa leikkaa aidat; KartanViivat.PalanAsento (KartanElama.Viivat.cs r. 456) | – | 7c5e7bbd98 | KS | – |
 
 ## Ihmiset
 
@@ -560,4 +562,4 @@
 | Koealueen kehitysmittari (taso, kolmiot, kuvaa/s) vasemmassa alakulmassa | KYTKIN | QA:n lappu Bd Saint-Germainin koealueella vain kytkimellä; päätös LahiTaloKoeSaanto.MittariNakyy, lappu UI/Koemittari.cs Paivita | ui koemittari 1\|0\|tila, oletus 0 | eb87fc5282 | NR | talojen-tyyliperheet |
 | Aloitusjulisteen otsikko näkyy kaikilla laitteilla sovelluksen omalla fontilla (EB Garamond SemiBold) | PÄÄLLÄ | sovelluksen TTF + piirretyn rivin vartija varafonttiin (UI/Kirjasimet.cs JulisteVartija, Aloitusnakyma.cs) | ei kytkintä | 38aebcf91e | NUI | kirjasimet |
 | Paikan kortin kuuntelu, Pulun kaksi kysymystä avoimesta paikasta, ei aloitustekstiä | PÄÄLLÄ | sama kaiutin, Pulu kortin kysymyksistä tai tekstistä (Peli/PulunKysymysLahde.cs) | ui pulu aloitusteksti 0\|1, oletus 0 | 0c94d560e7 | NUI | rakennus-napautus |
-| Paikan kortin kuva ja selattava galleria | PÄÄLLÄ | artikkelin kuva vapaalla lisenssillä, lisäkuvat kuvan avautuessa (Tietokortit.cs, NostoGalleria.cs, worker tietokortti-kuvat) | – | 6211fb906f | NUI | rakennus-napautus |
+| Paikan kortin kuva ja selattava galleria | PÄÄLLÄ | lisäkuvat selautuvat, kuvateksti isolla ja krediitit pienellä, Tyyli suomeksi, Pulun napit tasaleveät, ilmoitus valikossa | – | e42de36151 | NUI | rakennus-napautus |
