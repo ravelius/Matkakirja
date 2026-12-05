@@ -176,7 +176,7 @@ test('neutraali asiateksti: minä- ja me-muoto hylätään', () => {
 
 test('maailmanperintö: oma kortin avain tunnuksella; vesilähde ei ole kielletty sana', async () => {
   const { korttiAvain, tarkistaTeksti } = await import('../tools/pollo/tietokortti.js');
-  assert.equal(korttiAvain({ nimi: 'Akropolis', lat: 37.97, lon: 23.72, luokka: 'perinto', qid: 'Q131013' }), 'tietokortti:v5:f1:perinto:Q131013');
+  assert.equal(korttiAvain({ nimi: 'Akropolis', lat: 37.97, lon: 23.72, luokka: 'perinto', qid: 'Q131013' }), 'tietokortti:v5:f2:perinto:Q131013');
   const s2 = JSON.stringify({ nimi: 'Akropolis', faktat: [], wikipedia: { kieli: 'fi', teksti: 'Akropolis on Ateenan linnavuori. Rinteillä oli lähteitä, joiden ansiosta linnoitus kesti piirityksen. Parthenon valmistui.' } });
   assert.equal(tarkistaJohdanto('Akropolis on Ateenan linnavuori, ja sen rinteillä oli lähteitä. Niiden ansiosta linnoitus kesti pitkänkin piirityksen, ja kukkula pysyi asuttuna.', s2, 'Akropolis').ok, true);
   assert.match(tarkistaJohdanto('Akropolis on Ateenan linnavuori, ja lähteen mukaan se kesti piirityksen. Kukkula pysyi asuttuna pitkään, ja sinne rakennettiin temppeleitä.', s2, 'Akropolis').syy, /sana/);
@@ -199,6 +199,6 @@ test('nippu 13 M2: Tyyli vain suomenkielisestä nimiöstä, Arkkitehti saa en-va
   const lahde = readFileSync(new URL('../tools/pollo/tietokortti.js', import.meta.url), 'utf8');
   assert.match(lahde, /const nimiFi = \(q\) => L\[q\]\?\.fi \?\? null;/);
   assert.match(lahde, /faktarivit\(e, lj, nimi, maat\.length === 1 \? maat\[0\] : null, nimiFi\)/);
-  assert.equal(FAKTA_VERSIO, 'f1');
-  assert.equal(korttiAvain({ nimi: 'Kirkko', lat: 1, lon: 2, luokka: 'rakennus', qid: 'Q4' }), 'tietokortti:v5:f1:rakennus:Q4');
+  assert.equal(FAKTA_VERSIO, 'f2');
+  assert.equal(korttiAvain({ nimi: 'Kirkko', lat: 1, lon: 2, luokka: 'rakennus', qid: 'Q4' }), 'tietokortti:v5:f2:rakennus:Q4');
 });

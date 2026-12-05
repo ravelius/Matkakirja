@@ -37,15 +37,16 @@ const ASUTUSLUOKAT = new Set(['city', 'town', 'village', 'hamlet', 'suburb', 'qu
 /**
  * Pistekorttien oma versio (TARKASTUS-48e2d8826 K1): worker 596498850 (5.12.2026 klo 11.13) tallensi pistekortit kentällä
  * kuva: null vuodeksi; artikkelin kuvan (artikkelinKuva) tuova versio lukee ne uudella avaimella, joten jokainen paikka haetaan
- * kerran uudelleen kuvan kanssa. Nosta, kun pistekortin sisältö muuttuu (TIETOKORTTI_VERSIO koskee kaikkia kortteja).
+ * kerran uudelleen kuvan kanssa. Nosta, kun pistekortin sisältö muuttuu (TIETOKORTTI_VERSIO koskee kaikkia kortteja). k3 (nippu 13 M8):
+ * kuvaan suomenkielinen kuvaus (kuvaKuvaus).
  */
-export const PISTE_VERSIO = 'k2';
+export const PISTE_VERSIO = 'k3';
 /**
  * Wikidata-korttien (qid ja nimihaku) faktarivien versio (nippu 13 M2, OPITTU 2): Tyyli-rivi vain suomenkielisestä nimiöstä, joten
  * englanninkielisen tyylin tallentaneet kortit luetaan uudella avaimella. Tekstien avaimet (tekstiAvain, osaAvain) eivät muutu.
- * Nosta, kun Wikidata-kortin faktarivit muuttuvat.
+ * Nosta, kun Wikidata-kortin faktarivit muuttuvat. f2 (nippu 13 M8): kuvaan suomenkielinen kuvaus (kuvaKuvaus).
  */
-export const FAKTA_VERSIO = 'f1';
+export const FAKTA_VERSIO = 'f2';
 
 export function korttiAvain({ nimi, lat, lon, luokka, qid }) {
   // Maailmanperintömerkki (UNESCO-koe 27.10.2026): kohde tunnuksella, oma avain (nimihaulla tallennettu kortti ei jää voimaan).
@@ -301,22 +302,51 @@ export function asukkaatTeksti(v) {
   return `${v.maara >= 1000 ? 'noin ' : ''}${luku} asukas${v.maara === 1 ? '' : 'ta'}${v.vuosi ? ` (${v.vuosi})` : ''}`;
 }
 
-/** Commonsin kuva (P18) vapaalla lisenssillä: { url, tekija, lisenssi, lahde } tai null. */
+/** Commonsin kuva (P18) vapaalla lisenssillä: { url, tekija, lisenssi, lahde, kuvaus } tai null. */
 async function commonsKuva(haku, tiedosto) {
   if (!tiedosto) return null;
   try {
     const c = await haeJson(haku, 'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo'
-      + `&iiprop=url%7Cextmetadata&iiurlwidth=800&titles=${encodeURIComponent(`File:${tiedosto}`)}`);
+      + `&iiprop=url%7Cextmetadata&iiurlwidth=800${KUVAUS_KIELI}&titles=${encodeURIComponent(`File:${tiedosto}`)}`);
     const tieto = Object.values(c?.query?.pages ?? {})[0]?.imageinfo?.[0];
     const meta = tieto?.extmetadata ?? {};
     const pois = (t) => String(t ?? '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
-    const lisenssi = pois(meta.LicenseShortName?.value);
+    const lisenssi = pois(metaArvo(meta.LicenseShortName));
     if (!tieto?.thumburl || !lisenssiVapaa(lisenssi)) return null;
-    return { url: tieto.thumburl, tekija: pois(meta.Artist?.value) || null, lisenssi: /^public domain$/i.test(lisenssi) ? 'PD' : lisenssi,
-      lahde: tieto.descriptionurl ?? null };
+    return { url: tieto.thumburl, tekija: pois(metaArvo(meta.Artist)) || null, lisenssi: /^public domain$/i.test(lisenssi) ? 'PD' : lisenssi,
+      lahde: tieto.descriptionurl ?? null, kuvaus: kuvaKuvaus(meta) };
   } catch {
     return null;
   }
+}
+
+/*
+ * KUVATEKSTI (nippu 13 M8, OMISTAJAN PÄÄTÖS 5.12.2026 klo 12.53: "Isoissa kuvissa saisi lukea mitä kuva esittää kuvatekstissä isolla ja
+ * kreditit sen alla pienellä"; kortti pulu-ja-kysymykset 20): Commonsin kuvan oma kuvaus (ImageDescription) suomeksi, kun kuvalla on
+ * suomenkielinen kuvaus; muuten null ja peli näyttää paikan nimen. Monikielinen haku (iiextmetadatamultilang) antaa kentät kielittäin,
+ * joten muut kentät luetaan metaArvo-apurilla (englanti tai ensimmäinen kieli).
+ */
+const KUVAUS_KIELI = '&iiextmetadatalanguage=fi&iiextmetadatamultilang=1';
+/** Kuvatekstin enimmäispituus (merkkiä); pidempi katkaistaan sanan rajalta ja perään "…". */
+export const KUVAUS_ENINTAAN = 160;
+/** extmetadata-kentän arvo merkkijonona: monikielisestä englanti tai ensimmäinen kieli ("_type" pois). */
+export function metaArvo(kentta) {
+  const v = kentta?.value;
+  if (v == null || typeof v !== 'object') return v ?? '';
+  return v.en ?? Object.entries(v).find(([k]) => k !== '_type')?.[1] ?? '';
+}
+/** Kuvan suomenkielinen kuvaus (ImageDescription.fi tai yksikielinen fi-merkitty) siistittynä; null = ei suomeksi. */
+export function kuvaKuvaus(meta) {
+  const v = meta?.ImageDescription?.value;
+  const fi = v && typeof v === 'object' ? v.fi : null;
+  if (typeof fi !== 'string') return null;
+  const t = fi.replace(/<[^>]*>/g, ' ').replace(/&nbsp;/gi, ' ').replace(/&amp;/gi, '&').replace(/&quot;/gi, '"').replace(/&#0?39;/g, "'")
+    .replace(/\s+/g, ' ').trim();
+  if (!t) return null;
+  if (t.length <= KUVAUS_ENINTAAN) return t;
+  const katko = t.slice(0, KUVAUS_ENINTAAN);
+  const raja = katko.lastIndexOf(' ');
+  return (raja > KUVAUS_ENINTAAN / 2 ? katko.slice(0, raja) : katko).replace(/[\s,.;:–-]+$/, '') + '…';
 }
 
 /** Vapaa lisenssi (lahteet-ja-tarkistus 9): PD, CC0, CC BY, CC BY-SA; ei NC eikä ND. Sama suodatin P18-kuvalle ja paikkanoston kuville. */
@@ -329,7 +359,7 @@ export function lisenssiVapaa(lisenssi) {
  * PAIKKANOSTON KUVA JA GALLERIA (OMISTAJAN PÄÄTÖS 5.12.2026 klo 10.28, P-261205-5: "Nostoon saa muuten lisätä myös kuvan jos sellainen on
  * saatavilla. Ja jos kuvaa klikkaa se avautuu täyteen kokoon ja hakee muitakin kuvia jos niitä on saatavilla ja lisää ne galleriaan
  * selatavaksi."; KK:N PÄÄTÖS 10.38: artikkelin muut kuvat samalla lisenssisuodattimella, ei Commonsin geohakua, ei kirkkausmittaa).
- *   - artikkelinKuva: kortin oman artikkelin (pisteFaktat: geohaun osuma) pageimage → Commons imageinfo → { url, tekija, lisenssi, lahde }.
+ *   - artikkelinKuva: kortin oman artikkelin (pisteFaktat: geohaun osuma) pageimage → Commons imageinfo → { url, tekija, lisenssi, lahde, kuvaus }.
  *   - artikkelinKuvat (worker-tehtävä tietokortti-kuvat): sama artikkeli kortin wiki-kentästä (kortinArtikkeli, kieli lahdeKieli-kentästä),
  *     prop=images → kuvatiedostot (jpg, jpeg, png, webp; ei logoja, lippuja eikä kuvakkeita) → Commons imageinfo yhdellä kutsulla
  *     ≤ GALLERIA_TIEDOSTOJA → vapaat kuvat, enintään GALLERIA_ENINTAAN. Haut vuorossa ≤ 1/s (galleriaVuoro), UA opas.js haeJson.
@@ -337,7 +367,8 @@ export function lisenssiVapaa(lisenssi) {
  */
 export const GALLERIA_ENINTAAN = 12;
 export const GALLERIA_TIEDOSTOJA = 20;
-export const GALLERIA_VERSIO = 'g1';
+/** g2 (nippu 13 M8): galleriakuviin suomenkielinen kuvaus (kuvaKuvaus). */
+export const GALLERIA_VERSIO = 'g2';
 /** Kuvan lyhyempi sivu vähintään (px): kuvakkeet ja pienet merkit pois. */
 export const GALLERIA_MIN_PX = 300;
 /** Galleriahakujen väli (ms); testit voivat lyhentää (vrt. opas.js HAKU_UUSINTA_MS). */
@@ -354,20 +385,21 @@ export function kortinArtikkeli(kortti) {
   return { kieli, otsikko: String(wiki[kieli]) };
 }
 
-/** Commonsin imageinfo vapaalla lisenssillä → { url, tekija, lisenssi, lahde } tai null; kuvaaja-HTML siivottu (siistiTekija). */
+/** Commonsin imageinfo vapaalla lisenssillä → { url, tekija, lisenssi, lahde, kuvaus } tai null; kuvaaja-HTML siivottu (siistiTekija). */
 export function vapaaKuva(tieto, minPx = 0) {
   const meta = tieto?.extmetadata ?? {};
-  const lisenssi = String(meta.LicenseShortName?.value ?? '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  const lisenssi = String(metaArvo(meta.LicenseShortName)).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
   if (!tieto?.thumburl || !lisenssiVapaa(lisenssi) || /svg/i.test(tieto.mime ?? '')) return null;
   if (minPx && Number.isFinite(tieto.width) && Number.isFinite(tieto.height) && Math.min(tieto.width, tieto.height) < minPx) return null;
   // Kuvaaja-HTML (linkit, span, &nbsp; ja numeeriset merkit) siivotaan luettavaksi riviksi.
-  const tekija = siistiTekija(String(meta.Artist?.value ?? '').replace(/&nbsp;/gi, ' ')
+  const tekija = siistiTekija(String(metaArvo(meta.Artist)).replace(/&nbsp;/gi, ' ')
     .replace(/&#(\d{1,6});/g, (_, n) => (Number(n) < 0x110000 ? String.fromCodePoint(Number(n)) : ' ')));
-  return { url: tieto.thumburl, tekija, lisenssi: /^public domain$/i.test(lisenssi) ? 'PD' : lisenssi, lahde: tieto.descriptionurl ?? null };
+  return { url: tieto.thumburl, tekija, lisenssi: /^public domain$/i.test(lisenssi) ? 'PD' : lisenssi, lahde: tieto.descriptionurl ?? null,
+    kuvaus: kuvaKuvaus(meta) };
 }
 
 const commonsOsoite = (tiedostot, kentat) => 'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo'
-  + `&iiprop=${kentat}&iiurlwidth=800&titles=${encodeURIComponent(tiedostot.map((t) => `File:${t}`).join('|'))}`;
+  + `&iiprop=${kentat}&iiurlwidth=800${KUVAUS_KIELI}&titles=${encodeURIComponent(tiedostot.map((t) => `File:${t}`).join('|'))}`;
 
 /** M1: artikkelin pääkuva (pageimages, vain vapaat) Commonsista lisenssisuodattimen läpi; null = ei kuvaa. Verkkovirhe heittää (K1). */
 export async function artikkelinKuva(haku, { kieli, otsikko }) {
