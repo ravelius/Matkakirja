@@ -293,6 +293,32 @@ test('V3: nimetön talo aseman vieressä saa osoitteen, ei asemaa eikä naapurin
   assert.equal((await kortti(vanha, { nimi: 'Rakennus', lat: 48.85895, lon: 2.3408, luokka: 'elava-kohde' })).d.wiki.fr, 'Café Momus');
 });
 
+/**
+ * V3 jatko (NUI 6.12.2026, Mac-kuvan valmistelu): Quai du Louvre 28 (48.85902 2.34066). Reverse (jsonv2) osui pohjakerroksen liikkeeseen
+ * (node "Piou Piou Paris"); osoitekadun artikkeli fr-artikkelin koordinaateista 29.9 m, Café Momus 36.9 m (Quai de l'École jätetty pois:
+ * eri katu, ks. HEIKOIN).
+ */
+const REV_LIIKE = { name: 'Piou Piou Paris', osm_type: 'node', osm_id: 9731436457, category: 'shop', type: 'gift',
+  address: { shop: 'Piou Piou Paris', house_number: '28', road: 'Quai du Louvre', postcode: '75001', city: 'Pariisi', country: 'Ranska', country_code: 'fr' } };
+const GEO_QUAI_28 = [
+  { title: 'Quai du Louvre', dist: 29.9, type: 'landmark' },
+  { title: 'Café Momus', dist: 36.9, type: null },
+];
+
+test('V3: nimetön talo: liikkeen nimi (reverse node) ei ole kortin otsikko, eikä osoitekadun artikkeli ole lähiosuma', async () => {
+  const v = verkko({ rev: REV_LIIKE, geo: GEO_QUAI_28 });
+  const { status, d } = await kortti(v, { nimi: 'Rakennus', lat: 48.85902, lon: 2.34066, luokka: 'elava-talo' });
+  assert.equal(status, 200);
+  assert.equal(d.nimi, 'Rakennus', 'ei liikkeen nimeä');
+  assert.deepEqual(d.wiki, {}, 'osoitekadun artikkeli 29.9 m ei ole talon artikkeli');
+  assert.equal(d.rivit[0], 'Osoite: Quai du Louvre 28, 75001 Pariisi');
+  // Tuntematon laji (vanha natiivi) kuten ennen: reversen nimi ja lähin osuma.
+  const vanha = verkko({ rev: REV_LIIKE, geo: GEO_QUAI_28 });
+  const k = (await kortti(vanha, { nimi: 'Rakennus', lat: 48.85902, lon: 2.34066, luokka: 'elava-kohde' })).d;
+  assert.equal(k.nimi, 'Piou Piou Paris');
+  assert.equal(k.wiki.fr, 'Quai du Louvre');
+});
+
 test('V2: kieli ilman koordinaattityyppiä (en): tyypitön asema 70 m:n päässä ei ole talon eikä sillan artikkeli', async () => {
   const rev = { name: null, osm_type: 'way', osm_id: 9, address: { road: 'Quai du Louvre', postcode: '75001', city: 'Pariisi', country: 'Ranska', country_code: 'gb' } };
   for (const luokka of ['elava-talo', 'elava-silta']) {
