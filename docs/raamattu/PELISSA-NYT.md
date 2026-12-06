@@ -547,6 +547,7 @@
 | Napautettu talo korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | rengas pelin talopalasta (TaloJalanjalki, TaloKatot.Talo), UI/KohdeViiva.NaytaTalo | – | 86ef44caa1 | NUI | kohdeviiva |
 | Napautettu talo, joki tai silta korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | talo pelin talopalasta, vesi rantaviivoina 500 m, silta kannella; UI/KohdeViiva | – | 5713f0c127 | NUI | kohdeviiva |
 | Valitun kohteen reunat hehkuvat lämpimänä viivana | PÄÄLLÄ | yksi tyyli: viiva 3 pt + hehku 12 pt aineen läpinäkyvyydestä, 1 piirto; sillasta vain napautettu silta (KohdeViiva.cs, KohdeHehku.shader) | – | 25b80b2d15 | NUI | rakennus-napautus |
+| Napautetun sillan, joen tai talon kortti kertoo juuri siitä kohteesta | PÄÄLLÄ | Palvelin valitsee artikkelin lajin mukaan: oma nimi ensin, ei asemaa sillalle tai talolle, vedelle nimi ja laji (tietokortti.js omaArtikkeli) | – | 9b0e3dbc19 | NUI | paikan-tiedot-pisteesta |
 
 ## Käyttöliittymä
 
