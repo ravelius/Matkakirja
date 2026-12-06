@@ -24,10 +24,10 @@ SÄÄNNÖT:
 19. → tarinan-kuvat 7 [P-261121-16]
 20. +/− pienet (iPad), symboli keskellä. [P-261203-10]
 21. Paikkanosto: luentanappi sama; kuva täysi, nimi kuvatekstinä, lisäkuvat pikkuina; avattu ämpäriin kuin esihaut. Pulu: 2 kysymystä, ei aloitusta. [P-261205-5] [P-261205-12] [P-261205-13]
-22. → tarinan-kuvat 6, 8. [P-261206-10] [P-261206-14] [P-261206-16] [P-261206-17]
+22. → tarinan-kuvat 6, 8, 10. [P-261206-10] [P-261206-14] [P-261206-16] [P-261206-17] [P-261206-22]
 
 EI VIKA:
 - Saapuessa ei avaudu lehteä.
 
 TEKOTAPA:
-- tyylikirja, pulu-ja-kysymykset, lahteet-ja-tarkistus; tools/laske-karttanostot.mjs.
+- tyylikirja, pulu-ja-kysymykset; tools/laske-karttanostot.mjs.
