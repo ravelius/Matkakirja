@@ -51,7 +51,12 @@ export const FAKTA_VERSIO = 'f2';
 
 export function korttiAvain({ nimi, lat, lon, luokka, qid, osm }) {
   // Kohde kartan tunnuksella (P-261205-19 M1, M3): sama OSM-kohde → sama kortti riippumatta nimestä, luokasta ja napautuspisteestä.
-  if (osm && !qid) return `tietokortti:${TIETOKORTTI_VERSIO}:osm:${KOHDETUNNUS_VERSIO}:${osm}`;
+  // TARKASTUS-9b0e3dbc1 V1: tunnuspolun kortti riippuu kohteen lajista (nippu 15), joten tunnettu laji on avaimessa: ennen lajia
+  // ("elava-kohde") samalle tunnukselle tallennettu kortti (Pont Neuf → metroasema) ei jää voimaan. Tuntematon laji: avain ennallaan.
+  if (osm && !qid) {
+    const laji = kohdeLaji(luokka);
+    return `tietokortti:${TIETOKORTTI_VERSIO}:osm:${KOHDETUNNUS_VERSIO}:${laji ? `${laji}:` : ''}${osm}`;
+  }
   // Maailmanperintömerkki (UNESCO-koe 27.10.2026): kohde tunnuksella, oma avain (nimihaulla tallennettu kortti ei jää voimaan).
   if (qid) return `tietokortti:${TIETOKORTTI_VERSIO}:${FAKTA_VERSIO}:${luokka}:${qid}`;
   const n = String(nimi ?? '').trim().toLowerCase().normalize('NFC');
@@ -155,6 +160,14 @@ const vertaa = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[
  */
 export const LIIKENNEPAIKAT = new Set(['railwaystation', 'airport']);
 
+/**
+ * Lähiosuman raja (m) talolle ja sillalle (TARKASTUS-9b0e3dbc1 V2): nimeen täsmäämätön geohaun osuma kelpaa vain näin läheltä, muuten
+ * kortti näyttää osoitteen. Suoja kielissä, joiden koordinaattimalli ei kerro tyyppiä (enwiki: "Pont Neuf station" ilman railwaystation-
+ * tyyppiä 70 m:n päässä), ja naapurin artikkelia vastaan (kadun tai viereisen talon artikkeli 30–100 m:n päässä). Etäisyys, ei nimiä.
+ */
+export const LAHIOSUMA_SADE_M = 30;
+const LAHIOSUMA_LAJIT = new Set(['talo', 'silta']);
+
 /** Nimihaun etäisyysraja (m) sillalle, kadulle ja puistolle: pitkän kadun artikkelin koordinaatti on sen keskellä. */
 export const NIMIHAKU_SADE_M = 5000;
 
@@ -197,7 +210,8 @@ export function omatOtsikot(nimet) {
  *   1. otsikot (nimetty kartan kohde, jonka laji tunnetaan, muu kuin talo): kohteen oma artikkeli nimellä (omaArtikkeli) voittaa.
  *   2. geohaku: nimeen täsmäävä osuma voittaa lähimmän; täsmälleen sama otsikko voittaa otsikon, joka vain sisältää nimen
  *      (Pont Neuf ennen kuin "Place du Pont-Neuf…"). oma = artikkeli on nimen perusteella kohteen oma.
- * laji (kohdeLaji): tunnettu laji hylkää liikennepaikat; viiva- ja aluelaji hyväksyy vain oman artikkelin (ei lähintä vierasta).
+ * laji (kohdeLaji): tunnettu laji hylkää liikennepaikat; viiva- ja aluelaji hyväksyy vain oman artikkelin (ei lähintä vierasta);
+ * talo ja silta ilman nimen täsmäystä vain lähiosuman (LAHIOSUMA_SADE_M).
  */
 export async function geohaku(haku, kieli, lat, lon, nimet = [], laji = null, otsikot = []) {
   const d = await haeJson(haku, geohakuOsoite(kieli, lat, lon, PISTE_SADE_M, otsikot));
@@ -214,6 +228,8 @@ export async function geohaku(haku, kieli, lat, lon, nimet = [], laji = null, ot
     return n.some((x) => t.includes(x) || (t.length >= 4 && 2 * t.length >= x.length && x.includes(t)));
   });
   if (!tasma && VIIVALAJIT.has(laji)) return null;
+  // V2: talo ja silta ilman nimen täsmäystä: vain lähiosuma (≤ LAHIOSUMA_SADE_M), muuten ei artikkelia (kortissa osoite).
+  if (!tasma && LAHIOSUMA_LAJIT.has(laji) && Number(osumat[0].dist) > LAHIOSUMA_SADE_M) return null;
   const g = tasma ?? osumat[0];
   return { kieli, otsikko: g.title, etaisyys: Math.round(Number(g.dist)), oma: Boolean(tasma) };
 }
