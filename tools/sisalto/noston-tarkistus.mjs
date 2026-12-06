@@ -8,6 +8,10 @@
  *   pituus    enintään 1 000 merkkiä
  *   rivit     (jaksollinen nosto ja erän 3 nähtävyysjutut) jokaisella sanotulla vuodella vuosirivi ja jokaisella rivillä vuosi tekstissä,
  *             rivit nousevassa järjestyksessä
+ * TAKAUMA (KK:N PÄÄTÖS 3.12.2026, vuosijärjestys A; TUILERIES-PALA5.md kohdat 7 ja 9): TAKAUMAT-noston ensimmäiset jaksot ovat kehys
+ *             (Tuileries J1 1870, sitten J2 1564): niiden vuodet ja rivit jäävät järjestystarkistuksen ulkopuolelle, mutta niiden vuosien
+ *             pitää osua muun tekstin vuosien väliin (takauma tarinan sisältä, ei irrallinen vuosi); rivien olemassaolo tarkistetaan yhä.
+ *             Lupa, ei vaatimus: kokonaan nouseva teksti käy aina.
  * Lähtöluettelo (docs/raportit/pariisin-nostot-rikkeet-lahto-20261120.json) on origin/mainin tila ennen erää 1;
  * se saa vain pienentyä: uusi nosto tai muuttunut teksti ei pääse läpi rikkeellä (tests/noston-tekstisaannot.test.mjs).
  *
@@ -22,6 +26,8 @@ export const PITUUS_MAX = 1000;
 export const merkkeja = (teksti) => String(teksti).replace(/\n\n/g, '').length;
 /** Sallitut vuosirivit ilman vuotta tekstissä (id → vuodet). Tyhjä: Eiffelin 1909 poistettiin riippumattoman tarkistajan EI-rivillä (lähteet 1909/1910). */
 export const JOHDETUT_RIVIT = {};
+/** Takaumalla alkavat jaksolliset nostot (id → kehysjaksojen määrä alusta, luetuista jaksoista). KK:N PÄÄTÖS 3.12.2026 (vuosijärjestys A). */
+export const TAKAUMAT = { tuileries: 1 };
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 
@@ -52,15 +58,22 @@ export function sanotutVuodet(teksti) {
   return tulos;
 }
 
-/** Yksi nosto: { id, nimi, teksti, vuodet? (jaksojen vuosirivit järjestyksessä), jaksollinen?, tiukka? (koko nimi ensimmäisessä virkkeessä) }. */
-export function tarkista({ id, nimi, teksti, vuodet, jaksollinen = false, tiukka = false, tarkistaRivit = false }) {
+/** Yksi nosto: { id, nimi, teksti, vuodet? (jaksojen vuosirivit järjestyksessä), jaksollinen?, tiukka? (koko nimi ensimmäisessä virkkeessä),
+ *  takauma? { vuosia, riveja } (kehyksen vuodet tekstin ja rivien alusta; TAKAUMAT) }. */
+export function tarkista({ id, nimi, teksti, vuodet, jaksollinen = false, tiukka = false, tarkistaRivit = false, takauma = null }) {
   const rikkeet = [];
   const virke = ensimmainenVirke(teksti);
   const nimiOk = tiukka ? virke.toLowerCase().includes(String(nimi).toLowerCase()) : virke.toLowerCase().includes(nimenVarsi(nimi));
   if (!nimiOk || SUHTEELLINEN_ALKU.some((r) => r.test(virke))) rikkeet.push('alku');
   if (ISOISA.test(teksti)) rikkeet.push('isoisa');
   const vuodetTekstissa = sanotutVuodet(teksti);
-  if (vuodetTekstissa.some((v, i) => i > 0 && v < vuodetTekstissa[i - 1])) rikkeet.push('jarjestys');
+  const tv = takauma?.vuosia ?? 0, tr = takauma?.riveja ?? 0;
+  const kehys = vuodetTekstissa.slice(0, tv), muut = vuodetTekstissa.slice(tv);
+  // Takauman vuodet muun tekstin vuosien välissä; muut nousevassa järjestyksessä.
+  // Takauma on lupa, ei vaatimus: nouseva koko teksti käy aina (Tuileries ennen uutta J1:tä).
+  const nouseva = (vv) => !vv.some((v, i) => i > 0 && v < vv[i - 1]);
+  const kehysUlkona = kehys.some((v) => !muut.length || v < Math.min(...muut) || v > Math.max(...muut));
+  if (!nouseva(vuodetTekstissa) && (!tv || kehysUlkona || !nouseva(muut))) rikkeet.push('jarjestys');
   if (merkkeja(teksti) > PITUUS_MAX) rikkeet.push('pituus');
   if (jaksollinen || tarkistaRivit) {
     // Rivin vuosi voi olla väli ("1509–1523"): kaikki sen nelinumeroiset luvut ovat rivin vuosia.
@@ -68,7 +81,7 @@ export function tarkista({ id, nimi, teksti, vuodet, jaksollinen = false, tiukka
     const johdetut = (JOHDETUT_RIVIT[id] ?? []).map(Number);
     const puuttuu = [...new Set(vuodetTekstissa)].some((v) => !rivit.includes(v));
     const haamu = rivit.some((v) => !vuodetTekstissa.includes(v) && !johdetut.includes(v));
-    const jarjestysRivit = rivit.some((v, i) => i > 0 && v < rivit[i - 1]);
+    const jarjestysRivit = rivit.some((v, i) => i > tr && v < rivit[i - 1]);
     if (puuttuu || haamu || jarjestysRivit) rikkeet.push('rivit');
   }
   return rikkeet;
@@ -94,7 +107,10 @@ export async function keraaPariisinNostot(juuri = REPO) {
   const jaksolliset = [...fra.FOKUSKOHTEET_FRA, ...(eur.EUROOPAN_KADONNEET.FRA ?? [])].filter((n) => Array.isArray(n.jaksot));
   for (const n of jaksolliset) {
     const j = luettavatJaksot(n);
-    tulos.push({ id: n.id, ryhma: 'A', nimi: n.nimi, teksti: j.map((x) => x.teksti).join('\n\n'), vuodet: j.flatMap((x) => x.vuodet ?? []), jaksollinen: true, tiukka: true });
+    const k = j.slice(0, TAKAUMAT[n.id] ?? 0);
+    const takauma = k.length ? { vuosia: sanotutVuodet(k.map((x) => x.teksti).join('\n\n')).length,
+      riveja: k.flatMap((x) => x.vuodet ?? []).flatMap((v) => String(v.vuosi).match(/\d{4}/g) ?? []).length } : null;
+    tulos.push({ id: n.id, ryhma: 'A', nimi: n.nimi, teksti: j.map((x) => x.teksti).join('\n\n'), vuodet: j.flatMap((x) => x.vuodet ?? []), jaksollinen: true, tiukka: true, takauma });
   }
   const lisaa = (ryhma, nimet) => {
     for (const nimi of nimet) {
