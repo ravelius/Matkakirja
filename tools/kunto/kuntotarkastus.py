@@ -393,7 +393,7 @@ KK_SAA = {"K1", "K3", "K4", "K8", "K9", "K10", "K13"}  # talon viat, jotka menev
 
 # Session nimi (ennen " (") → työlistan tekijälyhenne. Sama nimen luku kuin hooks/odottajat-vahti.py:n rooli().
 NIMI_LYH = {
-    "PÄÄTOIMITTAJA": "PT", "CHAT": "KK", "KESKUSTELUKANAVA": "KK", "Julkaisija": "JU", "Natiiviseppä": "NS",
+    "PÄÄTOIMITTAJA": "PT", "CHAT": "CHAT", "JOHTAJA": "KK", "KESKUSTELUKANAVA": "KK", "Julkaisija": "JU", "Natiiviseppä": "NS",
     "Natiivi-UI": "NUI", "Pelikoodari": "PK", "Valoseppä": "VS", "Karttaseppä": "KS", "Lavastaja": "LAV",
     "Sisältökirjuri": "SK", "Äänittäjä": "ÄÄ", "TARKASTAJA": "TARK", "Postivahti": "PV", "KIRJURI": "KIR",
     "Kirjuri": "KIR", "SUUNNITTELU": "SUUNNITTELU", "Korttelirakentaja": "KR", "Nähtävyysrakentaja": "NR", "Linssiseppä": "LS", "Laitetestaaja": "LT",

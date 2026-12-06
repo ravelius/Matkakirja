@@ -40,7 +40,7 @@ VIIVE = 10.0
 TYHJA_MIN = 10  # KK 13.11. 10.22 (omistajan kysymys: sessiot käyntiin), ennen 20
 TYHJA_VALI = 3600
 TYHJA_TILA = "/Users/Shared/Claude/hooks/.tyhjakaynti-tila.json"
-EI_TYHJA = {"KESKUSTELUKANAVA", "CHAT", "PÄÄTOIMITTAJA", "Postivahti", "Asemataulu", "Laitetestaaja", "SUUNNITTELU"}
+EI_TYHJA = {"KESKUSTELUKANAVA", "CHAT", "JOHTAJA", "PÄÄTOIMITTAJA", "Postivahti", "Asemataulu", "Laitetestaaja", "SUUNNITTELU"}
 # SUUNNITTELU (ent. Näyttämöseppä) lepää, kunnes omistaja pyytää uutta suunnitelmaa (KK 17.11. 00.3x)
 EI_TYHJA_ALKU = ("SUUNNITTELU", "Näyttämöseppä")
 PV_NIMI = "Postivahti"
