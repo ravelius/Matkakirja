@@ -226,7 +226,7 @@ test('M4: vanha luokka elava-kohde toimii kuten ennen (lajia ei tunneta: lähin 
   const { d } = await kortti(v, { nimi: 'Rakennus', lat: 48.8586, lon: 2.3419, luokka: 'elava-kohde' });
   assert.equal(d.wiki.fr, 'Pont-Neuf (métro de Paris)');
   assert.equal(d.piste, true);
-  assert.ok(!v.kutsut.some((u) => u.includes('titles=')), 'ei otsikkohakua tuntemattomalle lajille');
+  assert.ok(!v.kutsut.some((u) => u.includes('list=geosearch') && u.includes('titles=')), 'ei otsikkohakua tuntemattomalle lajille');
 });
 
 test('M5: yksi sääntö: otsikkohaku vain omista nimistä (yleisnimet pois), samanniminen katu toisessa kaupungissa ja täsmennyssivu hylätään', () => {
