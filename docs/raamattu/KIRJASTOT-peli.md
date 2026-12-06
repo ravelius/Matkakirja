@@ -11,6 +11,7 @@ Uusi toteutus nimeää rivin, jota se jatkaa; valmis sisältää vanhan toteutuk
 | nostokuva | UI/Kuvat, NostonKuvaKartalla, PinnausJaksot, PinnausSymboli; Linssit/Ydin/Soikio; Kartta/Resources/PiirrosKerros.shader | Noston kuva ilman kehystä: soikea reuna, ristihäivytys ja symboli (RAJAPINTA.md) | – | NUI |
 | janaselain | UI/Janaselain + Peli/JanaSaannot | Kosketettava jana: luennan kelaus nostopalkin viivasta | – | NUI |
 | kuvan-liike | Linssit/Ydin/Kuva/KuvanLiikeSaato, Linssit/Ydin/Kamera/NousukuvaLiike; UI/Pulu/KuvaLiike, UI/Pulu/SaapumisKuvat | Kuvan viive ja yhteinen hidas kasvu (HidasKasvu) kaikille tarinan ja noston kuville | isoisän ja Pulun kuvat, noston pienet kuvat | NUI |
+| piirtokoko | Peli/PiirtokokoPaatos (otsake) + Kartta/PiirtokokoVahti | Kuvan koko portaittain GPU-työstä; V2: yllä liikkeessä 0,75 STP, pysähtyessä 1,00 + MSAA 4; ei kellon venyttämää aikaa | Kaikki kaupungit; kuva.yksisaanto 0 | NS |
 | nakyvyys | Kartta/Horisonttiusva, NakyvyysLoki, PalloKierto | Nimien ja merkkien yksi näkyvyyssääntö usvassa (`ui nakyvyys`) | – | NUI |
 | tarinarivi | UI/TarinariviSaanto, TarinariviLista, NostoSisalto | Noston tarinarivi nimen alle ja merkistä avatun kortin otsikko (`ui tarinarivit`) | – | NUI |
 | kirjasimet | UI/Kirjasimet, Peli/KirjasinEsilammitys | Pelin fontit järjestelmästä, merkit valmiiksi ennen näkyviin tuloa (esilämmitys levossa) ja aloitusjulisteen oma fontti (`Kirjasimet.Aseta`) | aloitusnäyttö, kaikki UI-teksti | NUI |
