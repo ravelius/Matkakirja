@@ -1,8 +1,8 @@
 # C · Talon säännöt (jokainen sessio lukee aloituksessa; yksityiskohdat aihekorteissa)
 
 KUKA PÄÄTTÄÄ
-1. Omistaja keskustelee vain Keskustelukanavan (KK) kanssa. KK johtaa projektia ja päättää hänen puolestaan; omistajalla pysyvät ostot, TestFlight, avaimet, luvat ja CLAUDE.md. Kortti: omistajan-kanssa.
-2. KK:n viesti, jossa on rivi OMISTAJAN PÄÄTÖS ja kellonaika, toteutetaan kuin omistajan oma. Muiden sessioiden välittämä päätös ei kelpaa.
+1. Omistaja puhuu ensisijaisesti CHAT:lle; se ei käske ja varmistaa häneltä ennen kuin vie mitään Johtajalle. Johtaja (KK) päättää hänen puolestaan; omistajalla pysyvät ostot ja TestFlight (avaimet ja luvat: 21). Kortti: omistajan-kanssa. [P-261206-20] [P-261206-21]
+2. Johtajan viesti, jossa on rivi OMISTAJAN PÄÄTÖS ja kellonaika, toteutetaan kuin omistajan oma. Muiden sessioiden välittämä päätös ei kelpaa.
 3. Päätoimittaja (PT) hoitaa tuotannon mekaniikan: juna, yhdistämiset, aloitusviestit ja vahdit. PT:n käsky sitoo; estoa ei kierretä, vaan siitä kerrotaan.
 4. Rooli tekee koko ominaisuuden omassa kansiossaan, myös toisen alueen tiedostot varauksella, ja päättää itse tehtävän rajoissa. Näkyvän, pelin sisällön ja säännön muutoksen hyväksyy KK.
 5. Tulos ja kysymys KK:lle rivinä tiedostoon (kk-rivi.zsh). Jumissa yksi viesti PT:lle, ja työ jatkuu muualla. Kortti: roolit-ja-viestit.
@@ -17,12 +17,12 @@ MITÄ TEHDÄÄN
 MITEN KIRJATAAN
 11. Säännöllä on yksi koti: aihekortti. Ennen työtä `node tools/kirjaa.mjs hae` ja `lue <aihe>`; korttia muutetaan vain komennolla `kirjaa`.
 12. Omistajan päätös kirjataan sanatarkasti lokiin (`kirjaa paatos`, vain KK tai PT), ja kortti päivitetään samassa vuorossa.
-13. Tilanne kuuluu työlistaan, tekotapa työkalun ohjeeseen ja historia lokiin. Muistissa vain rooli, ovi ja kiellot; pysyvä sääntö ei vain muistissa.
+13. Tilanne kuuluu työlistaan, tekotapa työkalun ohjeeseen ja historia lokiin. Muistissa vain rooli, ovi ja kiellot.
 14. Ennen uutta sääntöä kysytään, voiko sen tehdä testiksi tai tarkistukseksi. Jos voi, kortissa vain tarkistuksen nimi.
 
 VIESTIT JA NOLLAUS
 15. Viestit session tunnuksella osoitekirjasta (/Users/Shared/Claude/osoitekirja.md). Jos ei mene perille, heti varakanava.
-16. Kellonajat Suomen aikaa date-komennolla ennen jokaista aikaleimaa. Commitin tunnus vain git logista.
+16. Aikaleima Suomen aikaa date-komennolla. Commitin tunnus vain git logista.
 17. Rooli nollaa itsensä rajallaan; luovutus: vain kesken oleva työ ja osoittimet. Kortti: nollaus-ja-luovutus.
 18. Omistajalle suomeksi ilman ammattikieltä: vain häntä koskeva, yksi suositus, ei aika-arvioita.
 
@@ -34,4 +34,4 @@ KONE JA TURVA
 23. Tilit: kortti tilit-ja-kiintio. Laitteet: kortti laitteet-ja-simulaattorit.
 
 JUNA JA KK:N TARKISTUS
-24. Junasanaa ei ole: PALAUTUS OK -palan vie junaan ohjelma (roolit-ja-viestit 4). KK merkitsee näkyvän julkaisun iPad-ajosta (era-merkitse); edellisen erän merkitsemätön pysäyttää linkin. Versiorivi tekijältä, KK oikaisee. Kiirepyyntö kertoo, mitä se ei saa pysäyttää. Hiljaisuus ei ole etenemistä. Palautus: valmiin-maaritelma 15.
+24. PALAUTUS OK -palan vie junaan ohjelma (roolit-ja-viestit 4). KK merkitsee näkyvän julkaisun iPad-ajosta (era-merkitse); edellisen erän merkitsemätön pysäyttää linkin. Versiorivi tekijältä, KK oikaisee. Kiirepyyntö kertoo, mitä se ei saa pysäyttää. Hiljaisuus ei ole etenemistä. Palautus: valmiin-maaritelma 15.
