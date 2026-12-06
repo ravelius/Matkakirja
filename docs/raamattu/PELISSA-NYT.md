@@ -545,6 +545,7 @@
 | Nähtävyyden nimikyltti piirretyn mallin huipun päällä (kupoli, torni) lähellä ja ruudun keskellä | PÄÄLLÄ | lento 1 200 m huippuun, enintään 4; huippu mallin kärjistä (MalliKyltit.HuippuMaailmassa); Pariisi | kyltit.nahtavyydet 0\|1, oletus 1 | 1c90dc2b7d | NUI | nimikyltit |
 | Napautettu talo, katu, silta, vesi tai puisto korostuu musteviivalla ja avaa aina saman kortin; monen nähtävyyden talossa valintaruutu | PÄÄLLÄ | OSM-tunnus elävän kartan palasta, talo workerilta; KohdeViiva.cs | – | ed266304b2 | NUI | rakennus-napautus |
 | Napautettu talo korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | rengas pelin talopalasta (TaloJalanjalki, TaloKatot.Talo), UI/KohdeViiva.NaytaTalo | – | 86ef44caa1 | NUI | kohdeviiva |
+| Napautettu talo, joki tai silta korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | talo pelin talopalasta, vesi rantaviivoina 500 m, silta kannella; UI/KohdeViiva | – | 5713f0c127 | NUI | kohdeviiva |
 
 ## Käyttöliittymä
 
