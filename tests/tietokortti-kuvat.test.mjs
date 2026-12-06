@@ -402,5 +402,5 @@ test('nippu 13 M8: Commonsin suomenkielinen kuvaus kuvatekstiksi, muuten null; m
   assert.equal((lahde.match(/iiurlwidth=800\$\{KUVAUS_KIELI\}/g) ?? []).length, 2, 'P18-kuva ja commonsOsoite');
   assert.equal(GALLERIA_VERSIO, 'g2');
   assert.equal(FAKTA_VERSIO, 'f2');
-  assert.equal(PISTE_VERSIO, 'k3');
+  assert.equal(PISTE_VERSIO, 'k4');
 });

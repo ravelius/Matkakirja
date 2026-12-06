@@ -39,9 +39,10 @@ const ASUTUSLUOKAT = new Set(['city', 'town', 'village', 'hamlet', 'suburb', 'qu
  * Pistekorttien oma versio (TARKASTUS-48e2d8826 K1): worker 596498850 (5.12.2026 klo 11.13) tallensi pistekortit kentällä
  * kuva: null vuodeksi; artikkelin kuvan (artikkelinKuva) tuova versio lukee ne uudella avaimella, joten jokainen paikka haetaan
  * kerran uudelleen kuvan kanssa. Nosta, kun pistekortin sisältö muuttuu (TIETOKORTTI_VERSIO koskee kaikkia kortteja). k3 (nippu 13 M8):
- * kuvaan suomenkielinen kuvaus (kuvaKuvaus).
+ * kuvaan suomenkielinen kuvaus (kuvaKuvaus). k4 (nippu 15 V3): nimeämättömän talon kortissa ei pohjakerroksen liikkeen nimeä eikä
+ * osoitekadun artikkelia; samalla vanhat tyhjät (eiloydy) talopisteet haetaan uudelleen.
  */
-export const PISTE_VERSIO = 'k3';
+export const PISTE_VERSIO = 'k4';
 /**
  * Wikidata-korttien (qid ja nimihaku) faktarivien versio (nippu 13 M2, OPITTU 2): Tyyli-rivi vain suomenkielisestä nimiöstä, joten
  * englanninkielisen tyylin tallentaneet kortit luetaan uudella avaimella. Tekstien avaimet (tekstiAvain, osaAvain) eivät muutu.
@@ -163,7 +164,9 @@ export const LIIKENNEPAIKAT = new Set(['railwaystation', 'airport']);
 /**
  * Lähiosuman raja (m) talolle ja sillalle (TARKASTUS-9b0e3dbc1 V2): nimeen täsmäämätön geohaun osuma kelpaa vain näin läheltä, muuten
  * kortti näyttää osoitteen. Suoja kielissä, joiden koordinaattimalli ei kerro tyyppiä (enwiki: "Pont Neuf station" ilman railwaystation-
- * tyyppiä 70 m:n päässä), ja naapurin artikkelia vastaan (kadun tai viereisen talon artikkeli 30–100 m:n päässä). Etäisyys, ei nimiä.
+ * tyyppiä 70 m:n päässä), ja naapurin artikkelia vastaan (kadun tai viereisen talon artikkeli 30–100 m:n päässä). Etäisyys, ei nimiä;
+ * ainoa poikkeus (nippu 15 V3): talon oman osoitteen kadun tai aukion artikkeli ei ole talon artikkeli, vaikka se olisi ≤ 30 m:n päässä
+ * (Quai du Louvre 28: "Quai du Louvre" 25 m).
  */
 export const LAHIOSUMA_SADE_M = 30;
 const LAHIOSUMA_LAJIT = new Set(['talo', 'silta']);
@@ -213,7 +216,7 @@ export function omatOtsikot(nimet) {
  * laji (kohdeLaji): tunnettu laji hylkää liikennepaikat; viiva- ja aluelaji hyväksyy vain oman artikkelin (ei lähintä vierasta);
  * talo ja silta ilman nimen täsmäystä vain lähiosuman (LAHIOSUMA_SADE_M).
  */
-export async function geohaku(haku, kieli, lat, lon, nimet = [], laji = null, otsikot = []) {
+export async function geohaku(haku, kieli, lat, lon, nimet = [], laji = null, otsikot = [], ohita = []) {
   const d = await haeJson(haku, geohakuOsoite(kieli, lat, lon, PISTE_SADE_M, otsikot));
   const oma = otsikot.length ? omaArtikkeli(d?.query, otsikot, lat, lon, laji) : null;
   if (oma) return { kieli, otsikko: oma.otsikko, etaisyys: null, oma: true, kuvaTiedosto: oma.kuvaTiedosto };
@@ -229,8 +232,11 @@ export async function geohaku(haku, kieli, lat, lon, nimet = [], laji = null, ot
   });
   if (!tasma && VIIVALAJIT.has(laji)) return null;
   // V2: talo ja silta ilman nimen täsmäystä: vain lähiosuma (≤ LAHIOSUMA_SADE_M), muuten ei artikkelia (kortissa osoite).
-  if (!tasma && LAHIOSUMA_LAJIT.has(laji) && Number(osumat[0].dist) > LAHIOSUMA_SADE_M) return null;
-  const g = tasma ?? osumat[0];
+  // V3: osoitteen katu tai aukio (ohita) ei ole lähiosuma.
+  const pois = new Set(ohita.map(vertaa).filter(Boolean));
+  const lahin = !tasma && LAHIOSUMA_LAJIT.has(laji) ? osumat.find((g) => !pois.has(vertaa(g.title))) : osumat[0];
+  if (!tasma && LAHIOSUMA_LAJIT.has(laji) && (!lahin || Number(lahin.dist) > LAHIOSUMA_SADE_M)) return null;
+  const g = tasma ?? lahin;
   return { kieli, otsikko: g.title, etaisyys: Math.round(Number(g.dist)), oma: Boolean(tasma) };
 }
 
@@ -286,9 +292,15 @@ export async function pisteFaktat(haku, reverse, paikka) {
   const { kieli, vara } = maaKieli(r?.address?.country_code);
   const omaNimi = String(paikka.nimi ?? '').trim();
   const otsikot = kohde && kohde !== 'talo' ? omatOtsikot([omaNimi, ...(paikka.nimet ?? [])]) : [];
-  const nimet = otsikot.length ? otsikot : [r?.name, YLEISNIMET.has(omaNimi.toLowerCase()) ? null : omaNimi].filter(Boolean);
+  // Nippu 15 V3: talon napautuksen reverse osuu usein pohjakerroksen liikkeeseen (node: "Piou Piou Paris", "Resto Louvre"); sen nimi ei
+  // ole talon nimi eikä kortin otsikko. Talolle kelpaa vain alueen (way, relation) nimi. Osoitteen katu ja aukio eivät ole lähiosuma.
+  const talo = kohde === 'talo';
+  const reverseNimi = talo && r?.osm_type === 'node' ? null : r?.name;
+  const a = r?.address ?? {};
+  const ohita = talo ? [a.road, a.pedestrian, a.footway, a.square].filter(Boolean) : [];
+  const nimet = otsikot.length ? otsikot : [reverseNimi, YLEISNIMET.has(omaNimi.toLowerCase()) ? null : omaNimi].filter(Boolean);
   let geoVirhe = false;
-  const wiki = await geohaku(haku, kieli, paikka.lat, paikka.lon, nimet, kohde, otsikot).catch(() => { geoVirhe = true; return null; });
+  const wiki = await geohaku(haku, kieli, paikka.lat, paikka.lon, nimet, kohde, otsikot, ohita).catch(() => { geoVirhe = true; return null; });
   // Kortin kuva (P-261205-5 M1): saman artikkelin pageimage Commonsista vapaalla lisenssillä; haun virhe = hetkellinen (K1).
   // Nimihaun artikkelin kuvan nimi tuli jo samassa pyynnössä (tiedostonKuva).
   let kuvaVirhe = false;
@@ -306,7 +318,7 @@ export async function pisteFaktat(haku, reverse, paikka) {
     qid: null,
     // Viiva ja alue (natiivi hylkää piste-kortin vieraana lähiartikkelina): kortissa on vain kohteen oma artikkeli tai nimi ja laji.
     piste: !viiva,
-    nimi: (nimetty ? omaNimi : null) || r?.name || wiki?.otsikko || omaNimi || osoite,
+    nimi: (nimetty ? omaNimi : null) || reverseNimi || wiki?.otsikko || omaNimi || osoite,
     laji,
     alarivi: alarivi(laji, maa ? [maa] : []),
     rivit: osoite ? [`Osoite: ${osoite}`] : [],
