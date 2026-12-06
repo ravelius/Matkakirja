@@ -9,7 +9,7 @@ import worker from '../tools/pollo/worker.js';
 import { tyhjennaReunamuisti } from '../tools/pollo/reuna.js';
 import { tyhjennaKohdemuisti } from '../tools/pollo/kohdetunnus.js';
 import {
-  kohdeLaji, yleinenPaikka, geohakuOsoite, omaArtikkeli, omatOtsikot, LIIKENNEPAIKAT, VIIVALAJIT, NIMIHAKU_SADE_M,
+  kohdeLaji, yleinenPaikka, geohakuOsoite, omaArtikkeli, omatOtsikot, LIIKENNEPAIKAT, VIIVALAJIT, NIMIHAKU_SADE_M, LAHIOSUMA_SADE_M, korttiAvain,
 } from '../tools/pollo/tietokortti.js';
 
 /** Pariisin reverse (jsonv2, accept-language=fi): maa fr → fr.wikipedia.org. */
@@ -25,7 +25,7 @@ const GEO_PONTNEUF = [
 ];
 const GEO_ASEMA = [
   { title: 'Pont-Neuf (métro de Paris)', dist: 33.3, type: 'railwaystation' },
-  { title: 'La Samaritaine', dist: 40, type: null },
+  { title: 'La Samaritaine', dist: 23, type: null },
   { title: 'Place des Trois-Maries', dist: 56.5, type: 'landmark' },
 ];
 /** Otsikkohaun vastaukset (prop=pageprops|coordinates|pageimages, redirects=1). */
@@ -222,7 +222,8 @@ test('M4: Pont d\'Arcole ja katu antavat saman artikkelin kuin ennen (nimen täs
 });
 
 test('M4: vanha luokka elava-kohde toimii kuten ennen (lajia ei tunneta: lähin osuma, myös liikennepaikka)', async () => {
-  const v = verkko({ rev: reverse(null, 'Quai du Louvre'), geo: GEO_ASEMA });
+  const geo = [GEO_ASEMA[0], { ...GEO_ASEMA[1], dist: 40 }];   // asema lähimpänä
+  const v = verkko({ rev: reverse(null, 'Quai du Louvre'), geo });
   const { d } = await kortti(v, { nimi: 'Rakennus', lat: 48.8586, lon: 2.3419, luokka: 'elava-kohde' });
   assert.equal(d.wiki.fr, 'Pont-Neuf (métro de Paris)');
   assert.equal(d.piste, true);
@@ -252,4 +253,54 @@ test('BUDJETTI: nimetty silta ja vesi eivät tee enempää verkkohakuja kuin van
   const ilmanNimea = verkko({ rev: reverse('Pont Neuf', 'Pont Neuf'), geo: GEO_PONTNEUF, sivut: {} });
   await kortti(ilmanNimea, { ...PONTNEUF, luokka: 'elava-silta' });
   assert.ok(ilmanNimea.kutsut.length <= vanha.kutsut.length, 'nimihaku ei osu: sama määrä kuin ennen');
+});
+
+// --- TARKASTUS-9b0e3dbc1 V1–V3 (JOHTAJA 6.12. 18.3x) ---------------------------------------------------------------------------
+
+/** Tallennettu geohaku 6.12.2026 (fr, 48.85895 2.3408): nimetön talo Quai du Louvren varrella, Pont-Neuf-metroasema 59 m. */
+const GEO_NIMETON_TALO = [
+  { title: 'Café Momus', dist: 33.4, type: null },
+  { title: 'Quai du Louvre', dist: 38.1, type: 'landmark' },
+  { title: "Rue des Prêtres-Saint-Germain-l'Auxerrois", dist: 46.1, type: 'landmark' },
+  { title: 'Pont-Neuf (métro de Paris)', dist: 58.8, type: 'railwaystation' },
+];
+/** Tallennettu geohaku 6.12.2026 (en, 48.8593 2.3417): enwiki ei anna asemalle tyyppiä. */
+const GEO_EN_ASEMA = [
+  { title: 'Pont Neuf station', dist: 70.6, type: null },
+  { title: '1st arrondissement of Paris', dist: 89, type: 'city' },
+];
+
+test('V1: tunnuspolun avain kohteen lajin mukaan: silta ja vesi saavat oman avaimen, elava-kohde pitää vanhan avaimen', () => {
+  const p = { nimi: 'Pont Neuf', lat: 48.858, lon: 2.342, osm: 'W123' };
+  const kohde = korttiAvain({ ...p, luokka: 'elava-kohde' }), silta = korttiAvain({ ...p, luokka: 'elava-silta' });
+  assert.notEqual(silta, kohde, 'ennen lajia tallennettu kortti (metroasema) ei jää voimaan sillalle');
+  assert.notEqual(korttiAvain({ ...p, luokka: 'elava-joki' }), silta);
+  assert.match(silta, /:osm:[^:]+:silta:W123$/);
+  assert.match(kohde, /:osm:[^:]+:W123$/);
+  assert.ok(!kohde.includes(':kohde:'), 'tuntematon laji: avain ennallaan');
+});
+
+test('V3: nimetön talo aseman vieressä saa osoitteen, ei asemaa eikä naapurin artikkelia (lähiosuma ≤ LAHIOSUMA_SADE_M)', async () => {
+  const v = verkko({ rev: reverse(null, 'Quai du Louvre'), geo: GEO_NIMETON_TALO });
+  const { status, d } = await kortti(v, { nimi: 'Rakennus', lat: 48.85895, lon: 2.3408, luokka: 'elava-talo' });
+  assert.equal(status, 200);
+  assert.deepEqual(d.wiki, {}, `ei artikkelia: lähin ${GEO_NIMETON_TALO[0].dist} m > ${LAHIOSUMA_SADE_M} m`);
+  assert.equal(d.laji, 'Rakennus');
+  assert.match(d.rivit[0], /^Osoite: Quai du Louvre/);
+  assert.ok(!JSON.stringify(d).includes('métro'), 'ei asemaa');
+  // M4: tuntematon laji (vanha natiivi) kuten ennen: lähin osuma.
+  const vanha = verkko({ rev: reverse(null, 'Quai du Louvre'), geo: GEO_NIMETON_TALO });
+  assert.equal((await kortti(vanha, { nimi: 'Rakennus', lat: 48.85895, lon: 2.3408, luokka: 'elava-kohde' })).d.wiki.fr, 'Café Momus');
+});
+
+test('V2: kieli ilman koordinaattityyppiä (en): tyypitön asema 70 m:n päässä ei ole talon eikä sillan artikkeli', async () => {
+  const rev = { name: null, osm_type: 'way', osm_id: 9, address: { road: 'Quai du Louvre', postcode: '75001', city: 'Pariisi', country: 'Ranska', country_code: 'gb' } };
+  for (const luokka of ['elava-talo', 'elava-silta']) {
+    const v = verkko({ rev, geo: GEO_EN_ASEMA, sivut: {} });
+    const { d } = await kortti(v, { nimi: luokka === 'elava-talo' ? 'Rakennus' : 'Passerelle X', lat: 48.8593, lon: 2.3417, luokka });
+    assert.ok(!d.wiki?.en, `${luokka}: ei tyypitöntä asemaa (${JSON.stringify(d.wiki)})`);
+  }
+  // Talo, jonka oma artikkeli on lähellä (≤ 30 m), saa sen yhä (M1: La Samaritaine 23 m).
+  const v = verkko({ rev: reverse(null, 'Rue de la Monnaie'), geo: GEO_ASEMA });
+  assert.equal((await kortti(v, { nimi: 'Rakennus', lat: 48.8587, lon: 2.342, luokka: 'elava-talo' })).d.wiki.fr, 'La Samaritaine');
 });
