@@ -68,7 +68,18 @@ def aloituslukema(cwd):
         return None
 
 
+ROOLI_PEHMEA, ROOLI_KOVA = 220_000, 250_000  # KK:N PÄÄTÖS 6.12.2026 00.35: roolien raja 250 k (pehmeä 220 k), sama kuin KK:lla
+
+
 def rajat(cwd):
+    """Alaraja ROOLI_PEHMEA/ROOLI_KOVA kaikille rooleille paitsi Postivahdille (KK:N PÄÄTÖS 6.12. 00.35)."""
+    r, p, k = _rajat(cwd)
+    if r == "Postivahti":
+        return r, p, k
+    return r, max(p, ROOLI_PEHMEA), max(k, ROOLI_KOVA)
+
+
+def _rajat(cwd):
     """Pehmeä ja kova raja tokeneina (KK:N PÄÄTÖS 2.12. 09.52, P-261202-15; kortti nollaus-ja-luovutus 1). Vanhat %-luvut olivat 1 M:n
     ikkunasta, joten 1 % = 10 k."""
     nimi = os.path.basename(cwd.rstrip("/")).lower()
