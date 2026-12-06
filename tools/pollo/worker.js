@@ -3918,7 +3918,8 @@ function tietotekstiLaskuri(pyynto, env, lupa, ctx) {
  * (pisteLahdeRivi); muuten ennallaan "Wikidata, Wikipedia".
  */
 function tietoLahdeRivi(kortti, lahde) {
-  if (kortti?.piste) return pisteLahdeRivi({ osoite: kortti.osoite, wiki: lahde, vara: kortti.kieliVara });
+  // Pistehaun kortti (piste true; nippu 15: myös viivan ja alueen oma kortti piste: false) → pistehaun lähderivi.
+  if (kortti?.piste != null) return pisteLahdeRivi({ osoite: kortti.osoite, wiki: lahde, vara: kortti.kieliVara });
   return !lahde ? 'Wikidata' : lahde.kielet ? `Wikidata, Wikipedia (${lahde.kielet.join(', ')})` : 'Wikidata, Wikipedia';
 }
 
@@ -3945,7 +3946,7 @@ async function tietokorttiFaktat(pyynto, env, paikka, ctx) {
     if (!reverseMuisti.has(a)) reverseMuisti.set(a, nominatimReverse((url, o) => fetch(url, o), env, la, lo));
     return reverseMuisti.get(a);
   };
-  if (!kohde?.tunnus && !paikka.qid && ['elava-kohde', 'elavakohde'].includes(paikka.luokka)) {
+  if (!kohde?.tunnus && !paikka.qid && ['elava-kohde', 'elavakohde', 'elava-talo', 'elavatalo'].includes(paikka.luokka)) {
     const talo = taloReversesta(await reverse(paikka.lat, paikka.lon).catch(() => null), paikka.lat, paikka.lon);
     if (talo) { kohde = talo; paikka = { ...paikka, osm: talo.tunnus }; }
   }
@@ -3964,7 +3965,8 @@ async function tietokorttiFaktat(pyynto, env, paikka, ctx) {
     if (kohde?.tunnus) {
       const nimi = kohde.nimi || paikka.nimi;
       const e = kohde.wikidata ? await haeEntiteetti(haku, kohde.wikidata).catch(() => null) : null;
-      let k = e ? await korttiFaktat(haku, e, nimi) : await pisteFaktat(haku, reverse, { ...paikka, nimi });
+      // Nippu 15: ilman Wikidata-tunnusta artikkeli haetaan myös kartan omalla nimellä ("La Seine" kuten "Seine"), lajin mukaan.
+      let k = e ? await korttiFaktat(haku, e, nimi) : await pisteFaktat(haku, reverse, { ...paikka, nimi, nimet: [paikka.nimi] });
       if (k?.virhe) return { virhe: 'lahde' };
       if (!e && k && kohde.nimi) k = { ...k, nimi: kohde.nimi };
       const kortti = k ? { ...k, tunnus: kohde.tunnus, aariviiva: kohde.aariviiva ?? null, valinnat: kohde.valinnat ?? [], paikka }
@@ -4190,7 +4192,7 @@ async function hoidaTietoteksti(pyynto, env, kors, runko, ctx) {
   // Suomenkielinen tynkä + englanninkielinen artikkeli: molemmat lähderivillä (SK 27.10., kaksi CC BY-SA -lähdettä).
   const lahdeRivi = tietoLahdeRivi(kortti, lahde);
   // Paikka pisteestä ilman artikkelia: kortissa on osoite, tekstiä ei kirjoiteta (P-261205-3 M3).
-  if (!lahde && (kortti.piste || !kortti.rivit?.length)) return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi }, osoiteEnsin);
+  if (!lahde && (kortti.piste != null || !kortti.rivit?.length)) return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi }, osoiteEnsin);
   if (await tietoRajaYlittyy(pyynto, env, ctx)) return vastaa({ virhe: 'raja', viesti: 'Päivän uudet tekstit on käytetty.' }, { status: 429, ...kors });
   const syote = pulunViesti(kortti, lahde);
   const { readable, kirjoitin, laheta } = sseVirta();
@@ -4351,7 +4353,7 @@ async function hoidaTietotekstiOsa(pyynto, env, kors, runko, ctx) {
   // LÄHDETTÄ EI OLE (ei Wikidata-tunnusta eikä artikkelia, tehtävä M6): ei mallikutsua eikä kattoa; tieto muistetaan 30 päivää.
   // Paikka pisteestä ilman artikkelia: kortissa on osoite ja lähderivi, tekstiä ei kirjoiteta (P-261205-3 M3).
   // Hetkellinen pistekortti (K1): EI_LAHDETTA vain tälle vastaukselle, ei 30 päiväksi.
-  if (!lahde && (kortti.piste || !kortti.rivit?.length)) {
+  if (!lahde && (kortti.piste != null || !kortti.rivit?.length)) {
     if (!kortti.hetkellinen) await pysyvaKirjoita(env.PUHE_R2, avain, EI_LAHDETTA, EI_LAHDETTA_TTL_S);
     return valmisStriimi(kors, { vastaus: EI_LAHDETTA, valmiina: false, lahde: lahdeRivi, osa, tarkistettu: TEKSTI_TARKISTETTU }, osoiteEnsin);
   }
