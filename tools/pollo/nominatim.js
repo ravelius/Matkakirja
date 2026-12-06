@@ -15,7 +15,7 @@
 import { reunaLue, reunaKirjoita } from './reuna.js';
 
 export const NOMINATIM_OLETUS = 'https://nominatim.openstreetmap.org';
-const UA = 'Matkakirja-opas/1.0 (+https://matkakirja.app)';
+export const UA = 'Matkakirja-opas/1.0 (+https://matkakirja.app)';
 const VALI_MS = 1000;
 const TYHJA_TTL_S = 7 * 24 * 60 * 60;
 let viimeisin = 0;
@@ -31,7 +31,7 @@ async function tiiviste(teksti) {
  * Odottaa vuoroa: ≤ 1 haku/s isolaatissa ja (paras mahdollinen) PoP:ssa reunamuistin aikaleimalla. Ennen 6.10. aikaleima
  * oli KV:ssä, ja jokainen haku kulutti KV:n 1 000 kirjoituksen päiväkiintiötä (reuna.js).
  */
-async function vuoro(kv, kello = Date.now) {
+export async function vuoro(kv, kello = Date.now) {
   const oma = Math.max(0, viimeisin + VALI_MS - kello());
   viimeisin = kello() + oma;
   if (oma) await nuku(oma);
@@ -81,10 +81,13 @@ export async function nominatimHaku(haku, env, kysely, { geometria = false, osmT
   return tulos;
 }
 
-/** Reverse-haun osoite (zoom 18 = rakennus, osoitteen osat, nimet suomeksi). */
+/**
+ * Reverse-haun osoite (zoom 18 = rakennus, osoitteen osat, nimet suomeksi). extratags ja alueen geometria samassa haussa
+ * (KK:N PÄÄTÖS 6.12. 01.21, P-261205-19 C: rakennuksen alue tunnukseksi ja ääriviivaksi ilman lisähakua).
+ */
 export function reverseOsoite(juuri, lat, lon) {
   return `${String(juuri || NOMINATIM_OLETUS).replace(/\/+$/, '')}/reverse?format=jsonv2&zoom=18&addressdetails=1&accept-language=fi`
-    + `&lat=${Number(lat).toFixed(6)}&lon=${Number(lon).toFixed(6)}`;
+    + `&lat=${Number(lat).toFixed(6)}&lon=${Number(lon).toFixed(6)}&extratags=1&polygon_geojson=1&polygon_threshold=0.00002`;
 }
 
 /**
@@ -98,7 +101,7 @@ export const REVERSE_VIRHE = Object.freeze({ virhe: true });
 export async function nominatimReverse(haku, env, lat, lon) {
   if (!Number.isFinite(Number(lat)) || !Number.isFinite(Number(lon))) return null;
   const kv = env?.POLLO_KV ?? null;
-  const avain = `nominatim:v1:r:${Number(lat).toFixed(5)},${Number(lon).toFixed(5)}`;
+  const avain = `nominatim:v2:r:${Number(lat).toFixed(5)},${Number(lon).toFixed(5)}`;
   if (kv) {
     const talletettu = await kv.get(avain).catch(() => null);
     if (talletettu) {
@@ -114,7 +117,10 @@ export async function nominatimReverse(haku, env, lat, lon) {
     if (!v.ok) return REVERSE_VIRHE;
     const d = await v.json();
     if (d && !d.error && d.address) {
-      tulos = { name: d.name || null, address: d.address, osm: `${d.osm_type ?? ''}${d.osm_id ?? ''}` };
+      const alue = d.geojson?.type === 'Polygon' || d.geojson?.type === 'MultiPolygon';
+      tulos = { name: d.name || null, address: d.address, osm: `${d.osm_type ?? ''}${d.osm_id ?? ''}`,
+        osm_type: d.osm_type ?? null, osm_id: d.osm_id ?? null, category: d.category ?? null, type: d.type ?? null,
+        addresstype: d.addresstype ?? null, extratags: d.extratags ?? null, geojson: alue ? d.geojson : null };
     }
   } catch {
     return REVERSE_VIRHE;

@@ -57,6 +57,7 @@ import { oppaanEsittely, valmisKohde, valmiinPaikka, omatKohteet, esittelynAlku 
 import { OPAS_SALLITUT, sallittuKaupunki, pisteSallittu, sallittuAluePisteelle, kokeilut, sallitutPyynnolle } from './sallitut.js';
 import { vuosiluvutSanoiksi } from './puhesanat.js';
 import { kuvalista, kohteenKuvat, kaupunginKohteet, listanKuvin, kuvaKaupunkitilassa, LUKITTU_VAHINTAAN } from './opas-kuvat.js';
+import { kohdeTunnuksista, osmTunnus, ehdokasLista, taloReversesta } from './kohdetunnus.js';
 import {
   siivoaKuva, kuvaKontekstiksi, kuvaSirujenAvain, lueKuvasirut, KUVASIRUKEHOTE, KUVASIRUJA, KUVASIRUJEN_TTL_S,
 } from './kuvasirut.js';
@@ -3849,9 +3850,15 @@ function tietoPaikka(runko) {
   if (!Number.isFinite(lat) || !Number.isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) return null;
   // Maailmanperintömerkki (OMISTAJAN PÄÄTÖS 27.10.2026 klo 14.15, UNESCO-koe): kohde suoraan Wikidatan tunnuksella, ei nimihakua.
   const qid = /^Q\d{1,12}$/.test(String(runko?.qid ?? '')) ? String(runko.qid) : null;
+  // Kohde kartan tunnuksella (P-261205-19): osm = natiivin tunnistama kohde (silta, vesi, katu, puisto, valittu talo), ehdokkaat =
+  // talon ehdokastunnukset elävän kartan palasta (kohdetunnus.js valitsee talon).
+  const osm = qid ? null : osmTunnus(runko?.osm);
+  const ehdokkaat = qid || osm ? [] : ehdokasLista(runko?.ehdokkaat);
   // Tyhjä nimi kelpaa vain pistehaulle (P-261205-3: nimeämätön paikka haetaan napautuspisteestä).
-  if (!nimi && !yleinenPaikka({ nimi, luokka, qid })) return null;
-  return qid ? { nimi, lat, lon, luokka, qid } : { nimi, lat, lon, luokka };
+  if (!nimi && !osm && !ehdokkaat.length && !yleinenPaikka({ nimi, luokka, qid })) return null;
+  if (qid) return { nimi, lat, lon, luokka, qid };
+  if (osm) return { nimi, lat, lon, luokka, osm };
+  return ehdokkaat.length ? { nimi, lat, lon, luokka, ehdokkaat } : { nimi, lat, lon, luokka };
 }
 
 async function tietoRajaYlittyy(pyynto, env, ctx) {
@@ -3917,6 +3924,31 @@ function tietoLahdeRivi(kortti, lahde) {
 
 /** Kortin faktat R2:sta tai Wikidatasta: { kortti } tai { virhe }. */
 async function tietokorttiFaktat(pyynto, env, paikka, ctx) {
+  // KOHDE KARTAN TUNNUKSELLA (P-261205-19 M1–M3): tunnus tai talon ehdokkaat → yksi Nominatimin lookup (välimuisti tunnuksella ja
+  // pisteruudulla). Talo ratkeaa tunnukseksi ennen kortin avainta, joten sama talo antaa saman kortin mistä kohdasta tahansa napautettuna.
+  // Virhe tai aikakatko → nykyinen haku pisteestä ilman tunnusta (pelaajalle ei virhettä).
+  let kohde = null;
+  if (paikka.osm || paikka.ehdokkaat?.length) {
+    kohde = await kohdeTunnuksista((url, o) => fetch(url, o), env, paikka).catch(() => ({ virhe: true }));
+    if (kohde?.virhe) kohde = null;
+    // Tunnus ohjaa kortin avainta vasta, kun lookup on vahvistanut sen (TARKASTUS-0ec98cb6f K1): virhe, aikakatko tai tyhjä tulos →
+    // osm ja ehdokkaat pois, joten varatien pistekortti tallentuu pisteen avaimella eikä myrkytä tunnusavainta.
+    if (kohde?.tunnus) { const { ehdokkaat, ...p } = paikka; paikka = { ...p, osm: kohde.tunnus }; }
+    else { const { ehdokkaat, osm, ...p } = paikka; paikka = p; }
+  }
+  // VARATIEN TALO (KK:N PÄÄTÖS 6.12. 01.21, P-261205-19 C): elävän kartan napautus ilman vahvistettua tunnusta → sama reverse, jota
+  // pistehaku käyttää (yksi haku pyyntöä kohden, KV-välimuisti), kelpaa tunnukseksi ja ääriviivaksi vain pisteen sisältävänä
+  // rakennuksen alueena; muuten nykyinen osoitehaku.
+  const reverseMuisti = new Map();
+  const reverse = (la, lo) => {
+    const a = `${Number(la).toFixed(6)},${Number(lo).toFixed(6)}`;
+    if (!reverseMuisti.has(a)) reverseMuisti.set(a, nominatimReverse((url, o) => fetch(url, o), env, la, lo));
+    return reverseMuisti.get(a);
+  };
+  if (!kohde?.tunnus && !paikka.qid && ['elava-kohde', 'elavakohde'].includes(paikka.luokka)) {
+    const talo = taloReversesta(await reverse(paikka.lat, paikka.lon).catch(() => null), paikka.lat, paikka.lon);
+    if (talo) { kohde = talo; paikka = { ...paikka, osm: talo.tunnus }; }
+  }
   const avain = korttiAvain(paikka);
   const valmis = await pysyvaLue(env.PUHE_R2, avain);
   if (valmis) {
@@ -3927,12 +3959,27 @@ async function tietokorttiFaktat(pyynto, env, paikka, ctx) {
   const tyo = (async () => {
     if (await tietoRajaYlittyy(pyynto, env, ctx)) return { virhe: 'raja' };
     const haku = (url, o) => fetch(url, o);
+    // Tunnuksella löytynyt kohde: Wikidata (extratags) → sama kortti kuin nimetyllä kohteella; ilman artikkelia pistehaku kartan nimellä.
+    // Kortissa tunnus, talon ääriviiva (korostus M5) ja valinnat (valintaruutu M4).
+    if (kohde?.tunnus) {
+      const nimi = kohde.nimi || paikka.nimi;
+      const e = kohde.wikidata ? await haeEntiteetti(haku, kohde.wikidata).catch(() => null) : null;
+      let k = e ? await korttiFaktat(haku, e, nimi) : await pisteFaktat(haku, reverse, { ...paikka, nimi });
+      if (k?.virhe) return { virhe: 'lahde' };
+      if (!e && k && kohde.nimi) k = { ...k, nimi: kohde.nimi };
+      const kortti = k ? { ...k, tunnus: kohde.tunnus, aariviiva: kohde.aariviiva ?? null, valinnat: kohde.valinnat ?? [], paikka }
+        : { eiloydy: true, paikka };
+      if (!kortti.hetkellinen) {
+        await pysyvaKirjoita(env.PUHE_R2, avain, JSON.stringify(kortti), k ? TIETOKORTTI_TTL_S : EI_LAHDETTA_TTL_S);
+      }
+      return kortti.eiloydy ? { virhe: 'eiloydy' } : { kortti, valmiina: false };
+    }
     // PAIKKA PISTEESTÄ (P-261205-3): nimeämätön paikka (Kirkko, elävän kartan kohde) haetaan pisteestä joka maassa samalla
     // polulla: Nominatim reverse → maan kieli → Wikipedian geohaku. Ei mitään → 'eiloydy' (muistetaan 30 päivää).
     // Hetkellinen virhe (TARKASTUS-d0ecd8c53 K1): reverse tai geohaku kaatui → kortti vain tälle vastaukselle, ei R2:een; ei
     // tietoja ja virhe → 'lahde' (natiivi: "Tietoja ei juuri nyt saatu."). eiloydy vain, kun molemmat haut onnistuivat tyhjinä.
     if (yleinenPaikka(paikka)) {
-      const k = await pisteFaktat(haku, (la, lo) => nominatimReverse(haku, env, la, lo), paikka);
+      const k = await pisteFaktat(haku, reverse, paikka);
       if (k?.virhe) return { virhe: 'lahde' };
       const kortti = k ? { ...k, paikka } : { eiloydy: true, paikka };
       if (!kortti.hetkellinen) {
