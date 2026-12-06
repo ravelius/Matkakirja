@@ -292,7 +292,7 @@ export async function pisteFaktat(haku, reverse, paikka) {
   const { kieli, vara } = maaKieli(r?.address?.country_code);
   const omaNimi = String(paikka.nimi ?? '').trim();
   const otsikot = kohde && kohde !== 'talo' ? omatOtsikot([omaNimi, ...(paikka.nimet ?? [])]) : [];
-  // Nippu 15 V3: talon napautuksen reverse osuu usein pohjakerroksen liikkeeseen (node: "Piou Piou Paris", "Resto Louvre"); sen nimi ei
+  // Nippu 15 V3: talon napautuksen reverse osuu usein pohjakerroksen liikkeeseen (node: kahvila tai ravintola); sen nimi ei
   // ole talon nimi eikä kortin otsikko. Talolle kelpaa vain alueen (way, relation) nimi. Osoitteen katu ja aukio eivät ole lähiosuma.
   const talo = kohde === 'talo';
   const reverseNimi = talo && r?.osm_type === 'node' ? null : r?.name;
