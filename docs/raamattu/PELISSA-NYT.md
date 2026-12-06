@@ -198,6 +198,7 @@
 | Tuileries'n noston kohtauksen äänet: nykypäivä vaikenee, palo ja kupolin sortuminen, rauniot tuulessa, Pariisi palaa lopussa | PÄÄLLÄ | Kohtaukset/tuileries.json "aanet", Peli/KohtausAani.cs, UI/PinnausKohtausAani.cs | pinnaus kohtaus aani tila | 7c88e70ea0 | NUI | kohtausaani |
 | Louvren pyramidit ja altaat omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko (altaat mukana), OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | e600a7798a | NR | kadonnut-ihme |
 | Nähtävyys pysyy nostossa samassa koossa kuin kartalla, kamera rajaa sen kokonaan | PÄÄLLÄ | ei kasvua; rajaus mallin omista mitoista NahtavyysRajaus.Etaisyys, korkean kohteen valo säilyy; UI/NahtavyysEsittely.cs, UI/Paisunta.cs | ui nähtävyysesittely napauta | db52ebc34d | NUI | nahtavyysalue |
+| Viisi kadonnutta Pariisin rakennusta vain koodimallina (Bastilji, Grand Châtelet, Galerie des Machines, Les Halles, Trocadéro), Tripo pois | PÄÄLLÄ | OhjelmaKohdePariisi*.cs, OhjelmaKohdeOsat{Linna,Rautahalli,Kaarisiipi}.cs; pariisi.json malli {} | aina koodi | 926841d4fa | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
