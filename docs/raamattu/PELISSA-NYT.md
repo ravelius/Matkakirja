@@ -254,6 +254,8 @@
 | Generoidun sillan pää rantamuurissa, kansi laskee kadun reunakiveen | PÄÄLLÄ | sillan_maatuki.py: joen väli vesirajaan + 2 m, kärki poikkitien reunakiveen, Kayra uudelleen | – | fd96122b3a | KS | sillat |
 | Ylikulut ja rampit kansina: alittava katu ehjä, autot ja kävelijät kannella | PÄÄLLÄ | katuasettelun kansi-kappaleet → viaduktit.json tiekannet (TieKannet.cs; penger, laatta pilareilla) | – | 8e6e7778e3 | KS | siltaluettelo |
 | Muut Pariisin sillat siltaluettelosta (65 generoitua; kortin 25 ja omat 4 samalla päällä; 45 pois syineen) | PÄÄLLÄ | sillat.py --luettelo → Resources/sillat/pariisi.json, Tyyppi → laji; kansi vesirajasta, pää katuun sillan_maatuki.py; vartija V2–V4, V9, V10 0 | – | 4e912fb60d | KS | sillat |
+| Vesi yhtenä pintana läheltä horisonttiin | PÄÄLLÄ | kaukovesi on lähiveden tasainen raja-arvo samasta pohjasta ja taivaasta (EmaVesiTasainen, EmaKaukoPinta; ElavaMaa.hlsl), karttakuvan vesiväri avaimena; lennossa kartan vesi | – | b73eddae29 | VS | maa |
+| Siltojen kaide ja ohut kansi tyypistä | PÄÄLLÄ | tyypit.json → arkki → KaideArkista; PalkinKorkeus arkin kyljestä | – | ed34176f78 | LAV | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -545,8 +547,9 @@
 | Nähtävyyden nimikyltti piirretyn mallin huipun päällä (kupoli, torni) lähellä ja ruudun keskellä | PÄÄLLÄ | lento 1 200 m huippuun, enintään 4; huippu mallin kärjistä (MalliKyltit.HuippuMaailmassa); Pariisi | kyltit.nahtavyydet 0\|1, oletus 1 | 1c90dc2b7d | NUI | nimikyltit |
 | Napautettu talo, katu, silta, vesi tai puisto korostuu musteviivalla ja avaa aina saman kortin; monen nähtävyyden talossa valintaruutu | PÄÄLLÄ | OSM-tunnus elävän kartan palasta, talo workerilta; KohdeViiva.cs | – | ed266304b2 | NUI | rakennus-napautus |
 | Napautettu talo korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | rengas pelin talopalasta (TaloJalanjalki, TaloKatot.Talo), UI/KohdeViiva.NaytaTalo | – | 86ef44caa1 | NUI | kohdeviiva |
-| Napautettu talo, joki tai silta korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | talo pelin talopalasta, vesi rantaviivoina 500 m, silta kannella; UI/KohdeViiva | – | 5713f0c127 | NUI | kohdeviiva |
+| Napautettu talo, joki tai silta korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | talo pelin talopalasta, vesi rantaviivoina 500 m, silta kannella (siltakansien lähteet); UI/KohdeViiva | – | 7bbe04f89d | NUI | kohdeviiva |
 | Valitun kohteen reunat hehkuvat lämpimänä viivana | PÄÄLLÄ | yksi tyyli: viiva 3 pt + hehku 12 pt aineen läpinäkyvyydestä, 1 piirto; sillasta vain napautettu silta (KohdeViiva.cs, KohdeHehku.shader) | – | 25b80b2d15 | NUI | rakennus-napautus |
+| Napautetun sillan, joen tai talon kortti kertoo juuri siitä kohteesta | PÄÄLLÄ | Artikkeli lajin mukaan: oma nimi ensin, ei asemaa, lähiosuma ≤ 30 m, ei liikkeen nimeä (tietokortti.js) | – | efcf9f4ba1 | NUI | paikan-tiedot-pisteesta |
 
 ## Käyttöliittymä
 

@@ -1,4 +1,4 @@
-# ohjain · vastuu PK · tarkistettu 4.12.2026
+# ohjain · vastuu PK · tarkistettu 6.12.2026
 
 TAVOITE: Pelaaja ohjaa kameraa sauvoilla, eleillä ja peliohjaimella samalla tuntumalla kaikkialla: liike alkaa ja hiipuu pehmeästi, mutta ohjaus pysyy tarkkana.
 
@@ -16,7 +16,7 @@ SÄÄNNÖT:
 11. Kävelyssä pitkä veto kiihdyttää hölkän kovemmaksi tai juoksuksi; napautuksella paikasta toiseen nopea juoksu. [P-261203-9]
 12. Lennossa kahden sormen kierron keskipiste on sormien välissä: se pysyy paikallaan. [P-261203-16]
 13. Lennossa kallistus vasemman reunan viivasta (veto ylös/alas); kahden sormen kallistus pois (kaksi sormea = kierto, zoom, siirto). Katse ja veto: pehmennys vain alussa ja hienovarainen, ei kuminauhaa. [P-261204-8] [P-261204-20] Viivan yläpää ei ulotu yläpalkin kuvakkeeseen asti. [P-261204-37]
-14. Kevennysten (V1–V7) jälkeen kuin Google Earth: kallistusviiva pois eleeseen, kohde sormen alla, pehmeä liuku; säätimet pois kehitysvalikosta. [P-261206-12]
+14. Kuin Google Earth: kallistus eleeseen, kohde sormen alla, pehmeä liuku; säätimet pois kehitysvalikosta. Alkaa ennen kevennyksiä, suunnitelma ensin. [P-261206-26]
 
 EI VIKA:
 - Sauvan päästön jälkeen kuva liukuu hetken ja pysähtyy pehmeästi.
