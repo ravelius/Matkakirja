@@ -3,7 +3,7 @@
 TAVOITE: Kevyt konteksti jokaisessa sessiossa; työ jatkuu nollauksen yli katkeamatta, ja seuraaja tietää, mikä on kesken ja missä.
 
 SÄÄNNÖT:
-1. Rajat pehmeä–kova tokeneina: Postivahti 130–200 k, PT 200–270 k, KK 220 (ennakko)–250 k, muut 170–230 k; apulainen 170 k. [R-7.37] [P-261112-15] [P-261202-15]
+1. Rajat pehmeä–kova tokeneina: Postivahti 130–200 k, PT 200–270 k, KK 180 (ennakko)–200 k, CHAT 330–350 k, muut 170–230 k; apulainen 170 k. [R-7.37] [P-261112-15] [P-261202-15] [P-261206-23]
 2. Pehmeän rajan yli ei aloiteta uutta isoa tehtävää, ja nollaus ensimmäisellä luontevalla tauolla, viimeistään kovalla. Ajon päälle ei nollata; kovan rajan saa ylittää ajon loppuun. [R-7.37]
 3. Jokainen nollaa itsensä ilman lupaa samassa vuorossa: luovutus tiedostoksi yhteiseen luovutuskansioon ilman työpuuta, haaraa tai PR:ää; KK:lla ja PT:llä keskustelun tallenne; luovutustiedosto on merkki Postivahdille, ei viestiä; nollaus. KK kertoo omistajalle omana vuoronaan ennen nollausta, että keskustelu nollataan (CHAT NOLLAUTUU ilman merkkejä). [P-261104-6] [P-261111-5] [P-261112-10] [P-261117-18] [P-261120-28] [P-261128-32]
 4. Odotan nollausta ei ole sallittu lopputila. Nollauksen estävä jonoviesti käsitellään ja nollataan heti. [P-261105-6] [R-7.37]
@@ -23,5 +23,5 @@ EI VIKA:
 TEKOTAPA:
 - Luovutus /Users/Shared/Claude/luovutukset/<rooli>-<pvm>-<aika>.md; KK:lla keskustelukanava/aloitus.md.
 - Tallenne tools/tallenna-keskustelu.py; aloitusviestit Matkakirja-posti/NOLLAUS.md.
-- Koot tools/tarkista-tiedostokoot.sh. Tilinvaihto: tilit-ja-kiintio.
+- Koot tarkista-tiedostokoot.sh; tilinvaihto: tilit-ja-kiintio.
 
