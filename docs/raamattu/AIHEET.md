@@ -36,7 +36,7 @@ Aiheita 60 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | grafiikan-tuotanto | Grafiikan tuotanto | PT | 3.0 kt | 1.12.2026 |
 | mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 12.11.2026 |
 | valo-ja-materiaalit | Valo ja materiaalit | VS | 3.0 kt | 2.12.2026 |
-| suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 30.11.2026 |
+| suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 6.12.2026 |
 | lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 3.0 kt | 2.12.2026 |
 | media-ja-ampari | Media ja ämpäri | JU | 3.0 kt | 30.11.2026 |
 | arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 3.0 kt | 6.12.2026 |
@@ -47,7 +47,7 @@ Aiheita 60 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | juna-ja-julkaisu | Juna ja julkaisu | JU | 3.0 kt | 2.12.2026 |
 | laitteet-ja-simulaattorit | Laitteet ja simulaattorit | JU | 3.0 kt | 22.11.2026 |
 | kone-ja-levy | Kone ja levy | PT | 3.0 kt | 2.12.2026 |
-| tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 2.12.2026 |
+| tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 6.12.2026 |
 | avaimet-ja-luvat | Avaimet ja luvat | PT | 2.8 kt | 12.11.2026 |
 | roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 28.11.2026 |
 | omistajan-kanssa | Omistajan kanssa | KK | 3.0 kt | 18.11.2026 |

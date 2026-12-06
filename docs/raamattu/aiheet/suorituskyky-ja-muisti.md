@@ -1,6 +1,6 @@
-# suorituskyky-ja-muisti · vastuu NS · tarkistettu 30.11.2026
+# suorituskyky-ja-muisti · vastuu NS · tarkistettu 6.12.2026
 
-TAVOITE: Peli liikkuu ilman nykäyksiä ja näyttää niin hyvältä kuin laite jaksaa. Levossa se ei kuumenna laitetta eikä kuluta akkua turhaan, eikä se kaadu muistin loppumiseen.
+TAVOITE: Peli liikkuu ilman nykäyksiä ja näyttää niin hyvältä kuin laite jaksaa. Levossa se ei kuumenna laitetta eikä kuluta akkua turhaan, eikä kaadu muistin loppumiseen.
 
 SÄÄNNÖT:
 1. Kehystahti on tasainen; yksikin pudotus näkyy. [R-6.10]
@@ -11,14 +11,13 @@ SÄÄNNÖT:
 6. Muistibudjetti lasketaan ajossa vapaasta muistista turvamarginaalilla; ei kiinteää näkymäkohtaista rajaa. [R-6.15]
 7. Kehittäjäkäännöksen muistivahti hälyttää pienen iPadin rajalla. Muistiajossa yli 4 080 Mt, alle 0,5 Gt vapaata tai muistin loppumiseen kaatuminen pysäyttää junan. [R-9.4] [R-9.13]
 8. Järjestys: ulkonäkö, nopeus, muisti. Rakennusvaiheessa muistia ei mitata eikä työtä hylätä sen vuoksi; mittaus kerran valmiista kokonaisuudesta ja ennen julkaisua. [R-2.207] [R-2.208] [R-2.209]
-9. Muistimäärät luetaan pelin muistilokista (profilointikuva voi jättää osan pois). Simu ei näe vapaata muistia: muistikorjaus todennetaan iPadilla. [P-261107-3] [R-12.18]
+9. Muistimäärät luetaan pelin muistilokista, ei profilointikuvasta. Simu ei näe vapaata muistia: muistikorjaus todennetaan iPadilla. [P-261107-3] [R-12.18]
 10. Nopeutta verrataan laitteella vuorojaksoin viileästä alkaen; laite hidastuu ennen lämpöarvon muutosta. [P-260930-1]
-11. Kuvaa muuttava kevennys vain, jos vertailupari ei näytä eroa. Ruudunpäivityksen tai kuvaskaalan muutos vasta laitemittauksen jälkeen; sulavuus ei saa heiketä. [R-6.14]
-12. Rakennetaan etukäteen: osa valmiina pakettiin aina kun mahdollista. Ämpäristä ladattavan paketin koolla ei rajaa; luku omistajalle, asennustiedoston kasvu erikseen. Kävelytarkkuus ei kuulu alkulataukseen. [P-261123-55] [P-261123-54] [P-261123-53]
+11. Kuvaa muuttava kevennys vain, jos vertailupari ei näytä eroa. Ruudunpäivityksen tai kuvaskaalan muutos vasta laitemittauksen jälkeen; sulavuus ei saa heiketä. [R-6.14] Omistajan sallima kevennys suoraan käyttöön; tulos katsotaan julkaisusta. [P-261206-38]
+12. Osat rakennetaan valmiiksi pakettiin aina kun voi. Ämpäristä ladattavan paketin koolla ei rajaa; luku omistajalle, asennustiedoston kasvu erikseen. Kävelytarkkuus ei kuulu alkulataukseen. [P-261123-55] [P-261123-54] [P-261123-53]
 13. Muistin siivous ei saa näkyä nykäyksenä: liikkeen aikana siivous lykätään tai tehdään pieninä palasina, ja täysi siivous tehdään vain, kun kuva on peitossa tai paikallaan. Turhaa muistinkäyttöä vähennetään ensin. Liikkuvat näkymät käyttävät yhteistä osaa muistin-siivous. [P-261129-5]
 
 EI VIKA:
-- Kuumailmapallo pyörii 40 fps:llä viileälläkin laitteella.
 - Levossa näkymä ei piirrä uusia kuvia.
 - Muistiraja ei hylkää keskeneräistä.
 
