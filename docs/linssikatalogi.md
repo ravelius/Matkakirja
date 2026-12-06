@@ -478,6 +478,14 @@ siirtomaavaltojen arjesta (13+, mutta asia kerrotaan niin kuin se oli).
 
 *C4 on yhdistetty U2:een, jonka nimi on nyt Höyrylaivat, kanavat ja postilinjat (ennen Postireitit ja höyrylinjat); U3 Muuttolinnut on yhdistetty R28:aan (osa 4).*
 
+## V. Luonnon virrat
+
+| id | linssi | alue | kaari | pysäkit | muoto | 1873 | mitä opitaan | pelikytkös | aineisto | tila |
+|---|---|---|---|---|---|---|---|---|---|---|
+| V1 | Merivirrat | maailma | nykyhetki (mitattu) | Golfvirta · Kuroshio · Humboldtin virta · Antarktinen kiertovirta · Agulhas | hiukkaset | avoin | Hiukkaset kulkevat NASAn mitattujen merivirtojen mukaan: lämmin Golfvirta lämmittää Eurooppaa, ja purjelaivojen reitit seurasivat virtoja | avoin | NASA:n mitatut merivirrat; omistajan viite MattMullin/science-visualizations engines/ocean-in-motion (lisenssi tarkistetaan ennen käyttöä) | idea |
+
+*V1 on omistajan idea 6.12.2026 klo 08.36 (P-261206-3): virtalinssien moottorilla; ei aloiteta ennen omistajan valintaa (P-261205-16).*
+
 # Osa 4: Data — aikasarjat ja rasterit (datalinssit)
 
 ## Moottorikortti
