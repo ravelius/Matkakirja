@@ -72,14 +72,34 @@ export function korttiAvain({ nimi, lat, lon, luokka, qid, osm }) {
 
 /** Yleisnimet, joilla nimihaku ei löydä mitään (natiivin MerkkiTiedosto.TyyppiNimi ja sillat). */
 export const YLEISNIMET = new Set(['kirkko', 'temppeli', 'palatsi', 'asema', 'rakennus', 'silta', 'paikka']);
-/** Elävän kartan kohteen luokka (natiivi "elava-kohde"; tietoPaikka siistii väliviivan pois). */
-const ELAVA_LUOKAT = new Set(['elava-kohde', 'elavakohde']);
+/**
+ * Elävän kartan kohteen luokka: natiivi "elava-kohde" (laji tuntematon, vanhat sovellukset) tai napautetun kohteen laji
+ * "elava-silta", "elava-joki", "elava-meri", "elava-vesi", "elava-talo", "elava-katu", "elava-puisto" (nippu 15, P-261205-19 jatko;
+ * natiivin ElavaKohteet.Laji). tietoPaikka siistii väliviivan pois.
+ */
+const ELAVA_LUOKKA = /^elava-?(kohde|silta|joki|meri|vesi|talo|katu|puisto)$/;
+
+/** Napautetun kohteen laji luokasta (silta, joki, meri, vesi, talo, katu, puisto) tai null (tuntematon, "elava-kohde", muu luokka). */
+export function kohdeLaji(luokka) {
+  const m = ELAVA_LUOKKA.exec(String(luokka ?? ''));
+  return m && m[1] !== 'kohde' ? m[1] : null;
+}
+
+/**
+ * Viiva- ja aluelajit (natiivin ElavaKohteet.ViivaTaiAlue): niiden kortti kertoo vain kohteesta itsestään (oma artikkeli nimellä tai
+ * nimi ja laji), ei koskaan lähimmästä vieraasta artikkelista; kortti on piste: false, jotta natiivi ei hylkää sitä (Tietokortit.VierasPiste).
+ */
+export const VIIVALAJIT = new Set(['joki', 'meri', 'vesi', 'katu', 'puisto']);
+/** Vesilajit: joen tai järven artikkelin koordinaatti voi olla kaukana (lähde, suu, keskipiste), joten etäisyyttä ei rajata. */
+const VESILAJIT = new Set(['joki', 'meri', 'vesi']);
+/** Kortin laji kohteen lajista (KOHDETYYPIT): silta → Silta (Arkkitehtuuri), joki → Joki (Vesistö) jne. */
+const LAJIN_NIMI = Object.freeze({ silta: 'Silta', joki: 'Joki', meri: 'Meri', vesi: 'Vesistö', talo: 'Rakennus', katu: 'Katu', puisto: 'Puisto' });
 
 /** Haetaanko paikka pisteestä: ei Wikidata-tunnusta ja (elävän kartan kohde, yleisnimi tai tyhjä nimi). */
 export function yleinenPaikka({ nimi, luokka, qid }) {
   if (qid) return false;
   const n = String(nimi ?? '').trim().toLowerCase();
-  return !n || ELAVA_LUOKAT.has(String(luokka ?? '')) || YLEISNIMET.has(n);
+  return !n || ELAVA_LUOKKA.test(String(luokka ?? '')) || YLEISNIMET.has(n);
 }
 
 /** Geohaun säde metreinä (tehtävä: ≤ 150 m; 100 m pitää naapurikorttelin artikkelit poissa). */
@@ -110,32 +130,92 @@ export function maaKieli(maakoodi) {
   return k ? { kieli: k, vara: false } : { kieli: 'en', vara: true };
 }
 
-/** Wikipedian geohaun osoite: KIELI.wikipedia.org, list=geosearch, gscoord lat|lon, säde ≤ 150 m. */
-export function geohakuOsoite(kieli, lat, lon, sade = PISTE_SADE_M) {
+/**
+ * Wikipedian geohaun osoite: KIELI.wikipedia.org, list=geosearch, gscoord lat|lon, säde ≤ 150 m; gsprop=type tuo artikkelin
+ * koordinaattityypin (GeoDatan kiinteä sanasto: railwaystation, airport, landmark, river …), jolla lajin rajaus tehdään (nippu 15).
+ * otsikot (nimetyn kartan kohteen nimet): SAMAAN pyyntöön myös otsikkohaku (titles, uudelleenohjaukset, täsmennyssivun merkintä,
+ * koordinaatti ja vapaan pääkuvan nimi), joten nimihaku ei lisää verkkohakuja (BUDJETTI: enintään sama määrä kuin ennen).
+ */
+export function geohakuOsoite(kieli, lat, lon, sade = PISTE_SADE_M, otsikot = []) {
+  const nimet = otsikot.length
+    ? '&redirects=1&prop=pageprops%7Ccoordinates%7Cpageimages&ppprop=disambiguation&coprimary=primary&piprop=name&pilicense=free'
+      + `&titles=${encodeURIComponent(otsikot.join('|'))}`
+    : '';
   return `https://${kieli}.wikipedia.org/w/api.php?action=query&format=json&list=geosearch`
     + `&gscoord=${Number(lat).toFixed(6)}%7C${Number(lon).toFixed(6)}&gsradius=${Math.min(150, Math.max(10, Math.round(sade)))}`
-    + '&gslimit=10&gsnamespace=0';
+    + `&gslimit=10&gsnamespace=0&gsprop=type${nimet}`;
 }
 
 const vertaa = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
 /**
- * Lähin artikkeli pisteestä maan kielellä: { kieli, otsikko, etaisyys } tai null. Jos jokin osuma täsmää paikan nimeen
- * (Nominatimin nimi, esim. "Église Saint-Paul-Saint-Louis"), se voittaa lähimmän.
+ * KOHDEKORTIN OIKEA ARTIKKELI (nippu 15, KK 6.12.2026 klo 17.14; P-261205-19 jatko): liikennepaikan artikkeli (GeoDatan tyyppi
+ * railwaystation = rautatie-, metro-, raitiovaunu- ja bussiasema sekä pysäkki; airport) ei koskaan ole sillan, talon, veden, kadun
+ * eikä puiston artikkeli. Sääntö on koordinaattityypistä, ei nimistä: sama joka kaupungissa ja kielessä.
  */
-export async function geohaku(haku, kieli, lat, lon, nimet = []) {
-  const d = await haeJson(haku, geohakuOsoite(kieli, lat, lon));
+export const LIIKENNEPAIKAT = new Set(['railwaystation', 'airport']);
+
+/** Nimihaun etäisyysraja (m) sillalle, kadulle ja puistolle: pitkän kadun artikkelin koordinaatti on sen keskellä. */
+export const NIMIHAKU_SADE_M = 5000;
+
+const etaisyysPisteesta = (a, b) => {
+  const r = Math.PI / 180, x = (b.lon - a.lon) * r * Math.cos(((a.lat + b.lat) / 2) * r), y = (b.lat - a.lat) * r;
+  return 6371000 * Math.hypot(x, y);
+};
+
+/**
+ * VESI JA NIMETTY KARTAN KOHDE NIMELLÄ (nippu 15 M2): kohteen oma artikkeli otsikkohaun vastauksesta (query: pages, normalized,
+ * redirects; "La Seine" → Seine). Ehdokkaat järjestyksessä; hylätään puuttuva sivu, täsmennyssivu ja (muu kuin vesi) koordinaatti yli
+ * NIMIHAKU_SADE_M päässä tai puuttuva koordinaatti (samanniminen katu toisessa kaupungissa). { otsikko, kuvaTiedosto } tai null.
+ */
+export function omaArtikkeli(query, otsikot, lat, lon, laji) {
+  const q = query ?? {};
+  const siirto = new Map([...(q.normalized ?? []), ...(q.redirects ?? [])].map((x) => [x.from, x.to]));
+  const sivut = new Map(Object.values(q.pages ?? {}).filter((p) => p?.title).map((p) => [p.title, p]));
+  for (const nimi of otsikot) {
+    let t = nimi;
+    for (let i = 0; i < 3 && siirto.has(t); i += 1) t = siirto.get(t);
+    const p = sivut.get(t);
+    if (!p || 'missing' in p || 'invalid' in p || p.pageprops?.disambiguation != null) continue;
+    const c = (p.coordinates ?? [])[0];
+    if (!VESILAJIT.has(laji)) {
+      if (!c || !Number.isFinite(Number(c.lat)) || !Number.isFinite(Number(c.lon))) continue;
+      if (etaisyysPisteesta({ lat: Number(lat), lon: Number(lon) }, { lat: Number(c.lat), lon: Number(c.lon) }) > NIMIHAKU_SADE_M) continue;
+    }
+    return { otsikko: p.title, kuvaTiedosto: p.pageimage ?? null };
+  }
+  return null;
+}
+
+/** Otsikkohaun ehdokkaat: kohteen omat nimet (kartan nimi, tunnuksen nimi), yleisnimet pois, enintään 4. */
+export function omatOtsikot(nimet) {
+  return [...new Set(nimet.map((x) => String(x ?? '').trim()).filter((x) => x.length >= 2 && !YLEISNIMET.has(x.toLowerCase())))].slice(0, 4);
+}
+
+/**
+ * Artikkeli pisteestä maan kielellä: { kieli, otsikko, etaisyys, oma, kuvaTiedosto? } tai null.
+ *   1. otsikot (nimetty kartan kohde, jonka laji tunnetaan, muu kuin talo): kohteen oma artikkeli nimellä (omaArtikkeli) voittaa.
+ *   2. geohaku: nimeen täsmäävä osuma voittaa lähimmän; täsmälleen sama otsikko voittaa otsikon, joka vain sisältää nimen
+ *      (Pont Neuf ennen kuin "Place du Pont-Neuf…"). oma = artikkeli on nimen perusteella kohteen oma.
+ * laji (kohdeLaji): tunnettu laji hylkää liikennepaikat; viiva- ja aluelaji hyväksyy vain oman artikkelin (ei lähintä vierasta).
+ */
+export async function geohaku(haku, kieli, lat, lon, nimet = [], laji = null, otsikot = []) {
+  const d = await haeJson(haku, geohakuOsoite(kieli, lat, lon, PISTE_SADE_M, otsikot));
+  const oma = otsikot.length ? omaArtikkeli(d?.query, otsikot, lat, lon, laji) : null;
+  if (oma) return { kieli, otsikko: oma.otsikko, etaisyys: null, oma: true, kuvaTiedosto: oma.kuvaTiedosto };
   const osumat = (d?.query?.geosearch ?? []).filter((g) => g?.title && Number.isFinite(Number(g.dist)))
+    .filter((g) => !laji || !LIIKENNEPAIKAT.has(String(g.type ?? '')))
     .sort((a, b) => Number(a.dist) - Number(b.dist));
   if (!osumat.length) return null;
   const n = nimet.map(vertaa).filter((x) => x.length >= 4);
   // Lyhyt otsikko ("Paris") ei täsmää pitkään nimeen, joka vain sisältää sen (TARKASTUS-d0ecd8c53 V3): otsikko ≥ puolet nimestä.
-  const tasma = osumat.find((g) => {
+  const tasma = osumat.find((g) => n.includes(vertaa(g.title))) ?? osumat.find((g) => {
     const t = vertaa(g.title);
     return n.some((x) => t.includes(x) || (t.length >= 4 && 2 * t.length >= x.length && x.includes(t)));
   });
+  if (!tasma && VIIVALAJIT.has(laji)) return null;
   const g = tasma ?? osumat[0];
-  return { kieli, otsikko: g.title, etaisyys: Math.round(Number(g.dist)) };
+  return { kieli, otsikko: g.title, etaisyys: Math.round(Number(g.dist)), oma: Boolean(tasma) };
 }
 
 /** Nominatim reverse -vastauksen osoite → "Tie numero, postinumero Kaupunki" (suomeksi, accept-language=fi); null, jos ei tietä. */
@@ -170,7 +250,9 @@ export function pisteLahdeRivi({ osoite, wiki, vara }) {
 }
 
 /**
- * Nimeämättömän paikan kortti pisteestä: reverse (osoite, maa) → kieli → geohaku. reverse = (lat, lon) → Nominatimin
+ * Nimeämättömän paikan kortti pisteestä: reverse (osoite, maa) → kieli → geohaku. Kohteen laji luokasta (kohdeLaji, nippu 15):
+ * nimetty silta, vesi, katu ja puisto saavat oman artikkelinsa nimellä samassa pyynnössä; liikennepaikka ei kelpaa tunnetulle lajille;
+ * viiva ja alue eivät saa vierasta lähiartikkelia (piste: false). paikka.nimet = muut omat nimet. reverse = (lat, lon) → Nominatimin
  * jsonv2-vastaus, null (aidosti tyhjä) tai { virhe: true } (nominatim.js REVERSE_VIRHE). Palauttaa:
  *   - kortin; hetkellinen: true, jos reverse tai geohaku kaatui virheeseen (worker ei tallenna pysyvästi, TARKASTUS-d0ecd8c53 K1),
  *   - null, jos molemmat haut onnistuivat ja olivat tyhjiä (worker: virhe 'eiloydy', muistetaan 30 vrk),
@@ -180,23 +262,35 @@ export async function pisteFaktat(haku, reverse, paikka) {
   const r0 = await reverse(paikka.lat, paikka.lon).catch(() => ({ virhe: true }));
   const reverseVirhe = Boolean(r0?.virhe);
   const r = reverseVirhe ? null : r0;
-  const osoite = osoiteRivi(r?.address);
+  // Napautetun kohteen laji (nippu 15): nimetty silta, vesi, katu tai puisto haetaan ensin omalla nimellään; reversen nimi (esim.
+  // rantakatu joen kohdalla) ei ole sen nimi. Vesi: ei osoiteriviä (joen piste ei ole osoite).
+  const kohde = kohdeLaji(paikka.luokka);
+  const vesi = VESILAJIT.has(kohde), viiva = VIIVALAJIT.has(kohde);
+  const osoite = vesi ? null : osoiteRivi(r?.address);
   const { kieli, vara } = maaKieli(r?.address?.country_code);
   const omaNimi = String(paikka.nimi ?? '').trim();
+  const otsikot = kohde && kohde !== 'talo' ? omatOtsikot([omaNimi, ...(paikka.nimet ?? [])]) : [];
+  const nimet = otsikot.length ? otsikot : [r?.name, YLEISNIMET.has(omaNimi.toLowerCase()) ? null : omaNimi].filter(Boolean);
   let geoVirhe = false;
-  const wiki = await geohaku(haku, kieli, paikka.lat, paikka.lon, [r?.name, YLEISNIMET.has(omaNimi.toLowerCase()) ? null : omaNimi]
-    .filter(Boolean)).catch(() => { geoVirhe = true; return null; });
+  const wiki = await geohaku(haku, kieli, paikka.lat, paikka.lon, nimet, kohde, otsikot).catch(() => { geoVirhe = true; return null; });
   // Kortin kuva (P-261205-5 M1): saman artikkelin pageimage Commonsista vapaalla lisenssillä; haun virhe = hetkellinen (K1).
+  // Nimihaun artikkelin kuvan nimi tuli jo samassa pyynnössä (tiedostonKuva).
   let kuvaVirhe = false;
-  const kuva = wiki ? await artikkelinKuva(haku, wiki).catch(() => { kuvaVirhe = true; return null; }) : null;
+  const kuva = !wiki ? null
+    : await (wiki.kuvaTiedosto !== undefined ? tiedostonKuva(haku, wiki.kuvaTiedosto) : artikkelinKuva(haku, wiki))
+      .catch(() => { kuvaVirhe = true; return null; });
   const hetkellinen = reverseVirhe || geoVirhe || kuvaVirhe;
-  if (!osoite && !wiki) return hetkellinen ? { virhe: 'lahde' } : null;
-  const laji = pisteLaji(omaNimi || 'Paikka');
+  // Nimetty kohde, jonka laji tunnetaan: ilman artikkelia kortti näyttää nimen ja lajin (M2: ei virhelausetta, kun tietoa ei ole);
+  // virhe vain, jos artikkelihaku itse kaatui.
+  const nimetty = Boolean(otsikot.length);
+  if (!osoite && !wiki && !(nimetty && !geoVirhe)) return hetkellinen ? { virhe: 'lahde' } : null;
+  const laji = LAJIN_NIMI[kohde] ?? pisteLaji(omaNimi || 'Paikka');
   const maa = r?.address?.country ?? null;
   return {
     qid: null,
-    piste: true,
-    nimi: r?.name || wiki?.otsikko || omaNimi || osoite,
+    // Viiva ja alue (natiivi hylkää piste-kortin vieraana lähiartikkelina): kortissa on vain kohteen oma artikkeli tai nimi ja laji.
+    piste: !viiva,
+    nimi: (nimetty ? omaNimi : null) || r?.name || wiki?.otsikko || omaNimi || osoite,
     laji,
     alarivi: alarivi(laji, maa ? [maa] : []),
     rivit: osoite ? [`Osoite: ${osoite}`] : [],
@@ -430,7 +524,11 @@ const commonsOsoite = (tiedostot, kentat) => 'https://commons.wikimedia.org/w/ap
 export async function artikkelinKuva(haku, { kieli, otsikko }) {
   const d = await haeJson(haku, `https://${kieli}.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageimages`
     + `&piprop=name&pilicense=free&titles=${encodeURIComponent(otsikko)}`);
-  const nimi = Object.values(d?.query?.pages ?? {})[0]?.pageimage;
+  return tiedostonKuva(haku, Object.values(d?.query?.pages ?? {})[0]?.pageimage);
+}
+
+/** Pääkuvan tiedostonimestä (pageimages, vapaa) kortin kuva Commonsista; nimihaku (nimiArtikkeli) tuo nimen jo samassa pyynnössä. */
+export async function tiedostonKuva(haku, nimi) {
   // Sama tiedostosuodatin kuin galleriassa: vain valokuvatiedostot, ei svg:tä, logoja, lippuja eikä kuvakkeita.
   if (!nimi || !GALLERIA_PAATE.test(nimi) || EI_GALLERIAAN.test(String(nimi).replace(/_/g, ' '))) return null;
   const c = await haeJson(haku, commonsOsoite([nimi], 'url%7Cextmetadata%7Csize%7Cmime'));
