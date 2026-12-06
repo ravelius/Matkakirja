@@ -197,6 +197,7 @@
 | Eiffel-tornin nosto: torni nousee maasta kerroksittain kertojan sanoilla | PÄÄLLÄ | Kohtaukset/eiffel-torni.json, Kartta/OhjelmaKohdeRakentuu.cs | pinnaus kohtaus aja 2 | b17a23ed43 | NUI | kadonnut-ihme |
 | Tuileries'n noston kohtauksen äänet: nykypäivä vaikenee, palo ja kupolin sortuminen, rauniot tuulessa, Pariisi palaa lopussa | PÄÄLLÄ | Kohtaukset/tuileries.json "aanet", Peli/KohtausAani.cs, UI/PinnausKohtausAani.cs | pinnaus kohtaus aani tila | 7c88e70ea0 | NUI | kohtausaani |
 | Louvren pyramidit ja altaat omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko (altaat mukana), OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | e600a7798a | NR | kadonnut-ihme |
+| Nähtävyys pysyy nostossa samassa koossa kuin kartalla, kamera rajaa sen kokonaan | PÄÄLLÄ | ei kasvua; rajaus mallin omista mitoista NahtavyysRajaus.Etaisyys, korkean kohteen valo säilyy; UI/NahtavyysEsittely.cs, UI/Paisunta.cs | ui nähtävyysesittely napauta | db52ebc34d | NUI | nahtavyysalue |
 
 ## Sillat, rannat ja vesi
 
@@ -542,6 +543,10 @@
 | Nähtävyyden nimikyltti katon yllä | PÄÄLLÄ | lähellä (≤ 1 200 m) ja ruudun keskellä, enintään 4, pito 0,3 s, vaihto 25 % / 0,5 s; säädin kyltit.nahtavyydet | kaikki | 116509166e | NUI | nahtavyyksien-nimikyltit |
 | Selvitetyillä kohteilla pieni nimikyltti katolla lähellä ja ruudun keskellä; kyltistä tarkistettu kortti ilman verkkoa | PÄÄLLÄ | lento 350 m, enintään 2/4; kävellen 80 m ja näkölinja (MalliKyltit.cs); Pariisi | kyltit.selvitetyt 0\|1, oletus 1 | 85b77768db | NUI | kohdetiedot |
 | Nähtävyyden nimikyltti piirretyn mallin huipun päällä (kupoli, torni) lähellä ja ruudun keskellä | PÄÄLLÄ | lento 1 200 m huippuun, enintään 4; huippu mallin kärjistä (MalliKyltit.HuippuMaailmassa); Pariisi | kyltit.nahtavyydet 0\|1, oletus 1 | 1c90dc2b7d | NUI | nimikyltit |
+| Napautettu talo, katu, silta, vesi tai puisto korostuu musteviivalla ja avaa aina saman kortin; monen nähtävyyden talossa valintaruutu | PÄÄLLÄ | OSM-tunnus elävän kartan palasta, talo workerilta; KohdeViiva.cs | – | ed266304b2 | NUI | rakennus-napautus |
+| Napautettu talo korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | rengas pelin talopalasta (TaloJalanjalki, TaloKatot.Talo), UI/KohdeViiva.NaytaTalo | – | 86ef44caa1 | NUI | kohdeviiva |
+| Napautettu talo, joki tai silta korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | talo pelin talopalasta, vesi rantaviivoina 500 m, silta kannella; UI/KohdeViiva | – | 5713f0c127 | NUI | kohdeviiva |
+| Valitun kohteen reunat hehkuvat lämpimänä viivana | PÄÄLLÄ | yksi tyyli: viiva 3 pt + hehku 12 pt aineen läpinäkyvyydestä, 1 piirto; sillasta vain napautettu silta (KohdeViiva.cs, KohdeHehku.shader) | – | 25b80b2d15 | NUI | rakennus-napautus |
 
 ## Käyttöliittymä
 
@@ -564,3 +569,7 @@
 | Paikan kortin kuuntelu, Pulun kaksi kysymystä avoimesta paikasta, ei aloitustekstiä | PÄÄLLÄ | sama kaiutin, Pulu kortin kysymyksistä tai tekstistä (Peli/PulunKysymysLahde.cs) | ui pulu aloitusteksti 0\|1, oletus 0 | 0c94d560e7 | NUI | rakennus-napautus |
 | Paikan kortin kuva ja selattava galleria | PÄÄLLÄ | lisäkuvat selautuvat, kuvateksti isolla ja krediitit pienellä, Tyyli suomeksi, Pulun napit tasaleveät, ilmoitus valikossa | – | e42de36151 | NUI | rakennus-napautus |
 | Paikan kortti säilyy ja jaetaan | PÄÄLLÄ | valmis kortti levylle (300 korttia / 6 MiB) ja pelin ämpäriin workerin kautta; toinen laite saa sen ilman tekoälyä; kuvateksti paikan nimellä, lisäkuvat pikkukuvina, tekoälytieto krediiteissä | – | f6f7c8895b | NUI | rakennus-napautus |
+| Nähtävyysnoston kuva pienenä oikeassa yläkulmassa nappien ja vuosilapun alla, kohde näkyy kokonaan | PÄÄLLÄ | sama soikiokuva kuin kohtauksessa, kasvaa palkista, napautus suurentaa; UI/PinnausKohtausKuva.cs, Ydin/Kuva/KohtausKuvanMitat.cs | – | f1a8f59f1b | NUI | noston-pieni-kuva-ui |
+| Haun ajan lappu "Tietoja haetaan" musteella; leveällä kortti vasemmalla ja kohde oikealla, kapealla lappu laajenee nimeksi, lauseeksi ja kuvaksi | PÄÄLLÄ | UI/Napautuslappu.cs VierellaAvaa, Ydin/NostoVierella.cs | – | 31380f4b89 | NUI | nosto-vierella |
+| Nostojen kortit siistimmät: terävät kuvat, ei ☰-valikkoa, ei luokka- eikä osoiteriviä, otsikko kaiuttimen rivillä | PÄÄLLÄ | NostoSisalto.HaeKuva (Nostokortti.cs), KortinLukija valikko false, NostonFaktat.Nakyvat, mk-nosto__otsikkorivi | – | a8fb2173a4 | NUI | nostokuva |
+| Pulu pysyy orrella kartan liikkuessa; avoimessa nostossa (myös palkkina) Pulun ikkuna noston päällä vain noston kysymyksin | PÄÄLLÄ | Peli/PulunNostot.cs PulunNostot, UI/Pulu/PuluChat.Vaihda | – | d5e2ad28b0 | NUI | pulun-kysymykset |

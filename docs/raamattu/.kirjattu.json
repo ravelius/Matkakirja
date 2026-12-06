@@ -4,8 +4,8 @@
   "aika": "2026-12-03T12:12:00.485Z"
  },
  "AIHEET.md": {
-  "sha": "7f83e0ee15b96ba2",
-  "aika": "2026-12-05T22:01:25.106Z"
+  "sha": "db0d43cb57bc1b47",
+  "aika": "2026-12-06T14:40:55.085Z"
  },
  "KIRJASTOT.md": {
   "sha": "15f06628ca287ecc",
@@ -28,8 +28,8 @@
   "aika": "2026-11-30T21:25:15.577Z"
  },
  "aiheet/nahtavyydet.md": {
-  "sha": "7f0cda400cf3ab73",
-  "aika": "2026-12-04T11:25:19.723Z"
+  "sha": "2d5c5df80893e850",
+  "aika": "2026-12-06T10:04:06.419Z"
  },
  "aiheet/lahteet-ja-tarkistus.md": {
   "sha": "805155f2705ea574",
@@ -48,20 +48,20 @@
   "aika": "2026-12-02T07:20:56.736Z"
  },
  "aiheet/lehti-ja-nostot.md": {
-  "sha": "67bc5d742cf07d94",
-  "aika": "2026-12-05T22:01:13.291Z"
+  "sha": "7080467fc929fea0",
+  "aika": "2026-12-06T13:57:28.586Z"
  },
  "aiheet/pulu-ja-kysymykset.md": {
-  "sha": "52d2735eb871d860",
-  "aika": "2026-12-05T10:55:40.140Z"
+  "sha": "6688aabb3275d26e",
+  "aika": "2026-12-06T10:51:10.269Z"
  },
  "paatokset/2026-10.md": {
   "sha": "e0368a7e88f5e478",
   "aika": "2026-11-12T13:44:04.203Z"
  },
  "C-talo.md": {
-  "sha": "8f8c3440027cba9a",
-  "aika": "2026-12-02T07:21:01.396Z"
+  "sha": "b86b95ac87cb6e75",
+  "aika": "2026-12-06T13:38:27.107Z"
  },
  "aiheet/isoisa-ja-tarina.md": {
   "sha": "2300e70e842ec694",
@@ -120,12 +120,12 @@
   "aika": "2026-12-01T15:46:21.958Z"
  },
  "aiheet/roolit-ja-viestit.md": {
-  "sha": "a81a5a27a9697b00",
-  "aika": "2026-12-01T19:26:00.392Z"
+  "sha": "6dd65cc63c91f8e2",
+  "aika": "2026-12-06T13:38:34.822Z"
  },
  "aiheet/omistajan-kanssa.md": {
-  "sha": "7f3da4e5de628602",
-  "aika": "2026-11-28T18:17:08.710Z"
+  "sha": "7d3eab2f8f5db31b",
+  "aika": "2026-12-06T13:38:39.111Z"
  },
  "aiheet/nollaus-ja-luovutus.md": {
   "sha": "f1f67fda1dac3e38",
@@ -140,8 +140,8 @@
   "aika": "2026-12-02T10:17:16.995Z"
  },
  "aiheet/tilit-ja-kiintio.md": {
-  "sha": "6e10e5fcc75bfc80",
-  "aika": "2026-12-05T09:56:38.790Z"
+  "sha": "34971da341d32915",
+  "aika": "2026-12-06T08:21:59.680Z"
  },
  "aiheet/kaupungit.md": {
   "sha": "e71725e7694ae43c",
@@ -216,16 +216,16 @@
   "aika": "2026-11-30T09:40:20.952Z"
  },
  "aiheet/arkkitehtuuri-ja-kirjastot.md": {
-  "sha": "0ea7814387eaa187",
-  "aika": "2026-12-05T22:01:25.106Z"
+  "sha": "eede0c9844052d8f",
+  "aika": "2026-12-06T09:04:23.351Z"
  },
  "aiheet/maailma-ja-rajaukset.md": {
   "sha": "eaa1f296ff06bf73",
   "aika": "2026-12-01T07:03:03.273Z"
  },
  "aiheet/aika-ja-ulkoasu.md": {
-  "sha": "0bdda7b5bf660c1a",
-  "aika": "2026-11-28T10:42:46.061Z"
+  "sha": "eb5a3ebf706b2660",
+  "aika": "2026-12-06T09:06:08.333Z"
  },
  "A-peli.md": {
   "sha": "28a8b9d70696ebbd",
@@ -256,20 +256,20 @@
   "aika": "2026-12-04T19:17:36.533Z"
  },
  "aiheet/noston-kuvat.md": {
-  "sha": "564f3736b6d6cb5e",
-  "aika": "2026-12-04T19:56:41.163Z"
+  "sha": "ca3c8fa5160b3fa4",
+  "aika": "2026-12-06T08:56:02.431Z"
  },
  "aiheet/ohjain.md": {
-  "sha": "92bf5ad386b0bf4b",
-  "aika": "2026-12-04T19:56:49.630Z"
+  "sha": "1cffdd6af01f5247",
+  "aika": "2026-12-06T09:51:06.721Z"
  },
  "aiheet/referenssit.md": {
-  "sha": "e7f41ba18ae1f3a8",
-  "aika": "2026-11-30T16:02:51.426Z"
+  "sha": "76cc59cb0a850999",
+  "aika": "2026-12-06T12:10:05.143Z"
  },
  "KIRJASTOT-peli.md": {
-  "sha": "76c363a50740eccf",
-  "aika": "2026-12-05T10:50:34.333Z"
+  "sha": "641f34f19ece4a12",
+  "aika": "2026-12-06T10:31:33.675Z"
  },
  "aiheet/kehittajatila.md": {
   "sha": "f4f6e775a2a5e93c",
@@ -284,23 +284,23 @@
   "aika": "2026-11-27T14:55:35.305Z"
  },
  "PELISSA-NYT.md": {
-  "sha": "30490b7ef4011c4c",
-  "aika": "2026-12-05T13:33:38.065Z"
+  "sha": "9d7cbb2966aa7e38",
+  "aika": "2026-12-06T14:26:41.105Z"
  },
  "paatokset/2026-12.md": {
-  "sha": "88c77ea713c93134",
-  "aika": "2026-12-05T21:58:36.169Z"
+  "sha": "bf433c25c8e63266",
+  "aika": "2026-12-06T13:54:45.153Z"
  },
  "KIRJASTOT-data.md": {
   "sha": "895b2f252d9321a0",
   "aika": "2026-12-05T06:48:38.206Z"
  },
  "aiheet/tarinan-kuvat.md": {
-  "sha": "19a2e1b1afa0dc95",
-  "aika": "2026-12-03T12:12:28.838Z"
+  "sha": "8ac0bb4023f34275",
+  "aika": "2026-12-06T13:57:24.122Z"
  },
  "KIRJASTOT-tekniikka.md": {
-  "sha": "530ac4e6d50d931e",
-  "aika": "2026-12-04T08:24:23.122Z"
+  "sha": "aa99b9ff8b6e5cd5",
+  "aika": "2026-12-06T14:40:55.085Z"
  }
 }

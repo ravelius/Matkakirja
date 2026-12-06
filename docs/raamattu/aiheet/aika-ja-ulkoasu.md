@@ -10,7 +10,7 @@ SÄÄNNÖT:
 5. LIVEn alla on AIKA päivä tai yö, oletus päivä. Valinta sammuttaa LIVEn ja muistetaan. Säätä ei valita: ilman LIVEä se tulee itsestään, ja vanha käsisää nollataan selkeäksi. [R-2.98] [R-2.99]
 6. Ensimmäisellä kerralla säätöjen luona näkyy 15 sekunnin kohdalla 5 sekunnin vihje ajasta ja säästä, ei LIVEn aikana. [R-2.98]
 7. Johtoajatus on niukkuus ja elävä liike: kartta saa muistuttaa hieman tietokonepeliä, mutta liikkuvia elementtejä on vähän (kohdemaan liioitellun iso lipputanko, elävät hetket), eikä kuva muutu sekavaksi. Yksinkertaisen elementin sulava animointi on tärkeintä. [R-4.18]
-8. Animointi ei jähmety levossa. Kun kamera seisoo, kartta piirretään kerran ja vain animoidut kohteet omalla kerroksellaan; kun mikään ei animoi, kerros pysähtyy. [R-4.18]
+8. Animointi ei jähmety levossa. Kun kamera seisoo, kartta piirretään kerran ja vain animoidut kohteet omalla kerroksellaan; kun mikään ei animoi, kerros pysähtyy. Vesi ja veneet liikkuvat aina. Liikkeessä kuva saa olla hieman pehmeämpi ja tarkentuu noin sekunnissa kameran pysähdyttyä (videosta hyväksytty). [R-4.18] [P-261206-9]
 9. Samalla työllä myöhemmin muut näkymät (isoisän ajan muistot, historia 3D:nä): ihmisten asu, liike ja sijoittelu dataa; pulun näkymä = kameran liike + linssi; talojen vuodet (valmistui, purettu) dataan. [P-261123-12]
 10. Ilta toistaiseksi vain kytkimen takana (hammasrattaan valinta, vaihtoehto B): oletus päivä, ei pelin kellon yövuoroa eikä oikeaa kelloa; sääntö 5 pysyy. [P-261128-8]
 

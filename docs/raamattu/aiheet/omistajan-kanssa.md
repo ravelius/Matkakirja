@@ -5,7 +5,7 @@ TAVOITE: Omistaja näkee vain sen, mikä vaatii hänen sanaansa tai on valmiina 
 SÄÄNNÖT:
 1. KK ratkaisee itse kaiken, mikä ennen kysyttiin kortilla (kuvat, mallit, tekstit, luvat KK:n rajoissa, työtavan säännöt, valmiin toteaminen), hänen linjojaan vasten, ja kertoo tuloksen rivillä. [R-7.27] [P-261111-5]
 2. Kun aihekortti varaa asian omistajan päätökseksi tai muutos koskisi hänen aiempaa päätöstään, KK kysyy häneltä. Maksullinen generointi pysyvien lupien ja KK:n rajan ulkopuolella on rahankäyttöä. [R-12.24] [P-261111-5]
-3. Kysyttävä kysytään päivisin aina kortilla: yksi asia hänen sanojensa rajoissa, suositus ensin. Yöllä ei korttia (KK ei jää jumiin), eikä ennen etäohjausta. [P-261113-7] [R-7.27]
+3. Kysyttävä kysytään päivisin aina kortilla: yksi asia hänen sanojensa rajoissa, suositus ensin. Yöllä ei korttia, eikä ennen etäohjausta. [P-261113-7] [R-7.27]
 4. Perustelut kirjoitetaan tekstinä ennen korttia; kortissa lyhyt kysymys ja vaihtoehdot, ja olennainen (komento, määrä) myös kysymykseen. [R-7.27] [P-261109-4]
 5. Makuvalinta tuodaan yhtenä versiona pelaajan kokemuksena, ei numeroina. Tekstit näytetään viestinä numeroituna listana, ei korttina eikä taulukkona. [R-7.27] [R-7.29]
 6. Toimi alkaa otsikolla ## ⚠️ TOIMI TARVITAAN, alla lihavoitu ohje (mikä ikkuna, mitä) ja jokainen komento omana yksirivisenä lohkonaan. KK tarkistaa roolin komennon; salaisuus kysytään piilossa. [R-7.29] [P-261101-3]
@@ -17,6 +17,7 @@ SÄÄNNÖT:
 12. Kuvan päällä ei ole tekstiä: kulma, versio ja kummankin puolen m/px omalle raidalle. Yksittäinen kuva menee raakana, selitys viestiin. Kohde vähintään 300 px. [R-4.48] [R-9.10]
 13. Asennussivulla työ kokonaisuuksina, roolien rivit harmaana; tulossa ja valmiina vasemmalla. Työn alla = jaetut tehtävät (PT). [P-261113-17] [P-261118-16] [P-261128-30]
 14. Iso muutospyyntö PT:lle heti; KK suunnittelee sen ennen työnjakoa. Hänen tekstinsä menee peliin sanatarkasti. [R-7.48] [R-7.26]
+15. CHAT keskustelee, Johtaja päättää: C-talo 1. [P-261206-20]
 
 EI VIKA:
 - KK:n päätös ilman korttia ei ole luvaton.
@@ -24,4 +25,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Kaappaukset: docs/raportit/kaappaukset/omistaja-<pvm>/.
-- Äänisivu: julkaisija-tyokalut/aanisivu-lisaa.py. Parit ja tallenne: valmiin-maaritelma.
+- Äänisivu: julkaisija-tyokalut/aanisivu-lisaa.py.

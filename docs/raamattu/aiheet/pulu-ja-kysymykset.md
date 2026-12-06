@@ -1,4 +1,4 @@
-# pulu-ja-kysymykset · vastuu SK · tarkistettu 17.11.2026
+# pulu-ja-kysymykset · vastuu SK · tarkistettu 6.12.2026
 
 TAVOITE: Kirjekyyhky Pulu (Livia) kulkee mukana ja vastaa kysyttäessä: tietää paljon, puhuu rennosti, sama kaikkialla.
 
@@ -22,12 +22,13 @@ SÄÄNNÖT:
 17. Ei Pulua historiallisissa videopeleissä. [R-10.3]
 18. Huomiot hauskoja: kaupungin elämä ja ihmiset; juoruileva, nuori, nokkela; historian kaaret; kuiva rakennustieto nostoon. Ensin omistajalle. [P-261123-17] [P-261123-21]
 19. Pulu näkyy kaupungissa vain pyydetyssä esittelyssä; nostossa Pulun luenta alkaa heti isoisän perään. [P-261130-8]
-20. Isossa kuvassa kuvateksti (mitä kuva esittää) isolla, kreditit sen alla pienellä. [P-261205-9]
+20. → tarinan-kuvat 9 [P-261205-9]
+21. Pulu ei lähde panoroidessa (oma orsi). Avoimessa nostossa Pulun ikkuna edessä; kysymykset avoimesta nostosta vain Pulun ikkunaan, kaikissa nostoissa. [P-261206-15]
 
 EI VIKA:
 - Pöllön mahtipontinen pohjustus ja Pulun säikähdys perillä.
 
 TEKOTAPA:
 - Kehote tools/pollo/worker.js; kysymykset, arvonimet js/packs/; reaktiot docs/pulu-reaktiot.md.
-- 3D-Pulu kävelynostoihin: leipomo, kahvila; muut Pariisin grafiikan jälkeen. [P-261128-14] [P-261129-29] [P-261129-30]
+- 3D-Pulu: tarinan-kuvat.
 - Faktat: lahteet-ja-tarkistus 7.
