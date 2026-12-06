@@ -254,6 +254,7 @@
 | Generoidun sillan pää rantamuurissa, kansi laskee kadun reunakiveen | PÄÄLLÄ | sillan_maatuki.py: joen väli vesirajaan + 2 m, kärki poikkitien reunakiveen, Kayra uudelleen | – | fd96122b3a | KS | sillat |
 | Ylikulut ja rampit kansina: alittava katu ehjä, autot ja kävelijät kannella | PÄÄLLÄ | katuasettelun kansi-kappaleet → viaduktit.json tiekannet (TieKannet.cs; penger, laatta pilareilla) | – | 8e6e7778e3 | KS | siltaluettelo |
 | Muut Pariisin sillat siltaluettelosta (65 generoitua; kortin 25 ja omat 4 samalla päällä; 45 pois syineen) | PÄÄLLÄ | sillat.py --luettelo → Resources/sillat/pariisi.json, Tyyppi → laji; kansi vesirajasta, pää katuun sillan_maatuki.py; vartija V2–V4, V9, V10 0 | – | 4e912fb60d | KS | sillat |
+| Vesi yhtenä pintana läheltä horisonttiin | PÄÄLLÄ | kaukovesi on lähiveden tasainen raja-arvo samasta pohjasta ja taivaasta (EmaVesiTasainen, EmaKaukoPinta; ElavaMaa.hlsl), karttakuvan vesiväri avaimena; lennossa kartan vesi | – | a9d9f8f18c | VS | maa |
 
 ## Kalusteet, kilvet ja liikkeet
 
