@@ -1,11 +1,11 @@
 {
  "aiheet.json": {
-  "sha": "48da56a0707af241",
-  "aika": "2026-12-07T08:10:59.697Z"
+  "sha": "0e919504d82abec3",
+  "aika": "2026-12-07T08:21:13.734Z"
  },
  "AIHEET.md": {
-  "sha": "b069e98f52a818cc",
-  "aika": "2026-12-07T08:11:13.191Z"
+  "sha": "a337343d8f3a90d2",
+  "aika": "2026-12-07T08:21:26.476Z"
  },
  "KIRJASTOT.md": {
   "sha": "944d15164e429fe1",
@@ -104,8 +104,8 @@
   "aika": "2026-12-04T18:49:34.449Z"
  },
  "aiheet/laitteet-ja-simulaattorit.md": {
-  "sha": "fa05e88e9c67a390",
-  "aika": "2026-12-07T07:58:10.679Z"
+  "sha": "a3bb8ec1081ad678",
+  "aika": "2026-12-07T08:21:21.735Z"
  },
  "aiheet/matkustus-ja-reitit.md": {
   "sha": "0cbd3b3b57a424e6",
@@ -306,5 +306,9 @@
  "aiheet/levyn-siivous.md": {
   "sha": "fd8b5d98e3ba5f35",
   "aika": "2026-12-07T08:11:13.191Z"
+ },
+ "aiheet/iphonen-asettelu.md": {
+  "sha": "46cdcf8402653f7a",
+  "aika": "2026-12-07T08:21:26.476Z"
  }
 }
