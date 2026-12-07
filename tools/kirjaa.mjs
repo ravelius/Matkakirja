@@ -100,7 +100,7 @@ function jasennaPelissa(teksti) {
 }
 const kirjoitaPelissa = (osat) => PELI_ALKU + PELI_OTSIKOT.filter((o) => osat.get(o)?.length)
   .map((o) => `\n## ${o}\n\n${PELI_SARAKKEET}\n|---|---|---|---|---|---|---|\n${osat.get(o).map((x) => x.rivi).join('\n')}\n`).join('');
-const KORTTI_RAJA = 3072, AIHEITA_RAJA = 60, KOKO_RAJA = 180 * 1024, SAMA = 0.8, PAIVAA = 30;
+const KORTTI_RAJA = 3072, AIHEITA_RAJA = 64, KOKO_RAJA = 180 * 1024, SAMA = 0.8, PAIVAA = 30; // AIHEITA_RAJA 60 → 64: KK:N PÄÄTÖS 7.12.2026 klo 10.02 (kone-ja-levy jaetaan, levyn-siivous)
 const POHJA = ['TAVOITE:', 'SÄÄNNÖT:', 'EI VIKA:', 'TEKOTAPA:'];
 const TUNNUS = /\[(P-\d{6}-[a-zäö0-9]+|R-\d+\.\d+)\]/g;  // P-VVKKPP-<sana> = paikanpitäjä, kunnes kirjaa paatos antaa numeron
 
