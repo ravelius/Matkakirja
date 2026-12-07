@@ -1,11 +1,11 @@
 {
  "aiheet.json": {
-  "sha": "35d0a1aa331187dd",
-  "aika": "2026-12-03T12:12:00.485Z"
+  "sha": "48da56a0707af241",
+  "aika": "2026-12-07T08:10:59.697Z"
  },
  "AIHEET.md": {
-  "sha": "f173d0a6c29b9c1a",
-  "aika": "2026-12-07T07:59:45.087Z"
+  "sha": "b069e98f52a818cc",
+  "aika": "2026-12-07T08:11:13.191Z"
  },
  "KIRJASTOT.md": {
   "sha": "944d15164e429fe1",
@@ -164,8 +164,8 @@
   "aika": "2026-12-06T21:25:50.589Z"
  },
  "aiheet/kone-ja-levy.md": {
-  "sha": "0c9a2391c21b2fbb",
-  "aika": "2026-12-07T07:59:45.087Z"
+  "sha": "0ba40f301c7c4390",
+  "aika": "2026-12-07T08:11:07.458Z"
  },
  "aiheet/opas-ja-kuumailmapallo.md": {
   "sha": "c594b3fd93deef9f",
@@ -302,5 +302,9 @@
  "KIRJASTOT-tekniikka.md": {
   "sha": "aa99b9ff8b6e5cd5",
   "aika": "2026-12-06T14:40:55.085Z"
+ },
+ "aiheet/levyn-siivous.md": {
+  "sha": "fd8b5d98e3ba5f35",
+  "aika": "2026-12-07T08:11:13.191Z"
  }
 }

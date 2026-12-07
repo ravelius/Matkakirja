@@ -1,6 +1,6 @@
 # AIHEET (generoitu: node tools/kirjaa.mjs; älä muokkaa käsin)
 
-Aiheita 60 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
+Aiheita 61 / 64. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Aiheita 60 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | valmiin-maaritelma | Valmiin määritelmä | KK | 3.0 kt | 2.12.2026 |
 | juna-ja-julkaisu | Juna ja julkaisu | JU | 3.0 kt | 2.12.2026 |
 | laitteet-ja-simulaattorit | Laitteet ja simulaattorit | JU | 3.0 kt | 22.11.2026 |
-| kone-ja-levy | Kone ja levy | PT | 3.0 kt | 2.12.2026 |
+| kone-ja-levy | Kone ja levy | PT | 1.6 kt | 2.12.2026 |
 | tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 2.12.2026 |
 | avaimet-ja-luvat | Avaimet ja luvat | PT | 2.8 kt | 12.11.2026 |
 | roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 28.11.2026 |
@@ -64,3 +64,4 @@ Aiheita 60 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kadun-ihmiset | Kadun ihmiset | NUI | 2.3 kt | 29.11.2026 |
 | roolin-paatosvalta | Roolin päätösvalta | KK | 1.6 kt | 27.11.2026 |
 | tarinan-kuvat | Tarinan kuvat | NUI | 2.5 kt | 6.12.2026 |
+| levyn-siivous | Levyn siivous | PT | 1.6 kt | 7.12.2026 |
