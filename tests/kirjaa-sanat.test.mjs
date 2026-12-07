@@ -45,7 +45,7 @@ test('pysyvät sanat väliaikaisessa repossa: --pysyva, --toisto, toimeenpano er
     'ei koskaan odoteta mittausta vaan lisätään kaikki aina heti peliin');
   assert.equal(r.status, 0, r.stdout + r.stderr);
   assert.match(r.stdout, /UUSI YDIN S-01/);
-  const loki = readFileSync(join(T, `docs/raamattu/paatokset/${d.getFullYear()}-${kk}.md`), 'utf8');
+  const loki = readFileSync(join(T, `docs/raamattu/paatokset/${d.getFullYear()}-${kk}/${String(d.getDate()).padStart(2, "0")}.md`), 'utf8');
   assert.ok(loki.includes(`- [${P(1)}] ${pv} klo 00.00 · juna-ja-julkaisu · kirjasi KK · PYSYVÄ S-01: "ei koskaan odoteta mittausta vaan lisätään kaikki aina heti peliin" · toimeenpano: "KK: junasana ilman mittausta"`), loki);
 
   // muokattu sana (yksi sana vaihdettu) hylätään tallennetta vasten

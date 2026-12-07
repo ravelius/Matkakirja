@@ -32,7 +32,7 @@
  *   node tools/kirjaa.mjs tila [--json]                       mittarit (myös kuntotarkastus, luku 13)
  *
  * Kodit: docs/raamattu/{A-peli.md, B-linjaukset.md, C-talo.md, KIRJASTOT.md, KIRJASTOT-peli.md, KIRJASTOT-data.md, KIRJASTOT-tekniikka.md, aiheet/<tunnus>.md, AIHEET.md (generoitu),
- * aiheet.json (luettelo), paatokset/<VVVV-KK>.md (loki), pysyvat.json (omistajan pysyvät sanat, vain lisätään), .kirjattu.json
+ * aiheet.json (luettelo), paatokset/<VVVV-KK>/<PP>.md (loki päivätiedostoina, KK 7.12.2026 klo 23.10), pysyvat.json (omistajan pysyvät sanat, vain lisätään), .kirjattu.json
  * (oven tarkiste)}. Lukuloki ei ole gitissä. PYSYVÄT SANAT (KK 17.11.2026, suunnitelma 20261117-muisti-ilman-uudelleenkertomista.md
  * luvut 4 ja 9 pala 1): ydin S-nn = nimi (hakusana, ei sääntö), roolit, vartija, tila (voimassa | pois: P-…) ja kerrat (pvm, klo,
  * lähde, sanat sanatarkasti + tarkiste). Kukaan ei lyhennä eikä muotoile; muokattu sana hylätään sekä kirjoittaessa että tulosteessa.
@@ -140,10 +140,9 @@ function valvotut() {
   const out = [];
   for (const [, [n]] of Object.entries(PERUSTA)) if (existsSync(join(R, n))) out.push(join(R, n));
   for (const o of PELI_OTSIKOT) if (existsSync(osioPolku(o))) out.push(osioPolku(o));
-  for (const d of ['aiheet', 'paatokset']) {
-    const k = join(R, d);
-    if (existsSync(k)) for (const f of readdirSync(k)) if (f.endsWith('.md')) out.push(join(k, f));
-  }
+  const ak = join(R, 'aiheet');
+  if (existsSync(ak)) for (const f of readdirSync(ak)) if (f.endsWith('.md')) out.push(join(ak, f));
+  out.push(...paatosTiedostot());
   for (const f of ['aiheet.json', 'aihepyynnot.md', 'pysyvat.json']) if (existsSync(join(R, f))) out.push(join(R, f));
   return out;
 }
@@ -281,11 +280,23 @@ function lukuloki() {
   return out;
 }
 
-function paatokset() {
+// Päätösloki on päivätiedostoina paatokset/<VVVV-KK>/<PP>.md (muut.md = rivit, joiden päivää ei voi päätellä); luku rekursiivinen.
+function paatosTiedostot() {
   const k = join(R, 'paatokset'), out = [];
   if (!existsSync(k)) return out;
-  for (const f of readdirSync(k).sort()) {
-    for (const r of readFileSync(join(k, f), 'utf8').split('\n')) {
+  const kay = (d) => {
+    for (const e of readdirSync(d, { withFileTypes: true }).sort((x, y) => (x.name < y.name ? -1 : 1))) {
+      if (e.isDirectory()) kay(join(d, e.name));
+      else if (e.name.endsWith('.md')) out.push(join(d, e.name));
+    }
+  };
+  kay(k);
+  return out;
+}
+function paatokset() {
+  const out = [];
+  for (const f of paatosTiedostot()) {
+    for (const r of readFileSync(f, 'utf8').split('\n')) {
       const m = r.match(/^- \[(P-\d{6}-\d+)\] .*?· (\S+) ·/);
       if (m) out.push({ tunnus: m[1], aihe: m[2], rivi: r });
     }
@@ -377,8 +388,7 @@ if (komento === 'hae') {
   };
   const kortit = [...Object.keys(PERUSTA).map(korttiPolku), ...PELI_OTSIKOT.map(osioPolku), ...aiheet().map((a) => korttiPolku(a.tunnus))].filter(existsSync);
   tulosta('KORTIT JA PERUSTA', kortit);
-  const k = join(R, 'paatokset');
-  tulosta('PÄÄTÖSLOKI', existsSync(k) ? readdirSync(k).map((f) => join(k, f)) : []);
+  tulosta('PÄÄTÖSLOKI', paatosTiedostot());
   // OHJEET (KK 12.11.2026, 20261112-kirjaa-hae-ohjeet.md): ovi löytää elävät ohjeet itse, ei käsin pidettyä ohjekarttaa.
   // Osuma = kaikki hakusanat tiedoston nimessä tai 10 ensimmäisellä rivillä; nimiosumat ensin, enintään 10; ei koko tekstin hakua.
   // Luettelo: tools/kirjaa-ohjeet.mjs (docs/*.md, docs/tuotanto, docs/moduulit, AGENTS.md; vanhan ohjekartan korvaaja).
@@ -435,9 +445,8 @@ if (komento === 'hae') {
   const n = Math.max(0, ...paatokset().filter((x) => x.tunnus.startsWith(`P-${vvkkpp}-`)).map((x) => +x.tunnus.split('-')[2] || 0)) + 1; // suurin + 1: poistettu tupla ei toista numeroa (PT 22.11.)
   const tunnus = `P-${vvkkpp}-${n}`;
   // Tuplaesto (KK 22.11.2026 klo 23.40): numero ei saa olla missään lokitiedostossa, ei edes muotoa rikkovalla rivillä.
-  const pk = join(R, 'paatokset');
-  const varattu = existsSync(pk) && readdirSync(pk).find((x) => readFileSync(join(pk, x), 'utf8').includes(`[${tunnus}]`));
-  if (varattu) kuolema(`HYLÄTTY: ${tunnus} on jo tiedostossa paatokset/${varattu}; PT selvittää ennen uutta kirjausta`);
+  const varattu = paatosTiedostot().find((x) => readFileSync(x, 'utf8').includes(`[${tunnus}]`));
+  if (varattu) kuolema(`HYLÄTTY: ${tunnus} on jo tiedostossa ${relative(R, varattu)}; PT selvittää ennen uutta kirjausta`);
   const teksti = sanat.join(' ');
   let j = null, y = null;
   if (nimi && toisto) kuolema('anna joko --pysyva (uusi ydin) tai --toisto S-nn, ei molempia');
@@ -448,9 +457,10 @@ if (komento === 'hae') {
     if (y.tila !== 'voimassa') kuolema(`HYLÄTTY: ${y.tunnus} on ${y.tila}`);
     uusiKerta(y, { pvm: pvm(d), klo, lahde: tunnus, sanat: teksti, toisto: !!toisto });
   }
-  mkdirSync(join(R, 'paatokset'), { recursive: true });
-  const f = join(R, 'paatokset', `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}.md`);
-  if (!existsSync(f)) writeFileSync(f, `# Päätösloki ${d.getMonth() + 1}/${d.getFullYear()} (vain lisätään: node tools/kirjaa.mjs paatos)\n\n`);
+  const kk = String(d.getMonth() + 1).padStart(2, '0'), pp = String(d.getDate()).padStart(2, '0');
+  mkdirSync(join(R, 'paatokset', `${d.getFullYear()}-${kk}`), { recursive: true });
+  const f = join(R, 'paatokset', `${d.getFullYear()}-${kk}`, `${pp}.md`);
+  if (!existsSync(f)) writeFileSync(f, `# Päätösloki ${d.getDate()}.${d.getMonth() + 1}.${d.getFullYear()} (vain lisätään: node tools/kirjaa.mjs paatos)\n\n`);
   appendFileSync(f, `- [${tunnus}] ${pvm(d)} klo ${klo} · ${a} · kirjasi ${kuka}${y ? ` · PYSYVÄ ${y.tunnus}` : ''}: "${teksti}"` +
     `${toimeenpano ? ` · toimeenpano: "${toimeenpano}"` : ''}\n`);
   const polut = [f, join(R, '.kirjattu.json')];
@@ -561,8 +571,7 @@ if (komento === 'hae') {
   mkdirSync(join(p, '..'), { recursive: true });
   writeFileSync(p, teksti.endsWith('\n') ? teksti : teksti + '\n');
   generoiAiheet();
-  const k = join(R, 'paatokset');
-  const polut = [p, join(R, 'AIHEET.md'), join(R, '.kirjattu.json'), ...(existsSync(k) ? readdirSync(k).map((x) => join(k, x)) : [])];
+  const polut = [p, join(R, 'AIHEET.md'), join(R, '.kirjattu.json'), ...paatosTiedostot()];
   kirjaaRekisteriin([p, join(R, 'AIHEET.md')]);
   console.log(`HYVÄKSYTTY ${a} (${(Buffer.byteLength(teksti) / 1024).toFixed(1)} / ${korttiRaja(a) / 1024} kt)`);
   if (!eiCommit) console.log(`commit ${commit(`Kirjaus: ${a}${poistoviesti}`, polut)}`);
@@ -640,6 +649,8 @@ if (komento === 'hae') {
   rivi('kortit yli rajan', yli.length, 0, yli.length, yli.join(', '));
   let koko = 0;
   for (const p of valvotut()) if (!p.includes('/paatokset/') && !p.endsWith('/PELISSA-NYT.md') && !p.includes('/pelissa/')) koko += statSync(p).size;
+  const isoin = paatosTiedostot().map((q) => [statSync(q).size, relative(join(R, 'paatokset'), q)]).sort((x, y) => y[0] - x[0])[0] || [0, '-'];
+  rivi('suurin päätöspäivä kt', +(isoin[0] / 1024).toFixed(1), KOKO_RAJA / 1024, isoin[0] > KOKO_RAJA, isoin[1]);
   rivi('Raamattu kt (ilman lokia)', +(koko / 1024).toFixed(1), KOKO_RAJA / 1024, koko > KOKO_RAJA);
   let muutokset = 0;
   try { muutokset = git('log', '--since=24.hours', '--format=%h', '--', 'docs/raamattu').split('\n').filter(Boolean).length; } catch { /* ei gitiä */ }
