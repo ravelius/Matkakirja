@@ -11,7 +11,7 @@ SÄÄNNÖT:
 6. Vanhat sessiot jatkavat nollattuina; muuten uudet, vanhat arkistoidaan. [R-12.23]
 7. Sallinnat ja hookit palautetaan, avaimia ei kysytä, tilin yli siirtyvät vain kirjatut luvat. Vaihto kirjataan lokiin. [R-12.23] [P-261117-59]
 8. Vaihto valmis, kun tarkistus on puhdas ja ohjeiden koe läpi; silloin rivi KK:lle. [R-12.23]
-9. Koodaavat Opus-roolit ja Lavastaja highilla, NR xhigh [P-261207-10]; Julkaisija ja PT medium. Postivahti, Sisältökirjuri, Laitetestaaja ja Äänittäjä Sonnetilla. [R-7.9] [R-7.4] [P-261123-67]
+9. Koodaavat Opus-roolit ja Lavastaja high, NR xhigh [P-261207-10]; NS, JU ja PT medium [P-261207-60]. Postivahti, Sisältökirjuri, Laitetestaaja ja Äänittäjä Sonnetilla. [R-7.9] [R-7.4] [P-261123-67]
 10. Max vain uuden kokonaisuuden suunnitteluun ja juurisyyhyn, johon yksi yritys ei riittänyt; toteutus highilla. Julkaisija high vain CI-vian ajan. [R-7.9]
 11. KK:n mallin ja tason valitsee omistaja; taso säilyy nollausten yli. [P-261111-12] [P-261116-17]
 12. Lisäosat apuna, Raamattu ja koodin tyyli voittavat. Unity-komentorivi vain Natiivisepän kautta; uudet lisäosat ja pilvisessiot vain omistajan päätöksellä. [R-7.13]
