@@ -258,6 +258,7 @@
 | Muut Pariisin sillat siltaluettelosta (65 generoitua; kortin 25 ja omat 4 samalla päällä; 45 pois syineen) | PÄÄLLÄ | sillat.py --luettelo → Resources/sillat/pariisi.json, Tyyppi → laji; kansi vesirajasta, pää katuun sillan_maatuki.py; vartija V2–V4, V9, V10 0 | – | 4e912fb60d | KS | sillat |
 | Vesi yhtenä pintana läheltä horisonttiin | PÄÄLLÄ | kaukovesi on lähiveden tasainen raja-arvo samasta pohjasta ja taivaasta (EmaVesiTasainen, EmaKaukoPinta; ElavaMaa.hlsl), karttakuvan vesiväri avaimena; lennossa kartan vesi | – | b73eddae29 | VS | maa |
 | Siltojen kaide ja ohut kansi tyypistä | PÄÄLLÄ | tyypit.json → arkki → KaideArkista ja lyhty → Kaluste.SiltaLyhtyModerni/Pylvas (TyypinLyhdyt); PalkinKorkeus arkin kyljestä | – | c390532fd6 | LAV | sillat |
+| Aleksanteri III:n sillan päät kadun tasossa: ei korotettua laattaa eikä pystykylkiä, kärki ylemmän rantakadun reunakivessä | PÄÄLLÄ | pää 12 m ohuin reunoin ja alapinnoin (Rakentaja.OhutPaa), lasku kärkeen PaLaskuM, kortin karki_a/b; OhjelmaKohdeGeometria.cs PaPaa | – | 396512c126 | NR | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
