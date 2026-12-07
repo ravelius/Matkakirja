@@ -552,6 +552,9 @@
 | Valitun kohteen reunat hehkuvat lämpimänä viivana | PÄÄLLÄ | yksi tyyli: viiva 3 pt + hehku 12 pt aineen läpinäkyvyydestä, 1 piirto; sillasta vain napautettu silta (KohdeViiva.cs, KohdeHehku.shader) | – | 25b80b2d15 | NUI | rakennus-napautus |
 | Napautetun sillan, joen tai talon kortti kertoo juuri siitä kohteesta | PÄÄLLÄ | Artikkeli lajin mukaan: oma nimi ensin, ei asemaa, lähiosuma ≤ 30 m, ei liikkeen nimeä (tietokortti.js) | – | efcf9f4ba1 | NUI | paikan-tiedot-pisteesta |
 | Karttatekstit pois kaupunkinäkymästä | PÄÄLLÄ | lähirajalla, vierailulla ja kaupunkilennossa kaikki karttatekstit pois, myös nähtävyyksien 2D-nimikyltit; mallikyltit ja merkit jäävät (KaupunkiTekstit.cs) | ui kerros lahiraja 14–18 | efbbd1a51f | PK | kaupunkitekstit |
+| Kartan sormiohjaus: kohta sormen alla, pehmeä liuku, kallistus kahdella sormella | PÄÄLLÄ | Veto ilman kattoa, raja 8°, liuku τ 0,35 s; PalloKierto.AnkkuroiVetoAlusta, KameraEleet.Paata | kartta.Ele.LiukuAikaS 0,35 | 0d5ef4b2bd | PK | lento-ohjaus |
+| Lähin zoom 150 m, lento talon läpi, talo himmenee | PÄÄLLÄ | KameranRajat.PelaajanLahinLeveysM/PelaajanMaaRakoM, väistö vain ajossa, TaloPiilo.cs + TaloKerros.shader | – | 0d5ef4b2bd | PK | kamera |
+| Kallistusviiva vasemmassa reunassa | POIS | Korvattu kahden sormen kallistuksella (P-261206-12) | – | 0d5ef4b2bd | PK | – |
 
 ## Käyttöliittymä
 
