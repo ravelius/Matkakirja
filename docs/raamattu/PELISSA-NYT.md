@@ -197,7 +197,7 @@
 | Louvren pyramidit omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko, OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | 2a9ff34def | NR | kadonnut-ihme |
 | Louvren ja Carrousel'n pihan nurmi rakennusten viereen asti; siipien välissä vain Cour Napoléonin kiveys | PÄÄLLÄ | sisäkaistat pois, vartija NahtavyydenAlustaNRTestit; OhjelmaKohdePariisiLouvre.cs r. 116–126 | – | 159134411f | NR | nahtavyysmallit |
 | Tuileries'n noston kohtaus: kamera kertojan mukana, pyramidi uppoaa, palatsi nousee ja puretaan, ilta | PÄÄLLÄ | Kohtaukset/tuileries.json, UI/PinnausKohtaus.cs, Peli/NostoKohtaus.cs | pinnaus kohtaus tila | 7b4eec7e8a | NUI | noston-kohtaus |
-| Tuileries'n palatsi palaa kohtauksessa ja jää raunioksi | PÄÄLLÄ | Palohaara (hehku, noki, katto, raunio) + ≤ 40 liekkiä 8–11 m hehkukehin (kehä häipyy alareunassa) ja 3 savupatsasta 10→45 m; data J3 sytyttivät/Tuli, J4 katto | – | 7b916f6315 | VS | kadonnut-ihme |
+| Tuileries'n palatsi palaa kohtauksessa ja jää raunioksi | PÄÄLLÄ | Palohaara ikkunoittain (oma syttymä, voima, kesto) + ≤ 56 liekkiä ikkunoissa ja räystäillä, 3 savupatsasta; J3 sytyttivät/Tuli, J4 katto | – | aa5179c334 | VS | kadonnut-ihme |
 | Eiffel-tornin nosto: torni nousee maasta kerroksittain kertojan sanoilla | PÄÄLLÄ | Kohtaukset/eiffel-torni.json, Kartta/OhjelmaKohdeRakentuu.cs | pinnaus kohtaus aja 2 | b17a23ed43 | NUI | kadonnut-ihme |
 | Tuileries'n noston kohtauksen äänet: nykypäivä vaikenee, palo ja kupolin sortuminen, rauniot tuulessa, Pariisi palaa lopussa | PÄÄLLÄ | Kohtaukset/tuileries.json "aanet", Peli/KohtausAani.cs, UI/PinnausKohtausAani.cs | pinnaus kohtaus aani tila | 7c88e70ea0 | NUI | kohtausaani |
 | Louvren pyramidit ja altaat omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko (altaat mukana), OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | e600a7798a | NR | kadonnut-ihme |
@@ -264,6 +264,7 @@
 | Vesi yhtenä pintana läheltä horisonttiin | PÄÄLLÄ | kaukovesi on lähiveden tasainen raja-arvo samasta pohjasta ja taivaasta (EmaVesiTasainen, EmaKaukoPinta; ElavaMaa.hlsl), karttakuvan vesiväri avaimena; lennossa kartan vesi | – | b73eddae29 | VS | maa |
 | Siltojen kaide ja ohut kansi tyypistä | PÄÄLLÄ | tyypit.json → arkki → KaideArkista ja lyhty → Kaluste.SiltaLyhtyModerni/Pylvas (TyypinLyhdyt); PalkinKorkeus arkin kyljestä | – | c390532fd6 | LAV | sillat |
 | Aleksanteri III:n sillan päät kadun tasossa: ei korotettua laattaa eikä pystykylkiä, kärki ylemmän rantakadun reunakivessä | PÄÄLLÄ | pää 12 m ohuin reunoin ja alapinnoin (Rakentaja.OhutPaa), lasku kärkeen PaLaskuM, kortin karki_a/b; OhjelmaKohdeGeometria.cs PaPaa | – | 396512c126 | NR | sillat |
+| Siltojen oma varjo vedessä päättyy sillan päähän | PÄÄLLÄ | kova varjo kannen vesiosalle, kärjen siirto leikattu vesiosan päihin (KovaVarjoGeometria.PaanVara) | – | 80225a3d22 | LAV | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -492,6 +493,7 @@
 | Kävellen pääsee kalusteiden, puiden ja aitojen läpi; vain vesi ja talon seinä pysäyttävät | PÄÄLLÄ | Pelaajan yksi sääntö PelaajaEste (talo, koodimalli, vesi), kulkijoilla omat esteet; KulkuKartta.cs | – | c5fec2e5e0 | PK | kävely |
 | Noston kamera liikkuu koko ajan: odottaessa hidas kierto, jaksot ilman hyppyä, kaarroissa kevyt kallistus | PÄÄLLÄ | Ketju odottavaan asti, kierto 2,5 °/s, suunnan oma profiili, rulla ≤ 8°; KohtausKamera.cs | – | 1479ea2ec7 | PK | kamera |
 | Pystynäytöllä noston kohde näkyy ensin kokonaan ennen lähikuvia | PÄÄLLÄ | Kokonaiskuva kauemmas ja enintään 60° vinoon, kunnes kohteen kulmat ovat vapaalla alueella; vaakaruutu ennallaan; KokonaisKuva.cs, PalloKierto.RajaaKohtaus | – | 3d87d4fd89 | PK | kohtauskamera |
+| Katselupaikkojen jalanjälkimerkit häipyvät liukuen kauempana (täysi 40 m:iin, pois 60 m:stä), eivät leiju horisontissa | PÄÄLLÄ | alfa etäisyydestä lineaarisesti, alfa 0 ei ota napautusta; Linssit/Ydin/Lahikeha/VierailuNapit.cs MerkinAlfa, UI/Pinnaus.Maassa.cs | – | 0ebf7b6064 | NUI | lahikeha |
 
 ## Lento ja saapuminen
 
@@ -577,6 +579,7 @@
 | Nurmikko hoidettuna ruohikkona: korsikuvio pohjassa, matala tiheä ruoho, valmiina laskussa | PÄÄLLÄ | NurmiKuvio.hlsl maalle ja tupsuille, HoidettuNurmi-sääntö, ruoho latausvuoron kautta 3D-etäisyydestä | ui ruoho 1 (oletus 1) | 3eb6cbda7 | NUI | maa, latausvuoro |
 | Napautettu talo, kirkko, asema tai iso talo korostuu ehjällä musteviivalla katon reunassa; kartta liukuu kortin tieltä | PÄÄLLÄ | rengas talopalasta tai merkistä, kulmaliitos KohdeHehkussa, Liikepohja.Liuku; UI/KohdeViiva.cs | – | 177a4f8aa9 | NUI | kohdeviiva |
 | Valmiin kartan alueella lähitasojen karttakuva karkeampana (V5 pala 1) | KYTKIN | tasot 11–15 ohitetaan paketin alueella, tilalla tason ≤ 10 kuva; Laattapalvelin.Elava.cs ElavaPala | kuva laatat.v5 1, oletus 0 | 7ca064658e | NS | elava-laattapiirto |
+| Laskeutuessa nimet, kaupunkien merkit, reittiviiva ja nappula himmenevät silmän korkeudesta | PÄÄLLÄ | KartanKerrokset.Osuus (KartanLinnutJaLiput.cs), tasaus 0,8 s, kytkin alfalla 0 | KartanKerrokset.Saadin 1 | f207dfbf02 | NR | nakyvyys |
 
 ## Käyttöliittymä
 
