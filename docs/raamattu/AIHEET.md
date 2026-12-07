@@ -12,7 +12,7 @@ Aiheita 62 / 64. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | nahtavyydet | Nähtävyydet | KS | 3.0 kt | 2.12.2026 |
 | opas-ja-kuumailmapallo | Opas ja kuumailmapallo | KS | 3.0 kt | 18.11.2026 |
 | kamera | Kamera | PK | 3.0 kt | 2.12.2026 |
-| juoksupeli | Juoksupeli | PK | 3.0 kt | 12.11.2026 |
+| juoksupeli | Juoksupeli | PK | 3.0 kt | 7.12.2026 |
 | linnat-ja-dioraamat | Linnat ja dioraamat | LAV | 3.0 kt | 12.11.2026 |
 | museot | Museot | LAV | 2.9 kt | 12.11.2026 |
 | linssit | Linssit | VS | 3.0 kt | 12.11.2026 |
