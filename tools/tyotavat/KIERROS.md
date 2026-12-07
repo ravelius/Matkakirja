@@ -7,7 +7,7 @@ Työ jatkuu: Jatka- ja KATSAUS-kehotukset, yöajot ja tunnin herätys normaalist
 
 ## Tunnin herätys (KK 25.11. 01.53 ja 01.58, hbv ja hbx; pysyvä)
 YKSI ScheduleWakeup 3600 s, prompt: "Lue /Users/Shared/Claude/Matkakirja-posti/KIERROS.md ja aja tunnin herätys". Herätys tekee vain tämän luvun työt, ajastaa itsensä uudelleen ja varmistaa, että nollausvahti on käynnissä. Uusi sessio ajastaa herätyksen heti alussa.
-- KIINTIÖKIRJAUS (PT 28.11. 20.1x, asennussivun K6: raja 30 min): herätys on nyt 1500 s (sama prompt). Joka herätyksellä get_usage → _kunto/kiintio.json; muut tämän luvun työt vain, jos edellisestä täydestä herätyksestä on yli 55 min (aika tiedostoon .herays-viimeksi).
+- KIINTIÖKIRJAUS (PT 28.11. 20.1x; KYSELYTAHTI PUOLEEN KK:N PÄÄTÖS 7.12. 15.00, TAHTI P-261207-37): herätys on nyt 3000 s (ennen 1500 s; sama prompt). Joka herätyksellä get_usage → _kunto/kiintio.json; muut tämän luvun työt vain, jos edellisestä täydestä herätyksestä on yli 55 min (aika tiedostoon .herays-viimeksi).
 - KATSAUS KK:LLE (omistaja 25.11. 09.05 "4 kertaa", P-261125-16): klo 08, 14, 20 ja 02. Viimeisin jo alkanut katsaustunti ei ole tiedostossa /Users/Shared/Claude/Matkakirja-posti/.katsaus-viimeksi → send_message KK:lle (CHAT, osoitekirja) "KATSAUS klo HH: lue scratchpad/keskustelukanava/kolmen-tunnin-katsaus.md", sitten kirjoita HH tiedostoon. Ei nollautuvalle KK:lle.
 - OHJETARKISTUS: `git fetch origin` ja `bash tools/tarkista-ohjeet.sh` origin/mainin versiosta. Uudet löydökset yhtenä rivinä PT:lle, sama löydös vain kerran.
 - SIMUJEN YÖTYHJENNYS kerran yössä klo 02–05: `zsh /Users/Shared/Claude/julkaisija-tyokalut/poster-tyhjennys.zsh`; rivi PT:lle vain virheestä.
