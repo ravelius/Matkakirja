@@ -1353,6 +1353,30 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-49",
+   "nimi": "OMISTAJAN HAVAINNOT KIIREETTÖMIÄ ELLEI PYYDÄ",
+   "roolit": [
+    "KK",
+    "PT",
+    "SUUNNITTELU"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "7.12.2026",
+     "klo": "12.42",
+     "lahde": "P-261207-31",
+     "sanat": "voit laittaa nämä kaikki huomiot yhdellä viestillä, mikään niistä ei ole minun puolesta kiireellinen joten ne voi ottaa tehtävälistalle siinä järjestyksessä mikä on järkevää. ja tämä sama sääntö voi olla kaikkiin ellen erikseen pyydä kiireellisenä",
+     "sha": "963c7b4604d8980e",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-07T10:43:19.448Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
