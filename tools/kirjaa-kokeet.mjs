@@ -76,7 +76,7 @@ const P = (...r) => kortti('p.md', r.join('\n') + '\n');
 const A1 = '| pehmeä varjo ihmisten alla | PÄÄLLÄ | häipyy päätä kohti, X.cs 10 | valo katuvarjo kartta 0|1, oletus 1 | 224.260 | NUI | – |';
 const A2 = '| utu kaukana | KYTKIN | etäisyyssumu, Y.cs 5 | usva 0|1, oletus 0 | 224.267 | VS | – |';
 koe(9, 'pelissa: kaksi riviä sisään, solun 0|1 säilyy', kirjaa('pelissa', P('## Valo ja varjot', A1, '## Taivas, utu ja kuva', A2)),
-  (t, s) => s === 0 && t.includes('lisätty 2, korvattu 0, yhteensä 2') && readFileSync(join(T, 'docs/raamattu/PELISSA-NYT.md'), 'utf8').includes('kartta 0\\|1, oletus 1'));
+  (t, s) => s === 0 && t.includes('lisätty 2, korvattu 0, yhteensä 2') && readFileSync(join(T, 'docs/raamattu/pelissa/valo-ja-varjot.md'), 'utf8').includes('kartta 0\\|1, oletus 1'));
 koe(10, 'pelissa: sama Asia korvataan, toinen säilyy', kirjaa('pelissa', P('## Taivas, utu ja kuva', A2.replace('KYTKIN', 'PÄÄLLÄ').replace('utu kaukana', 'Utu  kaukana'))),
   (t, s) => s === 0 && t.includes('lisätty 0, korvattu 1, yhteensä 2'));
 koe(11, 'pelissa: sama uudelleen → ei muutosta', kirjaa('pelissa', P('## Taivas, utu ja kuva', A2.replace('KYTKIN', 'PÄÄLLÄ').replace('utu kaukana', 'Utu  kaukana'))),

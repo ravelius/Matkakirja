@@ -22,9 +22,9 @@
  *        KIRJASTOT-DATA = paisto- ja lähdeosat: raakasyötteet, lähdelukko, offline-työkalut (KK:N PÄÄTÖS 2.12.2026 klo 11.11),
  *        KIRJASTOT-TEKNIIKKA = suorituskyky, lataus, muisti ja elävä kaupunki (KK:N PÄÄTÖS 4.12.2026 klo 10.23: KIRJASTOT-peli.md täynnä). Kirjastorivien
  *        yhteismäärä ei pienene ilman --poisto <poistopäätöksen tunnus>; siirrä rivi ensin uuteen tiedostoon, sitten pois vanhasta.
- *   node tools/kirjaa.mjs pelissa <tiedosto> [--ei-commit]    PELISSA-NYT.md:n rivit (S-32, P-261129-24): tiedostossa "## <otsikko>" ja
+ *   node tools/kirjaa.mjs pelissa <tiedosto> [--ei-commit]    PELISSA-NYT.md:n osiotiedostot docs/raamattu/pelissa/<osio>.md (hakemisto PELISSA-NYT.md, jako 7.12.2026 P-261207-70): tiedostossa "## <otsikko>" ja
  *        taulukkorivejä; sama Asia korvataan paikallaan, uusi lisätään otsikkonsa alle; mitään ei poisteta (POIS on tila)
- *   node tools/kirjaa.mjs pelissa --osa "<otsikko>"           yhden otsikon rivit
+ *   node tools/kirjaa.mjs pelissa --osa "<otsikko>"           yhden otsikon rivit (= osiotiedosto pelissa/<osio>.md)
  *   node tools/kirjaa.mjs uusi-aihe <tunnus> "<nimi>" --perustelu "…"          pyyntö KK:lle
  *   node tools/kirjaa.mjs hyvaksy-aihe <tunnus> "<nimi>" <vastuu>               vain KK
  *   Kirjaukset kulkevat työpuun /Users/Shared/Claude/wt/raamattu haarasta kirjaus PR:nä mainiin (PT yhdistää vihreänä).
@@ -63,6 +63,10 @@ const MUISTI = process.env.KIRJAA_MUISTI ||
 const PERUSTA = { A: ['A-peli.md', 2048], B: ['B-linjaukset.md', 4096], C: ['C-talo.md', 4096], KIRJASTOT: ['KIRJASTOT.md', 9216],
   'KIRJASTOT-PELI': ['KIRJASTOT-peli.md', 9216], 'KIRJASTOT-DATA': ['KIRJASTOT-data.md', 9216],
   'KIRJASTOT-TEKNIIKKA': ['KIRJASTOT-tekniikka.md', 9216], 'PELISSA-NYT': ['PELISSA-NYT.md', 256 * 1024] };   // PT 7.12.: 128 kt täyttyi (130,8 kt), luetaan osittain (--osa)
+// PELISSÄ NYT: hakemisto PELISSA-NYT.md + yksi tiedosto per "## "-otsikko kansiossa docs/raamattu/pelissa/ (KK 7.12.2026 klo 22.46, P-261207-70).
+const OSIO_RAJA = 64 * 1024;
+const osioNimi = (o) => o.toLowerCase().replace(/ä/g, 'a').replace(/ö/g, 'o').replace(/å/g, 'a').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const osioPolku = (o) => join(R, 'pelissa', `${osioNimi(o)}.md`);
 // PELISSÄ NYT (omistaja 29.11.2026 klo 16.41, S-32, P-261129-24): mitä pelaaja näkee ja miten se on tehty; muoto KK 16.42.
 const PELI_OTSIKOT = ['Valo ja varjot', 'Taivas, utu ja kuva', 'Maa ja kadun pinta', 'Talot ja julkisivut', 'Nähtävyydet', 'Sillat, rannat ja vesi',
   'Kalusteet, kilvet ja liikkeet', 'Ihmiset', 'Autot ja liikenne', 'Puut ja kasvit', 'Kävely ja kamera', 'Lento ja saapuminen',
@@ -98,8 +102,11 @@ function jasennaPelissa(teksti) {
   });
   return { viat, osat };
 }
-const kirjoitaPelissa = (osat) => PELI_ALKU + PELI_OTSIKOT.filter((o) => osat.get(o)?.length)
-  .map((o) => `\n## ${o}\n\n${PELI_SARAKKEET}\n|---|---|---|---|---|---|---|\n${osat.get(o).map((x) => x.rivi).join('\n')}\n`).join('');
+const osioTeksti = (o, rivit) => `## ${o}\n\n${PELI_SARAKKEET}\n|---|---|---|---|---|---|---|\n${rivit.map((x) => x.rivi).join('\n')}\n`;
+const hakemisto = (osat) => PELI_ALKU + '\nOsiot (yksi tiedosto per otsikko; lue: node tools/kirjaa.mjs pelissa --osa "<otsikko>"):\n\n' +
+  PELI_OTSIKOT.filter((o) => osat.get(o)?.length).map((o) => `- [${o}](pelissa/${osioNimi(o)}.md) · ${osat.get(o).length} riviä`).join('\n') + '\n';
+/** Kaikki osiotiedostot yhdeksi tekstiksi jäsennettäväksi (jokainen alkaa "## "-otsikolla). */
+const lueOsiot = () => PELI_OTSIKOT.map((o) => lue(osioPolku(o))).filter(Boolean).join('\n');
 const KORTTI_RAJA = 3072, AIHEITA_RAJA = 64, KOKO_RAJA = 180 * 1024, SAMA = 0.8, PAIVAA = 30; // AIHEITA_RAJA 60 → 64: KK:N PÄÄTÖS 7.12.2026 klo 10.02 (kone-ja-levy jaetaan, levyn-siivous)
 const POHJA = ['TAVOITE:', 'SÄÄNNÖT:', 'EI VIKA:', 'TEKOTAPA:'];
 const TUNNUS = /\[(P-\d{6}-[a-zäö0-9]+|R-\d+\.\d+)\]/g;  // P-VVKKPP-<sana> = paikanpitäjä, kunnes kirjaa paatos antaa numeron
@@ -132,6 +139,7 @@ function kirjaaRekisteriin(polut) {
 function valvotut() {
   const out = [];
   for (const [, [n]] of Object.entries(PERUSTA)) if (existsSync(join(R, n))) out.push(join(R, n));
+  for (const o of PELI_OTSIKOT) if (existsSync(osioPolku(o))) out.push(osioPolku(o));
   for (const d of ['aiheet', 'paatokset']) {
     const k = join(R, d);
     if (existsSync(k)) for (const f of readdirSync(k)) if (f.endsWith('.md')) out.push(join(k, f));
@@ -367,7 +375,7 @@ if (komento === 'hae') {
     rivit.slice(0, 15).forEach((r) => console.log(r));
     if (rivit.length > 15) console.log(`  … ${rivit.length - 15} lisää`);
   };
-  const kortit = [...Object.keys(PERUSTA).map(korttiPolku), ...aiheet().map((a) => korttiPolku(a.tunnus))].filter(existsSync);
+  const kortit = [...Object.keys(PERUSTA).map(korttiPolku), ...PELI_OTSIKOT.map(osioPolku), ...aiheet().map((a) => korttiPolku(a.tunnus))].filter(existsSync);
   tulosta('KORTIT JA PERUSTA', kortit);
   const k = join(R, 'paatokset');
   tulosta('PÄÄTÖSLOKI', existsSync(k) ? readdirSync(k).map((f) => join(k, f)) : []);
@@ -561,14 +569,14 @@ if (komento === 'hae') {
 } else if (komento === 'pelissa') {
   const osa = lippu('--osa'), eiCommit = kytkin('--ei-commit');
   if (osa) {
-    const r = jasennaPelissa(lue(korttiPolku('PELISSA-NYT'))).osat.get(osa) || [];
     if (!PELI_OTSIKOT.includes(osa)) kuolema(`otsikot: ${PELI_OTSIKOT.join(' · ')}`);
+    const r = jasennaPelissa(lueOsiot()).osat.get(osa) || [];
     console.log(`## ${osa} (${r.length})\n${PELI_SARAKKEET}\n${r.map((x) => x.rivi).join('\n')}`);
   } else {
     valmistelePuu();
     const tiedosto = argv[1];
     if (!tiedosto || !existsSync(tiedosto)) kuolema('anna rivien tiedosto (## otsikko ja taulukkorivejä) tai --osa "<otsikko>"');
-    const uudet = jasennaPelissa(readFileSync(tiedosto, 'utf8')), p = korttiPolku('PELISSA-NYT'), vanhat = jasennaPelissa(lue(p));
+    const uudet = jasennaPelissa(readFileSync(tiedosto, 'utf8')), p = korttiPolku('PELISSA-NYT'), vanhat = jasennaPelissa(lueOsiot());
     if (![...uudet.osat.values()].flat().length) uudet.viat.push('EI RIVEJÄ');
     if (vanhat.viat.length) uudet.viat.push(`LUETTELO RIKKI: ${vanhat.viat[0]}`);
     if (uudet.viat.length) { console.log('HYLÄTTY PELISSA-NYT:'); uudet.viat.forEach((v) => console.log(`  - ${v}`)); process.exit(1); }
@@ -580,12 +588,16 @@ if (komento === 'hae') {
         vanhat.osat.get(o).push(u); lisatty++;
       }
     }
-    const teksti = kirjoitaPelissa(vanhat.osat);
-    if (Buffer.byteLength(teksti) > korttiRaja('PELISSA-NYT')) kuolema(`HYLÄTTY: PELISSA-NYT yli ${korttiRaja('PELISSA-NYT') / 1024} kt`);
-    if (teksti === lue(p)) { console.log(`EI MUUTOSTA PELISSA-NYT (${korvattu} riviä samoin)`); } else {
-      writeFileSync(p, teksti); kirjaaRekisteriin([p]);
+    const osiot = PELI_OTSIKOT.filter((o) => vanhat.osat.get(o)?.length).map((o) => [osioPolku(o), osioTeksti(o, vanhat.osat.get(o))]);
+    for (const [q, s] of osiot) if (Buffer.byteLength(s) > OSIO_RAJA) kuolema(`HYLÄTTY: ${relative(R, q)} yli ${OSIO_RAJA / 1024} kt`);
+    const idx = hakemisto(vanhat.osat), muuttuneet = osiot.filter(([q, s]) => s !== lue(q));
+    if (idx !== lue(p)) muuttuneet.push([p, idx]);
+    if (!muuttuneet.length) { console.log(`EI MUUTOSTA PELISSA-NYT (${korvattu} riviä samoin)`); } else {
+      mkdirSync(join(R, 'pelissa'), { recursive: true });
+      for (const [q, s] of muuttuneet) writeFileSync(q, s);
+      kirjaaRekisteriin([...osiot.map(([q]) => q), p]);
       console.log(`HYVÄKSYTTY PELISSA-NYT: lisätty ${lisatty}, korvattu ${korvattu}, yhteensä ${[...vanhat.osat.values()].flat().length} riviä`);
-      if (!eiCommit) console.log(`commit ${commit(`Kirjaus: PELISSA-NYT (+${lisatty}, korvattu ${korvattu})`, [p, join(R, '.kirjattu.json')])}`);
+      if (!eiCommit) console.log(`commit ${commit(`Kirjaus: PELISSA-NYT (+${lisatty}, korvattu ${korvattu})`, [...muuttuneet.map(([q]) => q), join(R, '.kirjattu.json')])}`);
     }
   }
 } else if (komento === 'uusi-aihe') {
@@ -627,7 +639,7 @@ if (komento === 'hae') {
   }
   rivi('kortit yli rajan', yli.length, 0, yli.length, yli.join(', '));
   let koko = 0;
-  for (const p of valvotut()) if (!p.includes('/paatokset/') && !p.endsWith('/PELISSA-NYT.md')) koko += statSync(p).size;
+  for (const p of valvotut()) if (!p.includes('/paatokset/') && !p.endsWith('/PELISSA-NYT.md') && !p.includes('/pelissa/')) koko += statSync(p).size;
   rivi('Raamattu kt (ilman lokia)', +(koko / 1024).toFixed(1), KOKO_RAJA / 1024, koko > KOKO_RAJA);
   let muutokset = 0;
   try { muutokset = git('log', '--since=24.hours', '--format=%h', '--', 'docs/raamattu').split('\n').filter(Boolean).length; } catch { /* ei gitiä */ }
