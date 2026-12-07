@@ -202,6 +202,7 @@
 | Nähtävyys pysyy nostossa samassa koossa kuin kartalla, kamera rajaa sen kokonaan | PÄÄLLÄ | ei kasvua; rajaus mallin omista mitoista NahtavyysRajaus.Etaisyys, korkean kohteen valo säilyy; UI/NahtavyysEsittely.cs, UI/Paisunta.cs | ui nähtävyysesittely napauta | db52ebc34d | NUI | nahtavyysalue |
 | Viisi kadonnutta Pariisin rakennusta vain koodimallina (Bastilji, Grand Châtelet, Galerie des Machines, Les Halles, Trocadéro), Tripo pois | PÄÄLLÄ | OhjelmaKohdePariisi*.cs, OhjelmaKohdeOsat{Linna,Rautahalli,Kaarisiipi}.cs; pariisi.json malli {} | aina koodi | 926841d4fa | NR | nahtavyysmallit |
 | Nähtävyyden alla vain kartan maa ja koodimallin omat puut; vanha pohjakuva pois, maa maastosta | PÄÄLLÄ | sääntö alueen tunnuksella (NahtavyysAlusta.cs), puut kaupungin tiedostosta, maa Cesiumista mallien jalasta | koodimallit ALUE 0 tai 1, oletus 1 | abcc822400 | NR | nahtavyysalue |
+| Nähtävyyksien pienet osat häviävät kaukaa liukuen | PÄÄLLÄ | 300–330 m:ssä alle 0,45 m:n kolmiot häivytetään ruutukohinalla, kauempana piirtämättä (OhjelmaKohteet.KevytPuolisko.cs) | MuodonVaihto.Paalla, oletus 1 | 645afff78a | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
