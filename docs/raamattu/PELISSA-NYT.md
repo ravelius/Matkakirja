@@ -569,6 +569,7 @@
 | Selvitetyt kohteet aukeavat kuten paikan nosto (kyltti, malli, talo → sama kortti vierellä, hehku, kuva, jatko-osiot) | PÄÄLLÄ | NostotKartalla.AvaaTunnettu; Talossa rengas tai ≤ 30 m; Pariisi 48/50 | – | d1e3f2c615 | NUI | rakennus-napautus |
 | Talon voi napauttaa seinästä, katosta tai kulmasta: sama talo, sama hehku ja sama kortti | PÄÄLLÄ | tarkka säde talon muotoa vasten (TaloKatot.Sade), ruudukko varatienä; kortin piste talon vakiopisteestä | – | e8de7485e6 | NUI | rakennus-napautus |
 | Kaupunkien pisteet ja nimet rakentuvat pallon alussa nykimättä | PÄÄLLÄ | Erä seuraa mitattua ms/merkki-arviota ja ruudun budjettia (4 ms; enintään 8 ms, jos 90 ruutua ei muuten riitä); KaupunkiMerkit.cs Rakenna, LatausVuoroPaatos.EranKoko | – | 2aa3f16cc8 | PK | latausvuoro |
+| Nurmikko hoidettuna ruohikkona: korsikuvio pohjassa, matala tiheä ruoho, valmiina laskussa | PÄÄLLÄ | NurmiKuvio.hlsl maalle ja tupsuille, HoidettuNurmi-sääntö, ruoho latausvuoron kautta 3D-etäisyydestä | ui ruoho 1 (oletus 1) | 3eb6cbda7 | NUI | maa, latausvuoro |
 
 ## Käyttöliittymä
 
