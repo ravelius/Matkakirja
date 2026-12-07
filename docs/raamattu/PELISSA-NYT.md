@@ -142,6 +142,7 @@
 | Kulmatalon katusivu ja harja pääkadun mukaan | PÄÄLLÄ | KatuSivu = pienin etäisyys + katuluokan sakko (LaatikkoTalot.KatuSakkoM: minor 12 m, service/track 30 m); laattarivi kulmataloja N (katusivu vaihtui M) | – (aina) | 5c24f2f0a2 | VS | talojen-tyyliperheet |
 | Pariisissa ei kahta taloa samassa paikassa | KYTKIN | leivonta karsii päällekkäiset pohjat (paallekkaiset_pohjat.py tee_palat.py:n lisaa()-silmukan jälkeen), talopaketti v45 ämpärissä | osoitin v42 → v45 KK:n tai omistajan sanalla | 32644bda6c | KS | talojen-tyyliperheet |
 | Kaukaiset näkymättömät talot jäävät piirtämättä (kuva sama) | PÄÄLLÄ | lohko pois, kun lähin piste ≥ ulkosäde + 1 m ja varjopassi pois (TaloLohkot.cs r. 215, TaloUlkoKarsinta.cs) | talot.ulkokarsinta 0\|1, oletus 1 | d4f06f515d | VS | talojen-tyyliperheet |
+| Lähitalot ja sillan kaide tarkentuvat pehmeästi, eivät vaihdu kerralla | PÄÄLLÄ | vanha ja uusi verkko 0,35 s ristiin ruutukohinalla (MuodonVaihto.cs, OhjelmaKohde.shader) | hinta lahitalo-muotovaihto, oletus 1 | a98549f21e | NR | nahtavyysmallit |
 
 ## Nähtävyydet
 
@@ -483,6 +484,8 @@
 | Noston kamera ei käänny alkulentoa nopeammin eikä jakson loppu hyppää | PÄÄLLÄ | Siirtymä pitenee, kunnes vauhti mahtuu kattoon (40 °/s); ylös katsova loppu laskeutuu 85°:een; KohtausKamera.cs Venyta | – | 1403cc72a5 | PK | kamera |
 | Lennon veto ja liuku yhdenmukaisia, kallistusviiva lyhyt yläpalkin alla | PÄÄLLÄ | veto ≤ 1,5 × sormi, liuku ≤ 1,5 ruutua; Panorointi.cs, Kallistusviiva.cs | ohjain.json kartta.Ele, kartta.Viiva | 8cba0e2283 | NUI | lento-ohjaus |
 | Kävellen pääsee kalusteiden, puiden ja aitojen läpi; vain vesi ja talon seinä pysäyttävät | PÄÄLLÄ | Pelaajan yksi sääntö PelaajaEste (talo, koodimalli, vesi), kulkijoilla omat esteet; KulkuKartta.cs | – | c5fec2e5e0 | PK | kävely |
+| Noston kamera liikkuu koko ajan: odottaessa hidas kierto, jaksot ilman hyppyä, kaarroissa kevyt kallistus | PÄÄLLÄ | Ketju odottavaan asti, kierto 2,5 °/s, suunnan oma profiili, rulla ≤ 8°; KohtausKamera.cs | – | 1479ea2ec7 | PK | kamera |
+| Pystynäytöllä noston kohde näkyy ensin kokonaan ennen lähikuvia | PÄÄLLÄ | Kokonaiskuva kauemmas ja enintään 60° vinoon, kunnes kohteen kulmat ovat vapaalla alueella; vaakaruutu ennallaan; KokonaisKuva.cs, PalloKierto.RajaaKohtaus | – | 3d87d4fd89 | PK | kohtauskamera |
 
 ## Lento ja saapuminen
 
@@ -558,6 +561,9 @@
 | Kartan sormiohjaus: kohta sormen alla, pehmeä liuku, kallistus kahdella sormella | PÄÄLLÄ | Veto ilman kattoa, raja 8°, liuku τ 0,35 s; PalloKierto.AnkkuroiVetoAlusta, KameraEleet.Paata | kartta.Ele.LiukuAikaS 0,35 | 0d5ef4b2bd | PK | lento-ohjaus |
 | Lähin zoom 150 m, lento talon läpi, talo himmenee | PÄÄLLÄ | KameranRajat.PelaajanLahinLeveysM/PelaajanMaaRakoM, väistö vain ajossa, TaloPiilo.cs + TaloKerros.shader | – | 0d5ef4b2bd | PK | kamera |
 | Kallistusviiva vasemmassa reunassa | POIS | Korvattu kahden sormen kallistuksella (P-261206-12) | – | 0d5ef4b2bd | PK | – |
+| Pulua voi painaa avoimen noston aikana | PÄÄLLÄ | Pulun kerros noston kortin päälle ikkunan ollessa kiinni, painallus ei sulje noston korttia (PulunNostot.cs, UiNakymat.cs, Nostokortti.cs, KameraTappi.cs) | – | 5890d10bd3 | NUI | pulun-kysymykset |
+| Selvitetyt kohteet aukeavat kuten paikan nosto (kyltti, malli, talo → sama kortti vierellä, hehku, kuva, jatko-osiot) | PÄÄLLÄ | NostotKartalla.AvaaTunnettu; Talossa rengas tai ≤ 30 m; Pariisi 48/50 | – | d1e3f2c615 | NUI | rakennus-napautus |
+| Talon voi napauttaa seinästä, katosta tai kulmasta: sama talo, sama hehku ja sama kortti | PÄÄLLÄ | tarkka säde talon muotoa vasten (TaloKatot.Sade), ruudukko varatienä; kortin piste talon vakiopisteestä | – | e8de7485e6 | NUI | rakennus-napautus |
 
 ## Käyttöliittymä
 
