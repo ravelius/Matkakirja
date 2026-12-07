@@ -23,10 +23,6 @@
   "sha": "79fd6382eea67dd5",
   "aika": "2026-12-07T20:41:36.388Z"
  },
- "paatokset/2026-11.md": {
-  "sha": "9e139571f6ecda21",
-  "aika": "2026-11-30T21:25:15.577Z"
- },
  "aiheet/nahtavyydet.md": {
   "sha": "2d5c5df80893e850",
   "aika": "2026-12-06T10:04:06.419Z"
@@ -54,10 +50,6 @@
  "aiheet/pulu-ja-kysymykset.md": {
   "sha": "6688aabb3275d26e",
   "aika": "2026-12-06T10:51:10.269Z"
- },
- "paatokset/2026-10.md": {
-  "sha": "e0368a7e88f5e478",
-  "aika": "2026-11-12T13:44:04.203Z"
  },
  "C-talo.md": {
   "sha": "b86b95ac87cb6e75",
@@ -146,10 +138,6 @@
  "aiheet/kaupungit.md": {
   "sha": "69c9dc233e4ca767",
   "aika": "2026-12-07T20:41:45.390Z"
- },
- "paatokset/2026-09.md": {
-  "sha": "0a8d40bed8e23d51",
-  "aika": "2026-11-12T10:05:53.729Z"
  },
  "aiheet/oikeudet-ja-ansainta.md": {
   "sha": "0d40612fa4d544c6",
@@ -285,11 +273,7 @@
  },
  "PELISSA-NYT.md": {
   "sha": "373bb64b2f52caab",
-  "aika": "2026-12-07T21:53:59.808Z"
- },
- "paatokset/2026-12.md": {
-  "sha": "b5dd16584f69a170",
-  "aika": "2026-12-07T21:48:18.654Z"
+  "aika": "2026-12-07T22:00:43.735Z"
  },
  "KIRJASTOT-data.md": {
   "sha": "895b2f252d9321a0",
@@ -313,58 +297,234 @@
  },
  "pelissa/valo-ja-varjot.md": {
   "sha": "6eb6365a29bec693",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/taivas-utu-ja-kuva.md": {
   "sha": "f850fd7404af8e78",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/maa-ja-kadun-pinta.md": {
   "sha": "dd3da6307900f777",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T22:00:43.737Z"
  },
  "pelissa/talot-ja-julkisivut.md": {
   "sha": "c5f0a978e156a62e",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/nahtavyydet.md": {
   "sha": "93bd509588443c87",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T22:00:43.737Z"
  },
  "pelissa/sillat-rannat-ja-vesi.md": {
   "sha": "205e9a079b65f3ac",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/kalusteet-kilvet-ja-liikkeet.md": {
   "sha": "6c7b8dccc8d9ed8f",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/ihmiset.md": {
   "sha": "f4a7922b2a465231",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/autot-ja-liikenne.md": {
   "sha": "60003ca912d4f4c1",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/puut-ja-kasvit.md": {
   "sha": "ab7e4d06cf60860a",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/kavely-ja-kamera.md": {
   "sha": "695ea6f3280d0189",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/lento-ja-saapuminen.md": {
   "sha": "7b655716f260442c",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/kartta.md": {
   "sha": "f030b96409347aaa",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
  },
  "pelissa/kayttoliittyma.md": {
   "sha": "11b30b0bc28d5d51",
-  "aika": "2026-12-07T21:53:59.808Z"
+  "aika": "2026-12-07T21:15:55.648Z"
+ },
+ "paatokset/2026-09/30.md": {
+  "sha": "13a0ae5becd6e9fa",
+  "aika": "2026-11-12T10:05:53.729Z"
+ },
+ "paatokset/2026-10/11.md": {
+  "sha": "f7b5442ea9013f6f",
+  "aika": "2026-11-12T13:44:04.203Z"
+ },
+ "paatokset/2026-10/20.md": {
+  "sha": "68144d5a2540bdc4",
+  "aika": "2026-11-12T13:44:04.203Z"
+ },
+ "paatokset/2026-10/21.md": {
+  "sha": "d16850f4ce0fd0cf",
+  "aika": "2026-11-12T13:44:04.203Z"
+ },
+ "paatokset/2026-10/23.md": {
+  "sha": "6a97f381c7810cfc",
+  "aika": "2026-11-12T13:44:04.203Z"
+ },
+ "paatokset/2026-10/24.md": {
+  "sha": "ea93bd72de24e950",
+  "aika": "2026-11-12T13:44:04.203Z"
+ },
+ "paatokset/2026-10/25.md": {
+  "sha": "00a12580ffeff29c",
+  "aika": "2026-11-12T13:44:04.203Z"
+ },
+ "paatokset/2026-10/31.md": {
+  "sha": "7f83c001eeeeae16",
+  "aika": "2026-11-12T13:44:04.203Z"
+ },
+ "paatokset/2026-11/01.md": {
+  "sha": "c945684fa66e42a5",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/02.md": {
+  "sha": "b522ec849d9c157b",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/03.md": {
+  "sha": "8dd73a546ad99013",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/04.md": {
+  "sha": "46809e1a26cd7a01",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/05.md": {
+  "sha": "36b761a15aa62fe2",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/07.md": {
+  "sha": "8cfc139df9cdd5b8",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/08.md": {
+  "sha": "7a47945bde08fd67",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/09.md": {
+  "sha": "0b7b2155e98b9c73",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/10.md": {
+  "sha": "feea06c5898dce47",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/11.md": {
+  "sha": "752796202c354a28",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/12.md": {
+  "sha": "9f9611d678aa8d29",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/13.md": {
+  "sha": "500f736fb1126b61",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/14.md": {
+  "sha": "97066ad26c71a2ec",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/15.md": {
+  "sha": "5b791cc969f5e62e",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/16.md": {
+  "sha": "f44e987c7e48f254",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/17.md": {
+  "sha": "35e40c90e238fe02",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/18.md": {
+  "sha": "4a5ecc195cc1ccc7",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/19.md": {
+  "sha": "7ae810dfe211ae06",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/20.md": {
+  "sha": "c9c9b966c68f430c",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/21.md": {
+  "sha": "8c0d96d6a31b39a8",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/22.md": {
+  "sha": "02c345b60471be7b",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/23.md": {
+  "sha": "5d4b278aa854cee6",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/24.md": {
+  "sha": "e58d927f21c28ba2",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/25.md": {
+  "sha": "686d39fda8558462",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/26.md": {
+  "sha": "172ec482c8cfbb11",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/27.md": {
+  "sha": "fbda00717c0e5e7b",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/28.md": {
+  "sha": "bdc1341bc17aa7ff",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/29.md": {
+  "sha": "c3ee9921ab8c2f1b",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-11/30.md": {
+  "sha": "4aa438631ea8d322",
+  "aika": "2026-11-30T21:25:15.577Z"
+ },
+ "paatokset/2026-12/01.md": {
+  "sha": "f912ee2cfcd9cbf2",
+  "aika": "2026-12-07T21:23:39.755Z"
+ },
+ "paatokset/2026-12/02.md": {
+  "sha": "e280157aa9e0f774",
+  "aika": "2026-12-07T21:23:39.755Z"
+ },
+ "paatokset/2026-12/03.md": {
+  "sha": "bba5cbd6a6b0f112",
+  "aika": "2026-12-07T21:23:39.755Z"
+ },
+ "paatokset/2026-12/04.md": {
+  "sha": "012d862fc32cb96a",
+  "aika": "2026-12-07T21:23:39.755Z"
+ },
+ "paatokset/2026-12/05.md": {
+  "sha": "76c411f6fa1b3711",
+  "aika": "2026-12-07T21:23:39.755Z"
+ },
+ "paatokset/2026-12/06.md": {
+  "sha": "aadecc4238b28a64",
+  "aika": "2026-12-07T21:23:39.755Z"
+ },
+ "paatokset/2026-12/07.md": {
+  "sha": "92b40831515cee87",
+  "aika": "2026-12-07T22:00:43.737Z"
  }
 }

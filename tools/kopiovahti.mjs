@@ -27,7 +27,7 @@
  *   3. epäselvän rekursiivisen kutsun (tuntematon valitsin, paikkoja muu kuin lähde ja kohde): fail closed.
  * Ämpärin sanat (s3://…) lasketaan koko kutsusta valitsimista riippumatta (Tarkastaja ks-71fbf14f8 K1).
  * Kaikki kulkevat vain omistajan päätöksellä: --omistajan-lupa P-<ppkkvv>-<n> (kuoren aws() poistaa sen ennen oikeaa
- * aws:ia) tai KOPIOVAHTI_LUPA, ja tunnuksen on oltava päätöslokissa (docs/raamattu/paatokset/*.md). --dryrun, yksittäinen
+ * aws:ia) tai KOPIOVAHTI_LUPA, ja tunnuksen on oltava päätöslokissa (docs/raamattu/paatokset/<VVVV-KK>/<PP>.md). --dryrun, yksittäinen
  * tiedosto ja lataus ämpäristä levylle kulkevat aina. Vahdin polkua ei lueta ympäristöstä (tools/kopiovahti.sh, K2).
  *
  * Käyttö:
@@ -186,9 +186,9 @@ export function laskeTiedostot(kansio, katto = RAJA + 1, { suodattimet = [], seu
 export function paatosRivi(lupa, juuri = JUURI) {
   const kansio = path.join(juuri, 'docs', 'raamattu', 'paatokset');
   let tiedostot;
-  try { tiedostot = fs.readdirSync(kansio).filter((f) => f.endsWith('.md')); } catch { return null; }
+  try { tiedostot = fs.readdirSync(kansio, { recursive: true }).filter((f) => String(f).endsWith('.md')); } catch { return null; }
   for (const f of tiedostot) {
-    const rivi = fs.readFileSync(path.join(kansio, f), 'utf8').split('\n').find((r) => r.includes(`[${lupa}]`));
+    const rivi = fs.readFileSync(path.join(kansio, String(f)), 'utf8').split('\n').find((r) => r.includes(`[${lupa}]`));
     if (rivi) return rivi.trim();
   }
   return null;

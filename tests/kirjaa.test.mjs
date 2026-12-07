@@ -32,7 +32,8 @@ test('kirjaa paatos: numero = päivän suurin + 1, varattu numero hylätään', 
   g('init', '-q'); g('config', 'user.email', 'koe@example.invalid'); g('config', 'user.name', 'koe');
   mkdirSync(join(T, 'docs/raamattu/paatokset'), { recursive: true });
   copyFileSync('docs/raamattu/aiheet.json', join(T, 'docs/raamattu/aiheet.json'));
-  const loki = join(T, 'docs/raamattu/paatokset/2026-11.md');
+  const loki = join(T, 'docs/raamattu/paatokset/2026-11/22.md');
+  mkdirSync(join(T, 'docs/raamattu/paatokset/2026-11'), { recursive: true });
   writeFileSync(loki, '# Päätösloki 11/2026\n\n' +
     '- [P-261122-1] 22.11.2026 klo 09.00 · kamera · kirjasi PT: "a"\n' +
     '- [P-261122-3] 22.11.2026 klo 10.00 · kamera · kirjasi PT: "b"\n');
@@ -49,6 +50,6 @@ test('kirjaa paatos: numero = päivän suurin + 1, varattu numero hylätään', 
   const ennen = readFileSync(loki, 'utf8');
   const r2 = paatos();
   assert.equal(r2.status, 2, r2.stdout + r2.stderr);
-  assert.match(r2.stderr, /HYLÄTTY: P-261122-5 on jo tiedostossa paatokset\/2026-11\.md/);
+  assert.match(r2.stderr, /HYLÄTTY: P-261122-5 on jo tiedostossa paatokset\/2026-11\/22\.md/);
   assert.equal(readFileSync(loki, 'utf8'), ennen);
 });
