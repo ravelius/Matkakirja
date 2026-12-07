@@ -481,6 +481,7 @@
 | Yläosan sormiveto kääntää katsetta kuin sauva, ei jälkiliukua | PÄÄLLÄ | 90 °/s, 60 °/s; jousi 0,03 s, kamera 0,036 s (KatsePehmeysSaato.cs) | kuva kavely.katsepehmeys 3 | fbbd2fe32c | NUI | lento-ohjaus |
 | Noston kamera ei käänny alkulentoa nopeammin eikä jakson loppu hyppää | PÄÄLLÄ | Siirtymä pitenee, kunnes vauhti mahtuu kattoon (40 °/s); ylös katsova loppu laskeutuu 85°:een; KohtausKamera.cs Venyta | – | 1403cc72a5 | PK | kamera |
 | Lennon veto ja liuku yhdenmukaisia, kallistusviiva lyhyt yläpalkin alla | PÄÄLLÄ | veto ≤ 1,5 × sormi, liuku ≤ 1,5 ruutua; Panorointi.cs, Kallistusviiva.cs | ohjain.json kartta.Ele, kartta.Viiva | 8cba0e2283 | NUI | lento-ohjaus |
+| Kävellen pääsee kalusteiden, puiden ja aitojen läpi; vain vesi ja talon seinä pysäyttävät | PÄÄLLÄ | Pelaajan yksi sääntö PelaajaEste (talo, koodimalli, vesi), kulkijoilla omat esteet; KulkuKartta.cs | – | c5fec2e5e0 | PK | kävely |
 
 ## Lento ja saapuminen
 
