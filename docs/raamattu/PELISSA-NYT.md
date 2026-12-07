@@ -545,6 +545,7 @@
 | Isoisän kuva nousee luennan aikana päiväkirjan sivukuvasta ja palaa siihen ilman hyppyä | PÄÄLLÄ | alku ja loppu sivukuvan näkyvästä laatikosta, kuva peittävä koko ajan; SaapumisKuvat.IsoisanKuvaNousee, Ydin NousunLaatikko | – | be53b26f70 | NUI | kuvan-liike |
 | Nähtävyysmallit rakentuvat jo laskun aikana etäisyyden mukaan ja ovat valmiina kadulla | PÄÄLLÄ | ei lentotilaa: alku kohteiden tullessa lähelle, budjetti yhteisestä latausvuorosta (LuontiVuoroPaatos.cs KohteetLaskussa) | kohteet laskussa 0\|1, oletus 1 | 4b3eb1c789 | NR | nahtavyysmallit |
 | Pallon päivitys saapuessa | PÄÄLLÄ | katto ja pidätys maahantulon ikkunassa (200 m:stä 10 s:iin maassa, liukuva paluu; CesiumABPaatos.cs CesiumMaahantulo, CesiumAB.cs Maahantulo) | kartta.pallomaahantulo, oletus 1 | 58b3ffcfba | NS | muistin-siivous |
+| Karttakuva karkeampi vauhdissa | KYTKIN | tasot 11–17 pidätetään vauhdissa, asento 2 myös maasto; KuvaLaatatNopeus.cs | kuva.laattanopeus 0\|1\|2, oletus 0 | a87eef4ca2 | NS | ruudun-hinta |
 
 ## Kartta
 
