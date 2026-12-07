@@ -198,6 +198,7 @@
 | Tuileries'n noston kohtauksen äänet: nykypäivä vaikenee, palo ja kupolin sortuminen, rauniot tuulessa, Pariisi palaa lopussa | PÄÄLLÄ | Kohtaukset/tuileries.json "aanet", Peli/KohtausAani.cs, UI/PinnausKohtausAani.cs | pinnaus kohtaus aani tila | 7c88e70ea0 | NUI | kohtausaani |
 | Louvren pyramidit ja altaat omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko (altaat mukana), OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | e600a7798a | NR | kadonnut-ihme |
 | Nähtävyys pysyy nostossa samassa koossa kuin kartalla, kamera rajaa sen kokonaan | PÄÄLLÄ | ei kasvua; rajaus mallin omista mitoista NahtavyysRajaus.Etaisyys, korkean kohteen valo säilyy; UI/NahtavyysEsittely.cs, UI/Paisunta.cs | ui nähtävyysesittely napauta | db52ebc34d | NUI | nahtavyysalue |
+| Viisi kadonnutta Pariisin rakennusta vain koodimallina (Bastilji, Grand Châtelet, Galerie des Machines, Les Halles, Trocadéro), Tripo pois | PÄÄLLÄ | OhjelmaKohdePariisi*.cs, OhjelmaKohdeOsat{Linna,Rautahalli,Kaarisiipi}.cs; pariisi.json malli {} | aina koodi | 926841d4fa | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
@@ -255,7 +256,7 @@
 | Ylikulut ja rampit kansina: alittava katu ehjä, autot ja kävelijät kannella | PÄÄLLÄ | katuasettelun kansi-kappaleet → viaduktit.json tiekannet (TieKannet.cs; penger, laatta pilareilla) | – | 8e6e7778e3 | KS | siltaluettelo |
 | Muut Pariisin sillat siltaluettelosta (65 generoitua; kortin 25 ja omat 4 samalla päällä; 45 pois syineen) | PÄÄLLÄ | sillat.py --luettelo → Resources/sillat/pariisi.json, Tyyppi → laji; kansi vesirajasta, pää katuun sillan_maatuki.py; vartija V2–V4, V9, V10 0 | – | 4e912fb60d | KS | sillat |
 | Vesi yhtenä pintana läheltä horisonttiin | PÄÄLLÄ | kaukovesi on lähiveden tasainen raja-arvo samasta pohjasta ja taivaasta (EmaVesiTasainen, EmaKaukoPinta; ElavaMaa.hlsl), karttakuvan vesiväri avaimena; lennossa kartan vesi | – | b73eddae29 | VS | maa |
-| Siltojen kaide ja ohut kansi tyypistä | PÄÄLLÄ | tyypit.json → arkki → KaideArkista ja lyhty → Kaluste.SiltaLyhtyModerni/Pylvas (TyypinLyhdyt); PalkinKorkeus arkin kyljestä | – | 91b2711678 | LAV | sillat |
+| Siltojen kaide ja ohut kansi tyypistä | PÄÄLLÄ | tyypit.json → arkki → KaideArkista ja lyhty → Kaluste.SiltaLyhtyModerni/Pylvas (TyypinLyhdyt); PalkinKorkeus arkin kyljestä | – | c390532fd6 | LAV | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
@@ -550,6 +551,10 @@
 | Napautettu talo, joki tai silta korostuu heti musteviivalla oman muotonsa mukaan, viiva pysyy kortin ajan | PÄÄLLÄ | talo pelin talopalasta, vesi rantaviivoina 500 m, silta kannella (siltakansien lähteet); UI/KohdeViiva | – | 7bbe04f89d | NUI | kohdeviiva |
 | Valitun kohteen reunat hehkuvat lämpimänä viivana | PÄÄLLÄ | yksi tyyli: viiva 3 pt + hehku 12 pt aineen läpinäkyvyydestä, 1 piirto; sillasta vain napautettu silta (KohdeViiva.cs, KohdeHehku.shader) | – | 25b80b2d15 | NUI | rakennus-napautus |
 | Napautetun sillan, joen tai talon kortti kertoo juuri siitä kohteesta | PÄÄLLÄ | Artikkeli lajin mukaan: oma nimi ensin, ei asemaa, lähiosuma ≤ 30 m, ei liikkeen nimeä (tietokortti.js) | – | efcf9f4ba1 | NUI | paikan-tiedot-pisteesta |
+| Karttatekstit pois kaupunkinäkymästä | PÄÄLLÄ | lähirajalla, vierailulla ja kaupunkilennossa kaikki karttatekstit pois, myös nähtävyyksien 2D-nimikyltit; mallikyltit ja merkit jäävät (KaupunkiTekstit.cs) | ui kerros lahiraja 14–18 | efbbd1a51f | PK | kaupunkitekstit |
+| Kartan sormiohjaus: kohta sormen alla, pehmeä liuku, kallistus kahdella sormella | PÄÄLLÄ | Veto ilman kattoa, raja 8°, liuku τ 0,35 s; PalloKierto.AnkkuroiVetoAlusta, KameraEleet.Paata | kartta.Ele.LiukuAikaS 0,35 | 0d5ef4b2bd | PK | lento-ohjaus |
+| Lähin zoom 150 m, lento talon läpi, talo himmenee | PÄÄLLÄ | KameranRajat.PelaajanLahinLeveysM/PelaajanMaaRakoM, väistö vain ajossa, TaloPiilo.cs + TaloKerros.shader | – | 0d5ef4b2bd | PK | kamera |
+| Kallistusviiva vasemmassa reunassa | POIS | Korvattu kahden sormen kallistuksella (P-261206-12) | – | 0d5ef4b2bd | PK | – |
 
 ## Käyttöliittymä
 

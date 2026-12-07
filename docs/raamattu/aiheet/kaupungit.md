@@ -13,10 +13,10 @@ SÄÄNNÖT:
 9. Maa ilman pelikaupunkia: Firenzen mallin kaupunki, sitten reitit. [R-2.147]
 10.–12., 20. → maailma-ja-rajaukset 10–13 [R-1.13] [P-261201-2]
 13. Nyt vain Pariisi, kävely, Seine alas, ihmiset kaduille. 3D-talot elävästä kartasta, tarkkuus etäisyydestä; kaikki 3D kuin valokuvissa, aukottomat puut [P-261203-6], ruoho kauas saumatta [P-261203-7], kevennys kokeen jälkeen. [P-261125-21] [P-261125-19] [P-261114-5] [P-261117-54] [P-261117-108] [P-261122-46] [P-261122-48] [P-261122-49] [P-261122-51] [P-261122-52] Pariisi valmis vasta realistisena. [P-261130-34] Kävelyalueet pääkohteille, valo etukäteen; muu kevyt. Kirjastot maa- tai maanosittain. [P-261130-37]
-5., 14.–17. Tekstit → tekstit-ja-kieli 17; kävely, autot → kadun-ihmiset 5–6; pohja, lähikartat, maasto (9) → kaupungin-pohja [R-2.204] [P-261115-1] [P-261124-15] [P-261129-6] [P-261129-12] [P-261129-17]
+5., 14.–17. → tekstit-ja-kieli 17, kadun-ihmiset 5–6, kaupungin-pohja [R-2.204] [P-261115-1] [P-261124-15] [P-261129-6] [P-261129-12] [P-261129-17]
 18. Merkit, tolpat, kalusteet eivät ajoradalla, pysäköintiruudussa, pyörätiellä. Pinta vaihtuu vain reunakivellä tai saumassa, ei liukuen eikä siksakkina. [P-261129-19] [P-261130-2] Mikään ei katoa käännössä tai liikkeessä. [P-261129-33] [P-261202-3] [P-261202-45] [P-261202-46] Ajoneuvot, pulu, tolpat eivät näy ikkunoista. [P-261202-48]
 19. Rakennus, silta ja muu kohde napautettava [P-261129-36] [P-261129-37] [P-261204-39]
-21. Muiden projektien opit SUUNNITTELUN jonoon (ei kärki); ensin sujuvuus, sitten sillat. [P-261202-7] [P-261202-49] Kadut K2–K4 hidastuksen jälkeen [P-261204-40]
+21. Muiden projektien opit SUUNNITTELULLE (ei kärki): sujuvuus, sitten sillat. [P-261202-7] [P-261202-49] Wienin ja Amsterdamin sillat Pariisin tapaan omalla vuorolla. [P-261207-4] Kadut K2–K4 hidastuksen jälkeen [P-261204-40]
 
 EI VIKA:
 - Natiivin kaupunkikortin pieni herokuva.
