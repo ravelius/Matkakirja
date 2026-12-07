@@ -538,6 +538,7 @@
 | Kallistus vasemman reunan viivasta (veto ylös/alas), kahden sormen kallistus pois | PÄÄLLÄ | viiva 2 pt, peitto 0,45 → 0,12, vedossa 0,85; 0,20 °/pt | — | 5797e2cd0e | NUI | lento-ohjaus |
 | Saapumiskierroksen nähtävyydet ja koodimallit pysyvät valmiina koko kierroksen, myös kun alkulento alkaa korkealta | PÄÄLLÄ | pito ei riipu kameran etäisyydestä; OhjelmaKohteet.cs r. 3379, Nahtavyysalue.cs r. 2683 | – | 929c4ab2cf | NR | nahtavyysalue |
 | Isoisän kuva nousee luennan aikana päiväkirjan sivukuvasta ja palaa siihen ilman hyppyä | PÄÄLLÄ | alku ja loppu sivukuvan näkyvästä laatikosta, kuva peittävä koko ajan; SaapumisKuvat.IsoisanKuvaNousee, Ydin NousunLaatikko | – | be53b26f70 | NUI | kuvan-liike |
+| Nähtävyysmallit rakentuvat jo laskun aikana etäisyyden mukaan ja ovat valmiina kadulla | PÄÄLLÄ | ei lentotilaa: alku kohteiden tullessa lähelle, budjetti yhteisestä latausvuorosta (LuontiVuoroPaatos.cs KohteetLaskussa) | kohteet laskussa 0\|1, oletus 1 | 4b3eb1c789 | NR | nahtavyysmallit |
 
 ## Kartta
 
