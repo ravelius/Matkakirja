@@ -62,7 +62,7 @@ const MUISTI = process.env.KIRJAA_MUISTI ||
 // KIRJASTOT-raja 9216 per tiedosto; paisto- ja lähdeosat KIRJASTOT-data.md:ssä (KK:N PÄÄTÖS 2.12. 11.11).
 const PERUSTA = { A: ['A-peli.md', 2048], B: ['B-linjaukset.md', 4096], C: ['C-talo.md', 4096], KIRJASTOT: ['KIRJASTOT.md', 9216],
   'KIRJASTOT-PELI': ['KIRJASTOT-peli.md', 9216], 'KIRJASTOT-DATA': ['KIRJASTOT-data.md', 9216],
-  'KIRJASTOT-TEKNIIKKA': ['KIRJASTOT-tekniikka.md', 9216], 'PELISSA-NYT': ['PELISSA-NYT.md', 128 * 1024] };
+  'KIRJASTOT-TEKNIIKKA': ['KIRJASTOT-tekniikka.md', 9216], 'PELISSA-NYT': ['PELISSA-NYT.md', 256 * 1024] };   // PT 7.12.: 128 kt täyttyi (130,8 kt), luetaan osittain (--osa)
 // PELISSÄ NYT (omistaja 29.11.2026 klo 16.41, S-32, P-261129-24): mitä pelaaja näkee ja miten se on tehty; muoto KK 16.42.
 const PELI_OTSIKOT = ['Valo ja varjot', 'Taivas, utu ja kuva', 'Maa ja kadun pinta', 'Talot ja julkisivut', 'Nähtävyydet', 'Sillat, rannat ja vesi',
   'Kalusteet, kilvet ja liikkeet', 'Ihmiset', 'Autot ja liikenne', 'Puut ja kasvit', 'Kävely ja kamera', 'Lento ja saapuminen',
