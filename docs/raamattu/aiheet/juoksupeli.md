@@ -1,4 +1,4 @@
-# juoksupeli · vastuu PK · tarkistettu 12.11.2026
+# juoksupeli · vastuu PK · tarkistettu 7.12.2026
 
 TAVOITE: Viimeisen keisarin karkumatka: Puyi juoksee vapaasti Kielletyn kaupungin kujilla ja aukioilla ja väistää eunukkeja. Mikään näkymätön reitti ei rajaa kulkua.
 
@@ -13,7 +13,7 @@ SÄÄNNÖT:
 8. Rakennuksissa on sama ovimalli etusivulla yhdellä säännöllä, ovi auki ja takana hämärä. Tasolla 1 viesti: sisälle pääsee seuraavalla tasolla. [P-261104-4]
 9. Juoksun aikana ei tule itsestään kortteja Puyin elämästä; tarina aukeaa vain pelaajan valinnasta tauolla tai lopetusruudulla. Ohjausopetus laukeaa tilanteesta. [R-2.200]
 10. Jokaisella suureella on yksi totuus: hahmolla ja esineellä on yksi paikka, keruu ja osuma ratkeavat etäisyydestä, ja maailma vain piirtää pelitilan. Epäjatkuvuus korjataan lähteestä, ei jousella. [P-261111-3]
-11. Uusi tehdään vanhan rinnalle yhden kytkimen taakse, ja vanha poistetaan samassa muutoksessa, jossa uusi tulee oletukseksi. Hiljaista varapolkua ei ole: puuttuva kulkukartta on näkyvä virhe. [P-261111-3]
+11. Uusi korvaa vanhan suoraan ilman kytkintä, ja vanha poistetaan samassa muutoksessa; palautus gitillä. Hiljaista varapolkua ei ole: puuttuva kulkukartta on näkyvä virhe. [P-261111-3] [P-261207-69]
 12. Poistuvaa koodia ei mitata eikä nopeuteta. Muisti ja laite mitataan vasta valmiista tasosta. [R-2.209] [P-261111-4]
 13. Varjot leivotaan; elävä varjo vain pelaajalla. Kuvaa muuttava kevennys vain parilla ja KK:n sanalla. [R-2.177] [P-261111-2]
 14. Käytöstä pudonnut kyky palaa vain omistajan päätöksellä. [P-261111-3]
