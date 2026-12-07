@@ -19,13 +19,13 @@ SÄÄNNÖT:
 14. Yksi kokonaissuunnitelma. Parannettu osa kaikkiin kaupunkeihin; hyväksytyistä vertailu, selvä muutos omistajalle. Vartija: valintataulujen kultaiset testit. [P-261121-24] [P-261121-26] [P-261121-30] [P-261122-20]
 15. Järjestys: talot ja katot maittain, puut ja puistot, äänimaisema. UI:n osat myöhemmin (nyt huononemisen esto); pelien runko Juoksupelissä. [P-261121-31] [P-261121-32]
 16. → aika-ja-ulkoasu 9 [P-261123-12]
-17. Osan tunnus = rakennusosa ja muoto; tyylilaji (muotokielen alla), aikakausi, termi arkin kentät; tiedostona tyyliperheet/tyylilajit/. Monistus S|L|J (johdettu_osasta, yksi porras)|U; ensin yksi malli, lisää vain tunnusosaan. Uudelleenkäytön koe on seuraavan kohteen valmiin ehto. [P-261124-13] [P-261124-14] [P-261124-17]
-18. Ennen lajin/kaupungin korjausta: onko yleinen? Yleinen kerralla yhteiseksi osaksi; vanhat yksittäiskorjaukset inventoidaan ja yleistetään ennen toista kaupunkia. [P-261129-7] [P-261203-23]
-19. Ensin keveys: kuvan tahti, lento, saapuminen; ei toteutusta ilman suunnitelmaa. [P-261205-15] [P-261205-18] [P-261206-8]
+17. Osan tunnus = rakennusosa ja muoto; tyylilaji (muotokielen alla), aikakausi, termi arkin kentät; tiedostona tyyliperheet/tyylilajit/. Monistus S|L|J (johdettu_osasta, yksi porras)|U; ensin yksi malli, lisää vain tunnusosaan. Uudelleenkäytön koe: seuraavan kohteen valmiin ehto. [P-261124-13] [P-261124-14] [P-261124-17]
+18. Ennen lajin/kaupungin korjausta: onko yleinen? Yleinen kerralla yhteiseksi; vanhat yksittäiskorjaukset inventoidaan ja yleistetään ennen toista kaupunkia. [P-261129-7] [P-261203-23]
+19. Ensin keveys: kuvan tahti, lento, saapuminen; toteutus vasta suunnitelmasta. [P-261205-15] [P-261205-18] [P-261206-8] [P-261207-25]
 
 EI VIKA:
 - Natiivissa ei turvatilaa.
 - Säännöt 5–9: uusi ja uudelleen kirjoitettava.
 
 TEKOTAPA:
-- Osat: KIRJASTOT(-peli,-data).md; rajapinnat RAJAPINTA.md; suunnitelmat/20261121-kirjastojen-kokonaisuus.md; malli 20261111-juoksupeli-tavoiterakenne.
+- Osat: KIRJASTOT(-peli,-data).md; rajapinnat RAJAPINTA.md; suunnitelmat/20261121-kirjastojen-kokonaisuus; malli 20261111-juoksupeli-tavoiterakenne.
