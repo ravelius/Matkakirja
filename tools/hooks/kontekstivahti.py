@@ -68,15 +68,20 @@ def aloituslukema(cwd):
         return None
 
 
-ROOLI_PEHMEA, ROOLI_KOVA = 220_000, 250_000  # KK:N PÄÄTÖS 6.12.2026 00.35: roolien raja 250 k (pehmeä 220 k), sama kuin KK:lla
+ROOLI_PEHMEA, ROOLI_KOVA = 150_000, 180_000  # KK:N PÄÄTÖS 7.12.2026 15.00 (TAHTI P-261207-37): roolien nollausraja 180 k, NR 200 k (ennen 250 k, 6.12. 00.35)
+NR_PEHMEA, NR_KOVA = 170_000, 200_000
 
 
 def rajat(cwd):
-    """Alaraja ROOLI_PEHMEA/ROOLI_KOVA kaikille rooleille paitsi Postivahdille (KK:N PÄÄTÖS 6.12. 00.35)."""
+    """Kiinteä raja kaikille rooleille (KK:N PÄÄTÖS 7.12. 15.00): muut 150–180 k, NR 170–200 k, Postivahti 130–180 k; CHAT oma (P-261206-23)."""
     r, p, k = _rajat(cwd)
-    if r in ("Postivahti", "CHAT"):
+    if r == "CHAT":
         return r, p, k
-    return r, max(p, ROOLI_PEHMEA), max(k, ROOLI_KOVA)
+    if r == "NR":
+        return r, NR_PEHMEA, NR_KOVA
+    if r == "Postivahti":
+        return r, p, min(k, ROOLI_KOVA)
+    return r, ROOLI_PEHMEA, ROOLI_KOVA
 
 
 def _rajat(cwd):
