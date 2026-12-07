@@ -8,9 +8,9 @@ Osiot (yksi tiedosto per otsikko; lue: node tools/kirjaa.mjs pelissa --osa "<ots
 - [Talot ja julkisivut](pelissa/talot-ja-julkisivut.md) · 50 riviä
 - [Nähtävyydet](pelissa/nahtavyydet.md) · 55 riviä
 - [Sillat, rannat ja vesi](pelissa/sillat-rannat-ja-vesi.md) · 55 riviä
-- [Kalusteet, kilvet ja liikkeet](pelissa/kalusteet-kilvet-ja-liikkeet.md) · 54 riviä
+- [Kalusteet, kilvet ja liikkeet](pelissa/kalusteet-kilvet-ja-liikkeet.md) · 55 riviä
 - [Ihmiset](pelissa/ihmiset.md) · 20 riviä
-- [Autot ja liikenne](pelissa/autot-ja-liikenne.md) · 40 riviä
+- [Autot ja liikenne](pelissa/autot-ja-liikenne.md) · 41 riviä
 - [Puut ja kasvit](pelissa/puut-ja-kasvit.md) · 37 riviä
 - [Kävely ja kamera](pelissa/kavely-ja-kamera.md) · 56 riviä
 - [Lento ja saapuminen](pelissa/lento-ja-saapuminen.md) · 49 riviä

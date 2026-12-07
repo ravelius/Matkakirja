@@ -56,3 +56,4 @@
 | Katulyhdyt, merkit ja pollarit vähintään metrin päässä julkisivusta | PÄÄLLÄ | paistossa reunakaistan pylväät ≥ 1,0 m talosta, kapealla käytävällä reunakiven puolelle tai pois (katu_sijoittelija.py talosta()) | – | fe5dc0cba3 | LAV | sijoittelu |
 | Aidat eivät kulje katetun pylväskäytävän läpi; muurit seisovat maassa jyrkälläkin askelmalla | PÄÄLLÄ | katetut-kenttä ymparisto-viivat.py → KartanViivat.Lisaa leikkaa aidat; KartanViivat.PalanAsento (KartanElama.Viivat.cs r. 456) | – | 7c5e7bbd98 | KS | – |
 | Aidat ja pensasaidat kävellen ilman nykäystä | KYTKIN | valinta osissa ≤ 2 ms ruudussa ja ennakkoon laskussa (ViivaValinta.cs, KartanElama.Viivat.cs EnnakkoV) | ui viivat osissa 0\|1, oletus 0 | fe7aae25dd | PK | latausvuoro |
+| Kioskit ja kalusteet vaihtuvat liukuen | PÄÄLLÄ | KY7-lupa pysyy kaistalla (Ky7Lupa.cs), tila 0 häivytys 0,35 s; noston väistö kutistaa 0,8 s (KartanElama.Kalusteet.cs) | – | c4d866a06b | PK | kalusteet |
