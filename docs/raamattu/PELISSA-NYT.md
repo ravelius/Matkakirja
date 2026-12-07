@@ -485,6 +485,7 @@
 | Lennon veto ja liuku yhdenmukaisia, kallistusviiva lyhyt yläpalkin alla | PÄÄLLÄ | veto ≤ 1,5 × sormi, liuku ≤ 1,5 ruutua; Panorointi.cs, Kallistusviiva.cs | ohjain.json kartta.Ele, kartta.Viiva | 8cba0e2283 | NUI | lento-ohjaus |
 | Kävellen pääsee kalusteiden, puiden ja aitojen läpi; vain vesi ja talon seinä pysäyttävät | PÄÄLLÄ | Pelaajan yksi sääntö PelaajaEste (talo, koodimalli, vesi), kulkijoilla omat esteet; KulkuKartta.cs | – | c5fec2e5e0 | PK | kävely |
 | Noston kamera liikkuu koko ajan: odottaessa hidas kierto, jaksot ilman hyppyä, kaarroissa kevyt kallistus | PÄÄLLÄ | Ketju odottavaan asti, kierto 2,5 °/s, suunnan oma profiili, rulla ≤ 8°; KohtausKamera.cs | – | 1479ea2ec7 | PK | kamera |
+| Pystynäytöllä noston kohde näkyy ensin kokonaan ennen lähikuvia | PÄÄLLÄ | Kokonaiskuva kauemmas ja enintään 60° vinoon, kunnes kohteen kulmat ovat vapaalla alueella; vaakaruutu ennallaan; KokonaisKuva.cs, PalloKierto.RajaaKohtaus | – | 3d87d4fd89 | PK | kohtauskamera |
 
 ## Lento ja saapuminen
 
