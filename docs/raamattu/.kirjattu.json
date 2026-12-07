@@ -4,8 +4,8 @@
   "aika": "2026-12-07T08:10:59.697Z"
  },
  "AIHEET.md": {
-  "sha": "f5c2a686ae0a000b",
-  "aika": "2026-12-07T08:11:07.458Z"
+  "sha": "b069e98f52a818cc",
+  "aika": "2026-12-07T08:11:13.191Z"
  },
  "KIRJASTOT.md": {
   "sha": "944d15164e429fe1",
@@ -302,5 +302,9 @@
  "KIRJASTOT-tekniikka.md": {
   "sha": "aa99b9ff8b6e5cd5",
   "aika": "2026-12-06T14:40:55.085Z"
+ },
+ "aiheet/levyn-siivous.md": {
+  "sha": "fd8b5d98e3ba5f35",
+  "aika": "2026-12-07T08:11:13.191Z"
  }
 }

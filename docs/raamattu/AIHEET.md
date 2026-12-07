@@ -64,4 +64,4 @@ Aiheita 61 / 64. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kadun-ihmiset | Kadun ihmiset | NUI | 2.3 kt | 29.11.2026 |
 | roolin-paatosvalta | Roolin päätösvalta | KK | 1.6 kt | 27.11.2026 |
 | tarinan-kuvat | Tarinan kuvat | NUI | 2.5 kt | 6.12.2026 |
-| levyn-siivous | Levyn siivous | PT | – | – |
+| levyn-siivous | Levyn siivous | PT | 1.6 kt | 7.12.2026 |
