@@ -4,8 +4,8 @@
   "aika": "2026-12-07T08:21:13.734Z"
  },
  "AIHEET.md": {
-  "sha": "dc12c2e054fb4923",
-  "aika": "2026-12-07T08:21:21.735Z"
+  "sha": "a337343d8f3a90d2",
+  "aika": "2026-12-07T08:21:26.476Z"
  },
  "KIRJASTOT.md": {
   "sha": "944d15164e429fe1",
@@ -306,5 +306,9 @@
  "aiheet/levyn-siivous.md": {
   "sha": "fd8b5d98e3ba5f35",
   "aika": "2026-12-07T08:11:13.191Z"
+ },
+ "aiheet/iphonen-asettelu.md": {
+  "sha": "46cdcf8402653f7a",
+  "aika": "2026-12-07T08:21:26.476Z"
  }
 }
