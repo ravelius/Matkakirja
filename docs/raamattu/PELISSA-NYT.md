@@ -578,6 +578,7 @@
 | Nurmikko hoidettuna ruohikkona: korsikuvio pohjassa, matala tiheä ruoho, valmiina laskussa | PÄÄLLÄ | NurmiKuvio.hlsl maalle ja tupsuille, HoidettuNurmi-sääntö, ruoho latausvuoron kautta 3D-etäisyydestä | ui ruoho 1 (oletus 1) | 3eb6cbda7 | NUI | maa, latausvuoro |
 | Napautettu talo, kirkko, asema tai iso talo korostuu ehjällä musteviivalla katon reunassa; kartta liukuu kortin tieltä | PÄÄLLÄ | rengas talopalasta tai merkistä, kulmaliitos KohdeHehkussa, Liikepohja.Liuku; UI/KohdeViiva.cs | – | 177a4f8aa9 | NUI | kohdeviiva |
 | Valmiin kartan alueella lähitasojen karttakuva karkeampana (V5 pala 1) | KYTKIN | tasot 11–15 ohitetaan paketin alueella, tilalla tason ≤ 10 kuva; Laattapalvelin.Elava.cs ElavaPala | kuva laatat.v5 1, oletus 0 | 7ca064658e | NS | elava-laattapiirto |
+| Laskeutuessa nimet, kaupunkien merkit, reittiviiva ja nappula himmenevät silmän korkeudesta | PÄÄLLÄ | KartanKerrokset.Osuus (KartanLinnutJaLiput.cs), tasaus 0,8 s, kytkin alfalla 0 | KartanKerrokset.Saadin 1 | f207dfbf02 | NR | nakyvyys |
 
 ## Käyttöliittymä
 
