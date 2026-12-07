@@ -74,7 +74,7 @@ ROOLI_PEHMEA, ROOLI_KOVA = 220_000, 250_000  # KK:N PÄÄTÖS 6.12.2026 00.35: r
 def rajat(cwd):
     """Alaraja ROOLI_PEHMEA/ROOLI_KOVA kaikille rooleille paitsi Postivahdille (KK:N PÄÄTÖS 6.12. 00.35)."""
     r, p, k = _rajat(cwd)
-    if r == "Postivahti":
+    if r in ("Postivahti", "CHAT"):
         return r, p, k
     return r, max(p, ROOLI_PEHMEA), max(k, ROOLI_KOVA)
 
@@ -85,6 +85,10 @@ def _rajat(cwd):
     nimi = os.path.basename(cwd.rstrip("/")).lower()
     if "posti" in nimi:
         return "Postivahti", 130_000, 200_000
+    if nimi == "matkakirja-chat":  # P-261206-20; P-261206-23 (OMISTAJAN PÄÄTÖS 6.12. 16.49, Johtaja 16.50): CHAT ennakko 330 k, nollaus 350 k
+        return "CHAT", 330_000, 350_000
+    if nimi.startswith(("matkakirja-nahtavyysrakentaja", "nr-")):  # P-261207-11 (KK:N PÄÄTÖS 7.12. 08.41): NR kokeena 250–300 k
+        return "NR", 250_000, 300_000
     luku = aloituslukema(cwd)
     if luku is not None:  # kortti nollaus-ja-luovutus 1 (KK 1.12. 21.55)
         return (f"rooli, aloitus {luku * 10} k", 10_000 * max(round((luku + 15) * 2 / 3), luku + 5),
