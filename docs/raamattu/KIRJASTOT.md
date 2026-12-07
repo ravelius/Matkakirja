@@ -13,7 +13,6 @@ Uusi toteutus nimeää jatkamansa rivin; valmis poistaa vanhan. Lyhyet polut (il
 | lahikeha | Linssit/Ydin/Lahikeha/ + Linssit/Unity/KartanElama.Lahikeha + Kartta/PalloKierto.Lahikeha + UI/Pinnaus.Maassa | Verkkopuut (≤ 60 000 kolmiota, lajit puukone), linnut, nimet, merkit; Käy paikan päällä, Nouse | Vierailu maan pinnalla | NUI |
 | piirtovara | Linssit/Ydin/Elava/Piirtovara + Linssit/Unity/PiirtovaraOhjain | Yksi säädin kävelyn kuvan kestosta: luopumisjärjestys, luokkien muodot (täysi, kevyt, pois), Kytke + Kerroin; ei katoamisia kuvassa; ui kartanelama piirtovara | Kaikki kaupungit ja laitteet | NUI |
 | puukone | Linssit/Ydin/Puukone/, Linssit/Unity/KartanElama.Puukone, Varjostimet/Puukone.shader, puut/lajit/ | Lähipuut lajikorteista (kasvatus, lehtiarkki, 3 tasoa, tuuli), pensasaidat; varjo HeittajaLahde | Kävely | NUI |
-| kadun-ihmiset | Linssit/Ydin/Elava/KadunKulkijat*, KadunIstujat, IhmisAsennot, IhmisNakyvyys + Linssit/Unity/KartanElama.{Kulkijat*,Istujat} | ≤ 2 kävelijää kuvassa, penkeillä 2+1, kahvilassa 1-2, pöytä tyhjä | Kaikki kaupungit | NUI |
 | sillat | sillat/<kaupunki>.json (Resources: siltaluettelo, tyyliperheet: kortti) + tyyliperheet/osat/silta-*.json + OhjelmaKohdeSillat, GeneroidutSillat | Osista; pää: sillan_maatuki; vartija V2–4, 9, 10; lyhty ≤ 5,2 m | – | LAV, KS |
 | rannat | tyyliperheet/osat/ranta-*.json | Rannan osat: muurit, laiturit, luiskat, portaat | – | LAV (arkit), KS (rakentaja) |
 | kirkot | tyyliperheet/osat/kirkko-*.json | Kirkkojen huiput | – | LAV (arkit), KS (rakentaja) |
