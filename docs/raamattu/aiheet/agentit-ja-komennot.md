@@ -1,10 +1,10 @@
-# agentit-ja-komennot · vastuu PT · tarkistettu 2.12.2026
+# agentit-ja-komennot · vastuu PT · tarkistettu 7.12.2026
 
-TAVOITE: Työ etenee rinnakkain ilman lupaikkunoita, kadonneita muutoksia ja kaatuneita ajoja. Apulainen tekee rajatun palan, rooli vastaa kokonaisuudesta.
+TAVOITE: Työ etenee rinnakkain ilman lupaikkunoita, kadonneita muutoksia ja kaatuneita ajoja.
 
 SÄÄNNÖT:
 1. Rajattu tehtävä delegoidaan, kun se säästää kokonaiskäyttöä; aivan pientä ei delegoida. Vaativa harkinta, työnjako ja tarkistus jäävät roolille. [R-7.11]
-2. Apulaisen haku- ja lukutyö aina Sonnetilla (tarkistukset, haut, kuva-arkit, lokit); Opus vain koodin kirjoitukseen ja tarkastukseen. Johtajan laaja luku ja kuva-arkit LUKIJA-sessiolle (Sonnet, vain lukee), ei apulaisille. [R-1.1] [R-7.12] [P-261202-18] [P-261207-49]
+2. Apulaisen haku- ja lukutyö aina Sonnetilla (tarkistukset, haut, kuva-arkit, lokit); Opus vain koodin kirjoitukseen ja tarkastukseen. Johtajan, Tarkastajan ja SUUNNITTELUN laaja luku ja kuva-arkit omille LUKIJA-sessioille (Sonnet, vain lukee), ei apulaisille. [R-1.1] [R-7.12] [P-261202-18] [P-261207-49] [P-261207-62]
 3. Roolilla ≤ 3 apulaista rinnakkain (selain tai käännös ≤ 2; CI-ajon aikana ei selaimia); selvärajaisen erän parvessa ≤ 8. [R-7.12] [R-12.14] [R-7.10]
 4. Tehtävänannossa ovat komentosäännöt, polut ja tuloksen muoto (≤ 15 riviä ja polut); palaa ennen 200 k:n kontekstia. Ensimmäinen kirjoitus ≤ 150 riviä, loput osina. [R-7.12] [R-13.46]
 5. Apulainen ei käytä simulaattoreita, käännöspalvelua eikä tuotannon workeria, ei poista eikä avaa PR:ää. Rooli todentaa ja julkaisee. [R-7.12] [R-12.1]
