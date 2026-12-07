@@ -562,6 +562,7 @@
 | Kallistusviiva vasemmassa reunassa | POIS | Korvattu kahden sormen kallistuksella (P-261206-12) | – | 0d5ef4b2bd | PK | – |
 | Pulua voi painaa avoimen noston aikana | PÄÄLLÄ | Pulun kerros noston kortin päälle ikkunan ollessa kiinni, painallus ei sulje noston korttia (PulunNostot.cs, UiNakymat.cs, Nostokortti.cs, KameraTappi.cs) | – | 5890d10bd3 | NUI | pulun-kysymykset |
 | Selvitetyt kohteet aukeavat kuten paikan nosto (kyltti, malli, talo → sama kortti vierellä, hehku, kuva, jatko-osiot) | PÄÄLLÄ | NostotKartalla.AvaaTunnettu; Talossa rengas tai ≤ 30 m; Pariisi 48/50 | – | d1e3f2c615 | NUI | rakennus-napautus |
+| Talon voi napauttaa seinästä, katosta tai kulmasta: sama talo, sama hehku ja sama kortti | PÄÄLLÄ | tarkka säde talon muotoa vasten (TaloKatot.Sade), ruudukko varatienä; kortin piste talon vakiopisteestä | – | e8de7485e6 | NUI | rakennus-napautus |
 
 ## Käyttöliittymä
 
