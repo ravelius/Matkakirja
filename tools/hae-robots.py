@@ -10,12 +10,16 @@
 # Väli samalle palvelimelle vähintään 8 s (tai Crawl-delay, jos suurempi). Enintään 200 Mt. Ei kiertoa: ei muuta UA:ta.
 # Ainoa nimetty poikkeus: Wikimedian rajapinta /w/api.php vain lipulla --wikimedia-rajapinta (kortti lisenssit-ja-lataukset: EI VIKA,
 # säännöt 5–6); lippu kirjataan tulokseen ja lokiin. Mikään muu kielletty polku ei avaudu millään lipulla.
+# Toinen nimetty poikkeus (OMISTAJAN PÄÄTÖS 7.12.2026 klo 09.13, P-261207-17): Panoramaxin kuvapalvelin PANORAMAX_S3, jonka robots.txt
+# antaa 403 (kuvat Panoramaxin IGN-rajapinnan ohjaamina). VAIN kun robots.txt ei aukea: luettu robots.txt, joka kieltää, pätee yhä.
+# Väli 8 s ja muut varmistukset ennallaan; poikkeus kirjataan tulokseen ja lokiin.
 import sys, os, re, time, json, urllib.request, urllib.error, urllib.parse
 UA = "lisenssitarkistus-tyokalu/1.0"
 NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
 # KK:N PÄÄTÖS 28.11.2026 klo 02.37 (kortti lisenssit-ja-lataukset 6 [R-2.183]: kuvaava tunniste ilman omistajan sähköpostia; kortti
 # voittaa 23.11. 20.48): sama tunniste KAIKILLE palvelimille, ei osoitetta, ei projektin URL:ää eikä nimeä. Hylkäys → rivi KK:lle.
 UA_WIKIMEDIA = UA
+PANORAMAX_S3 = "panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net"
 def ua_hostille(url):
     return UA
 import tempfile
@@ -173,8 +177,10 @@ def _aja(url, ulos, kuiva, wmf):
     if u.query: polku += '?' + u.query
     robots = f"{u.scheme}://{host}/robots.txt"
     teksti, syy = hae_robots(robots)
-    if syy: return 1, syy
     poikkeus = ''
+    if syy and u.scheme == 'https' and host.lower() == PANORAMAX_S3:
+        teksti, poikkeus = '', f' POIKKEUS: Panoramax-kuvapalvelin, robots.txt ei auennut ({syy}) (P-261207-17)'
+    elif syy: return 1, syy
     ryh, viive = ryhmat(teksti)
     for nimi in NIMET:
         # erityisnimi voittaa *:n vain jos se on listattu; muuten tarkistetaan *
