@@ -143,6 +143,7 @@
 | Pariisissa ei kahta taloa samassa paikassa | KYTKIN | leivonta karsii päällekkäiset pohjat (paallekkaiset_pohjat.py tee_palat.py:n lisaa()-silmukan jälkeen), talopaketti v45 ämpärissä | osoitin v42 → v45 KK:n tai omistajan sanalla | 32644bda6c | KS | talojen-tyyliperheet |
 | Kaukaiset näkymättömät talot jäävät piirtämättä (kuva sama) | PÄÄLLÄ | lohko pois, kun lähin piste ≥ ulkosäde + 1 m ja varjopassi pois (TaloLohkot.cs r. 215, TaloUlkoKarsinta.cs) | talot.ulkokarsinta 0\|1, oletus 1 | d4f06f515d | VS | talojen-tyyliperheet |
 | Lähitalot ja sillan kaide tarkentuvat pehmeästi, eivät vaihdu kerralla | PÄÄLLÄ | vanha ja uusi verkko 0,35 s ristiin ruutukohinalla (MuodonVaihto.cs, OhjelmaKohde.shader) | hinta lahitalo-muotovaihto, oletus 1 | a98549f21e | NR | nahtavyysmallit |
+| Sillan kaide tarkentuu pehmeästi; lähitalo kerralla, kunnes mittaus sallii | PÄÄLLÄ kaide, POIS lähitalo | verkot 0,35 s ristiin ruutukohinalla; lähitalo vain joukon muuttuessa | liikkeet talo vaihto 1\|0 | 7bcd8352d5 | NR | nahtavyysmallit |
 
 ## Nähtävyydet
 
@@ -558,7 +559,7 @@
 | Valitun kohteen reunat hehkuvat lämpimänä viivana | PÄÄLLÄ | yksi tyyli: viiva 3 pt + hehku 12 pt aineen läpinäkyvyydestä, 1 piirto; sillasta vain napautettu silta (KohdeViiva.cs, KohdeHehku.shader) | – | 25b80b2d15 | NUI | rakennus-napautus |
 | Napautetun sillan, joen tai talon kortti kertoo juuri siitä kohteesta | PÄÄLLÄ | Artikkeli lajin mukaan: oma nimi ensin, ei asemaa, lähiosuma ≤ 30 m, ei liikkeen nimeä (tietokortti.js) | – | efcf9f4ba1 | NUI | paikan-tiedot-pisteesta |
 | Karttatekstit pois kaupunkinäkymästä | PÄÄLLÄ | lähirajalla, vierailulla ja kaupunkilennossa kaikki karttatekstit pois, myös nähtävyyksien 2D-nimikyltit; mallikyltit ja merkit jäävät (KaupunkiTekstit.cs) | ui kerros lahiraja 14–18 | efbbd1a51f | PK | kaupunkitekstit |
-| Kartan sormiohjaus: kohta sormen alla, pehmeä liuku, kallistus kahdella sormella | PÄÄLLÄ | Veto ilman kattoa, raja 8°, liuku τ 0,35 s; PalloKierto.AnkkuroiVetoAlusta, KameraEleet.Paata | kartta.Ele.LiukuAikaS 0,35 | 0d5ef4b2bd | PK | lento-ohjaus |
+| Kartan sormiohjaus: kohta sormen alla, pehmeä liuku, kallistus kahdella sormella | PÄÄLLÄ | Veto koko ruudun korkeuden (8°:n rajan yli), liuku sormen nopeudesta τ 0,35 s; PalloKierto.AnkkuroiVetoAlusta, SormiVeto | kartta.Ele.LiukuAikaS 0,35 | fbb4ea149 | PK | lento-ohjaus |
 | Lähin zoom 150 m, lento talon läpi, talo himmenee | PÄÄLLÄ | KameranRajat.PelaajanLahinLeveysM/PelaajanMaaRakoM, väistö vain ajossa, TaloPiilo.cs + TaloKerros.shader | – | 0d5ef4b2bd | PK | kamera |
 | Kallistusviiva vasemmassa reunassa | POIS | Korvattu kahden sormen kallistuksella (P-261206-12) | – | 0d5ef4b2bd | PK | – |
 | Pulua voi painaa avoimen noston aikana | PÄÄLLÄ | Pulun kerros noston kortin päälle ikkunan ollessa kiinni, painallus ei sulje noston korttia (PulunNostot.cs, UiNakymat.cs, Nostokortti.cs, KameraTappi.cs) | – | 5890d10bd3 | NUI | pulun-kysymykset |
