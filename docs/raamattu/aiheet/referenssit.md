@@ -12,7 +12,7 @@ SÄÄNNÖT:
 7. Tarkistukset: `palautus.zsh` (TAULU-rivi, rinnakkaiskuva, vastaukset) ja `referenssi kattavuus`. [P-261123-64]
 8. Katuvertailu: sessio asettaa Panoramaxin (muualla vastaavan avoimen) katukuvan ja pelin iPad-kuvan samasta paikasta ja suunnasta rinnakkain ja listaa puuttuvat tärkein ensin; lista omistajalle ennen töitä. Street View vain ideointiin katsottavaksi (sääntö 2). [P-261130-20] [P-261130-21]
 9. Värisävy mitataan vähintään kolmesta laadukkaasta valokuvasta, aurinko ja varjo erikseen, ja lähteet kirjataan referenssitauluun; ei generoidusta kuvasta eikä Googlen kuvista. Parhaat sävylähteet ovat mahdollisimman laadukkaat valokuvat ja elokuvien kuvat (elokuvakuva vain katsottavaksi, ei kuvageneraattorille, sääntö 4); heikon sävytoiston katukuva on vain paikan ja mittojen lähde. Ohje: suunnitelmat/20261130-tyylikirjasto.md luku 8 kohta 5. [P-261130-30] [P-261130-40]
-10. Kuvista 3D-malliksi -ohjelmaa ei oteta käyttöön. Kokeillaan Mac-työkalua, joka lukee kadun pinnat vapaista katukuvista ja valitsee värit ja materiaalit pelin kirjastosta; koe yhdellä Pariisin kadulla (SUUNNITTELU). [P-261206-19]
+10. Kuvista 3D-malliksi -ohjelmaa ei oteta käyttöön. Kokeillaan Mac-työkalua, joka lukee kadun pinnat vapaista katukuvista ja valitsee värit ja materiaalit pelin kirjastosta; koe yhdellä Pariisin kadulla (SUUNNITTELU). [P-261206-19] Työkalu valitsee valmiista kirjaston tyypeistä ja sävyistä eikä mittaa uutta sävyä; kohta 9 koskee vain uuden sävyn mittaamista. [P-261207-16]
 
 EI VIKA:
 - Rinnakkaiskuvan valo ja kulma eroavat valokuvasta; arvioidaan taulun kysymyksillä.
