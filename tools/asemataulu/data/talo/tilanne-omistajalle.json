@@ -1,110 +1,141 @@
 {
  "valmis": [
   {
-   "teksti": "Pariisin synty: matala kierros",
-   "versio": "224.197",
-   "omistajan_pyynto": true
+   "teksti": "Sormiohjaus kuin Google Earthissa",
+   "versio": "224.298",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Puut väistyvät Pariisin hologrammeista",
-   "versio": "224.197",
-   "omistajan_pyynto": true
+   "teksti": "Kävellen pääsee kaikkialle",
+   "versio": "224.298",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Kamera perille ennen hologrammia",
-   "versio": "224.196",
-   "omistajan_pyynto": true
+   "teksti": "Kaupungin yllä ei enää nimitekstejä",
+   "versio": "224.298",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Kartan lennot pehmeät, ei kallistusta",
-   "versio": "224.196",
-   "omistajan_pyynto": true
+   "teksti": "Nähtävyyksien alla aina kartan oma maa",
+   "versio": "224.298",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Mac: esittely yhtenä palstana",
-   "versio": "224.196",
-   "omistajan_pyynto": true
+   "teksti": "Viisi kadonnutta rakennusta nousee aina",
+   "versio": "224.298",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Mac-versio: Asenna Maciin",
-   "versio": "224.196",
-   "omistajan_pyynto": true
+   "teksti": "Palkkisilloilla ohut kansi ja oma kaide",
+   "versio": "224.298",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Kamera kohteen koon mukaan",
-   "versio": "224.196",
-   "omistajan_pyynto": true
+   "teksti": "Napautettu talo, silta tai joki korostuu",
+   "versio": "224.297",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Grand Châtelet omalla kiveyksellään",
-   "versio": "224.195",
-   "omistajan_pyynto": true
+   "teksti": "Noston kuva pienenä oikeassa yläkulmassa",
+   "versio": "224.297",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Lontoon talot esiin sekunnissa",
-   "versio": "224.194",
-   "omistajan_pyynto": true
+   "teksti": "Joen vesi yhtenäistä läheltä kauas",
+   "versio": "224.297",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Kohteen kuvat kuvakkeina palkin alla",
-   "versio": "224.194",
-   "omistajan_pyynto": true
+   "teksti": "Pulu pysyy orrellaan kartan liikkuessa",
+   "versio": "224.297",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "AUTO pysyy kaupungissa",
-   "versio": "224.194",
-   "omistajan_pyynto": true
+   "teksti": "Avattu paikka aukeaa heti uudelleen",
+   "versio": "224.296",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "iPhonella kartan napit ylärivillä",
-   "versio": "224.194",
-   "omistajan_pyynto": true
+   "teksti": "Paikan kortissa kuva ja lisäkuvat",
+   "versio": "224.295",
+   "omistajan_pyynto": false
   },
   {
-   "teksti": "Kohteen kortti aukeaa suoraan isona",
-   "versio": "224.193",
-   "omistajan_pyynto": true
+   "teksti": "Paikan kortin voi kuunnella",
+   "versio": "224.295",
+   "omistajan_pyynto": false
+  },
+  {
+   "teksti": "Sillat rannasta rantaan kadun tasossa",
+   "versio": "224.294",
+   "omistajan_pyynto": false
+  },
+  {
+   "teksti": "Aloitusruudun otsikko näkyy kaikilla puhelimilla",
+   "versio": "224.293",
+   "omistajan_pyynto": false
+  },
+  {
+   "teksti": "Eiffel-torni nousee kerros kerrokselta",
+   "versio": "224.291",
+   "omistajan_pyynto": false
+  },
+  {
+   "teksti": "Noin 50 Pariisin rakennusta saa nimikyltin",
+   "versio": "224.291",
+   "omistajan_pyynto": false
+  },
+  {
+   "teksti": "Autoissa sisätilat ja aito maalin kiilto",
+   "versio": "224.290",
+   "omistajan_pyynto": false
+  },
+  {
+   "teksti": "Sateella pinnat kastuvat ja kiiltävät",
+   "versio": "224.287",
+   "omistajan_pyynto": false
+  },
+  {
+   "teksti": "Autot pysähtyvät suojatien eteen",
+   "versio": "224.282",
+   "omistajan_pyynto": false
+  },
+  {
+   "teksti": "Riemukaaren kivi aidoksi kalkkikiveksi",
+   "versio": "224.281",
+   "omistajan_pyynto": false
   }
  ],
  "kesken": [
   {
-   "teksti": "Kehittäjätila: esittely ja Ohita-nappi"
+   "teksti": "Nostojen kamera-ajot selkeistä liikkeistä"
   },
   {
-   "teksti": "Lennon loppu pehmeämmäksi"
+   "teksti": "Aleksanteri III:n sillan päät kadun tasoon"
   },
   {
-   "teksti": "Sacré-Cœurin alta puut pois"
+   "teksti": "Sillat kaksikerroksisille rannoille"
   },
   {
-   "teksti": "Minikuvat kuvan yläpuolelle oikealle"
+   "teksti": "50 Pariisin kohdetta aukeaa paikan nostona"
+  },
+  {
+   "teksti": "Talojen julkisivut katukuvista (koe)"
+  },
+  {
+   "teksti": "Peli sujuvammaksi iPadilla"
   },
   {
    "teksti": "Nostojen sivun vieritys sujuvaksi"
   },
   {
-   "teksti": "Esittelyn kuvat tekstin sivuun"
-  },
-  {
-   "teksti": "Asennussivu päivittyy itsestään"
-  },
-  {
    "teksti": "Mac: nostopalkki korkeammaksi"
-  },
-  {
-   "teksti": "Riemukaaren kivipinta"
-  },
-  {
-   "teksti": "Aito maa ja tiepohja läheltä (koe)"
   },
   {
    "teksti": "Temple-torni nukkekotina"
   },
   {
    "teksti": "Grand Châtelet: katto ja portti"
-  },
-  {
-   "teksti": "Isoisän ja pulun tekstit Wieniin ym."
   },
   {
    "teksti": "Aarretehtävät viiteen kaupunkiin"
@@ -124,6 +155,27 @@
  ],
  "ei_aloitettu": [
   {
+   "teksti": "Nostojen kamera kohteen muodon mukaan"
+  },
+  {
+   "teksti": "Lähitalo ja sillan kaide vaihtuvat pehmeästi"
+  },
+  {
+   "teksti": "Rantaportaat kerran, oikeassa paikassa"
+  },
+  {
+   "teksti": "Talon napautus osuu seinästä ja kulmasta"
+  },
+  {
+   "teksti": "Pelin omat nostot ilman sumeaa taustaa"
+  },
+  {
+   "teksti": "Lento ja saapuminen kevyemmiksi"
+  },
+  {
+   "teksti": "Kaupungin piirto uusiksi"
+  },
+  {
    "teksti": "Grand Châtelet: kertojan kierros"
   },
   {
@@ -131,10 +183,7 @@
   },
   {
    "teksti": "Turun linna halkaistuna"
-  },
-  {
-   "teksti": "Autot kartalle läheltä"
   }
  ],
- "paivitetty": "16.11.2026, versio 224.197"
+ "paivitetty": "7.12.2026, versio 224.298"
 }

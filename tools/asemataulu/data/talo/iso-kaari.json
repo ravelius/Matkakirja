@@ -9,7 +9,7 @@
   },
   {
    "nimi": "Saapuminen sujuvaksi",
-   "tila": "työn alla",
+   "tila": "työn alla, tämän hetken painopiste: peli sujuvaksi",
    "kuvaus": "Tulo Pariisiin toimii joka kerta: kuva pysähtyy, kaupunki latautuu kokonaan, ja lento lähtee vasta valmiin kaupungin ylle."
   },
   {
@@ -19,7 +19,7 @@
   },
   {
    "nimi": "Kaupunki näyttää aidolta läheltä",
-   "tila": "työn alla, tämän hetken painopiste",
+   "tila": "työn alla",
    "kuvaus": "Maa, katumerkinnät, penkit ja liikennemerkit, talojen syvyys, valo ja sävyt sekä Seine rantamuureineen näyttävät oikeilta kävelijän silmin."
   },
   {
