@@ -6,7 +6,7 @@ SÄÄNNÖT:
 1. Unity ja Cesium omin laatoin. Selain ylläpidossa (media-ja-ampari). [R-6.3]
 2. Unity LTS:ään ilmestyessä, sitä ennen uusin beeta heti; App Storeen vain lopullisella, edellinen ketju säilyy. [R-6.3] [P-261122-45]
 3. Osa kerran yhteiseksi erityylisiin peleihin: tyyli asetuksista, ei kopiosta. Ero yhteiseen osaan. [P-261112-1] [R-2.201]
-4. Kaikki kirjaston kautta. Osien otsakkeet 7 tasoa; osa yhdellä haulla. Sitä ennen KIRJASTOT-rivi muutoksessa. Portti: kirjasto-portti.py. Pelin sisältö ja tekotapa: PELISSA-NYT.md, rivi/asia. [P-261129-24] [P-261112-1] [P-261129-8] [P-261129-9] [P-261129-11] [P-261129-13] [P-261129-14]
+4. Kaikki kirjaston kautta. Otsakkeet 7 tasoa; osa yhdellä haulla; ensin KIRJASTOT-rivi; portti kirjasto-portti.py. Pelin sisältö: pelissa/<osio>.md (pelissa --osa), rivi/asia. [P-261129-24] [P-261207-70] [P-261112-1] [P-261129-8] [P-261129-9] [P-261129-11] [P-261129-13] [P-261129-14]
 5. Tiedolla ja suureella yksi paikka ja yksi kirjoittaja; muut lukevat. [P-261112-18] [P-261111-3]
 6. Moduulilla yksi vastuu, kirjattu rajapinta ja hyväksymistesti; riippuvuus yhteen suuntaan: säännöt eivät tunne näkymää, näkymä piirtää tilan, sisältö dataa. [R-6.18] [P-261111-3]
 7. Asetukset osalle luonnissa; ei muuttuvia staattisia kytkimiä. Kuvaparin toinen haarassa tai testikomennolla; hylätty pois. [P-261112-20]
