@@ -429,6 +429,7 @@
 | Lähipuut vaihtuvat kaukopuiksi pehmeästi myös tiheässä puistossa | PÄÄLLÄ | Vaihtovyö rajatun piirin reunalla: PuukoneJako.RajattuVyo, KaupunkiPuu.shader _PuuKehaKartio | valo lehtisyvyys liuku 0\|1\|2, oletus 1 | 98da8482cc | NUI | puukone, lahikeha |
 | Latvusten raot lehtien värillä: ei mustaa kohtaa puun keskellä (myös iso iPad) | PÄÄLLÄ | umpitäytön rako saa lajin valosävyn tai lehtien keskivärin; KorttiSujuvuus.UmpiVari/UmpiRaonVari, KaupunkiPuu.shader, PuukoneYhteinen.hlsl | valo lehtisyvyys umpi 1\|0, oletus 1 | 456327c058 | NUI | puukone |
 | Puusto ohenee talon katon ympärillä pehmeästi | PÄÄLLÄ | 3 m:n kaistalla osuus 1 − d/3 pois, puun indeksistä (TaloPohjaRuudukko.ReunaltaPois, LaskeTalot) | – | a3c20a587e | NUI | puukone |
+| Puut yhtenä esityksenä laskussa ja kävellen | PÄÄLLÄ | Puukone ainoa 3D-puu, taso 3D-etäisyydestä, vaihto liukuu kaistalla; KartanElama.Puukone.cs, PuuEnnakko.cs | ui kartanelama puut yksi 0\|1, oletus 1 | 58cc967baa | NUI | puukone |
 
 ## Kävely ja kamera
 
