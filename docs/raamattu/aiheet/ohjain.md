@@ -12,7 +12,7 @@ SÄÄNNÖT:
 7. Kartan sauvat ovat Ohjain-napin takana ja palaavat sinne 10 s käyttämättöminä. Nappi näkyy, ei syki. Sauvat rauhalliset, eteen-taakse nopea; kulman säätö käänteinen ja hitaampi. [P-261113-19] [P-261122-8] [P-261122-16]
 8. Kävelyssä hidas sormiveto kääntää näkymää yksi yhteen: sormi pysyy kohteen päällä; vain nopea veto kiihdyttää. [P-261128-6] [P-261204-20]
 9. Kävely: alin noin 4/15 ruudusta on sauva: poikkeama alkupisteestä on suunta ja vauhti (ylös eteen, alas taakse, sivulle sivuttain), ja kävely jatkuu sormen nousuun asti; ei vieritä matkaa. Ylempi osa kääntää katsetta ja napautus kävelee kohtaan. Vedon aikana rajalla hento katkoviiva, vasemmalla teksti katse/kävely. [P-261202-2] [P-261130-12] [P-261130-15] [P-261201-11]
-10. iPad: nipistys lennosta kävelyyn, levitys takaisin lentoon, ilman kytkintä; kävelyssä ei muuta zoomia; Nouse jää. [P-261207-66] [P-261202-5]
+10. iPad: levitys lähimmästä lennosta kävelyyn, nipistys kävelystä lentoon, ilman kytkintä; kävelyssä ei muuta zoomia; Nouse jää. [P-261207-66] [P-261202-5]
 11. Kävelyssä pitkä veto kiihdyttää hölkän kovemmaksi tai juoksuksi; napautus vie nopealla juoksulla. [P-261203-9]
 12. Lennossa kahden sormen kierron keskipiste pysyy sormien välissä. [P-261203-16]
 13. Lennossa kallistus vasemman reunan viivasta (veto ylös/alas); kaksi sormea vain kierto, zoom, siirto. Katse ja veto: hienovarainen pehmennys vain alussa, ei kuminauhaa. [P-261204-8] [P-261204-20] Viiva ei ulotu yläpalkin kuvakkeeseen. [P-261204-37]
