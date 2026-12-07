@@ -9,7 +9,7 @@ SÄÄNNÖT:
 6. Koeversion löydös pysäyttää TestFlightin ulkoisen jaon; ulkoisilla pysyy edellinen käännös. [R-9.11]
 7. PT:n kuittaama junan kärki jaetaan asennussivulle. Pieni iPad vain kahteen rinnakkaiseen. [R-2.217] [R-9.11]
 8. Omistajan iPhonella ei ajeta, mitata eikä testata mitään; iPhone-kuvat Macilla iPhonen koossa. Iso iPad ajetaan vaakana, ellei kohde vaadi pystyä. [R-12.26] [R-9.11] [P-261117-51]
-9. Roolit eivät käännä itse: käännös- ja simuvuoro pyydetään Julkaisijalta, ja työ alkaa vasta NYT-viestistä. Juna menee ensin, kolmatta käännöslinjaa ei avata; jaettua käännösinfraa muutetaan vain omistajan luvalla. [R-10.4] [R-10.5] [P-261116-15] [P-261207-21] [P-261207-23]
+9. Roolit eivät käännä itse: käännös- ja simuvuoro pyydetään Julkaisijalta, ja työ alkaa vasta NYT-viestistä. Juna menee ensin, kolmatta käännöslinjaa ei avata; jaettua käännösinfraa muutetaan vain omistajan luvalla. [R-10.4] [R-10.5] [P-261116-15] [P-261207-21] [P-261207-23] [P-261207-24]
 10. Simulaattoreita on neljä yhteistä, vuorolukolla yksi rooli kerrallaan; uusia ei luoda. Rooli sammuttaa ajon jälkeen vain omansa. Isolla iPadilla oma lukko, yksi ajo kerrallaan. [R-12.17] [R-12.16]
 11. Ajot ovat äänettömiä eivätkä avaa ikkunoita omistajan näytölle; Macin oletusäänilaitetta ei vaihdeta. Ääntä tuottava oma ajo lopetetaan omalla PID:llä. [R-12.10] [R-12.13] [R-12.15]
 12. Ajot kuten testit 14; estävä portti päästää kuva-ajon vain viitteellä (kesken oleva koodi tai omistajan päätös) ja tilauksen vain RIVIllä: työlistan otsikko sanatarkasti tai muu. [P-261122-31] [P-261115-kaistat] [P-261116-14] [P-261117-62] [P-261117-63]
