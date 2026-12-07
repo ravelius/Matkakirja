@@ -4,7 +4,7 @@ TAVOITE: Omistaja saa linkistä uusimman toimivan, testaaja TF:stä kokonaisen; 
 
 SÄÄNNÖT:
 1. Yksi juna; keskeneräinen odottaa. [R-10.2]
-2. Junaan heti PALAUTUS OK -riviltä (junaportti); vain ristiriita, varaus tai käännösvirhe pysäyttää; kärki seis 60 min OK-paloin → junavahti HETI KK:lle [P-261207-65]. Näkyvä versioon tekijän rivillä; KK merkitsee erän vain iPad-ajosta; merkitsemätön pysäyttää linkin. [P-261125-9] [P-261111-6] [R-10.9] [P-261117-55] [P-261118-9] [P-261125-3] [P-261129-15]
+2. Junaan heti PALAUTUS OK -riviltä (junaportti); vain ristiriita, varaus, käännösvirhe seis; kärki seis 60 min OK-paloin → junavahti HETI KK:lle [P-261207-65]. Näkyvä versioon tekijän rivillä; KK merkitsee erän LUKIJAN iPad-luvusta [P-261207-67]; merkitsemätön estää linkin. [P-261125-9] [P-261111-6] [R-10.9] [P-261117-55] [P-261118-9] [P-261125-3] [P-261129-15]
 3. KK:n ehto vain kokeille ja kuvina näytettävälle, kirjanpitoon EHTO lähteineen; numero pois linkistä ennen näyttöä. [P-261112-5]
 4. Ennen linkkiä: käännös virheetön (testit 2), ei-tyhjä aloituskuva, sisältö, media palvelimella, Uutta-rivi. [P-261112-5] [P-261201-3]
 5. Linkistä rivi tekijälle, PT:lle; KK:lle, jos sen ehto tai omistajan asia. Omistajalle kerran/versio, vain sisältö. Asennussivu kokonaan läpi. [P-261112-5] [P-261117-110] [P-261129-32]
