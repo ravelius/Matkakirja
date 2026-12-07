@@ -16,7 +16,7 @@ SÄÄNNÖT:
 11. Käännöskansiossa 2 uusinta ja käytössä oleva appi; lokikansioon kuvat, konsoli, raportti, uusin appi. [R-12.19]
 12. Natiivikoodi GitHub-peiliin tunneittain, NAS:lle öisin; kuntotarkastus valvoo ikää. Ajastuksia muuttaa vain KK; tiedostoja ei siirretä linkeiksi. [P-261112-14]
 13. KK yhdistää koneajot (yksi/laite): KONETYÖ-rivi (laji, paino, arvio), raskaita yksi kerrallaan, kevyttä rinnalla; katsauksessa kone tyhjänä (min) ja ruuhkat. [P-261125-32] [P-261201-35]
-14. WindowServer-jumi: julkaisu ensin, sitten kaikki lepoon; omistaja käynnistää. [P-261207-18]
+14. WindowServer-jumi (ehkä VNC) voi korjaantua itse; käynnistys omistajan sanalla. [P-261207-19]
 
 EI VIKA:
 - Tilan nopea pudotus voi olla swap.
