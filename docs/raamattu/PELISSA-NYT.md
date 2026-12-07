@@ -143,6 +143,7 @@
 | Pariisissa ei kahta taloa samassa paikassa | KYTKIN | leivonta karsii päällekkäiset pohjat (paallekkaiset_pohjat.py tee_palat.py:n lisaa()-silmukan jälkeen), talopaketti v45 ämpärissä | osoitin v42 → v45 KK:n tai omistajan sanalla | 32644bda6c | KS | talojen-tyyliperheet |
 | Kaukaiset näkymättömät talot jäävät piirtämättä (kuva sama) | PÄÄLLÄ | lohko pois, kun lähin piste ≥ ulkosäde + 1 m ja varjopassi pois (TaloLohkot.cs r. 215, TaloUlkoKarsinta.cs) | talot.ulkokarsinta 0\|1, oletus 1 | d4f06f515d | VS | talojen-tyyliperheet |
 | Lähitalot ja sillan kaide tarkentuvat pehmeästi, eivät vaihdu kerralla | PÄÄLLÄ | vanha ja uusi verkko 0,35 s ristiin ruutukohinalla (MuodonVaihto.cs, OhjelmaKohde.shader) | hinta lahitalo-muotovaihto, oletus 1 | a98549f21e | NR | nahtavyysmallit |
+| Sillan kaide tarkentuu pehmeästi; lähitalo kerralla, kunnes mittaus sallii | PÄÄLLÄ kaide, POIS lähitalo | verkot 0,35 s ristiin ruutukohinalla; lähitalo vain joukon muuttuessa | liikkeet talo vaihto 1\|0 | 7bcd8352d5 | NR | nahtavyysmallit |
 
 ## Nähtävyydet
 
