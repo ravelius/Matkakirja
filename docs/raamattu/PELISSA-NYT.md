@@ -202,6 +202,7 @@
 | Nähtävyys pysyy nostossa samassa koossa kuin kartalla, kamera rajaa sen kokonaan | PÄÄLLÄ | ei kasvua; rajaus mallin omista mitoista NahtavyysRajaus.Etaisyys, korkean kohteen valo säilyy; UI/NahtavyysEsittely.cs, UI/Paisunta.cs | ui nähtävyysesittely napauta | db52ebc34d | NUI | nahtavyysalue |
 | Viisi kadonnutta Pariisin rakennusta vain koodimallina (Bastilji, Grand Châtelet, Galerie des Machines, Les Halles, Trocadéro), Tripo pois | PÄÄLLÄ | OhjelmaKohdePariisi*.cs, OhjelmaKohdeOsat{Linna,Rautahalli,Kaarisiipi}.cs; pariisi.json malli {} | aina koodi | 926841d4fa | NR | nahtavyysmallit |
 | Nähtävyyden alla vain kartan maa ja koodimallin omat puut; vanha pohjakuva pois, maa maastosta | PÄÄLLÄ | sääntö alueen tunnuksella (NahtavyysAlusta.cs), puut kaupungin tiedostosta, maa Cesiumista mallien jalasta | koodimallit ALUE 0 tai 1, oletus 1 | abcc822400 | NR | nahtavyysalue |
+| Nähtävyyksien pienet osat häviävät kaukaa liukuen | PÄÄLLÄ | 300–330 m:ssä alle 0,45 m:n kolmiot häivytetään ruutukohinalla, kauempana piirtämättä (OhjelmaKohteet.KevytPuolisko.cs) | MuodonVaihto.Paalla, oletus 1 | 645afff78a | NR | nahtavyysmallit |
 
 ## Sillat, rannat ja vesi
 
@@ -386,6 +387,7 @@
 | Koodiautojen näyttötaso ja paikan sääntö | PÄÄLLÄ | Lähin auto lajista riippumatta paikalle: valmis malli tai näyttötaso (sisus geometriana, lasi valmiiden aineella), ajavien keskiverkko paikkojen verran | – | 1fbcccb6fb | PK | autot, valmisautot |
 | Koodiautojen muotolinjat ja saumat | PÄÄLLÄ | Kyljessä kova olka- ja helmalinja (kortin linjat), ovien, konepellin ja takaluukun saumat urina, lokasuojan reunus; lähi- ja näyttötasolla, AutoRakentaja.cs UraVali/Linjoille | AutoTarkkuus.Urat, lähellä päällä | 14bb573531 | PK | autot |
 | Pysäköintikyljet kaupungin avoimesta aineistosta | PÄÄLLÄ | järjestys OSM-tagi → kaupungin aineisto → oletus; Pariisi Ville de Paris ODbL 7 784 kylkeä; pysakointilahde.py, katunauhat.py lähdebitti 8 | – | 0de1547eec | KS | katunauhat, autot |
+| Pysäköidyt ja ajavat autot valmiina jo laskeutuessa | PÄÄLLÄ | lähde ja pysäköidyt kaupungin latauksesta latausvuoron kautta, yksi autopolku, valmismallin LOD0/LOD1 25–28 m:n kaistalla seulalla (KartanElama.Maamerkinnat.cs, ValmisAutot.cs) | autot yksi 0\|1, oletus 1 | 37208258c1 | PK | autot |
 
 ## Puut ja kasvit
 
@@ -538,6 +540,7 @@
 | Kallistus vasemman reunan viivasta (veto ylös/alas), kahden sormen kallistus pois | PÄÄLLÄ | viiva 2 pt, peitto 0,45 → 0,12, vedossa 0,85; 0,20 °/pt | — | 5797e2cd0e | NUI | lento-ohjaus |
 | Saapumiskierroksen nähtävyydet ja koodimallit pysyvät valmiina koko kierroksen, myös kun alkulento alkaa korkealta | PÄÄLLÄ | pito ei riipu kameran etäisyydestä; OhjelmaKohteet.cs r. 3379, Nahtavyysalue.cs r. 2683 | – | 929c4ab2cf | NR | nahtavyysalue |
 | Isoisän kuva nousee luennan aikana päiväkirjan sivukuvasta ja palaa siihen ilman hyppyä | PÄÄLLÄ | alku ja loppu sivukuvan näkyvästä laatikosta, kuva peittävä koko ajan; SaapumisKuvat.IsoisanKuvaNousee, Ydin NousunLaatikko | – | be53b26f70 | NUI | kuvan-liike |
+| Nähtävyysmallit rakentuvat jo laskun aikana etäisyyden mukaan ja ovat valmiina kadulla | PÄÄLLÄ | ei lentotilaa: alku kohteiden tullessa lähelle, budjetti yhteisestä latausvuorosta (LuontiVuoroPaatos.cs KohteetLaskussa) | kohteet laskussa 0\|1, oletus 1 | 4b3eb1c789 | NR | nahtavyysmallit |
 
 ## Kartta
 
@@ -566,6 +569,7 @@
 | Selvitetyt kohteet aukeavat kuten paikan nosto (kyltti, malli, talo → sama kortti vierellä, hehku, kuva, jatko-osiot) | PÄÄLLÄ | NostotKartalla.AvaaTunnettu; Talossa rengas tai ≤ 30 m; Pariisi 48/50 | – | d1e3f2c615 | NUI | rakennus-napautus |
 | Talon voi napauttaa seinästä, katosta tai kulmasta: sama talo, sama hehku ja sama kortti | PÄÄLLÄ | tarkka säde talon muotoa vasten (TaloKatot.Sade), ruudukko varatienä; kortin piste talon vakiopisteestä | – | e8de7485e6 | NUI | rakennus-napautus |
 | Kaupunkien pisteet ja nimet rakentuvat pallon alussa nykimättä | PÄÄLLÄ | Erä seuraa mitattua ms/merkki-arviota ja ruudun budjettia (4 ms; enintään 8 ms, jos 90 ruutua ei muuten riitä); KaupunkiMerkit.cs Rakenna, LatausVuoroPaatos.EranKoko | – | 2aa3f16cc8 | PK | latausvuoro |
+| Nurmikko hoidettuna ruohikkona: korsikuvio pohjassa, matala tiheä ruoho, valmiina laskussa | PÄÄLLÄ | NurmiKuvio.hlsl maalle ja tupsuille, HoidettuNurmi-sääntö, ruoho latausvuoron kautta 3D-etäisyydestä | ui ruoho 1 (oletus 1) | 3eb6cbda7 | NUI | maa, latausvuoro |
 
 ## Käyttöliittymä
 
