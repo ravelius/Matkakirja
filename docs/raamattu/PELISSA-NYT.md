@@ -387,6 +387,7 @@
 | Koodiautojen näyttötaso ja paikan sääntö | PÄÄLLÄ | Lähin auto lajista riippumatta paikalle: valmis malli tai näyttötaso (sisus geometriana, lasi valmiiden aineella), ajavien keskiverkko paikkojen verran | – | 1fbcccb6fb | PK | autot, valmisautot |
 | Koodiautojen muotolinjat ja saumat | PÄÄLLÄ | Kyljessä kova olka- ja helmalinja (kortin linjat), ovien, konepellin ja takaluukun saumat urina, lokasuojan reunus; lähi- ja näyttötasolla, AutoRakentaja.cs UraVali/Linjoille | AutoTarkkuus.Urat, lähellä päällä | 14bb573531 | PK | autot |
 | Pysäköintikyljet kaupungin avoimesta aineistosta | PÄÄLLÄ | järjestys OSM-tagi → kaupungin aineisto → oletus; Pariisi Ville de Paris ODbL 7 784 kylkeä; pysakointilahde.py, katunauhat.py lähdebitti 8 | – | 0de1547eec | KS | katunauhat, autot |
+| Pysäköidyt ja ajavat autot valmiina jo laskeutuessa | PÄÄLLÄ | lähde ja pysäköidyt kaupungin latauksesta latausvuoron kautta, yksi autopolku, valmismallin LOD0/LOD1 25–28 m:n kaistalla seulalla (KartanElama.Maamerkinnat.cs, ValmisAutot.cs) | autot yksi 0\|1, oletus 1 | 37208258c1 | PK | autot |
 
 ## Puut ja kasvit
 
