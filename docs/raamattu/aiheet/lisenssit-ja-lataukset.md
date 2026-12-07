@@ -7,7 +7,7 @@ SÄÄNNÖT:
 2. Data (kartat, datalinssit) saa olla ODbL tai CC BY-SA, johdettu samalla lisenssillä; NC ei koskaan. ODbL-johdettu taulukko omana tiedostonaan lähteen ja lisenssin osoitteen kanssa; ennen jakelua omien laitteiden ulkopuolelle se tai tekotapa maksutta julkisesti, myös pelkkinä malleina. [R-2.120]
 3. Lisenssi luetaan lähteen rajapinnasta tai kuvauksesta, ei tunnisteesta; kuva katsotaan silmin. Uudelleenpakatusta alkuperäinen lähde; valmiin 3D-mallin lupa alkuperäiseltä mallisivulta ennen kokeilua. [R-11.1] [P-261107-1] [P-261201-28]
 4. Tekijä ja lisenssi näkyvät teoskortissa tai lähdeluettelossa, ei tehtävänäkymissä. BY(-SA)-aineistosta kirjataan tekijä, teos, lisenssi ja linkki; muokattu BY-SA-kuva samalla lisenssillä. [R-11.1] [R-11.5] [P-261113-13]
-5. Verkosta vain virallisista rajapinnoista tai robots.txt:n ja ehtojen sallimista poluista; robottitarkistuksia ei ohiteta; kielto pysäyttää haun, saatua ei käytetä. [R-2.183]
+5. Verkosta vain virallisista rajapinnoista tai robots.txt:n ja ehtojen sallimista poluista, ei ohitusta; kielto pysäyttää haun, saatua ei käytetä. [R-2.183]
 6. Wikimedian rajapinta peräkkäin, kuvaava tunniste ilman omistajan sähköpostia. Freesound vain rajapinnalla; ei Overpassia eikä OSM:n latauspalvelimia. [R-2.183]
 7. Pelin ämpäri ei ole jakelua: ostettu ja ladattu sisältö viedään sinne; lisenssistä katsotaan pelikäyttö (kaupallisuus, nimeäminen, tekoälykoulutuskielto). [R-11.4]
 8. Tilauskirjaston raakatiedostot NAS:lla, ämpärissä vain käsitellyt; peliin viemättömät poistetaan tilauksen päättyessä vain ehdosta. [R-5.20]
@@ -18,7 +18,7 @@ SÄÄNNÖT:
 13. Tekoälykuva (OpenAI) tai Tripo-malli saa näkyä pelin ulkopuolella merkittynä tekoälyn tekemäksi, omalla nimellä ja ihmisen katsomana; ei logoja eikä julkisia Tripo-gallerioita. Maksetun tilauksen malli jää omaksi. [P-261117-10]
 
 EI VIKA:
-- Wikimedian rajapintahaku, vaikka robots.txt kieltää /w/.
+- Wikimedian /w/-rajapinta ja Panoramax-kuvapalvelin (robots.txt 403). [P-261207-17]
 
 TEKOTAPA:
 - LAHTEET.md, vie-paketti.sh --kuiva.
