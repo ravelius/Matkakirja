@@ -1,6 +1,6 @@
 # AIHEET (generoitu: node tools/kirjaa.mjs; älä muokkaa käsin)
 
-Aiheita 62 / 60. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
+Aiheita 62 / 64. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
