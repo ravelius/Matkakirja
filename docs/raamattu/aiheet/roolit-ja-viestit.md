@@ -6,7 +6,7 @@ SÄÄNNÖT:
 1. Roolit (alueet vastuukartta.md): JU, NS, NUI, PK, KS, VS, LAV, SK, ÄÄ. SUUNNITTELU suunnittelee, jonottaa, ei toteuta. [P-261116-18] TARKASTAJA tarkistaa julkaisuerän: tekniset luvuista, näkyvät iPad-ajosta; ennen junaa vain nimetyn roolin. [P-261120-23] [P-261121-29] [P-261125-14] [R-7.4]
 2. Session nimi: Rooli (malli, taso); versaalilla vain PÄÄTOIMITTAJA, JOHTAJA (= KK) ja CHAT. Nimi pysyy nollauksessa ja mallinvaihdossa. Roolisessiot ylätasolla. [R-7.5] [P-261117-115] [P-261123-49]
 3. KK antaa tehtävän ja rajat; tehtävä = koko ominaisuus; vaiheet ja päätökset roolin (roolin-paatosvalta; harness-este, kuvaton tekninen: VALINTA). Oman vian tai kaatumisen rooli korjaa heti: palautus samaan tehtävään, KK:lle ILMOITUS; muiden löydöstä uusi tehtävä. KK:lle AINA KK:LLE -lista. Erimielisyys: KK ja PT. [P-261110-8] [P-261125-3] [P-261125-18] [P-261128-3]
-4. palautus.zsh; PALAUTUS OK: junaportti vie junaan. este: ohjelmalta rivi. Seuraava työ työlistasta kysymättä. KK:lle viesti vain, kun KK päättää tai toimii; kuittaus ILMOITUS-rivinä (kk-rivi.zsh); HETI vain omistajan pyyntö tai seisova pala. PT päättää levyn, koneen ja Codexin vuorot. [P-261116-22] [P-261120-23] [P-261125-3] [P-261125-8] [P-261128-33]
+4. palautus.zsh; PALAUTUS OK: junaportti vie junaan. este: ohjelmalta rivi. Seuraava työ työlistasta kysymättä. KK:lle vain päätettävä (kk-rivi.zsh), ei tiedoksi-rivejä; seurannat PT:lle; HETI vain omistajan pyyntö tai seisova pala. PT päättää levyn, koneen ja Codexin vuorot. [P-261116-22] [P-261120-23] [P-261125-3] [P-261125-8] [P-261128-33] [P-261207-28]
 5. Viesti PT:lle ≤ 3 riviä, raportti repoon. [R-7.24] [P-261023-2]
 6. Tulos komennolla tiedostoon; viesti vain herätettävälle. [P-261125-3]
 7. Löydöksestä numero, tila, commit, kuvan polku. [R-7.24]
@@ -25,4 +25,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Kierros: Matkakirja-posti/KIERROS.md.
-- jonovahti.py: avoimia 0 → KK HETI; jouten > 10 min → roolille.
+- jonovahti.py: avoimia 0 → PT; jouten > 10 min → roolille.
