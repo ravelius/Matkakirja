@@ -558,6 +558,7 @@
 | Kartan sormiohjaus: kohta sormen alla, pehmeä liuku, kallistus kahdella sormella | PÄÄLLÄ | Veto ilman kattoa, raja 8°, liuku τ 0,35 s; PalloKierto.AnkkuroiVetoAlusta, KameraEleet.Paata | kartta.Ele.LiukuAikaS 0,35 | 0d5ef4b2bd | PK | lento-ohjaus |
 | Lähin zoom 150 m, lento talon läpi, talo himmenee | PÄÄLLÄ | KameranRajat.PelaajanLahinLeveysM/PelaajanMaaRakoM, väistö vain ajossa, TaloPiilo.cs + TaloKerros.shader | – | 0d5ef4b2bd | PK | kamera |
 | Kallistusviiva vasemmassa reunassa | POIS | Korvattu kahden sormen kallistuksella (P-261206-12) | – | 0d5ef4b2bd | PK | – |
+| Pulua voi painaa avoimen noston aikana | PÄÄLLÄ | Pulun kerros noston kortin päälle ikkunan ollessa kiinni, painallus ei sulje noston korttia (PulunNostot.cs, UiNakymat.cs, Nostokortti.cs, KameraTappi.cs) | – | 5890d10bd3 | NUI | pulun-kysymykset |
 
 ## Käyttöliittymä
 
