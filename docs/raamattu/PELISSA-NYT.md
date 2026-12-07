@@ -429,6 +429,7 @@
 | Lähipuut vaihtuvat kaukopuiksi pehmeästi myös tiheässä puistossa | PÄÄLLÄ | Vaihtovyö rajatun piirin reunalla: PuukoneJako.RajattuVyo, KaupunkiPuu.shader _PuuKehaKartio | valo lehtisyvyys liuku 0\|1\|2, oletus 1 | 98da8482cc | NUI | puukone, lahikeha |
 | Latvusten raot lehtien värillä: ei mustaa kohtaa puun keskellä (myös iso iPad) | PÄÄLLÄ | umpitäytön rako saa lajin valosävyn tai lehtien keskivärin; KorttiSujuvuus.UmpiVari/UmpiRaonVari, KaupunkiPuu.shader, PuukoneYhteinen.hlsl | valo lehtisyvyys umpi 1\|0, oletus 1 | 456327c058 | NUI | puukone |
 | Puusto ohenee talon katon ympärillä pehmeästi | PÄÄLLÄ | 3 m:n kaistalla osuus 1 − d/3 pois, puun indeksistä (TaloPohjaRuudukko.ReunaltaPois, LaskeTalot) | – | a3c20a587e | NUI | puukone |
+| Puut yhtenä esityksenä laskussa ja kävellen | PÄÄLLÄ | Puukone ainoa 3D-puu, taso 3D-etäisyydestä, vaihto liukuu kaistalla; KartanElama.Puukone.cs, PuuEnnakko.cs | ui kartanelama puut yksi 0\|1, oletus 1 | 58cc967baa | NUI | puukone |
 
 ## Kävely ja kamera
 
@@ -570,6 +571,7 @@
 | Talon voi napauttaa seinästä, katosta tai kulmasta: sama talo, sama hehku ja sama kortti | PÄÄLLÄ | tarkka säde talon muotoa vasten (TaloKatot.Sade), ruudukko varatienä; kortin piste talon vakiopisteestä | – | e8de7485e6 | NUI | rakennus-napautus |
 | Kaupunkien pisteet ja nimet rakentuvat pallon alussa nykimättä | PÄÄLLÄ | Erä seuraa mitattua ms/merkki-arviota ja ruudun budjettia (4 ms; enintään 8 ms, jos 90 ruutua ei muuten riitä); KaupunkiMerkit.cs Rakenna, LatausVuoroPaatos.EranKoko | – | 2aa3f16cc8 | PK | latausvuoro |
 | Nurmikko hoidettuna ruohikkona: korsikuvio pohjassa, matala tiheä ruoho, valmiina laskussa | PÄÄLLÄ | NurmiKuvio.hlsl maalle ja tupsuille, HoidettuNurmi-sääntö, ruoho latausvuoron kautta 3D-etäisyydestä | ui ruoho 1 (oletus 1) | 3eb6cbda7 | NUI | maa, latausvuoro |
+| Napautettu talo, kirkko, asema tai iso talo korostuu ehjällä musteviivalla katon reunassa; kartta liukuu kortin tieltä | PÄÄLLÄ | rengas talopalasta tai merkistä, kulmaliitos KohdeHehkussa, Liikepohja.Liuku; UI/KohdeViiva.cs | – | 177a4f8aa9 | NUI | kohdeviiva |
 
 ## Käyttöliittymä
 
