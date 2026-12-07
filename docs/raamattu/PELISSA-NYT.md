@@ -62,6 +62,7 @@
 | Sää vain nostossa: Tuileries'n rauniot pilvisenä, paluu sanassa "nyt" | PÄÄLLÄ | kohde saa:TILA → Saatila.PyydaTunnelma; peli PeliSaa ilman LIVEä | tuileries.json | b2a6a00cc8 | NS | saan-markyys |
 | Rae näytön tarkkuudella ja soikea reunakevennys | KYTKIN | rae ja reunapehmennys kävelyn suurennuksen jälkeisessä piirrossa (pistesuoto tai terävöinti), rakeen tekseli näytön kuvapisteestä | kuva.rae 0, kuva.reunakevennys 0 | 72d135bf99 | VS | nayton-rae |
 | Hehku ja halaatio lennossa ja kävellen samat | PÄÄLLÄ | KarttaFilmin passiin hehku 0,15 ja halaatio 0,2 efektitaulusta molemmissa tiloissa; kävellen URP:n hehku ja vinjetti 0 (Kartta/Resources/kuva-efektit.json, Valopohja.cs) | kuva.efektit.vanha 0\|1, oletus 0 | 5de4510e7c | VS | kaupungin-valo |
+| Kaupungin yllä liikkeessä koko kuva pehmenee, pysähtyessä tarkentuu | PÄÄLLÄ | liike 0,75 (V2), pysähdys: pehmeä→tarkka häivytys (V3); PiirtokokoVahti.cs, ElavaKerros.cs r. 281 | kuva.yksisaanto, oletus 1 | 215d94aaf5 | NS | piirtokoko |
 
 ## Maa ja kadun pinta
 
