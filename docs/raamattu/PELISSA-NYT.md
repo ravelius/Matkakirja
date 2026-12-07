@@ -264,6 +264,7 @@
 | Vesi yhtenä pintana läheltä horisonttiin | PÄÄLLÄ | kaukovesi on lähiveden tasainen raja-arvo samasta pohjasta ja taivaasta (EmaVesiTasainen, EmaKaukoPinta; ElavaMaa.hlsl), karttakuvan vesiväri avaimena; lennossa kartan vesi | – | b73eddae29 | VS | maa |
 | Siltojen kaide ja ohut kansi tyypistä | PÄÄLLÄ | tyypit.json → arkki → KaideArkista ja lyhty → Kaluste.SiltaLyhtyModerni/Pylvas (TyypinLyhdyt); PalkinKorkeus arkin kyljestä | – | c390532fd6 | LAV | sillat |
 | Aleksanteri III:n sillan päät kadun tasossa: ei korotettua laattaa eikä pystykylkiä, kärki ylemmän rantakadun reunakivessä | PÄÄLLÄ | pää 12 m ohuin reunoin ja alapinnoin (Rakentaja.OhutPaa), lasku kärkeen PaLaskuM, kortin karki_a/b; OhjelmaKohdeGeometria.cs PaPaa | – | 396512c126 | NR | sillat |
+| Siltojen oma varjo vedessä päättyy sillan päähän | PÄÄLLÄ | kova varjo kannen vesiosalle, kärjen siirto leikattu vesiosan päihin (KovaVarjoGeometria.PaanVara) | – | 80225a3d22 | LAV | sillat |
 
 ## Kalusteet, kilvet ja liikkeet
 
