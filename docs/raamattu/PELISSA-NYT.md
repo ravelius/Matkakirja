@@ -199,6 +199,7 @@
 | Louvren pyramidit ja altaat omana osana: kohtaus upottaa ne, Tuileries-raunioon tumma lattia | KYTKIN | LouvrePyramidit-verkko (altaat mukana), OhjelmaKohdeUpotus.cs, OhjelmaKohdePariisiTuileriesLattia.cs | pyramidi-upotus 0..1, tuileries-lattia 0\|1, oletus 0 | e600a7798a | NR | kadonnut-ihme |
 | Nähtävyys pysyy nostossa samassa koossa kuin kartalla, kamera rajaa sen kokonaan | PÄÄLLÄ | ei kasvua; rajaus mallin omista mitoista NahtavyysRajaus.Etaisyys, korkean kohteen valo säilyy; UI/NahtavyysEsittely.cs, UI/Paisunta.cs | ui nähtävyysesittely napauta | db52ebc34d | NUI | nahtavyysalue |
 | Viisi kadonnutta Pariisin rakennusta vain koodimallina (Bastilji, Grand Châtelet, Galerie des Machines, Les Halles, Trocadéro), Tripo pois | PÄÄLLÄ | OhjelmaKohdePariisi*.cs, OhjelmaKohdeOsat{Linna,Rautahalli,Kaarisiipi}.cs; pariisi.json malli {} | aina koodi | 926841d4fa | NR | nahtavyysmallit |
+| Nähtävyyden alla vain kartan maa ja koodimallin omat puut; vanha pohjakuva pois, maa maastosta | PÄÄLLÄ | sääntö alueen tunnuksella (NahtavyysAlusta.cs), puut kaupungin tiedostosta, maa Cesiumista mallien jalasta | koodimallit ALUE 0 tai 1, oletus 1 | abcc822400 | NR | nahtavyysalue |
 
 ## Sillat, rannat ja vesi
 
@@ -480,6 +481,7 @@
 | Yläosan sormiveto kääntää katsetta kuin sauva, ei jälkiliukua | PÄÄLLÄ | 90 °/s, 60 °/s; jousi 0,03 s, kamera 0,036 s (KatsePehmeysSaato.cs) | kuva kavely.katsepehmeys 3 | fbbd2fe32c | NUI | lento-ohjaus |
 | Noston kamera ei käänny alkulentoa nopeammin eikä jakson loppu hyppää | PÄÄLLÄ | Siirtymä pitenee, kunnes vauhti mahtuu kattoon (40 °/s); ylös katsova loppu laskeutuu 85°:een; KohtausKamera.cs Venyta | – | 1403cc72a5 | PK | kamera |
 | Lennon veto ja liuku yhdenmukaisia, kallistusviiva lyhyt yläpalkin alla | PÄÄLLÄ | veto ≤ 1,5 × sormi, liuku ≤ 1,5 ruutua; Panorointi.cs, Kallistusviiva.cs | ohjain.json kartta.Ele, kartta.Viiva | 8cba0e2283 | NUI | lento-ohjaus |
+| Kävellen pääsee kalusteiden, puiden ja aitojen läpi; vain vesi ja talon seinä pysäyttävät | PÄÄLLÄ | Pelaajan yksi sääntö PelaajaEste (talo, koodimalli, vesi), kulkijoilla omat esteet; KulkuKartta.cs | – | c5fec2e5e0 | PK | kävely |
 
 ## Lento ja saapuminen
 
