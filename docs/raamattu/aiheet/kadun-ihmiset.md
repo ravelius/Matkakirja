@@ -1,4 +1,4 @@
-# kadun-ihmiset · vastuu NUI · tarkistettu 29.11.2026
+# kadun-ihmiset · vastuu NUI · tarkistettu 7.12.2026
 
 TAVOITE: Kaupungin kadulla kulkevat ihmiset näyttävät oikeilta ihmisiltä oikeassa valossa (siirretty kortista valo-ja-materiaalit 27.11., säännöt ennallaan).
 
@@ -13,6 +13,7 @@ SÄÄNNÖT:
 8. Kahvilan edustan pöydissä istuu ihmisiä, mutta yksi pöytä on aina vapaana, jotta Pulu voi lentää siihen. Pöydillä ja tuoleilla on varjot. [P-261130-10]
 9. Ihmistä ei näytetä väärin: liikkuva ihminen ilman jalkojen liikettä ei piirry millään laitetasolla; kevennys karsii ihmisen ennemmin kokonaan pois. [P-261201-12]
 10. Ihmiset eivät synny eivätkä häviä ruudulla: tulo ja poistuminen vain kuvan ulkopuolella tai peitossa, kaikilla laitteilla, myös kävellessä ja liikkuessa; omistaja näki yhä tyhjästä ilmestyviä (versio 282). [P-261201-10] [P-261202-6]
+11. Junat Pariisiin (R1) aloitetaan nyt, suoraan päälle ilman kytkintä: yksi juna, ääni ei vielä. [P-261207-68]
 
 EI VIKA:
 - Ei vielä merkittyjä.
