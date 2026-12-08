@@ -28,3 +28,4 @@
 | Kulunut katu: vanhan asfaltin laikut, halkeamat, painanteet, reunojen lika ja purukumi | KYTKIN | laskettu ElavaMaa.hlsl EmaKulunut (_maaPinnat.w), peili Kartta/MaaKuluma.cs; vain pinnat-kaupungit (Pariisi), laatutaso 1 pois | kuva maa.kuluma 0–1, oletus 0 | 20c28b051f | VS | maa |
 | Jälkien väri ja häive varjostimessa | TYÖN ALLA | jälkiruudut 14–17 häipyvät 45–60 m:ssä keskipeittoonsa, lehdet omalla värillään 7; KS:n MP2 (f4443a1994) junaan ensin | – | 9299727f5a | VS | maa |
 | Isot jäljet maamerkkeinä | TYÖN ALLA | halkeama, verkko, tahra, lehdet Pariisissa; kortti maan-pienet-merkit.json "jaljet" oletus 0; häive keskiarvoon varjostimessa (VS 9299727f5) | – | 69acef3b21 | KS | maa |
+| Lika seinän juuressa ja kulunut kaista jalkakäytävän keskellä | KYTKIN | seinäkenttä talopaketin seinistä (SeinaKentta), sääntö MaaKuluma | kuva maa.seina 0–1, oletus 0 | 7e7b864746 | VS | maa |
