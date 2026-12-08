@@ -2,7 +2,7 @@
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
-| Kävele-nappi laskee kävelemään ja Lentoon-nappi nostaa takaisin (Pariisi) | PÄÄLLÄ | Vierailu maan pinnalla: kamera laskee kattojen yli kävelijän silmään; Kartta/PalloKierto.Kavely.cs r. 1–9, Linssit/Ydin/Kavely/Vierailu.cs | – | 224.240 | PK, NUI | kävely, kamera |
+| Kävele-nappi laskee kävelemään ja Lentoon-nappi nostaa takaisin (Pariisi) | PÄÄLLÄ | Napit samaa liukua kuin nipistys, ei odotusta; Kartta/PalloKierto.Kavele.cs, Linssit/Ydin/Kavely/Vierailu.cs | – | 390310e9dc | PK, NUI | kävely, kamera |
 | Kävele-nappi harmaa, jos 40 m:n sisällä ei ole kuljettavaa maata | PÄÄLLÄ | Esitarkistus taustalla, kun katsepiste on levossa; Kartta/PalloKierto.Kavele.cs r. 1–10 | Lahikeha.Koe oletus true (Linssit/Ydin/Lahikeha/Lahikeha.cs r. 37) | TARKISTAMATTA | PK | kävely |
 | Laskupaikan valinta napauttamalla karttaa: kamera lähestyy ja laskee 4–7 s:ssa | PÄÄLLÄ | Napautus → maan piste → merkki; estetty → lähin kuljettava 150 m:n sisällä, muuten harmaa merkki; PalloKierto.Kavele.cs r. 15–25 | – | TARKISTAMATTA (peruuttamaton lähtö 224.260) | PK, NUI | kävely, kamera |
 | Esittelylennon jälkeen lasku kävelemään Tuileries'n kadonneen palatsin eteen avoimelle hiekalle | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.241; hiekalle 224.242 | NS, PK | kävely |

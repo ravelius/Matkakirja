@@ -55,3 +55,4 @@
 | Talot vaihtavat tarkkuutta silmän korkeuden mukaan liukuen | KYTKIN | silmän korkeus → Aurinko.MaassaPaino 3–10 m, TaloEtaisyys.cs Matalalla ja LentoPaino | laatutasot-kaupunki.json talot.tilaton 0\|1, oletus 0 | 3efbd914d7 | LAV | lahikeha |
 | Kevyt pinta liikkeessä, talot | KYTKIN | liikekevennys.talopinta (oletus 0): talojen pikseli × 2^portti, ikkunaruutu keskivärinä, aineen normaali ja kiilto liukuen; kohteiden kiilto keskisävyyn | – | b264999706 | VS | luukut |
 | Kävellessä talot enintään 1,7 km:n päässä, ruutu ei nyi | PÄÄLLÄ | lennossa säde kasvaa muistin mukaan 4 km:iin, kävellen katto 1700 m, reuna laskee 150 m/s (TaloAlue.KattoTilassa) | – | 0eaf518dfa | PK | muistin-siivous |
+| Isojen talojen katot (≥ 1000 m²): mansardi ja aumakatto myös mutkikkaissa pohjissa | PÄÄLLÄ seuraavassa talopaistossa | katot.py alarinne_korjaa: sisärengas yksinkertaistetusta pohjasta, porrastettu syvyys | – | bc12a85239 | KS | talojen-tyyliperheet |
