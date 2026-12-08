@@ -30,3 +30,4 @@
 | Isot jäljet maamerkkeinä | TYÖN ALLA | halkeama, verkko, tahra, lehdet Pariisissa; kortti maan-pienet-merkit.json "jaljet" oletus 0; häive keskiarvoon varjostimessa (VS 9299727f5) | – | 69acef3b21 | KS | maa |
 | Lika seinän juuressa ja kulunut kaista jalkakäytävän keskellä | KYTKIN | seinäkenttä talopaketin seinistä (SeinaKentta), sääntö MaaKuluma | kuva maa.seina 0–1, oletus 0 | 7e7b864746 | VS | maa |
 | Reunakivi laskee suojatien suulla ajoradan tasoon | PÄÄLLÄ | kylki madaltuu suojatiellä ja nousee 1,5 m:n luiskana, vain kävellen (ElavaMaa.hlsl r. 591, ElavaMaa.cs r. 468) | ei kytkintä | 58ebad5576 | KS | maa, sijoittelu |
+| Raiteet maassa: kaksi kiskoa ja pölkyt, raitiotiellä vain kiskot (Pariisi) | PÄÄLLÄ | maan tason OSM-raiteet maakannet-KAUPUNKI.json:sta; Maamerkinnat Kisko ja Polkky, häive 45–60 m, pölkyt 130 m:n säteellä (Maamerkinnat.cs r. 638) | – | a038df1aa5 | KS | maa |
