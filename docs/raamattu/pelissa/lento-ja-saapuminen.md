@@ -56,3 +56,4 @@
 | Pariisiin laskeutuminen ja kadulle tulo sujuvammin | PÄÄLLÄ | joki alas -muurin seinähaku taustasäikeessä (KulkuPinnatKS.cs Seinasta, OhjelmaKohdeRantaPortaat.cs SeinaHaku.MuuriJaPystyTaustalla) | ei kytkintä | 3fafa18ac8 | NS | ruudun-hinta |
 | Lähestymislento on tasainen, ja intro tulee heti lennon perään | PÄÄLLÄ | lentopito lähdöstä kuvien peittoon: laattapalvelin pitää uudet pyynnöt, elävä kohde kuvien alla (AloituslennonRauha.LentoPitaa) | – | 2d581d7d1e | NS | elava-laattapiirto |
 | Kaupunkien kartta piirtyy sujuvammin ja tarkentuu nopeammin | PÄÄLLÄ | kaikkien 315 kaupungin paketit tyyliä e27 (z11-15, z16, z17), laite saa palat 11–17 paketista; vartija ValmisPakettiTyyliTestit | – | 52b3f69988 | NS | elava-laattapiirto |
+| Kamera luennan aikana | PÄÄLLÄ | hidas kehä AjaKiertaen, jatkuu ohjaukseen | ei kytkintä | 9d24d96854 | PK | kamera |
