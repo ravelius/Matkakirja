@@ -10,3 +10,4 @@
 - 27.11.2026 roolin-paatosvalta "Roolin päätösvalta": KK 27.11. 16.52: roolit-ja-viestit 3,0/3 kt; kohdan 3 säännöt (rooli päättää itse, lisäajot, uusinta-ajot, ipad-haara) omaan korttiin (vastuu KK), sisältö sanatarkasti.
 - 3.12.2026 tarinan-kuvat "Tarinan kuvat": KK:N PÄÄTÖS 3.12. 14.12: kuvien liike ja koko näytöllä (P-261203-15); isoisa-ja-tarina ja noston-kuvat täynnä
 - 8.12.2026 intro "Intro": KK:N PÄÄTÖS 8.12. 16.23: saapuminen-ja-intro täynnä (P-261208-28 ei mahdu tiivistäen) → säännöt 7, 8, 11, 12 omaan korttiin; vastuu NUI.
+- 8.12.2026 saatimet "Säätimet ja kytkimet": tyolista-ja-karjet täynnä (3065/3072 t), P-261208-33 ei mahdu sanoja tiivistäen (KK 16.23: jaa kahtia) → sääntö 16 (säätimet, P-261208-4/6/9/29/31/32/33) omaan korttiin; vastuu KK.
