@@ -10,7 +10,7 @@ SÄÄNNÖT:
 5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. [R-7.49] [P-261125-28] Nyt etunenässä: kartan kevennys, lennon ja kävelyn yhdistäminen, varjot kaikelle. [P-261207-76] Kesken oleva näkyvä loppuun; ei uutta grafiikkaa, kunnes peli pyörii. [P-261201-32] EO-jono ja grafiikkajärjestys: työlistan rivi.
 6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200]
 7. Rivi valmis, kun työ on asennettavissa versiossa; versio riville, KK tarkistaa. [P-261110-9] [P-261129-38]
-8. Valmiin, estyneen tai ajoa odottavan työn jälkeen heti seuraava rivi. Tyhjästä jonosta rivi KK:lle heti; roolilla aina kaksi työtä, KK tarkistaa; iso tai estävä vika heti väliin. [R-7.40] [P-261114-12] [P-261207-56] [P-261204-30] [P-261208-12] [P-261208-13]
+8. Valmiin, estyneen tai ajoa odottavan työn jälkeen heti seuraava rivi. Tyhjästä jonosta rivi KK:lle heti; kaikki sessiot hereillä, työ 5 tekijälle tärkeysjärjestyksessä (KK 4–6 kulutuksen mukaan; ei JU, Tarkastaja, KK, PT), niillä kaksi työtä; iso tai estävä vika heti väliin. [R-7.40] [P-261114-12] [P-261207-56] [P-261204-30] [P-261208-12] [P-261208-13] [P-261208-15]
 9. Yö kuten päivä (työ, jako, ajot, julkaisut); yöllä ei viestiä omistajalle. Tehdyt suljetaan, päätettävät KK:lle. [R-7.46] [P-261201-35]
 10. Omistajan myöhemmäksi ajoittamaa ei aikaisteta. [R-7.46]
 11. Asemataulu jäädytetty omistajan sanaan asti; tilannekuva KK:lta. [R-7.39]
