@@ -39,3 +39,4 @@
 | Kevyt varjo kadun ihmisille, jotka eivät mahdu tarkan varjon kattoon | KYTKIN | L2-muoto instanssikutsulla, vaihto tarkkaan liukuen 0,6 s, alle 25 m (KartanElama.Kulkijat.cs) | varjot.kevyt, oletus 0 | 5d6f01e4d9 | VS | kaupungin-valo |
 | Kartan ihmisten varjo kadulla, laikku häipyy sen alta | KYTKIN | instanssiprojektio KulkijaVarjo.shaderilla, jalat liikkuvat (ElavaJalka.hlsl), alle 25 m | varjot.kartanihmiset, varjot.laikku, oletus 0 | 5d6f01e4d9 | VS | kaupungin-valo |
 | Ohi ajavien autojen varjo kadulla | KYTKIN | kootun kaukoverkon instanssiprojektio, täysi 25 m:iin, häipyy 30 m:iin, enintään 8 tai 12 autoa (KartanElama.Autot.cs) | varjot.autot, oletus 0 | 5d6f01e4d9 | VS | kaupungin-valo |
+| Varjot vedessä: talot, sillat, puut ja alukset Seinellä | PÄÄLLÄ | vesi lukee kadun varjokartan (KatuVarjo.hlsl KatuVarjoVesi*); sillat ja alukset omina lajeina, tasot 2–3 kävellen | – | 6c458ec353 | VS | kaupungin-valo |
