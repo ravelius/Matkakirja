@@ -66,4 +66,4 @@ Aiheita 63 / 64. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | tarinan-kuvat | Tarinan kuvat | NUI | 2.5 kt | 6.12.2026 |
 | levyn-siivous | Levyn siivous | PT | 1.6 kt | 7.12.2026 |
 | iphonen-asettelu | iPhonen asettelu | NUI | 0.9 kt | 7.12.2026 |
-| intro | Intro | NUI | – | – |
+| intro | Intro | NUI | 0.9 kt | 8.12.2026 |
