@@ -16,7 +16,7 @@
 | Seine virtaa kadun alapuolella kivimuurien välissä | PÄÄLLÄ | joki alas: maa laskee uomaan (JokiAlas.hlsl), oletus 1 kun kaupungin kortissa rannat.joki_alas (JokiAlas.cs r. 1–5 ja 228–240) | joki alas 0\|1, oletus 1 | 224.258 | KS, NS | rannat |
 | Rantamuuri ja alalaituri | PÄÄLLÄ | yhteinen rakentaja RantaMuuri striimikartan vesikentästä, mitat arkista ranta-muuri-kivi-pysty (JokiAlasMuuri.cs r. 1–3) | joki alas | 224.258 | KS, LAV | rannat |
 | Rintamuuri ylärannalla, aukot rantaportaille | PÄÄLLÄ | JokiAlasRintamuuri.cs r. 1–3 (RantaRintamuuri, arkki ranta-rintamuuri-kivi) | joki alas | 224.261 | KS | rannat |
-| Rantaportaat kadulta laiturille | PÄÄLLÄ | OhjelmaKohdeRantaPortaat.cs | joki alas | 224.258, 224.260 | KS | rannat |
+| Rantaportaat kadulta laiturille | PÄÄLLÄ | OhjelmaKohdeRantaPortaat.cs; kortin paikat (117) laiturilla, muurin tarkka viiva; porraskatu ei piirrä samaa porrasta (joki alas) | joki alas | 224.258, 224.260, dcd6727cea | KS, LAV | rannat |
 | Alalaiturien kiveys, reunakivirivi, kivipollarit ja kiinnitysrenkaat | PÄÄLLÄ | JokiAlasLaituri.cs lukee arkit ranta-laituri-reunakivi, -kiinnitysrengas (pyöreä levy, tappi, silmukka), -pollari-kivi | joki alas | 879f6e778c | KS, LAV | rannat |
 | Puurivi alalaiturilla muurin edessä | PÄÄLLÄ | KartanElama.Puut.cs r. 661 RANTAPUUT joki alas; latvus ei sillan kannen yli (RantaPuutHaku.LatvusSillalla) | joki alas | 893eb99a1d | KS | rannat |
 | Laiturin hiekkakaista | PÄÄLLÄ | TARKISTAMATTA (versiorivi) | joki alas | 224.260 | KS | rannat |
