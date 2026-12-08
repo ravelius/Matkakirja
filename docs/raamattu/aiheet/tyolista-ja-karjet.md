@@ -18,7 +18,7 @@ SÄÄNNÖT:
 13. Vahdit ja ajastukset tools/kunto/VAHDIT.md:ssä; lopetettu pois heti. [R-7.41]
 14. Asennussivun osiot väkäsen takana; Iso kaari Jonossa-otsikon alla. [P-261123-68]
 15. Koko ominaisuus yhtenä tehtävänä pelissä näkyvään asti: ei esityö-, arkki- eikä kytkentäpaloja. Osaa ei hiota ennen oikeaa näköä; varaus siirretään. [P-261129-18]
-16. Kaikki säätimet ja kytkimet pois seuraavasta versiosta; arvot omistajan hyväksymästä ehdotuslistasta (laattanopeus 2; korkeussaanto, kavely.piirtokoko päällä); sitten yksi kerrallaan. Hylätty koe pois koodista. [P-261208-29][P-261208-31][P-261208-4][P-261208-6][P-261208-9]
+16. Kaikki säätimet ja kytkimet pois seuraavasta versiosta; arvot hyväksytystä listasta (laattanopeus 2; korkeussaanto, kavely.piirtokoko päällä); sitten yksi kerrallaan. Hylätty koe pois koodista. [P-261208-29][P-261208-31][P-261208-32][P-261208-4][P-261208-6][P-261208-9]
 
 EI VIKA:
 - Kärjen ulkopuolinen odottaa.
