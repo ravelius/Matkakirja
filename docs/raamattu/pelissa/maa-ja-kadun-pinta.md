@@ -29,3 +29,4 @@
 | Jälkien väri ja häive varjostimessa | TYÖN ALLA | jälkiruudut 14–17 häipyvät 45–60 m:ssä keskipeittoonsa, lehdet omalla värillään 7; KS:n MP2 (f4443a1994) junaan ensin | – | 9299727f5a | VS | maa |
 | Isot jäljet maamerkkeinä | TYÖN ALLA | halkeama, verkko, tahra, lehdet Pariisissa; kortti maan-pienet-merkit.json "jaljet" oletus 0; häive keskiarvoon varjostimessa (VS 9299727f5) | – | 69acef3b21 | KS | maa |
 | Lika seinän juuressa ja kulunut kaista jalkakäytävän keskellä | KYTKIN | seinäkenttä talopaketin seinistä (SeinaKentta), sääntö MaaKuluma | kuva maa.seina 0–1, oletus 0 | 7e7b864746 | VS | maa |
+| Reunakivi laskee suojatien suulla ajoradan tasoon | PÄÄLLÄ | kylki madaltuu suojatiellä ja nousee 1,5 m:n luiskana, vain kävellen (ElavaMaa.hlsl r. 591, ElavaMaa.cs r. 468) | ei kytkintä | 58ebad5576 | KS | maa, sijoittelu |
