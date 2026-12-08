@@ -61,3 +61,4 @@
 | Kyltit, merkit ja kohdelappu silmän korkeudesta | PÄÄLLÄ | LahiSilma.Paino (kaista 20–60 m) kierron silmästä; kyltit KylttiSaanto.Painolla, merkit ja kapea palkki Pinnaus.Maassa SilmaPaino, esilataus kameran vauhdista | ei kytkintä | 8deaec8f02 | NUI | lahikeha |
 | Nipistys kaupungin yltä kadulle ja kävely samasta asennosta | PÄÄLLÄ | liuku silmän korkeuteen, lähikehä alkaa laskussa alle 30 m, alle 3 m kävely; tarkat puut ennakoidaan laskussa; PalloKierto.Lahikeha.cs | – | e475e5fcd | PK | lahikeha |
 | Levitys lähimmästä lennosta vie kävelyyn, nipistys kävellessä lentoon | PÄÄLLÄ | Ele kutsuu Kävele- ja Lentoon-nappien funktioita; KameraEleet.cs Kavelyyn, KavelyAlueVeto.cs Pari | – | 7bec752e6e | PK | kamera |
+| Kävelyn kerralla vaihtuvat asiat | PÄÄLLÄ | silmän painosta ja hystereesistä (LahiSilma.Maassa(paino, oli), Lahikeha.SilmaMaassa; piirtovara KavelyTahti.ViimeistelyPaino) | ei kytkintä | 21f98275d5 | PK | lahikeha |
