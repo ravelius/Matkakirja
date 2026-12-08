@@ -35,7 +35,7 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 
 ## Postivahdin vahdit
 - prosessi | nollausvahti.zsh | Postivahti | nollaukset ja lähetin (uk.py nollausvahti; KIERROS.md)
-- launchd | fi.matkakirja.tyhjavahti (120 s) | PT | roolin sessio tyhjä yli 5 min tai Postivahti nollautunut → HETI-rivi KK:lle (uk.py tyhjavahti --kk; KK 2.12. 16.02); seisovat(): NYT-työ ja idle yli 20 min tai sessio poissa yli 3 min → JATKA roolille (kerran 30 min) + ILMOITUS KK:lle, pois: T/SEISOVAT.pois (KK:N PÄÄTÖS 8.12.)
+- launchd | fi.matkakirja.tyhjavahti (120 s) | PT | roolin sessio tyhjä yli 5 min tai Postivahti nollautunut → HETI-rivi KK:lle (uk.py tyhjavahti --kk; KK 2.12. 16.02); seisovat(): NYT-työ ja idle yli 20 min tai sessio poissa yli 3 min → JATKA roolille (kerran 30 min) + ILMOITUS KK:lle, pois: T/SEISOVAT.pois (KK:N PÄÄTÖS 8.12.); julkaisun käännöksen aikana (linkkijonon LUKITUS → versio sivulla, LOPPU-rivi) ei idle-herätyksiä, poissa-herätys toimii (P-261208-11)
 - prosessi | tyhjavahti.zsh (Monitor) | PT | sama PT:lle; Postivahdin oma ALOITA 60 s:ssa, PT lähettää (PT käynnistää aloituksessa)
 
 ## Hookit
