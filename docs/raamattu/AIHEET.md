@@ -47,9 +47,9 @@ Aiheita 62 / 64. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | juna-ja-julkaisu | Juna ja julkaisu | JU | 3.0 kt | 7.12.2026 |
 | laitteet-ja-simulaattorit | Laitteet ja simulaattorit | JU | 2.5 kt | 22.11.2026 |
 | kone-ja-levy | Kone ja levy | PT | 1.6 kt | 2.12.2026 |
-| tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 2.12.2026 |
+| tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 8.12.2026 |
 | avaimet-ja-luvat | Avaimet ja luvat | PT | 2.8 kt | 12.11.2026 |
-| roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 7.12.2026 |
+| roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 8.12.2026 |
 | omistajan-kanssa | Omistajan kanssa | KK | 3.0 kt | 18.11.2026 |
 | nollaus-ja-luovutus | Nollaus ja luovutus | PT | 3.0 kt | 22.11.2026 |
 | tyolista-ja-karjet | Työlista ja kärjet | KK | 3.0 kt | 7.12.2026 |
