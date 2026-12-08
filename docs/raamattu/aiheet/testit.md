@@ -14,7 +14,7 @@ SÄÄNNÖT:
 9. Mittaus kuitataan avatusta raportista; muistiajo todistaa vain, jos loki näyttää korjatun haaran ja kaatumisehdon; kaatunut sarja toistetaan lyhentämättä. [R-9.6] [P-261112-8]
 10. Laiteajo alkaa nimetystä aloituksesta (ei intro) ja päättyy riviin OK/VIKA. [R-9.13]
 11. ENNEN-kuva-ajoja ei ole; esto ajo- ja tehtäväportissa. [P-261120-20]
-12. Mac-ajojen ja testipaikkojen määrä koneen muistista (JU), ei kellosta. Koko sarja (testivuoro.sh) JU:lla; työpuissa esto. [P-261125-30] [P-261125-13] [P-261125-17] [P-261130-32]
+12. Testiajo yksi kerrallaan koko koneella (testivuoro/saanto.sh; JU:n juna- ja julkaisuajot edellä). Koko sarja JU:lla; työpuissa esto. [P-261208-23] [P-261125-30] [P-261130-32]
 13. Ajo tilataan pienimmällä tasolla, joka vastaa kysymykseen (T1 toiminta, T2 liike, T3 ulkoasu, T4 omistajalle); nopeusvartijan rajat ovat estoja, eivät varoituksia. [P-261124-18] [P-261124-19]
 
 14. Kaatuvaa testiä tai porttia ei löysätä ilman omistajaa; tiedetty kaatuva tools/kunto/KAATUVAT.md:hen, korjaus tekee vihreäksi. [P-261202-32]
