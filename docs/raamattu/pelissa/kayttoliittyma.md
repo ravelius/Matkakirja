@@ -25,3 +25,4 @@
 | Pulu pysyy orrella kartan liikkuessa; avoimessa nostossa (myös palkkina) Pulun ikkuna noston päällä vain noston kysymyksin | PÄÄLLÄ | Peli/PulunNostot.cs PulunNostot, UI/Pulu/PuluChat.Vaihda | – | d5e2ad28b0 | NUI | pulun-kysymykset |
 | Paikan nosto: luenta kiinnittää palkkiin, Käy paikan päällä Pulun alla, tyhjä haku vain lappuun, haettu talo heti | PÄÄLLÄ | KortinLukija alkaa; KaveleTila Kay; PaikanTila; HaeTalo | – | a6879d6145 | NUI | rakennus-napautus |
 | Nimettömän talon kortin otsikkona osoite, Lähde-rivi vain tekstin kanssa | PÄÄLLÄ | NostonFaktat.Otsikko ja Lahde (Tietokortit.Faktoista, Lahderivi) | – | cd7d73000d | NUI | paikan-tiedot-pisteesta |
+| Leveällä kortti vasemmalla, kohde oikealla: myös striimikohde ja nostojen tekstin avaus (palkki) | PÄÄLLÄ | Napautuslappu VierelleNyt, AvaaVierella; Nostokortti PyydaVierelle | – | c3016c3656 | NUI | nosto-vierella |
