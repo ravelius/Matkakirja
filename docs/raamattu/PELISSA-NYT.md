@@ -2,7 +2,7 @@
 
 Osiot (yksi tiedosto per otsikko; lue: node tools/kirjaa.mjs pelissa --osa "<otsikko>"):
 
-- [Valo ja varjot](pelissa/valo-ja-varjot.md) · 38 riviä
+- [Valo ja varjot](pelissa/valo-ja-varjot.md) · 39 riviä
 - [Taivas, utu ja kuva](pelissa/taivas-utu-ja-kuva.md) · 24 riviä
 - [Maa ja kadun pinta](pelissa/maa-ja-kadun-pinta.md) · 30 riviä
 - [Talot ja julkisivut](pelissa/talot-ja-julkisivut.md) · 55 riviä
