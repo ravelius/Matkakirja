@@ -24,3 +24,4 @@
 | Nostojen kortit siistimmät: terävät kuvat, ei ☰-valikkoa, ei luokka- eikä osoiteriviä, otsikko kaiuttimen rivillä | PÄÄLLÄ | NostoSisalto.HaeKuva (Nostokortti.cs), KortinLukija valikko false, NostonFaktat.Nakyvat, mk-nosto__otsikkorivi | – | a8fb2173a4 | NUI | nostokuva |
 | Pulu pysyy orrella kartan liikkuessa; avoimessa nostossa (myös palkkina) Pulun ikkuna noston päällä vain noston kysymyksin | PÄÄLLÄ | Peli/PulunNostot.cs PulunNostot, UI/Pulu/PuluChat.Vaihda | – | d5e2ad28b0 | NUI | pulun-kysymykset |
 | Paikan nosto: luenta kiinnittää palkkiin, Käy paikan päällä Pulun alla, tyhjä haku vain lappuun, haettu talo heti | PÄÄLLÄ | KortinLukija alkaa; KaveleTila Kay; PaikanTila; HaeTalo | – | a6879d6145 | NUI | rakennus-napautus |
+| Nimettömän talon kortin otsikkona osoite, Lähde-rivi vain tekstin kanssa | PÄÄLLÄ | NostonFaktat.Otsikko ja Lahde (Tietokortit.Faktoista, Lahderivi) | – | cd7d73000d | NUI | paikan-tiedot-pisteesta |
