@@ -63,3 +63,4 @@
 | Levitys lähimmästä lennosta vie kävelyyn, nipistys kävellessä lentoon | PÄÄLLÄ | Ele kutsuu Kävele- ja Lentoon-nappien funktioita; KameraEleet.cs Kavelyyn, KavelyAlueVeto.cs Pari | – | 7bec752e6e | PK | kamera |
 | Kävelyn kerralla vaihtuvat asiat | PÄÄLLÄ | silmän painosta ja hystereesistä (LahiSilma.Maassa(paino, oli), Lahikeha.SilmaMaassa; piirtovara KavelyTahti.ViimeistelyPaino) | ei kytkintä | 21f98275d5 | PK | lahikeha |
 | Tilakyselyt lukittu: lento ja kävely vaihtavat tilaa vain ohjauksessa, törmäyksessä, kävelypinnoissa ja kartan kerroksissa | PÄÄLLÄ | vartija TilakyselyVartijaTestit (muut lajit 0/0), 8 kyselyä silmän korkeuspainoon | – | 557a846918 | KS | piirtokoko |
+| Kameran lähin korkeus | PÄÄLLÄ | lattia ilman kallistuksen sidontaa, kävelyn katse vaakaan | ei kytkintä | 37549f3864 | PK | kamera |
