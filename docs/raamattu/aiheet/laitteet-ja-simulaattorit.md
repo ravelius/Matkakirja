@@ -13,6 +13,7 @@ SÄÄNNÖT:
 10. Simulaattoreita on neljä yhteistä, vuorolukolla yksi rooli kerrallaan; uusia ei luoda. Rooli sammuttaa ajon jälkeen vain omansa. Isolla iPadilla oma lukko, yksi ajo kerrallaan. [R-12.17] [R-12.16]
 11. Ajot ovat äänettömiä eivätkä avaa ikkunoita omistajan näytölle; Macin oletusäänilaitetta ei vaihdeta. Ääntä tuottava oma ajo lopetetaan omalla PID:llä. [R-12.10] [R-12.13] [R-12.15]
 12. Ajot kuten testit 14; estävä portti päästää kuva-ajon vain viitteellä (kesken oleva koodi tai omistajan päätös) ja tilauksen vain RIVIllä: työlistan otsikko sanatarkasti tai muu. [P-261122-31] [P-261115-kaistat] [P-261116-14] [P-261117-62] [P-261117-63]
+13. iPad-ajoa ei tilata työstä, jota vielä muutetaan; vertailut yhtenä ajona julkaisun jälkeen. [P-261208-23]
 
 EI VIKA:
 - Vain iPadilla näkyvä vika löytyy vasta koeversion tarkistuksessa.
