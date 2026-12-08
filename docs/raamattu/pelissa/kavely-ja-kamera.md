@@ -66,3 +66,4 @@
 | Kameran lähin korkeus | PÄÄLLÄ | lattia ilman kallistuksen sidontaa, kävelyn katse vaakaan | ei kytkintä | 37549f3864 | PK | kamera |
 | Laskupaikan valinta napauttamalla karttaa: kamera lähestyy ja laskee kadulle | PÄÄLLÄ | Napautus → maan piste → merkki; liuku kääntää katseen kävelyyn ja alueen verho häipyy alle 30 m:n; PalloKierto.Kavele.cs KatuunLiukuAskel, KatuunKamera.AlueNosto | – | c6ca5320ed | PK | kävely, kamera |
 | Yhden sormen veto | PÄÄLLÄ | ankkuri sormen alla näkyvälle pinnalle koko vedon ajan | ei kytkintä | aa4e19a8b4 | PK | kamera |
+| Kameran lähin etäisyys ja lasku kadulle | PÄÄLLÄ | lasku kadulle kaikilla kallistuksilla ilman hyppyä, verho aina silmän alla | ei kytkintä | 379d4e156d | PK | kamera |
