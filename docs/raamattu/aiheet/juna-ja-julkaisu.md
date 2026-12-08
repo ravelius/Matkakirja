@@ -8,7 +8,7 @@ SÄÄNNÖT:
 3. KK:n ehto vain kokeille ja kuvina näytettävälle, kirjanpitoon EHTO lähteineen; numero pois linkistä ennen näyttöä. [P-261112-5]
 4. Ennen linkkiä: käännös virheetön (testit 2), ei-tyhjä aloituskuva, sisältö, media palvelimella, Uutta-rivi. [P-261112-5] [P-261201-3]
 5. Linkistä rivi tekijälle, PT:lle; KK:lle, jos sen ehto tai omistajan asia. Omistajalle kerran/versio, vain sisältö. Asennussivu kokonaan läpi. [P-261112-5] [P-261117-110] [P-261129-32]
-6. Linkki vain omistajan sanalla; kello 6/14/19/22- ja 97 %:n linkit pois; työt junaan kuten ennen [P-261205-4]. TF ≤ 2/pv ilman pyyntöä. [R-10.2] [P-261114-9] [P-261123-69] [P-261128-34] [P-261129-16] [P-261203-1] [P-261130-31] [P-261201-37] [P-261201-39] [P-261206-27]
+6. Linkki vain omistajan sanalla; kello- ja 97 %-linkit pois; työt junaan kuten ennen [P-261205-4] [P-261208-7]. TF ≤ 2/pv ilman pyyntöä. [R-10.2] [P-261114-9] [P-261123-69] [P-261128-34] [P-261129-16] [P-261203-1] [P-261130-31] [P-261201-37] [P-261201-39] [P-261206-27]
 7. TF, lukitus, Mac-käännös vain omistajan erikseen pyytäessä. [P-261207-38] [R-10.2] [P-261111-5] [P-261118-43] [P-261204-24] [P-261204-25] [P-261204-28] Ilman kuva-ajoja. [P-261205-6] [P-261205-11]
 8. Osittaista julkaisua ei ehdoteta; viivästävä osa kärkeen. "Heti" ohittaa ehdot, ilman testejä ajot; ehdollinen käsky ehdon täytyttyä; suoraan peliin = ilman kuvia, linkki omalla käskyllä. Pyydetyt korjaukset NYT-kuvissa: KK kertoo heti; korjattavaksi merkitty Kesken-rivinä. [P-261024-1] [P-261117-109] [P-261118-5] [P-261118-33] [P-261118-41] [P-261118-42] [P-261119-29] [P-261119-30] [P-261119-35]
 9. Versio haetusta junasta. [R-10.1]
