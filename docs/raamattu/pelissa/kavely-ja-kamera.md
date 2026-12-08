@@ -64,3 +64,4 @@
 | Kävelyn kerralla vaihtuvat asiat | PÄÄLLÄ | silmän painosta ja hystereesistä (LahiSilma.Maassa(paino, oli), Lahikeha.SilmaMaassa; piirtovara KavelyTahti.ViimeistelyPaino) | ei kytkintä | 21f98275d5 | PK | lahikeha |
 | Tilakyselyt lukittu: lento ja kävely vaihtavat tilaa vain ohjauksessa, törmäyksessä, kävelypinnoissa ja kartan kerroksissa | PÄÄLLÄ | vartija TilakyselyVartijaTestit (muut lajit 0/0), 8 kyselyä silmän korkeuspainoon | – | 557a846918 | KS | piirtokoko |
 | Kameran lähin korkeus | PÄÄLLÄ | lattia ilman kallistuksen sidontaa, kävelyn katse vaakaan | ei kytkintä | 37549f3864 | PK | kamera |
+| Laskupaikan valinta napauttamalla karttaa: kamera lähestyy ja laskee kadulle | PÄÄLLÄ | Napautus → maan piste → merkki; liuku kääntää katseen kävelyyn ja alueen verho häipyy alle 30 m:n; PalloKierto.Kavele.cs KatuunLiukuAskel, KatuunKamera.AlueNosto | – | c6ca5320ed | PK | kävely, kamera |
