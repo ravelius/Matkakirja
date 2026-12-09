@@ -71,3 +71,4 @@
 | Veto ja liuku kadulle alle 60 m ilman jarrua | PÄÄLLÄ | raja mitatusta rakennusajasta, kulkukartta vetosuuntaan 1 s edelle, piste enintään 12 px sormesta (KatuunKamera.PehmeaKerroin, PalloKierto.Kavele.cs) | ei kytkintä | 5d802f7b27 | PK | kamera |
 | Lasku kadulle päättyy kävelyyn | PÄÄLLÄ | silmä ja katu samalla maalla, kävely alkaa liu'un päätteenä alle 3 m:ssä ilman jumia ja hyppyä; ei kytkintä | – | 99020cdf11 | PK | kamera |
 | kuvan tarkkuus ei vaihdu kesken liikkeen, latausraja seuraa silmää maassa | PÄÄLLÄ | lämpö ja laatutaso odottavat pysähdystä (kriittinen heti), KuvanVaihtoPaatos, Ruudunpaivitys.cs r. 410 | – | 2fa2599d97 | NS | laatutasot |
+| Kahden sormen kierto ja nipistys sormien keskellä | PÄÄLLÄ | ankkuri sormien välistä kaikilla korkeuksilla, kompensaatio ilman nopeusrajaa, loppukorjaus ennen piirtoa, mittari piirretystä kamerasta (PalloKierto.cs AnkkuroiKeski, KeskiAnkkuriLoppu, KeskiPiirretty) | – | d1a641268f | PK | kamera |
