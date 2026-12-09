@@ -107,7 +107,7 @@ const hakemisto = (osat) => PELI_ALKU + '\nOsiot (yksi tiedosto per otsikko; lue
   PELI_OTSIKOT.filter((o) => osat.get(o)?.length).map((o) => `- [${o}](pelissa/${osioNimi(o)}.md) · ${osat.get(o).length} riviä`).join('\n') + '\n';
 /** Kaikki osiotiedostot yhdeksi tekstiksi jäsennettäväksi (jokainen alkaa "## "-otsikolla). */
 const lueOsiot = () => PELI_OTSIKOT.map((o) => lue(osioPolku(o))).filter(Boolean).join('\n');
-const KORTTI_RAJA = 3072, AIHEITA_RAJA = 64, KOKO_RAJA = 180 * 1024, SAMA = 0.8, PAIVAA = 30; // AIHEITA_RAJA 60 → 64: KK:N PÄÄTÖS 7.12.2026 klo 10.02 (kone-ja-levy jaetaan, levyn-siivous)
+const KORTTI_RAJA = 3072, AIHEITA_RAJA = 72, KOKO_RAJA = 180 * 1024, SAMA = 0.8, PAIVAA = 30; // AIHEITA_RAJA 60 → 64: KK:N PÄÄTÖS 7.12.2026 klo 10.02; 64 → 72: KK:N PÄÄTÖS 9.12.2026 klo 21.21 (neljän täyden kortin jako, 7 uutta aihetta)
 const POHJA = ['TAVOITE:', 'SÄÄNNÖT:', 'EI VIKA:', 'TEKOTAPA:'];
 const TUNNUS = /\[(P-\d{6}-[a-zäö0-9]+|R-\d+\.\d+)\]/g;  // P-VVKKPP-<sana> = paikanpitäjä, kunnes kirjaa paatos antaa numeron
 
