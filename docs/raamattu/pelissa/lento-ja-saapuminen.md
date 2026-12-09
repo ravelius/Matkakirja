@@ -58,3 +58,4 @@
 | Kaupunkien kartta piirtyy sujuvammin ja tarkentuu nopeammin | PÄÄLLÄ | kaikkien 315 kaupungin paketit tyyliä e27 (z11-15, z16, z17), laite saa palat 11–17 paketista; vartija ValmisPakettiTyyliTestit | – | 52b3f69988 | NS | elava-laattapiirto |
 | Kamera luennan aikana | PÄÄLLÄ | hidas kehä AjaKiertaen, jatkuu ohjaukseen | ei kytkintä | 9d24d96854 | PK | kamera |
 | Kadulle laskeutuessa raskas työ odottaa lepoa ja alkulennon kevennykset päättyvät silmän korkeudella noin 37 m, eivät kävelyn alussa | PÄÄLLÄ | Saapumisrauha lukee Lahikeha.SilmaMaassa (hystereesi 37/43 m); Kartta/Saapumisrauha.cs r. 29 ja 299 | – | 9bdbaf5d39 | PK | lahikeha |
+| Alkulento ilman kameraleikkausta | PÄÄLLÄ | esilennon hyppy latausruudun lukitun kuvan alla on peitetty leikkaus (Peite.LatausLukko), loki ei väitä "peite EI"; ei kytkintä | – | b9a97bbc00 | PK | lento-ohjaus |
