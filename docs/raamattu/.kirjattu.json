@@ -4,8 +4,8 @@
   "aika": "2026-12-09T19:28:56.680Z"
  },
  "AIHEET.md": {
-  "sha": "c4c2f49a3c03888d",
-  "aika": "2026-12-09T19:30:02.655Z"
+  "sha": "9fb9ba7629a538db",
+  "aika": "2026-12-09T19:30:07.291Z"
  },
  "KIRJASTOT.md": {
   "sha": "e6a449a844c7f1ad",
@@ -546,5 +546,9 @@
  "pelissa/aanet.md": {
   "sha": "0ee0324fe6a801a4",
   "aika": "2026-12-09T19:21:48.154Z"
+ },
+ "aiheet/valo-ja-varjot.md": {
+  "sha": "8f014360ec73e2e6",
+  "aika": "2026-12-09T19:30:07.291Z"
  }
 }
