@@ -61,3 +61,4 @@
 | Alkulento ilman kameraleikkausta | PÄÄLLÄ | esilennon hyppy latausruudun lukitun kuvan alla on peitetty leikkaus (Peite.LatausLukko), loki ei väitä "peite EI"; ei kytkintä | – | b9a97bbc00 | PK | lento-ohjaus |
 | Kattoraja lennon jälkeen | PÄÄLLÄ | lennon päättyessä matalalle kamera pysyy kattojen yllä, kunnes pelaaja liikuttaa kameraa; sitten raja liukuu pois 0,6 s (Matalakulma.KattoLepoPaino, LepoRaja) | ei kytkintä, aina päällä | pk 3612a2b3b8 | PK | kamera |
 | Laskeutuessa tahti ja tarkkuus eivät hypi | PÄÄLLÄ | nousu heti, lasku pidon jälkeen (tahti 0,5 s, koko+MSAA 1 s), lämpö ohittaa; VaihtoPito, KavelyTahtiPaatos.cs | – | 8a15d9cb9e | NS | kavelyn-tahti |
+| Kierto jatkuu Pulun puheen ajan | PÄÄLLÄ | kehä kiertää kunnes pelaaja koskee ruutuun; ei kytkintä | – | 8a454bfde1 | PK | lento-ohjaus |
