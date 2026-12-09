@@ -73,5 +73,5 @@ Aiheita 71 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | aaniluvat | Ääniluvat | ÄÄ | 1.8 kt | 9.12.2026 |
 | aaniportti | Ääniportti | ÄÄ | 1.5 kt | 9.12.2026 |
 | lehti | Lehti | NUI | 1.0 kt | 9.12.2026 |
-| nostot | Nostot | NUI | – | – |
+| nostot | Nostot | NUI | 2.3 kt | 9.12.2026 |
 | noston-kohtaukset | Noston kohtaukset | NUI | – | – |
