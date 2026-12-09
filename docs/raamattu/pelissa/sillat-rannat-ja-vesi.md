@@ -66,3 +66,4 @@
 | vesi ulottuu ruudun alareunaan matalassa kulmassa joen yllä | PÄÄLLÄ | kameran lähitaso puolet silmän raosta piirrettyyn pintaan aina (myös maaston raon ja koukun yli), LahitasoSaanto.Maa + PalloKierto.cs r. ~5384 | – | 54e004f612 | NS, VS | kamera |
 | Koneen sillat: teräspalkki tukien yli, kaari kannen yllä, kaide reunalistalla, ei päällekkäisiä kansia | PÄÄLLÄ | tyyppi luettelosta, OhjelmaKohdeSillat.cs; sillan_maatuki.py; Pariisi | ei | 81fda6debf | KS | sillat |
 | Koneen sillat: teräspalkki tukien yli, kaari kannen yllä, kaide reunalistalla, rinnakkaiset parit yhä erillään | PÄÄLLÄ | tyyppi luettelosta, OhjelmaKohdeSillat.cs; sillan_maatuki.py; Pariisi | ei | 4a57a858c6 | KS | sillat |
+| Koneen sillat: teräspalkki tukien yli, kaari kannen yllä, kaide reunalistalla, ei päällekkäisiä kansia (Hélène Duc ja Arletty erikseen) | PÄÄLLÄ | tyyppi luettelosta, OhjelmaKohdeSillat.cs; sillan_maatuki.py; Pariisi | ei | 238af3f966 | KS | sillat |
