@@ -8,7 +8,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | aika-ja-ulkoasu | Aika ja ulkoasu | KK | 2.7 kt | 24.11.2026 |
 | kartta-ja-pallo | Kartta ja pallo | KS | 3.0 kt | 12.11.2026 |
 | kartan-merkit-ja-nimet | Kartan merkit ja nimet | KS | 3.0 kt | 18.11.2026 |
-| kaupungit | Kaupungit | KS | 3.0 kt | 7.12.2026 |
+| kaupungit | Kaupungit | KS | 2.8 kt | 9.12.2026 |
 | nahtavyydet | Nähtävyydet | KS | 3.0 kt | 2.12.2026 |
 | opas-ja-kuumailmapallo | Opas ja kuumailmapallo | KS | 3.0 kt | 18.11.2026 |
 | kamera | Kamera | PK | 3.0 kt | 8.12.2026 |
@@ -75,4 +75,4 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | lehti | Lehti | NUI | 1.0 kt | 9.12.2026 |
 | nostot | Nostot | NUI | 2.3 kt | 9.12.2026 |
 | noston-kohtaukset | Noston kohtaukset | NUI | 1.3 kt | 9.12.2026 |
-| kadut-ja-pinnat | Kadut ja pinnat | NS | 1.3 kt | 9.12.2026 |
+| kadut-ja-pinnat | Kadut ja pinnat | NS | 1.6 kt | 9.12.2026 |

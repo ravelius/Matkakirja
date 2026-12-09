@@ -7,6 +7,7 @@ SÄÄNNÖT:
 10. Valotolppa ei pyörätiellä eikä pyörätien merkintä tolpan kohdalla. [P-261129-3]
 11. Pintojen raja (katu, jalkakäytävä, nurmi, vesi, aukio, varjo) aina sileä viiva, kaari tai reunakivi ilman portaita tai siksakkia miltään etäisyydeltä. [P-261130-3] [P-261130-4] Pintojen rajojen vika korjataan yleisenä sääntönä koko kaupunkiin, ei kohteelle erikseen. [P-261209-45]
 12. Katumitat: docs/kohteet-tyyli/pariisi-katumitat.md (arvo, yksikkö, lähde, luottamus); tarkistamaton mitta virhe; mittaus voittaa standardin. Kaistoja vain todellinen määrä; ylikulku ja silta eivät piirry maan ajorataan eivätkä risteä sitä tasossa. [P-261202-32] [P-261204-34]
+18. Merkit, tolpat, kalusteet eivät ajoradalla, pysäköintiruudussa, pyörätiellä. Pinta vaihtuu vain reunakivellä/saumassa, ei liukuen/siksakkina. [P-261129-19][P-261130-2] Mikään ei katoa käännössä/liikkeessä. [P-261129-33][P-261202-3][P-261202-45][P-261202-46] Ajoneuvot, pulu, tolpat eivät näy ikkunasta. [P-261202-48][P-261207-51]
 
 EI VIKA:
 - Ei vielä merkittyjä.
