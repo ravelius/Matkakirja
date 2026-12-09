@@ -75,3 +75,4 @@
 | Nopein juoksu | PÄÄLLÄ | sauvan pitkä veto 10,0 m/s (ennen 6,5), kävely 2,8 ja hölkkä 5,0 ennallaan (KulkuSaanto.JuoksuMS) | ei kytkintä, aina päällä | pk 560c25bc2d | PK | kulku |
 | Kehän ennakko ja kulkusääntö | PÄÄLLÄ | uusi kulkukartta pyydetään vauhdin mukaan (max(60, 30 + 5 × v) m reunasta), nopein juoksu 10 m/s ei putoa kävelyksi; kulkusääntö (lajit, ylitykset, portaat) oletuksena päällä | komento kavely saanto 0\|1 jää | pk dfc751a128 | PK | kulku |
 | Kamera ei putoa maan alle levon hypyssä eikä ohjauksen vaihtuessa | PÄÄLLÄ | Sauma ei lue lepohypyn ja ajurin vaihdon kanavahyppyä nopeudeksi, korkeuden jäännös rajattu; Linssit/Ydin/Kamera/Kamerasauma.cs r. 309–323 | – | 212fb54ab2 | NUI | kamera |
+| Tapeilla kadulle asti ja kävely samasta asennosta | PÄÄLLÄ | tappilento laskee sormien alarajaan (1,7 m, talon läpi), nopeus RajaNyt; alle 3 m kävely; LentoOhjaus, PalloKierto.Lento.cs | – | 9c3598d205 | PK | kamera |
