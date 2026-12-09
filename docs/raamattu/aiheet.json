@@ -320,6 +320,41 @@
       "saatimet",
       "Säätimet ja kytkimet",
       "KK"
+    ],
+    [
+      "valo-ja-varjot",
+      "Valo ja varjot",
+      "VS"
+    ],
+    [
+      "materiaalit-ja-pinnat",
+      "Materiaalit ja pinnat",
+      "VS"
+    ],
+    [
+      "aaniluvat",
+      "Ääniluvat",
+      "ÄÄ"
+    ],
+    [
+      "aaniportti",
+      "Ääniportti",
+      "ÄÄ"
+    ],
+    [
+      "lehti",
+      "Lehti",
+      "NUI"
+    ],
+    [
+      "nostot",
+      "Nostot",
+      "NUI"
+    ],
+    [
+      "noston-kohtaukset",
+      "Noston kohtaukset",
+      "NUI"
     ]
   ]
 }
