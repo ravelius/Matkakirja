@@ -68,7 +68,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | iphonen-asettelu | iPhonen asettelu | NUI | 0.9 kt | 7.12.2026 |
 | intro | Intro | NUI | 0.9 kt | 8.12.2026 |
 | saatimet | Säätimet ja kytkimet | KK | 1.3 kt | 8.12.2026 |
-| valo-ja-varjot | Valo ja varjot | VS | 2.1 kt | 9.12.2026 |
+| valo-ja-varjot | Valo ja varjot | VS | 2.2 kt | 9.12.2026 |
 | materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.4 kt | 9.12.2026 |
 | aaniluvat | Ääniluvat | ÄÄ | 2.1 kt | 9.12.2026 |
 | aaniportti | Ääniportti | ÄÄ | 1.5 kt | 9.12.2026 |
