@@ -1,28 +1,23 @@
-# aaniluvat-ja-aaniportti · vastuu ÄÄ · tarkistettu 21.11.2026
+# aaniluvat-ja-aaniportti · vastuu ÄÄ · tarkistettu 9.12.2026
 
-TAVOITE: Pelaaja kuulee tasaista, selvää ja säröttömää ääntä. Jokainen maksullinen ajo on luvallinen ja hinnaltaan tiedossa, ja paketti läpäisee teknisen portin ennen vientiä.
+TAVOITE: Osoitin: kortti jaettu kahtia, aaniluvat (luvat, määrät, generointi, musiikki, hinta) ja aaniportti (portti, tarkastus, ajot, masterit, kuuntelu); numerot ennallaan. [KK 9.12.2026]
 
 SÄÄNNÖT:
-1. Puheäänityksen ajon alle 3 % kuukauden kiintiöstä luvittaa ja tarkastaa KK, myös uusinnan, koeoton ja uuden äänen. Iso lista ajetaan osissa portti kerrallaan; portin hylkäämän palan uusinta kuuluu samaan ajoon, muuta rooli ei hyväksy itse; kulutus KK:lle jälkikäteen. [R-5.1] [R-5.2] [P-261112-17]
-2. Yli 3 %:n puheajoon sekä generoituun musiikkiin ja tekoälyn tehosteisiin tarvitaan omistajan lupa kortilla määrineen ja hintoineen, ajo kerrallaan. Lisäys tai uusinta vaatii uuden luvan; lupa ei siirry toiselle tilille. [R-5.1] [R-5.2] [P-261129-31] [P-261209-42]
-3. Kokonaan uudet luettavat tekstit hyväksyy KK listana ennen äänitystä. Näyte omistajalle vain hänen pyynnöstään, mukana koko prompti tunnetageineen. [R-5.1] [P-261111-5]
-4. Pelin hyväksytyt ajonaikaiset puhetoiminnot (luenta, Pulun chat, museon ympyrät) eivät tarvitse ajolupaa. [R-5.3]
-5. Testit eivät tuota striimiääntä; ohitus vain omistajan luvalla. Vapaa valmis äänite tai hyväksytyn äänen uudelleenkoodaus ei ole generointia. [R-5.2]
-6. Hinta-arvio ja 3 %:n raja lasketaan kuiva-ajosta (merkit tageineen ja esiteksteineen, viimeisin toteumahinta). [R-5.2]
-7. Puhepyynnöt kulkevat yhteisen pyyntötien kautta, jotta loki ja kielitieto jäävät; ilman lokia kieltä ei vahvisteta. [P-261111-14]
-8. Maksullisen generoinnin raakatuotos tallennetaan ennen käsittelyä versioituna varmuuskopioituihin äänimastereihin (T7); raakaa ei poisteta eikä ylikirjoiteta. [R-5.13]
-9. Ääni tilataan ja tasoitetaan PCM:nä ja pakataan kerran masterista; true peak enintään −1 dBTP. Luentapalat tasataan samaan kiinteään keskitasoon, ei huipun mukaan. [R-5.10] [P-261111-15]
-10. Jokainen äänipaketti läpäisee teknisen ääniportin ennen vientiä. Poikkeus vain perusteltuna portin listalla. [R-5.11] [P-261115-21]
-11. Äänitteitä ei koskaan kuunnella, vaan ne lisätään suoraan peliin teknisen portin (10) ja osoitetarkistuksen jälkeen. Kuuntelu ei ole vaihe eikä ehto, eikä kuuntelun puutetta mainita; Gemini-kuuntelua ei käytetä. Kuuntelua kutsuva ajo pysäytetään, rivi KK:lle. [P-261117-15] [P-261121-23] S-19
-12. Nosto äänitetään vasta, kun se on kokonaan kirjoitettu uudestaan ja sillä on kuvat ja ranskalaiset viivat; sitten ilman kysymystä (ei säännön 1 lupaa). [P-261117-88] S-13
+1. Puheajon lupa alle 3 %: kortti aaniluvat 1. [R-5.1]
+2. Omistajan lupa (yli 3 %, musiikki, tehosteet): kortti aaniluvat 2. [R-5.1]
+3. Uudet tekstit ja näyte: kortti aaniluvat 3. [R-5.1]
+4. Pelin puhetoiminnot: kortti aaniluvat 4. [R-5.3]
+5. Testit ja ei-generointi: kortti aaniluvat 5. [R-5.2]
+6. Hinta-arvio: kortti aaniluvat 6. [R-5.2]
+7. Pyyntötie: kortti aaniportti 7. [P-261111-14]
+8. Raakatuotos talteen: kortti aaniportti 8. [R-5.13]
+9. PCM ja taso: kortti aaniportti 9. [R-5.10]
+10. Tekninen ääniportti: kortti aaniportti 10. [R-5.11]
+11. Ei kuuntelua: kortti aaniportti 11. [P-261117-15]
+12. Noston äänitys: kortti aaniluvat 12. [P-261117-88]
 
 EI VIKA:
-- Omistaja ei ole kuullut puheäänitystä, eikä kukaan ole kuunnellut sitä.
+- Ks. uudet kortit.
 
 TEKOTAPA:
-- Portti proto-3d/tyokalut/aaniportti.py, pakollinen vaihe: vie-paketti.sh.
-- Pyyntötie: pyynto-funktio, tools/elevenlabs_kieli.py.
-- Luentaputki (kuiva-ajo, avain, ääntämisasu, esiteksti): proto-3d/tyokalut/pelikoodari-ajot/esigeneroi-luennat.py.
-- Musiikin ja tehosteiden sisältö: musiikki-ja-tehosteet. Mitä luetaan: kertojaaanet.
-
-
+- Ks. uudet kortit.

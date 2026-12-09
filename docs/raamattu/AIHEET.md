@@ -31,7 +31,7 @@ Aiheita 71 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | tekstit-ja-kieli | Tekstit ja kieli | SK | 2.8 kt | 12.11.2026 |
 | lahteet-ja-tarkistus | Lähteet ja tarkistus | SK | 3.0 kt | 12.11.2026 |
 | kertojaaanet | Kertojaäänet | ÄÄ | 3.0 kt | 12.11.2026 |
-| aaniluvat-ja-aaniportti | Ääniluvat ja ääniportti | ÄÄ | 3.0 kt | 21.11.2026 |
+| aaniluvat-ja-aaniportti | Ääniluvat ja ääniportti | ÄÄ | 1.0 kt | 9.12.2026 |
 | musiikki-ja-tehosteet | Musiikki ja tehosteet | ÄÄ | 3.0 kt | 12.11.2026 |
 | grafiikan-tuotanto | Grafiikan tuotanto | PT | 3.0 kt | 1.12.2026 |
 | mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 12.11.2026 |
