@@ -66,3 +66,4 @@
 | Kalkkikivi läheltä 13 kohteella (Opéra, Panthéon, Notre-Dame, Hôtel de Ville, Madeleine, Sulpice, Eustache, Bourbon, Petit/Grand Palais, St-Jacques, Pont Neuf, Invalidit) (korvaa: Kalkkikivi läheltä 14 kohteella) | PÄÄLLÄ | kirjaston kivi | pinnat sillat, 1 | 224.252 | KS, VS | ainekirjasto |
 | Eiffel-tornissa tiheämpi ristikko, liitoslevyt, kaarten täyte, kaiteet ja nimifriisi; maali vaihtelee, alapinnat nokisia; ohuet sauvat putoavat kaukaa | PÄÄLLÄ | OhjelmaKohdeEiffel.cs, Verkko.OhuetPois | – | 342e648def | LAV | nahtavyysmallit |
 | Grand Palais, Petit Palais ja Orsay: ikkunat 0,4 m syvinä aukkoina, GP:n sisäänkäynnit syvinä | PÄÄLLÄ | ikkunakaista kirjaston osista, OhjelmaKohdePariisi*.cs | – | 7e9232848a | LAV | nahtavyysmallit |
+| Pariisin tyyppikirkot: oma tyyli OSM:stä ja Wikidatasta (P149), 65 kirkkoa vaihtoi tyyliä | PÄÄLLÄ | kirkkotyylit.json + TyyppiMalli(tyyli), KartanElama.Merkit | – | be36592ab8 | LAV | kirkot |
