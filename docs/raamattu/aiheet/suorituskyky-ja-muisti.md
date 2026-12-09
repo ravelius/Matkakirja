@@ -1,11 +1,11 @@
-# suorituskyky-ja-muisti · vastuu NS · tarkistettu 7.12.2026
+# suorituskyky-ja-muisti · vastuu NS · tarkistettu 9.12.2026
 
 TAVOITE: Peli liikkuu ilman nykäyksiä ja näyttää niin hyvältä kuin laite jaksaa. Levossa se ei kuumenna laitetta eikä kuluta akkua turhaan, eikä kaadu muistin loppumiseen.
 
 SÄÄNNÖT:
 1. Kehystahti on tasainen; yksikin pudotus näkyy. [R-6.10]
-2. Täysi ruudunpäivitys vain, kun jokin liikkuu (kosketus, kamera, lento, linssi, animaatio). 0,5 s:n levosta 30 fps; kun mikään ei muutu, tarkistus 10 kertaa/s ja kuva 2 s välein. [R-6.14]
-3. Kuumailmapallo piirtyy 40 fps:llä myös viileänä; lämpöhidastus jo lämpimänä. [R-6.14]
+2. Ruudunpäivityksellä ei ylärajaa. Levossa päivitys nollaan: ensin 15 s, joiden aikana ihmiset ja autot häivytetään ja vesi pysähtyy pehmeästi. Aloitusruutu ei lepää: pallo, kone ja viiva pyörivät aina. [P-261209-6] [P-261209-7]
+3. Liikkeessä ei tahtikattoja. [P-261209-6]
 4. Peli lukee laitteen lämpötilan ja virransäästön. Kuumana katto 30 fps ja kuvaskaala, reunanpehmennys ja hehku kevenevät, kriittisenä 20 fps; virransäästö = kuuma. Laatutaso ei vaihdu kesken näkymän (määrien huomaamaton säätö ei ole vaihto). [R-6.14] [R-6.15]
 5. Grafiikka käyttää kaiken, mitä laite kantaa: M-sarjalla korkein laatutaso, vanhemmilla kevyempi automaattisesti. Kuvan laatu -valinta on päävalikossa kaikille. Tasojen luvut mitataan omistajan laitteilla (uusi iPhone, iPad Pro, Mac), ei arvioida. [R-6.15] [P-261130-39]
 6. Muistibudjetti lasketaan ajossa vapaasta muistista turvamarginaalilla; ei kiinteää näkymäkohtaista rajaa. [R-6.15]
