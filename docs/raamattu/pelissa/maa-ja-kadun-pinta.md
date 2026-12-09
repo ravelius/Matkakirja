@@ -32,3 +32,4 @@
 | Reunakivi laskee suojatien suulla ajoradan tasoon | PÄÄLLÄ | kylki madaltuu suojatiellä ja nousee 1,5 m:n luiskana, vain kävellen (ElavaMaa.hlsl r. 591, ElavaMaa.cs r. 468) | ei kytkintä | 58ebad5576 | KS | maa, sijoittelu |
 | Raiteet maassa: kaksi kiskoa ja pölkyt, raitiotiellä vain kiskot (Pariisi) | PÄÄLLÄ | maan tason OSM-raiteet maakannet-KAUPUNKI.json:sta; Maamerkinnat Kisko ja Polkky, häive 45–60 m, pölkyt 130 m:n säteellä (Maamerkinnat.cs r. 638) | – | a038df1aa5 | KS | maa |
 | Kävelyalueiden (jalankulkualue) asfaltti piirtyy kävelypintana, ei ajoradan näköisenä | PÄÄLLÄ | tee_ymparisto.py KAVELYASFALTTI (highway=pedestrian + surface=asphalt → betoni); Pariisin YMP1 711 pintaa | – | bc12a85239 | KS | maa |
+| Maa kaukaa samanvärinen kuin läheltä: nurmi, hiekka, käytävät, isot liikenneympyrät, aukiot | PÄÄLLÄ | pintavärit aidon maan vakioista (ElavaTyyli.KaukoRenkaat ja KatuTayte; tyyli e28) | – | a4bf8a27b4 | VS | maa |
