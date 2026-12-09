@@ -2,7 +2,7 @@
 
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
-| Kävele-nappi laskee kävelemään ja Lentoon-nappi nostaa takaisin (Pariisi) | PÄÄLLÄ | Napit samaa liukua kuin nipistys, ei odotusta; Kartta/PalloKierto.Kavele.cs, Linssit/Ydin/Kavely/Vierailu.cs | – | 390310e9dc | PK, NUI | kävely, kamera |
+| Kävele-nappi laskee kävelemään ja Lentoon-nappi nostaa takaisin (Pariisi) | PÄÄLLÄ | Napit kuin nipistys; liuku päättyy kuljettavan päälle (40 m), Ohita 1 s; PalloKierto.Kavele.cs, KatuunKamera.cs | – | 622c9e54e3 | PK, NUI | kävely, kamera |
 | Kävele-nappi harmaa, jos 40 m:n sisällä ei ole kuljettavaa maata | PÄÄLLÄ | Esitarkistus taustalla, kun katsepiste on levossa; Kartta/PalloKierto.Kavele.cs r. 1–10 | Lahikeha.Koe oletus true (Linssit/Ydin/Lahikeha/Lahikeha.cs r. 37) | TARKISTAMATTA | PK | kävely |
 | Laskupaikan valinta napauttamalla karttaa: kamera lähestyy ja laskee 4–7 s:ssa | PÄÄLLÄ | Napautus → maan piste → merkki; estetty → lähin kuljettava 150 m:n sisällä, muuten harmaa merkki; PalloKierto.Kavele.cs r. 15–25 | – | TARKISTAMATTA (peruuttamaton lähtö 224.260) | PK, NUI | kävely, kamera |
 | Esittelylennon jälkeen lasku kävelemään Tuileries'n kadonneen palatsin eteen avoimelle hiekalle | PÄÄLLÄ | Versiorivit | TARKISTAMATTA | 224.241; hiekalle 224.242 | NS, PK | kävely |
@@ -65,3 +65,9 @@
 | Tilakyselyt lukittu: lento ja kävely vaihtavat tilaa vain ohjauksessa, törmäyksessä, kävelypinnoissa ja kartan kerroksissa | PÄÄLLÄ | vartija TilakyselyVartijaTestit (muut lajit 0/0), 8 kyselyä silmän korkeuspainoon | – | 557a846918 | KS | piirtokoko |
 | Kameran lähin korkeus | PÄÄLLÄ | lattia ilman kallistuksen sidontaa, kävelyn katse vaakaan | ei kytkintä | 37549f3864 | PK | kamera |
 | Laskupaikan valinta napauttamalla karttaa: kamera lähestyy ja laskee kadulle | PÄÄLLÄ | Napautus → maan piste → merkki; liuku kääntää katseen kävelyyn ja alueen verho häipyy alle 30 m:n; PalloKierto.Kavele.cs KatuunLiukuAskel, KatuunKamera.AlueNosto | – | c6ca5320ed | PK | kävely, kamera |
+| Yhden sormen veto | PÄÄLLÄ | ankkuri sormen alla näkyvälle pinnalle koko vedon ajan | ei kytkintä | aa4e19a8b4 | PK | kamera |
+| Kameran lähin etäisyys ja lasku kadulle | PÄÄLLÄ | lasku kadulle kaikilla kallistuksilla ilman hyppyä, verho aina silmän alla | ei kytkintä | 379d4e156d | PK | kamera |
+| Silmän korkeus maasta silmän alta | PÄÄLLÄ | rinteessä kuvakulma, ennakko, liu'un loppu ja kävelyn alku silmän alla olevasta maasta (saman kyselyn näyte, pehmennetty 0,4 s); KatuunKamera.NostonMaa | ei kytkintä | cc846bf8d8 | PK | kamera |
+| Veto ja liuku kadulle alle 60 m ilman jarrua | PÄÄLLÄ | raja mitatusta rakennusajasta, kulkukartta vetosuuntaan 1 s edelle, piste enintään 12 px sormesta (KatuunKamera.PehmeaKerroin, PalloKierto.Kavele.cs) | ei kytkintä | 5d802f7b27 | PK | kamera |
+| Lasku kadulle päättyy kävelyyn | PÄÄLLÄ | silmä ja katu samalla maalla, kävely alkaa liu'un päätteenä alle 3 m:ssä ilman jumia ja hyppyä; ei kytkintä | – | 99020cdf11 | PK | kamera |
+| kuvan tarkkuus ei vaihdu kesken liikkeen, latausraja seuraa silmää maassa | PÄÄLLÄ | lämpö ja laatutaso odottavat pysähdystä (kriittinen heti), KuvanVaihtoPaatos, Ruudunpaivitys.cs r. 410 | – | 2fa2599d97 | NS | laatutasot |

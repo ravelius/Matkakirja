@@ -272,8 +272,8 @@
   "aika": "2026-11-27T14:55:35.305Z"
  },
  "PELISSA-NYT.md": {
-  "sha": "09ba77aff191b410",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "4d2bf6026c9b9e86",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "KIRJASTOT-data.md": {
   "sha": "895b2f252d9321a0",
@@ -296,60 +296,60 @@
   "aika": "2026-12-07T08:21:26.476Z"
  },
  "pelissa/valo-ja-varjot.md": {
-  "sha": "f3faa4105a347ea8",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "ed0801800149ceb8",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/taivas-utu-ja-kuva.md": {
-  "sha": "661707e9dc096f69",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "6f054e02d186b817",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/maa-ja-kadun-pinta.md": {
-  "sha": "dfd97bce415dbc2c",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "06967d7da4d3a6b3",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/talot-ja-julkisivut.md": {
-  "sha": "eb839f55882591a5",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "1de7e6d6b32b6ab8",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/nahtavyydet.md": {
-  "sha": "888e11927c95e5c8",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "4b661f9b53c64631",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/sillat-rannat-ja-vesi.md": {
-  "sha": "dda302a6ca6a9022",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "76d8f695419a8b28",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/kalusteet-kilvet-ja-liikkeet.md": {
-  "sha": "f0054ae1bb0344d8",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "ffca7c87898b2994",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/ihmiset.md": {
   "sha": "3a9337970b569aeb",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/autot-ja-liikenne.md": {
-  "sha": "451075a60edcd49d",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "e6ef48dadf9e57e5",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/puut-ja-kasvit.md": {
   "sha": "ab7e4d06cf60860a",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/kavely-ja-kamera.md": {
-  "sha": "c41198eb7e734edc",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "1c4abdd6ad2dacbb",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/lento-ja-saapuminen.md": {
-  "sha": "d1e06dd4f8b7c334",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "6ea9b757329c573c",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/kartta.md": {
-  "sha": "f030b96409347aaa",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "0a41771b0e4a8fd1",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "pelissa/kayttoliittyma.md": {
-  "sha": "50396bd51715f962",
-  "aika": "2026-12-08T17:56:04.102Z"
+  "sha": "fc617981d421e099",
+  "aika": "2026-12-09T05:23:07.897Z"
  },
  "paatokset/2026-09/30.md": {
   "sha": "13a0ae5becd6e9fa",
@@ -528,8 +528,8 @@
   "aika": "2026-12-07T22:00:43.737Z"
  },
  "paatokset/2026-12/08.md": {
-  "sha": "3d378d753d2c4e4e",
-  "aika": "2026-12-08T19:17:00.668Z"
+  "sha": "9b56397f2d422f6b",
+  "aika": "2026-12-08T21:06:10.216Z"
  },
  "aiheet/intro.md": {
   "sha": "4b80dff90a3e064a",
@@ -538,5 +538,9 @@
  "aiheet/saatimet.md": {
   "sha": "be608bef866a3d32",
   "aika": "2026-12-08T15:19:09.841Z"
+ },
+ "paatokset/2026-12/09.md": {
+  "sha": "5f34094165236def",
+  "aika": "2026-12-09T06:16:59.063Z"
  }
 }
