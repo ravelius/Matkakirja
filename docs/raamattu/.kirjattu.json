@@ -4,8 +4,8 @@
   "aika": "2026-12-09T19:28:56.680Z"
  },
  "AIHEET.md": {
-  "sha": "5b7be7a5a28cd8a5",
-  "aika": "2026-12-09T19:30:48.318Z"
+  "sha": "2668acfdc920a988",
+  "aika": "2026-12-09T19:30:52.498Z"
  },
  "KIRJASTOT.md": {
   "sha": "e6a449a844c7f1ad",
@@ -562,5 +562,9 @@
  "aiheet/aaniportti.md": {
   "sha": "1baebffd9e672c81",
   "aika": "2026-12-09T19:30:48.318Z"
+ },
+ "aiheet/lehti.md": {
+  "sha": "5707fe396379fad8",
+  "aika": "2026-12-09T19:30:52.498Z"
  }
 }
