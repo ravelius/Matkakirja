@@ -41,4 +41,4 @@
 | Ohi ajavien autojen varjo kadulla | PÄÄLLÄ | instanssiprojektio, häipyy 25–30 m (laskussa raja korkeuden mukaan), pois 60–120 m (KartanElama.Autot.cs) | laatutasot varjot.autot [0, 1, 1, 1] | d2c7b17d59 | VS | kaupungin-valo |
 | Varjot vedessä: talot, sillat, puut ja alukset Seinellä | PÄÄLLÄ | vesi lukee kadun varjokartan (KatuVarjo.hlsl KatuVarjoVesi*); sillat ja alukset omina lajeina, tasot 2–3 kävellen | – | 6c458ec353 | VS | kaupungin-valo |
 | Puiden ja jokialusten varjo lennossa | PÄÄLLÄ | 10–2200 m kartan ulkopuolella; tasoilla 1 ja 4 puut myös kartan sisällä noin 9 m:stä; häipyy talojen varjon rajalla | KatuVarjoSaanto.LentoVarjoPaino | ece4264f30 | VS | kaupungin-valo |
-| Talojen ja puiden varjot ylhäältä koko kaupungissa | PÄÄLLÄ | kehät K2 4 km / 2 m ja K3 16 km / 8 m auringon syvyyskarttoina, sama KatuVarjoVoima kaikille pinnoille (KatuVarjoKartta.Kehat) | – | 79d3980a2f | VS | kaupungin-valo |
+| Talojen ja puiden varjot ylhäältä koko kaupungissa | PÄÄLLÄ | kehät K2 ja K3 auringon syvyyskarttoina (KatuVarjoKartta.Kehat); voima 0,49, pehmeä reuna, heikkenee latvoja kohti (VarjoLatvaPaino) | – | 9a9f2ecebe | VS | kaupungin-valo |
