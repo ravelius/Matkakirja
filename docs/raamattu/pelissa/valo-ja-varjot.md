@@ -43,3 +43,4 @@
 | Puiden ja jokialusten varjo lennossa | PÄÄLLÄ | 10–2200 m kartan ulkopuolella; tasoilla 1 ja 4 puut myös kartan sisällä noin 9 m:stä; häipyy talojen varjon rajalla | KatuVarjoSaanto.LentoVarjoPaino | ece4264f30 | VS | kaupungin-valo |
 | Talojen ja puiden varjot ylhäältä koko kaupungissa | PÄÄLLÄ | kehät K2 4 km / 2 m ja K3 16 km / 8 m auringon syvyyskarttoina, sama KatuVarjoVoima kaikille pinnoille (KatuVarjoKartta.Kehat) | – | 79d3980a2f | VS | kaupungin-valo |
 | Kaukaiset varjot tasaisina ilman möykkyjä ja vilkuntaa | PÄÄLLÄ | kaukokarttaan vain kappaleet, joiden suurin sivu > 2 kaukotekseliä; katon pudotus hystereesillä (KatuVarjoSaanto.KaukoHeittaa, Pudota) | – | a38f886aab | VS | kaupungin-valo |
+| Nähtävyydet ja niiden aukiot aina valossa, ei pilvien läikkiä | PÄÄLLÄ | levon pilven varjo ohenee nollaan nimetyn nähtävyyden kohdalla, reuna 250 m pehmeä, lennossa ja kävellen (KaupunginValo.cs Nahtavyydet) | – | ef16045706 | VS | kaupungin-valo |
