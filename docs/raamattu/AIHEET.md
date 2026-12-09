@@ -55,7 +55,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | tyolista-ja-karjet | Työlista ja kärjet | KK | 2.8 kt | 8.12.2026 |
 | agentit-ja-komennot | Agentit ja komennot | PT | 3.0 kt | 7.12.2026 |
 | latausruutu | Latausruutu | NUI | 2.6 kt | 18.11.2026 |
-| kaupungin-pohja | Kaupungin pohja | KS | 3.0 kt | 4.12.2026 |
+| kaupungin-pohja | Kaupungin pohja | KS | 2.5 kt | 9.12.2026 |
 | pallo-google-versio | Pallon Google-versio | KS | 0.9 kt | 30.11.2026 |
 | noston-kuvat | Noston kuvat | NUI | 2.3 kt | 9.12.2026 |
 | ohjain | Ohjain | PK | 3.0 kt | 7.12.2026 |
@@ -68,11 +68,11 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | iphonen-asettelu | iPhonen asettelu | NUI | 0.9 kt | 7.12.2026 |
 | intro | Intro | NUI | 0.9 kt | 8.12.2026 |
 | saatimet | Säätimet ja kytkimet | KK | 1.3 kt | 8.12.2026 |
-| valo-ja-varjot | Valo ja varjot | VS | 2.1 kt | 9.12.2026 |
+| valo-ja-varjot | Valo ja varjot | VS | 2.2 kt | 9.12.2026 |
 | materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.4 kt | 9.12.2026 |
 | aaniluvat | Ääniluvat | ÄÄ | 2.1 kt | 9.12.2026 |
 | aaniportti | Ääniportti | ÄÄ | 1.5 kt | 9.12.2026 |
 | lehti | Lehti | NUI | 1.0 kt | 9.12.2026 |
 | nostot | Nostot | NUI | 2.3 kt | 9.12.2026 |
 | noston-kohtaukset | Noston kohtaukset | NUI | 1.3 kt | 9.12.2026 |
-| kadut-ja-pinnat | Kadut ja pinnat | NS | – | – |
+| kadut-ja-pinnat | Kadut ja pinnat | NS | 1.3 kt | 9.12.2026 |

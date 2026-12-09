@@ -10,7 +10,7 @@ SÄÄNNÖT:
 5. Testit eivät tuota striimiääntä; ohitus vain omistajan luvalla. Vapaa valmis äänite tai hyväksytyn äänen uudelleenkoodaus ei ole generointia. [R-5.2]
 6. Hinta-arvio ja 3 %:n raja lasketaan kuiva-ajosta (merkit tageineen ja esiteksteineen, viimeisin toteumahinta). [R-5.2]
 12. Nosto äänitetään vasta, kun se on kokonaan kirjoitettu uudestaan ja sillä on kuvat ja ranskalaiset viivat; sitten ilman kysymystä (ei säännön 1 lupaa). [P-261117-88] S-13
-13. Intron jatkokappale: vain basso ja rytmisoittimet, sama tempo kuin intromusiikissa; prompti ei vihjaa tyyliin eikä muihin soittimiin; enintään kolme ottoa, ei peliin ennen omistajan valintaa. [P-261209-42] [P-261209-47]
+13. Musiikin prompt nimeää vain halutut soittimet ja tempon; ei tyylisanoja eikä muiden soittimien nimiä, koska ne tuovat lisää soittimia. Intron jatkokappale: vain basso ja rytmisoittimet intron tempossa, enintään kolme ottoa, ei peliin ennen omistajan valintaa. [P-261209-42] [P-261209-47]
 
 EI VIKA:
 - Ei vielä merkittyjä.
