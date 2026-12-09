@@ -68,3 +68,4 @@
 | Koneen sillat: teräspalkki tukien yli, kaari kannen yllä, kaide reunalistalla, rinnakkaiset parit yhä erillään | PÄÄLLÄ | tyyppi luettelosta, OhjelmaKohdeSillat.cs; sillan_maatuki.py; Pariisi | ei | 4a57a858c6 | KS | sillat |
 | Koneen sillat: teräspalkki tukien yli, kaari kannen yllä, kaide reunalistalla, ei päällekkäisiä kansia (Hélène Duc ja Arletty erikseen) | PÄÄLLÄ | tyyppi luettelosta, OhjelmaKohdeSillat.cs; sillan_maatuki.py; Pariisi | ei | 238af3f966 | KS | sillat |
 | Koneen sillat: yhdistetyn kannen lasku kannen levyisenä, Crimée yksi kansi | PÄÄLLÄ | LaskunKeski, OhjelmaKohdeSillat.cs; sillan_maatuki.py; Pariisi | ei | c1152cd575 | KS | sillat |
+| Rantaluiska alemmalle rantakadulle kaartuu mutkassa muurin mukana | PÄÄLLÄ | datan luiskapaikka, joka ei mahdu mutkan jänteelle, rakennetaan muurin viivaa pitkin 0,5 m:n paloina (LuiskanKaari, OhjelmaKohdeRantaPortaat.cs), kaltevuus ennallaan | joki alas | a4c4252221 | LAV | rannat |
