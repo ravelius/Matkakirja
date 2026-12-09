@@ -1,6 +1,6 @@
 # AIHEET (generoitu: node tools/kirjaa.mjs; älä muokkaa käsin)
 
-Aiheita 65 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
+Aiheita 66 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
@@ -69,3 +69,4 @@ Aiheita 65 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | intro | Intro | NUI | 0.9 kt | 8.12.2026 |
 | saatimet | Säätimet ja kytkimet | KK | 1.3 kt | 8.12.2026 |
 | valo-ja-varjot | Valo ja varjot | VS | – | – |
+| materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | – | – |
