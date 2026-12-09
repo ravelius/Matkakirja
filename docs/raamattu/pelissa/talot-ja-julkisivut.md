@@ -57,4 +57,4 @@
 | Kävellessä talot enintään 1,7 km:n päässä, ruutu ei nyi | PÄÄLLÄ | lennossa säde kasvaa muistin mukaan 4 km:iin, kävellen katto 1700 m, reuna laskee 150 m/s (TaloAlue.KattoTilassa) | – | 0eaf518dfa | PK | muistin-siivous |
 | Isojen talojen katot (≥ 1000 m²): mansardi ja aumakatto myös mutkikkaissa pohjissa | PÄÄLLÄ seuraavassa talopaistossa | katot.py alarinne_korjaa: sisärengas yksinkertaistetusta pohjasta, porrastettu syvyys | – | bc12a85239 | KS | talojen-tyyliperheet |
 | Rue du Bacin 21 talon tyyppi ja sävy katukuvista, muut ennallaan | PÄÄLLÄ seuraavassa palojen leivonnassa | tyylitiedoston savy talon tavuun, laite ennallaan | – | 0b47832f1e | KS | talojen-tyyliperheet |
-| Talo kameran alla lennossa | PÄÄLLÄ | ryhmäpeitto shaderin clipillä, korkeuspaino ja hystereesi (TaloPiilo.cs, TaloKerros.Piilo) | ei kytkintä | 8ec14ee9d9 | PK | talojen-tyyliperheet |
+| Talo kameran alla lennossa | PÄÄLLÄ | ryhmäpeitto shaderin clipillä myös naapuripalan koskettaviin renkaisiin (16 rengasta, 128 kärkeä), korkeuspaino ja hystereesi (TaloPiilo.cs, TaloKerros.Piilo) | ei kytkintä | 3ebc3118a6 | PK | talojen-tyyliperheet |
