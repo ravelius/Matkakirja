@@ -44,7 +44,7 @@ Aiheita 64 / 64. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | oikeudet-ja-ansainta | Oikeudet ja ansainta | KK | 3.0 kt | 12.11.2026 |
 | testit | Testit | NS | 3.0 kt | 2.12.2026 |
 | valmiin-maaritelma | Valmiin määritelmä | KK | 3.0 kt | 7.12.2026 |
-| juna-ja-julkaisu | Juna ja julkaisu | JU | 3.0 kt | 7.12.2026 |
+| juna-ja-julkaisu | Juna ja julkaisu | JU | 3.0 kt | 9.12.2026 |
 | laitteet-ja-simulaattorit | Laitteet ja simulaattorit | JU | 2.6 kt | 22.11.2026 |
 | kone-ja-levy | Kone ja levy | PT | 1.7 kt | 8.12.2026 |
 | tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 8.12.2026 |
