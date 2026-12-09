@@ -11,7 +11,7 @@ SÄÄNNÖT:
 6. Kortti latausruutu. [P-261117-77] [P-261118-12] [P-261118-15]
 7. Intron kuvat: kortti intro 1. [R-2.153]
 8. Kuvien määrä ja William: kortti intro 2. [R-2.161]
-9. Pariisin aloituslento korkealla, kierto päättäväinen, vino; kuvat ennen kallistusta, nykiminen niiden alle, latausta pidentämättä; lento alusta [P-261201-1] [P-261202-4] [P-261202-27]; lopuksi ilmaan Tuileries'n ylle (17) → tarina. Reitti sama joka laitteella. [R-2.210] [P-261123-22] [P-261123-45] [P-261123-48] [P-261128-5] [P-261201-5] [P-261204-27]
+9. Pariisin aloituslento korkealla, kierto päättäväinen, vino; kuvat ennen kallistusta, nykiminen niiden alle, latausta pidentämättä; lento alusta [P-261201-1] [P-261202-4] [P-261202-27]; lopuksi ilmaan Tuileries'n ylle (17) → tarina; kamera kiertää kehää isoisän ja Pulun luennan ajan ja sen jälkeen, lepokaan ei pysäytä, kunnes pelaaja tarttuu ruutuun [P-261209-41]. Reitti sama joka laitteella. [R-2.210] [P-261123-22] [P-261123-45] [P-261123-48] [P-261128-5] [P-261201-5] [P-261204-27]
 10. Lennon ja intron ajan vain Ohita (lopettaa äänineen heti); ei Pulua, ohjainnappeja, paneelia, itseaukeavaa korttia; kartta terävä. [R-2.153] [R-3.7] [R-2.151] [P-261128-5] [P-261128-35]
 11. Isoisän luenta: kortti intro 3. [P-261111-9]
 12. Aloituskaupungin luenta: kortti intro 4. [P-261201-15]
