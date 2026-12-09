@@ -75,4 +75,4 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | lehti | Lehti | NUI | 1.0 kt | 9.12.2026 |
 | nostot | Nostot | NUI | 2.3 kt | 9.12.2026 |
 | noston-kohtaukset | Noston kohtaukset | NUI | 1.3 kt | 9.12.2026 |
-| kadut-ja-pinnat | Kadut ja pinnat | NS | – | – |
+| kadut-ja-pinnat | Kadut ja pinnat | NS | 1.3 kt | 9.12.2026 |

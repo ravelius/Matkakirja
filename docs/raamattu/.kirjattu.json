@@ -4,8 +4,8 @@
   "aika": "2026-12-09T19:32:03.227Z"
  },
  "AIHEET.md": {
-  "sha": "00d017221fa7a48c",
-  "aika": "2026-12-09T19:33:18.838Z"
+  "sha": "9d17b4b96d60813e",
+  "aika": "2026-12-09T19:33:25.444Z"
  },
  "KIRJASTOT.md": {
   "sha": "e6a449a844c7f1ad",
@@ -574,5 +574,9 @@
  "aiheet/noston-kohtaukset.md": {
   "sha": "5c2793417e688ade",
   "aika": "2026-12-09T19:31:01.028Z"
+ },
+ "aiheet/kadut-ja-pinnat.md": {
+  "sha": "ec5c768c833d2ee3",
+  "aika": "2026-12-09T19:33:25.444Z"
  }
 }
