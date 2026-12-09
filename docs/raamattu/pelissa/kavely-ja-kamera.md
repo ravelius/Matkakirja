@@ -69,3 +69,4 @@
 | Kameran lähin etäisyys ja lasku kadulle | PÄÄLLÄ | lasku kadulle kaikilla kallistuksilla ilman hyppyä, verho aina silmän alla | ei kytkintä | 379d4e156d | PK | kamera |
 | Silmän korkeus maasta silmän alta | PÄÄLLÄ | rinteessä kuvakulma, ennakko, liu'un loppu ja kävelyn alku silmän alla olevasta maasta (saman kyselyn näyte, pehmennetty 0,4 s); KatuunKamera.NostonMaa | ei kytkintä | cc846bf8d8 | PK | kamera |
 | Veto ja liuku kadulle alle 60 m ilman jarrua | PÄÄLLÄ | raja mitatusta rakennusajasta, kulkukartta vetosuuntaan 1 s edelle, piste enintään 12 px sormesta (KatuunKamera.PehmeaKerroin, PalloKierto.Kavele.cs) | ei kytkintä | 5d802f7b27 | PK | kamera |
+| Lasku kadulle päättyy kävelyyn | PÄÄLLÄ | silmä ja katu samalla maalla, kävely alkaa liu'un päätteenä alle 3 m:ssä ilman jumia ja hyppyä; ei kytkintä | – | 99020cdf11 | PK | kamera |
