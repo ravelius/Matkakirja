@@ -68,3 +68,4 @@
 | Grand Palais, Petit Palais ja Orsay: ikkunat 0,4 m syvinä aukkoina, GP:n sisäänkäynnit syvinä | PÄÄLLÄ | ikkunakaista kirjaston osista, OhjelmaKohdePariisi*.cs | – | b4672f26f2 | LAV | nahtavyysmallit |
 | Pariisin tyyppikirkot: oma tyyli OSM:stä ja Wikidatasta (P149), 65 kirkkoa vaihtoi tyyliä | PÄÄLLÄ | kirkkotyylit.json + TyyppiMalli(tyyli), KartanElama.Merkit | – | be36592ab8 | LAV | kirkot |
 | Notre-Dame ja Sainte-Chapelle läheltä: syvät ikkunat, tornien kaaret, tukien pinakkelit, avoin flèche, lyijykatto (korvaa: Orsay, Louvre ja Sainte-Chapelle ilman kirjaston kiveä) | PÄÄLLÄ | goottiosat, OhjelmaKohdePariisiNotreDame.cs | – | b5b2f670cc | LAV | nahtavyysmallit |
+| Nähtävyyden sävy ei riipu etäisyydestä (ei kaukoutua eikä kaukokermaa) | PÄÄLLÄ | OhjelmaKohde.shader, NotreDameKirkko.shader | – | f892577c98 | LAV | nahtavyysmallit |
