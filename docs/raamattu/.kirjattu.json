@@ -5,7 +5,7 @@
  },
  "AIHEET.md": {
   "sha": "84d323eb37181a0d",
-  "aika": "2026-12-09T20:05:04.882Z"
+  "aika": "2026-12-09T20:21:14.977Z"
  },
  "KIRJASTOT.md": {
   "sha": "e6a449a844c7f1ad",
@@ -578,5 +578,9 @@
  "aiheet/kadut-ja-pinnat.md": {
   "sha": "17226cb1522e5a80",
   "aika": "2026-12-09T19:34:30.078Z"
+ },
+ "KIRJASTOT-rakennukset.md": {
+  "sha": "4d21615f1f3d0ce9",
+  "aika": "2026-12-09T20:21:14.977Z"
  }
 }
