@@ -11,7 +11,7 @@ SÄÄNNÖT:
 6. Juoksupelin sävyt ja kontrasti havainnekuvan tasolla: ei liian tummaa eikä vahvaa. [P-261024-2]
 7. Museon kohdevalon keila tasainen, ei kuumaa kohtaa tai heijastusta teoksesta; seinä terävä pysähdysetäisyydeltä. Kehysten, patsaiden, nurkkien varjot pehmeät. [R-2.132][R-2.133]
 8. Sää: oletus selkeä, harvoin lyhyt kuuro pilvien tummuessa, joskus ukkonen, märät kiiltävät kadut, hosteet kevyitä. Vaihtuu tunnelman (nostot), ei oikean sään mukaan. [R-2.99][P-261204-4]
-9. Taivas (Pariisin maalattu kaikkialla) ja kaupunki elävät kevyesti: pilvet, usva, liput, savu, välke, linnut. Kaupungissa selvä valosuunta, varjot kevyet, pehmeät, latvoilla heikot [P-261208-5][P-261208-30][P-261209-21][P-261209-29], pilvien valo- ja varjoläikät maassa kiinni; pallokierroksen pysäkillä kohdevalo kuin nostossa. [R-2.100][P-261118-29][P-261118-30][P-261118-35][P-261120-7][P-261202-26]
+9. Taivas (Pariisin maalattu kaikkialla) ja kaupunki elävät kevyesti: pilvet, usva, liput, savu, välke, linnut. Kaupungissa selvä valosuunta, varjot kevyet, pehmeät, latvoilla heikot, kaikille tapa B [P-261208-5][P-261208-30][P-261209-21][P-261209-40], pilvien läikät maassa kiinni; pallokierroksen pysäkillä kohdevalo kuin nostossa. [R-2.100][P-261118-29][P-261118-30][P-261118-35][P-261120-7][P-261202-26]
 10. Yö = loppuilta: taivaanrannassa purppuraa, katu-, mainos- ja ikkunavalot; julkisivuvalo pohjapiirroksen mukaan. Kuuron jälkeen ehkä sateenkaari. Pariisin 3D-ilta (kehittäjälle): aurinko laskenut, kajo, taivas valoisa. [R-2.101][P-261129-26][P-261129-27]
 
 EI VIKA:
