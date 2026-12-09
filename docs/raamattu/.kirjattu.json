@@ -4,8 +4,8 @@
   "aika": "2026-12-09T19:28:56.680Z"
  },
  "AIHEET.md": {
-  "sha": "e5516300b4618e9e",
-  "aika": "2026-12-09T19:30:44.360Z"
+  "sha": "5b7be7a5a28cd8a5",
+  "aika": "2026-12-09T19:30:48.318Z"
  },
  "KIRJASTOT.md": {
   "sha": "e6a449a844c7f1ad",
@@ -558,5 +558,9 @@
  "aiheet/materiaalit-ja-pinnat.md": {
   "sha": "8f29b70c5d3b48cc",
   "aika": "2026-12-09T19:30:44.360Z"
+ },
+ "aiheet/aaniportti.md": {
+  "sha": "1baebffd9e672c81",
+  "aika": "2026-12-09T19:30:48.318Z"
  }
 }

@@ -71,7 +71,7 @@ Aiheita 71 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | valo-ja-varjot | Valo ja varjot | VS | 2.0 kt | 9.12.2026 |
 | materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.4 kt | 9.12.2026 |
 | aaniluvat | Ääniluvat | ÄÄ | 1.8 kt | 9.12.2026 |
-| aaniportti | Ääniportti | ÄÄ | – | – |
+| aaniportti | Ääniportti | ÄÄ | 1.5 kt | 9.12.2026 |
 | lehti | Lehti | NUI | – | – |
 | nostot | Nostot | NUI | – | – |
 | noston-kohtaukset | Noston kohtaukset | NUI | – | – |
