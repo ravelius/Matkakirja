@@ -59,3 +59,4 @@
 | Kamera luennan aikana | PÄÄLLÄ | hidas kehä AjaKiertaen, jatkuu ohjaukseen | ei kytkintä | 9d24d96854 | PK | kamera |
 | Kadulle laskeutuessa raskas työ odottaa lepoa ja alkulennon kevennykset päättyvät silmän korkeudella noin 37 m, eivät kävelyn alussa | PÄÄLLÄ | Saapumisrauha lukee Lahikeha.SilmaMaassa (hystereesi 37/43 m); Kartta/Saapumisrauha.cs r. 29 ja 299 | – | 9bdbaf5d39 | PK | lahikeha |
 | Alkulento ilman kameraleikkausta | PÄÄLLÄ | esilennon hyppy latausruudun lukitun kuvan alla on peitetty leikkaus (Peite.LatausLukko), loki ei väitä "peite EI"; ei kytkintä | – | b9a97bbc00 | PK | lento-ohjaus |
+| Kattoraja lennon jälkeen | PÄÄLLÄ | lennon päättyessä matalalle kamera pysyy kattojen yllä, kunnes pelaaja liikuttaa kameraa; sitten raja liukuu pois 0,6 s (Matalakulma.KattoLepoPaino, LepoRaja) | ei kytkintä, aina päällä | pk 3612a2b3b8 | PK | kamera |
