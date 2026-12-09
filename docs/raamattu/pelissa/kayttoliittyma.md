@@ -29,3 +29,4 @@
 | Leveällä kortti vasemmalla, kohde oikealla: striimikohde, nostojen ja nähtävyyden tekstin avaus (palkki) | PÄÄLLÄ | Napautuslappu VierelleNyt, AvaaVierella; Nostokortti PyydaVierelle; Nahtavyysarkki.AvaaVierella | – | 99c5bfc0a5 | NUI | nosto-vierella |
 | Kehittäjätilan kuvanumero | PÄÄLLÄ kehittäjätilassa | oikeaan alakulmaan pelkkä luku piirretyistä kuvista sekunnissa; kirkas täydellä tahdilla, himmeä levossa (PaivitysNumero.cs); pelaaja ei näe | ei kytkintä | b27e9b584f | NS | kehittajan-kuvanumero |
 | Aloitusruutu ja kartan alku tökkimättä päivityksen jälkeen | PÄÄLLÄ | esilämmitys erinä verhossa, alkuruudulla ≤ 100 ms, kartalla levossa, ei lennossa; reitin levyhaku muistiin; Varjostinesilammitys.cs | ei kytkintä | fd82b5470d | NS | latausruutu |
+| Opas-linssi lepää hiljaa ollessaan; puhe ja lento piirtävät täydellä tahdilla | PÄÄLLÄ | OpasLepoPaatos.TaysiTahti, PeliOhjain Ruudunpaivitys.Aktiivinen | – | 6a3dcd5b5f | NS | lepo |

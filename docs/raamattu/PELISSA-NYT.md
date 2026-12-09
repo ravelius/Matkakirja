@@ -2,18 +2,18 @@
 
 Osiot (yksi tiedosto per otsikko; lue: node tools/kirjaa.mjs pelissa --osa "<otsikko>"):
 
-- [Valo ja varjot](pelissa/valo-ja-varjot.md) · 39 riviä
+- [Valo ja varjot](pelissa/valo-ja-varjot.md) · 40 riviä
 - [Taivas, utu ja kuva](pelissa/taivas-utu-ja-kuva.md) · 26 riviä
 - [Maa ja kadun pinta](pelissa/maa-ja-kadun-pinta.md) · 31 riviä
-- [Talot ja julkisivut](pelissa/talot-ja-julkisivut.md) · 56 riviä
-- [Nähtävyydet](pelissa/nahtavyydet.md) · 57 riviä
-- [Sillat, rannat ja vesi](pelissa/sillat-rannat-ja-vesi.md) · 67 riviä
+- [Talot ja julkisivut](pelissa/talot-ja-julkisivut.md) · 57 riviä
+- [Nähtävyydet](pelissa/nahtavyydet.md) · 60 riviä
+- [Sillat, rannat ja vesi](pelissa/sillat-rannat-ja-vesi.md) · 68 riviä
 - [Kalusteet, kilvet ja liikkeet](pelissa/kalusteet-kilvet-ja-liikkeet.md) · 55 riviä
-- [Ihmiset](pelissa/ihmiset.md) · 21 riviä
+- [Ihmiset](pelissa/ihmiset.md) · 23 riviä
 - [Autot ja liikenne](pelissa/autot-ja-liikenne.md) · 46 riviä
 - [Puut ja kasvit](pelissa/puut-ja-kasvit.md) · 37 riviä
-- [Kävely ja kamera](pelissa/kavely-ja-kamera.md) · 70 riviä
-- [Lento ja saapuminen](pelissa/lento-ja-saapuminen.md) · 57 riviä
+- [Kävely ja kamera](pelissa/kavely-ja-kamera.md) · 74 riviä
+- [Lento ja saapuminen](pelissa/lento-ja-saapuminen.md) · 59 riviä
 - [Kartta](pelissa/kartta.md) · 29 riviä
-- [Käyttöliittymä](pelissa/kayttoliittyma.md) · 27 riviä
+- [Käyttöliittymä](pelissa/kayttoliittyma.md) · 28 riviä
 - [Äänet](pelissa/aanet.md) · 1 riviä
