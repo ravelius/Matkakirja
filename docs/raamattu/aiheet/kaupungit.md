@@ -18,6 +18,7 @@ SÄÄNNÖT:
 19. Rakennus, silta, muu kohde napautettava [P-261129-36][P-261129-37][P-261204-39]
 21. Muiden projektien opit SUUNNITTELULLE, ei kärki: sujuvuus, sitten sillat. [P-261202-7][P-261202-49] Wienin ja Amsterdamin sillat Pariisin tapaan omalla vuorolla [P-261207-4] Kadut K2–K4 hidastuksen jälkeen [P-261204-40]
 23. Talo-osat kuvista, kaikki kerrokset: tyylikausi, yleisyys, värit kirjastoon, pienet palat [P-261209-32]
+24. Omistajan viat ennen muuta työtä: tökkiminen, värinä, maan ja tornin väri, vesisuikaleet, tiet ja reunat, katoava pinta [P-261209-55]
 
 EI VIKA:
 - Natiivin kaupunkikortin pieni herokuva.
