@@ -4,8 +4,8 @@
   "aika": "2026-12-09T19:28:56.680Z"
  },
  "AIHEET.md": {
-  "sha": "42c61be1b2f678cd",
-  "aika": "2026-12-09T19:28:56.680Z"
+  "sha": "23ed14f228472cf2",
+  "aika": "2026-12-09T19:31:01.028Z"
  },
  "KIRJASTOT.md": {
   "sha": "e6a449a844c7f1ad",
@@ -44,8 +44,8 @@
   "aika": "2026-12-09T09:46:49.010Z"
  },
  "aiheet/lehti-ja-nostot.md": {
-  "sha": "7faff99ef1c5b87e",
-  "aika": "2026-12-07T21:36:10.808Z"
+  "sha": "3821e71b69e70d95",
+  "aika": "2026-12-09T19:30:39.973Z"
  },
  "aiheet/pulu-ja-kysymykset.md": {
   "sha": "6688aabb3275d26e",
@@ -188,16 +188,16 @@
   "aika": "2026-11-12T10:54:56.054Z"
  },
  "aiheet/valo-ja-materiaalit.md": {
-  "sha": "a0992bb8d8f7e5e1",
-  "aika": "2026-12-09T19:01:03.519Z"
+  "sha": "7f8070e042fa96cc",
+  "aika": "2026-12-09T19:29:48.124Z"
  },
  "aiheet/musiikki-ja-tehosteet.md": {
   "sha": "e0347ae94951e472",
   "aika": "2026-12-03T12:51:30.058Z"
  },
  "aiheet/aaniluvat-ja-aaniportti.md": {
-  "sha": "003d4deca63bda76",
-  "aika": "2026-12-09T19:11:06.621Z"
+  "sha": "8f1f60381ec07aa9",
+  "aika": "2026-12-09T19:29:55.376Z"
  },
  "aiheet/media-ja-ampari.md": {
   "sha": "7c4bea6f63292049",
@@ -244,8 +244,8 @@
   "aika": "2026-12-04T19:17:36.533Z"
  },
  "aiheet/noston-kuvat.md": {
-  "sha": "0e6363579e6bb14b",
-  "aika": "2026-12-09T19:15:41.708Z"
+  "sha": "2943640197ddc12a",
+  "aika": "2026-12-09T19:30:02.655Z"
  },
  "aiheet/ohjain.md": {
   "sha": "95892ec055673381",
@@ -540,11 +540,39 @@
   "aika": "2026-12-08T15:19:09.841Z"
  },
  "paatokset/2026-12/09.md": {
-  "sha": "317121cc72333134",
-  "aika": "2026-12-09T19:27:42.021Z"
+  "sha": "fec8d81c3b5128c6",
+  "aika": "2026-12-09T19:30:01.086Z"
  },
  "pelissa/aanet.md": {
   "sha": "0ee0324fe6a801a4",
   "aika": "2026-12-09T19:21:48.154Z"
+ },
+ "aiheet/valo-ja-varjot.md": {
+  "sha": "8f014360ec73e2e6",
+  "aika": "2026-12-09T19:30:07.291Z"
+ },
+ "aiheet/aaniluvat.md": {
+  "sha": "aac41feb82ccb585",
+  "aika": "2026-12-09T19:30:14.356Z"
+ },
+ "aiheet/materiaalit-ja-pinnat.md": {
+  "sha": "8f29b70c5d3b48cc",
+  "aika": "2026-12-09T19:30:44.360Z"
+ },
+ "aiheet/aaniportti.md": {
+  "sha": "1baebffd9e672c81",
+  "aika": "2026-12-09T19:30:48.318Z"
+ },
+ "aiheet/lehti.md": {
+  "sha": "5707fe396379fad8",
+  "aika": "2026-12-09T19:30:52.498Z"
+ },
+ "aiheet/nostot.md": {
+  "sha": "b1b82b38a44a8b58",
+  "aika": "2026-12-09T19:30:56.781Z"
+ },
+ "aiheet/noston-kohtaukset.md": {
+  "sha": "5c2793417e688ade",
+  "aika": "2026-12-09T19:31:01.028Z"
  }
 }

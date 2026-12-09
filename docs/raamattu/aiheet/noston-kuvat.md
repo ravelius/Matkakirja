@@ -1,4 +1,4 @@
-# noston-kuvat · vastuu NUI · tarkistettu 3.12.2026
+# noston-kuvat · vastuu NUI · tarkistettu 9.12.2026
 
 TAVOITE: Noston kuvat ovat oikeita, kerronnan mukana tulevia ja oikeassa paikassa; kartalla kuvan päällä näkyy vain kohde.
 
@@ -12,12 +12,11 @@ SÄÄNNÖT:
 9. KIP:n reunakuva on oikeassa reunassa: se saa olla köyden päällä, mutta ei keskellä. [P-261123-63]
 10. Noston kuva on valoisa: ei mustaa taustaa eikä yökuvaa. Mitta: harmaasävyn keskiarvo vähintään 60/255 ja tummia pikseleitä (< 40) alle 50 %; mittaus 24.11.2026: docs/raportit/nostokuvien-kirkkaus-20261124.md. [P-261124-5]
 11. Kaupungin kartalla kuvapallo pois kohteelta, jolla on jo muu symboli; kohteen nimi symbolin alle. Symboli ei liiku: se on kiinteästi samassa maailmanpisteessä, josta nostokortti aukeaa. [P-261128-9]
-
 12. Kaupungin kartalla merkittömät kohteet näytetään nimikyltillä ilman kuvapalloa, kaikissa kaupungeissa. [P-261202-36]
-13. Tärkeimpien nostojen tapahtumat näytetään päänäkymässä 3D-animaationa (järjestys: lehti-ja-nostot 6); muut nostot ennallaan, kuvista luovutaan vähitellen. [P-261203-2] [P-261203-13] Kamera voi laskeutua kävelijän tasolle ilman kävelytilaa; näytetään vain kohteen oleellisimmat yksityiskohdat. [P-261203-3] Lähimalli luvallinen tai generoitu; omistaja katsoo ennen peliä. [P-261203-4]
-14. Animaationostossa oikeat valokuvat ja havainnekuvat säilyvät tekstin yhteydessä (näytöllä: tarinan-kuvat 5). Vuorokaudenaika saa vaihtua (palo pimeässä illassa, kaupungin valot himmeämmät); värillinen oletus, mustavalko rakeella ja kromaattisella aberraatiolla kytkimellä kokeiltavaksi. [P-261203-12] [P-261203-14] Tuileries'n raunioissa aito valokuva raunioista 1871 (Carnavalet PH4379, lupa SK), ei havainnekuvaa. [P-261203-18] Alku nykyisestä Louvresta, palo kauempaa, purussa ei hologrammia. [P-261209-43]
+13. 3D-animaationostot: kortti noston-kohtaukset 13. [P-261203-2]
+14. Animaationoston kuvat, aika ja Tuileries: kortti noston-kohtaukset 14. [P-261203-12]
 EI VIKA:
 - Ei vielä merkittyjä.
 
 TEKOTAPA:
-- Lehti ja nostot: kortti lehti-ja-nostot. Kuvien liike ja koko näytöllä: tarinan-kuvat.
+- Lehti: lehti; nostot: nostot. 3D-kohtaukset ja kamera: noston-kohtaukset. Kuvien liike ja koko näytöllä: tarinan-kuvat.
