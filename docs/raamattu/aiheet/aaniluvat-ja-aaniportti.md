@@ -4,7 +4,7 @@ TAVOITE: Pelaaja kuulee tasaista, selvää ja säröttömää ääntä. Jokainen
 
 SÄÄNNÖT:
 1. Puheäänityksen ajon alle 3 % kuukauden kiintiöstä luvittaa ja tarkastaa KK, myös uusinnan, koeoton ja uuden äänen. Iso lista ajetaan osissa portti kerrallaan; portin hylkäämän palan uusinta kuuluu samaan ajoon, muuta rooli ei hyväksy itse; kulutus KK:lle jälkikäteen. [R-5.1] [R-5.2] [P-261112-17]
-2. Yli 3 %:n puheajoon sekä generoituun musiikkiin ja tekoälyn tehosteisiin tarvitaan omistajan lupa kortilla määrineen ja hintoineen, ajo kerrallaan. Lisäys tai uusinta vaatii uuden luvan; lupa ei siirry toiselle tilille. [R-5.1] [R-5.2] [P-261129-31]
+2. Yli 3 %:n puheajoon sekä generoituun musiikkiin ja tekoälyn tehosteisiin tarvitaan omistajan lupa kortilla määrineen ja hintoineen, ajo kerrallaan. Lisäys tai uusinta vaatii uuden luvan; lupa ei siirry toiselle tilille. [R-5.1] [R-5.2] [P-261129-31] [P-261209-42]
 3. Kokonaan uudet luettavat tekstit hyväksyy KK listana ennen äänitystä. Näyte omistajalle vain hänen pyynnöstään, mukana koko prompti tunnetageineen. [R-5.1] [P-261111-5]
 4. Pelin hyväksytyt ajonaikaiset puhetoiminnot (luenta, Pulun chat, museon ympyrät) eivät tarvitse ajolupaa. [R-5.3]
 5. Testit eivät tuota striimiääntä; ohitus vain omistajan luvalla. Vapaa valmis äänite tai hyväksytyn äänen uudelleenkoodaus ei ole generointia. [R-5.2]
