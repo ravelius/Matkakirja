@@ -1,4 +1,4 @@
-# latausruutu · vastuu NUI · tarkistettu 18.11.2026
+# latausruutu · vastuu NUI · tarkistettu 10.12.2026
 
 TAVOITE: Kaupunkiin lennettäessä lento alkaa heti, kun lähtönäkymä on valmis; loput valmistuu kameran edellä näkymättömissä. Latausruutu (nimi, iskulause ja isot kuvat lukitun sumean kuvan päällä) näytetään vain, kun kaupunkia haetaan laitteelle tai lähtönäkymä ei valmistu 2 sekunnissa nimestä.
 
@@ -12,6 +12,7 @@ SÄÄNNÖT:
 5. Saapuminen yhtenä liikkeenä: kuvat ovat ruudussa jo ennen kuin kartta alkaa kallistua, jolloin kallistuksen kuorma jää niiden alle, eikä kartta kierrä ennen niitä; kuvina tärkeimpien nähtävyyksien havainnekuvat; lento on jo käynnissä, kun viimeinen kuva häipyy (ei taukoa eikä nykäystä). [P-261124-27] [P-261201-5]
 6. Havainnekuvien koko sarja myös valmiiksi ladatussa kaupungissa (pituus säännön saapuminen-ja-intro 8 mukaan: Pariisi 5, aloituskaupunki 6, muut 3). Kuvien aikana vain William; isoisän tarina lennon lopussa Tuileries'n kohdalla (saapuminen-ja-intro 8–9). [P-261124-29] [P-261124-30]
 7. Kaupungin nimi ja slogan tulevat ruutuun tökkimättä: teksti lasketaan ennalta eikä raskas työ osu sen ajalle. [P-261130-9]
+8. Alkulento ei lataa mitään: kamera vain lähestyy, sitten introkuvat ja tekstit, vasta niiden jälkeen lataus. Musiikki ja kuvien vieritys etusijalla, lataus jaksotetaan ja väistää; pidempi lataus sallittu, kunhan kaikki on koko ajan pehmeää. Kun kuvat alkavat kiertää uudestaan, yksinkertainen latauspalkki. [P-261210-5]
 
 TARKISTUS:
 - Lennon laskuririvi LL0b: näkyvissä ilmestyneitä, nousuja, piilossa myöhästyneitä ja kesken olevia näkyviä karttapaloja kaikkia 0.
