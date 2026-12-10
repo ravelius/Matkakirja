@@ -80,3 +80,4 @@
 | Kuva ei pienene turhaan kävellen | PÄÄLLÄ | kuvan koko ja 60:n portti lukevat GPU:n oikean ajan; pienennys, joka ei auta, perutaan; ei kytkintä | – | c22e339d42 | NS | piirtokoko |
 | Pariisin tarkkailupaikat: merkki matalassa lennossa, napautus laskee paikkaan | PÄÄLLÄ | Kortti Kartta/Resources/tarkkailupaikat/pariisi.json, Trocadéron silmä 1,7 m kulkukartan maasta, tornissa silmä lukittu (SilmaLukko) | – | 5c33280e05 | PK | lahikeha |
 | Lento ja kallistus tapeilla | PÄÄLLÄ | Ehto silmän korkeudesta ja liu'un tilasta (KatuunKamera.TappiJaVipuKameralle), ei vierailun tilaa; kävelyssä tappi kävelijälle ja vipu piilossa | – | 8142398277 | PK | kamera |
+| Noston kamera kiertää yhteen suuntaan, horisontti kallistuu vain kierron puolelle | PÄÄLLÄ | Datan rulla ja kestoS: suunta lukittu, säde pitkän sivun mukaan, kallistus liukuu 2 °/s; T2-datalla; KohtausKamera.cs | – | 7140971f07 | PK | kohtauskamera |
