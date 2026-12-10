@@ -69,3 +69,4 @@
 | 60 kuvan sääntö muistaa tasonsa | PÄÄLLÄ | liike alkaa viimeksi mitatulta tasolta | ei kytkintä | c32ce87a0d | NS | piirtokoko |
 | Lento ei tökkää varjojen takia | PÄÄLLÄ | kaukovarjo ja kehät K2/K3 yhdellä näytteellä, pehmeä 4 näytteen suodin vain lähivarjoissa (KatuVarjo.hlsl, VS 1ab25f94d1); syy ea35f6c003 nimetty | – | 1ab25f94d1 | NS, VS | ruudun-hinta |
 | Muistin siivous ei pysäytä kuvaa | PÄÄLLÄ | siivous ei pysäytä kuvaa lennossa, laskussa eikä kävellen | ei kytkintä | 53754f5f0c | NS | muistin-siivous |
+| Syvyys ensin kaikelle läpinäkymättömälle | PÄÄLLÄ | piilopinnat jäävät värittämättä lennossa, kartalla ja kävellen, myös iPhonella | ei kytkintä | 353849e31d | NS | kavelyn-kuva |
