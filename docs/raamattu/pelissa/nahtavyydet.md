@@ -77,3 +77,6 @@
 | Sacré-Cœurissa syvät ikkunat seinään upotetuissa kaistoissa, ruusujen kehä tasainen, kappeleissa syvät kaariaukot; Sainte-Chapellen kulmapilarit kuoren kulmissa | PÄÄLLÄ | ScRunko, ScRuusu; OhjelmaKohdePariisiSacreCoeur.cs | – | 042ab213fd | LAV | kirkot |
 | Ohjelmakohteiden syvyysveto yhteisenä sääntönä (pylväät, listat, friisit ehjinä läheltä) | PÄÄLLÄ | VetoAffiini, VetoZ; OhjelmaKohde.shader | – | bc1d7bfbc2 | LAV | nahtavyysmallit |
 | Saint-Eustachen ja Saint-Sulpicen kaari-ikkunat syvinä aukkoina | PÄÄLLÄ | KirkonKaari → OsaSyvaKaariaukko(kevyt); OhjelmaKohdeRakennukset.cs | – | 4f4effdf1f | LAV | nahtavyysmallit |
+| Tuileries'n palatsin ikkunat syvinä aukkoina | PÄÄLLÄ | TuAukko → OsaSyvaKaariaukko(kevyt) pohjakerroksen kaarissa ja Horlogen ovessa, OsaSyvaSuoraAukko ylärivit, syvyys 0,35 m; OhjelmaKohdePariisiTuileries.cs | – | 7764a9cdfb | LAV | nahtavyysmallit |
+| Nähtävyyksien pinta ei katoa lähestyttäessä lentäen (kärki kameran takana) | PÄÄLLÄ | syvyysvedon jakaja etumerkillisenä, clip.z tarkka, OhjelmaKohde.shader VetoZ | – | effa5f83cc | LAV | nahtavyysmallit |
+| Nähtävyyksien ikkunat kevyinä kaukaa | PÄÄLLÄ | syvän ikkunan kehys ja puitteet kärkilipulla pois kevyestä puoliskosta (300 m, liukuva kaista), lasi jää; Verkko.KaukoPois | – | 6fdd8165e7 | LAV | nahtavyysmallit |

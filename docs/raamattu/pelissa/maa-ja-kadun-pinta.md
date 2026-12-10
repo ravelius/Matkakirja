@@ -39,3 +39,4 @@
 | Maa ulottuu suoraan rantamuuriin, ei möykkyistä kaistaa | PÄÄLLÄ | joki alas: lajipalan vesiraja muurin viivasta ±12 m (ElavaLaji.Aukkoon) | ei kytkintä | 5c46b06526 | NS | maa |
 | Suojatien luiska häipyy pehmeästi | PÄÄLLÄ | luiskan paino kerrotaan raitojen näkyvyydellä (ElavaMaa.hlsl r. 2540 EmaLuiska *= sRaita); suojatiesilmukka kävellen vain kyljen kaistalla (r. 2532) | ei kytkintä | d5711be918 | KS | maa |
 | Maa kaukaa samanvärinen kuin läheltä talojen välissä | PÄÄLLÄ | YMP1-alueen kaukopaloilla maan pohja lähitason jalkakäytävän väri ja maankäytön okra pois z ≥ 12, ElavaTyyli.MaaPohja | – | 0717206432 | VS | elava-laattapiirto |
+| Maan väri ei vaihdu kaukaa lähelle tultaessa (Carrousel, Tuileries) | PÄÄLLÄ | kartta piirtää maan pinnat lähitason järjestyksessä (MaanPinnat.Paallekkain, ElavaTyyli), YMP1-kaupungit z11–17 | – | 0b889cec1d | VS | maa |
