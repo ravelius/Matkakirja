@@ -1,4 +1,4 @@
-# kamera · vastuu PK · tarkistettu 8.12.2026
+# kamera · vastuu PK · tarkistettu 10.12.2026
 
 TAVOITE: Elokuvan kamera ilman nykäyksiä; sama käsiala kaikkialla, vain tahti vaihtuu.
 
@@ -16,7 +16,7 @@ SÄÄNNÖT:
 12. Seurattava pysyy kuvassa. [R-2.166]
 13. Kertoja, tehosteet, kamera yhdellä aikajanalla; tauko pysäyttää kertojan. Kertojan aikana hidas kiertokehä. [R-4.23][P-261208-25]
 14. Lähtönäkymä valmis alussa; yli 20 ms:n liikeruutu hylkää ajon. [R-4.24][P-261123-70]
-15. Ohjaus: ohjain. [P-261122-17] Pitkä kävelyveto: hölkkä. Kaupungissa veto, kallistus, kierto kiihtyen ja jarruttaen. [P-261202-28]
+15. Ohjaus: ohjain. [P-261122-17] Pitkä kävelyveto: hölkkä. Kaupungissa veto, kallistus, kierto kiihtyen ja jarruttaen. [P-261202-28] Kävelyssä vipu näkyy; vivun veto tai tappi nostaa ilmaan kuin nipistys. [P-261210-3]
 16. Lennon katse kuin kävelyssä: veto oikealle = katse oikealle, pituus = nopeus, kääntyy sormi pohjassa; ohjain aina, veto voimakas, reitti pehmeä [P-261203-8]: isot heikot katkoviivaympyrät alakulmissa vain aluksi, ei tappeja; kävelyssä eri ruudunjako. [P-261202-47]
 17. Pulun silmin kävelyssä; PS1–PS5 kävelyn ja ihmisten jälkeen. [P-261123-16]
 18. Kävelykatse vedon nopeudesta: hidas 0,5×, normaali 0,6–0,85×, nopea 1,6×. [P-261124-32][P-261124-38]
@@ -28,4 +28,4 @@ EI VIKA:
 - Ei nyökkää kiihdytyksessä; kisko hidastaa mutkissa; käsikirjoitettu liike asettuu pienellä viiveellä.
 
 TEKOTAPA:
-- KIRJASTOT.md: kamera. Vahdit kamera, liike, pehmeys; KamerasaumaTestit, Kameratarkastus, Linssit-testit, käsialamittari.
+- KIRJASTOT-peli: kamera.
