@@ -40,3 +40,4 @@
 | Puusto ohenee talon katon ympärillä pehmeästi | PÄÄLLÄ | 3 m:n kaistalla osuus 1 − d/3 pois, puun indeksistä (TaloPohjaRuudukko.ReunaltaPois, LaskeTalot) | – | a3c20a587e | NUI | puukone |
 | Puut yhtenä esityksenä laskussa ja kävellen | PÄÄLLÄ | Puukone ainoa 3D-puu, taso 3D-etäisyydestä, vaihto liukuu kaistalla; KartanElama.Puukone.cs, PuuEnnakko.cs | ui kartanelama puut yksi 0\|1, oletus 1 | 58cc967baa | NUI | puukone |
 | Puiden kaarna pehmenee kartan liikkuessa | PÄÄLLÄ | Puukone.shader: kaarnan kuvion jalanjälki × (1 + 3 · _vsLiikeKohdePinta) liukuen, palaa noin 1,5 s:ssa; lehvästö ennallaan | lukon liikekevennys.kohdepinta (ennallaan), oletus 1 | b2f6a3440d | NS | puukone |
+| Puut samalla valolla ja kadun varjolla mallina ja korttina | PÄÄLLÄ | kortti ja ryhmäkortti lukevat kadun varjon ja latvuksen kaaren kuten mallipuu; KaupunkiPuu.shader | – | adf3c17aae | VS | kaupungin-valo, puut |

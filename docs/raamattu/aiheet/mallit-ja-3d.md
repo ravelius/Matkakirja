@@ -1,4 +1,4 @@
-# mallit-ja-3d · vastuu LAV · tarkistettu 12.11.2026
+# mallit-ja-3d · vastuu LAV · tarkistettu 10.12.2026
 
 TAVOITE: Pelin 3D-mallit näyttävät esikuviltaan ja kestävät katseen pelaajan katseluetäisyydeltä. Ne seisovat maassa, liikkuvat elävästi ja ovat kevyitä.
 
@@ -17,12 +17,11 @@ SÄÄNNÖT:
 12. Nykyinen Tripo-rakennus kartalla aina, kun Wikipedia-kieliä on ≥ 25 tai se on kaupunkinsa tunnetuin ja kieliä ≥ 17; muut avattaessa. Kaikkien nykyisten pysyvyys ratkaistaan pilotin koontikuvasta. [P-261120-22]
 13. Valokuvapinta ihmisiin: yksi koekuva vaatteiden istuvuuden jälkeen. [P-261125-24]
 14. Autot: luvallinen ja korkealaatuinen valmis ilmainen malli ensin, puuttuvat koodilla yhtä hyviksi kuin valmiit [P-261203-21]. Kaikkiin Euroopan kaupunkeihin; yleisyys oikean katukuvan mukaan, historialliset harvinaisina museoautoina; mallimäärä laitemittauksesta, vaihtelu väreillä. Lupa: lisenssit-ja-lataukset 3. [P-261201-29] [P-261201-30] [P-261201-31]
+15. Nähtävyyden pinta on sama läheltä ja kaukaa; osia ei kuoriudu lähestyttäessä; korjaus yleisenä sääntönä kaikille kohteille. [P-261210-7]
 
 EI VIKA:
 - Pallokartalla ei 3D-nostoja eikä erikoismalleja; merkit 2D.
 - Lippu ei pystyssä ruudun keskellä.
 
 TEKOTAPA:
-- Tavoiteluuppi ja havainnemittari: docs/tuotanto/tekotavat/3d-ja-kuvat.md kohta 11.
-- Talteen: proto-3d/_valmiit/hyvaksytyt-mallit/ (LAHTEET.md mukaan). Vertailuportti: _valmiit/kaupunkipinnat-v1/lahde/vertailuportti.zsh.
-- Tilaukset, Codex ja Tripo: grafiikan-tuotanto.
+- docs/tuotanto/tekotavat/3d-ja-kuvat.md 11; talteen proto-3d/_valmiit/hyvaksytyt-mallit/; tilaukset: grafiikan-tuotanto.
