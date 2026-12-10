@@ -82,3 +82,4 @@
 | Lento ja kallistus tapeilla | PÄÄLLÄ | Ehto silmän korkeudesta ja liu'un tilasta (KatuunKamera.TappiJaVipuKameralle), ei vierailun tilaa; kävelyssä tappi kävelijälle ja vipu piilossa | – | 8142398277 | PK | kamera |
 | Noston kamera kiertää yhteen suuntaan, horisontti kallistuu vain kierron puolelle | PÄÄLLÄ | Datan rulla ja kestoS: suunta lukittu, säde pitkän sivun mukaan, kallistus liukuu 2 °/s; T2-datalla; KohtausKamera.cs | – | 7140971f07 | PK | kohtauskamera |
 | Kävelystä ilmaan myös kallistusvivulla ja oikealla tapilla (Ohjain-napista esiin) | PÄÄLLÄ | KatuunKamera.KavelystaNousuun, sama liuku kuin nipistys | – | c463a90616 | PK | kamera |
+| Laskeutuminen nipistämällä: kävely alkaa heti myös kartassa alemmalla kadulla | PÄÄLLÄ | kävelyn ehto lukee silmän samasta maasta kuin nosto (KatuunKamera.KavelynSilmaM ruudun maalla) | – | e3068037d0 | PK | kamera |
