@@ -10,7 +10,7 @@ Hook (vain Päätoimittajan checkout, Matkakirja-fable/.claude/settings.local.js
   pyyntö työlistaan.
 - KONTEKSTIVAHTI (molemmat tapahtumat, myös roolien viestit): lukee session oman tallenteen viimeisen
   mallikutsun kontekstin TOKENEINA (KK:N PÄÄTÖS 2.12. 09.52, P-261202-15, kortti nollaus-ja-luovutus 1: samat kohdat kuin ennen ikkunan
-  vaihtoa 1 M → 400 k): PT pehmeä 200 k / kova 270 k; KK (JOHTAJA) ennakko 180 k, nollaus 200 k (P-261206-23).
+  vaihtoa 1 M → 400 k): PT pehmeä 200 k / kova 270 k; KK (JOHTAJA) ennakko 230 k, nollaus 250 k (omistaja 10.12. 12.24).
   Viesti kertoo kummankin säännön, koska koukku ei tiedä roolia. Ei riipu Postivahdista.
 - KK:N VÄLITTÄMÄT OMISTAJAN PÄÄTÖKSET (2.11.2026): UserPromptSubmit-viesti KK:lta (from=KK:n id), jonka rivi alkaa
   "OMISTAJAN PÄÄTÖS|OMISTAJAN PYYNTÖ|OMISTAJA klo", muistuttaa kirjaamaan sen työlistaan tools/asemataulu/tyolista.py:llä
@@ -40,7 +40,7 @@ TYOLISTA_KOMENTO = "python3 -I tools/asemataulu/tyolista.py"
 VANHA_H = 3
 JUNA = re.compile(r"KUITATTU|LUKITSE|OMISTAJA PYYSI|BUILD 1\d\d|TF 1\d\d|juna(an)? 1\d\d", re.I)
 IKKUNA = 400_000  # vain %-näyttöön (get_usage 2.12. 09.5x: contextWindow 400000 sekä Opus (PT) että Fable (KK))
-PT_PEHMEA, PT_KOVA, KK_ENNAKKO, KK_NOLLAUS = 200_000, 270_000, 180_000, 200_000  # P-261202-15; P-261206-23 (Johtaja 6.12. 16.50): JOHTAJA ennakko 180 k, nollaus 200 k
+PT_PEHMEA, PT_KOVA, KK_ENNAKKO, KK_NOLLAUS = 200_000, 270_000, 230_000, 250_000  # P-261202-15; P-261210-13 (omistaja 12.24, Johtaja): JOHTAJA ennakko 230 k, nollaus 250 k (oli 180/200, P-261206-23)
 LOPPU_TAVUT = 3_000_000  # viimeinen mallikutsu löytyy tallenteen lopusta
 
 
@@ -103,14 +103,15 @@ def kontekstivahti(d, sessio):
     if not polku or not os.path.exists(polku):
         return None
     tokenit = konteksti_tokenit(polku)
-    if tokenit is None or tokenit < KK_ENNAKKO:
+    if tokenit is None or tokenit < min(KK_ENNAKKO, PT_PEHMEA):
         return None
     p = f"{round(tokenit / 1000)} k ({round(100 * tokenit / IKKUNA)} % ikkunasta)"
     LUOV = ("luovutus tiedostoksi /Users/Shared/Claude/luovutukset/<rooli>-<pvm>-<klo>.md (≤ 8 kt, ei työpuuta/haaraa/PR:ää), "
             "tallenne (python3 tools/tallenna-keskustelu.py <keskustelu-uuid> <Rooli>), nollaus (clear_session self), ei viestiä Postivahdille")
-    # P-261206-23 (Johtaja 6.12. 16.50): JOHTAJA 180/200 k on PT:n pehmeän rajan alla → viesti alkaa 180 k:sta; PT-osa vasta 200 k:sta.
+    # 10.12. 12.24: viesti alkaa pienemmästä rajasta (PT 200 k, JOHTAJA 230 k); kumpikin osa vasta oman rajansa jälkeen.
     kk = (f"JOHTAJA (nollaus {KK_NOLLAUS // 1000} k): aloitus.md, nollaa itsesi heti." if tokenit >= KK_NOLLAUS else
-          f"JOHTAJA: {KK_ENNAKKO // 1000} k:ssa ennakko ja aloitus.md ajan tasalle, nollaus {KK_NOLLAUS // 1000} k:ssa työn rajalla ilman korttia (kortti nollaus-ja-luovutus 3).")
+          f"JOHTAJA: {KK_ENNAKKO // 1000} k:ssa ennakko ja aloitus.md ajan tasalle, nollaus {KK_NOLLAUS // 1000} k:ssa työn rajalla ilman korttia (kortti nollaus-ja-luovutus 3)."
+          if tokenit >= KK_ENNAKKO else f"JOHTAJA: ei toimia (ennakko {KK_ENNAKKO // 1000} k).")
     if tokenit >= PT_KOVA:
         if not saa_muistuttaa("konteksti-kova", sessio, VALI):
             return None
@@ -124,7 +125,9 @@ def kontekstivahti(d, sessio):
         return f"KONTEKSTIVAHTI (hook): konteksti {p} (kortti nollaus-ja-luovutus 1). {pt}{kk}"
     if not saa_muistuttaa("konteksti-pehmea", sessio, 2 * VALI):
         return None
-    return f"KONTEKSTIVAHTI (hook): konteksti {p} ≥ {KK_ENNAKKO // 1000} k (kortti nollaus-ja-luovutus 1). PÄÄTOIMITTAJA: ei toimia. {kk}"
+    pt = (f"PÄÄTOIMITTAJA: pehmeä raja, ei uusia isoja tehtäviä; ensimmäisellä luontevalla tauolla, viimeistään 270 k:ssa: {LUOV}. "
+          if tokenit >= PT_PEHMEA else "PÄÄTOIMITTAJA: ei toimia. ")
+    return f"KONTEKSTIVAHTI (hook): konteksti {p} (kortti nollaus-ja-luovutus 1). {pt}{kk}"
 
 
 def taulumuistutus(d, tapahtuma, sessio):
