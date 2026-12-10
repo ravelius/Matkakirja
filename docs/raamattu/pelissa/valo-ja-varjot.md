@@ -45,3 +45,4 @@
 | Kaukaiset varjot tasaisina ilman möykkyjä ja vilkuntaa | PÄÄLLÄ | kaukokarttaan vain kappaleet, joiden suurin sivu > 2 kaukotekseliä; katon pudotus hystereesillä (KatuVarjoSaanto.KaukoHeittaa, Pudota) | – | a38f886aab | VS | kaupungin-valo |
 | Nähtävyydet ja niiden aukiot aina valossa, ei pilvien läikkiä | PÄÄLLÄ | levon pilven varjo ohenee nollaan nimetyn nähtävyyden kohdalla, reuna 250 m pehmeä, lennossa ja kävellen (KaupunginValo.cs Nahtavyydet) | – | ef16045706 | VS | kaupungin-valo |
 | Puiden varjo kaukana ja lennossa | PÄÄLLÄ | kehät K2–K3 kaikilla korkeuksilla, kävellen K1:n takana; kiinteät lajit eivät poistu; tasoilla 1 ja 4 puut lähikartassa | KehaKorkeusPaino | df69e33c59 | VS | kaupungin-valo |
+| Liikkuvien varjo samalla sävyllä kuin kiinteiden | PÄÄLLÄ | alusten varjo vedessä samalla vesikertoimella; kosketusvarjo kiinteiden sävyllä; päällekkäin yksi varjo (LiikkuvaVarjo.hlsl) | – | b36d0986fa | VS | kaupungin-valo |
