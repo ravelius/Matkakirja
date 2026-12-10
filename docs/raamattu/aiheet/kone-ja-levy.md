@@ -1,9 +1,9 @@
-# kone-ja-levy · vastuu PT · tarkistettu 8.12.2026
+# kone-ja-levy · vastuu PT · tarkistettu 10.12.2026
 
 TAVOITE: Kone täydessä käytössä, ellei omistaja kiellä. Levyllä väljästi tilaa.
 
 SÄÄNNÖT:
-1. Ajot, paistot ja käännökset täysillä kellon ympäri, myös omistajan ollessa koneella. Ei GUI-automaatiota hänen ruudulleen. Omistajan tarvitessa ajot väistävät (nice 20, MAC-TAUKO), mittaukset odottavat. Ydinkatto: Clauden ajot enintään 13/16 ydintä, noin 20 % vapaana omistajalle, kunnes hän toisin sanoo [P-261209-11]. [P-261208-26] [P-261204-16] [P-261204-22] [P-261204-25] [P-261202-22] [P-261125-30] [P-261130-5] [P-261130-6] [P-261125-25] [R-12.13] Pelin töillä koko kone, ei 80 %:n kattoa. [P-261209-18] [P-261209-24]
+1. Ajot, paistot ja käännökset täysillä kellon ympäri, myös omistajan ollessa koneella. Ei GUI-automaatiota hänen ruudulleen. Omistajan tarvitessa ajot väistävät (nice 20, MAC-TAUKO), mittaukset odottavat. Ydinkatto: Clauden ajot enintään 13/16 ydintä, noin 20 % vapaana omistajalle, kunnes hän toisin sanoo [P-261209-11]. [P-261208-26] [P-261204-16] [P-261204-22] [P-261204-25] [P-261202-22] [P-261125-30] [P-261130-5] [P-261130-6] [P-261125-25] [R-12.13] Katto taas voimassa: kaikki Clauden käyttö koko prosessipuuna enintään 80 % koneesta, raskaita ajoja yksi kerrallaan, 4 tekijää (NS, VS, LAV, PK; KS vain nykyinen työ loppuun) [P-261210-9] [P-261209-18] [P-261209-24]
 2. Muuten ei alennettua prioriteettia. Rinnakkaisajot muistin ja mittauksen pätevyyden mukaan (JU); paisto, kun muisti ja käännöslukko vapaina. Kuvattoman ajon tarkkuus saa laskea, jos se tuo 3. rinnakkaisen. [P-261125-30] [P-261129-28] [R-12.12]
 3. Mittausikkunassa ei pushata eikä ajeta savukkeita; commit jää paikalliseksi. [R-12.13]
 4. Toisen prosessia ei pysäytetä jumissakaan; prioriteetin saa laskea, pid omistajalle. [R-12.13]
@@ -18,4 +18,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Ennen GPU-työtä tools/gpu-vapaa.sh.
-- Ydinkatto: julkaisija-tyokalut/ydinkatto-vahti.zsh (YDINKATTO.paalla = ytimet; vapaa < 19 % → käännös- ja paistoapurit tauolla jaksoittain, STOP/CONT ≤ 0,5 s); ju-vahti ei aloita uutta Mac-ajoa, kun tauko ≥ 30 %. Vain omat käännösapurit; ei mittaus- eikä iPad-ajon aikana; irrotettu varmistin antaa CONT:n vahdin kaatuessa. Aikakatkaisu tai vääristynyt luku tauon takia → taustaluokka ja rivi. [P-261209-11]
+- Ydinkatto: julkaisija-tyokalut/ydinkatto-vahti.zsh (YDINKATTO.paalla; vapaa < 20 % = YDINKATTO_VAPAA; pois: YDINKATTO.pois-<P-tunnus> → käännös- ja paistoapurit tauolla jaksoittain, STOP/CONT ≤ 0,5 s); ju-vahti ei aloita uutta Mac-ajoa, kun tauko ≥ 30 %. Vain omat käännösapurit; ei mittaus- eikä iPad-ajon aikana; irrotettu varmistin antaa CONT:n vahdin kaatuessa. Aikakatkaisu tai vääristynyt luku tauon takia → taustaluokka ja rivi. [P-261209-11]
