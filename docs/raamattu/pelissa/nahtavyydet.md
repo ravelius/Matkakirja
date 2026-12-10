@@ -76,3 +76,4 @@
 | Pariisin talona olleet 69 kappelia ja kirkkoa (myös Val-de-Grâce, Salpêtrière) tyyppikirkkoina, talo pois | PÄÄLLÄ | merkit-pariisi-kartta.bytes 340 merkkiä, talot pariisi v50 | – | c1d0c9de7a | LAV | kirkot |
 | Sacré-Cœurissa syvät ikkunat seinään upotetuissa kaistoissa, ruusujen kehä tasainen, kappeleissa syvät kaariaukot; Sainte-Chapellen kulmapilarit kuoren kulmissa | PÄÄLLÄ | ScRunko, ScRuusu; OhjelmaKohdePariisiSacreCoeur.cs | – | 042ab213fd | LAV | kirkot |
 | Ohjelmakohteiden syvyysveto yhteisenä sääntönä (pylväät, listat, friisit ehjinä läheltä) | PÄÄLLÄ | VetoAffiini, VetoZ; OhjelmaKohde.shader | – | bc1d7bfbc2 | LAV | nahtavyysmallit |
+| Saint-Eustachen ja Saint-Sulpicen kaari-ikkunat syvinä aukkoina | PÄÄLLÄ | KirkonKaari → OsaSyvaKaariaukko(kevyt); OhjelmaKohdeRakennukset.cs | – | 4f4effdf1f | LAV | nahtavyysmallit |
