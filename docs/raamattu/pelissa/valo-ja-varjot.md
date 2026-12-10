@@ -49,3 +49,4 @@
 | Ihmisten, autojen ja jokialusten varjo yhtä tumma talon varjossa, alusten varjo kuten puiden | PÄÄLLÄ | KulkijaVarjo.shader ja AlusLentoVarjo.shader, paino KatuVarjoSaanto.AlusLentoVarjoPaino | – | 09dc9b61c2 | VS | kaupungin-valo |
 | Nähtävyyksien pinta: sama varjo joka etäisyydeltä, ei vaaleita laikkuja Eiffelin ja Montparnassen pinnalla | PÄÄLLÄ | KatuVarjo.hlsl KatuVarjoKerroinNahtavyys, OhjelmaKohde.shader | – | 23cfc86a5f | VS | katuvarjo |
 | Lento ja lasku katuun: varjot ja valo eivät nykäise kuvaa; lennon kevennys häivyttää varjot yhdellä säännöllä | PÄÄLLÄ | KatuVarjoKartta (varaukset, LentoPaino), KaupunginValo.hlsl (aukot ruudukosta) | – | 700811ce4a | VS | katuvarjo |
+| Maan keskiväri sama joka korkeudelta | PÄÄLLÄ | häipyvä varjo sulaa keskiarvoonsa: kehät yli 300 m ja lennon kevennyksessä, pilvet keskiarvoon | ei kytkintä | 3e9fb5214f | VS | katuvarjo |
