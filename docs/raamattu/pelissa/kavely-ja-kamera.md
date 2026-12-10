@@ -78,4 +78,4 @@
 | Tapeilla kadulle asti ja kävely samasta asennosta | PÄÄLLÄ | tappilento laskee sormien alarajaan (1,7 m, talon läpi), nopeus RajaNyt; alle 3 m kävely; LentoOhjaus, PalloKierto.Lento.cs | – | 9c3598d205 | PK | kamera |
 | Kierto laskussa ja kävelyn alku | PÄÄLLÄ | kahden sormen kierto laskun kaistalla kiertää sormien välissä näkyvää pintaa; kävelyn alkaessa kesken eleen sormet eivät ohjaa kävelyä ennen nostoa | – | 62705fc6e7 | PK | kamera |
 | Kuva ei pienene turhaan kävellen | PÄÄLLÄ | kuvan koko ja 60:n portti lukevat GPU:n oikean ajan; pienennys, joka ei auta, perutaan; ei kytkintä | – | c22e339d42 | NS | piirtokoko |
-| Pariisin tarkkailupaikat: merkki matalassa lennossa, napautus laskee paikkaan | PÄÄLLÄ | Kortti Kartta/Resources/tarkkailupaikat/pariisi.json, sama liuku kuin vierailussa, tornissa silmä lukittu (SilmaLukko) | – | 3b290cf521 | PK | lahikeha |
+| Pariisin tarkkailupaikat: merkki matalassa lennossa, napautus laskee paikkaan | PÄÄLLÄ | Kortti Kartta/Resources/tarkkailupaikat/pariisi.json, Trocadéron silmä 1,7 m kulkukartan maasta, tornissa silmä lukittu (SilmaLukko) | – | 5c33280e05 | PK | lahikeha |
