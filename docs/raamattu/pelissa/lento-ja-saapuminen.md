@@ -67,3 +67,4 @@
 | Lennon ja kävelyn kuvan tarkkuus | PÄÄLLÄ | yksi 60 kuvan sääntö, kuva täysi kun jaksaa; alle 60 portaaton 1,0–0,5, varjot viimeisenä (PiirtokokoPaatos.cs, PiirtokokoVahti.cs) | ei kytkintä | c6e19f44e7 | NS | piirtokoko |
 | Kevennys: reunat ensin | PÄÄLLÄ | MSAA 4 → 2 → 1, sitten kuvan koko, varjot viimeisenä | ei kytkintä | 38639a1db6 | NS | piirtokoko |
 | 60 kuvan sääntö muistaa tasonsa | PÄÄLLÄ | liike alkaa viimeksi mitatulta tasolta | ei kytkintä | c32ce87a0d | NS | piirtokoko |
+| Lento ei tökkää varjojen takia | PÄÄLLÄ | kaukovarjo ja kehät K2/K3 yhdellä näytteellä, pehmeä 4 näytteen suodin vain lähivarjoissa (KatuVarjo.hlsl, VS 1ab25f94d1); syy ea35f6c003 nimetty | – | 1ab25f94d1 | NS, VS | ruudun-hinta |
