@@ -3,7 +3,7 @@
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
 | Maa läheltä lajeittain: asfaltti, reunakivi, kiveys, laatta, nurmi, hiekka, vesi | PÄÄLLÄ | maan varjostin ElavaMaa.hlsl lajipalasta maailman metreissä (ElavaMaa.cs r. 292 Sallittu = true, Kivetty = true) | valo maa 0\|1, oletus 1 | ennen 224.226 | NS, VS | maa |
-| Kävelyn maa: viivat, suojatiet ja reunakivet kadun päähän asti | PÄÄLLÄ | kävelytila silmä alle 10 m, lähiraja 120–200 m (ElavaMaa.cs r. 43 Kavely = true; Komennot.cs r. 73) | maa kavely 0\|1, oletus 1 | 224.260 | NS | maa |
+| Kävelyn maa: viivat, suojatiet ja reunakivet kadun päähän asti | PÄÄLLÄ | silmä alle 10 m; lähiraja liukuu 120–200 m:iin silmän laskiessa 10 → 5 m (ElavaMaaLento.cs LahirajaPaino) | maa kavely 0\|1, oletus 1 | 76c1b7516c | NS, VS | maa |
 | Kadun kuvatut pinnat: asfaltin rae, nupukivet, laatat ja reunakivi | PÄÄLLÄ | kirjaston kuvapinnat maahan, oletus kortin "pinnat" mukaan eli vain Pariisi (PintaSaanto.cs r. 36, kaupungit.json r. 14) | pinnat maa 0\|1, oletus 1 Pariisissa | 224.249 | VS | maa, ainekirjasto |
 | Kadun kuluma: ajourat ja kourun lika | PÄÄLLÄ | samassa maan pinnassa (ElavaMaa.hlsl r. 1322–1331, käytetyt pinnat LAHTOTILA.md) | pinnat maa | 224.249 | VS | maa |
 | Lika maassa seinän juuressa | TEKEMÄTTÄ | jonossa NS:lle tien pinnan jälkeen (pienet-viat.md MYÖHEMMIN, P-261129-21) | – | – | NS | maa |
