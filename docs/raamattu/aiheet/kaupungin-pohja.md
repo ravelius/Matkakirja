@@ -18,6 +18,7 @@ SÄÄNNÖT:
 13. Kävely ja lento yhdeksi näkymäksi, vain etäisyys ratkaisee: selvityksessä; ensin laskeutuminen ja nousu, sitten vapaa matala lento. [P-261204-7] [P-261204-29]
 14. Talon katon alareuna ei värise (havainto Louvren takana Eiffelin suunnasta; omistaja etsii lisää). [P-261210-6]
 15. Omistajan havaitseman vian korjaus on yleinen sääntö koko Pariisiin, ei paikkakohtainen paikkaus; nimetty paikka vain syyn etsintään. [P-261210-12]
+16. Puut ja tarkkuustason vaihto: kortti kadut-ja-pinnat 19–20. [P-261210-11] [P-261210-10]
 
 EI VIKA:
 - Ei merkittyjä.
