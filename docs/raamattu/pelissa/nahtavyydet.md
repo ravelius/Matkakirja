@@ -71,3 +71,4 @@
 | Nähtävyyden sävy ei riipu etäisyydestä (ei kaukoutua eikä kaukokermaa) | PÄÄLLÄ | OhjelmaKohde.shader, NotreDameKirkko.shader | – | f892577c98 | LAV | nahtavyysmallit |
 | Eiffelin 1. kerroksen palkisto ja friisi 7,1 m:n paloina, friisin syvyysveto 0,5 m (otsa sama läheltä ja kaukaa) | PÄÄLLÄ | OhjelmaKohdeEiffel.cs | – | 27d8ebfb50 | LAV | nahtavyysmallit |
 | Invalidit, Opéra ja Panthéon läheltä: kultakupolin listat ja nupit, veistosryhmät, uurteet, kohokuva, syvät ikkunat | PÄÄLLÄ | OhjelmaKohdeOsatTarkkuus.cs | – | 922e1f278f | LAV | nahtavyysmallit |
+| Arts et Métiers, Moskeijan minareetti ja Tour Montparnasse: ikkunat syvinä aukkoina, Montparnassen ikkunanauhat 0,35 m kerrosvöiden takana | PÄÄLLÄ | OsaSyvaKaariIkkuna, OsaSuippoIkkuna, VpSisenna; OhjelmaKohdePariisi{ArtsMetiers,Moskeija,Montparnasse}.cs | – | 66890cf1cc | LAV | nahtavyysmallit |
