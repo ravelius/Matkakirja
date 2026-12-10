@@ -1,4 +1,4 @@
-# kaupungin-pohja · vastuu KS · tarkistettu 9.12.2026
+# kaupungin-pohja · vastuu KS · tarkistettu 10.12.2026
 
 TAVOITE: Pohjakartta on rauhallinen ja yhtenäinen: katot, asfaltti ja vesi eivät muutu häiritsevästi zoomattaessa.
 
@@ -16,6 +16,7 @@ SÄÄNNÖT:
 11. Pintojen raja: kortti kadut-ja-pinnat 11. [P-261130-3]
 12. Katumitat: kortti kadut-ja-pinnat 12. [P-261202-32]
 13. Kävely ja lento yhdeksi näkymäksi, vain etäisyys ratkaisee: selvityksessä; ensin laskeutuminen ja nousu, sitten vapaa matala lento. [P-261204-7] [P-261204-29]
+14. Talon katon alareuna ei värise (havainto Louvren takana Eiffelin suunnasta; omistaja etsii lisää). [P-261210-6]
 
 EI VIKA:
 - Ei merkittyjä.
