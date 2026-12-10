@@ -3,7 +3,7 @@
 TAVOITE: Kone täydessä käytössä, ellei omistaja kiellä. Levyllä väljästi tilaa.
 
 SÄÄNNÖT:
-1. Ajot, paistot ja käännökset täysillä kellon ympäri, myös omistajan ollessa koneella. Ei GUI-automaatiota hänen ruudulleen. Omistajan tarvitessa ajot väistävät (nice 20, MAC-TAUKO), mittaukset odottavat. Ydinkatto: Clauden ajot enintään 13/16 ydintä, noin 20 % vapaana omistajalle, kunnes hän toisin sanoo [P-261209-11]. [P-261208-26] [P-261204-16] [P-261204-22] [P-261204-25] [P-261202-22] [P-261125-30] [P-261130-5] [P-261130-6] [P-261125-25] [R-12.13] Katto taas voimassa: kaikki Clauden käyttö koko prosessipuuna enintään 80 % koneesta, raskaita ajoja yksi kerrallaan, 4 tekijää (NS, VS, LAV, PK; KS vain nykyinen työ loppuun) [P-261210-9] [P-261209-18] [P-261209-24]
+1. Ajot, paistot ja käännökset täysillä kellon ympäri, myös omistajan ollessa koneella. Ei GUI-automaatiota hänen ruudulleen. Omistajan tarvitessa ajot väistävät (nice 20, MAC-TAUKO), mittaukset odottavat. Täysi teho ilman ydinkattoa: aiemmat katot (13/16 ydintä, 80 %) poistettu, neljä tekijää ennallaan [P-261210-24] (korvaa P-261210-9, P-261209-11, P-261209-18, P-261209-24). [P-261208-26] [P-261204-16] [P-261204-22] [P-261204-25] [P-261202-22] [P-261125-30] [P-261130-5] [P-261130-6] [P-261125-25] [R-12.13]
 2. Muuten ei alennettua prioriteettia. Rinnakkaisajot muistin ja mittauksen pätevyyden mukaan (JU); paisto, kun muisti ja käännöslukko vapaina. Kuvattoman ajon tarkkuus saa laskea, jos se tuo 3. rinnakkaisen. [P-261125-30] [P-261129-28] [R-12.12]
 3. Mittausikkunassa ei pushata eikä ajeta savukkeita; commit jää paikalliseksi. [R-12.13]
 4. Toisen prosessia ei pysäytetä jumissakaan; prioriteetin saa laskea, pid omistajalle. [R-12.13]
