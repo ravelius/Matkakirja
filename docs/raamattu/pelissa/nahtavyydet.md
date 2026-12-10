@@ -73,3 +73,4 @@
 | Invalidit, Opéra ja Panthéon läheltä: kultakupolin listat ja nupit, veistosryhmät, uurteet, kohokuva, syvät ikkunat | PÄÄLLÄ | OhjelmaKohdeOsatTarkkuus.cs | – | 922e1f278f | LAV | nahtavyysmallit |
 | Arts et Métiers, Moskeijan minareetti ja Tour Montparnasse: ikkunat syvinä aukkoina, Montparnassen ikkunanauhat 0,35 m kerrosvöiden takana | PÄÄLLÄ | OsaSyvaKaariIkkuna, OsaSuippoIkkuna, VpSisenna; OhjelmaKohdePariisi{ArtsMetiers,Moskeija,Montparnasse}.cs | – | 66890cf1cc | LAV | nahtavyysmallit |
 | Sorbonne, Luxembourgin palatsi ja Gare du Nord: ikkunat, ovet ja syvennykset 0,4 m syvinä aukkoina | PÄÄLLÄ | OsaSyvaKaariaukko(-t) ja OsaSyvaSuoraAukko, OhjelmaKohdePariisi*.cs | – | 9dd8dda182 | LAV | nahtavyysmallit |
+| Pariisin talona olleet 69 kappelia ja kirkkoa (myös Val-de-Grâce, Salpêtrière) tyyppikirkkoina, talo pois | PÄÄLLÄ | merkit-pariisi-kartta.bytes 340 merkkiä, talot pariisi v50 | – | c1d0c9de7a | LAV | kirkot |
