@@ -63,3 +63,4 @@
 | Laskeutuessa tahti ja tarkkuus eivät hypi | PÄÄLLÄ | nousu heti, lasku pidon jälkeen (tahti 0,5 s, koko+MSAA 1 s), lämpö ohittaa; VaihtoPito, KavelyTahtiPaatos.cs | – | 8a15d9cb9e | NS | kavelyn-tahti |
 | Kierto jatkuu Pulun puheen ajan | PÄÄLLÄ | kehä kiertää kunnes pelaaja koskee ruutuun; ei kytkintä | – | 8a454bfde1 | PK | lento-ohjaus |
 | Intromusiikki jatkuu ja häipyy | PÄÄLLÄ | Pariisin nopea on 134,6 s:n jatkotiedosto; ei kytkintä | – | 1cab7e494e | PK | lento-ohjaus |
+| Pariisin intro tulee heti, lataus vasta kuvien jälkeen sulavasti; palkki jos odotus jatkuu | PÄÄLLÄ | pito napautuksesta kuviin ja nimeen, porrastus, jaksotus 3/ruutu, intro 4 ms | – | 7b3afa57f6 | NS | elava-laattapiirto |
