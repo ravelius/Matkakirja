@@ -3,7 +3,7 @@
 TAVOITE: Kevyt konteksti joka sessiossa; työ jatkuu nollauksen yli; seuraaja tietää, mikä on kesken ja missä.
 
 SÄÄNNÖT:
-1. Rajat pehmeä–kova (tokenit): Postivahti 130–200 k, PT 200–270 k, KK 180 (ennakko)–200 k, CHAT 330–350 k, NR kokeena 250–300 k, muut 220–250 k; apulainen 170 k. [P-261207-14] [P-261207-11] [R-7.37] [P-261112-15] [P-261202-15] [P-261206-23]
+1. Rajat pehmeä–kova (tokenit): Postivahti 130–200 k, PT 200–270 k, KK 230 (ennakko)–250 k, CHAT 330–350 k, NR kokeena 250–300 k, muut 220–250 k; apulainen 170 k. [P-261207-14] [P-261207-11] [R-7.37] [P-261112-15] [P-261202-15] [P-261206-23] [P-261210-13]
 2. Pehmeän rajan yli ei uutta isoa tehtävää; nollaus ensi tauolla, viimeistään kovalla; ajo viedään loppuun (kova raja saa ylittyä). [R-7.37]
 3. Jokainen nollaa itsensä luvatta samassa vuorossa: luovutustiedosto luovutuskansioon (ei haaraa, ei PR:ää; se on Postivahdin merkki, ei viestiä); KK:lla ja PT:llä myös tallenne; nollaus. KK kertoo omistajalle ennen nollausta (CHAT nollautuu merkeittä). [P-261104-6] [P-261111-5] [P-261112-10] [P-261117-18] [P-261120-28] [P-261128-32]
 4. 'Odotan nollausta' ei ole lopputila; estävä jonoviesti käsitellään ja nollataan heti. [P-261105-6] [R-7.37]
@@ -21,7 +21,7 @@ EI VIKA:
 - Postivahti ei nollaa muita sessioita.
 
 TEKOTAPA:
-- Luovutus /Users/Shared/Claude/luovutukset/<rooli>-<pvm>-<aika>.md; KK:lla keskustelukanava/aloitus.md.
+- Luovutus Claude/luovutukset/<rooli>-<pvm>-<aika>.md; KK:lla keskustelukanava/aloitus.md.
 - Tallenne tools/tallenna-keskustelu.py; aloitusviestit Matkakirja-posti/NOLLAUS.md.
 - Koot tarkista-tiedostokoot.sh.
 
