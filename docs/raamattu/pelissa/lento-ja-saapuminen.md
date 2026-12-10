@@ -71,3 +71,4 @@
 | Muistin siivous ei pysäytä kuvaa | PÄÄLLÄ | siivous ei pysäytä kuvaa lennossa, laskussa eikä kävellen | ei kytkintä | 53754f5f0c | NS | muistin-siivous |
 | Syvyys ensin kaikelle läpinäkymättömälle | PÄÄLLÄ | piilopinnat jäävät värittämättä lennossa, kartalla ja kävellen, myös iPhonella | ei kytkintä | 353849e31d | NS | kavelyn-kuva |
 | Kuvan koon vaihto ei tökkää | PÄÄLLÄ | täysi kuva 1 s poissaolon jälkeen, kävely ja lento omat muistit; PiirtokokoPaatos.cs | ei kytkintä | e33fb44cde | NS | piirtokoko |
+| Uusi tulee näkyviin tasaisesti | PÄÄLLÄ | rakentajat vuorottelevat latausvuorossa maahan tultaessa ja kävellen | ei kytkintä | a037c4ebc8 | NS | latausvuoro |
