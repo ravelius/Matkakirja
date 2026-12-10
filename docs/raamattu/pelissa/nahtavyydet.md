@@ -79,3 +79,4 @@
 | Saint-Eustachen ja Saint-Sulpicen kaari-ikkunat syvinä aukkoina | PÄÄLLÄ | KirkonKaari → OsaSyvaKaariaukko(kevyt); OhjelmaKohdeRakennukset.cs | – | 4f4effdf1f | LAV | nahtavyysmallit |
 | Tuileries'n palatsin ikkunat syvinä aukkoina | PÄÄLLÄ | TuAukko → OsaSyvaKaariaukko(kevyt) pohjakerroksen kaarissa ja Horlogen ovessa, OsaSyvaSuoraAukko ylärivit, syvyys 0,35 m; OhjelmaKohdePariisiTuileries.cs | – | 7764a9cdfb | LAV | nahtavyysmallit |
 | Nähtävyyksien pinta ei katoa lähestyttäessä lentäen (kärki kameran takana) | PÄÄLLÄ | syvyysvedon jakaja etumerkillisenä, clip.z tarkka, OhjelmaKohde.shader VetoZ | – | effa5f83cc | LAV | nahtavyysmallit |
+| Nähtävyyksien ikkunat kevyinä kaukaa | PÄÄLLÄ | syvän ikkunan kehys ja puitteet kärkilipulla pois kevyestä puoliskosta (300 m, liukuva kaista), lasi jää; Verkko.KaukoPois | – | 6fdd8165e7 | LAV | nahtavyysmallit |
