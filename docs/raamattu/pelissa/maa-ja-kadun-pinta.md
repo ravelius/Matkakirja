@@ -40,3 +40,5 @@
 | Suojatien luiska häipyy pehmeästi | PÄÄLLÄ | luiskan paino kerrotaan raitojen näkyvyydellä (ElavaMaa.hlsl r. 2540 EmaLuiska *= sRaita); suojatiesilmukka kävellen vain kyljen kaistalla (r. 2532) | ei kytkintä | d5711be918 | KS | maa |
 | Maa kaukaa samanvärinen kuin läheltä talojen välissä | PÄÄLLÄ | YMP1-alueen kaukopaloilla maan pohja lähitason jalkakäytävän väri ja maankäytön okra pois z ≥ 12, ElavaTyyli.MaaPohja | – | 0717206432 | VS | elava-laattapiirto |
 | Maan väri ei vaihdu kaukaa lähelle tultaessa (Carrousel, Tuileries) | PÄÄLLÄ | kartta piirtää maan pinnat lähitason järjestyksessä (MaanPinnat.Paallekkain, ElavaTyyli), YMP1-kaupungit z11–17 | – | 0b889cec1d | VS | maa |
+| Maa läheltä lajeittain; rajat suoria tai kaaria; ranta ja altaan reuna suoria myös kävellen | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja; lähellä EmaKenttaTarkka, rannan A EmaKenttaA | valo maa 0\|1, oletus 1 | 90be9c1de2 | NS, VS, KS | maa |
+| Maa läheltä lajeittain; rajat suoria myös kävellen | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja; lähellä kentät tekseleittäin (EmaKenttaTarkka), ei sahaa | valo maa 0\|1, oletus 1 | ab139edfe0 | NS, VS, KS | maa |

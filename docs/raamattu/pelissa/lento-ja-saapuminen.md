@@ -64,3 +64,6 @@
 | Kierto jatkuu Pulun puheen ajan | PÄÄLLÄ | kehä kiertää kunnes pelaaja koskee ruutuun; ei kytkintä | – | 8a454bfde1 | PK | lento-ohjaus |
 | Intromusiikki jatkuu ja häipyy | PÄÄLLÄ | Pariisin nopea on 134,6 s:n jatkotiedosto; ei kytkintä | – | 1cab7e494e | PK | lento-ohjaus |
 | Pariisin intro tulee heti, lataus vasta kuvien jälkeen sulavasti; palkki jos odotus jatkuu | PÄÄLLÄ | pito napautuksesta kuviin ja nimeen, porrastus, jaksotus 3/ruutu, intro 4 ms | – | 7b3afa57f6 | NS | elava-laattapiirto |
+| Lennon ja kävelyn kuvan tarkkuus | PÄÄLLÄ | yksi 60 kuvan sääntö, kuva täysi kun jaksaa; alle 60 portaaton 1,0–0,5, varjot viimeisenä (PiirtokokoPaatos.cs, PiirtokokoVahti.cs) | ei kytkintä | c6e19f44e7 | NS | piirtokoko |
+| Kevennys: reunat ensin | PÄÄLLÄ | MSAA 4 → 2 → 1, sitten kuvan koko, varjot viimeisenä | ei kytkintä | 38639a1db6 | NS | piirtokoko |
+| 60 kuvan sääntö muistaa tasonsa | PÄÄLLÄ | liike alkaa viimeksi mitatulta tasolta | ei kytkintä | c32ce87a0d | NS | piirtokoko |
