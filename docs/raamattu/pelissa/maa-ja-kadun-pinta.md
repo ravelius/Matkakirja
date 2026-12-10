@@ -3,7 +3,7 @@
 | Asia | Tila | Miten tehty | Kytkin ja oletus | Versio | Tekijä | Kirjasto |
 |---|---|---|---|---|---|---|
 | Maa läheltä lajeittain: asfaltti, reunakivi, kiveys, laatta, nurmi, hiekka, vesi | PÄÄLLÄ | maan varjostin ElavaMaa.hlsl lajipalasta maailman metreissä (ElavaMaa.cs r. 292 Sallittu = true, Kivetty = true) | valo maa 0\|1, oletus 1 | ennen 224.226 | NS, VS | maa |
-| Kävelyn maa: viivat, suojatiet ja reunakivet kadun päähän asti | PÄÄLLÄ | kävelytila silmä alle 10 m, lähiraja 120–200 m (ElavaMaa.cs r. 43 Kavely = true; Komennot.cs r. 73) | maa kavely 0\|1, oletus 1 | 224.260 | NS | maa |
+| Kävelyn maa: viivat, suojatiet ja reunakivet kadun päähän asti | PÄÄLLÄ | silmä alle 10 m; lähiraja liukuu 120–200 m:iin silmän laskiessa 10 → 5 m (ElavaMaaLento.cs LahirajaPaino) | maa kavely 0\|1, oletus 1 | 76c1b7516c | NS, VS | maa |
 | Kadun kuvatut pinnat: asfaltin rae, nupukivet, laatat ja reunakivi | PÄÄLLÄ | kirjaston kuvapinnat maahan, oletus kortin "pinnat" mukaan eli vain Pariisi (PintaSaanto.cs r. 36, kaupungit.json r. 14) | pinnat maa 0\|1, oletus 1 Pariisissa | 224.249 | VS | maa, ainekirjasto |
 | Kadun kuluma: ajourat ja kourun lika | PÄÄLLÄ | samassa maan pinnassa (ElavaMaa.hlsl r. 1322–1331, käytetyt pinnat LAHTOTILA.md) | pinnat maa | 224.249 | VS | maa |
 | Lika maassa seinän juuressa | TEKEMÄTTÄ | jonossa NS:lle tien pinnan jälkeen (pienet-viat.md MYÖHEMMIN, P-261129-21) | – | – | NS | maa |
@@ -35,4 +35,5 @@
 | Maa kaukaa samanvärinen kuin läheltä: nurmi, hiekka, käytävät, isot liikenneympyrät, aukiot | PÄÄLLÄ | pintavärit aidon maan vakioista (ElavaTyyli.KaukoRenkaat ja KatuTayte; tyyli e28) | – | a4bf8a27b4 | VS | maa |
 | Katu reunakivestä reunakiveen asfalttia pyöräkaistoineen (ei rakoja), käytävät vaaleaa soraa | PÄÄLLÄ | laji26 katutila (ElavaLaji R, PY), kaistojen raot umpeen (tee_ymparisto.sulje_pyorarakot), EmaSora, EmaAsfaltti | valo maa 0\|1, oletus 1 | e948cba2bc | KS | maa |
 | Jalkakäytävän reuna suora ja suuren kävelyaukion kiveys vaaleaa laattaa | PÄÄLLÄ | pintojen peitto lajipalaan tarkasta pinta-alasta (ElavaYmparisto.Peitto, ElavaLaji.PiirraVuokralla); aukio ≥ 5 000 m² sett → laatta (tee_ymparisto.py aukion_pinta) | – | f3e4409006 | NS | maa |
-| Maa kaukaa samanvärinen kuin läheltä: nurmi, hiekka, käytävät, aukiot ja kivetyt | PÄÄLLÄ | kivetyt karttaan kaikkialle lähitason keskivärillä (MaanPinnat.KarttaYmparisto, -kivetty1); laji ei häivy lähellä | – | bcb1ec7feb | VS | maa |
+| Maa kaukaa samanvärinen kuin läheltä: nurmi, hiekka, käytävät, aukiot ja kivetyt | PÄÄLLÄ | kivetyt karttaan kaikkialle lähitason keskivärillä (MaanPinnat.KarttaYmparisto, -kivetty2; kadun täyte jalkakäytävä z ≥ 12); laji ei häivy lähellä | – | bcb1ec7feb | VS | maa |
+| Maa ulottuu suoraan rantamuuriin, ei möykkyistä kaistaa | PÄÄLLÄ | joki alas: lajipalan vesiraja muurin viivasta ±12 m (ElavaLaji.Aukkoon) | ei kytkintä | 5c46b06526 | NS | maa |
