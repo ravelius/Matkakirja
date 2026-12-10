@@ -71,3 +71,4 @@
 | Rantaluiska alemmalle rantakadulle kaartuu mutkassa muurin mukana | PÄÄLLÄ | datan luiskapaikka, joka ei mahdu mutkan jänteelle, rakennetaan muurin viivaa pitkin 0,5 m:n paloina (LuiskanKaari, OhjelmaKohdeRantaPortaat.cs), kaltevuus ennallaan | joki alas | a4c4252221 | LAV | rannat |
 | Vesi, puut, liput, savu ja pilvet pysähtyvät pehmeästi 12–15 s levossa; kosketus jatkaa samasta kohdasta | PÄÄLLÄ | yhteinen lepokello Lepo.Aika/_LepoAika; VesiAika.cs, 7 varjostinta | – | 9b6d3319e5 | NS | lepo |
 | Koneen sillat: rinnakkaiset kannet yhdeksi (Duc+Arletty, Delizy, Lafont, Crimée) | PÄÄLLÄ | pariisi.json otsake rinnakkaiset_sallitut; Pariisi | ei | f2fe636ee6 | KS | sillat |
+| Joen ja rantojen verkko kevyenä kaukaa | PÄÄLLÄ | laiturireunan toinen leikkaus ja kaarijako vain ≤ 75 m:n laatoille, 75–150 m liukuen kevyemmäksi, sitä karkeammat vain muurin viivalla (JokiAlasLaituriReuna.cs r. 101–120) | ei kytkintä | ccab46addd | KS | rannat |
