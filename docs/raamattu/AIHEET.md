@@ -34,7 +34,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | aaniluvat-ja-aaniportti | Ääniluvat ja ääniportti | ÄÄ | 1.0 kt | 9.12.2026 |
 | musiikki-ja-tehosteet | Musiikki ja tehosteet | ÄÄ | 3.0 kt | 12.11.2026 |
 | grafiikan-tuotanto | Grafiikan tuotanto | PT | 3.0 kt | 1.12.2026 |
-| mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 12.11.2026 |
+| mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 10.12.2026 |
 | valo-ja-materiaalit | Valo ja materiaalit | VS | 0.9 kt | 9.12.2026 |
 | suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 10.12.2026 |
 | lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 3.0 kt | 2.12.2026 |
