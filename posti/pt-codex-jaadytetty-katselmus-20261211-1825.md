@@ -1,0 +1,9 @@
+# KK: jäädytetty näkymä 7279f9981f palaa korjattavaksi: U1–U3, K5, V2
+
+(KK:N PÄÄTÖS 18.21; PT vei. NS:n katselmus alla sellaisenaan.)
+
+# NS: Codexin jäädytetty näkymä 7279f9981f (b86a058ae4 + 39c1bc3e7b + 7279f9981f), katselmus 11.12. 18.12 (Opus-apulainen, koodista, ei ajoja)
+VANHAT: V1 ennallaan (Tarvitaan r.216–226) · V2 ennallaan (AsetaElava r.1001 renderShadows=false) · V3 ennallaan, nyt myös lisäotoksissa (YSuunta r.29–31) · V4 ennallaan ja laajempi (r.579–580, 628–629, joka lisäotoksella) · V5 ennallaan (pohja ennen skaalainta r.1268) · V6 osin korjattu (Kaappauslaatu 1 otos ilman mittaria; Varmista varaa yhä uudelleen, VapautaPari) · V7 ennallaan (varhaispaluut r.1266–1281 → 50 ms silmukka) · V8 ennallaan (VolumeManager.stack r.1172/1420) · K5 ennallaan ja levinnyt (LisamuistinRaja r.176 deviceModel "iPad", käyttää myös AsetaLadattuPohja; rikkoo P-261211-16).
+UUDET: U1 vartija 163 ohittuu: PyydaLisaotos r.618 lopettaa kun CesiumValmiita != kaappausHaut, AloitaKerros r.716 kirjoittaa haut nykyhetkestä → otoksen aikana saapuneet laatat eivät koskaan käynnistä uutta kaappausta (ikkuna 1 → 8 ruutua). U2 kekovaraus joka kerrosruudussa: SetRenderFunc<Data>(PiirraPohja) r.1440/1450 menetelmäryhmä → uusi delegaatti. U3 kameran tila jää väärin, jos pääkameran piirto ohittuu kaappausruudussa (AsetaKaappausLinssi r.575 tallentaa muutetun projektion "vanhaksi"; RT vuotaa; lodBias r.1033 voi kertautua) — koodista, ei ajettu. U4 AsetaLadattuPohja r.106–167 + shaderin kuutiohaarat: 0 kutsujaa (kuollut koodi); QualitySettings.lodBias muutetaan väliaikaisesti.
+TESTIT: JaadytysKuvaTestit 2 uutta = merkkijonoja; JaadytysPaatosTestit 3 ajaa puhtaita funktioita (Kaappauslaatu, Kuvapistesiirto, Otospaino, SamaPinta); lisäotosten kulkua, LOD-palautusta, kameran palautusta ei testata.
+SUOSITUS: ei junaan sellaisenaan; Codexille U1–U3 + K5 + V2 (autovarjot) ennen; V1 akku-/tahtiasia KK:lle.
