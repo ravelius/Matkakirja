@@ -5,7 +5,7 @@ TAVOITE: Omistaja näkee vain sen, mikä vaatii hänen sanaansa tai on valmiina 
 SÄÄNNÖT:
 1. KK ratkaisee itse kaiken, minkä ennen kysyi kortilla (kuvat, mallit, tekstit, luvat rajoissa, säännöt, valmiin toteaminen), hänen linjojaan vasten, tulos rivillä. [R-7.27][P-261111-5]
 2. Kun kortti varaa asian omistajalle tai muutos koskee hänen aiempaa päätöstään, KK kysyy häneltä. Maksullinen generointi pysyvien lupien ja KK:n rajan ulkopuolella on rahankäyttöä. [R-12.24][P-261111-5]
-3. Kysyttävä päivisin aina kortilla: yksi asia hänen sanojensa rajoissa, suositus ensin. Ei korttia yöllä eikä ennen etäohjausta. [P-261113-7][R-7.27]
+3. Kysyttävä aina kortilla: yksi asia hänen sanojensa rajoissa, suositus ensin. Ei korttia yöllä eikä ennen etäohjausta. [P-261113-7][R-7.27][P-261211-38]
 4. Perustelut tekstinä ennen korttia; kortissa lyhyt kysymys ja vaihtoehdot, olennainen (komento, määrä) kysymyksessä. [R-7.27][P-261109-4]
 5. Makuvalinta yhtenä versiona pelaajan kokemuksena, ei numeroina. Tekstit viestinä numeroituna listana, ei korttina eikä taulukkona. [R-7.27][R-7.29]
 6. Toimi alkaa otsikolla ## ⚠️ TOIMI TARVITAAN, alla lihavoitu ohje (ikkuna, mitä), jokainen komento omana yksirivisenä lohkonaan. KK tarkistaa komennon; salaisuus kysytään piilossa. [R-7.29][P-261101-3]
