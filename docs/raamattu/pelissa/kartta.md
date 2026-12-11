@@ -34,3 +34,4 @@
 | Pinnan pienet yksityiskohdat pehmenevät kartan liikkuessa | PÄÄLLÄ | talot ja nähtävyydet: pinnan kevennys liikkeessä, palaa noin 1,5 s:ssa pysähtyessä; lukko KuvaSaadotLukko.cs r. 45–46 = 1 (LiikeKevennys, PiirtokokoVahti) | – | a8baa347bb | NR, VS, NS | piirtokoko |
 | Kävely ja kartan liike eivät pysähdy kaupunkien nimien laskentaan | PÄÄLLÄ | kävellen ohitus, kun nimet eivät voi näkyä; liikkeessä paloina ≤ 4 ruutuun (NimiLadonta.LadontaVuoro) | – | 668e79ce31 | PK | kartan-lepo |
 | Nipistys pitää sormien alla olleet kohdat sormien alla, kierto nopeampi, kallistus tahdissa | PÄÄLLÄ | sormipari: keski + väli, lattia; jousi 0,20 s; PalloKierto.SovitaSormiVali, KameraEleet.Paata | kartta.Ele.KiertoPehmeysS 0,05 | 959af55aa4 | PK | kamera |
+| Lepo pysäyttää elävän piirron 15 s:ssa, kosketus herättää | PÄÄLLÄ | yksi levon portti (ElavaKerros.Kysy), UI-muutos = yksi lepokuva | ei kytkintä | 099646f21f | NS | lepo |
