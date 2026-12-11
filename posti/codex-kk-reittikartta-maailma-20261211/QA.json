@@ -1,0 +1,857 @@
+{
+  "rantapisteet": {
+    "aden": {
+      "xyPx": [
+        2958.7,
+        3269.6
+      ],
+      "etaisyysPx": 2.0,
+      "toleranssissa": true
+    },
+    "bombay": {
+      "xyPx": [
+        4225.9,
+        2941.7
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "brindisi": {
+      "xyPx": [
+        1726.2,
+        1805.5
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "calais": {
+      "xyPx": [
+        993.7,
+        1263.8
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "dover": {
+      "xyPx": [
+        969.4,
+        1254.1
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "dublin": {
+      "xyPx": [
+        17009.7,
+        1138.5
+      ],
+      "etaisyysPx": 2.0,
+      "toleranssissa": true
+    },
+    "hongkong": {
+      "xyPx": [
+        6106.8,
+        2768.9
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "jokohama": {
+      "xyPx": [
+        7263.7,
+        2079.3
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "kalkutta": {
+      "xyPx": [
+        4929.9,
+        2758.9
+      ],
+      "etaisyysPx": 15.62,
+      "toleranssissa": true
+    },
+    "liverpool": {
+      "xyPx": [
+        17161.3,
+        1134.1
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "nagasaki": {
+      "xyPx": [
+        6821.4,
+        2219.4
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "new-york": {
+      "xyPx": [
+        13927.2,
+        1799.7
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "queenstown": {
+      "xyPx": [
+        16916.7,
+        1216.5
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "san-francisco": {
+      "xyPx": [
+        11722.9,
+        1956.4
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "shanghai": {
+      "xyPx": [
+        6468.9,
+        2296.9
+      ],
+      "etaisyysPx": 14.42,
+      "toleranssissa": null
+    },
+    "shanghai-city": {
+      "xyPx": [
+        6436.8,
+        2300.6
+      ],
+      "etaisyysPx": 8.49,
+      "toleranssissa": true
+    },
+    "singapore": {
+      "xyPx": [
+        5636.7,
+        3873.1
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    },
+    "suez": {
+      "xyPx": [
+        2391.6,
+        2364.4
+      ],
+      "etaisyysPx": 0.0,
+      "toleranssissa": true
+    }
+  },
+  "osuudet": {
+    "lontoo–dover": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "dover–calais": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "calais–pariisi": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "pariisi–mont-cenis": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "mont-cenis–torino": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "torino–brindisi": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "brindisi–suez": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [
+        "Sataman tai aseman paikkapisteen ympäristö",
+        "Suezin kanava"
+      ],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "suez–aden": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [
+        "Sataman tai aseman paikkapisteen ympäristö"
+      ],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "aden–bombay": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "bombay–kholby": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "kholby–pillaji": {
+      "kulkutapa": "norsu",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "pillaji–allahabad": {
+      "kulkutapa": "norsu",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "allahabad–benares": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "benares–kalkutta": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "kalkutta–singapore": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [
+        "Hooghlyjoki",
+        "Sataman tai aseman paikkapisteen ympäristö"
+      ],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "singapore–hongkong": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "hongkong–shanghai": {
+      "kulkutapa": "purjealus",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "shanghai–nagasaki": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [
+        "Sataman tai aseman paikkapisteen ympäristö"
+      ],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "nagasaki–jokohama": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [
+        "Sataman tai aseman paikkapisteen ympäristö"
+      ],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "jokohama–san-francisco": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [
+        "Sataman tai aseman paikkapisteen ympäristö"
+      ],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "san-francisco–sacramento": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "sacramento–ogden": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "ogden–salt-lake-city": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "salt-lake-city–ogden": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "ogden–fort-bridger": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "fort-bridger–green-river": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "green-river–medicine-bow": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "medicine-bow–cheyenne": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "cheyenne–fort-kearney": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "fort-kearney–omaha": {
+      "kulkutapa": "purjekelkka",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "omaha–chicago": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "chicago–new-york": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "new-york–queenstown": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "queenstown–dublin": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "dublin–liverpool": {
+      "kulkutapa": "hoyrylaiva",
+      "sallitutVesikohdatJaPaat": [
+        "Sataman tai aseman paikkapisteen ympäristö"
+      ],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    },
+    "liverpool–lontoo-paluu": {
+      "kulkutapa": "juna",
+      "sallitutVesikohdatJaPaat": [],
+      "suurinPoikkeamaPx": 0,
+      "poikkeamanPaikka": null,
+      "poikkeamatLonLat": []
+    }
+  },
+  "rajaPx": 49.15,
+  "nimilappuja": 35,
+  "nimetPaallekkain": false,
+  "nimilaput": {
+    "lontoo": {
+      "sijaintiPx": [
+        1115,
+        1525
+      ],
+      "nimenRajatPx": [
+        892.7333333333333,
+        1474.5392592592593,
+        1335.7333333333333,
+        1584.5392592592593
+      ]
+    },
+    "dover": {
+      "sijaintiPx": [
+        1615,
+        1861
+      ],
+      "nimenRajatPx": [
+        1465.3555555555556,
+        1818.8474074074074,
+        1765.3555555555556,
+        1911.8474074074074
+      ]
+    },
+    "calais": {
+      "sijaintiPx": [
+        1779,
+        2124
+      ],
+      "nimenRajatPx": [
+        1635.1955555555555,
+        2075.5881481481483,
+        1922.1955555555555,
+        2173.5881481481483
+      ]
+    },
+    "pariisi": {
+      "sijaintiPx": [
+        819,
+        2607
+      ],
+      "nimenRajatPx": [
+        637.9111111111112,
+        2556.031111111111,
+        999.9111111111112,
+        2667.031111111111
+      ]
+    },
+    "mont-cenis": {
+      "sijaintiPx": [
+        837,
+        2907
+      ],
+      "nimenRajatPx": [
+        550.1155555555556,
+        2864.5555555555557,
+        1124.1155555555556,
+        2956.5555555555557
+      ]
+    },
+    "torino": {
+      "sijaintiPx": [
+        1766,
+        2428
+      ],
+      "nimenRajatPx": [
+        1594.542222222222,
+        2382.367407407407,
+        1936.542222222222,
+        2478.367407407407
+      ]
+    },
+    "brindisi": {
+      "sijaintiPx": [
+        1729,
+        3090
+      ],
+      "nimenRajatPx": [
+        1499.1333333333334,
+        3032.474074074074,
+        1959.1333333333334,
+        3151.474074074074
+      ]
+    },
+    "suez": {
+      "sijaintiPx": [
+        2230,
+        3490
+      ],
+      "nimenRajatPx": [
+        2093.7555555555555,
+        3437.84,
+        2364.7555555555555,
+        3550.84
+      ]
+    },
+    "aden": {
+      "sijaintiPx": [
+        2999,
+        4557
+      ],
+      "nimenRajatPx": [
+        2865.8933333333334,
+        4508.567407407408,
+        3131.8933333333334,
+        4607.567407407408
+      ]
+    },
+    "bombay": {
+      "sijaintiPx": [
+        4072,
+        4178
+      ],
+      "nimenRajatPx": [
+        3827.8888888888887,
+        4120.22074074074,
+        4316.888888888889,
+        4279.22074074074
+      ]
+    },
+    "kholby": {
+      "sijaintiPx": [
+        4337,
+        3337
+      ],
+      "nimenRajatPx": [
+        4137.92,
+        3289.450370370371,
+        4534.92,
+        3419.450370370371
+      ]
+    },
+    "pillaji": {
+      "sijaintiPx": [
+        4660,
+        4078
+      ],
+      "nimenRajatPx": [
+        4507.048888888889,
+        4030.379259259259,
+        4813.048888888889,
+        4160.379259259259
+      ]
+    },
+    "allahabad": {
+      "sijaintiPx": [
+        4655,
+        2991
+      ],
+      "nimenRajatPx": [
+        4415.497777777778,
+        2942.6325925925926,
+        4894.497777777778,
+        3041.6325925925926
+      ]
+    },
+    "benares": {
+      "sijaintiPx": [
+        5229,
+        2807
+      ],
+      "nimenRajatPx": [
+        5045.937777777778,
+        2765.7140740740742,
+        5410.937777777778,
+        2856.7140740740742
+      ]
+    },
+    "kalkutta": {
+      "sijaintiPx": [
+        5365,
+        3516
+      ],
+      "nimenRajatPx": [
+        5108.471111111111,
+        3457.1140740740743,
+        5621.471111111111,
+        3577.1140740740743
+      ]
+    },
+    "singapore": {
+      "sijaintiPx": [
+        5789,
+        5234
+      ],
+      "nimenRajatPx": [
+        5555.724444444445,
+        5192.438518518518,
+        6021.724444444445,
+        5316.438518518518
+      ]
+    },
+    "hongkong": {
+      "sijaintiPx": [
+        5834,
+        3902
+      ],
+      "nimenRajatPx": [
+        5516.235555555556,
+        3844.342962962963,
+        6153.235555555556,
+        4003.342962962963
+      ]
+    },
+    "shanghai": {
+      "sijaintiPx": [
+        6312,
+        2970
+      ],
+      "nimenRajatPx": [
+        5933.102222222222,
+        2924.6133333333337,
+        6690.102222222222,
+        3045.6133333333337
+      ]
+    },
+    "nagasaki": {
+      "sijaintiPx": [
+        7027,
+        2497
+      ],
+      "nimenRajatPx": [
+        6814.626666666667,
+        2448.6800000000003,
+        7238.626666666667,
+        2578.6800000000003
+      ]
+    },
+    "jokohama": {
+      "sijaintiPx": [
+        7955,
+        3274
+      ],
+      "nimenRajatPx": [
+        7649.053333333334,
+        3216.392592592593,
+        8251.053333333333,
+        3362.392592592593
+      ]
+    },
+    "san-francisco": {
+      "sijaintiPx": [
+        11277,
+        3337
+      ],
+      "nimenRajatPx": [
+        10881.364444444445,
+        3285.450370370371,
+        11673.364444444445,
+        3397.450370370371
+      ]
+    },
+    "sacramento": {
+      "sijaintiPx": [
+        11587,
+        2428
+      ],
+      "nimenRajatPx": [
+        11310.84,
+        2386.367407407407,
+        11861.84,
+        2478.367407407407
+      ]
+    },
+    "ogden": {
+      "sijaintiPx": [
+        12083,
+        2244
+      ],
+      "nimenRajatPx": [
+        11919.91111111111,
+        2196.4488888888886,
+        12244.91111111111,
+        2326.4488888888886
+      ]
+    },
+    "salt-lake-city": {
+      "sijaintiPx": [
+        12036,
+        3458
+      ],
+      "nimenRajatPx": [
+        11731.622222222222,
+        3413.311111111111,
+        12339.622222222222,
+        3534.311111111111
+      ]
+    },
+    "fort-bridger": {
+      "sijaintiPx": [
+        12183,
+        1866
+      ],
+      "nimenRajatPx": [
+        11897.035555555554,
+        1818.1022222222223,
+        12469.035555555554,
+        1948.1022222222223
+      ]
+    },
+    "green-river": {
+      "sijaintiPx": [
+        12916,
+        2124
+      ],
+      "nimenRajatPx": [
+        12627.764444444445,
+        2081.5881481481483,
+        13202.764444444445,
+        2174.5881481481483
+      ]
+    },
+    "medicine-bow": {
+      "sijaintiPx": [
+        12797,
+        3080
+      ],
+      "nimenRajatPx": [
+        12456.435555555556,
+        3031.9644444444443,
+        13137.435555555556,
+        3130.9644444444443
+      ]
+    },
+    "cheyenne": {
+      "sijaintiPx": [
+        12857,
+        3527
+      ],
+      "nimenRajatPx": [
+        12512.6,
+        3481.6237037037035,
+        13199.6,
+        3602.6237037037035
+      ]
+    },
+    "fort-kearney": {
+      "sijaintiPx": [
+        13494,
+        3327
+      ],
+      "nimenRajatPx": [
+        13186.755555555555,
+        3284.9407407407407,
+        13799.755555555555,
+        3408.9407407407407
+      ]
+    },
+    "omaha": {
+      "sijaintiPx": [
+        13403,
+        2386
+      ],
+      "nimenRajatPx": [
+        13225.733333333334,
+        2338.328888888889,
+        13578.733333333334,
+        2436.328888888889
+      ]
+    },
+    "chicago": {
+      "sijaintiPx": [
+        14040,
+        2187
+      ],
+      "nimenRajatPx": [
+        13841.888888888889,
+        2138.645925925926,
+        14236.888888888889,
+        2268.645925925926
+      ]
+    },
+    "new-york": {
+      "sijaintiPx": [
+        14695,
+        3043
+      ],
+      "nimenRajatPx": [
+        14396.248888888887,
+        2985.180740740741,
+        14995.248888888887,
+        3104.180740740741
+      ]
+    },
+    "queenstown": {
+      "sijaintiPx": [
+        564,
+        2350
+      ],
+      "nimenRajatPx": [
+        262.0488888888889,
+        2307.545185185185,
+        865.0488888888889,
+        2427.545185185185
+      ]
+    },
+    "dublin": {
+      "sijaintiPx": [
+        478,
+        1677
+      ],
+      "nimenRajatPx": [
+        304.5777777777778,
+        1628.928888888889,
+        650.5777777777778,
+        1727.928888888889
+      ]
+    },
+    "liverpool": {
+      "sijaintiPx": [
+        918,
+        1761
+      ],
+      "nimenRajatPx": [
+        689.3244444444443,
+        1713.3992592592592,
+        1147.3244444444445,
+        1843.3992592592592
+      ]
+    }
+  },
+  "kohdeKokoPx": [
+    16702,
+    8195
+  ],
+  "maailmapohjaPx": [
+    16384,
+    7094
+  ],
+  "jatkePx": 0,
+  "atlantinSauma": {
+    "vasenYPx": 1319.96,
+    "oikeaYPx": 1319.96,
+    "pohjanPituusAsteina": 360
+  }
+}

@@ -1,0 +1,2177 @@
+{
+  "teos": "https://www.gutenberg.org/cache/epub/46541/pg46541-images.html",
+  "pysahdykset": [
+    {
+      "jarjestys": 1,
+      "id": "lontoo",
+      "kirjanNimi": "Londres",
+      "nimiKartassa": "Lontoo",
+      "nykyinenNimi": "London",
+      "maaNyt": "Yhdistynyt kuningaskunta",
+      "leveys": 51.501941,
+      "pituus": -0.11866800000001376,
+      "pituusKartalla": -0.118668,
+      "laji": "Lähtö ja paluu",
+      "luku": "III–IV, VII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159151577"
+    },
+    {
+      "jarjestys": 2,
+      "id": "dover",
+      "kirjanNimi": "Douvres",
+      "nimiKartassa": "Dover",
+      "nykyinenNimi": "Dover",
+      "maaNyt": "Yhdistynyt kuningaskunta",
+      "leveys": 51.133712,
+      "pituus": 1.300013000000007,
+      "pituusKartalla": 1.300013,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "III–IV",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159135701"
+    },
+    {
+      "jarjestys": 3,
+      "id": "calais",
+      "kirjanNimi": "Calais",
+      "nimiKartassa": "Calais",
+      "nykyinenNimi": "Calais",
+      "maaNyt": "Ranska",
+      "leveys": 50.950416,
+      "pituus": 1.8333140000000014,
+      "pituusKartalla": 1.833314,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "IV, VII–VIII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159142047"
+    },
+    {
+      "jarjestys": 4,
+      "id": "pariisi",
+      "kirjanNimi": "Paris",
+      "nimiKartassa": "Pariisi",
+      "nykyinenNimi": "Paris",
+      "maaNyt": "Ranska",
+      "leveys": 48.868639,
+      "pituus": 2.331389999999999,
+      "pituusKartalla": 2.33139,
+      "laji": "Pysähdys",
+      "luku": "VII–VIII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159151613"
+    },
+    {
+      "jarjestys": 5,
+      "id": "mont-cenis",
+      "kirjanNimi": "Mont-Cenis",
+      "nimiKartassa": "Mont-Cenis",
+      "nykyinenNimi": "Fréjus-tunneli",
+      "maaNyt": "Ranska / Italia",
+      "leveys": 45.17,
+      "pituus": 6.689999999999998,
+      "pituusKartalla": 6.69,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "VII",
+      "paikkalahde": "Alppien rautatietunnelin yleiskarttapiste"
+    },
+    {
+      "jarjestys": 6,
+      "id": "torino",
+      "kirjanNimi": "Turin",
+      "nimiKartassa": "Torino",
+      "nykyinenNimi": "Torino",
+      "maaNyt": "Italia",
+      "leveys": 45.072333,
+      "pituus": 7.668014999999997,
+      "pituusKartalla": 7.668015,
+      "laji": "Pysähdys",
+      "luku": "VII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159146875"
+    },
+    {
+      "jarjestys": 7,
+      "id": "brindisi",
+      "kirjanNimi": "Brindisi",
+      "nimiKartassa": "Brindisi",
+      "nykyinenNimi": "Brindisi",
+      "maaNyt": "Italia",
+      "leveys": 40.640348,
+      "pituus": 17.93000599999999,
+      "pituusKartalla": 17.930006,
+      "laji": "Pysähdys",
+      "luku": "VI–VII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159139519"
+    },
+    {
+      "jarjestys": 8,
+      "id": "suez",
+      "kirjanNimi": "Suez",
+      "nimiKartassa": "Suez",
+      "nykyinenNimi": "As-Suways",
+      "maaNyt": "Egypti",
+      "leveys": 30.004976,
+      "pituus": 32.54994099999999,
+      "pituusKartalla": 32.549941,
+      "laji": "Pysähdys",
+      "luku": "VI–IX",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159149853"
+    },
+    {
+      "jarjestys": 9,
+      "id": "aden",
+      "kirjanNimi": "Aden",
+      "nimiKartassa": "Aden",
+      "nykyinenNimi": "Aden",
+      "maaNyt": "Jemen",
+      "leveys": 12.779723,
+      "pituus": 45.00949,
+      "pituusKartalla": 45.00949,
+      "laji": "Pysähdys",
+      "luku": "IX",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159150595"
+    },
+    {
+      "jarjestys": 10,
+      "id": "bombay",
+      "kirjanNimi": "Bombay",
+      "nimiKartassa": "Bombay",
+      "nykyinenNimi": "Mumbai",
+      "maaNyt": "Intia",
+      "leveys": 19.018936,
+      "pituus": 72.855043,
+      "pituusKartalla": 72.855043,
+      "laji": "Pysähdys",
+      "luku": "IX–X",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159151611"
+    },
+    {
+      "jarjestys": 11,
+      "id": "kholby",
+      "kirjanNimi": "Kholby",
+      "nimiKartassa": "Kholby*",
+      "nykyinenNimi": "Fiktiivinen kylä",
+      "maaNyt": "Intia",
+      "leveys": 25.04,
+      "pituus": 81.14499999999998,
+      "pituusKartalla": 81.145,
+      "laji": "Pysähdys",
+      "luku": "XI",
+      "paikkalahde": "Kartan havainnollinen piste lounaassa Allahabadista. Tarkkaa sijaintia ei tunneta."
+    },
+    {
+      "jarjestys": 12,
+      "id": "pillaji",
+      "kirjanNimi": "pagode de Pillaji",
+      "nimiKartassa": "Pillaji*",
+      "nykyinenNimi": "Romaanin pagodi",
+      "maaNyt": "Intia",
+      "leveys": 25.26,
+      "pituus": 81.59000000000003,
+      "pituusKartalla": 81.59,
+      "laji": "Pysähdys",
+      "luku": "XII–XIII",
+      "paikkalahde": "Havainnollinen piste norsuosuudella. Tarkkaa sijaintia ei tunneta."
+    },
+    {
+      "jarjestys": 13,
+      "id": "allahabad",
+      "kirjanNimi": "Allahabad",
+      "nimiKartassa": "Allahabad",
+      "nykyinenNimi": "Prayagraj",
+      "maaNyt": "Intia",
+      "leveys": 25.456941,
+      "pituus": 81.83806099999998,
+      "pituusKartalla": 81.838061,
+      "laji": "Pysähdys",
+      "luku": "XIII–XIV",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159149169"
+    },
+    {
+      "jarjestys": 14,
+      "id": "benares",
+      "kirjanNimi": "Bénarès",
+      "nimiKartassa": "Benares",
+      "nykyinenNimi": "Varanasi",
+      "maaNyt": "Intia",
+      "leveys": 25.331936,
+      "pituus": 82.99809399999998,
+      "pituusKartalla": 82.998094,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "XIV",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159150979"
+    },
+    {
+      "jarjestys": 15,
+      "id": "kalkutta",
+      "kirjanNimi": "Calcutta",
+      "nimiKartassa": "Kalkutta",
+      "nykyinenNimi": "Kolkata",
+      "maaNyt": "Intia",
+      "leveys": 22.496915,
+      "pituus": 88.32272999999998,
+      "pituusKartalla": 88.32273,
+      "laji": "Pysähdys",
+      "luku": "XIV–XV",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159151617"
+    },
+    {
+      "jarjestys": 16,
+      "id": "singapore",
+      "kirjanNimi": "Singapore",
+      "nimiKartassa": "Singapore",
+      "nykyinenNimi": "Singapore",
+      "maaNyt": "Singapore",
+      "leveys": 1.294979,
+      "pituus": 103.85387500000002,
+      "pituusKartalla": 103.853875,
+      "laji": "Pysähdys",
+      "luku": "XVI–XVII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159151627"
+    },
+    {
+      "jarjestys": 17,
+      "id": "hongkong",
+      "kirjanNimi": "Hong-Kong",
+      "nimiKartassa": "Hongkong",
+      "nykyinenNimi": "Hongkong",
+      "maaNyt": "Kiina",
+      "leveys": 22.306927,
+      "pituus": 114.183064,
+      "pituusKartalla": 114.183064,
+      "laji": "Pysähdys",
+      "luku": "XVII–XX",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159151629"
+    },
+    {
+      "jarjestys": 18,
+      "id": "shanghai",
+      "kirjanNimi": "en vue de Shangaï",
+      "nimiKartassa": "Shanghain edusta",
+      "nykyinenNimi": "Shanghain edusta",
+      "maaNyt": "Kiina",
+      "leveys": 31.29,
+      "pituus": 122.13999999999999,
+      "pituusKartalla": 122.14,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "XXI, XXIV",
+      "paikkalahde": "Laivanvaihdon suuntaa antava meripiste Jangtsejoen suun edustalla. Shanghain kaupunki Natural Earth NE_ID 1159151605."
+    },
+    {
+      "jarjestys": 19,
+      "id": "nagasaki",
+      "kirjanNimi": "Nagasaki",
+      "nimiKartassa": "Nagasaki",
+      "nykyinenNimi": "Nagasaki",
+      "maaNyt": "Japani",
+      "leveys": 32.764988,
+      "pituus": 129.88503300000002,
+      "pituusKartalla": 129.885033,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "XX, XXIV",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159150893"
+    },
+    {
+      "jarjestys": 20,
+      "id": "jokohama",
+      "kirjanNimi": "Yokohama",
+      "nimiKartassa": "Jokohama",
+      "nykyinenNimi": "Yokohama",
+      "maaNyt": "Japani",
+      "leveys": 35.430656,
+      "pituus": 139.60202100000004,
+      "pituusKartalla": 139.602021,
+      "laji": "Pysähdys",
+      "luku": "XXIII–XXIV",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159147167"
+    },
+    {
+      "jarjestys": 21,
+      "id": "san-francisco",
+      "kirjanNimi": "San-Francisco",
+      "nimiKartassa": "San Francisco",
+      "nykyinenNimi": "San Francisco",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 37.769196,
+      "pituus": -122.417169,
+      "pituusKartalla": 237.582831,
+      "laji": "Pysähdys",
+      "luku": "XXIV–XXV",
+      "paikkalahde": "Natural Earth · NE_ID 1159151479"
+    },
+    {
+      "jarjestys": 22,
+      "id": "sacramento",
+      "kirjanNimi": "Sacramento",
+      "nimiKartassa": "Sacramento",
+      "nykyinenNimi": "Sacramento",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 38.576967,
+      "pituus": -121.47198400000002,
+      "pituusKartalla": 238.52801599999998,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "XXVI",
+      "paikkalahde": "Natural Earth · NE_ID 1159150481"
+    },
+    {
+      "jarjestys": 23,
+      "id": "ogden",
+      "kirjanNimi": "Ogden",
+      "nimiKartassa": "Ogden",
+      "nykyinenNimi": "Ogden",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 41.232379,
+      "pituus": -111.96803399999999,
+      "pituusKartalla": 248.031966,
+      "laji": "Pysähdys",
+      "luku": "XXVII–XXVIII",
+      "paikkalahde": "Natural Earth · NE_ID 1159132861"
+    },
+    {
+      "jarjestys": 24,
+      "id": "salt-lake-city",
+      "kirjanNimi": "Cité des Saints",
+      "nimiKartassa": "Salt Lake City",
+      "nykyinenNimi": "Salt Lake City",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 40.776962,
+      "pituus": -111.93199800000002,
+      "pituusKartalla": 248.068002,
+      "laji": "Pysähdys",
+      "luku": "XXVII",
+      "paikkalahde": "Natural Earth · NE_ID 1159150489"
+    },
+    {
+      "jarjestys": 25,
+      "id": "fort-bridger",
+      "kirjanNimi": "Fort-Bridger",
+      "nimiKartassa": "Fort Bridger",
+      "nykyinenNimi": "Fort Bridger",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 41.32,
+      "pituus": -110.38999999999999,
+      "pituusKartalla": 249.61,
+      "laji": "Pysähdys",
+      "luku": "XXVIII",
+      "paikkalahde": "Historiallisen linnakkeen alue, aseman karttapaikka likimääräinen"
+    },
+    {
+      "jarjestys": 26,
+      "id": "green-river",
+      "kirjanNimi": "Green-river",
+      "nimiKartassa": "Green River",
+      "nykyinenNimi": "Green River",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 41.53,
+      "pituus": -109.4667,
+      "pituusKartalla": 250.5333,
+      "laji": "Pysähdys",
+      "luku": "XXVIII",
+      "paikkalahde": "USGS:n historiallinen Green River -paikkaviite"
+    },
+    {
+      "jarjestys": 27,
+      "id": "medicine-bow",
+      "kirjanNimi": "Medicine-Bow",
+      "nimiKartassa": "Medicine Bow",
+      "nykyinenNimi": "Medicine Bow",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 41.9,
+      "pituus": -106.19999999999999,
+      "pituusKartalla": 253.8,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "XXVIII",
+      "paikkalahde": "Medicine Bow'n alue Wyomingissa, romaanin pysähdys radalla ennen siltaa"
+    },
+    {
+      "jarjestys": 28,
+      "id": "cheyenne",
+      "kirjanNimi": "passe de Cheyenne",
+      "nimiKartassa": "Cheyennen sola",
+      "nykyinenNimi": "Cheyennen länsipuolinen rata",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 41.1,
+      "pituus": -105.38,
+      "pituusKartalla": 254.62,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "XXIX",
+      "paikkalahde": "Romaanin solan suuntaa antava karttapaikka Cheyennen länsipuolen rautatiekäytävässä"
+    },
+    {
+      "jarjestys": 29,
+      "id": "fort-kearney",
+      "kirjanNimi": "fort Kearney",
+      "nimiKartassa": "Fort Kearney",
+      "nykyinenNimi": "Fort Kearny",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 40.6497,
+      "pituus": -98.99700000000001,
+      "pituusKartalla": 261.003,
+      "laji": "Pysähdys",
+      "luku": "XXIX–XXXI",
+      "paikkalahde": "Fort Kearny State Historical Park, alueellinen karttapaikka"
+    },
+    {
+      "jarjestys": 30,
+      "id": "omaha",
+      "kirjanNimi": "Omaha",
+      "nimiKartassa": "Omaha",
+      "nykyinenNimi": "Omaha",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 41.240001,
+      "pituus": -96.00999000000002,
+      "pituusKartalla": 263.99001,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "XXXI",
+      "paikkalahde": "Natural Earth · NE_ID 1159150497"
+    },
+    {
+      "jarjestys": 31,
+      "id": "chicago",
+      "kirjanNimi": "Chicago",
+      "nimiKartassa": "Chicago",
+      "nykyinenNimi": "Chicago",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 41.831937,
+      "pituus": -87.752001,
+      "pituusKartalla": 272.247999,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "XXXI",
+      "paikkalahde": "Natural Earth · NE_ID 1159151491"
+    },
+    {
+      "jarjestys": 32,
+      "id": "new-york",
+      "kirjanNimi": "New-York",
+      "nimiKartassa": "New York",
+      "nykyinenNimi": "New York City",
+      "maaNyt": "Yhdysvallat",
+      "leveys": 40.751925,
+      "pituus": -73.98196300000001,
+      "pituusKartalla": 286.018037,
+      "laji": "Pysähdys",
+      "luku": "XXXI–XXXII",
+      "paikkalahde": "Natural Earth · NE_ID 1159151575"
+    },
+    {
+      "jarjestys": 33,
+      "id": "queenstown",
+      "kirjanNimi": "Queenstown",
+      "nimiKartassa": "Queenstown",
+      "nykyinenNimi": "Cobh",
+      "maaNyt": "Irlanti",
+      "leveys": 51.85046,
+      "pituus": -8.29480000000001,
+      "pituusKartalla": 351.7052,
+      "laji": "Pysähdys",
+      "luku": "XXXIII",
+      "paikkalahde": "GeoNames Cobh · CC BY 4.0"
+    },
+    {
+      "jarjestys": 34,
+      "id": "dublin",
+      "kirjanNimi": "Dublin",
+      "nimiKartassa": "Dublin",
+      "nykyinenNimi": "Dublin",
+      "maaNyt": "Irlanti",
+      "leveys": 53.335007,
+      "pituus": -6.250852000000009,
+      "pituusKartalla": 353.749148,
+      "laji": "Vaihto tai läpikulku",
+      "luku": "XXXIII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159151309"
+    },
+    {
+      "jarjestys": 35,
+      "id": "liverpool",
+      "kirjanNimi": "Liverpool",
+      "nimiKartassa": "Liverpool",
+      "nykyinenNimi": "Liverpool",
+      "maaNyt": "Yhdistynyt kuningaskunta",
+      "leveys": 53.417948,
+      "pituus": -2.9199439999999868,
+      "pituusKartalla": 357.080056,
+      "laji": "Pysähdys",
+      "luku": "XXXIII–XXXIV",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159146371"
+    },
+    {
+      "jarjestys": 36,
+      "id": "lontoo-paluu",
+      "kirjanNimi": "Londres",
+      "nimiKartassa": "Lontoo",
+      "nykyinenNimi": "London",
+      "maaNyt": "Yhdistynyt kuningaskunta",
+      "leveys": 51.501941,
+      "pituus": -0.1186680000000706,
+      "pituusKartalla": 359.881332,
+      "laji": "Lähtö ja paluu",
+      "luku": "XXXIV, XXXVII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places · NE_ID 1159151577"
+    }
+  ],
+  "osuudet": [
+    {
+      "mista": "lontoo",
+      "minne": "dover",
+      "kulkutapa": "Juna",
+      "luku": "III–IV",
+      "piirtoreittiLonLat": [
+        [
+          -0.118668,
+          51.501941
+        ],
+        [
+          0.16,
+          51.405
+        ],
+        [
+          0.55,
+          51.25
+        ],
+        [
+          0.95,
+          51.17
+        ],
+        [
+          1.300013,
+          51.133712
+        ]
+      ]
+    },
+    {
+      "mista": "dover",
+      "minne": "calais",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "III–IV, VII",
+      "piirtoreittiLonLat": [
+        [
+          1.300013,
+          51.133712
+        ],
+        [
+          1.46,
+          51.038
+        ],
+        [
+          1.66,
+          50.996
+        ],
+        [
+          1.833314,
+          50.950416
+        ]
+      ]
+    },
+    {
+      "mista": "calais",
+      "minne": "pariisi",
+      "kulkutapa": "Juna",
+      "luku": "VII–VIII",
+      "piirtoreittiLonLat": [
+        [
+          1.833314,
+          50.950416
+        ],
+        [
+          2.06,
+          50.82
+        ],
+        [
+          2.31,
+          50.62
+        ],
+        [
+          2.82,
+          50.21
+        ],
+        [
+          2.66,
+          49.74
+        ],
+        [
+          2.52,
+          49.31
+        ],
+        [
+          2.33139,
+          48.868639
+        ]
+      ]
+    },
+    {
+      "mista": "pariisi",
+      "minne": "mont-cenis",
+      "kulkutapa": "Juna",
+      "luku": "VII–VIII",
+      "piirtoreittiLonLat": [
+        [
+          2.33139,
+          48.868639
+        ],
+        [
+          3.05,
+          48.44
+        ],
+        [
+          3.5,
+          47.84
+        ],
+        [
+          4.4,
+          47.48
+        ],
+        [
+          5.03,
+          47.17
+        ],
+        [
+          4.87,
+          46.6
+        ],
+        [
+          4.82,
+          46.3
+        ],
+        [
+          5.38,
+          46.17
+        ],
+        [
+          5.92,
+          45.78
+        ],
+        [
+          6.3,
+          45.5
+        ],
+        [
+          6.69,
+          45.17
+        ]
+      ]
+    },
+    {
+      "mista": "mont-cenis",
+      "minne": "torino",
+      "kulkutapa": "Juna",
+      "luku": "VII",
+      "piirtoreittiLonLat": [
+        [
+          6.69,
+          45.17
+        ],
+        [
+          7.08,
+          45.12
+        ],
+        [
+          7.35,
+          45.1
+        ],
+        [
+          7.668015,
+          45.072333
+        ]
+      ]
+    },
+    {
+      "mista": "torino",
+      "minne": "brindisi",
+      "kulkutapa": "Juna",
+      "luku": "VII",
+      "piirtoreittiLonLat": [
+        [
+          7.668015,
+          45.072333
+        ],
+        [
+          8.46,
+          44.93
+        ],
+        [
+          9.7,
+          45.02
+        ],
+        [
+          10.83,
+          44.78
+        ],
+        [
+          11.36,
+          44.49
+        ],
+        [
+          12.44,
+          44.073
+        ],
+        [
+          12.98,
+          43.81
+        ],
+        [
+          13.23,
+          43.7
+        ],
+        [
+          13.6,
+          43.44
+        ],
+        [
+          13.8,
+          43.1
+        ],
+        [
+          14.12,
+          42.4
+        ],
+        [
+          14.66,
+          42.03
+        ],
+        [
+          15.51,
+          41.46
+        ],
+        [
+          16.4,
+          41.24
+        ],
+        [
+          16.83,
+          41.08
+        ],
+        [
+          17.3,
+          40.9
+        ],
+        [
+          17.930006,
+          40.640348
+        ]
+      ]
+    },
+    {
+      "mista": "brindisi",
+      "minne": "suez",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "VI–VII",
+      "piirtoreittiLonLat": [
+        [
+          17.930006,
+          40.640348
+        ],
+        [
+          18.32,
+          40.65
+        ],
+        [
+          18.74,
+          40.28
+        ],
+        [
+          18.95,
+          39.65
+        ],
+        [
+          18.82,
+          38.3
+        ],
+        [
+          19.65,
+          37.05
+        ],
+        [
+          22.55,
+          35.63
+        ],
+        [
+          24.65,
+          34.36
+        ],
+        [
+          27.5,
+          33.85
+        ],
+        [
+          30.75,
+          32.55
+        ],
+        [
+          32.32,
+          31.29
+        ],
+        [
+          32.32,
+          30.83
+        ],
+        [
+          32.35,
+          30.59
+        ],
+        [
+          32.49,
+          30.33
+        ],
+        [
+          32.549941,
+          30.004976
+        ]
+      ]
+    },
+    {
+      "mista": "suez",
+      "minne": "aden",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "IX",
+      "piirtoreittiLonLat": [
+        [
+          32.549941,
+          30.004976
+        ],
+        [
+          32.55,
+          29.88
+        ],
+        [
+          32.555,
+          29.64
+        ],
+        [
+          32.74,
+          29.25
+        ],
+        [
+          32.98,
+          28.61
+        ],
+        [
+          33.18,
+          28.34
+        ],
+        [
+          33.72,
+          28.02
+        ],
+        [
+          34.6,
+          27.22
+        ],
+        [
+          35.41,
+          26.2
+        ],
+        [
+          36.55,
+          24.38
+        ],
+        [
+          37.79,
+          22.58
+        ],
+        [
+          38.55,
+          20.44
+        ],
+        [
+          39.88,
+          18.48
+        ],
+        [
+          41.17,
+          16.56
+        ],
+        [
+          42.51,
+          14.61
+        ],
+        [
+          43.24,
+          12.81
+        ],
+        [
+          43.53,
+          12.46
+        ],
+        [
+          44.45,
+          12.55
+        ],
+        [
+          45.00949,
+          12.779723
+        ]
+      ]
+    },
+    {
+      "mista": "aden",
+      "minne": "bombay",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "IX",
+      "piirtoreittiLonLat": [
+        [
+          45.00949,
+          12.779723
+        ],
+        [
+          45.28,
+          12.38
+        ],
+        [
+          48,
+          12.1
+        ],
+        [
+          54,
+          13.07
+        ],
+        [
+          59.1,
+          14.3
+        ],
+        [
+          64.8,
+          16.19
+        ],
+        [
+          70.5,
+          18.1
+        ],
+        [
+          72.6,
+          18.77
+        ],
+        [
+          72.855043,
+          19.018936
+        ]
+      ]
+    },
+    {
+      "mista": "bombay",
+      "minne": "kholby",
+      "kulkutapa": "Juna",
+      "luku": "X–XI",
+      "piirtoreittiLonLat": [
+        [
+          72.855043,
+          19.018936
+        ],
+        [
+          73.22,
+          19.18
+        ],
+        [
+          73.65,
+          19.72
+        ],
+        [
+          74.45,
+          20.43
+        ],
+        [
+          75.5,
+          21.03
+        ],
+        [
+          76.36,
+          21.27
+        ],
+        [
+          77.23,
+          21.65
+        ],
+        [
+          77.76,
+          22.72
+        ],
+        [
+          78.67,
+          23.2
+        ],
+        [
+          79.83,
+          23.35
+        ],
+        [
+          80.54,
+          24.33
+        ],
+        [
+          81.145,
+          25.04
+        ]
+      ]
+    },
+    {
+      "mista": "kholby",
+      "minne": "pillaji",
+      "kulkutapa": "Norsu",
+      "luku": "XI–XIII",
+      "piirtoreittiLonLat": [
+        [
+          81.145,
+          25.04
+        ],
+        [
+          81.26,
+          25.12
+        ],
+        [
+          81.42,
+          25.05
+        ],
+        [
+          81.59,
+          25.26
+        ]
+      ]
+    },
+    {
+      "mista": "pillaji",
+      "minne": "allahabad",
+      "kulkutapa": "Norsu",
+      "luku": "XIII–XIV",
+      "piirtoreittiLonLat": [
+        [
+          81.59,
+          25.26
+        ],
+        [
+          81.69,
+          25.37
+        ],
+        [
+          81.838061,
+          25.456941
+        ]
+      ]
+    },
+    {
+      "mista": "allahabad",
+      "minne": "benares",
+      "kulkutapa": "Juna",
+      "luku": "XIV",
+      "piirtoreittiLonLat": [
+        [
+          81.838061,
+          25.456941
+        ],
+        [
+          82.2,
+          25.34
+        ],
+        [
+          82.66,
+          25.29
+        ],
+        [
+          82.998094,
+          25.331936
+        ]
+      ]
+    },
+    {
+      "mista": "benares",
+      "minne": "kalkutta",
+      "kulkutapa": "Juna",
+      "luku": "XIV",
+      "piirtoreittiLonLat": [
+        [
+          82.998094,
+          25.331936
+        ],
+        [
+          83.29,
+          25.25
+        ],
+        [
+          84.09,
+          24.91
+        ],
+        [
+          85.03,
+          24.79
+        ],
+        [
+          86.13,
+          24.44
+        ],
+        [
+          86.5,
+          23.82
+        ],
+        [
+          87.33,
+          23.51
+        ],
+        [
+          87.87,
+          23.25
+        ],
+        [
+          88.3,
+          22.94
+        ],
+        [
+          88.32273,
+          22.496915
+        ]
+      ]
+    },
+    {
+      "mista": "kalkutta",
+      "minne": "singapore",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "XV–XVII",
+      "piirtoreittiLonLat": [
+        [
+          88.32273,
+          22.496915
+        ],
+        [
+          88.15,
+          22.24
+        ],
+        [
+          88.14,
+          22.05
+        ],
+        [
+          88.03,
+          21.8
+        ],
+        [
+          88.12,
+          21.47
+        ],
+        [
+          89.1,
+          19.5
+        ],
+        [
+          91.0,
+          16.5
+        ],
+        [
+          93.17,
+          13.6
+        ],
+        [
+          93.36,
+          12.21
+        ],
+        [
+          93.45,
+          11.02
+        ],
+        [
+          94.9,
+          8.35
+        ],
+        [
+          96.8,
+          6.27
+        ],
+        [
+          99.0,
+          5.51
+        ],
+        [
+          100.12,
+          4.14
+        ],
+        [
+          100.66,
+          3.1
+        ],
+        [
+          101.85,
+          2.21
+        ],
+        [
+          102.8,
+          1.56
+        ],
+        [
+          103.5,
+          1.22
+        ],
+        [
+          103.76,
+          1.19
+        ],
+        [
+          103.853875,
+          1.294979
+        ]
+      ]
+    },
+    {
+      "mista": "singapore",
+      "minne": "hongkong",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "XVII",
+      "piirtoreittiLonLat": [
+        [
+          103.853875,
+          1.294979
+        ],
+        [
+          104.1,
+          1.2
+        ],
+        [
+          104.42,
+          1.26
+        ],
+        [
+          104.67,
+          2.78
+        ],
+        [
+          106.7,
+          6.45
+        ],
+        [
+          109.55,
+          10.43
+        ],
+        [
+          112.2,
+          15.2
+        ],
+        [
+          114.02,
+          19.2
+        ],
+        [
+          114.4,
+          21.47
+        ],
+        [
+          114.47,
+          22.15
+        ],
+        [
+          114.32,
+          22.32
+        ],
+        [
+          114.183064,
+          22.306927
+        ]
+      ]
+    },
+    {
+      "mista": "hongkong",
+      "minne": "shanghai",
+      "kulkutapa": "Purjealus",
+      "luku": "XX–XXI",
+      "piirtoreittiLonLat": [
+        [
+          114.183064,
+          22.306927
+        ],
+        [
+          114.48,
+          22.29
+        ],
+        [
+          115.7,
+          22.64
+        ],
+        [
+          116.98,
+          23.02
+        ],
+        [
+          118.32,
+          24.03
+        ],
+        [
+          119.99,
+          25.33
+        ],
+        [
+          120.68,
+          27.04
+        ],
+        [
+          122.0,
+          28.55
+        ],
+        [
+          122.72,
+          30.31
+        ],
+        [
+          122.63,
+          31.0
+        ],
+        [
+          122.14,
+          31.29
+        ]
+      ]
+    },
+    {
+      "mista": "shanghai",
+      "minne": "nagasaki",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "XXIV",
+      "piirtoreittiLonLat": [
+        [
+          122.14,
+          31.29
+        ],
+        [
+          122.8,
+          31.0
+        ],
+        [
+          124.8,
+          31.53
+        ],
+        [
+          127.05,
+          32.01
+        ],
+        [
+          129.28,
+          32.31
+        ],
+        [
+          129.5,
+          32.54
+        ],
+        [
+          129.7,
+          32.66
+        ],
+        [
+          129.885033,
+          32.764988
+        ]
+      ]
+    },
+    {
+      "mista": "nagasaki",
+      "minne": "jokohama",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "XXIV",
+      "piirtoreittiLonLat": [
+        [
+          129.885033,
+          32.764988
+        ],
+        [
+          129.65,
+          32.58
+        ],
+        [
+          129.59,
+          32.11
+        ],
+        [
+          129.77,
+          31.19
+        ],
+        [
+          130.45,
+          30.62
+        ],
+        [
+          131.25,
+          30.9
+        ],
+        [
+          132.79,
+          31.84
+        ],
+        [
+          134.65,
+          32.81
+        ],
+        [
+          136.66,
+          33.63
+        ],
+        [
+          138.51,
+          34.26
+        ],
+        [
+          139.49,
+          34.74
+        ],
+        [
+          139.8,
+          35.18
+        ],
+        [
+          139.74,
+          35.35
+        ],
+        [
+          139.602021,
+          35.430656
+        ]
+      ]
+    },
+    {
+      "mista": "jokohama",
+      "minne": "san-francisco",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "XXIV",
+      "piirtoreittiLonLat": [
+        [
+          139.602021,
+          35.430656
+        ],
+        [
+          139.77,
+          35.3
+        ],
+        [
+          139.8,
+          35.04
+        ],
+        [
+          140.3,
+          34.66
+        ],
+        [
+          143.2,
+          35.09
+        ],
+        [
+          149,
+          37.5
+        ],
+        [
+          159,
+          40.57
+        ],
+        [
+          172,
+          42.55
+        ],
+        [
+          184,
+          43.55
+        ],
+        [
+          198,
+          43.02
+        ],
+        [
+          211,
+          41.54
+        ],
+        [
+          222,
+          39.82
+        ],
+        [
+          231.7,
+          37.85
+        ],
+        [
+          236.65,
+          37.74
+        ],
+        [
+          237.44,
+          37.81
+        ],
+        [
+          237.582831,
+          37.769196
+        ]
+      ]
+    },
+    {
+      "mista": "san-francisco",
+      "minne": "sacramento",
+      "kulkutapa": "Juna",
+      "luku": "XXV–XXVI",
+      "piirtoreittiLonLat": [
+        [
+          237.582831,
+          37.769196
+        ],
+        [
+          237.52,
+          37.64
+        ],
+        [
+          237.62,
+          37.49
+        ],
+        [
+          237.84,
+          37.51
+        ],
+        [
+          238.1,
+          37.62
+        ],
+        [
+          238.7,
+          37.89
+        ],
+        [
+          238.72,
+          38.05
+        ],
+        [
+          238.66,
+          38.3
+        ],
+        [
+          238.52801599999998,
+          38.576967
+        ]
+      ]
+    },
+    {
+      "mista": "sacramento",
+      "minne": "ogden",
+      "kulkutapa": "Juna",
+      "luku": "XXVI–XXVII",
+      "piirtoreittiLonLat": [
+        [
+          238.52801599999998,
+          38.576967
+        ],
+        [
+          239.25,
+          38.92
+        ],
+        [
+          239.95,
+          39.39
+        ],
+        [
+          240.22,
+          39.55
+        ],
+        [
+          241.21,
+          40.02
+        ],
+        [
+          242.67,
+          40.62
+        ],
+        [
+          244.1,
+          40.82
+        ],
+        [
+          245.2,
+          41.22
+        ],
+        [
+          246.5,
+          41.29
+        ],
+        [
+          247.3,
+          41.67
+        ],
+        [
+          247.9,
+          41.52
+        ],
+        [
+          248.031966,
+          41.232379
+        ]
+      ]
+    },
+    {
+      "mista": "ogden",
+      "minne": "salt-lake-city",
+      "kulkutapa": "Juna",
+      "luku": "XXVII",
+      "piirtoreittiLonLat": [
+        [
+          248.031966,
+          41.232379
+        ],
+        [
+          247.95,
+          41.12
+        ],
+        [
+          247.97,
+          40.94
+        ],
+        [
+          248.068002,
+          40.776962
+        ]
+      ]
+    },
+    {
+      "mista": "salt-lake-city",
+      "minne": "ogden",
+      "kulkutapa": "Juna",
+      "luku": "XXVII",
+      "piirtoreittiLonLat": [
+        [
+          248.068002,
+          40.776962
+        ],
+        [
+          247.97,
+          40.94
+        ],
+        [
+          247.95,
+          41.12
+        ],
+        [
+          248.031966,
+          41.232379
+        ]
+      ]
+    },
+    {
+      "mista": "ogden",
+      "minne": "fort-bridger",
+      "kulkutapa": "Juna",
+      "luku": "XXVIII",
+      "piirtoreittiLonLat": [
+        [
+          248.031966,
+          41.232379
+        ],
+        [
+          248.15,
+          41.16
+        ],
+        [
+          248.56,
+          41.13
+        ],
+        [
+          249.05,
+          41.26
+        ],
+        [
+          249.44,
+          41.38
+        ],
+        [
+          249.61,
+          41.32
+        ]
+      ]
+    },
+    {
+      "mista": "fort-bridger",
+      "minne": "green-river",
+      "kulkutapa": "Juna",
+      "luku": "XXVIII",
+      "piirtoreittiLonLat": [
+        [
+          249.61,
+          41.32
+        ],
+        [
+          249.94,
+          41.48
+        ],
+        [
+          250.23,
+          41.55
+        ],
+        [
+          250.5333,
+          41.53
+        ]
+      ]
+    },
+    {
+      "mista": "green-river",
+      "minne": "medicine-bow",
+      "kulkutapa": "Juna",
+      "luku": "XXVIII",
+      "piirtoreittiLonLat": [
+        [
+          250.5333,
+          41.53
+        ],
+        [
+          251.0,
+          41.61
+        ],
+        [
+          251.79,
+          41.66
+        ],
+        [
+          252.45,
+          41.73
+        ],
+        [
+          253.23,
+          41.82
+        ],
+        [
+          253.8,
+          41.9
+        ]
+      ]
+    },
+    {
+      "mista": "medicine-bow",
+      "minne": "cheyenne",
+      "kulkutapa": "Juna",
+      "luku": "XXVIII–XXIX",
+      "piirtoreittiLonLat": [
+        [
+          253.8,
+          41.9
+        ],
+        [
+          254.23,
+          41.68
+        ],
+        [
+          254.41,
+          41.31
+        ],
+        [
+          254.68,
+          41.24
+        ],
+        [
+          254.62,
+          41.1
+        ]
+      ]
+    },
+    {
+      "mista": "cheyenne",
+      "minne": "fort-kearney",
+      "kulkutapa": "Juna",
+      "luku": "XXIX",
+      "piirtoreittiLonLat": [
+        [
+          254.62,
+          41.1
+        ],
+        [
+          255.18,
+          41.14
+        ],
+        [
+          256.07,
+          41.09
+        ],
+        [
+          257.72,
+          41.06
+        ],
+        [
+          259.22,
+          41.09
+        ],
+        [
+          260.39,
+          40.82
+        ],
+        [
+          261.003,
+          40.6497
+        ]
+      ]
+    },
+    {
+      "mista": "fort-kearney",
+      "minne": "omaha",
+      "kulkutapa": "Purjekelkka",
+      "luku": "XXX–XXXI",
+      "piirtoreittiLonLat": [
+        [
+          261.003,
+          40.6497
+        ],
+        [
+          261.58,
+          40.84
+        ],
+        [
+          262.65,
+          41.41
+        ],
+        [
+          263.49,
+          41.43
+        ],
+        [
+          263.99001,
+          41.240001
+        ]
+      ]
+    },
+    {
+      "mista": "omaha",
+      "minne": "chicago",
+      "kulkutapa": "Juna",
+      "luku": "XXXI",
+      "piirtoreittiLonLat": [
+        [
+          263.99001,
+          41.240001
+        ],
+        [
+          264.14,
+          41.26
+        ],
+        [
+          265.18,
+          41.46
+        ],
+        [
+          266.37,
+          41.59
+        ],
+        [
+          268.49,
+          41.65
+        ],
+        [
+          269.42,
+          41.51
+        ],
+        [
+          271.06,
+          41.43
+        ],
+        [
+          272.247999,
+          41.831937
+        ]
+      ]
+    },
+    {
+      "mista": "chicago",
+      "minne": "new-york",
+      "kulkutapa": "Juna",
+      "luku": "XXXI",
+      "piirtoreittiLonLat": [
+        [
+          272.247999,
+          41.831937
+        ],
+        [
+          272.67,
+          41.55
+        ],
+        [
+          273.94,
+          41.11
+        ],
+        [
+          275.86,
+          41.0
+        ],
+        [
+          277.43,
+          40.86
+        ],
+        [
+          279.99,
+          40.45
+        ],
+        [
+          281.2,
+          40.45
+        ],
+        [
+          282.13,
+          40.47
+        ],
+        [
+          283.13,
+          40.27
+        ],
+        [
+          284.7,
+          40.53
+        ],
+        [
+          285.82,
+          40.71
+        ],
+        [
+          286.018037,
+          40.751925
+        ]
+      ]
+    },
+    {
+      "mista": "new-york",
+      "minne": "queenstown",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "XXXII–XXXIII",
+      "piirtoreittiLonLat": [
+        [
+          286.018037,
+          40.751925
+        ],
+        [
+          285.96,
+          40.59
+        ],
+        [
+          286.0,
+          40.47
+        ],
+        [
+          286.37,
+          40.25
+        ],
+        [
+          289.65,
+          41.16
+        ],
+        [
+          296.3,
+          43.41
+        ],
+        [
+          303.0,
+          44.63
+        ],
+        [
+          310.0,
+          46.27
+        ],
+        [
+          319.1,
+          48.0
+        ],
+        [
+          333.0,
+          49.47
+        ],
+        [
+          342.0,
+          50.02
+        ],
+        [
+          349.86,
+          50.89
+        ],
+        [
+          350.43,
+          51.16
+        ],
+        [
+          351.34,
+          51.49
+        ],
+        [
+          351.62,
+          51.68
+        ],
+        [
+          351.7052,
+          51.85046
+        ]
+      ]
+    },
+    {
+      "mista": "queenstown",
+      "minne": "dublin",
+      "kulkutapa": "Juna",
+      "luku": "XXXIII",
+      "piirtoreittiLonLat": [
+        [
+          351.7052,
+          51.85046
+        ],
+        [
+          351.62,
+          51.89
+        ],
+        [
+          351.52,
+          51.92
+        ],
+        [
+          351.37,
+          52.13
+        ],
+        [
+          351.69,
+          52.46
+        ],
+        [
+          352.15,
+          52.68
+        ],
+        [
+          352.3,
+          52.98
+        ],
+        [
+          352.64,
+          53.03
+        ],
+        [
+          353.13,
+          53.17
+        ],
+        [
+          353.5,
+          53.3
+        ],
+        [
+          353.749148,
+          53.335007
+        ]
+      ]
+    },
+    {
+      "mista": "dublin",
+      "minne": "liverpool",
+      "kulkutapa": "Höyrylaiva",
+      "luku": "XXXIII",
+      "piirtoreittiLonLat": [
+        [
+          353.749148,
+          53.335007
+        ],
+        [
+          353.9,
+          53.36
+        ],
+        [
+          354.3,
+          53.52
+        ],
+        [
+          355.4,
+          53.68
+        ],
+        [
+          356.53,
+          53.59
+        ],
+        [
+          356.89,
+          53.48
+        ],
+        [
+          356.98,
+          53.421
+        ],
+        [
+          357.080056,
+          53.417948
+        ]
+      ]
+    },
+    {
+      "mista": "liverpool",
+      "minne": "lontoo-paluu",
+      "kulkutapa": "Juna",
+      "luku": "XXXIV",
+      "piirtoreittiLonLat": [
+        [
+          357.080056,
+          53.417948
+        ],
+        [
+          357.3,
+          53.36
+        ],
+        [
+          357.55,
+          53.1
+        ],
+        [
+          357.83,
+          52.79
+        ],
+        [
+          358.31,
+          52.5
+        ],
+        [
+          358.84,
+          52.29
+        ],
+        [
+          359.17,
+          52.05
+        ],
+        [
+          359.46,
+          51.88
+        ],
+        [
+          359.68,
+          51.65
+        ],
+        [
+          359.881332,
+          51.501941
+        ]
+      ]
+    }
+  ],
+  "tarkennukset": [
+    "Pariisissa Fogg vaihtaa Gare du Nordilta Gare de Lyonille hevosvaunulla (VIII).",
+    "Kholby ja Pillaji on sijoitettu norsuosuudelle havainnollisesti. Romaani kertoo myös yöpymisestä Vindhyan pohjoisrinteellä nimettömässä bungalow’ssa ja lyhyestä tauosta Kallengerin ohituksen jälkeen (XII). Näillä tauoilla ei ole tarkkaa karttapistettä.",
+    "Fogg vaihtaa kuunarista höyrylaivaan merellä Shanghain edustalla. Passepartout'n erillinen Carnatic-matka jää Foggin reitin ulkopuolelle (XX–XXIV).",
+    "Romaani ilmoittaa höyrylaivan kulkeneen Nagasakin kautta. Foggin maihinnousu vahvistuu Jokohamassa (XXIV).",
+    "Matkustajat käyvät Ogdenista Salt Lake Cityssä ja palaavat radan pääreitille (XXVII–XXVIII).",
+    "Medicine Bow’n piste viittaa romaanin rata- ja siltajaksoon. Juna pysähtyy ennen siltaa ja uudelleen aseman ohitettuaan (XXVIII).",
+    "Cheyenne mainitaan solana, jonka kautta rata kulkee. Kaupungissa pysähtymistä ei kuvata (XXIX).",
+    "Sacramento ohitetaan junalla. Council Bluffs, Des Moines, Iowa City ja Davenport–Rock Island ovat tekstin nimeämiä läpikulkupaikkoja Omaha–Chicago-osuudella (XXVI, XXXI).",
+    "Liverpoolissa Fogg siirtyy tullista rautatieasemalle vaunulla. Viimeiseksi hän ottaa erikoisjunan Lontooseen (XXXIV)."
+  ],
+  "jarjestysMukaanLukienToistot": [
+    "lontoo",
+    "dover",
+    "calais",
+    "pariisi",
+    "mont-cenis",
+    "torino",
+    "brindisi",
+    "suez",
+    "aden",
+    "bombay",
+    "kholby",
+    "pillaji",
+    "allahabad",
+    "benares",
+    "kalkutta",
+    "singapore",
+    "hongkong",
+    "shanghai",
+    "nagasaki",
+    "jokohama",
+    "san-francisco",
+    "sacramento",
+    "ogden",
+    "salt-lake-city",
+    "ogden",
+    "fort-bridger",
+    "green-river",
+    "medicine-bow",
+    "cheyenne",
+    "fort-kearney",
+    "omaha",
+    "chicago",
+    "new-york",
+    "queenstown",
+    "dublin",
+    "liverpool",
+    "lontoo-paluu"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "malli": "Machado, Oliveira & Fernandes (2009), voimakkuus 1.0",
+  "lahde": "https://doi.org/10.1109/TVCG.2009.113",
+  "tarkistus": {
+    "protanopia": {
+      "srgb": {
+        "juna": [
+          76,
+          70,
+          41
+        ],
+        "hoyrylaiva": [
+          77,
+          88,
+          115
+        ],
+        "purjealus": [
+          119,
+          112,
+          86
+        ],
+        "norsu": [
+          51,
+          59,
+          79
+        ],
+        "purjekelkka": [
+          136,
+          121,
+          30
+        ]
+      },
+      "pieninSrgbEro": 46.8
+    },
+    "deuteranopia": {
+      "srgb": {
+        "juna": [
+          91,
+          82,
+          42
+        ],
+        "hoyrylaiva": [
+          66,
+          80,
+          114
+        ],
+        "purjealus": [
+          113,
+          108,
+          90
+        ],
+        "norsu": [
+          60,
+          64,
+          77
+        ],
+        "purjekelkka": [
+          149,
+          134,
+          43
+        ]
+      },
+      "pieninSrgbEro": 40.76
+    }
+  }
+}

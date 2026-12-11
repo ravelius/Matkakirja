@@ -1,0 +1,18 @@
+{
+  "leveysPx": 16384,
+  "korkeusPx": 7094,
+  "vasenPituus": -20,
+  "pohjoinenLeveys": 75,
+  "etelaLeveys": -60,
+  "standardileveys": 30,
+  "projectio": "Equidistant cylindrical · WGS84 · lat_ts=30°",
+  "rajausKoosteessaPx": [
+    159,
+    936,
+    16384,
+    7094
+  ],
+  "koostePituusAsteina": 360,
+  "jatkePx": 0,
+  "saumatonPituussuunnassa": true
+}
