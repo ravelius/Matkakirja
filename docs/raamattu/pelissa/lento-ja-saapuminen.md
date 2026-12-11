@@ -77,3 +77,4 @@
 | Kuvassa oleva ei katoa | PÄÄLLÄ | purku vasta kun uusi on piirretty tai kohde on kuvan ulkopuolella | ei kytkintä | aff78e7238 | NS | purku-saanto |
 | Introkuvien ja musiikin aikana lataus ottaa vain ruudusta yli jäävän ajan; kaupunki ei jää odottamaan | PÄÄLLÄ | Yhteinen latausvuoro: ylijäämä 0–4 ms, laatat 3/ruutu, nälkätakuu 5 s; LatausVuoro.cs, LatausVuoroPaatos.cs | – | 97e93fabf5 | NS | latausvuoro |
 | Introkuvien aikana roskankeruu pieninä viipaleina latausvuorosta; kuvat pois noin 3 s kaupungin valmistumisesta | PÄÄLLÄ | LentoKeruu.Viipale ≤ 3 ms vuorosta, täysi keruu lukon avautuessa; LentoKeruu.cs, LentoKeruuPaatos.cs | – | 69ae1870d1 | NS | latausvuoro |
+| Napautuksesta 1. introkuvaan kartta ei lataa eikä piirrä uutta: kamera lähestyy ja kuva venyy; piirtokoko nousee vasta lukon auetessa | PÄÄLLÄ | AloituslennonRauha.NapautusJaadyttaa, PalloMuistiJarru.Jaadyta, LukonKuvaPito.cs | – | eb16e52f24 | NS | latausvuoro |
