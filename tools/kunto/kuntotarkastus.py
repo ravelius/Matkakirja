@@ -249,8 +249,16 @@ def mittaa(a):
         kulunut = (nyt - (loppu - dt.timedelta(days=7))).total_seconds()
         if a.viikko > 0 and kulunut > 0:
             taysi = loppu - dt.timedelta(days=7) + dt.timedelta(seconds=kulunut * 100 / a.viikko)
+            # P-261211-19 (omistaja 10.07): tilin pitää kestää tavoiteaikaan (kulutus/tavoite.txt: ISO-aika ja selite); tavoite voittaa nollauksen
+            tav, tsel = loppu, "nollausta"
+            try:
+                tt = open("/Users/Shared/Claude/julkaisija-tyokalut/kulutus/tavoite.txt").read().split(None, 1)
+                tv = dt.datetime.fromisoformat(tt[0]).astimezone()
+                if tv > nyt: tav, tsel = min(tv, loppu), (tt[1].strip() if len(tt) > 1 else "tavoitetta")
+            except (OSError, ValueError, IndexError):
+                pass
             L["10 viikkoraja %"] = (a.viikko, None, f"tahdilla täysi {taysi.astimezone():%d.%m. %H.%M}" +
-                                    (" ENNEN nollausta" if taysi < loppu else ""))
+                                    (f" ENNEN {tsel}" if taysi < tav else ""))
 
     # 11 KK:N OMAT VIRHEET
     eilen = (nyt_l - dt.timedelta(days=1)).strftime("%Y%m%d")
