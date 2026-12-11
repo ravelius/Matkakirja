@@ -1399,6 +1399,38 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-51",
+   "nimi": "LUKIJOILLA ETÄOHJAUS AINA POIS",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "11.12.2026",
+     "klo": "08.45",
+     "lahde": "P-261211-14",
+     "sanat": "Omistaja PT:n ikkunassa: \"ota lukija sessioista remote pois. saa olla aina pois päältä\" (LUKIJA, LUKIJA-TARKASTAJA, LUKIJA-SUUNNITTELU; poikkeus S-03:een)",
+     "sha": "fd417571f7996453",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-11T06:45:17.151Z"
+    },
+    {
+     "pvm": "11.12.2026",
+     "klo": "08.46",
+     "lahde": "P-261211-15",
+     "sanat": "Omistaja PT:n ikkunassa: \"samoin sisältökirjuri sekä postivahti\" (jatkoa S-51:een): Sisältökirjurilla ja Postivahdilla etäohjaus aina pois",
+     "sha": "c468bf8e938bccc5",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-12-11T06:46:10.232Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }

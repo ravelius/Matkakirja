@@ -74,3 +74,5 @@
 | Uusi tulee näkyviin tasaisesti | PÄÄLLÄ | rakentajat vuorottelevat latausvuorossa maahan tultaessa ja kävellen | ei kytkintä | a037c4ebc8 | NS | latausvuoro |
 | Lento pysyy terävänä ja tasaisena | PÄÄLLÄ | valo kartasta yhdellä näytteellä, pilvi- ja kaupunginvalo yhdessä passissa, autot, ihmiset ja Notre-Dame syvyyden esipassissa, peili ja sää vain näkyessä; Kartta/ValoKarttaSaanto.cs | ei kytkintä | 3f52777e33 | NS | kaupungin-valo |
 | Lennossa vain näkyvät ominaisuudet | PÄÄLLÄ | Unityn SSAO pois yli 250 m (tulos 0 Falloffin takana); levossa elävät reitit, elementit, hetket ja erikoismallit pysähtyvät lepokellolla; KuvaKokeet.cs | ei kytkintä | 7353b36304 | NS | kavelyn-kuva |
+| Kuvassa oleva ei katoa | PÄÄLLÄ | purku vasta kun uusi on piirretty tai kohde on kuvan ulkopuolella | ei kytkintä | aff78e7238 | NS | purku-saanto |
+| Introkuvien ja musiikin aikana lataus ottaa vain ruudusta yli jäävän ajan; kaupunki ei jää odottamaan | PÄÄLLÄ | Yhteinen latausvuoro: ylijäämä 0–4 ms, laatat 3/ruutu, nälkätakuu 5 s; LatausVuoro.cs, LatausVuoroPaatos.cs | – | 97e93fabf5 | NS | latausvuoro |
