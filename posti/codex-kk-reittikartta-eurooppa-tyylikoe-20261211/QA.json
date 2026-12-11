@@ -1,0 +1,161 @@
+{
+  "rannikot": {
+    "dover": {
+      "xyPx": [
+        1047.38,
+        442.55
+      ],
+      "coastDistancePx": 0.0,
+      "fullWorldWidthFraction": 0.0
+    },
+    "calais": {
+      "xyPx": [
+        1089.37,
+        459.22
+      ],
+      "coastDistancePx": 1.0,
+      "fullWorldWidthFraction": 3.5e-05
+    },
+    "brindisi": {
+      "xyPx": [
+        2356.99,
+        1396.82
+      ],
+      "coastDistancePx": 2.0,
+      "fullWorldWidthFraction": 7.1e-05
+    },
+    "queenstown": {
+      "xyPx": [
+        291.78,
+        377.36
+      ],
+      "coastDistancePx": 2.83,
+      "fullWorldWidthFraction": 0.0001
+    },
+    "dublin": {
+      "xyPx": [
+        452.75,
+        242.36
+      ],
+      "coastDistancePx": 7.0,
+      "fullWorldWidthFraction": 0.000247
+    },
+    "liverpool": {
+      "xyPx": [
+        715.05,
+        234.81
+      ],
+      "coastDistancePx": 3.61,
+      "fullWorldWidthFraction": 0.000127
+    }
+  },
+  "reitti": {
+    "lontoo-dover": {
+      "mode": "juna",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 0.0,
+      "at": [
+        1047.4,
+        442.5
+      ],
+      "relativePosition": 1.0
+    },
+    "dover-calais": {
+      "mode": "hoyrylaiva",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 1.41,
+      "at": [
+        1089.4,
+        459.2
+      ],
+      "relativePosition": 1.0
+    },
+    "calais-pariisi": {
+      "mode": "juna",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 0.0,
+      "at": [
+        1128.6,
+        648.5
+      ],
+      "relativePosition": 1.0
+    },
+    "pariisi-torino": {
+      "mode": "juna",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 0.0,
+      "at": [
+        1548.9,
+        993.8
+      ],
+      "relativePosition": 1.0
+    },
+    "torino-brindisi": {
+      "mode": "juna",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 0.0,
+      "at": [
+        2357.0,
+        1396.8
+      ],
+      "relativePosition": 1.0
+    },
+    "brindisi-suez": {
+      "mode": "hoyrylaiva",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 2.24,
+      "at": [
+        2357.0,
+        1396.8
+      ],
+      "relativePosition": 0.0
+    },
+    "new-york-queenstown": {
+      "mode": "hoyrylaiva",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 0.0,
+      "at": [
+        291.8,
+        377.4
+      ],
+      "relativePosition": 1.0
+    },
+    "queenstown-dublin": {
+      "mode": "juna",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 4.0,
+      "at": [
+        291.8,
+        377.4
+      ],
+      "relativePosition": 0.0
+    },
+    "dublin-liverpool": {
+      "mode": "hoyrylaiva",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 9.0,
+      "at": [
+        452.7,
+        242.4
+      ],
+      "relativePosition": 0.0
+    },
+    "liverpool-lontoo": {
+      "mode": "juna",
+      "oppSurfaceAwayFromStationsPx": 0.0,
+      "deepestOppositeSurfacePx": 0.0,
+      "at": [
+        935.7,
+        409.1
+      ],
+      "relativePosition": 1.0
+    }
+  },
+  "kuvaPx": [
+    2632,
+    1809
+  ],
+  "nimetPaallekkain": false,
+  "paikkakirja": "https://www.gutenberg.org/cache/epub/46541/pg46541-images.html",
+  "rajaOsuutenaMaailmapohjasta": 0.003
+}

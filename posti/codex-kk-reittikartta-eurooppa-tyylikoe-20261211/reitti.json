@@ -1,0 +1,597 @@
+{
+  "alue": "Euroopan tyylikoe",
+  "lahde": "https://www.gutenberg.org/cache/epub/46541/pg46541-images.html",
+  "pysahdykset": [
+    {
+      "jarjestys": 1,
+      "id": "lontoo",
+      "kirjanNimi": "Londres",
+      "kartassa": "Lontoo",
+      "nykyinenNimi": "London",
+      "maaNyt": "Yhdistynyt kuningaskunta",
+      "leveys": 51.501941,
+      "pituus": -0.118668,
+      "laji": "lahto-paluu",
+      "luku": "III–IV, VII, XXXIV, XXXVII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places NE_ID 1159151577"
+    },
+    {
+      "jarjestys": 2,
+      "id": "dover",
+      "kirjanNimi": "Douvres",
+      "kartassa": "Dover",
+      "nykyinenNimi": "Dover",
+      "maaNyt": "Yhdistynyt kuningaskunta",
+      "leveys": 51.133712,
+      "pituus": 1.300013,
+      "laji": "vaihto",
+      "luku": "III–IV",
+      "paikkalahde": "Natural Earth ne_10m_populated_places NE_ID 1159135701"
+    },
+    {
+      "jarjestys": 3,
+      "id": "calais",
+      "kirjanNimi": "Calais",
+      "kartassa": "Calais",
+      "nykyinenNimi": "Calais",
+      "maaNyt": "Ranska",
+      "leveys": 50.950416,
+      "pituus": 1.833314,
+      "laji": "vaihto",
+      "luku": "IV, VII–VIII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places NE_ID 1159142047"
+    },
+    {
+      "jarjestys": 4,
+      "id": "pariisi",
+      "kirjanNimi": "Paris",
+      "kartassa": "Pariisi",
+      "nykyinenNimi": "Paris",
+      "maaNyt": "Ranska",
+      "leveys": 48.868639,
+      "pituus": 2.33139,
+      "laji": "pysahdys",
+      "luku": "VII–VIII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places NE_ID 1159151613"
+    },
+    {
+      "jarjestys": 5,
+      "id": "torino",
+      "kirjanNimi": "Turin",
+      "kartassa": "Torino",
+      "nykyinenNimi": "Torino",
+      "maaNyt": "Italia",
+      "leveys": 45.072333,
+      "pituus": 7.668015,
+      "laji": "pysahdys",
+      "luku": "VII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places NE_ID 1159146875"
+    },
+    {
+      "jarjestys": 6,
+      "id": "brindisi",
+      "kirjanNimi": "Brindisi",
+      "kartassa": "Brindisi",
+      "nykyinenNimi": "Brindisi",
+      "maaNyt": "Italia",
+      "leveys": 40.640348,
+      "pituus": 17.930006,
+      "laji": "pysahdys",
+      "luku": "VI–VII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places NE_ID 1159139519"
+    },
+    {
+      "jarjestys": 7,
+      "id": "queenstown",
+      "kirjanNimi": "Queenstown",
+      "kartassa": "Queenstown",
+      "nykyinenNimi": "Cobh",
+      "maaNyt": "Irlanti",
+      "leveys": 51.85046,
+      "pituus": -8.2948,
+      "laji": "pysahdys",
+      "luku": "XXXIII",
+      "paikkalahde": "GeoNames Cobh"
+    },
+    {
+      "jarjestys": 8,
+      "id": "dublin",
+      "kirjanNimi": "Dublin",
+      "kartassa": "Dublin",
+      "nykyinenNimi": "Dublin",
+      "maaNyt": "Irlanti",
+      "leveys": 53.335007,
+      "pituus": -6.250852,
+      "laji": "vaihto",
+      "luku": "XXXIII",
+      "paikkalahde": "Natural Earth ne_10m_populated_places NE_ID 1159151309"
+    },
+    {
+      "jarjestys": 9,
+      "id": "liverpool",
+      "kirjanNimi": "Liverpool",
+      "kartassa": "Liverpool",
+      "nykyinenNimi": "Liverpool",
+      "maaNyt": "Yhdistynyt kuningaskunta",
+      "leveys": 53.417948,
+      "pituus": -2.919944,
+      "laji": "pysahdys",
+      "luku": "XXXIII–XXXIV",
+      "paikkalahde": "Natural Earth ne_10m_populated_places NE_ID 1159146371"
+    }
+  ],
+  "lapikulku": {
+    "nimi": "Mont-Cenis",
+    "luku": "VII",
+    "keskipisteLonLat": [
+      6.69,
+      45.17
+    ]
+  },
+  "paikallisvaihdot": [
+    {
+      "paikka": "Pariisi",
+      "kulkutapa": "hevosvaunu",
+      "reitti": "Gare du Nord → Gare de Lyon",
+      "luku": "VIII"
+    },
+    {
+      "paikka": "Liverpool",
+      "kulkutapa": "vaunu",
+      "reitti": "tulli → rautatieasema",
+      "luku": "XXXIV"
+    }
+  ],
+  "osuudet": [
+    {
+      "mista": "lontoo",
+      "minne": "dover",
+      "kulkutapa": "juna",
+      "luku": "III–IV",
+      "piirtopisteetLonLat": [
+        [
+          -0.118668,
+          51.501941
+        ],
+        [
+          0.16,
+          51.405
+        ],
+        [
+          0.55,
+          51.25
+        ],
+        [
+          0.95,
+          51.17
+        ],
+        [
+          1.300013,
+          51.133712
+        ]
+      ],
+      "rajattuKarttareunaan": false
+    },
+    {
+      "mista": "dover",
+      "minne": "calais",
+      "kulkutapa": "hoyrylaiva",
+      "luku": "IV, VII",
+      "piirtopisteetLonLat": [
+        [
+          1.300013,
+          51.133712
+        ],
+        [
+          1.46,
+          51.038
+        ],
+        [
+          1.66,
+          50.996
+        ],
+        [
+          1.833314,
+          50.950416
+        ]
+      ],
+      "rajattuKarttareunaan": false
+    },
+    {
+      "mista": "calais",
+      "minne": "pariisi",
+      "kulkutapa": "juna",
+      "luku": "IV, VII–VIII",
+      "piirtopisteetLonLat": [
+        [
+          1.833314,
+          50.950416
+        ],
+        [
+          2.06,
+          50.82
+        ],
+        [
+          2.31,
+          50.62
+        ],
+        [
+          2.82,
+          50.21
+        ],
+        [
+          2.66,
+          49.74
+        ],
+        [
+          2.52,
+          49.31
+        ],
+        [
+          2.33139,
+          48.868639
+        ]
+      ],
+      "rajattuKarttareunaan": false
+    },
+    {
+      "mista": "pariisi",
+      "minne": "torino",
+      "kulkutapa": "juna",
+      "luku": "VII–VIII",
+      "piirtopisteetLonLat": [
+        [
+          2.33139,
+          48.868639
+        ],
+        [
+          3.05,
+          48.44
+        ],
+        [
+          3.5,
+          47.84
+        ],
+        [
+          4.4,
+          47.48
+        ],
+        [
+          5.03,
+          47.17
+        ],
+        [
+          4.87,
+          46.6
+        ],
+        [
+          4.82,
+          46.3
+        ],
+        [
+          5.38,
+          46.17
+        ],
+        [
+          5.92,
+          45.78
+        ],
+        [
+          6.3,
+          45.5
+        ],
+        [
+          6.69,
+          45.17
+        ],
+        [
+          7.08,
+          45.12
+        ],
+        [
+          7.668015,
+          45.072333
+        ]
+      ],
+      "rajattuKarttareunaan": false
+    },
+    {
+      "mista": "torino",
+      "minne": "brindisi",
+      "kulkutapa": "juna",
+      "luku": "VII",
+      "piirtopisteetLonLat": [
+        [
+          7.668015,
+          45.072333
+        ],
+        [
+          8.46,
+          44.93
+        ],
+        [
+          9.7,
+          45.02
+        ],
+        [
+          10.83,
+          44.78
+        ],
+        [
+          11.36,
+          44.49
+        ],
+        [
+          12.44,
+          44.073
+        ],
+        [
+          12.98,
+          43.81
+        ],
+        [
+          13.23,
+          43.7
+        ],
+        [
+          13.6,
+          43.44
+        ],
+        [
+          13.8,
+          43.1
+        ],
+        [
+          14.12,
+          42.4
+        ],
+        [
+          14.66,
+          42.03
+        ],
+        [
+          15.51,
+          41.46
+        ],
+        [
+          16.4,
+          41.24
+        ],
+        [
+          16.83,
+          41.08
+        ],
+        [
+          17.3,
+          40.9
+        ],
+        [
+          17.930006,
+          40.640348
+        ]
+      ],
+      "rajattuKarttareunaan": false
+    },
+    {
+      "mista": "brindisi",
+      "minne": "suez",
+      "kulkutapa": "hoyrylaiva",
+      "luku": "VI–VII",
+      "piirtopisteetLonLat": [
+        [
+          17.930006,
+          40.640348
+        ],
+        [
+          18.14,
+          40.76
+        ],
+        [
+          18.5,
+          40.6
+        ],
+        [
+          18.75,
+          40.25
+        ],
+        [
+          18.83,
+          39.7
+        ],
+        [
+          19.0,
+          39.2
+        ],
+        [
+          19.08,
+          38.94
+        ]
+      ],
+      "rajattuKarttareunaan": true
+    },
+    {
+      "mista": "new-york",
+      "minne": "queenstown",
+      "kulkutapa": "hoyrylaiva",
+      "luku": "XXXII–XXXIII",
+      "piirtopisteetLonLat": [
+        [
+          -12.15,
+          50.3
+        ],
+        [
+          -11.35,
+          50.54
+        ],
+        [
+          -10.14,
+          50.89
+        ],
+        [
+          -9.57,
+          51.16
+        ],
+        [
+          -9.15,
+          51.29
+        ],
+        [
+          -8.66,
+          51.49
+        ],
+        [
+          -8.38,
+          51.68
+        ],
+        [
+          -8.2948,
+          51.85046
+        ]
+      ],
+      "rajattuKarttareunaan": true
+    },
+    {
+      "mista": "queenstown",
+      "minne": "dublin",
+      "kulkutapa": "juna",
+      "luku": "XXXIII",
+      "piirtopisteetLonLat": [
+        [
+          -8.2948,
+          51.85046
+        ],
+        [
+          -8.38,
+          51.89
+        ],
+        [
+          -8.48,
+          51.92
+        ],
+        [
+          -8.63,
+          52.13
+        ],
+        [
+          -8.31,
+          52.46
+        ],
+        [
+          -7.85,
+          52.68
+        ],
+        [
+          -7.7,
+          52.98
+        ],
+        [
+          -7.36,
+          53.03
+        ],
+        [
+          -6.87,
+          53.17
+        ],
+        [
+          -6.5,
+          53.3
+        ],
+        [
+          -6.250852,
+          53.335007
+        ]
+      ],
+      "rajattuKarttareunaan": false
+    },
+    {
+      "mista": "dublin",
+      "minne": "liverpool",
+      "kulkutapa": "hoyrylaiva",
+      "luku": "XXXIII",
+      "piirtopisteetLonLat": [
+        [
+          -6.250852,
+          53.335007
+        ],
+        [
+          -6.1,
+          53.36
+        ],
+        [
+          -5.7,
+          53.52
+        ],
+        [
+          -4.6,
+          53.68
+        ],
+        [
+          -3.47,
+          53.59
+        ],
+        [
+          -3.11,
+          53.48
+        ],
+        [
+          -3.02,
+          53.421
+        ],
+        [
+          -2.919944,
+          53.417948
+        ]
+      ],
+      "rajattuKarttareunaan": false
+    },
+    {
+      "mista": "liverpool",
+      "minne": "lontoo",
+      "kulkutapa": "juna",
+      "luku": "XXXIV",
+      "piirtopisteetLonLat": [
+        [
+          -2.919944,
+          53.417948
+        ],
+        [
+          -2.7,
+          53.36
+        ],
+        [
+          -2.45,
+          53.1
+        ],
+        [
+          -2.17,
+          52.79
+        ],
+        [
+          -1.69,
+          52.5
+        ],
+        [
+          -1.16,
+          52.29
+        ],
+        [
+          -0.83,
+          52.05
+        ],
+        [
+          -0.54,
+          51.88
+        ],
+        [
+          -0.32,
+          51.65
+        ],
+        [
+          -0.118668,
+          51.501941
+        ]
+      ],
+      "rajattuKarttareunaan": false
+    }
+  ]
+}

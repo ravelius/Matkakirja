@@ -1,0 +1,17 @@
+{
+  "alue": "Euroopan tyylikoe",
+  "leveysPx": 2520,
+  "korkeusPx": 1546,
+  "vasenPituus": -12,
+  "oikeaPituus": 20,
+  "etelaLeveys": 39,
+  "pohjoinenLeveys": 56,
+  "standardileveys": 30,
+  "projectio": "Equidistant cylindrical, lat_ts=30°, WGS84",
+  "kartanSijaintiKoosteessaPx": [
+    56,
+    187
+  ],
+  "rantaviiva": "Natural Earth 1:50m",
+  "relief": "Natural Earth Prisma 1:50m"
+}

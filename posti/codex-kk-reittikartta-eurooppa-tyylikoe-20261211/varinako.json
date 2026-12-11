@@ -1,0 +1,30 @@
+{
+  "malli": "Machado, Oliveira & Fernandes (2009), voimakkuus 1.0",
+  "lahde": "https://doi.org/10.1109/TVCG.2009.113",
+  "simuloidutSrgb": {
+    "Protanopia": {
+      "juna": [
+        89,
+        80,
+        32
+      ],
+      "hoyrylaiva": [
+        80,
+        90,
+        114
+      ]
+    },
+    "Deuteranopia": {
+      "juna": [
+        105,
+        94,
+        35
+      ],
+      "hoyrylaiva": [
+        70,
+        82,
+        113
+      ]
+    }
+  }
+}
