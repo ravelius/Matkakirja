@@ -35,3 +35,4 @@
 | Kävely ja kartan liike eivät pysähdy kaupunkien nimien laskentaan | PÄÄLLÄ | kävellen ohitus, kun nimet eivät voi näkyä; liikkeessä paloina ≤ 4 ruutuun (NimiLadonta.LadontaVuoro) | – | 668e79ce31 | PK | kartan-lepo |
 | Nipistys pitää sormien alla olleet kohdat sormien alla, kierto nopeampi, kallistus tahdissa | PÄÄLLÄ | sormipari: keski + väli, lattia; jousi 0,20 s; PalloKierto.SovitaSormiVali, KameraEleet.Paata | kartta.Ele.KiertoPehmeysS 0,05 | 959af55aa4 | PK | kamera |
 | Lepo pysäyttää elävän piirron 15 s:ssa, kosketus herättää | PÄÄLLÄ | yksi levon portti (ElavaKerros.Kysy), UI-muutos = yksi lepokuva | ei kytkintä | 099646f21f | NS | lepo |
+| Nipistys ja venytys pitävät sormien alla olleet kohdat sormien alla myös pallolla ja kallistettuna; kierto seuraa sormia heti eikä zoomaa | PÄÄLLÄ | 4 vapausastetta, kierrossa kuljetus; PalloKierto.SovitaSormiVali | – | 2fc7420a87 | PK | kamera |

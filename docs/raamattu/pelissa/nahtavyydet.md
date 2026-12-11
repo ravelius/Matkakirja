@@ -81,3 +81,4 @@
 | Nähtävyyksien pinta ei katoa lähestyttäessä lentäen (kärki kameran takana) | PÄÄLLÄ | syvyysvedon jakaja etumerkillisenä, clip.z tarkka, OhjelmaKohde.shader VetoZ | – | effa5f83cc | LAV | nahtavyysmallit |
 | Nähtävyyksien ikkunat kevyinä kaukaa | PÄÄLLÄ | syvän ikkunan kehys ja puitteet kärkilipulla pois kevyestä puoliskosta (300 m, liukuva kaista), lasi jää; Verkko.KaukoPois | – | 6fdd8165e7 | LAV | nahtavyysmallit |
 | Pinta ei kuoriudu, järjestys pysyy | PÄÄLLÄ | yksi syvyysveto-sääntö (Shaders/SyvyysVeto.hlsl): kohteelliset kohteittain, talolaatat kärjittäin | ei kytkintä | c84b221e9 | VS | nahtavyysmallit |
+| Nähtävyyden seinät eivät väreile lennossa (Louvre) | PÄÄLLÄ | samassa tasossa päällekkäin olevista pinnoista peittyvä jää rakentamatta tai siirtyy 5 cm taakse; Rakentaja.Valmis → PinnatEiPaallekkain | – | 3a26ce44d1 | LAV | nahtavyysmallit |
