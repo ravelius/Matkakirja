@@ -1,0 +1,21 @@
+{
+  "auringonSadeSuunta": [
+    0.3204,
+    -0.7809,
+    -0.5406
+  ],
+  "aurinkoLineaarinen": [
+    1.0,
+    0.94,
+    0.831
+  ],
+  "taivasLineaarinen": [
+    0.651,
+    0.756,
+    0.903
+  ],
+  "valokarttaKerroin": 1.0,
+  "kanava": "TEXCOORD_1",
+  "ulkotilanValokartta": false,
+  "karkivari": "COLOR_0"
+}

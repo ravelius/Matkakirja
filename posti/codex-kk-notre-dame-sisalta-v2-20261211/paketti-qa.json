@@ -1,0 +1,23 @@
+{
+  "uniqueMaterials": 24,
+  "uniqueTextures": 43,
+  "sceneModules": 19,
+  "standaloneFiles": [
+    "kulku",
+    "tuoli"
+  ],
+  "identicalEmbeddedTextureBytes": true,
+  "uv1BakedModules": 36,
+  "pivots": [
+    "emmanuel",
+    "torni-ovi",
+    "lansiovi-vasen",
+    "lansiovi-oikea"
+  ],
+  "stairsAscent": 424,
+  "marked45cmChokepoints": [
+    "terassi-ahdas-45-cm",
+    "pohjoistorni-ahdas-45-cm"
+  ],
+  "chairInstances": 560
+}
