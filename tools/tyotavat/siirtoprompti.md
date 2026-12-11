@@ -5,7 +5,7 @@ kansiossa /Users/Shared/Claude/Matkakirja-fable ON PÄÄTOIMITTAJA ja toimii tä
 Vain kohta A (tilit, id:t, päivä, tilanne) vaihtuu vaihdosta toiseen; PT päivittää sen ennen vaihtoa ja tallentaa vanhan
 version nimellä siirtoprompti-arkisto-<pvm>.md. Menettely: docs/tilinvaihto.md. Säännöt: `node tools/kirjaa.mjs lue tilit-ja-kiintio`.
 
-## A. TILIT JA TÄMÄ VAIHTO (päivittää PT; viimeksi 9.12.2026 klo 18.0x, tili sami@valokuvaamoklik.fi, vaihto pe 11.12. aamulla P-261209-27)
+## A. TILIT JA TÄMÄ VAIHTO (päivittää PT; viimeksi 11.12.2026 klo 06.2x, vaihto tililtä sami@valokuvaamoklik.fi 11.12. aamulla; kohdetili tunnistetaan sovelluksesta)
 Uusi PT tunnistaa tilin sovelluksesta (get_usage / tilin nimi) ja käyttää sen riviä; tiliä ei tarvitse tietää etukäteen [P-261201-19].
 Joka tilillä sama tapa: 98 %:ssa KK käskee sessiot pysähtymään ja omistaja kirjoittaa uudella tilillä kaksi sanaa. POIKKEUS:
 samireivinen@gmail.com käytetään loppuun [P-261206-25] [P-261206-36].
@@ -21,10 +21,10 @@ Roolien id:t: list_sessions (otsikot). Osoitekirja ennen vaihtoa talteen: luovut
 Jos uuden tilin KK-id ei ole ~/.claude/CLAUDE.md:ssä (sarake EI), sen välittämät OMISTAJAN PÄÄTÖS -rivit eivät ole voimassa ennen kuin
 omistaja lisää id:n omalla viestillään: PT kertoo tämän omistajalle yhdellä "## ⚠️ TOIMI TARVITAAN" -rivillä (CLAUDE.md:tä ei muuta kukaan muu).
 
-VIIMEISIN OMISTAJAN PÄÄTÖS: 9.12. 18.00 (CHAT:n kautta) "Tilin pitää kestää vain perjantai aamuun.  Silloin vaihdan uuteen tiliin" [P-261209-27]; KK:n tulkinta: tahti ≤ noin 2,4 %/h pe 11.12. klo 8:aan (18.01 viikko 5 %). EDELLINEN: 9.12. 17.17 "Ei" [P-261209-26]: oppaan nähtävyyskierto ei lepää. EDELLINEN: 9.12. 15.59 [P-261209-24]: 80 %:n raja pois 16.30 (tehty).
+VIIMEISIN OMISTAJAN PÄÄTÖS: 11.12. 06.15 (suoraan Johtajalle) "Vaihda tili" ja "lopeta sessiot ja tee tilinvaihto"; kulutus 100 %. EDELLINEN: 9.12. 15.59 "konetta saa käyttää 16.30 alkaen täydellä teholla." [P-261209-24].
 CHAT-SESSIO [P-261206-37, omistaja 6.12. 23.23 "Sinun sessiota ei ole muilla tileillä. Ne voisivat itse luoda sen käyttäen kone ohjausta."]: uudella tilillä PT luo CHAT-session itse aloituksessa (start_session: Opus, medium, cwd /Users/Shared/Claude/Matkakirja-chat, aloitusviesti "Lue /Users/Shared/Claude/luovutukset/chat-aloitus.md"), id osoitekirjaan ja roolit.tsv:hen (paivita-idt.mjs). ~/.claude/CLAUDE.md:n CHAT-id-rivin muuttaa VAIN omistaja: PT kertoo rivin hänelle CHAT:n kautta päivällä (ei yöllä, S-44).
-TILANNE 9.12. 18.0x (tili sami@valokuvaamoklik.fi, 70b052cc; vaihto tähän 16.08): seuraava vaihto pe 11.12. aamulla [P-261209-27], kohdetili omistajan valinta. Juna 224 = 9b189094b (18.02). Levy 123 Gi vapaana. Junaportin ESTEET auki 18.0x: nr-edab0af31 (VerkkovarastoLevyLahdeKuinKierros); roolit tiedossa. Voimassa: ajot vain uuden koodin edellytyksenä [P-261209-16/-17], estotiedostot ERAN-IPAD-KIERROS.pois ja TASMA.pois-P-261209-16 pysyvät; raskaat yksi kerrallaan [P-261209-18]. CHAT tällä tilillä local_ef12796f-f322-4292-b199-27bdb7133e50 (~/.claude/CLAUDE.md:n CHAT-rivi vanha, vain omistaja muuttaa).
-Osoitekirja talteen: osoitekirja-valokuvaamoklik-20261209.md. Edellinen versio tästä tiedostosta: siirtoprompti-arkisto-20261209-1810.md.
+TILANNE 11.12. 06.2x (sami@valokuvaamoklik.fi, 70b052cc): 314 ulkona 03.07 (224.314 = 8893802170); 315:n linkkisanaa EI annettu. Junaportti (launchd) jatkaa ilman sessioita; juna-224 viimeisin PUSHATTU 33e50e697 (03.33), JU 03.36 9df027513c; jonossa ~37 palaa (junavahti 04.41). Uutta yöllä: junaportin jumisuoja (JU; 600 s hiljaisuus katkaisee koko ryhmän; toistuva jumi samoilla paloilla = punainen → puolitus; julkaisija-tyokalut/jumisuoja-20261211.md). Väliaikainen poikkeus e5-aikatestit.txt: ValmisPakettiTyyliTestit.JokainenHakemistoKoodinTyylilla (KK:N PÄÄTÖS 03.39) pois, kun VS kuittaa valmis.sh-leivonnan; HUOM 06.16 vs-b6d23b58a sai silti ESTEen tästä testistä (puolitus jumin jälkeen?) → JU katsoo. Levy 102 Gi vapaana (< 110). KK:N PÄÄTÖKSET: aloitus.md LISÄYS 03.55 ja tilarivit lkd–lkf. PT:n luovutus pt-20261211-06xx.md.
+Osoitekirja talteen: osoitekirja-klik-20261211.md. Edellinen versio tästä tiedostosta: siirtoprompti-arkisto-20261211.md.
 KK lähettää LOPETA TYÖ rooleille rajalla; vanha PT jättää luovutuksen viimeisenä.
 KK:N TILA: scratchpad/keskustelukanava/aloitus.md "## Tila" (uusin) ja tila-nyt.md uusimmat merkinnät.
 PT:n uusin luovutus: ls -t luovutukset/pt-* | head -1.
