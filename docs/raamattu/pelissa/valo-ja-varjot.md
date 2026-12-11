@@ -53,3 +53,4 @@
 | Varjon tarkkuus kuvapisteen koosta joka korkeudella | PÄÄLLÄ | kartta valitaan etäisyydestä, korkeusraja 300 m pois | ei kytkintä | 9019727c9b | VS | katuvarjo |
 | Varjo joka korkeudella | PÄÄLLÄ | ryhmien varjot kuvapistesäännöllä, uudelleenpiirto vuorossa, pehmennys vain reunalla | ei kytkintä | d88afb68b9 | VS | katuvarjo |
 | Valokartta kattaa koko kuvan | PÄÄLLÄ | kolme rengasta, 1 näyte joka kuvapisteessä (kaistalla 2; yli 9,1 km aukot suoraan) | ei kytkintä | baf495cb4 | NS | kaupungin-valo |
+| Varjokartan alue, häive ja heittäjän säde kuvapisteistä joka korkeudella | PÄÄLLÄ | tekseli 0,85 × kuvapiste joka korkeudella kunnes kartta lakkaa, häive alueen osuus, ei metrirajoja, KatuVarjoSaanto.Korkeudella | ei kytkintä | 8efa6b659d | VS | katuvarjo |
