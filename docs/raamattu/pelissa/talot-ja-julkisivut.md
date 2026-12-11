@@ -62,3 +62,4 @@
 | Korkeampi talo ison korttelin sisällä on oma rakennuksensa, katto rungon päällä | TYÖN ALLA (samaritainen-katto-ks) | pohjien karsinta leikkaa ison pohjan, kattovartija leivonnassa (paallekkaiset_pohjat.py, katto_vartija.py) | – | 3d9296bc0a | KS | talojen-tyyliperheet |
 | Talo häipyy kokonaan naapureineen myös isossa korttelissa | PÄÄLLÄ | TaloPiilo.RenkaitaEnintaan 40 / KarkiaEnintaan 800 (koko Pariisin suurin ryhmä), renkaan rajalaatikko TaloKerros.shader _TaloPiiloRengasLaatikot | – | dad3ed1129 | PK | talot, häivytys |
 | Talon katto piirtyy kerran, ei kahta pintaa samassa kohdassa | PÄÄLLÄ | leivonnassa päällekkäinen osa leikataan myöhemmästä pinnasta ja täytöstä (katto_vartija.katto_kerran, raot_vartija.taytto_kerran) | – | d013e9ccfa | KS | talojen-tyyliperheet |
+| Talojen rakennus altaista | PÄÄLLÄ | lähitalo, oviseinät ja talopalat käyttävät pysyvää työtilaa ja tavualtaita | ei kytkintä | 1c1f3514e | VS | muistin-siivous |
