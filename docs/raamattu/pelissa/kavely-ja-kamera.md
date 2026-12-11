@@ -89,3 +89,4 @@
 | Kävelyn maa ei hyppää laattojen saumassa (Avenue Montaigne) | PÄÄLLÄ | tarkan maaston laatat sovitettu z12-pintaan 200 m:n reunakaistalla (maaston-reunakaista.py, MaastoOhjaus.cs ReunakaistaKansio), pariisi + pariisi-kavely leivottu ohjauksella | ei kytkintä | 5c09c6687a | NS | maan-korkeus |
 | Kävelyn lopetus ja kierto samassa ruudussa eivät käännä kuvaa | PÄÄLLÄ | KatuunKamera.AsennonKallistus kaikille LaskeAsennon haaroille, katto liukuu myös ajossa, lento LennonAlku | – | a98fe14890 | PK | kamera, kävely |
 | Portaiden ja tiekansien päät maassa | PÄÄLLÄ | portaan päät päädyn maasta, tiekannen pää rampilla tai muurilla; Porraskatu.cs (Askelmat) | – | 0589ae2e19 | KS | kävely |
+| Kuva ei vaihdu turhaan, lämmin laite ilman kattoa | PÄÄLLÄ | kokoaskel vain mitatusta hyödystä; lämmin katto pois kävelystä | ei kytkintä | b697c2ccc5 | NS | piirtokoko |
