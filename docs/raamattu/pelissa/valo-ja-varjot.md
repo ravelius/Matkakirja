@@ -52,3 +52,4 @@
 | Maan keskiväri sama joka korkeudelta | PÄÄLLÄ | häipyvä varjo sulaa keskiarvoonsa: kehät yli 300 m ja lennon kevennyksessä, pilvet keskiarvoon | ei kytkintä | 3e9fb5214f | VS | katuvarjo |
 | Varjon tarkkuus kuvapisteen koosta joka korkeudella | PÄÄLLÄ | kartta valitaan etäisyydestä, korkeusraja 300 m pois | ei kytkintä | 9019727c9b | VS | katuvarjo |
 | Varjo joka korkeudella | PÄÄLLÄ | ryhmien varjot kuvapistesäännöllä, uudelleenpiirto vuorossa, pehmennys vain reunalla | ei kytkintä | d88afb68b9 | VS | katuvarjo |
+| Valokartta kattaa koko kuvan | PÄÄLLÄ | kolme rengasta, 1 näyte joka kuvapisteessä (kaistalla 2; yli 9,1 km aukot suoraan) | ei kytkintä | baf495cb4 | NS | kaupungin-valo |
