@@ -1,0 +1,49 @@
+{
+  "uniqueMaterials": 24,
+  "uniqueTextures": 46,
+  "sceneModules": 20,
+  "standaloneFiles": [
+    "kulku",
+    "tuoli"
+  ],
+  "identicalEmbeddedTextureBytes": true,
+  "uv1BakedModules": 38,
+  "pivots": [
+    "emmanuel",
+    "torni-ovi",
+    "lansiovi-vasen",
+    "lansiovi-oikea"
+  ],
+  "stairsAscent": 424,
+  "marked45cmChokepoints": [
+    "terassi-ahdas-45-cm",
+    "pohjoistorni-ahdas-45-cm"
+  ],
+  "chairInstances": 560,
+  "korjauksenKohteet": {
+    "lod0": [
+      "joseph",
+      "clotilde",
+      "vincent",
+      "genevieve",
+      "denys",
+      "paul-chen"
+    ],
+    "lod1": [
+      "joseph",
+      "clotilde",
+      "vincent",
+      "genevieve",
+      "denys",
+      "paul-chen"
+    ],
+    "geometryCheck": "Six distinct south panels with east at image left; north and south clerestory and gallery glazing; transept west glazing."
+  },
+  "video": {
+    "codec_name": "h264",
+    "width": 600,
+    "height": 400,
+    "duration": "21.500000",
+    "nb_frames": "215"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "sisatila": {
+    "samples": 2055,
+    "noFloor": 0,
+    "lowOrOverheadCollider": 0,
+    "maxM": 0.0,
+    "noFloorExamples": [],
+    "colliderExamples": []
+  },
+  "torni": {
+    "samples": 3808,
+    "noFloor": 0,
+    "lowOrOverheadCollider": 0,
+    "maxM": 0.0284,
+    "noFloorExamples": [],
+    "colliderExamples": []
+  },
+  "yhteys": {
+    "samples": 6,
+    "noFloor": 0
+  }
+}
