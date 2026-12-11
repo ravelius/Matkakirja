@@ -1,0 +1,2 @@
+Unity 6000.7.0b11, erillinen pieni Editor-projekti. Varsinainen Editor-koe ei käynnistynyt.
+No valid Unity Editor license found. Exit code 198.
