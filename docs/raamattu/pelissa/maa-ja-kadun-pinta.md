@@ -44,3 +44,5 @@
 | Maa läheltä lajeittain; rajat suoria myös kävellen | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja; lähellä kentät tekseleittäin (EmaKenttaTarkka), ei sahaa | valo maa 0\|1, oletus 1 | ab139edfe0 | NS, VS, KS | maa |
 | Katu reunakivestä reunakiveen, Pariisissa ajorata ja käytävä katuasettelusta; kartallakin asfaltti vain ajoradalla | PÄÄLLÄ | laji29 YMP1:n asettelusta; kartta z16–17 samasta (ElavaTyyli.AsfalttiAsettelulla); muut OSM-leveyksistä | valo maa 0\|1, oletus 1 | b35d1e74ea | KS, VS | maa |
 | Sama pinta samanvärinen joka etäisyydeltä ja tasolla | PÄÄLLÄ | maa, katot ja nähtävyydet lukevat yhden värin taulusta | ei kytkintä | c08b1d2ac2 | VS | maa |
+| Pintojen rajat suoria läheltäkin, ei sahalaitaa | PÄÄLLÄ | reuna tarkasti janasta, etumerkki kiertoluvusta (ElavaYmparisto.TarkkaReuna, ElavaLaji.cs laji32) | valo maa 0\|1, oletus 1 | a00313f488 | NS | maa |
+| Maan maalauksen lähiraja kuvapisteen koosta joka korkeudella | PÄÄLLÄ | lähiraja kuvapisteen jalanjäljestä (min(pitkä, 6 × lyhyt)), ei metri- eikä 10 m:n kävelyrajaa, ElavaMaa.hlsl | ei kytkintä | 8c522b5fe2 | VS | elava-maa |
