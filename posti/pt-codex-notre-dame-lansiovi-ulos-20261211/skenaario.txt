@@ -1,0 +1,51 @@
+# VS 11.12.2026 NOTRE-DAME LÄNSIOVI ULOS (OMISTAJAN PÄÄTÖS 13.48 P-261211-34 via KK 13.49; Codexin pyyntö posti/codex-kk-notre-dame-lansiovien-ulkonakyma-pyynto-20261211.md)
+# Piste 48.853246 2.349023 = keskiakseli 112° (ND 48.85306 2.34972), 66,5 m Parvis-pisteestä 48.85347 2.34818; julkisivu ~68–69 m (VSNDV23D: SEINÄ 69,3 m). Silmä 1,6 m, katse länteen 292°, nousu 0, ei UI:ta.
+# TARVE: T3
+alku odota-tila Aloitus 40;uusi-peli 5 pariisi;odota-tila Kartta 40
+ui konsoli pois
+odota 3
+ui kamerasuhde laite
+odota 1
+ui sulje
+oleta-uusi 30 Pulun vuoro 0 loppuu
+ui sulje
+ui pinnaus pois
+odota 2
+komento lahizoomi 40
+komento maassa 48.853246 2.349023 112 0 1.6
+oleta-seur 60 maassa: perillä
+odota-maailma 90 3
+odota 5
+komento pallo kerros pakota taysi
+odota 1
+komento maassa katse 80
+odota 2
+komento maassa 48.853246 2.349023 292 0 1.6
+oleta-seur 60 maassa: perillä
+odota 5
+komento maassa katse 200
+odota 1
+ui pois
+odota 3
+kuva ndlo--292-ulos Länsiovelta ulos esipihalle: silmä 1,6 m, katse 292°, nousu 0, ei käyttöliittymää
+komento maassa 48.853246 2.349023 352 0 1.6
+oleta-seur 60 maassa: perillä
+odota 4
+kuva ndlo--352 Sama piste, katse 352°, nousu 0 (kuuden suunnan sarja 60° välein)
+komento maassa 48.853246 2.349023 52 0 1.6
+oleta-seur 60 maassa: perillä
+odota 4
+kuva ndlo--52 Sama piste, katse 52°, nousu 0 (kuuden suunnan sarja 60° välein)
+komento maassa 48.853246 2.349023 112 0 1.6
+oleta-seur 60 maassa: perillä
+odota 4
+kuva ndlo--112 Sama piste, katse 112°, nousu 0 (kuuden suunnan sarja 60° välein)
+komento maassa 48.853246 2.349023 172 0 1.6
+oleta-seur 60 maassa: perillä
+odota 4
+kuva ndlo--172 Sama piste, katse 172°, nousu 0 (kuuden suunnan sarja 60° välein)
+komento maassa 48.853246 2.349023 232 0 1.6
+oleta-seur 60 maassa: perillä
+odota 4
+kuva ndlo--232 Sama piste, katse 232°, nousu 0 (kuuden suunnan sarja 60° välein)
+ui paalle

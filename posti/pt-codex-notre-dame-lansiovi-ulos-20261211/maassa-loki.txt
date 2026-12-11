@@ -1,0 +1,33 @@
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, komento)
+MATKAKIRJA maassa: (48.853246, 2.349023) suunta 112.0°, nousu 0.0°, silmä 1.60 m maasta, lähitaso 0.30 m
+MATKAKIRJA maassa-lasku: rakennus 1, silmä 1.6 m, lasku 0.0 m/s, paino 1.000
+MATKAKIRJA maassa-paino: silmä 1.6 m, paino 1.000, voima 1.000, katuvarjo pois, heijastus pois, kosketus 0 (liikkuvia 0)
+MATKAKIRJA maassa: perillä t 1.0 s, silmä maasta 1.60 m (tavoite 1.60), silmä 91.60 m ellipsoidista, maa 90.00 m, lähitaso 0.300 m (tavoite 0.30 × linssi), kaukotaso 200000 m, fov 50.0°, ruutu 2752×2064, suunta 112.0°, nousu 0.0°
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, perillä)
+MATKAKIRJA maassa katuvarjo: luku päälle, paino 1.000, kartta valmis 1, korkeus 100.0 m
+MATKAKIRJA maassa katse: SEINÄ (Talo) 4.0 m suuntaan 112.0° kohdasta (48.853246, 2.349023), kuljettavaa maata edessä 3.8 m, raja 80 m, lähin kohde Notre-Dame
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, komento)
+MATKAKIRJA maassa: (48.853246, 2.349023) suunta 292.0°, nousu 0.0°, silmä 1.60 m maasta, lähitaso 0.30 m
+MATKAKIRJA maassa: perillä t 1.0 s, silmä maasta 1.60 m (tavoite 1.60), silmä 91.60 m ellipsoidista, maa 90.00 m, lähitaso 0.300 m (tavoite 0.30 × linssi), kaukotaso 200000 m, fov 50.0°, ruutu 2752×2064, suunta 292.0°, nousu 0.0°
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, perillä)
+MATKAKIRJA maassa katse: SEINÄ (Talo) 153.3 m suuntaan 292.0° kohdasta (48.853246, 2.349023), kuljettavaa maata edessä 149.8 m, raja 200 m, lähin kohde Notre-Dame
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, komento)
+MATKAKIRJA maassa: (48.853246, 2.349023) suunta 352.0°, nousu 0.0°, silmä 1.60 m maasta, lähitaso 0.30 m
+MATKAKIRJA maassa: perillä t 1.0 s, silmä maasta 1.60 m (tavoite 1.60), silmä 91.60 m ellipsoidista, maa 90.00 m, lähitaso 0.300 m (tavoite 0.30 × linssi), kaukotaso 200000 m, fov 50.0°, ruutu 2752×2064, suunta 352.0°, nousu 0.0°
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, perillä)
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, komento)
+MATKAKIRJA maassa: (48.853246, 2.349023) suunta 52.0°, nousu 0.0°, silmä 1.60 m maasta, lähitaso 0.30 m
+MATKAKIRJA maassa: perillä t 1.0 s, silmä maasta 1.60 m (tavoite 1.60), silmä 91.60 m ellipsoidista, maa 90.00 m, lähitaso 0.300 m (tavoite 0.30 × linssi), kaukotaso 200000 m, fov 50.0°, ruutu 2752×2064, suunta 52.0°, nousu 0.0°
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, perillä)
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, komento)
+MATKAKIRJA maassa: (48.853246, 2.349023) suunta 112.0°, nousu 0.0°, silmä 1.60 m maasta, lähitaso 0.30 m
+MATKAKIRJA maassa: perillä t 1.0 s, silmä maasta 1.60 m (tavoite 1.60), silmä 91.60 m ellipsoidista, maa 90.00 m, lähitaso 0.300 m (tavoite 0.30 × linssi), kaukotaso 200000 m, fov 50.0°, ruutu 2752×2064, suunta 112.0°, nousu 0.0°
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, perillä)
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, komento)
+MATKAKIRJA maassa: (48.853246, 2.349023) suunta 172.0°, nousu 0.0°, silmä 1.60 m maasta, lähitaso 0.30 m
+MATKAKIRJA maassa: perillä t 1.0 s, silmä maasta 1.60 m (tavoite 1.60), silmä 91.60 m ellipsoidista, maa 90.00 m, lähitaso 0.300 m (tavoite 0.30 × linssi), kaukotaso 200000 m, fov 50.0°, ruutu 2752×2064, suunta 172.0°, nousu 0.0°
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, perillä)
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, komento)
+MATKAKIRJA maassa: (48.853246, 2.349023) suunta 232.0°, nousu 0.0°, silmä 1.60 m maasta, lähitaso 0.30 m
+MATKAKIRJA maassa: perillä t 1.0 s, silmä maasta 1.60 m (tavoite 1.60), silmä 91.60 m ellipsoidista, maa 90.00 m, lähitaso 0.300 m (tavoite 0.30 × linssi), kaukotaso 200000 m, fov 50.0°, ruutu 2752×2064, suunta 232.0°, nousu 0.0°
+MATKAKIRJA maassa: silmä ei puussa (puita 0 säteellä 60 m, perillä)
