@@ -9,6 +9,7 @@ SÄÄNNÖT:
 8. Sää: oletus selkeä, harvoin lyhyt kuuro pilvien tummuessa, joskus ukkonen, märät kiiltävät kadut, hosteet kevyitä. Vaihtuu tunnelman (nostot), ei oikean sään mukaan. [R-2.99][P-261204-4]
 9. Taivas (Pariisin maalattu kaikkialla) ja kaupunki elävät kevyesti: pilvet, usva, liput, savu, välke, linnut. Kaupungissa selvä valosuunta, varjot kevyet, pehmeät, latvoilla heikot, kaikille tapa B [P-261208-5][P-261208-30][P-261209-21][P-261209-40], pilvien valo- ja varjoläikät maassa kiinni; pilvien varjoläikät eivät osu nähtävyyksiin eivätkä niiden aukioihin, läikkä häipyy pehmeästi alueen reunalla [P-261209-46]; pallokierroksen pysäkillä kohdevalo kuin nostossa. [R-2.100][P-261118-29][P-261118-30][P-261118-35][P-261120-7][P-261202-26]
 10. Yö = loppuilta: taivaanrannassa purppuraa, katu-, mainos- ja ikkunavalot; julkisivuvalo pohjapiirroksen mukaan. Kuuron jälkeen ehkä sateenkaari. Pariisin 3D-ilta (kehittäjälle): aurinko laskenut, kajo, taivas valoisa. [R-2.101][P-261129-26][P-261129-27]
+11. Nähtävyyksien auringon varjot poltetaan pintoihin yleisenä sääntönä kaikille nähtävyyksille (kaupungissa ei muistin vuoksi); sama lennossa ja kävellessä; työ alkaa introkorjauksen julkaisun jälkeen. [P-261211-28]
 
 EI VIKA:
 - Eiffelissä ei omaa kultavaloa tai kimallusta.
