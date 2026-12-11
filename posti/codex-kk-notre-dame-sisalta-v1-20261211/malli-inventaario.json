@@ -1,0 +1,402 @@
+{
+  "glb": [
+    {
+      "part": "emmanuel",
+      "lod": 0,
+      "triangles": 2324,
+      "primitives": 3,
+      "textures": 0,
+      "bytes": 194040,
+      "lightmap": null,
+      "file": "emmanuel-lod0.glb"
+    },
+    {
+      "part": "galleria-ja-terassi",
+      "lod": 0,
+      "triangles": 65922,
+      "primitives": 5,
+      "textures": 0,
+      "bytes": 5413300,
+      "lightmap": null,
+      "file": "galleria-ja-terassi-lod0.glb"
+    },
+    {
+      "part": "ikkunat",
+      "lod": 0,
+      "triangles": 42238,
+      "primitives": 5,
+      "textures": 0,
+      "bytes": 3536260,
+      "lightmap": null,
+      "file": "ikkunat-lod0.glb"
+    },
+    {
+      "part": "kalusteet",
+      "lod": 0,
+      "triangles": 16172,
+      "primitives": 9,
+      "textures": 0,
+      "bytes": 1335964,
+      "lightmap": null,
+      "file": "kalusteet-lod0.glb"
+    },
+    {
+      "part": "kappelit-ita",
+      "lod": 0,
+      "triangles": 38732,
+      "primitives": 7,
+      "textures": 0,
+      "bytes": 3199504,
+      "lightmap": null,
+      "file": "kappelit-ita-lod0.glb"
+    },
+    {
+      "part": "kappelit-lansi",
+      "lod": 0,
+      "triangles": 26024,
+      "primitives": 7,
+      "textures": 0,
+      "bytes": 2153552,
+      "lightmap": null,
+      "file": "kappelit-lansi-lod0.glb"
+    },
+    {
+      "part": "kellot",
+      "lod": 0,
+      "triangles": 21156,
+      "primitives": 3,
+      "textures": 0,
+      "bytes": 1738272,
+      "lightmap": null,
+      "file": "kellot-lod0.glb"
+    },
+    {
+      "part": "kulku",
+      "lod": 0,
+      "triangles": 2940,
+      "primitives": 1,
+      "textures": 0,
+      "bytes": 177432,
+      "lightmap": null,
+      "file": "kulku.glb"
+    },
+    {
+      "part": "laiva-ita",
+      "lod": 0,
+      "triangles": 47270,
+      "primitives": 6,
+      "textures": 0,
+      "bytes": 3901396,
+      "lightmap": null,
+      "file": "laiva-ita-lod0.glb"
+    },
+    {
+      "part": "laiva-lansi",
+      "lod": 0,
+      "triangles": 84200,
+      "primitives": 6,
+      "textures": 0,
+      "bytes": 6939008,
+      "lightmap": null,
+      "file": "laiva-lansi-lod0.glb"
+    },
+    {
+      "part": "lansiovi-oikea",
+      "lod": 0,
+      "triangles": 60,
+      "primitives": 3,
+      "textures": 0,
+      "bytes": 8368,
+      "lightmap": null,
+      "file": "lansiovi-oikea-lod0.glb"
+    },
+    {
+      "part": "lansiovi-vasen",
+      "lod": 0,
+      "triangles": 60,
+      "primitives": 3,
+      "textures": 0,
+      "bytes": 8372,
+      "lightmap": null,
+      "file": "lansiovi-vasen-lod0.glb"
+    },
+    {
+      "part": "poikkilaiva-ja-kuori-ita",
+      "lod": 0,
+      "triangles": 67274,
+      "primitives": 6,
+      "textures": 0,
+      "bytes": 5553664,
+      "lightmap": null,
+      "file": "poikkilaiva-ja-kuori-ita-lod0.glb"
+    },
+    {
+      "part": "poikkilaiva-ja-kuori-lansi",
+      "lod": 0,
+      "triangles": 48278,
+      "primitives": 8,
+      "textures": 0,
+      "bytes": 3980240,
+      "lightmap": null,
+      "file": "poikkilaiva-ja-kuori-lansi-lod0.glb"
+    },
+    {
+      "part": "torni-etela",
+      "lod": 0,
+      "triangles": 65510,
+      "primitives": 7,
+      "textures": 0,
+      "bytes": 5380196,
+      "lightmap": null,
+      "file": "torni-etela-lod0.glb"
+    },
+    {
+      "part": "torni-ovi",
+      "lod": 0,
+      "triangles": 72,
+      "primitives": 2,
+      "textures": 0,
+      "bytes": 8332,
+      "lightmap": null,
+      "file": "torni-ovi-lod0.glb"
+    },
+    {
+      "part": "torni-pohjoinen",
+      "lod": 0,
+      "triangles": 27682,
+      "primitives": 7,
+      "textures": 0,
+      "bytes": 2277760,
+      "lightmap": null,
+      "file": "torni-pohjoinen-lod0.glb"
+    },
+    {
+      "part": "veistokset-ita",
+      "lod": 0,
+      "triangles": 6166,
+      "primitives": 2,
+      "textures": 0,
+      "bytes": 508028,
+      "lightmap": null,
+      "file": "veistokset-ita-lod0.glb"
+    },
+    {
+      "part": "veistokset-lansi",
+      "lod": 0,
+      "triangles": 11784,
+      "primitives": 2,
+      "textures": 0,
+      "bytes": 968728,
+      "lightmap": null,
+      "file": "veistokset-lansi-lod0.glb"
+    },
+    {
+      "part": "emmanuel",
+      "lod": 1,
+      "triangles": 536,
+      "primitives": 3,
+      "textures": 0,
+      "bytes": 47400,
+      "lightmap": null,
+      "file": "emmanuel-lod1.glb"
+    },
+    {
+      "part": "galleria-ja-terassi",
+      "lod": 1,
+      "triangles": 6726,
+      "primitives": 5,
+      "textures": 0,
+      "bytes": 559164,
+      "lightmap": null,
+      "file": "galleria-ja-terassi-lod1.glb"
+    },
+    {
+      "part": "ikkunat",
+      "lod": 1,
+      "triangles": 2370,
+      "primitives": 5,
+      "textures": 0,
+      "bytes": 230768,
+      "lightmap": null,
+      "file": "ikkunat-lod1.glb"
+    },
+    {
+      "part": "kalusteet",
+      "lod": 1,
+      "triangles": 888,
+      "primitives": 6,
+      "textures": 0,
+      "bytes": 79388,
+      "lightmap": null,
+      "file": "kalusteet-lod1.glb"
+    },
+    {
+      "part": "kappelit-ita",
+      "lod": 1,
+      "triangles": 6752,
+      "primitives": 4,
+      "textures": 0,
+      "bytes": 564896,
+      "lightmap": null,
+      "file": "kappelit-ita-lod1.glb"
+    },
+    {
+      "part": "kappelit-lansi",
+      "lod": 1,
+      "triangles": 4272,
+      "primitives": 4,
+      "textures": 0,
+      "bytes": 359904,
+      "lightmap": null,
+      "file": "kappelit-lansi-lod1.glb"
+    },
+    {
+      "part": "kellot",
+      "lod": 1,
+      "triangles": 5064,
+      "primitives": 3,
+      "textures": 0,
+      "bytes": 418712,
+      "lightmap": null,
+      "file": "kellot-lod1.glb"
+    },
+    {
+      "part": "laiva-ita",
+      "lod": 1,
+      "triangles": 7370,
+      "primitives": 5,
+      "textures": 0,
+      "bytes": 617804,
+      "lightmap": null,
+      "file": "laiva-ita-lod1.glb"
+    },
+    {
+      "part": "laiva-lansi",
+      "lod": 1,
+      "triangles": 12242,
+      "primitives": 5,
+      "textures": 0,
+      "bytes": 1021360,
+      "lightmap": null,
+      "file": "laiva-lansi-lod1.glb"
+    },
+    {
+      "part": "lansiovi-oikea",
+      "lod": 1,
+      "triangles": 12,
+      "primitives": 1,
+      "textures": 0,
+      "bytes": 2384,
+      "lightmap": null,
+      "file": "lansiovi-oikea-lod1.glb"
+    },
+    {
+      "part": "lansiovi-vasen",
+      "lod": 1,
+      "triangles": 12,
+      "primitives": 1,
+      "textures": 0,
+      "bytes": 2384,
+      "lightmap": null,
+      "file": "lansiovi-vasen-lod1.glb"
+    },
+    {
+      "part": "poikkilaiva-ja-kuori-ita",
+      "lod": 1,
+      "triangles": 10409,
+      "primitives": 5,
+      "textures": 0,
+      "bytes": 873316,
+      "lightmap": null,
+      "file": "poikkilaiva-ja-kuori-ita-lod1.glb"
+    },
+    {
+      "part": "poikkilaiva-ja-kuori-lansi",
+      "lod": 1,
+      "triangles": 5801,
+      "primitives": 7,
+      "textures": 0,
+      "bytes": 488180,
+      "lightmap": null,
+      "file": "poikkilaiva-ja-kuori-lansi-lod1.glb"
+    },
+    {
+      "part": "torni-etela",
+      "lod": 1,
+      "triangles": 19278,
+      "primitives": 7,
+      "textures": 0,
+      "bytes": 1589096,
+      "lightmap": null,
+      "file": "torni-etela-lod1.glb"
+    },
+    {
+      "part": "torni-ovi",
+      "lod": 1,
+      "triangles": 72,
+      "primitives": 2,
+      "textures": 0,
+      "bytes": 8332,
+      "lightmap": null,
+      "file": "torni-ovi-lod1.glb"
+    },
+    {
+      "part": "torni-pohjoinen",
+      "lod": 1,
+      "triangles": 8134,
+      "primitives": 5,
+      "textures": 0,
+      "bytes": 672600,
+      "lightmap": null,
+      "file": "torni-pohjoinen-lod1.glb"
+    },
+    {
+      "part": "veistokset-ita",
+      "lod": 1,
+      "triangles": 556,
+      "primitives": 2,
+      "textures": 0,
+      "bytes": 47976,
+      "lightmap": null,
+      "file": "veistokset-ita-lod1.glb"
+    },
+    {
+      "part": "veistokset-lansi",
+      "lod": 1,
+      "triangles": 156,
+      "primitives": 2,
+      "textures": 0,
+      "bytes": 15192,
+      "lightmap": null,
+      "file": "veistokset-lansi-lod1.glb"
+    }
+  ],
+  "yhteenvedot": {
+    "0": {
+      "sisatila": {
+        "triangles": 388258,
+        "primitives": 64,
+        "bytes": 32093084
+      },
+      "torni": {
+        "triangles": 182666,
+        "primitives": 27,
+        "bytes": 15011900
+      }
+    },
+    "1": {
+      "sisatila": {
+        "triangles": 50840,
+        "primitives": 47,
+        "bytes": 4303552
+      },
+      "torni": {
+        "triangles": 39810,
+        "primitives": 25,
+        "bytes": 3295304
+      }
+    }
+  },
+  "suojatutTeokset": "A",
+  "vaihe": 1
+}

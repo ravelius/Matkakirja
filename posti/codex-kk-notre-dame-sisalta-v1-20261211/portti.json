@@ -1,0 +1,1240 @@
+[
+ {
+  "kansio": "/Volumes/T7 4TB/ChatGPT-Codex-active/ChatGPT/Matkakirja 2/output/notre-dame-2900-20261211/notre-dame-sisalta-v1",
+  "virheet": [],
+  "tiedostot": [
+   {
+    "nimi": "emmanuel-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "emmanuel-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 2324,
+     "piirrot": 3,
+     "materiaalit": 3,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -57.122,
+       57.84,
+       9.77
+      ],
+      "max": [
+       -53.378,
+       61.67,
+       12.39
+      ],
+      "koko": [
+       3.744,
+       3.83,
+       2.62
+      ]
+     }
+    },
+    "polku": "emmanuel-lod0.glb"
+   },
+   {
+    "nimi": "emmanuel-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "emmanuel-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 536,
+     "piirrot": 3,
+     "materiaalit": 3,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -57.122,
+       57.84,
+       9.77
+      ],
+      "max": [
+       -53.378,
+       61.67,
+       12.39
+      ],
+      "koko": [
+       3.744,
+       3.83,
+       2.62
+      ]
+     }
+    },
+    "polku": "emmanuel-lod1.glb"
+   },
+   {
+    "nimi": "galleria-ja-terassi-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "galleria-ja-terassi-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 65922,
+     "piirrot": 5,
+     "materiaalit": 5,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -65.435,
+       39.505,
+       -5.7
+      ],
+      "max": [
+       -49.05,
+       69,
+       19.46
+      ],
+      "koko": [
+       16.385,
+       29.495,
+       25.16
+      ]
+     }
+    },
+    "polku": "galleria-ja-terassi-lod0.glb"
+   },
+   {
+    "nimi": "galleria-ja-terassi-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "galleria-ja-terassi-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 6726,
+     "piirrot": 5,
+     "materiaalit": 5,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -65.435,
+       39.505,
+       -5.7
+      ],
+      "max": [
+       -49.05,
+       69,
+       19.46
+      ],
+      "koko": [
+       16.385,
+       29.495,
+       25.16
+      ]
+     }
+    },
+    "polku": "galleria-ja-terassi-lod1.glb"
+   },
+   {
+    "nimi": "ikkunat-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "ikkunat-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 42238,
+     "piirrot": 5,
+     "materiaalit": 5,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -62.71,
+       2.45,
+       -23.61
+      ],
+      "max": [
+       62.969,
+       33.75,
+       23.61
+      ],
+      "koko": [
+       125.679,
+       31.3,
+       47.22
+      ]
+     }
+    },
+    "polku": "ikkunat-lod0.glb"
+   },
+   {
+    "nimi": "ikkunat-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "ikkunat-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 2370,
+     "piirrot": 5,
+     "materiaalit": 5,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -62.625,
+       2.45,
+       -23.525
+      ],
+      "max": [
+       62.969,
+       33.724,
+       23.525
+      ],
+      "koko": [
+       125.594,
+       31.274,
+       47.05
+      ]
+     }
+    },
+    "polku": "ikkunat-lod1.glb"
+   },
+   {
+    "nimi": "kalusteet-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "kalusteet-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 16172,
+     "piirrot": 9,
+     "materiaalit": 9,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -62.35,
+       0.005,
+       -13.172
+      ],
+      "max": [
+       39.6,
+       27.55,
+       13.172
+      ],
+      "koko": [
+       101.95,
+       27.545,
+       26.344
+      ]
+     }
+    },
+    "polku": "kalusteet-lod0.glb"
+   },
+   {
+    "nimi": "kalusteet-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "kalusteet-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 888,
+     "piirrot": 6,
+     "materiaalit": 6,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -62.35,
+       0.005,
+       -7.175
+      ],
+      "max": [
+       39.6,
+       27.55,
+       7.175
+      ],
+      "koko": [
+       101.95,
+       27.545,
+       14.35
+      ]
+     }
+    },
+    "polku": "kalusteet-lod1.glb"
+   },
+   {
+    "nimi": "kappelit-ita-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "kappelit-ita-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 38732,
+     "piirrot": 7,
+     "materiaalit": 7,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -25.214,
+       -0.02,
+       -23.616
+      ],
+      "max": [
+       63.461,
+       12.5,
+       23.616
+      ],
+      "koko": [
+       88.675,
+       12.52,
+       47.232
+      ]
+     }
+    },
+    "polku": "kappelit-ita-lod0.glb"
+   },
+   {
+    "nimi": "kappelit-ita-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "kappelit-ita-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 6752,
+     "piirrot": 4,
+     "materiaalit": 4,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -26,
+       0,
+       -23.514
+      ],
+      "max": [
+       63.461,
+       12.5,
+       23.514
+      ],
+      "koko": [
+       89.461,
+       12.5,
+       47.027
+      ]
+     }
+    },
+    "polku": "kappelit-ita-lod1.glb"
+   },
+   {
+    "nimi": "kappelit-lansi-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "kappelit-lansi-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 26024,
+     "piirrot": 7,
+     "materiaalit": 7,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -63.335,
+       -0.02,
+       -23.616
+      ],
+      "max": [
+       -24.56,
+       10.8,
+       23.616
+      ],
+      "koko": [
+       38.775,
+       10.82,
+       47.232
+      ]
+     }
+    },
+    "polku": "kappelit-lansi-lod0.glb"
+   },
+   {
+    "nimi": "kappelit-lansi-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "kappelit-lansi-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 4272,
+     "piirrot": 4,
+     "materiaalit": 4,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -63.335,
+       0,
+       -23.514
+      ],
+      "max": [
+       -24.845,
+       10.8,
+       23.514
+      ],
+      "koko": [
+       38.49,
+       10.8,
+       47.027
+      ]
+     }
+    },
+    "polku": "kappelit-lansi-lod1.glb"
+   },
+   {
+    "nimi": "kellot-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "kellot-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 21156,
+     "piirrot": 3,
+     "materiaalit": 3,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -61.107,
+       43.35,
+       -15.778
+      ],
+      "max": [
+       -50.391,
+       61.795,
+       17.282
+      ],
+      "koko": [
+       10.716,
+       18.445,
+       33.061
+      ]
+     }
+    },
+    "polku": "kellot-lod0.glb"
+   },
+   {
+    "nimi": "kellot-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "kellot-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 5064,
+     "piirrot": 3,
+     "materiaalit": 3,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -61.107,
+       43.35,
+       -15.778
+      ],
+      "max": [
+       -50.391,
+       61.795,
+       17.282
+      ],
+      "koko": [
+       10.716,
+       18.445,
+       33.061
+      ]
+     }
+    },
+    "polku": "kellot-lod1.glb"
+   },
+   {
+    "nimi": "kulku.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "kulku.glb",
+     "tyyppi": "esine",
+     "kolmiot": 2940,
+     "piirrot": 1,
+     "materiaalit": 1,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -66.6,
+       0,
+       -23.27
+      ],
+      "max": [
+       62.8,
+       67.75,
+       23.27
+      ],
+      "koko": [
+       129.4,
+       67.75,
+       46.54
+      ]
+     }
+    },
+    "polku": "kulku.glb"
+   },
+   {
+    "nimi": "laiva-ita-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "laiva-ita-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 47270,
+     "piirrot": 6,
+     "materiaalit": 6,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -26.03,
+       0,
+       -23.2
+      ],
+      "max": [
+       -3.163,
+       33.109,
+       23.2
+      ],
+      "koko": [
+       22.867,
+       33.109,
+       46.4
+      ]
+     }
+    },
+    "polku": "laiva-ita-lod0.glb"
+   },
+   {
+    "nimi": "laiva-ita-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "laiva-ita-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 7370,
+     "piirrot": 5,
+     "materiaalit": 5,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -26.03,
+       0,
+       -23.2
+      ],
+      "max": [
+       -3.244,
+       33.082,
+       23.2
+      ],
+      "koko": [
+       22.786,
+       33.082,
+       46.4
+      ]
+     }
+    },
+    "polku": "laiva-ita-lod1.glb"
+   },
+   {
+    "nimi": "laiva-lansi-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "laiva-lansi-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 84200,
+     "piirrot": 6,
+     "materiaalit": 6,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -64.063,
+       0,
+       -23.2
+      ],
+      "max": [
+       -24.429,
+       34.279,
+       23.2
+      ],
+      "koko": [
+       39.635,
+       34.279,
+       46.4
+      ]
+     }
+    },
+    "polku": "laiva-lansi-lod0.glb"
+   },
+   {
+    "nimi": "laiva-lansi-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "laiva-lansi-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 12242,
+     "piirrot": 5,
+     "materiaalit": 5,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -64,
+       0,
+       -23.2
+      ],
+      "max": [
+       -24.034,
+       34,
+       23.2
+      ],
+      "koko": [
+       39.966,
+       34,
+       46.4
+      ]
+     }
+    },
+    "polku": "laiva-lansi-lod1.glb"
+   },
+   {
+    "nimi": "lansiovi-oikea-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "lansiovi-oikea-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 60,
+     "piirrot": 3,
+     "materiaalit": 3,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -63.36,
+       0.03,
+       2.42
+      ],
+      "max": [
+       -60.98,
+       4.73,
+       2.711
+      ],
+      "koko": [
+       2.38,
+       4.7,
+       0.291
+      ]
+     }
+    },
+    "polku": "lansiovi-oikea-lod0.glb"
+   },
+   {
+    "nimi": "lansiovi-oikea-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "lansiovi-oikea-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 12,
+     "piirrot": 1,
+     "materiaalit": 1,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -63.36,
+       0.03,
+       2.42
+      ],
+      "max": [
+       -60.98,
+       4.73,
+       2.62
+      ],
+      "koko": [
+       2.38,
+       4.7,
+       0.2
+      ]
+     }
+    },
+    "polku": "lansiovi-oikea-lod1.glb"
+   },
+   {
+    "nimi": "lansiovi-vasen-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "lansiovi-vasen-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 60,
+     "piirrot": 3,
+     "materiaalit": 3,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -63.36,
+       0.03,
+       -2.711
+      ],
+      "max": [
+       -60.98,
+       4.73,
+       -2.42
+      ],
+      "koko": [
+       2.38,
+       4.7,
+       0.291
+      ]
+     }
+    },
+    "polku": "lansiovi-vasen-lod0.glb"
+   },
+   {
+    "nimi": "lansiovi-vasen-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "lansiovi-vasen-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 12,
+     "piirrot": 1,
+     "materiaalit": 1,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -63.36,
+       0.03,
+       -2.62
+      ],
+      "max": [
+       -60.98,
+       4.73,
+       -2.42
+      ],
+      "koko": [
+       2.38,
+       4.7,
+       0.2
+      ]
+     }
+    },
+    "polku": "lansiovi-vasen-lod1.glb"
+   },
+   {
+    "nimi": "poikkilaiva-ja-kuori-ita-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "poikkilaiva-ja-kuori-ita-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 67274,
+     "piirrot": 6,
+     "materiaalit": 6,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       20.909,
+       0,
+       -23.261
+      ],
+      "max": [
+       63.261,
+       33.12,
+       23.261
+      ],
+      "koko": [
+       42.352,
+       33.12,
+       46.522
+      ]
+     }
+    },
+    "polku": "poikkilaiva-ja-kuori-ita-lod0.glb"
+   },
+   {
+    "nimi": "poikkilaiva-ja-kuori-ita-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "poikkilaiva-ja-kuori-ita-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 10409,
+     "piirrot": 5,
+     "materiaalit": 5,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       20.909,
+       0,
+       -23.257
+      ],
+      "max": [
+       63.257,
+       33.107,
+       23.24
+      ],
+      "koko": [
+       42.348,
+       33.107,
+       46.497
+      ]
+     }
+    },
+    "polku": "poikkilaiva-ja-kuori-ita-lod1.glb"
+   },
+   {
+    "nimi": "poikkilaiva-ja-kuori-lansi-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "poikkilaiva-ja-kuori-lansi-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 48278,
+     "piirrot": 8,
+     "materiaalit": 8,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -5.116,
+       0,
+       -24.069
+      ],
+      "max": [
+       25,
+       34,
+       24.069
+      ],
+      "koko": [
+       30.116,
+       34,
+       48.138
+      ]
+     }
+    },
+    "polku": "poikkilaiva-ja-kuori-lansi-lod0.glb"
+   },
+   {
+    "nimi": "poikkilaiva-ja-kuori-lansi-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "poikkilaiva-ja-kuori-lansi-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 5801,
+     "piirrot": 7,
+     "materiaalit": 7,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -4.875,
+       0,
+       -24
+      ],
+      "max": [
+       25,
+       34,
+       24
+      ],
+      "koko": [
+       29.875,
+       34,
+       48
+      ]
+     }
+    },
+    "polku": "poikkilaiva-ja-kuori-lansi-lod1.glb"
+   },
+   {
+    "nimi": "torni-etela-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "torni-etela-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 65510,
+     "piirrot": 7,
+     "materiaalit": 7,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -65.15,
+       -0.28,
+       5.725
+      ],
+      "max": [
+       -48.99,
+       69.1,
+       19.595
+      ],
+      "koko": [
+       16.16,
+       69.38,
+       13.87
+      ]
+     }
+    },
+    "polku": "torni-etela-lod0.glb"
+   },
+   {
+    "nimi": "torni-etela-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "torni-etela-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 19278,
+     "piirrot": 7,
+     "materiaalit": 7,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -65.15,
+       -0.28,
+       5.725
+      ],
+      "max": [
+       -48.99,
+       69.1,
+       19.595
+      ],
+      "koko": [
+       16.16,
+       69.38,
+       13.87
+      ]
+     }
+    },
+    "polku": "torni-etela-lod1.glb"
+   },
+   {
+    "nimi": "torni-ovi-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "torni-ovi-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 72,
+     "piirrot": 2,
+     "materiaalit": 2,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -63.977,
+       0.051,
+       17.577
+      ],
+      "max": [
+       -62.821,
+       2.121,
+       17.755
+      ],
+      "koko": [
+       1.156,
+       2.07,
+       0.178
+      ]
+     }
+    },
+    "polku": "torni-ovi-lod0.glb"
+   },
+   {
+    "nimi": "torni-ovi-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "torni-ovi-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 72,
+     "piirrot": 2,
+     "materiaalit": 2,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -63.977,
+       0.051,
+       17.577
+      ],
+      "max": [
+       -62.821,
+       2.121,
+       17.755
+      ],
+      "koko": [
+       1.156,
+       2.07,
+       0.178
+      ]
+     }
+    },
+    "polku": "torni-ovi-lod1.glb"
+   },
+   {
+    "nimi": "torni-pohjoinen-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "torni-pohjoinen-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 27682,
+     "piirrot": 7,
+     "materiaalit": 7,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -65.366,
+       -0.213,
+       -20.185
+      ],
+      "max": [
+       -48.99,
+       67.04,
+       -5.095
+      ],
+      "koko": [
+       16.376,
+       67.253,
+       15.09
+      ]
+     }
+    },
+    "polku": "torni-pohjoinen-lod0.glb"
+   },
+   {
+    "nimi": "torni-pohjoinen-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "torni-pohjoinen-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 8134,
+     "piirrot": 5,
+     "materiaalit": 5,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       -65.366,
+       -0.213,
+       -20.185
+      ],
+      "max": [
+       -48.99,
+       67.04,
+       -5.095
+      ],
+      "koko": [
+       16.376,
+       67.253,
+       15.09
+      ]
+     }
+    },
+    "polku": "torni-pohjoinen-lod1.glb"
+   },
+   {
+    "nimi": "veistokset-ita-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "veistokset-ita-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 6166,
+     "piirrot": 2,
+     "materiaalit": 2,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       32.152,
+       0,
+       -6.504
+      ],
+      "max": [
+       43.99,
+       3.145,
+       6.504
+      ],
+      "koko": [
+       11.838,
+       3.145,
+       13.007
+      ]
+     }
+    },
+    "polku": "veistokset-ita-lod0.glb"
+   },
+   {
+    "nimi": "veistokset-ita-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "veistokset-ita-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 556,
+     "piirrot": 2,
+     "materiaalit": 2,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       41.61,
+       0,
+       -1.865
+      ],
+      "max": [
+       43.99,
+       3.145,
+       1.875
+      ],
+      "koko": [
+       2.38,
+       3.145,
+       3.74
+      ]
+     }
+    },
+    "polku": "veistokset-ita-lod1.glb"
+   },
+   {
+    "nimi": "veistokset-lansi-lod0.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "veistokset-lansi-lod0.glb",
+     "tyyppi": "esine",
+     "kolmiot": 11784,
+     "piirrot": 2,
+     "materiaalit": 2,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       8.31,
+       0.005,
+       -6.504
+      ],
+      "max": [
+       30.821,
+       2.755,
+       9.21
+      ],
+      "koko": [
+       22.511,
+       2.75,
+       15.714
+      ]
+     }
+    },
+    "polku": "veistokset-lansi-lod0.glb"
+   },
+   {
+    "nimi": "veistokset-lansi-lod1.glb",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "nimi": "veistokset-lansi-lod1.glb",
+     "tyyppi": "esine",
+     "kolmiot": 156,
+     "piirrot": 2,
+     "materiaalit": 2,
+     "solmut": 2,
+     "kuvat": [],
+     "rajat": {
+      "min": [
+       8.31,
+       0.005,
+       8.43
+      ],
+      "max": [
+       9.09,
+       2.755,
+       9.21
+      ],
+      "koko": [
+       0.78,
+       2.75,
+       0.78
+      ]
+     }
+    },
+    "polku": "veistokset-lansi-lod1.glb"
+   },
+   {
+    "nimi": "etelainen-ruusu.jpg",
+    "polku": "esikatselu/etelainen-ruusu.jpg",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "tyyppi": "kuva",
+     "muoto": "jpg",
+     "w": 1620,
+     "h": 770
+    }
+   },
+   {
+    "nimi": "kimeerien-galleria.jpg",
+    "polku": "esikatselu/kimeerien-galleria.jpg",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "tyyppi": "kuva",
+     "muoto": "jpg",
+     "w": 1620,
+     "h": 770
+    }
+   },
+   {
+    "nimi": "lansiovi.jpg",
+    "polku": "esikatselu/lansiovi.jpg",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "tyyppi": "kuva",
+     "muoto": "jpg",
+     "w": 1620,
+     "h": 770
+    }
+   },
+   {
+    "nimi": "pohjapiirros.png",
+    "polku": "pohjapiirros.png",
+    "virheet": [],
+    "huomiot": [],
+    "tiedot": {
+     "tyyppi": "kuva",
+     "muoto": "png",
+     "w": 1680,
+     "h": 1100
+    }
+   }
+  ]
+ }
+]
