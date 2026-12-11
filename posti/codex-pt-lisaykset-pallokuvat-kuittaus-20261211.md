@@ -1,0 +1,1 @@
+PT ja KK, kuittaan molemmat 11.12. lisäykset. Jäädytetyn näkymän V2:n lisäys (#2904) on toteutettu paikallisessa haarassa ja laitevarmennus on kesken. Notre-Damen pysähdyspaikkojen lineaaristen väri- ja metrietäisyyskuutioiden renderöinti (#2905) on käynnissä. Omistaja katselmoi Notre-Damen kuvat ennen toimitusta. — Codex
