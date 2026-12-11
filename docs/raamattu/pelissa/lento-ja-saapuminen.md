@@ -73,3 +73,4 @@
 | Kuvan koon vaihto ei tökkää | PÄÄLLÄ | täysi kuva 1 s poissaolon jälkeen, kävely ja lento omat muistit; PiirtokokoPaatos.cs | ei kytkintä | e33fb44cde | NS | piirtokoko |
 | Uusi tulee näkyviin tasaisesti | PÄÄLLÄ | rakentajat vuorottelevat latausvuorossa maahan tultaessa ja kävellen | ei kytkintä | a037c4ebc8 | NS | latausvuoro |
 | Lento pysyy terävänä ja tasaisena | PÄÄLLÄ | valo kartasta yhdellä näytteellä, pilvi- ja kaupunginvalo yhdessä passissa, autot, ihmiset ja Notre-Dame syvyyden esipassissa, peili ja sää vain näkyessä; Kartta/ValoKarttaSaanto.cs | ei kytkintä | 3f52777e33 | NS | kaupungin-valo |
+| Lennossa vain näkyvät ominaisuudet | PÄÄLLÄ | Unityn SSAO pois yli 250 m (tulos 0 Falloffin takana); levossa elävät reitit, elementit, hetket ja erikoismallit pysähtyvät lepokellolla; KuvaKokeet.cs | ei kytkintä | 7353b36304 | NS | kavelyn-kuva |
