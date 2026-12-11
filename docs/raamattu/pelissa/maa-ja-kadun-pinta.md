@@ -42,3 +42,4 @@
 | Maan väri ei vaihdu kaukaa lähelle tultaessa (Carrousel, Tuileries) | PÄÄLLÄ | kartta piirtää maan pinnat lähitason järjestyksessä (MaanPinnat.Paallekkain, ElavaTyyli), YMP1-kaupungit z11–17 | – | 0b889cec1d | VS | maa |
 | Maa läheltä lajeittain; rajat suoria tai kaaria; ranta ja altaan reuna suoria myös kävellen | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja; lähellä EmaKenttaTarkka, rannan A EmaKenttaA | valo maa 0\|1, oletus 1 | 90be9c1de2 | NS, VS, KS | maa |
 | Maa läheltä lajeittain; rajat suoria myös kävellen | PÄÄLLÄ | ElavaMaa.hlsl EmaRaja; lähellä kentät tekseleittäin (EmaKenttaTarkka), ei sahaa | valo maa 0\|1, oletus 1 | ab139edfe0 | NS, VS, KS | maa |
+| Katu reunakivestä reunakiveen, Pariisissa ajorata ja käytävä katuasettelusta; kartallakin asfaltti vain ajoradalla | PÄÄLLÄ | laji29 YMP1:n asettelusta; kartta z16–17 samasta (ElavaTyyli.AsfalttiAsettelulla); muut OSM-leveyksistä | valo maa 0\|1, oletus 1 | b35d1e74ea | KS, VS | maa |

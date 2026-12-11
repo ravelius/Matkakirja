@@ -68,3 +68,9 @@
 | Kevennys: reunat ensin | PÄÄLLÄ | MSAA 4 → 2 → 1, sitten kuvan koko, varjot viimeisenä | ei kytkintä | 38639a1db6 | NS | piirtokoko |
 | 60 kuvan sääntö muistaa tasonsa | PÄÄLLÄ | liike alkaa viimeksi mitatulta tasolta | ei kytkintä | c32ce87a0d | NS | piirtokoko |
 | Lento ei tökkää varjojen takia | PÄÄLLÄ | kaukovarjo ja kehät K2/K3 yhdellä näytteellä, pehmeä 4 näytteen suodin vain lähivarjoissa (KatuVarjo.hlsl, VS 1ab25f94d1); syy ea35f6c003 nimetty | – | 1ab25f94d1 | NS, VS | ruudun-hinta |
+| Muistin siivous ei pysäytä kuvaa | PÄÄLLÄ | siivous ei pysäytä kuvaa lennossa, laskussa eikä kävellen | ei kytkintä | 53754f5f0c | NS | muistin-siivous |
+| Syvyys ensin kaikelle läpinäkymättömälle | PÄÄLLÄ | piilopinnat jäävät värittämättä lennossa, kartalla ja kävellen, myös iPhonella | ei kytkintä | 353849e31d | NS | kavelyn-kuva |
+| Kuvan koon vaihto ei tökkää | PÄÄLLÄ | täysi kuva 1 s poissaolon jälkeen, kävely ja lento omat muistit; PiirtokokoPaatos.cs | ei kytkintä | e33fb44cde | NS | piirtokoko |
+| Uusi tulee näkyviin tasaisesti | PÄÄLLÄ | rakentajat vuorottelevat latausvuorossa maahan tultaessa ja kävellen | ei kytkintä | a037c4ebc8 | NS | latausvuoro |
+| Lento pysyy terävänä ja tasaisena | PÄÄLLÄ | valo kartasta yhdellä näytteellä, pilvi- ja kaupunginvalo yhdessä passissa, autot, ihmiset ja Notre-Dame syvyyden esipassissa, peili ja sää vain näkyessä; Kartta/ValoKarttaSaanto.cs | ei kytkintä | 3f52777e33 | NS | kaupungin-valo |
+| Lennossa vain näkyvät ominaisuudet | PÄÄLLÄ | Unityn SSAO pois yli 250 m (tulos 0 Falloffin takana); levossa elävät reitit, elementit, hetket ja erikoismallit pysähtyvät lepokellolla; KuvaKokeet.cs | ei kytkintä | 7353b36304 | NS | kavelyn-kuva |
