@@ -30,3 +30,5 @@
 | kuvan laadun ja lämmön kevennykset (varjot, heijastus, hehku, maan tarkkuus, ruoho, terävöinti) vaihtuvat liukuen, lähivesi hidastuu rauhassa | PÄÄLLÄ | 0,8 s siirtymä tasojen välillä, LaatuTaulu.cs Liukuva/Voima; kuvan koko yhä kerralla | – | 75fd5e58ad | NS | laatutasot |
 | Sama kuvan viimeistely lennossa, laskussa ja kävellen | PÄÄLLÄ | KavelyKuvaSaanto.Haluttu: laite ja lämpö, ei lento eikä korkeus; suoto vain suurennuksessa | pohjakoe kavelykuva 0\|1, oletus 1 | 194a86ec10 | PK | kavelyn-kuva |
 | Yksi kuvan taso laitteelle: tarkkuus, reunat ja varjot eivät vaihdu kesken liikkeen | PÄÄLLÄ | taso kerran (tallennus tai ruutu.alkuTaso), mittaus ehdottaa, vaihto vain piilossa tai levossa (PiirtokokoPaatos.cs) | kavely.piirtokoko, oletus 1 | 1555acbe47 | NS | piirtokoko |
+| Aurinko näkyy taivaalla varjojen suunnassa; pilvi peittää sen | PÄÄLLÄ | kiekko ja hehku päävalon suuntaan (Karttataivas.shader Aurinko) | – | fc69d94f73 | NS | taivas |
+| Pilven varjo maassa vain laitteella, joka pitää 60 kuvaa täydellä kuvalla | PÄÄLLÄ | porras 0 (PiirtokokoPaatos.PilviVarjo); vaihto piilossa tai levossa liukuen | – | fc69d94f73 | NS | piirtokoko |
