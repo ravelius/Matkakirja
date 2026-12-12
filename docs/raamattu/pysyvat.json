@@ -1431,6 +1431,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-52",
+   "nimi": "KOKONAISUUS ENSIN, YKSI PIIRTOTAPA",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "12.12.2026",
+     "klo": "11.05",
+     "lahde": "P-261212-4",
+     "sanat": "tärkeintä olisi selvittää ensin seuraavat asiat: onko pelissä vielä eroja lennon ja kävelyn välillä; piirretäänkö jotain vielä kahtena eri versiona, kuten ainakin noiden puiden kohdalla näytti vielä olevan; selvitys minulle miten eri asiat piirretään peliin ja missä järjestyksessä. tuntuu että päivityksiä on tullut monta ja kokonaisuus on jotenkin hajonnut. pitäisi miettiä kokonaisuus edellä, miten kaupungin piirto kannattaisi toteuttaa. ja jos on jotain sääntöjä mitä minä olen sanonut, niin ne olisi hyvä kyseenalaistaa jos se ei ole järkevin tapa tehdä. tärkeintä olisi ensin saada peli pyörimään aina vähintään 60fps ja keksiä miten kevennykset kannattaisi toteuttaa niin että mitään turhaa ei piirretä ja että kohteen näkyvä koko ratkaisi aina sen miten paljon sitä piirretään (jos tämä on se viisain tapa tehdä myös teidän mielestä). huomio myös varjoihin, jotta niitä ei piirretä yhtään liikaa resursseja vievästi ja että ne piirretään aina samalla tavalla. tätä pitäisi miettiä ihan omana osanaan, jotta saataisiin peliin lukittua yksi tapa piirtää varjot kaikkialle, niin että niiden piirtäminen on tarpeeksi nopeaa ja että ne piirretään aina samalla tavalla. vain se ratkaisisi, kuinka isona jokin varjo näkyy. veikkaan että jos varjon näkyvä koko pienenee tietyn rajan yli, niin sitä ei tarvitse piirtää oikein. tarvitaan vain jokin nopea tapa määrittää tämä piste. mitä olet mieltä? ja kannattaako käyttää unityn omia tapoja vai luoda itse ne tavat ja onko tähän olemassa jotain valmista tapaa mietittynä. muita asioita ei kannata tehdä ennen näitä, ei edes noita bugikorjauksia, koska ne saattavat osin korjautua kun tämä selvitys ja sitten muutostyö tehdään. eli ei tehdä mitään muuta ennen kuin nämä on saatu ratkaistua.",
+     "sha": "52fac20ecd00e989",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-12T09:13:38.125Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
