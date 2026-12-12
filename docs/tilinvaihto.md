@@ -134,6 +134,7 @@ Taulukon viimeinen sarake. Cronit ovat session-only (CronCreate): ne kuolevat se
 aloitusviestissään. Tarkistus: PT `list_events` jokaiselle silmukkaroolille tunnin sisällä.
 
 ## 6. Sallinnat, Remote Control, hookit
+- LUKIJAT (LUKIJA, LUKIJA-TARKASTAJA, LUKIJA-SUUNNITTELU) KAIKILLA TILEILLÄ: Remote Control AINA POIS. PT tarkistaa tilinvaihdon ja jokaisen aloituksensa jälkeen `get_session`/`list_sessions` ja kytkee lukijoilta `set_remote_control <id> false`; PT:n oma pysyy päällä (OMISTAJAN PÄÄTÖS 13.12.2026 klo 01.28, P-261213-6; aiempi P-261208-2).
 - `set_remote_control self true` KK:lle ja PT:lle (molemmat itse heti tilinvaihdon, nollauksen ja aloituksen ensimmäisenä askeleena; omistaja 6.11.2026 klo 21.32 ja 9.11.2026 klo 10.45 "laita myös päätoimittajan remote päälle", Raamattu 7.9); muille ei. Sovellus kytkee etäyhteyden itse nollatun session käynnistyessä (todettu 6.11.2026): aloitusviestien jälkeen PT lukee `list_sessions` ja kytkee sen pois roolilta (`set_remote_control <id> false`), KK:lle ja PT:lle se jää.
 - Sallinnat: projektin .claude/settings.json (gitissä) + PT:n .claude/settings.local.json. Gitissä oleva settings.local.json on vanha
   (vain aws/source/python3 -); Macin versiossa lisäksi Bash(osascript:*), Bash(screencapture:*), Bash(sleep:*),
