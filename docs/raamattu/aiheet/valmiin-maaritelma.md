@@ -9,7 +9,7 @@ SÄÄNNÖT:
 4. Työ on valmis vasta, kun korvattu toteutus on poistettu; ei väliaikaista poikkeamaa, kytkintä eikä säädintä. [P-261112-6][R-7.27][P-261207-69]
 5. KK antaa ennen näkyvää työtä (mallit, merkit, ilme, valo) tavoitekuvan: oikea esikuva, tuntomerkit, värit, etäisyydet. [P-261110-6]
 6. Karkea kuva KK:lle ennen hiomista vain ilman peliajoa; palaute tekijälle ja PT:lle. [P-261110-6]
-7. Näkyvä työ junaan ja versioon heti; Erän iPad-kierros ja KK:n merkintä eivät ole ehto [P-261209-16]. Palautukseen KOHTA ja KULKU tai LAJI: tekninen. Omistajalle vain peliin jäävä. [P-261110-6][P-261111-5][P-261118-9][P-261118-10]
+7. Näkyvä työ junaan ja versioon heti; Erän iPad-kierros, KK:n merkintä, välimittaus eivät ole ehto; mitataan valmis [P-261212-8]. Palautukseen KOHTA ja KULKU tai LAJI: tekninen. Omistajalle vain peliin jäävä. [P-261110-6][P-261111-5][P-261118-9][P-261118-10]
 8. Hyväksyjä käy läpi pyynnön kohdat, aiemmat päätökset ja kokonaislaadun (myös liike); makulinjaa ei muuteta omin päin. [R-9.5]
 9. Kuva arvioidaan tästä ajosta täysikokoisena tai täysitarkkana rajauksena. [P-261104-1]
 10. Tunnun ja ulkonäön (kesto, tehosteet, värit, asettelu, ääni, teksti) mittari: omistajan kokeilu. KK:lle testit nimeltä; ei mittauspareja eikä makuhiontaa. Pari: sama kohde ja rajaus; suunta koko ruutuna. [P-261114-7][P-261104-1][P-261108-1]
