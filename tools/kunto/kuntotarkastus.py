@@ -333,7 +333,11 @@ def vahdit_puuttuu(teksti, ladatut=None):
         if tyyppi == "launchagent":
             ok = any(r.split("\t")[-1] == tunniste for r in ladatut.splitlines())
         elif tyyppi == "prosessi":
-            ok = subprocess.run(["pgrep", "-f", tunniste], capture_output=True).returncode == 0
+            # KK:N PÄÄTÖS 12.12. 06.52: tunnisteen perässä oleva selite "(Monitor)" pois; zsh-kääre, joka tekee
+            # exec python3 uk.py <nimi>, näkyy prosessilistassa uk.py:nä → hae myös "uk.py <nimi>"
+            nimi = tunniste.split(" (")[0].strip()
+            ok = any(subprocess.run(["pgrep", "-f", h], capture_output=True).returncode == 0
+                     for h in (nimi, "uk.py " + os.path.splitext(os.path.basename(nimi))[0]))
         elif tyyppi == "tiedosto":
             ok = os.path.exists(tunniste)
         else:
