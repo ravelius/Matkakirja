@@ -27,7 +27,6 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - prosessi | unity-cpu-vahti.zsh | JU | jumittunut Unity-käännös → rivi PT:lle
 - prosessi | ajoportti-vahti.zsh | JU | ajoportti; jono odottanut > 60 min → rivi PT:lle (korvasi jono-ika-vahdin 16.11.)
 - prosessi | jumi-vahti.zsh | JU | jumittuneet ajot (launchagent fi.matkakirja.jumi-vahti)
-- prosessi | ipad-tarkistus-vahti.zsh | JU | iPad-tarkistus linkin 224.N jälkeen (KK:N PÄÄTÖS 16.43, P-261124-23)
 
 ## PT:n Monitorit (/Users/Shared/Claude/hooks/)
 - prosessi | odottajat-vahti.py | PT | odottajavahti 30 min
