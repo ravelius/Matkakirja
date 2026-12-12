@@ -6,7 +6,7 @@ SÄÄNNÖT:
 1. Yksi juna; keskeneräinen odottaa [R-10.2]; Codex-liitos muistitutkinnan jälkeen [P-261212-7].
 2. Junaan heti PALAUTUS OK:sta; seis vain ristiriita, varaus, käännösvirhe; kärki seis 60 min → junavahti HETI KK:lle [P-261207-65]. Näkyvä versioon tekijän rivillä; ajo vain uuden koodin tarve [P-261209-16]. [P-261125-9] [P-261111-6] [R-10.9] [P-261117-55] [P-261118-9] [P-261125-3] [P-261129-15]
 3. KK:n ehto vain kokeille ja kuvina näytettävälle, kirjaan EHTO lähteineen; numero pois linkistä ennen näyttöä. [P-261112-5]
-4. Ennen linkkiä: käännös virheetön (testit 2), ei-tyhjä aloituskuva, sisältö, media palvelimella, Uutta-rivi. [P-261201-3] Omistajalle vasta JU:n kuvasarjan jälkeen: lento ylhäällä, matalalla, lasku, katselupaikka, lepo, paluu taustalta. [P-261212-5]
+4. Ennen linkkiä: käännös virheetön (testit 2), ei-tyhjä aloituskuva, sisältö, media palvelimella, Uutta-rivi. [P-261201-3] JU ajaa kuvasarjan (lento ylhäällä/matalalla, lasku, katselupaikka, lepo, paluu taustalta) julkaisun jälkeen. [P-261212-18]
 5. Linkistä rivi tekijälle, PT:lle; KK:lle sen ehdosta, omistajan asiasta. Omistajalle kerran/versio, vain sisältö. Asennussivu koko läpi. [P-261117-110] [P-261129-32]
 6. Linkki aikataulussa (6, 14, 19, 22) KK:n sanalla JU:lle; lisälinkki omistajan sanalla [P-261208-8] [P-261208-7]; omistajan korjauspyyntö heti junasta [P-261209-6] [P-261209-9]. [P-261114-9] [P-261123-69] [P-261128-34] [P-261129-16] [P-261203-1] [P-261130-31] [P-261201-37] [P-261201-39] [P-261206-27]
 7. TF, lukitus, Mac-käännös vain omistajan pyynnöstä. [P-261209-10] [P-261207-38] [P-261111-5] [P-261118-43] [P-261204-24] [P-261204-25] [P-261204-28] Ilman kuva-ajoja. [P-261205-6] [P-261205-11]
