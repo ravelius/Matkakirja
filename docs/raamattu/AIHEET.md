@@ -36,7 +36,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | grafiikan-tuotanto | Grafiikan tuotanto | PT | 3.0 kt | 1.12.2026 |
 | mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 10.12.2026 |
 | valo-ja-materiaalit | Valo ja materiaalit | VS | 0.9 kt | 9.12.2026 |
-| suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 11.12.2026 |
+| suorituskyky-ja-muisti | Suorituskyky ja muisti | NS | 3.0 kt | 12.12.2026 |
 | lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 3.0 kt | 2.12.2026 |
 | media-ja-ampari | Media ja ämpäri | JU | 3.0 kt | 30.11.2026 |
 | arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 3.0 kt | 6.12.2026 |
@@ -68,7 +68,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | iphonen-asettelu | iPhonen asettelu | NUI | 0.9 kt | 7.12.2026 |
 | intro | Intro | NUI | 0.9 kt | 8.12.2026 |
 | saatimet | Säätimet ja kytkimet | KK | 1.3 kt | 8.12.2026 |
-| valo-ja-varjot | Valo ja varjot | VS | 2.4 kt | 9.12.2026 |
+| valo-ja-varjot | Valo ja varjot | VS | 2.5 kt | 9.12.2026 |
 | materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.4 kt | 9.12.2026 |
 | aaniluvat | Ääniluvat | ÄÄ | 2.4 kt | 9.12.2026 |
 | aaniportti | Ääniportti | ÄÄ | 1.5 kt | 9.12.2026 |
