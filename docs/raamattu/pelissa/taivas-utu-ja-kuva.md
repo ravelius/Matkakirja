@@ -32,3 +32,4 @@
 | Yksi kuvan taso laitteelle: tarkkuus, reunat ja varjot eivät vaihdu kesken liikkeen | PÄÄLLÄ | taso kerran (tallennus tai ruutu.alkuTaso), mittaus ehdottaa, vaihto vain piilossa tai levossa (PiirtokokoPaatos.cs) | kavely.piirtokoko, oletus 1 | 1555acbe47 | NS | piirtokoko |
 | Aurinko näkyy taivaalla varjojen suunnassa; pilvi peittää sen | PÄÄLLÄ | kiekko ja hehku päävalon suuntaan (Karttataivas.shader Aurinko) | – | fc69d94f73 | NS | taivas |
 | Pilven varjo maassa vain laitteella, joka pitää 60 kuvaa täydellä kuvalla | PÄÄLLÄ | porras 0 (PiirtokokoPaatos.PilviVarjo); vaihto piilossa tai levossa liukuen | – | fc69d94f73 | NS | piirtokoko |
+| Pilven varjo ja kaupungin valo pinnan omassa varjostimessa; yksi syvyys ruudussa | PÄÄLLÄ | Shaders/PintaPilviValo.hlsl: 29 pintaa kertoo värinsä kerran; koko ruudun passi pois; KaupunkiPassi lukee syvyyden suoraan (MSAA 1) | – | b5a701722e | NS | valo |
