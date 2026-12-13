@@ -91,3 +91,4 @@
 | Portaiden ja tiekansien päät maassa | PÄÄLLÄ | portaan päät päädyn maasta, tiekannen pää rampilla tai muurilla; Porraskatu.cs (Askelmat) | – | 0589ae2e19 | KS | kävely |
 | Kuva ei vaihdu turhaan, lämmin laite ilman kattoa | PÄÄLLÄ | kokoaskel vain mitatusta hyödystä; lämmin katto pois kävelystä | ei kytkintä | b697c2ccc5 | NS | piirtokoko |
 | Yksi kamera lennosta katuun: maa pysyy sormen alla, yltä veto kääntää katsetta, nipistys katuun ja ylös | PÄÄLLÄ | kävelijä on kiertokameran ohjain, ei ajo; katto ja törmäys liukuvat KatuunKamera.MaaPaino 30 → 3 m; silmä ≥ maa + 0,5 m | – | 13569fc977 | PK | kamera |
+| Kävelyn tahti mitatusta työstä joka laitteella; kuvien muistikatto muistin varasta | PÄÄLLÄ | KavelyTahtiPaatos (30–60, ei laitetasoa); KuvaRaja.MuistiKatto 64 Mt ≥ 70 % / < 60 % | kavely.tahti24 | cd875dbd84 | NS | kavelyn-tahti |
