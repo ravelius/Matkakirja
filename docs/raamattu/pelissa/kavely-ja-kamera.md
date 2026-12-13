@@ -90,3 +90,4 @@
 | Kävelyn lopetus ja kierto samassa ruudussa eivät käännä kuvaa | PÄÄLLÄ | KatuunKamera.AsennonKallistus kaikille LaskeAsennon haaroille, katto liukuu myös ajossa, lento LennonAlku | – | a98fe14890 | PK | kamera, kävely |
 | Portaiden ja tiekansien päät maassa | PÄÄLLÄ | portaan päät päädyn maasta, tiekannen pää rampilla tai muurilla; Porraskatu.cs (Askelmat) | – | 0589ae2e19 | KS | kävely |
 | Kuva ei vaihdu turhaan, lämmin laite ilman kattoa | PÄÄLLÄ | kokoaskel vain mitatusta hyödystä; lämmin katto pois kävelystä | ei kytkintä | b697c2ccc5 | NS | piirtokoko |
+| Yksi kamera lennosta katuun: maa pysyy sormen alla, yltä veto kääntää katsetta, nipistys katuun ja ylös | PÄÄLLÄ | kävelijä on kiertokameran ohjain, ei ajo; katto ja törmäys liukuvat KatuunKamera.MaaPaino 30 → 3 m; silmä ≥ maa + 0,5 m | – | 13569fc977 | PK | kamera |
