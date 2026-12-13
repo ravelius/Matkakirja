@@ -27,3 +27,6 @@ meidän puolellamme. Tämä täydentää posteja kk-codex-kailua-metal-tyonjako-
 ## Miten pala tulee peliin
 7. Toistaiseksi teet kokeet omassa säilössäsi. PT rakentaa sinulle palautuksen uuteen säilöön (oma työkopio, varaukset, käännös ja testit, juna);
    saat siitä erillisen postin. Liitos peliin omistajan sanalla.
+
+## Lisäys klo 22.55 (omistajan päätös; MUUTTAA kohtaa 5)
+5b. Saat viimeistellä palasi tyylin (kirjasimet, valikon osat, värit). Tee se YHTENÄ palan tyylinä kirjastoon omana lisäyksenäsi (esim. Sources/Palat/<nimi>/Tyyli), ja käytä sitä palan joka kohdassa: palan sisällä ei saa olla samasta asiasta useita versioita. Palalla saa olla hieman oma tyylinsä; se käydään läpi pelin kokonaisuutta vasten, kun pala yhdistetään peliin. Tekstin PIIRTO ja valikoiden pohja (asettelu, kosketus, vieritys) tulevat yhä yhteisestä kirjastosta, kun ne ovat olemassa; kirjastossa jo olevia osia et muuta.
