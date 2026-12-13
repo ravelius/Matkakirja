@@ -36,3 +36,4 @@
 | Kuvan koko, suodin, reunat ja ajallinen pehmennys yhdestä kohdasta; tahti 60 | PÄÄLLÄ | KuvanAsuPaatos + Ruudunpaivitys.KirjoitaAsu; muut pyytävät; reunat rivistä kuva.reunat | – | a4d5a85b5b | NS | piirtokoko |
 | Kuva ei muutu kameran liikkeestä: pinta ja kiilto samat liikkeessä ja levossa (liikekevennys POIS, poistettu koodista) | PÄÄLLÄ | ei liikesääntöä; vartija KuvaEiMuutuLiikkeestaTestit | – | 46c0570a6e | NS | piirtokoko |
 | Pysähtyessä laite piirtää tarkan pysäytyskuvan: kuvan taso ei vaihdu | PÄÄLLÄ | levossa kuva paloina ruudun tiheydellä kameran omaan kuvaan, liikkuvat päälle; JaadytysPaatos.cs, ElavaKerros.cs | – | 0422ce2b9e | NS | elava-kerros |
+| Kuvan koon lentoehto silmän korkeudesta, raskaan työn tahti kuvan liikkeestä, mittareiden vaihe yhdestä funktiosta | PÄÄLLÄ | PiirtokokoPaatos.LentoEhto (LentoPaino + kameran lepo), kutsu PiirtokokoVahti.Lentaa | – | 5bab335f8e | NS | piirtokoko |
