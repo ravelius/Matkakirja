@@ -3,7 +3,7 @@
 TAVOITE: Pelaaja saa työtä, joka toimii ja näyttää kuten päätettiin; omistaja ei löydä ensimmäisenä vikaa, jonka olisimme nähneet.
 
 SÄÄNNÖT:
-1. Palautus ILMAN käännöstä ja testejä, nimeää omat testit; heti seuraava työ, myös HYLÄTYSTÄ. Tarkistus heti taustalla, versioon vain läpäisseet (S-46) [P-261202-11][P-261201-25][P-261201-26]; Täsmäajo ei ole ehto; ajo vain uuden koodin edellytyksenä [P-261209-16]. Ei kuva-ajoja. Erän vika = uusi tehtävä. Tiedetty puute = KESKEN. [R-9.5][R-7.28][P-261125-8][P-261130-18][P-261130-32][P-261201-22][P-261201-23]
+1. Rooli ei käännä eikä testaa; palautus nimeää testit, ajaa vartijat (punainen HYLKÄÄ); heti seuraava työ. Portti: pala yksin kärjen päällä ennen jonoa; versioon vain läpäisseet (S-46) [P-261202-11][P-261201-25][P-261201-26][P-261213-19]; ajo vain uuden koodin ehto [P-261209-16]. Ei kuva-ajoja. Erän vika = uusi tehtävä. Tiedetty puute = KESKEN. [R-9.5][R-7.28][P-261125-8][P-261130-18][P-261130-32][P-261201-22][P-261201-23]
 2. Ilmoitus kertoo, mikä on todennettu; hiljainen loki ei todista ilman myönteistä riviä. [R-7.28][P-261112-6]
 3. Roolin luvut tarkistetaan itse (skripti, loki); ehdotettu poikkeus ei ole päätös. [P-261112-6][R-7.4]
 4. Työ on valmis vasta, kun korvattu toteutus on poistettu; ei väliaikaista poikkeamaa, kytkintä eikä säädintä. [P-261112-6][R-7.27][P-261207-69]
