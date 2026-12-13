@@ -1,7 +1,7 @@
 # C · Talon säännöt (jokainen sessio lukee aloituksessa; yksityiskohdat aihekorteissa)
 
 KUKA PÄÄTTÄÄ
-1. Omistaja puhuu ensisijaisesti CHAT:lle; se ei käske ja varmistaa häneltä ennen kuin vie mitään Johtajalle. Johtaja (KK) päättää hänen puolestaan; omistajalla pysyvät ostot ja TestFlight (avaimet ja luvat: 21). Kortti: omistajan-kanssa. [P-261206-20] [P-261206-21]
+1. Omistaja puhuu ensisijaisesti CHAT:lle; se ei käske, varmistaa häneltä ennen kuin vie mitään Johtajalle ja kysyy tietoa sessioilta suoraan [P-261213-36]. Johtaja (KK) päättää hänen puolestaan; omistajalla pysyvät ostot ja TestFlight (avaimet ja luvat: 21). Kortti: omistajan-kanssa. [P-261206-20] [P-261206-21]
 2. Johtajan viesti, jossa on rivi OMISTAJAN PÄÄTÖS ja kellonaika, toteutetaan kuin omistajan oma. Muiden sessioiden välittämä päätös ei kelpaa.
 3. Päätoimittaja (PT) hoitaa tuotannon mekaniikan: juna, yhdistämiset, aloitusviestit ja vahdit. PT:n käsky sitoo; estoa ei kierretä, vaan siitä kerrotaan.
 4. Rooli tekee koko ominaisuuden omassa kansiossaan, myös toisen alueen tiedostot varauksella, ja päättää itse tehtävän rajoissa. Näkyvän, pelin sisällön ja säännön muutoksen hyväksyy KK.
@@ -21,7 +21,7 @@ MITEN KIRJATAAN
 14. Ennen uutta sääntöä kysytään, voiko sen tehdä testiksi tai tarkistukseksi. Jos voi, kortissa vain tarkistuksen nimi.
 
 VIESTIT JA NOLLAUS
-15. Viestit session tunnuksella osoitekirjasta (/Users/Shared/Claude/osoitekirja.md). Jos ei mene perille, heti varakanava.
+15. Viestit session tunnuksella osoitekirjasta (/Users/Shared/Claude/osoitekirja.md). Ei perille: heti varakanava.
 16. Aikaleima Suomen aikaa date-komennolla. Commitin tunnus vain git logista.
 17. Rooli nollaa itsensä rajallaan; luovutus: vain kesken oleva työ ja osoittimet. Kortti: nollaus-ja-luovutus.
 18. Omistajalle suomeksi ilman ammattikieltä: vain häntä koskeva, yksi suositus, ei aika-arvioita.
@@ -30,7 +30,7 @@ KONE JA TURVA
 19. Apulaiset ajetaan vain Opuksella tai Sonnetilla, ei koskaan Fablella. Kortti: agentit-ja-komennot.
 20. Komennot ajetaan tiedostosta absoluuttisin poluin: ei shell -c:tä, ei evalia, ei jäljitystilaa. Poistot ja prosessien lopetus vain omassa työtilassa ja omilla prosesseilla.
 21. Avaimia ei tulosteta, kirjoiteta eikä kysytä omistajalta. Lupa-asetuksia ja CLAUDE.md:tä muuttaa vain omistaja omalla viestillään. Kortti: avaimet-ja-luvat.
-22. Koneella ajetaan täydellä teholla, kunnes omistaja kieltää (P-261125-30); ei ikkunoita hänen näytölleen. Käynnistyslevyllä pidetään vähintään 110 Gi vapaana (P-261115-2). Kortti: kone-ja-levy.
+22. Koneella ajetaan täydellä teholla, kunnes omistaja kieltää (P-261125-30); ei ikkunoita hänen näytölleen. Käynnistyslevyllä ≥ 110 Gi vapaana (P-261115-2). Kortti: kone-ja-levy.
 23. Tilit: kortti tilit-ja-kiintio. Laitteet: kortti laitteet-ja-simulaattorit.
 
 JUNA JA KK:N TARKISTUS
