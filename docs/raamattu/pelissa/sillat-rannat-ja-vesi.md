@@ -78,3 +78,4 @@
 | Rannassa aina vesi, muuri, laituri tai jalkakäytävä, ajorata | PÄÄLLÄ | muuri ajoradan reunaan (RantaTienReuna.cs), ajorata väistää muurista ja väli kivetään (ElavaLaji.RantaTieVaistaa) | – | b71824c3f5 | KS | sillat, rannat |
 | Joen vesi, altaat ja suihkut tulevat näkyviin tökkimättä | PÄÄLLÄ | purku taustalla; kenttä, verkko, kuution tahko, suihkut ja vesistöt yhteisestä latausvuorosta joka tilassa (StriimiVesi.cs, AltaanVesiKatutaso.cs, VesistotKerros.cs) | – | 6b39c90d9c | VS | latausvuoro |
 | Vesi yhdellä ulkoasulla: laatan vesi lopullisen värisenä, tunnistus lajikerroksesta, väri yhdestä lähteestä | PÄÄLLÄ | kaikki veden esitykset ja altaat yhdestä taulusta (VesiVari.hlsl) | ei kytkintä | 172de587cf | VS | maa |
+| Seinen peili näkyvästä koosta: heikkenee liukuen veden koosta kuvassa, kohteet koosta peilikuvassa; ei 300/400 m:n rajaa | PÄÄLLÄ | SeinePeiliSaanto.Voima ja KohdeMukana (Porras), SeinePeili.hlsl | – | a8c8b81834 | NS | seinepeili |
