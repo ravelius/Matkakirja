@@ -80,3 +80,4 @@
 | Napautuksesta 1. introkuvaan kartta ei lataa eikä piirrä uutta: kamera lähestyy ja kuva venyy; piirtokoko nousee vasta lukon auetessa | PÄÄLLÄ | AloituslennonRauha.NapautusJaadyttaa, PalloMuistiJarru.Jaadyta, LukonKuvaPito.cs | – | eb16e52f24 | NS | latausvuoro |
 | Kaupungin napautus ei jäädy esilämmitykseen | PÄÄLLÄ | Kartalla esilämmityserä vain latausruudun alla ja vuorolla, pallon lataus 0,25 s välein vuorolla; Varjostinesilammitys.cs | – | 796c2ca5d2 | NS | latausvuoro |
 | Musiikki ja introkuvat sulavasti | PÄÄLLÄ | puiden pohjat ja talot taustalla, tyvet ja ryhmäkopio erinä latausvuoron askelina (KartanElama.Puut.cs PohjatVuorossa, PuuVuoroErat.cs); jatkaa NS:n riviä | – | 70155ca28b | KS | latausvuoro |
+| Lento jatkuu introkuvien jälkeen ilman pysähdyksiä | PÄÄLLÄ | DynaaminenPiirtokoko: kohteet kerran täyteen kokoon, koko dynaamisena skaalana | – | df11c4def7 | PK | piirtokoko |
