@@ -49,3 +49,4 @@
 | Pysäköidyt autot maalatun ruudun keskellä | PÄÄLLÄ | ruutu datan pysäköintikaistan keskellä (Rinnakkain), auto ruudun keskellä; K2-mittari laskee raon odotetusta, yli 0,4 m alle 100 autoa | ei kytkintä | 05c7b59b88 | PK | autot |
 | Auton malli lähellä tarkka ja kauempana kevyt, vaihto pehmeästi (korvaa: Lähimmät autot valmismalleilla) | PÄÄLLÄ | raskas → kevyt auton koosta ruudulla 150 → 110 pt seulalla, kevyt häipymiseen asti; ValmisAutot.cs ValmisAutoSaanto | ei kytkintä | 8d44d5f9bc | PK | autot |
 | Valmisauto vaihtuu koodiautoksi liukuen rankin vaihtuessa | PÄÄLLÄ | haastajapaikka N + 1, osuus etäisyyksien suhteesta liukurivillä; ValmisAutot.cs, KartanElama.ValmisAutot.cs | – | c511676ff4 | PK | autot |
+| Autot liikkuvat tasaisesti samalla tavalla joka korkeudella | PÄÄLLÄ | väli kuvapisteiden siirtymästä: näkyvä liike joka toinen ruutu ennakolla, muuten harvemmin; ElamanKorkeusTahti.cs, KartanElama.Autot.cs | – | 0d1ed584c5 | VS | autot |
