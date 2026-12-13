@@ -34,3 +34,6 @@ merimaailma tai Notre-Dame pitäisi kirjoittaa vielä kerran. Siksi:
 
 ## Notre-Dame
 15. Suositus: muunnos WebGPU:lta tehdään kerran ja suoraan välikerrosta vasten, vasta kun se on mainissa. Liitos peliin omistajan sanalla.
+
+## Lisäys klo 22.16 (omistaja)
+16. 60 kuvaa sekunnissa on ALARAJA, ei katto: omistajan sana "saa mielellään pyöriä myös 120, jos se onnistuu laitteen puolesta". Älä lukitse ruututahtia 60:een; seuraa näytön omaa tahtia.
