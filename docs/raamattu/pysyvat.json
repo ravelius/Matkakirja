@@ -1453,6 +1453,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-53",
+   "nimi": "KAUPUNGIT LADATAAN ETUKÄTEEN PUSKURIIN, TULEVAT ENSIN",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "13.12.2026",
+     "klo": "20.15",
+     "lahde": "P-261213-27",
+     "sanat": "Mutta lataukset kannattaa tehdä pelissä etukäteen. Eli ladataan aina puskuriin kaupunkeja heti kun voidaan ja priorisoidaan tulevia kaupunkeja.",
+     "sha": "5ac75cf4774b037c",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-13T18:15:37.283Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
