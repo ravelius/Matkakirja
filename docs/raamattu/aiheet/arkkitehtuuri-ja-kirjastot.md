@@ -22,7 +22,7 @@ SÄÄNNÖT:
 17. Osan tunnus = rakennusosa ja muoto; tyylilaji (muotokielen alla), aikakausi, termi arkin kentät; tiedosto tyyliperheet/tyylilajit/. Monistus S|L|J (johdettu_osasta, yksi porras)|U; ensin yksi malli, lisää vain tunnusosaan. Uudelleenkäytön koe: seuraavan kohteen valmiin ehto. [P-261124-13] [P-261124-14] [P-261124-17]
 18. Ennen lajin/kaupungin korjausta: onko yleinen? Yleinen kerralla yhteiseksi; vanhat yksittäiskorjaukset inventoidaan ja yleistetään ennen toista kaupunkia. [P-261129-7] [P-261203-23]
 19. Ensin keveys: kuvan tahti, lento, saapuminen; toteutus vasta suunnitelmasta. [P-261205-15] [P-261205-18] [P-261206-8] [P-261207-27]
-20. Peli tehdään alusta, tekniikka auki; työt ennallaan KK:n sanaan. [P-261213-28]
+20. Peli alusta: Swift ja välikerros; vanhaan vain 322:n korjaukset. [P-261213-31]
 
 EI VIKA:
 - Natiivissa ei turvatilaa.
