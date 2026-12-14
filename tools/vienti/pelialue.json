@@ -1,0 +1,5 @@
+{
+  "$kuvaus": "Pelialue (omistajan päätös 11.10.2026: vain Eurooppa; KK 14.12.2026 klo 21.06: pelialue = syöte datasta). Kaupunki on pelialueella, kun sen laudan manner on mantereissa tai se on mantereen saumakaupunki. Sama sääntö kuin nykyisen pelin Matka.Eurooppa (Matka.cs) ja Laattamaailma.LaskurinSaumakaupungit (Laatat.cs): Istanbul on sekä Euroopan että Lähi-idän pakassa ja laudalla Lähi-idässä. Viennin tulos: kaupungit.pelialue (tools/vienti/kokoelmat.mjs, skeema 1.78).",
+  "mantereet": ["europe"],
+  "saumakaupungit": { "europe": ["istanbul"] }
+}

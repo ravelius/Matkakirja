@@ -26,6 +26,8 @@ import { PAAKAUPUNGIT } from './paakaupungit.mjs';
 import { HALLINNON_PAIKAT } from '../../js/packs/laudan-paakaupungit.js';
 import { ETUSIVUN_KOHTEET } from '../../js/ui-apurit.js';
 import { lueKorkeudet } from './korkeudet.mjs';
+import { HINTATASOT } from '../../js/packs/hintatasot.js';
+import PELIALUE from './pelialue.json' with { type: 'json' };
 import ASUKASLUVUT from './kaupunkien-asukkaat.json' with { type: 'json' };
 import KESKUSTAT from '../../data/kaupunkikeskustat.json' with { type: 'json' };
 import ESITTELYPAIKAT from '../../data/esittelypaikat.json' with { type: 'json' };
@@ -86,6 +88,22 @@ export function tarkeys(c, reitteja, onPaakaupunki) {
   if (c.airport || reitteja >= 6) return 2;
   if (reitteja >= 4) return 1;
   return 0;
+}
+
+/*
+ * HINTATASO JA PELIALUE (skeema 1.78, LAV 14.12.2026; KK:n päätös 14.12. klo 21.06, kansio 20261214-hintatasot-ja-pelialue-pelin-kokoelmiin-lav):
+ * hintataso = maan porras js/packs/hintatasot.js:stä (HINTATASOT, ISO3), puuttuva tai tuntematon maa 'keski' (kuten Talous.MaanTaso);
+ * pelialue = kaupungin laudan manner on tools/vienti/pelialue.json:n mantereissa tai se on mantereen saumakaupunki.
+ */
+export const HINTATASON_ARVOT = new Set(['edullinen', 'keski', 'kallis']);
+export function kaupunginHintataso(maa) {
+  const t = maa ? HINTATASOT[maa] : undefined;
+  return HINTATASON_ARVOT.has(t) ? t : 'keski';
+}
+export function onPelialueella(id, manner, alue = PELIALUE) {
+  const mantereet = alue.mantereet ?? [];
+  if (mantereet.includes(manner)) return true;
+  return mantereet.some((m) => (alue.saumakaupungit?.[m] ?? []).includes(id));
 }
 
 function lautaKokoelmat(ns) {
@@ -156,6 +174,9 @@ function lautaKokoelmat(ns) {
       // Skeema 1.69 (Karttaseppä 3.11.2026; KK:n suunnitelma 20261103-saapumisen-kuvat osa B): esittelykuvien kartalla näytettävät
       // pisteet tiedostonimen mukaan (tools/sisalto/esittelypaikat.mjs → data/esittelypaikat.json); paikaton kuva puuttuu.
       esittelypaikat: esittelypaikat(ESITTELYPAIKAT.kaupungit[c.id]),
+      // Skeema 1.78 (LAV 14.12.2026): päiväkulun porras maan mukaan ja pelialue (ks. kaupunginHintataso, onPelialueella).
+      hintataso: kaupunginHintataso(maa),
+      pelialue: onPelialueella(c.id, P.map.cityManner?.[c.id] ?? null),
       data: c,
     };
   });
@@ -182,7 +203,7 @@ function lautaKokoelmat(ns) {
   }
   return {
     kaupungit: taulukko(`${LAUTA}#MAAILMANKARTTA.cities`,
-      'Pelilaudan kaupungit. lat/lon: pallopiste jos on, muuten laudan Miller-koordinaateista laskettu. maa = ISO3, maa2 = ISO2 (tools/vienti/iso2.mjs). tyyppi = laudan ambience, lentokentta ja aloitus laudan liput, lahtokohde = alkulennon valittava kohde (js/ui-apurit.js ETUSIVUN_KOHTEET). tarkeys 0–3 nimiöiden harvennukseen (3 = pääkaupunki tai aloitus). lauta = { x, y } laudan Miller-yksiköissä (reittigeometriaan). keskusta = { lat, lon } saapumiszoomauksen keskipiste (Euroopan kaupungit, OSM-tarkistettu; null = kaupungin piste), alue = { p, e, l, i } asteina koko alueen rajaus (alpit, lappi, islanti, kreeta, sisilia; muuten null). esittelypaikat = { <kuvan tiedostonimi>: { lat, lon, kohde } } saapumisen esittelykuvien pisteet kartalla (trailerin kuvat ja Pariisin C1–C4; puuttuva kuva = keskusta; null = ei paikkoja). data = laudan raakaolio (x, y, la, lx, ly…), johon natiivi ei nojaa.',
+      'Pelilaudan kaupungit. lat/lon: pallopiste jos on, muuten laudan Miller-koordinaateista laskettu. maa = ISO3, maa2 = ISO2 (tools/vienti/iso2.mjs). tyyppi = laudan ambience, lentokentta ja aloitus laudan liput, lahtokohde = alkulennon valittava kohde (js/ui-apurit.js ETUSIVUN_KOHTEET). tarkeys 0–3 nimiöiden harvennukseen (3 = pääkaupunki tai aloitus). lauta = { x, y } laudan Miller-yksiköissä (reittigeometriaan). keskusta = { lat, lon } saapumiszoomauksen keskipiste (Euroopan kaupungit, OSM-tarkistettu; null = kaupungin piste), alue = { p, e, l, i } asteina koko alueen rajaus (alpit, lappi, islanti, kreeta, sisilia; muuten null). esittelypaikat = { <kuvan tiedostonimi>: { lat, lon, kohde } } saapumisen esittelykuvien pisteet kartalla (trailerin kuvat ja Pariisin C1–C4; puuttuva kuva = keskusta; null = ei paikkoja). hintataso = edullinen | keski | kallis päiväkulun porras maan mukaan (js/packs/hintatasot.js; maa ilman riviä = keski; skeema 1.78). pelialue = true, kun kaupunki kuuluu pelialueeseen (tools/vienti/pelialue.json: mantereet ja saumakaupungit; skeema 1.78). data = laudan raakaolio (x, y, la, lx, ly…), johon natiivi ei nojaa.',
       {}, kaupungit),
     reitit: taulukko(`${LAUTA}#MAAILMANKARTTA.edges+airRoutes`,
       'Kaupunkien väliset yhteydet: laji maa | sea (meri) | lento. askelia = laudan steps (lennolla null), via = taitepisteet laudan Miller-yksiköissä [[x, y], …] (tyhjä = suora viiva).',

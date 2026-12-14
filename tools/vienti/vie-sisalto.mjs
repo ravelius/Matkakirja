@@ -335,7 +335,13 @@ export const SKEEMAVERSIO = 'matkakirja-vienti/1';
  *        + .sanat.json. Ensimmäisenä Les Halles (les-halles/v2). Natiivi NostoJaksot.Lue lukee kentän raakadatasta kaikille lajeille
  *        (Peli-testit NostoJaksotTestit.MonumentinAanikansio); vanhat buildit lukevat sen samalla koodilla tai ohittavat sen.
  */
-export const SKEEMAVERSIO_TARKKA = '1.77';
+/*
+ *   1.78 kaupungit.hintataso ja kaupungit.pelialue (LAV 14.12.2026; KK:n päätös 14.12. klo 21.06, kansio
+ *        20261214-hintatasot-ja-pelialue-pelin-kokoelmiin-lav): hintataso = edullinen | keski | kallis maan mukaan
+ *        (js/packs/hintatasot.js; maa ilman riviä = keski), pelialue = true | false (tools/vienti/pelialue.json: mantereet ja
+ *        saumakaupungit, nyt europe + istanbul). Uusi peli (swift Lautadata) lukee kentät; vanhat buildit ohittavat ne (luku nimellä).
+ */
+export const SKEEMAVERSIO_TARKKA = '1.78';
 
 /*
  * Moduulit, joiden pikkukuva-kentät viedään ämpäriosoitteina (skeema 1.49). Muu moduulisisältö on sellaisenaan;
