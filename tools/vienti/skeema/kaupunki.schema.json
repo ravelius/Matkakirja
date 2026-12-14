@@ -17,6 +17,8 @@
     "saari": { "type": "boolean" },
     "lentokentta": { "type": "boolean" },
     "lahtokohde": { "type": "boolean", "description": "Skeema 1.62: alkulennon valittava kohde (js/ui-apurit.js ETUSIVUN_KOHTEET); aloitus jää pelisäännöille." },
+    "hintataso": { "enum": ["edullinen", "keski", "kallis"], "description": "Skeema 1.78: päiväkulun porras maan mukaan (js/packs/hintatasot.js; maa ilman riviä = keski)." },
+    "pelialue": { "type": "boolean", "description": "Skeema 1.78: kaupunki kuuluu pelialueeseen (tools/vienti/pelialue.json: mantereet ja saumakaupungit)." },
     "aloitus": { "type": "boolean" },
     "tyyppi": { "type": ["string", "null"], "description": "laudan ambience (kaupunki, satama, erämaa…)" },
     "tarkeys": { "type": "integer", "minimum": 0, "maximum": 3, "description": "nimiöiden harvennus: 3 = pääkaupunki (tools/vienti/paakaupungit.mjs) tai aloituskaupunki, 2 = lentokenttä tai vähintään 6 reittiä, 1 = vähintään 4 reittiä, 0 = muut (skeema 1.2)" },
