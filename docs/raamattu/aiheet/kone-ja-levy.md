@@ -12,6 +12,7 @@ SÄÄNNÖT:
 - Säännöt 7–12 (siivous, sijoittelu ja työpuut): kortti levyn-siivous.
 13. KK yhdistää koneajot (yksi/laite): KONETYÖ-rivi (laji, paino, arvio), raskaita yksi kerrallaan, kevyttä rinnalla; katsauksessa kone tyhjänä (min) ja ruuhkat. [P-261125-32] [P-261201-35]
 14. WindowServer-jumi (ehkä VNC) voi korjaantua itse; käynnistys omistajan sanalla. [P-261207-19] [P-261207-20]
+15. Näyttö on iltaisin pois (omistaja sammuttaa sen lähtiessään töistä): yksikään tarkistus, mittaus tai kuva-ajo ei saa vaatia kytkettyä näyttöä, eikä näyttöä pyydetä omistajalta. [P-261214-16] (S-54)
 
 EI VIKA:
 - Tilan nopea pudotus voi olla swap.
