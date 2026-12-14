@@ -30,7 +30,6 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - prosessi | ipad-tarkistus-vahti.zsh | JU | iPad-tarkistus linkin 224.N jälkeen (KK:N PÄÄTÖS 16.43, P-261124-23)
 
 ## PT:n Monitorit (/Users/Shared/Claude/hooks/)
-- prosessi | odottajat-vahti.py | PT | odottajavahti 30 min
 - prosessi | codex-posti-vahti.sh | PT | Codex-posti 30 min
 
 ## Postivahdin vahdit

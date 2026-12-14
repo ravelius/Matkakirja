@@ -385,6 +385,8 @@ VIAT = f"{KUNTO}/viat.tsv"
 KOOSTE = f"{KUNTO}/kooste.tsv"
 POSTI_TILA = f"{KUNTO}/posti-tila.json"
 KIINTIO = f"{KUNTO}/kiintio.json"
+UNITY_SEIS = "/Users/Shared/Claude/julkaisija-tyokalut/UNITY-SEIS.paalla"   # P-261214-1
+UNITY_VAHDIT = ("fi.matkakirja.junaportti", "ipad-tarkistus-vahti.zsh")    # Unity-junan vahdit; seis UNITY_SEIS:n ollessa päällä
 VIESTIRAJA = f"{KUNTO}/viestiraja.log"
 SESSIOT = os.path.expanduser("~/.claude/sessions")
 JUNA_LOG = "/Users/Shared/Claude/proto-3d/lokit/kaannospalvelu/juna.log"
@@ -643,9 +645,9 @@ def lista_tarkistukset(rivit, ses, loki, lukko, nyt_l, hetki):
     ehd = tyon_alla + [j[0] for j in jonot.values() if j]
     l10 = [x for x in ehd if x.get("karki") and not str(x.get("omistajalle") or "").strip()]
     out.append(T("L10", "Kärkirivi ilman omistajalle-tekstiä", "keltainen" if l10 else "vihreä", len(l10), ota(l10, 2), ["KK"]))
-    # L11 tila ja vaihe ristiriidassa
-    l11 = [x for x in rivit if (x.get("tila") in ("tehty", "valmis") and x.get("omistaja_vaihe") in ("kesken", "ei aloitettu"))
-           or (x.get("tila") == "jonossa" and x.get("omistaja_vaihe") == "valmis")]
+    # L11 tila ja vaihe ristiriidassa. Asennussivu ei lue vaiheita kesken / ei aloitettu (JU 22.11., tyo-osio.py), joten
+    # suljetun rivin vanha kesken-vaihe ei ole vika (P-261214-17); vain jonossa oleva rivi, joka näkyy omistajalle valmiina.
+    l11 = [x for x in rivit if x.get("tila") == "jonossa" and x.get("omistaja_vaihe") == "valmis"]
     out.append(T("L11", "Tila ja vaihe ristiriidassa", "punainen" if l11 else "vihreä", len(l11), ota(l11, 2), ["PT"]))
     # L12 sivun työosio vanhempi kuin työlista yli 3 min
     ms, mt = _mtime(SIVU), _mtime(TYOLISTA)
@@ -693,7 +695,8 @@ def talo_tarkistukset(rivit, ses, loki, lukko, nyt_l, hetki, ladatut, edellinen)
     JUNA_AGENTIT = ("fi.matkakirja.juna", "fi.matkakirja.juna-vahti")
     puuttuu = [a for a in JUNA_AGENTIT if a not in agentit]
     # tauko: juna.login viimeisin rivi "tauko …" tai agentti palauttaa 78 (EX_CONFIG); tauolla agentin puuttuminen ei ole vika
-    tauko = (viim is not None and "tauko" in viim.lower()) or agentit.get("fi.matkakirja.juna", ("", ""))[1] == "78"
+    tauko = (viim is not None and "tauko" in viim.lower()) or agentit.get("fi.matkakirja.juna", ("", ""))[1] == "78" \
+        or os.path.exists(UNITY_SEIS)   # P-261214-1: vanha Unity-peli seis, juna ja sen vahdit pysäytetty tarkoituksella
     if tauko:
         tila = "ladattu" if not puuttuu else "ei ladattuna: " + ", ".join(puuttuu)
         out.append(T("K1", "Junan kulku", "vihreä", "tauolla", f"juna pysyvällä tauolla (launchd {tila}); ei mitata",
@@ -749,7 +752,7 @@ def talo_tarkistukset(rivit, ses, loki, lukko, nyt_l, hetki, ladatut, edellinen)
     teksti = git("show", "origin/main:tools/kunto/VAHDIT.md")
     puuttuu = vahdit_puuttuu(teksti, ladatut)
     if puuttuu is not None and tauko:  # tauolla olevan junan agentit eivät ole puuttuvia vahteja
-        puuttuu = [p for p in puuttuu if p.split(":", 1)[1] not in JUNA_AGENTIT]
+        puuttuu = [p for p in puuttuu if p.split(":", 1)[1] not in JUNA_AGENTIT + UNITY_VAHDIT]
     if puuttuu is None:
         out.append(T("K5", "Vahdit", "ei mitattu", None, "VAHDIT.md puuttuu", ["PT", "JU"]))
     else:
@@ -790,7 +793,8 @@ def talo_tarkistukset(rivit, ses, loki, lukko, nyt_l, hetki, ladatut, edellinen)
         out.append(T("K6", "Postivahti", "ei mitattu", None, "kiintio.json puuttuu (Postivahti-1)", ["PT"]))
     else:
         ika = round((hetki - mk) / 60)
-        out.append(T("K6", "Postivahti", "punainen" if ika > 30 else "vihreä", ika, f"kirjaus {ika} min sitten", ["PT"]))
+        # Postivahdin herätys 3000 s (P-261207-37) → raja 60 min (ennen 30 min: punainen joka herätysvälillä, P-261214-17)
+        out.append(T("K6", "Postivahti", "punainen" if ika > 60 else "vihreä", ika, f"kirjaus {ika} min sitten", ["PT"]))
 
     # K7 Kirjuri: päivän tapahtumaloki uudempi kuin poyta.md yli 30 min
     ml, mp = _mtime(f"{KK_ARKISTO}/tapahtumat-{nyt_l:%Y%m%d}.tsv"), _mtime(POYTA)
