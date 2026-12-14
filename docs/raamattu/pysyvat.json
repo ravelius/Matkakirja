@@ -1475,6 +1475,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-54",
+   "nimi": "Macin näyttö iltaisin pois",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "14.12.2026",
+     "klo": "23.31",
+     "lahde": "P-261214-16",
+     "sanat": "Sammutan näytön aina kun lähden pois viiden jälkeen töistä",
+     "sha": "ecd7e797ce29a40e",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-14T21:31:17.524Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
