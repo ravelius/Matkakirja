@@ -341,7 +341,12 @@ export const SKEEMAVERSIO = 'matkakirja-vienti/1';
  *        (js/packs/hintatasot.js; maa ilman riviä = keski), pelialue = true | false (tools/vienti/pelialue.json: mantereet ja
  *        saumakaupungit, nyt europe + istanbul). Uusi peli (swift Lautadata) lukee kentät; vanhat buildit ohittavat ne (luku nimellä).
  */
-export const SKEEMAVERSIO_TARKKA = '1.78';
+/*
+ *   1.79 kokoelma kysyjat (LAV 15.12.2026, kansio 20261215-kyselyn-aineisto-paketista-pelin-tilaan-lav): tietovisan kysyjät
+ *        js/game.js ASKERS lähteen järjestyksessä (id, tyyppi = kaupungit.tyyppi tai null = yleinen, teksti). Uusi peli (swift)
+ *        lukee kokoelman; vanhat buildit eivät pyydä sitä (kokoelma haetaan nimellä).
+ */
+export const SKEEMAVERSIO_TARKKA = '1.79';
 
 /*
  * Moduulit, joiden pikkukuva-kentät viedään ämpäriosoitteina (skeema 1.49). Muu moduulisisältö on sellaisenaan;

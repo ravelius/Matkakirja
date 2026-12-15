@@ -676,6 +676,25 @@ function aaniKokoelma(ns, hae) {
 }
 
 /*
+ * KYSYJÄT (skeema 1.79, LAV 15.12.2026, kansio 20261215-kyselyn-aineisto-paketista-pelin-tilaan-lav): tietovisan kehyksen
+ * kysyjät js/game.js:n ASKERS-taulukosta lähteen järjestyksessä. Alkio = id (<ryhmä>:<indeksi>), tyyppi (kaupungin tyyppi =
+ * kaupungit.tyyppi; null = yleinen, kaikille tyypeille) ja teksti. Kysyjäindeksi pelissä: tyypin kysyjät ja sitten yleiset.
+ */
+export const YLEISET_KYSYJAT = 'yleinen';
+export function kysyjaKokoelma(hae) {
+  const { ASKERS } = hae('js/game.js');
+  const rivit = [];
+  for (const [ryhma, tekstit] of Object.entries(ASKERS)) {
+    tekstit.forEach((teksti, i) => rivit.push({ id: `${ryhma}:${i}`, tyyppi: ryhma === YLEISET_KYSYJAT ? null : ryhma, teksti }));
+  }
+  return taulukko('js/game.js#ASKERS',
+    'Tietovisan kysyjät lähteen järjestyksessä (skeema 1.79): id = <ryhmä>:<indeksi>, tyyppi = kaupungin tyyppi '
+      + '(kaupungit.tyyppi; null = yleinen, kaikille tyypeille), teksti = kehys kaupungin nimen perässä. Kysyjäindeksi: '
+      + 'kaupungin tyypin kysyjät lähteen järjestyksessä ja sitten yleiset.',
+    {}, rivit);
+}
+
+/*
  * KUVA- JA LIPPUKYSYMYKSET, PULMIEN AINEISTO (skeema 1.9, Pelikoodarin
  * tarve 23.9.2026). Järjestys on pelin järjestys, koska arvonta riippuu
  * siitä: kuvakysymykset laudan cities-järjestyksessä (js/ui.js
@@ -1095,6 +1114,7 @@ export function kokoaKokoelmat(nimiavaruudet, { media = [] } = {}) {
     aanitaulut: aaniKokoelma(ns, hae),
     radiot: radioKokoelma(hae),
     ...kysymyskuvaKokoelmat(ns, hae),
+    kysyjat: kysyjaKokoelma(hae),
     luennat: luentoKokoelma(hae),
     livianpuhe: livianPuheKokoelma(hae),
     livianrepliikit: livianRepliikkiKokoelma(hae, kaupunkiIdt),
