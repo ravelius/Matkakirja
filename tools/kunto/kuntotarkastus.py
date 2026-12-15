@@ -164,7 +164,7 @@ def mittaa(a):
     for x in rivit:
         if x.get("tila") in ("työn alla", "jonossa"):
             r = TEKIJA.get(x.get("tekija"), x.get("tekija"))
-            t = dt.datetime.fromtimestamp(x.get("ts", 0) / 1000, dt.timezone.utc)
+            t = dt.datetime.fromtimestamp(_num(x.get("ts"), 0) / 1000, dt.timezone.utc)
             aktiiviset[r] = min(aktiiviset.get(r, t), t)
     pisin, kuka = 0, "-"
     for r, tt in ses.items():
@@ -222,7 +222,7 @@ def mittaa(a):
 
     # 7 TULOS
     versiot = [p for p in glob.glob(f"{LINKKI}/*.aika") if os.path.getmtime(p) >= alku.timestamp()]
-    valmiit = [x for x in rivit if x.get("tila") in ("valmis", "tehty") and x.get("ts", 0) / 1000 >= alku.timestamp()]
+    valmiit = [x for x in rivit if x.get("tila") in ("valmis", "tehty") and _num(x.get("ts"), 0) / 1000 >= alku.timestamp()]
     pariisi = [x for x in rivit if "Pariisi" in x.get("otsikko", "") and x.get("tila") not in ("valmis", "tehty")]
     L["7 linkkiin versioita"] = (len(versiot), None, "")
     L["7 suljettuja rivejä"] = (len(valmiit), None, "")
@@ -232,9 +232,9 @@ def mittaa(a):
     #   korttien koko ja 24 h:n muutokset näkyvät kohdassa 13 (kirjaa tila).
 
     # 9 VANHAT RIVIT
-    vanhat = [x for x in rivit if x.get("tila") == "työn alla" and nyt.timestamp() - x.get("ts", 0) / 1000 > 6 * 3600]
+    vanhat = [x for x in rivit if x.get("tila") == "työn alla" and nyt.timestamp() - _num(x.get("ts"), 0) / 1000 > 6 * 3600]
     omistaja = [x for x in rivit if x.get("tila") == "odottaa" and re.match(r"\s*SINÄ", (x.get("lisa") or "") + (x.get("teksti") or ""))
-                and nyt.timestamp() - x.get("ts", 0) / 1000 > 86400]
+                and nyt.timestamp() - _num(x.get("ts"), 0) / 1000 > 86400]
     L["9 työn alla yli 6 h"] = (len(vanhat), 0, ", ".join(x["otsikko"][:30] for x in vanhat[:3]))
     L["9 omistajaa odottaa yli 1 vrk"] = (len(omistaja), 0, ", ".join(x["otsikko"][:30] for x in omistaja[:3]))
 
