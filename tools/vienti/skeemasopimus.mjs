@@ -80,6 +80,8 @@ export const VAATIMUKSET = {
   '1.77': ['monumentit.aanikansio'],
   // 1.78 (LAV 14.12.2026): kaupungin päiväkulun porras ja pelialue (tools/vienti/pelialue.json).
   '1.78': ['kaupungit.hintataso', 'kaupungit.pelialue'],
+  // 1.79 (LAV 15.12.2026): tietovisan kysyjät (js/game.js ASKERS).
+  '1.79': ['kokoelma:kysyjat'],
   '1.9': ['kokoelma:kuvakysymykset', 'kokoelma:lippumaat', 'kokoelma:pulmaaineisto', 'kokoelma:luennat',
     'kokoelma:livianpuhe', 'kokoelma:maat', 'manifest.offline'],
   '1.10': ['kokoelma:karttamerkit', 'kokoelma:karttavalot', 'kokoelma:maastonimet', 'kokoelma:maarajat',
