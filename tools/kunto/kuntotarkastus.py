@@ -32,7 +32,6 @@ HIST = os.environ.get("KUNTO_HISTORIA") or "/Users/Shared/Claude/_kunto/historia
 TYOLISTA = f"{REPO}/scratchpad/asemataulu/data/talo/tyolista.json"
 MEMORY = f"{PROJ}/-Users-Shared-Claude-Matkakirja-fable/memory/MEMORY.md"
 KK_ALOITUS = f"{REPO}/scratchpad/keskustelukanava/aloitus.md"
-KK_JARJ = f"{REPO}/scratchpad/keskustelukanava/jarjestys.md"
 KK_ARKISTO = f"{REPO}/scratchpad/keskustelukanava/arkisto"
 JU = "/Users/Shared/Claude/julkaisija-tyokalut"
 MACLOKI = f"{JU}/jono-20261103-ilta.txt"
@@ -147,6 +146,34 @@ def macloki(nyt):
     return out
 
 
+JONOT_PY = os.environ.get("KUNTO_JONOT", "/Users/Shared/Claude/julkaisija-tyokalut/tyolista-nyt.py")
+JONOT_TILA = os.environ.get("KUNTO_JONOT_TILA", "/Users/Shared/Claude/_kunto/jonot-erot-paiva.txt")
+KK_RIVI = os.environ.get("KUNTO_KK_RIVI", "/Users/Shared/Claude/julkaisija-tyokalut/kk-rivi.zsh")
+
+
+def jonot_erot(paiva, laheta=True):
+    """JU 7.12.2026 (P-261207-56; tehtävä 20261207-kahden-tyon-saanto-tarkistukseksi-ju M9): työlista vs tehtäväkansiot
+    (tyolista-nyt.py jonot --erot). Erot > 0 → enintään yksi rivi KK:lle päivässä (tila JONOT_TILA). → (erot | None, tiedosto)."""
+    ulos = os.path.join(os.path.dirname(JONOT_TILA), f"jonot-erot-{paiva}.tsv")
+    try:
+        r = subprocess.run(["python3", "-I", JONOT_PY, "jonot", "--erot", "--json", "--ulos", ulos], capture_output=True, text=True, timeout=120)
+        n = int(json.loads(r.stdout.strip().splitlines()[-1]).get("erot", 0))
+    except (OSError, subprocess.SubprocessError, ValueError, IndexError):
+        return None, ""
+    if n and laheta:
+        try:
+            vanha = open(JONOT_TILA, encoding="utf-8").read().strip()
+        except OSError:
+            vanha = ""
+        if vanha != paiva:
+            subprocess.run(["zsh", KK_RIVI, "JU", "ILMOITUS", f"JONOT EROT {n}: työlista ja tehtäväkansiot eroavat → {ulos} "
+                            "(tyolista-nyt.py jonot --erot; korjaus KK:n hyväksynnällä: jonot --korjaa <tiedosto>) [P-261207-56]"],
+                           capture_output=True, text=True, timeout=60)
+            with open(JONOT_TILA, "w", encoding="utf-8") as f:
+                f.write(paiva + "\n")
+    return n, ulos
+
+
 def mittaa(a):
     nyt_l = dt.datetime.now()
     nyt = dt.datetime.now(dt.timezone.utc)
@@ -194,7 +221,8 @@ def mittaa(a):
     yli = sorted(f"{k} {v}" for k, v in kokot.items() if v and v > 8)
     L["2 aloitus yli 8 kt"] = (len(yli), 0, ", ".join(yli[:4]))
     L["2 KK aloitus.md kt"] = (koko_kt(KK_ALOITUS), 15, "")
-    L["2 KK jarjestys.md kt"] = (koko_kt(KK_JARJ), 6, "")
+    jn, jf = jonot_erot(nyt_l.strftime("%Y-%m-%d"), laheta=bool(getattr(a, "kirjaa", False)))   # JU 7.12. (P-261207-56): ennen jarjestys.md:n koko
+    L["2 jonot erot"] = (jn, 0, jf)
     L["2 MEMORY.md kt"] = (koko_kt(MEMORY), 10, "")
     L["2 KK muisti aloituksen jälkeen %"] = (kk_aloitusmuisti(ses.get("KK", []), alku), 10, "20. mallikutsu")
 
