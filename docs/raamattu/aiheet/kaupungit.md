@@ -19,6 +19,7 @@ SÄÄNNÖT:
 21. Muiden projektien opit SUUNNITTELULLE, ei kärki: sujuvuus, sitten sillat. [P-261202-7][P-261202-49] Wienin ja Amsterdamin sillat Pariisin tapaan vuorollaan [P-261207-4] Kadut K2–K4 hidastuksen jälkeen [P-261204-40]
 23. Talo-osat kuvista, kaikki kerrokset: tyylikausi, yleisyys, värit kirjastoon, pienet palat [P-261209-32]
 24. Uuden pelin puut tehdään uudestaan kerralla: laji paikan mukaan, piirtotapa tutkitaan ensin [P-261215-7]
+25. Talon tarkkuusportaat samasta talosta; porras vaihtuu kun ruutuvirhe ≤ 1 px [P-261215-15]
 
 EI VIKA:
 - Natiivin kaupunkikortin pieni herokuva.
