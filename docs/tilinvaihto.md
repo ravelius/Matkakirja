@@ -34,6 +34,11 @@ Lyhenteet: S = /Users/Shared/Claude, F = S/Matkakirja-fable/scratchpad. "Vain Ma
    - jos sallinnat puuttuvat (kohta 6): `bash /Users/Shared/Claude/Matkakirja-fable/tools/tyotavat/palauta-sallinnat.sh`.
 3. Kirjaa tili: raja 98 % joka tilillä, samireivinen@gmail.com 85 % ellei omistaja toisin sano (S-40, P-261201-19; tilitaulukko siirtoprompti.md). Kirjaus lokiin
    (`node tools/raamattu-kirjaa.mjs "TILINVAIHTO …"`) ja F/asemataulu/osoitteet.md:n taulukkoon; Postivahdille, kun se on luotu.
+4. NOLLAUSAJAT [KK 13.12.2026 22.40]: kirjaa joka tilinvaihdossa kohdetilin viikkokiintiön nollausaika (get_usage) tähän listaan ja siirtoprompti.md:n A-osaan.
+   - samireivinen@gmail.com (päätili, f04011ee): ma klo 09.00 (viimeksi 14.12.2026 09.00; kirjattu 13.12. 23.1x, 93 %).
+   - sami.reivinen@vvi.fi (ddaee6a2): ma klo 03.00 (seuraava 21.12.2026; kirjattu 14.12. 03.1x, 0 %; käytetty 98 %:iin 15.12. 21.44, vaihto → samireivinen@me.com [P-261215-8]).
+   - samireivinen@me.com (3b47af34): ma klo 17.00 (seuraava 21.12.2026; kirjattu 15.12. 21.5x, 0 %; PT local_42a8adcc).
+   - muut tilit: ei vielä kirjattu.
 
 ## 0.5 Ajastukset ensin (omistaja 7.11.2026 klo 17.48; omistaja 23.11.2026 klo 17.21, KK:N PÄÄTÖS 17.21, P-261123-62)
 Ennen roolisessioita uudella tilillä: `mcp__scheduled-tasks__list_scheduled_tasks`. Kaikki KOLME ajastusta tarkistetaan ja puuttuva
