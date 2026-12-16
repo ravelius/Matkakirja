@@ -81,3 +81,4 @@
 | Kaupungin napautus ei jäädy esilämmitykseen | PÄÄLLÄ | Kartalla esilämmityserä vain latausruudun alla ja vuorolla, pallon lataus 0,25 s välein vuorolla; Varjostinesilammitys.cs | – | 796c2ca5d2 | NS | latausvuoro |
 | Musiikki ja introkuvat sulavasti | PÄÄLLÄ | autojen ja veneiden mallit latausvuoron askelina, yksi malli ruudussa (KartanElama.Autot.verkko, KartanElama.Laatat.verkot; AutoVerkkoVuoro.cs); jatkaa NS:n riviä | – | 1e09dc2b22 | KS | latausvuoro |
 | Lento jatkuu introkuvien jälkeen ilman pysähdyksiä | PÄÄLLÄ | DynaaminenPiirtokoko: kohteet kerran täyteen kokoon, koko dynaamisena skaalana | – | df11c4def7 | PK | piirtokoko |
+| Saapumisen valmis vaatii saapumisalueen talot muistissa korkeudesta riippumatta; ohitus vain ilman taloja tai muistipaineessa, syy lokissa | PÄÄLLÄ | KaupunkiSyntyPaatos.TalotOhitus, SeurantaLataa | ei kytkintä | 5b0485003b | NS | muistipito |
