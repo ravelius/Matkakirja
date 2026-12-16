@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Kulutusvahti (omistaja 16.12.2026, P-261216-2, S-55). Ei riipu Claude-tilistä. Asennus: cp ~/Library/LaunchAgents/ ja launchctl bootstrap gui/$(id -u) <polku>. -->
+<plist version="1.0">
+<dict>
+	<key>Label</key><string>fi.matkakirja.kulutusvahti</string>
+	<key>ProgramArguments</key>
+	<array><string>/usr/bin/python3</string><string>-I</string><string>/Users/Shared/Claude/julkaisija-tyokalut/kulutusvahti.py</string></array>
+	<key>StartCalendarInterval</key>
+	<array>
+		<dict><key>Hour</key><integer>1</integer><key>Minute</key><integer>40</integer></dict>
+		<dict><key>Hour</key><integer>7</integer><key>Minute</key><integer>40</integer></dict>
+		<dict><key>Hour</key><integer>13</integer><key>Minute</key><integer>40</integer></dict>
+		<dict><key>Hour</key><integer>19</integer><key>Minute</key><integer>40</integer></dict>
+	</array>
+	<key>StandardOutPath</key><string>/Users/Shared/Claude/julkaisija-tyokalut/kulutusvahti.log</string>
+	<key>StandardErrorPath</key><string>/Users/Shared/Claude/julkaisija-tyokalut/kulutusvahti.log</string>
+</dict>
+</plist>

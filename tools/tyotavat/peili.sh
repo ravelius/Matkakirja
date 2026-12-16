@@ -25,6 +25,9 @@ PARIT=(
   "$S/Matkakirja-fable/.claude/settings.local.json|$KOHDE/settings.local.json.malli"
   "$S/proto-3d/tyokalut/natiiviseppa-skriptit/unity-julkaisut.py|$KOHDE/unity-julkaisut.py"
   "$F/asemataulu/osoitteet.md|$ASEMA/osoitteet.md"
+  # Kulutusvahti (OMISTAJAN PÄÄTÖS 16.12.2026 08.28, P-261216-2 / S-55; KK 08.35): säilyy tilinvaihdon yli
+  "$J/kulutusvahti.py|$KOHDE/julkaisija/kulutusvahti.py"
+  "$HOME/Library/LaunchAgents/fi.matkakirja.kulutusvahti.plist|$KOHDE/fi.matkakirja.kulutusvahti.plist"
 )
 # ASEMATAULUN KOODI JA OHJE EIVÄT OLE PEILISSÄ (omistaja 19.10.2026 klo 19.51, docs/moduulit/asemataulu.md luku 1): totuus on
 # repossa tools/asemataulu/, ja työkansion kopiot syntyvät komennolla python3 -I tools/asemataulu/asemataulu.py.

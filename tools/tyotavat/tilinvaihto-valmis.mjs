@@ -15,6 +15,7 @@
  *     kotikansioiden juuren .md-tiedostoihin eikä ~/.claude/CLAUDE.md:hen;
  *  5) Asemataulu: työkansion kopiot = main ja tarkistin läpi (python3 -I tools/asemataulu/asemataulu.py --tarkista;
  *     docs/moduulit/asemataulu.md luku 2).
+ *  5b) Kulutusvahti: python3 -I T/kulutusvahti.py --tila → paluuarvo 0 (P-261216-2).
  *  6) Ajojonon portti: PORTTI-lokissa tämän päivän "PORTTI OK <p.k.vvvv klo>" -rivi (JU:n portti-testi.zsh;
  *     omistaja 16.11.2026 klo 13.25, P-261116-14, kortti laitteet-ja-simulaattorit 12) ja "JUNASANA-PORTTI OK"
  *     (junasana.zsh; omistaja 13.43, P-261116-16, kortti juna-ja-julkaisu 2).
@@ -113,6 +114,13 @@ for (const polku of tarkistettavat) {
 const at = spawnSync('python3', ['-I', join(REPO, 'tools/asemataulu/asemataulu.py'), '--tarkista'], { encoding: 'utf8' });
 if (at.status !== 0) huom(`Asemataulu ei valmis (python3 -I tools/asemataulu/asemataulu.py):\n${(at.stdout || '').split('\n').filter((r) => /^(PUUTE|VIRHE)/.test(r)).join('\n')}`);
 else console.log('Asemataulu: kopiot = main, tarkistin läpi.');
+
+// 5b) Kulutusvahti (OMISTAJAN PÄÄTÖS 16.12.2026 08.28, P-261216-2 / S-55: tarkistus säilyy tilinvaihdon yli; KK 08.35)
+{
+  const kv = spawnSync('python3', ['-I', '/Users/Shared/Claude/julkaisija-tyokalut/kulutusvahti.py', '--tila'], { encoding: 'utf8' });
+  if (kv.status !== 0) huom(`Kulutusvahti ei kunnossa: python3 -I T/kulutusvahti.py --tila → paluuarvo ${kv.status} (odotettu 0)`);
+  else console.log('Kulutusvahti: --tila paluuarvo 0.');
+}
 
 // 6) Ajojonon ja junasanan portti: vain tieto, EI ehto (omistaja 16.11.2026 klo 15.01, KK 15.02: tarkistukset eivät hidasta; ajetaan yöllä)
 const PORTTI_LOKI = process.env.PORTTI_LOKI || '/Users/Shared/Claude/julkaisija-tyokalut/portti-ok.log';
