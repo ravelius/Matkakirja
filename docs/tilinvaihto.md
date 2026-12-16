@@ -159,6 +159,7 @@ aloitusviestissään. Tarkistus: PT `list_events` jokaiselle silmukkaroolille tu
   kaksi actions.runner-agenttia (plistit ~/Library/LaunchAgents).
 - `pgrep -fl vahti.zsh`: Julkaisijan vahdit (käynnistys yllä).
 - `bash tools/tyotavat/peili.sh --tarkista`: Mac-ohjeet ja peili samat.
+- `python3 -I /Users/Shared/Claude/julkaisija-tyokalut/kulutusvahti.py --tila` → paluuarvo 0; `launchctl list | grep fi.matkakirja.kulutusvahti` (ajot 01.40, 07.40, 13.40, 19.40). Kulutusvahti säilyy tilinvaihdon yli [OMISTAJAN PÄÄTÖS 16.12. 08.28, P-261216-2].
 - `bash tools/tarkista-tyotilat.sh`.
 
 ## 7.5 Tarkistus ennen kuin työ jatkuu (omistaja 31.10.2026 klo 22.06, kortti "Kyllä")
