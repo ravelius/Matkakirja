@@ -1497,6 +1497,29 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-55",
+   "nimi": "Kulutuksen hukka tarkistetaan",
+   "roolit": [
+    "KK",
+    "PT"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "16.12.2026",
+     "klo": "08.28",
+     "lahde": "P-261216-2",
+     "sanat": "Tee kaikki 3 ja tästä pitää olla sinulla myös jonkunlainen tarkistus päällä. Saat päättää itse kuinka monta kertaa vuorokaudessa vai onko se vain kerran, mutta on tärkeää, että tarkistat, että tällaisia todella suuria hukkakäyttöjä ei pääse jatkossa tapahtumaan. Ja tämä tarkistus on tärkeää, että se säilyy päällä myös tilinvaihdon yli.",
+     "sha": "36dbad70ed2f7fa8",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-16T06:28:15.757Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
