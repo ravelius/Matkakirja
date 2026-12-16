@@ -17,7 +17,7 @@ SÄÄNNÖT:
 12. Lisäosat apuna, Raamattu voittaa. Unity-komentorivi vain NS:n kautta; uudet lisäosat ja pilvisessiot vain omistajan luvalla. [R-7.13]
 13. Tilauksen käyttö ei ole ostamista. Generointiluvat: omistajan-kanssa ja grafiikan-tuotanto. [R-12.24]
 14. Omistajan pyytämien korjausten julkaisuun asti 90 % ei pysäytä työtä eikä vaihda tiliä, sitten raja palaa. [P-261119-34]
-15. Kulutus on lähinnä uudelleenlukua: rajattu tuloste, lyhyt pohja, haku Sonnetilla; turhat taidot ja liittimet pois. [P-261202-18] [P-261202-19] [P-261202-20] Herätys yksitellen, tasainen tahti [P-261208-3] [P-261214-4]; yli rajan työssä NS, VS, LAV; alle PK heti, sitten KS; niiden joutilaisuus ei hälytä. [P-261208-38]
+15. Säästö: rajattu tuloste, lyhyt pohja, haku Sonnetilla; turhat taidot ja liittimet pois. [P-261202-18] [P-261202-19] [P-261202-20] Herätys yksitellen [P-261208-3]. Kulutusvahti (4 x vrk) vie hukat KK:lle; SUUNNITTELU vain uuteen ja vaikeaan, rutiini Sonnetilla. [P-261216-2] [P-261214-4] [P-261208-38]
 
 EI VIKA:
 - Täysi työtahti viikon lopulla.
