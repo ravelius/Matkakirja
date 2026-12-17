@@ -53,3 +53,27 @@ test('kirjaa paatos: numero = päivän suurin + 1, varattu numero hylätään', 
   assert.match(r2.stderr, /HYLÄTTY: P-261122-5 on jo tiedostossa paatokset\/2026-11\/22\.md/);
   assert.equal(readFileSync(loki, 'utf8'), ennen);
 });
+
+// Viiteportti (PT 17.12.2026, S-17): kortti, joka viittaa puuttuvaan docs/-tiedostoon, hylätään ovella eikä vasta mainin testeissä.
+test('kirjaa kortti: kuollut docs/-viite hylätään, olemassa oleva menee läpi', async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync, copyFileSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const T = mkdtempSync(join(tmpdir(), 'kirjaa-viite-'));
+  const g = (...a) => spawnSync('git', ['-C', T, ...a], { encoding: 'utf8' });
+  g('init', '-q'); g('config', 'user.email', 'koe@example.invalid'); g('config', 'user.name', 'koe');
+  mkdirSync(join(T, 'docs/raamattu'), { recursive: true });
+  copyFileSync('docs/raamattu/aiheet.json', join(T, 'docs/raamattu/aiheet.json'));
+  writeFileSync(join(T, 'docs/ON.md'), 'on\n');
+  g('add', '-A'); g('commit', '-qm', 'alku');
+  const kortti = (teksti) => {
+    const f = join(T, 'uusi.txt'); writeFileSync(f, teksti);
+    return spawnSync('node', [join(process.cwd(), 'tools/kirjaa.mjs'), 'kortti', 'KIRJASTOT-PELI', f, '--ei-commit'],
+      { env: { ...process.env, KIRJAA_JUURI: T, KIRJAA_LUKULOKI: join(T, 'lukuloki.tsv') }, encoding: 'utf8' });
+  };
+  const huono = kortti('| osa | ohje docs/PUUTTUU.md 12 |\n');
+  assert.equal(huono.status, 1, huono.stdout + huono.stderr);
+  assert.match(huono.stdout, /VIITE: docs\/PUUTTUU\.md ei ole tässä repossa/);
+  const hyva = kortti('| osa | ohje docs/ON.md 12 |\n');
+  assert.equal(hyva.status, 0, hyva.stdout + hyva.stderr);
+});
