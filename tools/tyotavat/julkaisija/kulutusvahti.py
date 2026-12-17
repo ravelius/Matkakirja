@@ -22,11 +22,12 @@ RAP = os.environ.get("KV_RAPORTTI", T + "/kulutusvahti-raportti.md")
 ROOLIT = {"3d-selvittaja": "NS", "pelikoodari": "PK", "karttaseppa": "KS", "linssiseppa-2": "VS", "natiivi-ui": "NUI",
           "linnanrakentaja": "LAV", "julkaisija": "JU", "nahtavyysrakentaja": "NR", "asemataulu": "SUUNNITTELU",
           "posti": "POSTIVAHTI", "aanittaja": "ÄÄ", "chat": "CHAT", "sisaltokirjuri": "SK"}
+TEKIJAT = ("NS", "PK", "KS", "VS", "NUI", "LAV", "JU", "NR", "ÄÄ", "SK")   # työn tekijät (nousu: summa vs. muiden tekijöiden mediaani)
 # Rajat. Suhteelliset vertaavat roolin omaan 7 vrk:n mediaaniin, kiinteät pätevät aina.
 R = dict(nousu=1.6, nousu_min=12.0,      # rooli kuluttaa yli 1,6 x tavallisensa ja yli 12 M
          fable=70.0,                     # Fable yhteensä 24 h (16.12. mitattu noin 97 M ennen muutoksia)
          tiedosto_lukuja=8, tiedosto_merkkia=300_000,   # sama tiedosto Readilla kerta toisensa jälkeen
-         heratykset=150, heratys_m=8.0,  # taustaherätyksiä roolilla 24 h ja niiden hinta
+         heratykset=130, heratys_m=8.0,  # taustaherätyksiä roolilla 24 h ja niiden hinta (KK 17.12. 02.1x: Postivahti ≤ 130/vrk)
          konteksti=220_000, konteksti_m=10.0,           # keskimääräinen konteksti kutsua kohti
          tulosteet=5_000_000,            # työkalujen tulosteet merkkeinä roolilla 24 h
          aloitus_kutsuja=10, aloitus_osuus=0.30, aloitus_n=8)   # keskustelun 10 ensimmäistä kutsua: osuus roolista, keskusteluja
@@ -144,11 +145,22 @@ def loydokset(roolit, fable, luvut, tulos, her, hist, nyt):
     f = lambda x: f"{x:.1f}".replace(".", ",")
     if fable > R["fable"]:
         L.append(("Fable yhteensä", fable - R["fable"], f"Fable yhteensä {f(fable)} M/vrk, raja {R['fable']:.0f}"))
+    # KK 17.12. 02 (katsaus, kohta 2): tekijän nousu = rooli + sen apulaiset yhteensä verrattuna MUIDEN tekijöiden saman
+    # vuorokauden summien mediaaniin (NS 14 + apulaiset 57 = 71 M oli samaa luokkaa kuin KS 63: turha hälytys).
+    # Muut (JOHTAJA, PT, POSTIVAHTI, CHAT ...) verrataan kuten ennen omaan 7 vrk:n mediaaniin.
+    summa = {r: roolit.get(r, {}).get("m", 0) + roolit.get(r + " apulaiset", {}).get("m", 0) for r in TEKIJAT}
+    for r in TEKIJAT:
+        muut = [s for q, s in summa.items() if q != r and s > 1]
+        med = statistics.median(muut) if len(muut) >= 3 else 0
+        if med and summa[r] > R["nousu_min"] and summa[r] > R["nousu"] * med:
+            oma, ap = roolit.get(r, {}).get("m", 0), roolit.get(r + " apulaiset", {}).get("m", 0)
+            L.append((f"{r} nousu", summa[r] - med, f"{r} {f(summa[r])} M/vrk (itse {f(oma)} + apulaiset {f(ap)}), muiden tekijöiden mediaani {f(med)}"))
     for r, x in roolit.items():
-        v = [m for e, m in hist.get(r, []) if nyt - 7.6 * 86400 < e < nyt - 12 * 3600 and m > 1]
-        med = statistics.median(v) if len(v) >= 4 else 0
-        if med and x["m"] > R["nousu_min"] and x["m"] > R["nousu"] * med:
-            L.append((f"{r} nousu", x["m"] - med, f"{r} {f(x['m'])} M/vrk, tavallisesti {f(med)}"))
+        if r.replace(" apulaiset", "") not in TEKIJAT:
+            v = [m for e, m in hist.get(r, []) if nyt - 7.6 * 86400 < e < nyt - 12 * 3600 and m > 1]
+            med = statistics.median(v) if len(v) >= 4 else 0
+            if med and x["m"] > R["nousu_min"] and x["m"] > R["nousu"] * med:
+                L.append((f"{r} nousu", x["m"] - med, f"{r} {f(x['m'])} M/vrk, tavallisesti {f(med)}"))
         n = len(x["alut"])
         if n >= R["aloitus_n"] and x["alku"] > R["aloitus_osuus"] * x["m"] and "apulaiset" not in r:
             L.append((f"{r} aloitukset", x["alku"] / 2, f"{r} {n} aloitusta vie {f(x['alku'])} M ({100*x['alku']/x['m']:.0f} %)"))
