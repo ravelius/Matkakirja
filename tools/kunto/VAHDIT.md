@@ -18,19 +18,27 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - launchagent | fi.matkakirja.pehmeys-aamu | JU | pehmeysvahdin aamuraportti 07.00 (pehmeys-aamu.zsh → raportti-pehmeys-<pvm>.md + jonolokin rivi KK:lle; ei junan ehto, PT 22.11. 22.4x)
 - launchagent | fi.matkakirja.kunto | PT | kuntotarkastus.py --pika 10 min: _kunto/kunto-nyt.json, viat.tsv, kooste.tsv (PT-3; tools/kunto/fi.matkakirja.kunto.plist)
 - launchagent | fi.matkakirja.kunto-paiva | PT | kuntotarkastus.py --kirjaa klo 06.30: päivän luvut historia.csv:hen (PT-3; tools/kunto/fi.matkakirja.kunto-paiva.plist)
+- launchagent | fi.matkakirja.cf-vahti | PT | cf-vahti-paiva.sh --kerran 60 min (hooks; loki _kunto/cf-vahti-launchd.log)
+- launchagent | fi.matkakirja.paivasiivous | PT | simu_yosiivous.py --paiva --aja 60 min (_levy)
+- launchagent | fi.matkakirja.kulutusvahti | PT | kulutusvahti.py: raportti rooleittain, herätykset ≤ 130/vrk (koe kulutusvahti-testi.py)
+- launchagent | fi.matkakirja.sivu-tarkistus | JU | sivu-tarkistus-tunti.zsh 60 min (julkaisija-tyokalut)
+- launchagent | fi.matkakirja.jonovahti | JU | jonovahti.py 15 min (julkaisija-tyokalut)
+- launchagent | fi.matkakirja.testivuoro-valitys | JU | testivuoro-valitys.zsh (julkaisija-tyokalut)
 
 ## Julkaisijan vahdit (/Users/Shared/Claude/julkaisija-tyokalut/)
 - prosessi | lukkovahti.zsh | JU | Macin ajolukko
 - prosessi | ajoportti-vahti.zsh | JU | ajoportti; jono odottanut > 60 min → rivi PT:lle (korvasi jono-ika-vahdin 16.11.)
 - prosessi | jumi-vahti.zsh | JU | jumittuneet ajot (launchagent fi.matkakirja.jumi-vahti)
 
-## PT:n Monitorit (/Users/Shared/Claude/hooks/)
+## PT:n vahdit (pt-herate.zsh käynnistää)
 - prosessi | codex-posti-vahti.sh | PT | Codex-posti 30 min
 
 ## Postivahdin vahdit
 - prosessi | nollausvahti.zsh | Postivahti | nollaukset ja lähetin (uk.py nollausvahti; KIERROS.md)
-- launchd | fi.matkakirja.tyhjavahti (120 s) | PT | roolin sessio tyhjä yli 5 min tai Postivahti nollautunut → HETI-rivi KK:lle (uk.py tyhjavahti --kk; KK 2.12. 16.02); seisovat(): NYT-työ ja idle yli 20 min tai sessio poissa yli 3 min → JATKA roolille (kerran 30 min) + ILMOITUS KK:lle, pois: T/SEISOVAT.pois (KK:N PÄÄTÖS 8.12.); julkaisun käännöksen aikana (linkkijonon LUKITUS → versio sivulla, LOPPU-rivi) ei idle-herätyksiä, poissa-herätys toimii (P-261208-11); ALLE KAKSI ja JOUTILAS (myös jonovahti, jonotaulu tyolista-nyt.py jonot) vain T/TYOSSA.txt:n rooleille, muut hereillä ilman hälytystä (merkki HEREILLÄ); tiedosto puuttuu = kaikki (P-261208-15)
-- prosessi | tyhjavahti.zsh | PT | Monitor PT:n sessiossa, sama PT:lle; Postivahdin oma ALOITA 60 s:ssa, PT lähettää (PT käynnistää aloituksessa)
+- launchagent | fi.matkakirja.tyhjavahti | PT | 120 s: roolin sessio tyhjä yli 5 min tai Postivahti nollautunut → HETI-rivi KK:lle (uk.py tyhjavahti --kk; KK 2.12. 16.02); seisovat(): NYT-työ ja idle yli 20 min tai sessio poissa yli 3 min → JATKA roolille (kerran 30 min) + ILMOITUS KK:lle, pois: T/SEISOVAT.pois (KK:N PÄÄTÖS 8.12.); julkaisun käännöksen aikana (linkkijonon LUKITUS → versio sivulla, LOPPU-rivi) ei idle-herätyksiä, poissa-herätys toimii (P-261208-11); ALLE KAKSI ja JOUTILAS (myös jonovahti, jonotaulu tyolista-nyt.py jonot) vain T/TYOSSA.txt:n rooleille, muut hereillä ilman hälytystä (merkki HEREILLÄ); tiedosto puuttuu = kaikki (P-261208-15)
+- prosessi | pt-herate.zsh | PT | PT:n yhteinen odottaja (P-261216-2): tyhjävahti, codex-posti, kirjaus-automerge, PT-posti (PT käynnistää aloituksessa)
+- prosessi | uk.py tyhjavahti | PT | pt-herate.zsh:n lapsi: tyhjä sessio PT:lle; Postivahdin oma ALOITA 60 s:ssa, PT lähettää
+- tiedosto | /Users/Shared/Claude/luovutukset/tarkastaja-tyokalut/vahti.zsh | TARKASTAJA | Tarkastajan odotus (luovutukset/tarkastaja-tyokalut)
 
 ## Hookit
 - tiedosto | /Users/Shared/Claude/hooks/pt-taulu-muistutus.py | PT | kontekstivahti ja työlistamuistutus (asennettu kopio tools/hooks/:sta)

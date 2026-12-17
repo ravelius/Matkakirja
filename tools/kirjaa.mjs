@@ -190,8 +190,13 @@ function korttienVirkkeet(ohita) {
 }
 
 // --- portti ---
+// Kuollut docs/-viite kaatoi mainin testit yli vuorokaudeksi (tests/dokumentit.test.mjs; PT 17.12.2026, S-17): sama ehto jo ovella.
+const kuolleetViitteet = (teksti) => [...new Set([...teksti.matchAll(/docs\/[\w./-]+\.md/g)].map((m) => m[0]))]
+  .filter((q) => !existsSync(join(JUURI, q)))
+  .map((q) => `VIITE: ${q} ei ole tässä repossa (swift-repon ohje: kirjoita "swift-repon <TIEDOSTO>.md" ilman docs/-polkua)`);
+
 function tarkistaKortti(aihe, teksti) {
-  const viat = [];
+  const viat = kuolleetViitteet(teksti);
   const tavut = Buffer.byteLength(teksti);
   if (tavut > korttiRaja(aihe)) viat.push(`KOKO ${(tavut / 1024).toFixed(1)} kt > raja ${korttiRaja(aihe) / 1024} kt`);
   if (aihe === 'PELISSA-NYT') { viat.push('OVI: käytä komentoa kirjaa pelissa <tiedosto> (rivit korvataan, mitään ei katoa)'); return viat; }
@@ -590,6 +595,7 @@ if (komento === 'hae') {
     const uudet = jasennaPelissa(readFileSync(tiedosto, 'utf8')), p = korttiPolku('PELISSA-NYT'), vanhat = jasennaPelissa(lueOsiot());
     if (![...uudet.osat.values()].flat().length) uudet.viat.push('EI RIVEJÄ');
     if (vanhat.viat.length) uudet.viat.push(`LUETTELO RIKKI: ${vanhat.viat[0]}`);
+    uudet.viat.push(...kuolleetViitteet(readFileSync(argv[1], 'utf8')));
     if (uudet.viat.length) { console.log('HYLÄTTY PELISSA-NYT:'); uudet.viat.forEach((v) => console.log(`  - ${v}`)); process.exit(1); }
     let lisatty = 0, korvattu = 0;
     for (const [o, rivit] of uudet.osat) for (const u of rivit) {
