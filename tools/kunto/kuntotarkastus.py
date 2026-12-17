@@ -193,7 +193,7 @@ def mittaa(a):
         kokot["aloitus " + os.path.basename(p)[:-3]] = koko_kt(p)
     yli = sorted(f"{k} {v}" for k, v in kokot.items() if v and v > 8)
     L["2 aloitus yli 8 kt"] = (len(yli), 0, ", ".join(yli[:4]))
-    L["2 KK aloitus.md kt"] = (koko_kt(KK_ALOITUS), 15, "")
+    L["2 KK aloitus.md kt"] = (koko_kt(KK_ALOITUS), 25, "")  # raja 25 kt (KK 16.12.)
     L["2 KK jarjestys.md kt"] = (koko_kt(KK_JARJ), 6, "")
     L["2 MEMORY.md kt"] = (koko_kt(MEMORY), 10, "")
     L["2 KK muisti aloituksen jälkeen %"] = (kk_aloitusmuisti(ses.get("KK", []), alku), 10, "20. mallikutsu")
@@ -232,16 +232,19 @@ def mittaa(a):
     #   korttien koko ja 24 h:n muutokset näkyvät kohdassa 13 (kirjaa tila).
 
     # 9 VANHAT RIVIT
-    vanhat = [x for x in rivit if x.get("tila") == "työn alla" and nyt.timestamp() - _num(x.get("ts"), 0) / 1000 > 6 * 3600]
+    # raja 24 h (KK 17.12. 06.32); vanhan Unity-pelin rivit eivät kuulu lukuun, kun Unity on seis (P-261214-1)
+    unity_seis = os.path.exists(UNITY_SEIS)
+    vanhat = [x for x in rivit if x.get("tila") == "työn alla" and nyt.timestamp() - _num(x.get("ts"), 0) / 1000 > 24 * 3600
+              and not (unity_seis and re.search(r"unity", (x.get("otsikko") or "") + (x.get("lisa") or ""), re.I))]
     omistaja = [x for x in rivit if x.get("tila") == "odottaa" and re.match(r"\s*SINÄ", (x.get("lisa") or "") + (x.get("teksti") or ""))
                 and nyt.timestamp() - _num(x.get("ts"), 0) / 1000 > 86400]
-    L["9 työn alla yli 6 h"] = (len(vanhat), 0, ", ".join(x["otsikko"][:30] for x in vanhat[:3]))
+    L["9 työn alla yli 24 h"] = (len(vanhat), 0, ", ".join(x["otsikko"][:30] for x in vanhat[:3]))
     L["9 omistajaa odottaa yli 1 vrk"] = (len(omistaja), 0, ", ".join(x["otsikko"][:30] for x in omistaja[:3]))
 
     # 10 VARAT
     st = os.statvfs("/System/Volumes/Data")
     gi = round(st.f_bavail * st.f_frsize / 2**30)
-    L["10 levy vapaana Gi"] = (gi, 150, "")
+    L["10 levy vapaana Gi"] = (gi, 110, "")  # P-261115-2
     if a.viikko is not None and a.nollaus:
         loppu = dt.datetime.fromisoformat(a.nollaus)
         if loppu.tzinfo is None:
