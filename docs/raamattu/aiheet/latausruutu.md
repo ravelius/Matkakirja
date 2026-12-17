@@ -13,6 +13,7 @@ SÄÄNNÖT:
 6. Havainnekuvien koko sarja myös valmiiksi ladatussa kaupungissa (pituus säännön saapuminen-ja-intro 8 mukaan: Pariisi 5, aloituskaupunki 6, muut 3). Kuvien aikana vain William; isoisän tarina lennon lopussa Tuileries'n kohdalla (saapuminen-ja-intro 8–9). [P-261124-29] [P-261124-30]
 7. Kaupungin nimi ja slogan tulevat ruutuun tökkimättä: teksti lasketaan ennalta eikä raskas työ osu sen ajalle. [P-261130-9]
 8. Alkulento ei lataa mitään: kamera vain lähestyy, sitten introkuvat ja tekstit, vasta niiden jälkeen lataus. Musiikki ja kuvien vieritys etusijalla, lataus jaksotetaan ja väistää; pidempi lataus sallittu, kunhan kaikki on koko ajan pehmeää. Kun kuvat alkavat kiertää uudestaan, yksinkertainen latauspalkki. [P-261210-5]
+9. Kuvan päällä olevan tekstin varjo häipyy nollaan ennen laatikon reunaa: ei näkyvää boksia. [P-261217-2]
 
 TARKISTUS:
 - Lennon laskuririvi LL0b: näkyvissä ilmestyneitä, nousuja, piilossa myöhästyneitä ja kesken olevia näkyviä karttapaloja kaikkia 0.
