@@ -21,7 +21,6 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 
 ## Julkaisijan vahdit (/Users/Shared/Claude/julkaisija-tyokalut/)
 - prosessi | lukkovahti.zsh | JU | Macin ajolukko
-- prosessi | unity-cpu-vahti.zsh | JU | jumittunut Unity-käännös → rivi PT:lle
 - prosessi | ajoportti-vahti.zsh | JU | ajoportti; jono odottanut > 60 min → rivi PT:lle (korvasi jono-ika-vahdin 16.11.)
 - prosessi | jumi-vahti.zsh | JU | jumittuneet ajot (launchagent fi.matkakirja.jumi-vahti)
 
@@ -50,3 +49,4 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
   launchagent | fi.matkakirja.junaportti | JU | Tarkastajan tulos → juna 60 s (junaportti.zsh; P-261125-3)
   launchagent | fi.matkakirja.juna-vahti | JU | junan vahti (tauolla junan mukana; JU 24.11.)
   prosessi | ipad-tarkistus-vahti.zsh | JU | iPad-tarkistus linkin 224.N jälkeen (KK:N PÄÄTÖS 16.43, P-261124-23)
+  prosessi | unity-cpu-vahti.zsh | JU | jumittunut Unity-käännös (sammutettu tarkoituksella; KK 17.12. 06.32 kuntotarkastus)
