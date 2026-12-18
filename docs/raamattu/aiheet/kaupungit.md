@@ -12,7 +12,7 @@ SÄÄNNÖT:
 8. Fokusvirran kortteja ei kaupungeissa; täysi sisältö vain pää- ja aarrekaupungissa [R-2.10]
 9. Maa ilman pelikaupunkia: Firenzen mallin kaupunki, sitten reitit [R-2.147]
 10.–12., 20. → maailma-ja-rajaukset 10–13
-13. Nyt vain Pariisi, kävely (vapaa toistaiseksi pois [P-261211-32]), Seine alas, ihmiset kaduille. 3D-talot elävästä kartasta, tarkkuus etäisyydestä; kaikki 3D kuin valokuvissa, aukottomat puut [P-261203-6], ruoho kauas saumatta [P-261203-7], kevennys kokeen jälkeen. [P-261125-21][P-261125-19][P-261114-5][P-261117-54][P-261117-108][P-261122-46][P-261122-48][P-261122-49][P-261122-51][P-261122-52] Pariisi valmis vasta realistisena. [P-261130-34] Rannoilla ei vesikaistaleita [P-261218-1] Kävelyalueet pääkohteille, valo etukäteen; muu kevyt. Kirjastot maa- tai maanosittain. [P-261130-37]
+13. Nyt vain Pariisi, kävely (vapaa toistaiseksi pois [P-261211-32]), Seine alas, ihmiset kaduille. 3D-talot elävästä kartasta, tarkkuus etäisyydestä; kaikki 3D kuin valokuvissa, aukottomat puut [P-261203-6], ruoho kauas saumatta [P-261203-7], kevennys kokeen jälkeen. [P-261125-21][P-261125-19][P-261114-5][P-261117-54][P-261117-108][P-261122-46][P-261122-48][P-261122-49][P-261122-51][P-261122-52] Pariisi valmis vasta realistisena. [P-261130-34] Ranta suora ja tyyni, ei vesiraitoja [P-261218-1][P-261218-2] Kävelyalueet pääkohteille, valo etukäteen; muu kevyt. Kirjastot maa- tai maanosittain. [P-261130-37]
 5., 14.–17., 22. (R1 junat) → tekstit-ja-kieli 17, kadun-ihmiset 5–6,11, kaupungin-pohja
 18. Kalusteet ja pinnat → kadut-ja-pinnat 18 [P-261129-19]
 19. Rakennus, silta, muu kohde napautettava [P-261129-36][P-261129-37][P-261204-39]
