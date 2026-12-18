@@ -12,13 +12,13 @@ SÄÄNNÖT:
 8. Fokusvirran kortteja ei kaupungeissa; täysi sisältö vain pää- ja aarrekaupungissa [R-2.10]
 9. Maa ilman pelikaupunkia: Firenzen mallin kaupunki, sitten reitit [R-2.147]
 10.–12., 20. → maailma-ja-rajaukset 10–13
-13. Nyt vain Pariisi, kävely (vapaa toistaiseksi pois [P-261211-32]), Seine alas, ihmiset kaduille. 3D-talot elävästä kartasta, tarkkuus etäisyydestä; kaikki 3D kuin valokuvissa, aukottomat puut [P-261203-6], ruoho kauas saumatta [P-261203-7], kevennys kokeen jälkeen. [P-261125-21][P-261125-19][P-261114-5][P-261117-54][P-261117-108][P-261122-46][P-261122-48][P-261122-49][P-261122-51][P-261122-52] Pariisi valmis vasta realistisena. [P-261130-34] Ranta suora ja tyyni, ei vesiraitoja [P-261218-1][P-261218-2] Kävelyalueet pääkohteille, valo etukäteen; muu kevyt. Kirjastot maa- tai maanosittain. [P-261130-37]
+13. Nyt vain Pariisi, kävely (vapaa pois [P-261211-32]), Seine alas, ihmiset kaduille. 3D-talot elävästä kartasta, tarkkuus etäisyydestä; kaikki 3D kuin valokuvissa, aukottomat puut [P-261203-6], ruoho kauas saumatta [P-261203-7], kevennys kokeen jälkeen. [P-261125-21][P-261125-19][P-261114-5][P-261117-54][P-261117-108][P-261122-46][P-261122-48][P-261122-49][P-261122-51][P-261122-52] Pariisi valmis vasta realistisena. [P-261130-34] Ranta suora ja tyyni, ei vesiraitoja [P-261218-1][P-261218-2] Kävelyalueet pääkohteille, valo etukäteen; muu kevyt. Kirjastot maa- tai maanosittain. [P-261130-37]
 5., 14.–17., 22. (R1 junat) → tekstit-ja-kieli 17, kadun-ihmiset 5–6,11, kaupungin-pohja
 18. Kalusteet ja pinnat → kadut-ja-pinnat 18 [P-261129-19]
-19. Rakennus, silta, muu kohde napautettava [P-261129-36][P-261129-37][P-261204-39]
-21. Muiden projektien opit SUUNNITTELULLE, ei kärki: sujuvuus, sitten sillat. [P-261202-7][P-261202-49] Wienin ja Amsterdamin sillat Pariisin tapaan vuorollaan [P-261207-4] Kadut K2–K4 hidastuksen jälkeen [P-261204-40]
+19. Rakennus, silta, kohde napautettava; kyltit ≤ 2, lähin näkyvä, kiinni [P-261218-3][P-261129-36][P-261129-37][P-261204-39]
+21. Muiden projektien opit SUUNNITTELULLE, ei kärki: sujuvuus, sillat. [P-261202-7][P-261202-49] Wienin ja Amsterdamin sillat Pariisin tapaan [P-261207-4] Kadut K2–K4 hidastuksen jälkeen [P-261204-40]
 23. Talo-osat kuvista, kaikki kerrokset: tyylikausi, yleisyys, värit kirjastoon, pienet palat [P-261209-32]
-24. Uuden pelin puut uudestaan kerralla: laji paikan mukaan, piirtotapa ensin tutkien [P-261215-7]
+24. Uuden pelin puut kerralla uusiksi: laji paikasta, piirtotapa tutkien [P-261215-7]
 25. Talon tarkkuusportaat samasta talosta; porras vaihtuu kun ruutuvirhe ≤ 1 px [P-261215-15]
 
 EI VIKA:
