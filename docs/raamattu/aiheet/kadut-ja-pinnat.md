@@ -11,6 +11,7 @@ SÄÄNNÖT:
 19. Puu on sama kaikilla etäisyyksillä: korkeus, väri ja tyyli eivät vaihdu; vain piirtotarkkuus muuttuu etäisyyden tai ruudulla peittyvän alan mukaan; mallina lähipuu, lajin oma vihreä. [P-261210-11] [P-261210-14]
 20. Tarkkuustason vaihto ei muuta kohteen kokoa, väriä eikä tyyliä, eikä näkyvä kohde katoa vaihdon ajaksi; taso valitaan etäisyyden tai ruudulla peittyvän alan mukaan. [P-261210-11] [P-261210-10]
 21. Katupinta (ajorata, reunat, aukion nurmet ja kiveys) näkyy joka etäisyydellä ja tarkkuustasolla koko kaupungissa; tasojen rajat limittyvät ja vaihto liukuu (eri asia kuin 18); testi joka tasolle ja rajalle [P-261219-19]
+22. Kadut, risteykset, tiemerkinnät, sillan kansi ja kalusteiden paikat yhdestä katuprofiilista viivoina eikä ruudukosta: SUUNNITTELUN selvitys (mallipeli, osm2streets, Streets GL, vanhan pelin katunauhat), päätös KK:lle [P-261219-21]
 
 EI VIKA:
 - Ei vielä merkittyjä.
