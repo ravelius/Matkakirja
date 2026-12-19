@@ -5,7 +5,7 @@
  },
  "AIHEET.md": {
   "sha": "65b80d4e54a659f8",
-  "aika": "2026-12-18T17:33:31.924Z"
+  "aika": "2026-12-19T00:54:38.654Z"
  },
  "KIRJASTOT.md": {
   "sha": "4434cdcb207e20a3",
@@ -618,5 +618,9 @@
  "paatokset/2026-12/18.md": {
   "sha": "0b2e011a4ee83a3e",
   "aika": "2026-12-18T17:31:45.641Z"
+ },
+ "KIRJASTOT-kayttoliittyma.md": {
+  "sha": "a7c25fea3425b1da",
+  "aika": "2026-12-19T00:54:38.654Z"
  }
 }
