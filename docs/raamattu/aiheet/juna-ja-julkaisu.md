@@ -27,3 +27,4 @@ EI VIKA:
 TEKOTAPA:
 - Junarivit asemataulu/juna.py; jono J/linkki-224-uutta; Uutta jako-paketoi.zsh; vanhan esto minSovellus; loki vienti/muutosloki-natiivi.json, vie-sisalto.yml.
 - Uusin julkaistava ylimpänä. [P-261202-17]
+18. Asenna-sivu: jokainen otsikko avataan ja suljetaan väkäsellä; sivulla arvio seuraavan julkaisun kellonajasta (rytmi noin 6, 14, 19, 22); otsikon "Tulossa seuraavaan versioon" perässä muutosten lukumäärä; ulkoasu päätöksen 76 mukaan (JU). [P-261219-15]
