@@ -10,6 +10,7 @@ SÄÄNNÖT:
 18. Merkit, tolpat, kalusteet eivät ajoradalla, pysäköintiruudussa, pyörätiellä. Pinta vaihtuu vain reunakivellä/saumassa, ei liukuen/siksakkina. [P-261129-19][P-261130-2] Mikään ei katoa käännössä/liikkeessä. [P-261129-33][P-261202-3][P-261202-45][P-261202-46] Ajoneuvot, pulu, tolpat eivät näy ikkunasta. [P-261202-48][P-261207-51]
 19. Puu on sama kaikilla etäisyyksillä: korkeus, väri ja tyyli eivät vaihdu; vain piirtotarkkuus muuttuu etäisyyden tai ruudulla peittyvän alan mukaan; mallina lähipuu, lajin oma vihreä. [P-261210-11] [P-261210-14]
 20. Tarkkuustason vaihto ei muuta kohteen kokoa, väriä eikä tyyliä, eikä näkyvä kohde katoa vaihdon ajaksi; taso valitaan etäisyyden tai ruudulla peittyvän alan mukaan. [P-261210-11] [P-261210-10]
+21. Katupinta (ajorata, reunat, aukion nurmet ja kiveys) näkyy joka etäisyydellä ja tarkkuustasolla koko kaupungissa; tasojen rajat limittyvät ja vaihto liukuu (eri asia kuin 18); testi joka tasolle ja rajalle [P-261219-19]
 
 EI VIKA:
 - Ei vielä merkittyjä.
