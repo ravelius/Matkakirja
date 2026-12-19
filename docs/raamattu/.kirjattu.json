@@ -5,7 +5,7 @@
  },
  "AIHEET.md": {
   "sha": "c72b39d761cc5f99",
-  "aika": "2026-12-19T17:37:40.911Z"
+  "aika": "2026-12-19T19:22:35.627Z"
  },
  "KIRJASTOT.md": {
   "sha": "d92fbc7bd2208b9c",
@@ -626,5 +626,9 @@
  "paatokset/2026-12/19.md": {
   "sha": "d22cf5018a9638c0",
   "aika": "2026-12-19T18:57:33.205Z"
+ },
+ "KIRJASTOT-swift.md": {
+  "sha": "63591f6ab37840cf",
+  "aika": "2026-12-19T19:22:35.627Z"
  }
 }
