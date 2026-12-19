@@ -24,6 +24,7 @@ SÄÄNNÖT:
 19. Ensin keveys: kuvan tahti, lento, saapuminen; toteutus vasta suunnitelmasta. [P-261205-15] [P-261205-18] [P-261206-8] [P-261207-27]
 20. Peli alusta: Swift ja välikerros; vanhaan vain 322:n korjaukset. [P-261213-31]
 21. Vanhan pelin kirjasto (66 osaa: kamera, taidehistorian palat ym.) tuodaan uuteen: taulukko K/suunnitelmat/20261219-vanhan-kirjaston-tuonti.md, järjestys KK; kärkitöiden rinnalla. Taulukon jälkeen puuttuva osa tuodaan ennen uutta omaa toteutusta, ja jokaisen uuden kansion KIRJASTO- ja VANHA-rivi tarkistetaan taulukkoa vasten. [P-261219-11] [P-261219-12]
+22. Kaikki kulkee kirjaston kautta, ettei samaa tehdä usealla tavalla: uuden pelin jokaisella yhteisellä osalla kirjastorivi (KIRJASTOT-kortit); portti hylkää tehtävän ja palautuksen, jonka uusi osa ei ole kirjastossa tai joka tekee kirjastossa olevan toisin; "tehty toisin" -osille yksi tapa (KK päättää). [P-261219-13]
 
 EI VIKA:
 - Natiivissa ei turvatilaa.
