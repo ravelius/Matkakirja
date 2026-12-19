@@ -30,7 +30,8 @@ R = dict(nousu=1.6, nousu_min=12.0,      # rooli kuluttaa yli 1,6 x tavallisensa
          heratykset=130, heratys_m=8.0,  # taustaherätyksiä roolilla 24 h ja niiden hinta (KK 17.12. 02.1x: Postivahti ≤ 130/vrk)
          konteksti=220_000, konteksti_m=10.0,           # keskimääräinen konteksti kutsua kohti
          tulosteet=5_000_000,            # työkalujen tulosteet merkkeinä roolilla 24 h
-         aloitus_kutsuja=10, aloitus_osuus=0.30, aloitus_n=8)   # keskustelun 10 ensimmäistä kutsua: osuus roolista, keskusteluja
+         aloitus_kutsuja=10, aloitus_osuus=0.30, aloitus_n=8,
+         alku5=80_000, alku5_n=2)   # KK:N PÄÄTÖS 17.12. 13.20: konteksti keskustelun 5. kutsulla ≤ 80 k; hälytys, kun mediaani ylittyy ja aloituksia ≥ 2. Edellä: keskustelun 10 ensimmäistä kutsua: osuus roolista, keskusteluja
 
 
 def ts(s):
@@ -55,7 +56,7 @@ def mittaa(a, b):
     """Lokit aikaväliltä [a, b). Sama vastaus (message id) lasketaan kerran, viimeinen usage voittaa."""
     vast = {}       # id -> (rooli, M, konteksti, laji, keskustelu, malli)
     luvut = collections.defaultdict(lambda: [0, 0]); tulos = collections.Counter(); her = collections.Counter()
-    nahty = set()
+    nahty = set(); viides = {}   # lokitiedosto -> (rooli, konteksti 5. kutsulla), jos 5. kutsu osuu välille
     for p in glob.iglob(JUURI + "/**/*.jsonl", recursive=True):
         try:
             if os.path.getmtime(p) < a:
@@ -64,7 +65,7 @@ def mittaa(a, b):
         except OSError:
             continue
         kansio = os.path.relpath(p, JUURI).split(os.sep)[0]; sub = "/subagents/" in p
-        laji, malli, kaytot, vuoro, jarj = "alku", "", {}, 0, 0
+        laji, malli, kaytot, vuoro, jarj, idt = "alku", "", {}, 0, 0, set()
         with f:
             for rivi in f:
                 if '"timestamp"' not in rivi:
@@ -84,6 +85,10 @@ def mittaa(a, b):
                         if isinstance(x, dict) and x.get("type") == "tool_use":
                             kaytot[x["id"]] = (x["name"], (x.get("input") or {}).get("file_path", ""))
                     u = m.get("usage")
+                    if u and m.get("id") and mm.startswith("claude") and not sub and len(idt) < 5 and m["id"] not in idt:
+                        idt.add(m["id"])   # kutsut lokin alusta, myös ennen mittausväliä
+                        if len(idt) == 5 and t >= a:
+                            viides[p] = (rooli(kansio, malli), u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0) + u.get("cache_creation_input_tokens", 0))
                     if t >= a and u and m.get("id") and mm.startswith("claude"):
                         k = u.get("input_tokens", 0) + u.get("cache_read_input_tokens", 0) + u.get("cache_creation_input_tokens", 0)
                         if m["id"] not in vast:
@@ -107,7 +112,7 @@ def mittaa(a, b):
                         laji = "alku" if vuoro == 1 else "heratys" if "<task-notification>" in teksti else "viesti" if "<cross-session-message" in teksti else "muu"
                         if laji == "heratys" and t >= a:
                             her[r] += 1
-    roolit = collections.defaultdict(lambda: dict(m=0.0, kutsut=0, kont=0, alku=0.0, her=0.0, kesk=set(), alut=set()))
+    roolit = collections.defaultdict(lambda: dict(m=0.0, kutsut=0, kont=0, alku=0.0, her=0.0, kesk=set(), alut=set(), a5=[]))
     fable = 0.0
     for r, h, k, laji, p, malli, alussa in vast.values():
         x = roolit[r]; x["m"] += h; x["kutsut"] += 1; x["kont"] += k; x["kesk"].add(p)
@@ -117,6 +122,8 @@ def mittaa(a, b):
             x["her"] += h
         if "fable" in malli:
             fable += h
+    for r, k in viides.values():
+        roolit[r]["a5"].append(k)
     return roolit, fable, luvut, tulos, her
 
 
@@ -164,6 +171,11 @@ def loydokset(roolit, fable, luvut, tulos, her, hist, nyt):
         n = len(x["alut"])
         if n >= R["aloitus_n"] and x["alku"] > R["aloitus_osuus"] * x["m"] and "apulaiset" not in r:
             L.append((f"{r} aloitukset", x["alku"] / 2, f"{r} {n} aloitusta vie {f(x['alku'])} M ({100*x['alku']/x['m']:.0f} %)"))
+        a5 = x.get("a5") or []
+        if len(a5) >= R["alku5_n"] and statistics.median(a5) > R["alku5"]:
+            med = statistics.median(a5)
+            L.append((f"{r} aloituksen pituus", (med - R["alku5"]) * 2 * len(a5) / 1e6,
+                      f"{r} aloitus {med/1000:.0f} k viidennellä kutsulla ({len(a5)} aloitusta, tavoite {R['alku5']//1000} k)"))
         if her[r] > R["heratykset"] and x["her"] > R["heratys_m"]:
             L.append((f"{r} herätykset", x["her"] / 2, f"{r} {her[r]} taustaherätystä vie {f(x['her'])} M"))
         ka = x["kont"] / max(1, x["kutsut"])
@@ -182,9 +194,10 @@ def raportti(b, roolit, fable, luvut, tulos, her, L):
     o = [f"# Kulutusvahti {time.strftime('%d.%m.%Y klo %H.%M', time.localtime(b))} (24 h; S-55, P-261216-2)", "",
          f"Yhteensä {f(sum(x['m'] for x in roolit.values()))} M, josta Fable {f(fable)} M.", "", "## Löydökset (suurin ensin)"]
     o += [f"- {t}" for _, _, t in L] or ["- ei löydöksiä"]
-    o += ["", "## Roolit", "| rooli | M | keskusteluja | kutsuja | konteksti ka k | aloitukset M | herätyksiä | herätykset M | tulosteet milj. |", "|---|---|---|---|---|---|---|---|---|"]
+    o += ["", "## Roolit", "| rooli | M | keskusteluja | kutsuja | konteksti ka k | aloitukset M | herätyksiä | herätykset M | tulosteet milj. | aloitus 5. kutsulla k (mediaani, kpl) |", "|---|---|---|---|---|---|---|---|---|---|"]
     for r, x in sorted(roolit.items(), key=lambda y: -y[1]["m"]):
-        o.append(f"| {r} | {f(x['m'])} | {len(x['kesk'])} | {x['kutsut']} | {x['kont']/x['kutsut']/1000:.0f} | {f(x['alku'])} | {her[r]} | {f(x['her'])} | {f(tulos[r]/1e6)} |")
+        a5 = "%.0f (%d)" % (statistics.median(x["a5"]) / 1000, len(x["a5"])) if x.get("a5") else "–"   # launchd:n python 3.9: ei sisäkkäisiä lainausmerkkejä
+        o.append(f"| {r} | {f(x['m'])} | {len(x['kesk'])} | {x['kutsut']} | {x['kont']/x['kutsut']/1000:.0f} | {f(x['alku'])} | {her[r]} | {f(x['her'])} | {f(tulos[r]/1e6)} | {a5} |")
     o += ["", "## Eniten luetut tiedostot"]
     o += [f"- {r}: {os.path.basename(p)} {n} kertaa, {c/1000:.0f} k merkkiä" for (r, p), (n, c) in sorted(luvut.items(), key=lambda y: -y[1][1])[:8]]
     return "\n".join(o) + "\n"
@@ -213,7 +226,7 @@ def main(a):
     if L and "--ei-postia" not in a:
         import importlib.util
         s = importlib.util.spec_from_file_location("uk", T + "/uk.py"); uk = importlib.util.module_from_spec(s); s.loader.exec_module(uk)
-        uk.kk_rivi_lisaa("kulutusvahti", "PAATETTAVA", "HUKKA: " + " · ".join(t for _, _, t in L[:3]) + ". Päätä yksi korjaus tai kirjaa syy.", RAP)
+        uk.kk_rivi_lisaa("kulutusvahti", "PAATETTAVA", "HUKKA: " + " · ".join([t for _, _, t in L[:3]] + [t for k, _, t in L[3:] if k.endswith("aloituksen pituus")]) + ". Päätä yksi korjaus tai kirjaa syy.", RAP)
     return 0
 
 
