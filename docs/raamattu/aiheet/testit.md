@@ -15,8 +15,8 @@ SÄÄNNÖT:
 10. Laiteajo alkaa nimetystä aloituksesta (ei intro) ja päättyy riviin OK/VIKA. [R-9.13]
 11. ENNEN-kuva-ajoja ei ole; esto ajo- ja tehtäväportissa. [P-261120-20]
 12. Testiajo yksi kerrallaan koko koneella, portti edellä; työpuissa koko sarja estetty. [P-261208-23] [P-261125-30] [P-261130-32]
-13. Ajo tilataan pienimmällä tasolla, joka vastaa kysymykseen (T1 toiminta, T2 liike, T3 ulkoasu, T4 omistajalle); aikarajat varoittavat kuormassa; nopeus mitataan kerran vuorokaudessa rauhassa, hidastuminen korjataan ennen seuraavaa versiota. Kaatumisesta kirjataan luokka: peli, testi, kuorma. [P-261217-5] [P-261124-18]
-14. Kaatuvaa testiä tai porttia ei löysätä ilman omistajaa; tiedetty kaatuva tools/kunto/KAATUVAT.md:hen, korjaus tekee vihreäksi. [P-261202-32]
+13. Ajo pienimmällä riittävällä tasolla (T1 toiminta, T2 liike, T3 ulkoasu, T4 omistajalle); aikarajat varoittavat kuormassa; nopeus mitataan kerran vuorokaudessa rauhassa, hidastuminen korjataan ennen seuraavaa versiota. Kaatumisesta kirjataan luokka: peli, testi, kuorma. [P-261217-5] [P-261124-18]
+14. Kaatuvaa testiä tai porttia ei löysätä ilman omistajaa; tiedetty kaatuva tools/kunto/KAATUVAT.md:hen, korjaus tekee vihreäksi. [P-261202-32] [P-261219-4]
 EI VIKA:
 - Sisäisessä TF:ssä kehittäjätila päällä.
 
