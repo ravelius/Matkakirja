@@ -21,6 +21,7 @@ SÄÄNNÖT:
 16. Sisällön osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien JU PT:n kuittauksella. [R-10.14]
 17. Juna ajon jälkeen kuva-ajojen ohi, yli 10 min osiin. Päättömät testit rinnan; hyväksytyt yhteen versioon, punainen erikseen. [P-261114-4]
 18. Asenna-sivu: jokainen otsikko avataan ja suljetaan väkäsellä; sivulla arvio seuraavan julkaisun kellonajasta (rytmi noin 6, 14, 19, 22); otsikon "Tulossa seuraavaan versioon" perässä muutosten lukumäärä; ulkoasu päätöksen 76 mukaan (JU). [P-261219-15]
+19. Asenna-sivu pysyy ajan tasalla: jokaisella työllä selkokielinen omistajan rivi (ä-kirjaimin, ei kansionimeä), jonka KK:n päätös ja palautus päivittävät; sivu-tila.py hälyttää, jos rivi on vanhempi kuin työn viimeisin KK:n päätös (JU). [P-261219-16]
 
 EI VIKA:
 - Vanhempaa ei voi asentaa.
