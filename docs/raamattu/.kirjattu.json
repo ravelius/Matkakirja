@@ -5,7 +5,7 @@
  },
  "AIHEET.md": {
   "sha": "c72b39d761cc5f99",
-  "aika": "2026-12-19T19:22:35.627Z"
+  "aika": "2026-12-19T19:22:39.691Z"
  },
  "KIRJASTOT.md": {
   "sha": "d92fbc7bd2208b9c",
@@ -630,5 +630,9 @@
  "KIRJASTOT-swift.md": {
   "sha": "63591f6ab37840cf",
   "aika": "2026-12-19T19:22:35.627Z"
+ },
+ "KIRJASTOT-swift-peli.md": {
+  "sha": "cdd70edd0f0d2f04",
+  "aika": "2026-12-19T19:22:39.691Z"
  }
 }
