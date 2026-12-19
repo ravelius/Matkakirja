@@ -19,6 +19,7 @@ SÄÄNNÖT:
 14. Talon katon alareuna ei värise (havainto Louvren takana Eiffelin suunnasta; omistaja etsii lisää). [P-261210-6]
 15. Omistajan havaitseman vian korjaus on yleinen sääntö koko Pariisiin, ei paikkakohtainen paikkaus; nimetty paikka vain syyn etsintään. [P-261210-12]
 16. Puut ja tarkkuustason vaihto: kortti kadut-ja-pinnat 19–20. [P-261210-11] [P-261210-10]
+17. Rantamuuri kartan rantaviivasta, suora suorana; poikkeama >0,5 m 0 %, >0,2 m ≤1 %; testi kaupunkiviennin ehto [P-261219-20]
 
 EI VIKA:
 - Ei merkittyjä.
