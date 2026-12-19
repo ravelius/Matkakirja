@@ -1,4 +1,4 @@
-# KIRJASTOT · kartta, maa, valo ja kaupungin elämä (ovi: node tools/kirjaa.mjs kortti KIRJASTOT <tiedosto>; rakennukset, mallit ja aineet: KIRJASTOT-rakennukset.md; peli, käyttöliittymä ja sisältö: KIRJASTOT-peli.md; paisto- ja lähdeosat: KIRJASTOT-data.md)
+# KIRJASTOT · kartta, maa, valo ja kaupungin elämä (ovi: node tools/kirjaa.mjs kortti KIRJASTOT <tiedosto>; rakennukset, mallit ja aineet: KIRJASTOT-rakennukset.md; peli ja sisältö: KIRJASTOT-peli.md; käyttöliittymä (tekstit, kyltit, laput, kortit): KIRJASTOT-kayttoliittyma.md; paisto- ja lähdeosat: KIRJASTOT-data.md)
 
 Uusi toteutus nimeää jatkamansa rivin; valmis poistaa vanhan. Lyhyet polut (ilman .cs-päätettä) ovat Assets/Matkakirja/:n alla; tyyliperheet/ = Kartta/Resources/tyyliperheet/. Rivin poistaa vain poistopäätös (kirjaa kortti --poisto P-…; KK 23.11.2026 19.32).
 
