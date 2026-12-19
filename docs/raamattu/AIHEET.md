@@ -44,7 +44,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | oikeudet-ja-ansainta | Oikeudet ja ansainta | KK | 3.0 kt | 12.11.2026 |
 | testit | Testit | NS | 3.0 kt | 17.12.2026 |
 | valmiin-maaritelma | Valmiin määritelmä | KK | 3.0 kt | 7.12.2026 |
-| juna-ja-julkaisu | Juna ja julkaisu | JU | 3.3 kt | 12.12.2026 |
+| juna-ja-julkaisu | Juna ja julkaisu | JU | 3.5 kt | 12.12.2026 |
 | laitteet-ja-simulaattorit | Laitteet ja simulaattorit | JU | 2.9 kt | 22.11.2026 |
 | kone-ja-levy | Kone ja levy | PT | 2.7 kt | 10.12.2026 |
 | tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 19.12.2026 |
@@ -52,13 +52,13 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 13.12.2026 |
 | omistajan-kanssa | Omistajan kanssa | KK | 3.0 kt | 18.11.2026 |
 | nollaus-ja-luovutus | Nollaus ja luovutus | PT | 3.0 kt | 22.11.2026 |
-| tyolista-ja-karjet | Työlista ja kärjet | KK | 3.3 kt | 8.12.2026 |
+| tyolista-ja-karjet | Työlista ja kärjet | KK | 3.6 kt | 8.12.2026 |
 | agentit-ja-komennot | Agentit ja komennot | PT | 3.0 kt | 7.12.2026 |
 | latausruutu | Latausruutu | NUI | 3.0 kt | 10.12.2026 |
-| kaupungin-pohja | Kaupungin pohja | KS | 2.8 kt | 10.12.2026 |
+| kaupungin-pohja | Kaupungin pohja | KS | 3.0 kt | 10.12.2026 |
 | pallo-google-versio | Pallon Google-versio | KS | 0.9 kt | 30.11.2026 |
 | noston-kuvat | Noston kuvat | NUI | 2.3 kt | 9.12.2026 |
-| ohjain | Ohjain | PK | 3.0 kt | 7.12.2026 |
+| ohjain | Ohjain | PK | 3.2 kt | 7.12.2026 |
 | referenssit | Referenssit | SK | 2.9 kt | 6.12.2026 |
 | kehittajatila | Kehittäjä- ja testaajatila | NS | 1.3 kt | 24.11.2026 |
 | kadun-ihmiset | Kadun ihmiset | NUI | 2.4 kt | 7.12.2026 |
