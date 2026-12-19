@@ -22,6 +22,7 @@ SÄÄNNÖT:
 17. Ei turhaa työtä: ennen kansiota haku vanhasta pelistä, kirjastosta ja avoimista kansioista; valmis tuodaan. Kansiossa rivi VANHA, portti vaatii. [P-261219-2]
 18. Vanhan pelin nosto tuodaan sellaisenaan: kohteen napautus avaa vanhan pelin noston (koko teksti js/packs/nahtavyysjutut.js + jaksokuvat); kohteelle, jolla on nosto, ei erillistä tarinakylttiä eikä uutta lyhyttä tekstiä (koko Pariisi). [P-261219-9]
 19. Vanhan pelin kamera-ajot (kaupungin intro, nostojen esittelyt) tuodaan reitteineen ja ajoituksineen sellaisinaan, Pariisi ja intro ensin; ei uutta suunnittelua. [P-261219-10]
+20. Järjestys (19.12.): 1) nostot ja kamera, 2) kaupungin tiet, varjot ja joen reuna; elävän kaupungin kansiot (autot, pysäköidyt, kaksipyöräiset, jokialukset, linnut, liput, ruoho, ihmiset, maamerkinnät) jonon perään, JÄRJESTYS: varastossa, anto ei nosta niitä kärkeen; aloitettu vaihtuu työn rajalla. [P-261219-18]
 
 EI VIKA:
 - Kärjen ulkopuolinen odottaa.
