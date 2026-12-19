@@ -17,6 +17,7 @@ SÄÄNNÖT:
 12. Lennossa kahden sormen kierron keskipiste pysyy sormien välissä. [P-261203-16]
 13. Lennossa kallistus vasemman reunan viivasta (veto ylös/alas); kaksi sormea vain kierto, zoom, siirto. Katse ja veto: hienovarainen pehmennys vain alussa, ei kuminauhaa. [P-261204-8] [P-261204-20] Viiva ei ulotu yläpalkin kuvakkeeseen. [P-261204-37]
 14. Kuin Google Earth: kallistus eleeseen, kohde sormen alla, pehmeä liuku; säätimet pois kehitysvalikosta. Alkaa ennen kevennyksiä, suunnitelma ensin. [P-261206-26] Yhden sormen veto liukuu noston jälkeen ja kulkee koko ruudun korkeuden. [P-261207-29]
+15. Levitys laskee kadulle vain, kun kamera on eleen alkaessa jo alimmalla lentokorkeudella; ylempänä levitys vain lähentää rajalle (yksi raja koko peliin, myös rulla; testi). [P-261219-17]
 
 EI VIKA:
 - Sauvan päästön jälkeen kuva liukuu hetken ja pysähtyy pehmeästi.
