@@ -15,7 +15,7 @@ SÄÄNNÖT:
 10. Prompti toiselle sessiolle yhtenä koodilohkona. [R-13.10]
 11. Hänelle näytetään vain pelistä oikealla reitillä otettuja kuvia täydellä tarkkuudella tai vierekkäin, ei pienennettyjä arkkeja. Video vain liikkeeseen ja pyydettyyn ääneen. [R-7.32][R-9.12][R-5.28][P-261117-112]
 12. Kuvan päällä ei tekstiä: kulma, versio ja kummankin puolen m/px omalle raidalle. Yksittäinen kuva raakana, selitys viestiin. Kohde vähintään 300 px. [R-4.48][R-9.10]
-13. Asennussivulla työ kokonaisuuksina, roolien rivit harmaana; tulossa ja valmiina vasemmalla. Nyt = PT:n jaetut tehtävät: sivu-tarkistus-tunti.zsh, HYLATTY.md. [P-261113-17][P-261118-16][P-261128-30][P-261207-12]
+13. Asennussivu: työt kokonaisina, roolit harmaina, tulossa, valmiina vasemmalla; yläosa tiivis, päiväys ja koko isolla [P-261220-8]; PT: sivu-tarkistus-tunti.zsh. [P-261113-17][P-261118-16][P-261128-30][P-261207-12]
 14. Iso muutospyyntö PT:lle heti, KK suunnittelee ennen työnjakoa; havainnot kiireettömiä, ellei pyydä: työlistalle (S-49). Hänen tekstinsä peliin sanatarkasti. [R-7.48][R-7.26][P-261207-31]
 15. CHAT sparraa ehdotukset ennen Johtajaa, joka päättää (C-talo 1). [P-261206-20][P-261206-24] Suoran pyynnön, johon CHAT ei voi vastata, se vie Johtajalle heti; vian ja ideoinnin vasta sanalla "vie". [P-261209-31]
 
