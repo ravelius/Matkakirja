@@ -24,3 +24,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Rivit: tools/asemataulu/tyolista.py; järjestys: K/jarjestys.md.
+21. Odottaa omistajan sanaa: Bob 1.0 (github.com/Bndrwe/bob, MIT) nähtävyyksien mallintamiseen koodilla (skripti → GLB, umpinaisuustarkistus ja tarkistuskuva ennen junaa), koe yhdellä nähtävyydellä myöhemmin; ei asennusta eikä kansiota sitä ennen, ei pelin piirtoon. [P-261220-22]
