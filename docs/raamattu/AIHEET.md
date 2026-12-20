@@ -1,6 +1,6 @@
 # AIHEET (generoitu: node tools/kirjaa.mjs; älä muokkaa käsin)
 
-Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
+Aiheita 71 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
@@ -72,7 +72,6 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.4 kt | 9.12.2026 |
 | aaniluvat | Ääniluvat | ÄÄ | 2.4 kt | 9.12.2026 |
 | aaniportti | Ääniportti | ÄÄ | 1.5 kt | 9.12.2026 |
-| lehti | Lehti | NUI | 1.0 kt | 9.12.2026 |
 | nostot | Nostot | NUI | 2.4 kt | 9.12.2026 |
 | noston-kohtaukset | Noston kohtaukset | NUI | 1.5 kt | 9.12.2026 |
 | kadut-ja-pinnat | Kadut ja pinnat | NS | 3.0 kt | 9.12.2026 |

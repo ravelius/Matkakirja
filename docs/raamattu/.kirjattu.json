@@ -1,11 +1,11 @@
 {
  "aiheet.json": {
-  "sha": "ee9c99fe05bbb1e8",
-  "aika": "2026-12-09T19:32:03.227Z"
+  "sha": "8ca6fe31e26b8179",
+  "aika": "2026-12-20T11:24:43.947Z"
  },
  "AIHEET.md": {
-  "sha": "8b91f86c7a992d8e",
-  "aika": "2026-12-20T11:24:38.162Z"
+  "sha": "2ad7d867746b7ecf",
+  "aika": "2026-12-20T11:24:43.947Z"
  },
  "KIRJASTOT.md": {
   "sha": "d92fbc7bd2208b9c",
@@ -562,10 +562,6 @@
  "aiheet/aaniportti.md": {
   "sha": "1baebffd9e672c81",
   "aika": "2026-12-09T19:30:48.318Z"
- },
- "aiheet/lehti.md": {
-  "sha": "5707fe396379fad8",
-  "aika": "2026-12-09T19:30:52.498Z"
  },
  "aiheet/nostot.md": {
   "sha": "9e8e4b4fcbbed60d",
