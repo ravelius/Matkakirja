@@ -14,6 +14,7 @@ SÄÄNNÖT:
 22. Kadut, risteykset, tiemerkinnät, sillan kansi ja kalusteiden paikat yhdestä katuprofiilista viivoina eikä ruudukosta: SUUNNITTELUN selvitys (mallipeli, osm2streets, Streets GL, vanhan pelin katunauhat), päätös KK:lle [P-261219-21]
 23. Ylhäältä katsottu aukio ilman vihreitä raitoja, sillat istuvat rantaan ja veteen, kirkon torni ei musta, varjo pysyy maassa paikallaan kameran liikkuessa; viat yleisinä sääntöinä kaikkiin kaupunkeihin [P-261220-1]
 24. Sillanpään katu pysyy samana pienellä kulman muutoksella: ei vaihdu tasaisesta risteyksestä alas painuvaksi luiskaksi [P-261220-3] (-4 ja -5 sama kuin -3)
+25. Pieni viherlaikku pidetään: istutusallas, reunakivi ja pensas, koko kaupunki [P-261220-9]
 
 EI VIKA:
 - Ei vielä merkittyjä.
