@@ -1530,6 +1530,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-56",
+   "nimi": "roolien-nollaus-kysymatta",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "20.12.2026",
+     "klo": "08.33",
+     "lahde": "P-261220-2",
+     "sanat": "nollaa NS, NUI ja PT, ja roolien nollaukset saa jatkossa tehdä kysymättä",
+     "sha": "a4537306e07e70af",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-20T06:34:51.973Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
