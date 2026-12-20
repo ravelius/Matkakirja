@@ -34,7 +34,7 @@ Polut swift-repon Sources/-kansiosta ilman .swift-päätettä. "tarkistamatta 19
 | puuhoito-swift | Maailma/Puut/PuuHoito | Leikatut puurivit puudatasta. (tarkistamatta 19.12.) | puut | LAV |
 | taivas-swift | Kokoonpano/TaivaanPiirto, Varjostimet/Taivas.slang, Tyokalut/{taivaskuva,taivasraidat.py} | Taivas, usva ja valon suunta. Vanha: taivas (tarkistamatta 19.12.) | kaikki näkymät | VS |
 | varjot-kytkenta | Kokoonpano/Varjot | Auringon varjot koko kaupunkiin kadulta lentoon. Vanha: kaupungin-valo (osin) (tarkistamatta 19.12.) | kaupungit | VS |
-| varjosaanto-swift | Maailma/Varjot/Varjosaanto | Varjojen sääntö yhdestä paikasta. (tarkistamatta 19.12.) | varjot | VS |
+| varjosaanto-swift | Maailma/Varjot/Varjosaanto + Varjokehat | Varjojen sääntö yhdestä paikasta; lukitus, toinen kehä. | varjot | VS |
 | varjokehat-swift | Maailma/Varjot/Varjokehat, Maailma/Varjot/Varjoreuna, Piirto/Varjokentta, Varjostimet/Yhteiset/Varjo.slangh, Varjostimet/VarjoKentta.slang | Varjokehät (sisäkkäiset varjoalueet, alue näkyvän maan mukaan) ja varjon reuna: kehän siluetin etäisyyskenttä (R8 puolikas) luetaan auringonOsuudessa, kun tekseli on kuvapistettä suurempi; Swift-malli Varjoreuna = varjostin (SAMA KAAVA). | varjot | VS |
 | varjoasetus-swift | Maailma/Varjot/Varjoasetus | Varjokuvan koko ja hakujen määrä yhdestä tietueesta. (tarkistamatta 19.12.) | varjot, laatutasot | VS |
 | elava-kello-swift | Kokoonpano/ElavaKello | Yksi kertyvä kello ja lepo elävälle pinnalle. Vanha: lepo, kartan-lepo (tarkistamatta 19.12.) | vesi, liikenne | VS |
