@@ -1,10 +1,10 @@
-# lehti-ja-nostot · vastuu NUI · tarkistettu 9.12.2026
+# lehti-ja-nostot · vastuu NUI · tarkistettu 20.12.2026
 
-TAVOITE: Osoitin: kortti jaettu kahtia, lehti (maalehti, kaupunkilehti) ja nostot (noston teksti, kulku, kortti, valikko); numerot ennallaan. [KK 9.12.2026]
+TAVOITE: Kartalla paikat, lehdessä syvyys. Lehti = paikallislehti: maalehti ja kaupunkilehti; nostot (teksti, kulku, kortti, valikko) kortissa nostot; numerot ennallaan. Kortti lehti yhdistetty tähän [KK 20.12.2026]. [KK 9.12.2026]
 
 SÄÄNNÖT:
 1. Nostojen kortti ja kaupunkikartta: kortti nostot 1. [R-2.11]
-2. Maalehden sivut: kortti lehti 2. [R-2.137]
+2. Maatasolla maalehden sivut nostoja; tärkeät vuoret, meret, joet, sillat avattavia (monta → valinta). [R-2.137] [R-2.11] [P-261205-19]
 3. LISÄÄ: kortti nostot 3. [R-2.41]
 4. Tekstin pituus: kortti nostot 4. [R-2.146]
 5. Pulun kysymykset ja visa: kortti nostot 5. [R-2.218]
@@ -13,11 +13,11 @@ SÄÄNNÖT:
 8. Historian hetki: kortti nostot 8. [R-2.13]
 9. Skandaalit: kortti nostot 9. [R-2.11]
 10. Nostojen määrä: kortti nostot 10. [R-11.15]
-11. Maalehden nimiö: kortti lehti 11. [R-2.42]
-12. Kaupunkilehti: kortti lehti 12. [R-2.138]
-13. Etusivu: kortti lehti 13. [R-3.22]
-14. Matkailijalle: kortti lehti 14. [R-2.172]
-15. Tuhoutunut kaupunki: kortti lehti 15. [R-11.24]
+11. Maalehden nimiö: maan nimi ja lippu; 2–4 aihesivua, minitehtävät, menovinkit; laajuus ensin. [R-2.42] [R-2.43] [R-2.44]
+12. Kaupunkilehti syventävä: ei nähtävyyksiä, turisti-infoa, Tapaa-nappia; lopussa osioluettelo. [R-2.138] [R-2.41]
+13. Etusivun johdatus 7–10 virkettä, sivun 1–2; kuvateksti 1; kannessa 3 laajaa kuvaa. [R-3.22] [R-11.20]
+14. Matkailijalle: kevyt, nykyhetki, tuoreet kuvat, vaarat suoraan. [R-2.172] [R-11.21] [R-11.23]
+15. Tuhoutunut kaupunki: nykykuvat, syy neutraalisti, ei taistelukuvia. [R-11.24]
 16. Kertojan vuodet: kortti nostot 16. [P-261117-70]
 17. Nostovalikko: kortti nostot 17. [P-261117-79]
 18. Nostopalkki: kortti nostot 18. [P-261118-40]
@@ -27,7 +27,7 @@ SÄÄNNÖT:
 22. Tarinan kuvat: kortti nostot 22. [P-261121-16]
 
 EI VIKA:
-- Ks. uudet kortit.
+- Saapuessa ei avaudu lehteä.
 
 TEKOTAPA:
-- Ks. uudet kortit.
+- tyylikirja. Nostot: nostot.

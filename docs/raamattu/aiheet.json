@@ -342,11 +342,6 @@
       "ÄÄ"
     ],
     [
-      "lehti",
-      "Lehti",
-      "NUI"
-    ],
-    [
       "nostot",
       "Nostot",
       "NUI"
@@ -360,6 +355,11 @@
       "kadut-ja-pinnat",
       "Kadut ja pinnat",
       "NS"
+    ],
+    [
+      "kansiot-ja-anto",
+      "Kansiot ja anto",
+      "KK"
     ]
   ]
 }

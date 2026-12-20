@@ -19,7 +19,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | iss-ja-avaruus | ISS ja avaruus | VS | 2.6 kt | 12.11.2026 |
 | isoisa-ja-tarina | Isoisä ja tarina | SK | 3.0 kt | 17.11.2026 |
 | pulu-ja-kysymykset | Pulu ja kysymykset | SK | 3.0 kt | 6.12.2026 |
-| lehti-ja-nostot | Lehti ja nostot | NUI | 1.3 kt | 9.12.2026 |
+| lehti-ja-nostot | Lehti ja nostot | NUI | 1.8 kt | 20.12.2026 |
 | saapuminen-ja-intro | Saapuminen ja intro | NUI | 3.0 kt | 10.12.2026 |
 | matkustus-ja-reitit | Matkustus ja reitit | PK | 3.0 kt | 12.11.2026 |
 | aarteet | Aarteet | PK | 3.0 kt | 17.11.2026 |
@@ -52,7 +52,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 13.12.2026 |
 | omistajan-kanssa | Omistajan kanssa | KK | 3.0 kt | 18.11.2026 |
 | nollaus-ja-luovutus | Nollaus ja luovutus | PT | 3.0 kt | 22.11.2026 |
-| tyolista-ja-karjet | Työlista ja kärjet | KK | 3.6 kt | 8.12.2026 |
+| tyolista-ja-karjet | Työlista ja kärjet | KK | 2.3 kt | 8.12.2026 |
 | agentit-ja-komennot | Agentit ja komennot | PT | 3.0 kt | 7.12.2026 |
 | latausruutu | Latausruutu | NUI | 3.0 kt | 10.12.2026 |
 | kaupungin-pohja | Kaupungin pohja | KS | 3.0 kt | 10.12.2026 |
@@ -72,7 +72,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.4 kt | 9.12.2026 |
 | aaniluvat | Ääniluvat | ÄÄ | 2.4 kt | 9.12.2026 |
 | aaniportti | Ääniportti | ÄÄ | 1.5 kt | 9.12.2026 |
-| lehti | Lehti | NUI | 1.0 kt | 9.12.2026 |
-| nostot | Nostot | NUI | 2.3 kt | 9.12.2026 |
+| nostot | Nostot | NUI | 2.4 kt | 9.12.2026 |
 | noston-kohtaukset | Noston kohtaukset | NUI | 1.5 kt | 9.12.2026 |
 | kadut-ja-pinnat | Kadut ja pinnat | NS | 3.0 kt | 9.12.2026 |
+| kansiot-ja-anto | Kansiot ja anto | KK | 1.8 kt | 20.12.2026 |

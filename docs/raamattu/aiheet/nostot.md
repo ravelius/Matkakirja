@@ -24,4 +24,4 @@ EI VIKA:
 - Ei vielä merkittyjä.
 
 TEKOTAPA:
-- tyylikirja, pulu-ja-kysymykset; tools/laske-karttanostot.mjs. Lehti: lehti.
+- tyylikirja, pulu-ja-kysymykset; tools/laske-karttanostot.mjs. Lehti: lehti-ja-nostot.
