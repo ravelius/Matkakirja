@@ -80,7 +80,8 @@ tyyppi() {
     *.json) echo 'application/json; charset=utf-8' ;; *.jpg|*.jpeg) echo image/jpeg ;; *.png) echo image/png ;;
     *.webp) echo image/webp ;; *.avif) echo image/avif ;; *.ktx2) echo image/ktx2 ;; *.glb) echo model/gltf-binary ;;
     *.js|*.mjs) echo 'text/javascript; charset=utf-8' ;; *.txt) echo 'text/plain; charset=utf-8' ;;
-    *.bin|*.bytes|*.astc|*.astcm) echo application/octet-stream ;; *.tif|*.tiff) echo image/tiff ;; *.gif) echo image/gif ;; *.mp4) echo video/mp4 ;; *.geojson) echo application/geo+json ;;
+    *.bin|*.bytes|*.astc|*.astcm|*.ihm) echo application/octet-stream ;;  # JU 20.12.: *.ihm ihmiset (LAV)
+    *.tif|*.tiff) echo image/tiff ;; *.gif) echo image/gif ;; *.mp4) echo video/mp4 ;; *.geojson) echo application/geo+json ;;
     *.ttf) echo font/ttf ;; *.otf) echo font/otf ;; *.woff) echo font/woff ;; *.woff2) echo font/woff2 ;;
     *.gz) echo application/gzip ;;  # JU 9.11. talopalat (pelin koko osa 2): EI Content-Encodingia, laite tarkistaa .gz:n sha256:n sellaisenaan
     *.terrain) echo application/vnd.quantized-mesh ;;  # KS 12.10. (korjattu 15.5x): gzip-pakattu → Content-Encoding: gzip, kuten maailmanmaasto
