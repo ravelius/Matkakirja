@@ -1,6 +1,6 @@
 # kadut-ja-pinnat · vastuu NS · tarkistettu 9.12.2026
 
-TAVOITE: Kadut, jalkakäytävät ja maan pinnat ovat todellisten mittojen mukaisia ja rajoiltaan siistejä joka etäisyydeltä; kadun ja pintojen puolikas jaettiin kortista kaupungin-pohja. [KK 9.12.2026]
+TAVOITE: Kadut, jalkakäytävät ja maan pinnat ovat todellisten mittojen mukaisia ja rajoiltaan siistejä joka etäisyydeltä [KK 9.12.2026]
 
 SÄÄNNÖT:
 9. Kaikki maassa oleva (auto, pyörä, ihminen, kaluste, kamera) saa korkeuden ja kaltevuuden yhteisestä maan osasta, myös maaston muuttuessa; lajin mukaan auto ja pyörä kallistuvat, ihminen ja tolppa pystyssä. [P-261129-2] [P-261129-6]
@@ -13,11 +13,12 @@ SÄÄNNÖT:
 21. Katupinta (ajorata, reunat, aukion nurmet ja kiveys) näkyy joka etäisyydellä ja tarkkuustasolla koko kaupungissa; tasojen rajat limittyvät ja vaihto liukuu (eri asia kuin 18); testi joka tasolle ja rajalle [P-261219-19]
 22. Kadut, risteykset, tiemerkinnät, sillan kansi ja kalusteiden paikat yhdestä katuprofiilista viivoina eikä ruudukosta: SUUNNITTELUN selvitys (mallipeli, osm2streets, Streets GL, vanhan pelin katunauhat), päätös KK:lle [P-261219-21]
 23. Ylhäältä katsottu aukio ilman vihreitä raitoja, sillat istuvat rantaan ja veteen, kirkon torni ei musta, varjo pysyy maassa paikallaan kameran liikkuessa; viat yleisinä sääntöinä kaikkiin kaupunkeihin [P-261220-1]
-24. Sillanpään katu pysyy samana pienellä kulman muutoksella: ei vaihdu tasaisesta risteyksestä alas painuvaksi luiskaksi [P-261220-3] (-4 ja -5 sama kuin -3)
+24. Sillanpään katu pysyy samana pienellä kulman muutoksella: ei vaihdu tasaisesta risteyksestä alas painuvaksi luiskaksi [P-261220-3][-4][-5]
 25. Pieni viherlaikku pidetään: istutusallas, reunakivi ja pensas, koko kaupunki [P-261220-9]
+26. Rantamuuri karttaviivan mukaan, nykytarkkuus (>0,5 m 0,45 %, >0,2 m 2,89 %), ei oiota; vienti pysähtyy yli rajan [P-261220-13]
 
 EI VIKA:
 - Ei vielä merkittyjä.
 
 TEKOTAPA:
-- Katumitat docs/kohteet-tyyli/pariisi-katumitat.md; pohjakartta ja sillat: kaupungin-pohja.
+- Pohjakartta ja sillat: kaupungin-pohja.
