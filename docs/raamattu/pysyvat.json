@@ -1574,6 +1574,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-58",
+   "nimi": "RASKAAT AJOT KAKSI RINNAN",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "20.12.2026",
+     "klo": "16.25",
+     "lahde": "P-261220-16",
+     "sanat": "Se on perinteisesti ollut kaksi. Tämä pitäisi saada pysyväksi myös koska sama asia tulee viikottain eteen",
+     "sha": "a5e93bc5db12d1c2",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-20T14:25:52.028Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
