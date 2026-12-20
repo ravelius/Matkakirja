@@ -7,7 +7,7 @@ SÄÄNNÖT:
 2. KK:n tehtävät omina riveinään; KK lukee listan nollattuna ensin. [R-7.4]
 3. Suunnitelman osat samoin. Rivillä tekijä, paikka jonossa ja kärki; tekijällä enintään yksi rivi työn alla; omistajaa odottava este alkaa sanalla SINÄ. [P-261110-9]
 4., 8., 15., 17.–19. → kansiot-ja-anto 1–6
-5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. [R-7.49][P-261125-28] Kärjessä nyt paketti Tekniset perusasiat (tarkkuus kuvakoon mukaan, lento ja kävely samaa polkua, pyöriminen, omistajan viat); uusi sisältö sen jälkeen. [P-261211-36]
+5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. [R-7.49][P-261125-28] Kärjessä nyt kohdan 20 järjestys. [P-261220-19]
 6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200]
 7. Rivi valmis, kun työ on asennettavissa versiossa; versio riville, KK tarkistaa. [P-261110-9][P-261129-38]
 9. Yö kuten päivä (työ, jako, ajot, julkaisut); yöllä ei viestiä omistajalle. Tehdyt suljetaan, päätettävät KK:lle. [R-7.46][P-261201-35]
@@ -17,7 +17,7 @@ SÄÄNNÖT:
 13. Vahdit ja ajastukset tools/kunto/VAHDIT.md:ssä; lopetettu pois heti. [R-7.41]
 14. Asennussivun osiot väkäsen takana; Iso kaari Jonossa-otsikon alla. [P-261123-68]
 16. Säätimet ja kytkimet: kortti saatimet 1–4. [P-261208-29]
-20. Järjestys: alue Louvre – Pont Neuf – Notre-Dame ensin valmiiksi, ulkopuoliset kansiot (KS tunnelit, rinnelammet, kanavien rannat ym.) jonon perään [P-261220-11]; alueella 1) nostot ja kamera, 2) tiet, varjot ja joen reuna; elävän kaupungin kansiot (autot, pysäköidyt, kaksipyöräiset, jokialukset, linnut, liput, ruoho, ihmiset, maamerkinnät) perään, JÄRJESTYS: varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla. [P-261219-18]
+20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja käyttöliittymä vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 toinen kaupunki [P-261220-18][P-261220-19]. Alue Louvre – Pont Neuf – Notre-Dame ensin, ulkopuoliset kansiot jonon perään [P-261220-11]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet pois omistajan sanaan asti; muut elävän kaupungin kansiot JÄRJESTYS: varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta tarkistetaan, mitä vanhassa pelissä on; äänitteet vanhasta, ei generointia [P-261220-19]
 
 EI VIKA:
 - Kärjen ulkopuolinen odottaa.
