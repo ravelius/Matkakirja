@@ -1596,6 +1596,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-59",
+   "nimi": "ENSIN TARKISTETAAN VANHA PELI",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "20.12.2026",
+     "klo": "16.47",
+     "lahde": "P-261220-19",
+     "sanat": "Kaikki äänitteet saat vanhasta pelistä. Pitää aina tarkistaa mitä vanhassa on. Muuten hyvä työlista paitsi napit ja käyttöliittymä kannattaa kopioida vanhasta jo kohta.",
+     "sha": "012133b8c0a397f0",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-20T14:47:50.455Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
