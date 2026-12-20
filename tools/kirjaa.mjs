@@ -29,6 +29,7 @@
  *   node tools/kirjaa.mjs pelissa --osa "<otsikko>"           yhden otsikon rivit (= osiotiedosto pelissa/<osio>.md)
  *   node tools/kirjaa.mjs uusi-aihe <tunnus> "<nimi>" --perustelu "…"          pyyntö KK:lle
  *   node tools/kirjaa.mjs hyvaksy-aihe <tunnus> "<nimi>" <vastuu>               vain KK
+ *   node tools/kirjaa.mjs yhdista-aihe <pois> <kohde>                          vain KK: kohdekortti ensin, sitten aihe pois (KK 20.12. 13.10)
  *   Kirjaukset kulkevat työpuun /Users/Shared/Claude/wt/raamattu haarasta kirjaus PR:nä mainiin (PT yhdistää vihreänä).
  *   node tools/kirjaa.mjs alusta                             kerran: rakenteen rekisteröinti (vain ilman rekisteriä)
  *   node tools/kirjaa.mjs tila [--json]                       mittarit (myös kuntotarkastus, luku 13)
@@ -642,6 +643,24 @@ if (komento === 'hae') {
   writeFileSync(join(R, 'aiheet.json'), JSON.stringify(j, null, 2) + '\n');
   generoiAiheet(); kirjaaRekisteriin([join(R, 'aiheet.json'), join(R, 'AIHEET.md')]);
   console.log(`LISÄTTY ${tunnus}; commit ${commit(`Kirjaus: aihe ${tunnus}`, [join(R, 'aiheet.json'), join(R, 'AIHEET.md'), join(R, '.kirjattu.json')])}`);
+} else if (komento === 'yhdista-aihe') {
+  // KK:N PÄÄTÖS 20.12.2026 klo 13.10: aiheraja 72 pysyy; aihe yhdistetään toiseen. Kohdekortti kirjataan ensin (kirjaa kortti <kohde>),
+  // sitten tämä poistaa yhdistetyn aiheen luettelosta, sen korttitiedoston ja rekisteririvin.
+  valmistelePuu();
+  const [pois, kohde] = loput;
+  if (process.env.KIRJAA_KUKA !== 'KK') kuolema('vain KK (KIRJAA_KUKA=KK)');
+  if (!pois || !kohde || pois === kohde) kuolema('kirjaa yhdista-aihe <pois> <kohde>');
+  vaadiAihe(pois); vaadiAihe(kohde);
+  if (PERUSTA[pois] || PERUSTA[kohde]) kuolema('HYLÄTTY: perustaa (A, B, C, KIRJASTOT…) ei yhdistetä');
+  const j = luettelo();
+  j.aiheet = j.aiheet.filter(([t]) => t !== pois);
+  writeFileSync(join(R, 'aiheet.json'), JSON.stringify(j, null, 2) + '\n');
+  const p = korttiPolku(pois);
+  if (existsSync(p)) git('rm', '-q', '--', relative(JUURI, p));
+  const r = rekisteri(); delete r[relative(R, p)];
+  writeFileSync(join(R, '.kirjattu.json'), JSON.stringify(r, null, 1) + '\n');
+  generoiAiheet(); kirjaaRekisteriin([join(R, 'aiheet.json'), join(R, 'AIHEET.md')]);
+  console.log(`YHDISTETTY ${pois} → ${kohde}; commit ${commit(`Kirjaus: aihe ${pois} yhdistetty aiheeseen ${kohde}`, [join(R, 'aiheet.json'), join(R, 'AIHEET.md'), join(R, '.kirjattu.json')])}`);
 } else if (komento === 'alusta') {
   // kertaluonteinen: rakenteen ensimmäinen rekisteröinti (vain kun .kirjattu.json puuttuu; muuten ovi on jo käytössä)
   if (existsSync(join(R, '.kirjattu.json'))) kuolema('HYLÄTTY: rekisteri on jo olemassa; muutokset vain komennoilla');
