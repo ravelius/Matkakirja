@@ -4,8 +4,8 @@
   "aika": "2026-12-20T11:25:10.552Z"
  },
  "AIHEET.md": {
-  "sha": "9e89f77f47eca679",
-  "aika": "2026-12-20T11:25:21.938Z"
+  "sha": "e11e8107c20a310e",
+  "aika": "2026-12-20T11:25:25.900Z"
  },
  "KIRJASTOT.md": {
   "sha": "d92fbc7bd2208b9c",
@@ -638,5 +638,9 @@
  "paatokset/2026-12/20.md": {
   "sha": "ea145fc3b68f708e",
   "aika": "2026-12-20T10:58:40.712Z"
+ },
+ "aiheet/kansiot-ja-anto.md": {
+  "sha": "c9707e537a0f7c7f",
+  "aika": "2026-12-20T11:25:25.900Z"
  }
 }
