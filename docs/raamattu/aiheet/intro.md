@@ -7,6 +7,7 @@ SÄÄNNÖT:
 2. Kuvia ~3 s: aloituskaupungissa 6, Pariisissa 5, muissa 3. William lukee nimen ja iskulauseen kuvien ajan. [R-2.161] [P-261111-10] [P-261111-8]
 3. Isoisän luenta ~2 s intron jälkeen; teksti samalla, kuva taitettuna. [P-261111-9] [P-261128-5] [P-261201-6]
 4. Aloituskaupungissa oma luenta, aarreteksti vain omistajan sanalla; Pulu kertoo Pöllön katoamisesta, viimeinen repliikki ohje. [R-2.161] [P-261201-15]
+5. Pariisin kamera-intro pidetään noin 60 s; loppunäkymää (8,0 s) ei lyhennetä. [P-261220-10]
 
 EI VIKA:
 - Ei vielä merkittyjä.
