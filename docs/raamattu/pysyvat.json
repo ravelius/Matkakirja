@@ -1552,6 +1552,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-57",
+   "nimi": "UUSI SESSIO AINA YLÄTASOLLE",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "20.12.2026",
+     "klo": "15.39",
+     "lahde": "P-261220-14",
+     "sanat": "irrota ja tee sääntö joka säilyy tilinvaihdon yli että jatkossa sessioita ei luoda noin",
+     "sha": "ddbb75fccd0594fd",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-20T13:39:48.532Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
