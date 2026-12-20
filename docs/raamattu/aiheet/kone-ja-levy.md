@@ -4,7 +4,7 @@ TAVOITE: Kone täydessä käytössä, ellei omistaja kiellä. Levyllä väljäst
 
 SÄÄNNÖT:
 1. Ajot, paistot ja käännökset täysillä kellon ympäri, myös omistajan ollessa koneella. Ei GUI-automaatiota hänen ruudulleen. Omistajan tarvitessa ajot väistävät (nice 20, MAC-TAUKO), mittaukset odottavat. Täysi teho ilman ydinkattoa: aiemmat katot (13/16 ydintä, 80 %) poistettu, neljä tekijää ennallaan [P-261210-24]; täysi teho vahvistettu [P-261219-8] (korvaa P-261210-9, P-261209-11, P-261209-18, P-261209-24). [P-261208-26] [P-261204-16] [P-261204-22] [P-261204-25] [P-261202-22] [P-261125-30] [P-261130-5] [P-261130-6] [P-261125-25] [R-12.13]
-2. Muuten ei alennettua prioriteettia. Rinnakkaisajot muistin ja mittauksen pätevyyden mukaan (JU); paisto, kun muisti ja käännöslukko vapaina. Kuvattoman ajon tarkkuus saa laskea, jos se tuo 3. rinnakkaisen. [P-261125-30] [P-261129-28] [R-12.12] Raskaita ajoja (käännös, testisarjat, KOKO_PARIISI, kuva-ajot, leivonta, vienti; portti ja kokovahti mukana) enintään 2 yhtä aikaa koko koneella yhteisessä ajojonossa; täynnä jono odottaa, ei hylkää; tekijä katsoo ennen ajoa, että käynnissä on alle 2. Sessioita ja apulaisia ei rajoiteta. [P-261219-3] [P-261220-15]
+2. Muuten ei alennettua prioriteettia. Rinnakkaisajot muistin ja mittauksen pätevyyden mukaan (JU); paisto, kun muisti ja käännöslukko vapaina. Kuvattoman ajon tarkkuus saa laskea, jos se tuo 3. rinnakkaisen. [P-261125-30] [P-261129-28] [R-12.12] Raskaita ajoja (käännös, testisarjat, KOKO_PARIISI, kuva-ajot, leivonta, vienti; portti ja kokovahti mukana) enintään 2 yhtä aikaa koko koneella yhteisessä ajojonossa; täynnä jono odottaa, ei hylkää; tekijä katsoo ennen ajoa, että käynnissä on alle 2. Pysyvä (S-58, tarkentaa S-26): sessioita ja apulaisia ei rajoiteta, mutta sessiolupa ei koske ajoja. [P-261219-3] [P-261220-15] [P-261220-16]
 3. Mittausikkunassa ei pushata eikä ajeta savukkeita; commit jää paikalliseksi. [R-12.13]
 4. Toisen prosessia ei pysäytetä jumissakaan; prioriteetin saa laskea, pid omistajalle. [R-12.13]
 5. Salasanaton sudo: vain 4 huoltokomentoa, uuden lisää vain omistaja; komento yksin sallintarivin muodossa. [R-12.11]
@@ -20,4 +20,5 @@ EI VIKA:
 TEKOTAPA:
 - Ennen GPU-työtä tools/gpu-vapaa.sh.
 - Ydinkatto: julkaisija-tyokalut/ydinkatto-vahti.zsh (YDINKATTO.paalla; vapaa < 20 % = YDINKATTO_VAPAA; pois: YDINKATTO.pois-<P-tunnus> → käännös- ja paistoapurit tauolla jaksoittain, STOP/CONT ≤ 0,5 s); ju-vahti ei aloita uutta Mac-ajoa, kun tauko ≥ 30 %. Vain omat käännösapurit; ei mittaus- eikä iPad-ajon aikana; irrotettu varmistin antaa CONT:n vahdin kaatuessa. Aikakatkaisu tai vääristynyt luku tauon takia → taustaluokka ja rivi. [P-261209-11]
+
 
