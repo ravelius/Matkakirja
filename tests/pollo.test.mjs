@@ -20,7 +20,6 @@ import assert from 'node:assert/strict';
 // Workerin järjestelmäkehote luetaan tiedostona: se on palvelimen koodia
 // eikä sitä tuoda peliin, joten merkkijonotarkistus on oikea mitta.
 import { readFileSync } from 'node:fs';
-import { onPaikkakysymys } from '../js/pulu-paikka.js';
 
 import {
   Pollo,
@@ -102,7 +101,6 @@ import {
   tyhjanTeksti,
   ajatteluKentat,
   mallikutsunKentat,
-  onSijaintikysymys,
   katkaiseKokonaiseen,
   vertaaSalaisuus,
   SAHKE_VASTAUKSEN_KATTO,
@@ -2796,28 +2794,51 @@ test('Sonnet 5.5: runko on ennallaan kenttien järjestystä myöten (paluu yhdel
   assert.equal(ilmanTekstia(chat), '{"model":"claude-sonnet-5-5","max_tokens":900,"thinking":{"type":"between_tools"},"stream":true}');
   assert.equal(ilmanTekstia(sahke), '{"model":"claude-sonnet-5-5","max_tokens":40,"thinking":{"type":"between_tools"},"temperature":0}');
   assert.deepEqual(Object.keys(sahke), ['model', 'max_tokens', 'thinking', 'system', 'messages', 'temperature']);
-  assert.doesNotMatch(JSON.stringify(chat.system), /Tämä kysymys koskee sijaintia/);
 });
 
-test('sijaintikysymys: palvelin pyytää PAIKKA-rivin Sonnet 5.6:lta, ja rivistä tulee kenttä paikka', async () => {
-  const kysymykset = ['Missä Sparta on?', 'Näytä Kreeta kartalla', 'Mihin Nilus laskee?', 'Mistä kirahvi tuli?', 'Paikanna Troija',
-    'Mikä on Delfoin sijainti?', 'Kuka Perikles oli?', 'Miksi Rooma kaatui?', 'Missään ei sada', ''];
-  for (const k of kysymykset) assert.equal(onSijaintikysymys(k), onPaikkakysymys(k), k);
-  const vastaus = 'Sparta on Peloponnesoksella.\n\nJATKOT:\nKuka hallitsi Spartaa?\nMillainen oli sen armeija?\nPAIKKA: Sparta | 37.07 | 22.43 | kaupunki';
-  const aja = (kysymys, striimi) => mallilla('claude-sonnet-5-6', () => ajaChat({ runko: { kysymys, striimi },
-    virta: [palaksi(vastaus), pysahdys('end_turn')], kerta: malliVastaus(vastaus) }));
-  const s = await aja('Missä Sparta on?', true), k = await aja('Missä Sparta on?', false);
-  for (const a of [s, k]) {
-    const viimeinen = a.kutsut[0].system.at(-1);
-    assert.match(viimeinen.text, /Tämä kysymys koskee sijaintia/);
-    assert.equal(viimeinen.cache_control, undefined, 'ohje on välimuistirajan jälkeen');
+/*
+ * PULUN VASTAUS EI LENNÄ KARTTAA (omistaja 21.12.2026, P-261221-29: "Ei kamera saa lentää pulun vastauksessa"): PAIKKA-riviä ei
+ * pyydetä, kenttää paikka ei palauteta, eikä mallin itse kirjoittama rivi näy pelaajalle.
+ */
+const PAIKKAKOKEET = {
+  'JATKOT-lohkon alla': 'Sparta on Peloponnesoksella.\n\nJATKOT:\nKuka hallitsi Spartaa?\nMillainen oli sen armeija?\nPAIKKA: Sparta | 37.07 | 22.43 | kaupunki',
+  'jatkojen välissä kysymysmerkillä': 'Sparta on Peloponnesoksella.\n\nJATKOT:\nPAIKKA: Sparta? | 37.07 | 22.43 | kaupunki\nKuka hallitsi Spartaa?\nMillainen oli sen armeija?',
+  'ilman JATKOT-lohkoa': 'Sparta on Peloponnesoksella.\nPAIKKA: Sparta | 37.07 | 22.43 | kaupunki',
+  'ennen JATKOT-lohkoa': 'Sparta on Peloponnesoksella.\nPAIKKA: Sparta | 37.07 | 22.43 | kaupunki\n\nJATKOT:\nKuka hallitsi Spartaa?\nMillainen oli sen armeija?',
+  'pienellä ja lihavoituna': 'Sparta on Peloponnesoksella.\n**Paikka:** Sparta | 37.07 | 22.43 | kaupunki',
+};
+
+test('sijaintikysymys: lähtevässä pyynnössä ei ole PAIKKA-ohjetta, eikä vastauksessa kenttää tai riviä', async () => {
+  for (const malli of ['claude-sonnet-5-6', 'claude-sonnet-5-5']) {
+    for (const [nimi, vastaus] of Object.entries(PAIKKAKOKEET)) {
+      for (const kysymys of ['Missä Sparta on?', 'Kuka Perikles oli?']) {
+        for (const pala of [1, 7, vastaus.length]) {   // merkki kerrallaan, paloina ja kokonaan
+          const virta = [];
+          for (let i = 0; i < vastaus.length; i += pala) virta.push(palaksi(vastaus.slice(i, i + pala)));
+          const s = await mallilla(malli, () => ajaChat({ runko: { kysymys, striimi: true }, virta: [...virta, pysahdys('end_turn')] }));
+          const loppu = s.tapahtumat.find((t) => t.laji === 'loppu');
+          assert.equal('paikka' in loppu.data, false, nimi);
+          assert.equal(loppu.data.vastaus, 'Sparta on Peloponnesoksella.', nimi);
+          assert.equal(loppu.data.jatkot.length, 2, nimi);
+          assert.equal(s.tapahtumat.filter((t) => t.laji === 'pala').map((t) => t.data.teksti).join('').trim(), 'Sparta on Peloponnesoksella.', `${nimi}, pala ${pala}`);
+          assert.doesNotMatch(JSON.stringify(s.tapahtumat), /paikka|37\.07/i, nimi);
+          assert.doesNotMatch(JSON.stringify(s.kutsut), /PAIKKA KARTALLA|PAIKKA:/, nimi);
+        }
+        const k = await mallilla(malli, () => ajaChat({ runko: { kysymys }, kerta: malliVastaus(vastaus) }));
+        assert.equal(k.data.vastaus, 'Sparta on Peloponnesoksella.', nimi);
+        assert.doesNotMatch(JSON.stringify(k.data), /paikka|37\.07/i, nimi);
+        assert.doesNotMatch(JSON.stringify(k.kutsut), /PAIKKA KARTALLA|PAIKKA:/, nimi);
+      }
+    }
   }
-  const loppu = s.tapahtumat.find((t) => t.laji === 'loppu');
-  assert.equal(loppu.data.paikka.nimi, 'Sparta');
-  assert.equal(k.data.paikka.nimi, 'Sparta');
-  assert.doesNotMatch(loppu.data.vastaus, /PAIKKA:/);
-  const muu = await aja('Kuka Perikles oli?', true);
-  assert.doesNotMatch(JSON.stringify(muu.kutsut[0].system), /Tämä kysymys koskee sijaintia/);
+});
+
+test('tavallinen teksti, joka alkaa sanalla paikka, säilyy vastauksessa ja striimissä', async () => {
+  const vastaus = 'Paikka on kuuluisa.\nPaikka: Peloponnesos, laakson pohjalla.\nPaikkakunta on vanha.';
+  const virta = [...vastaus].map(palaksi);
+  const s = await ajaChat({ runko: { striimi: true }, virta: [...virta, pysahdys('end_turn')] });
+  assert.equal(s.tapahtumat.filter((t) => t.laji === 'pala').map((t) => t.data.teksti).join(''), vastaus);
+  assert.equal(s.tapahtumat.find((t) => t.laji === 'loppu').data.vastaus, vastaus);
 });
 
 test('kululokirivi kertoo ensimmäisen tekstipalan viiveen, ei tekstiä', async () => {

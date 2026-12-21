@@ -196,7 +196,7 @@ test('kehote: äänitagisääntö on mukana selaimelle, ei natiiville', () => {
   assert.match(kehote, /OMAN ÄÄNESI/);
   assert.match(kehote, /KOSKAAN ydinvastaukseen/);
   assert.match(kehote, /JATKOT-riveille/);
-  assert.match(kehote, /PAIKKA-riville/);
+  assert.doesNotMatch(kehote, /PAIKKA/, 'chat ei pyydä paikkariviä (P-261221-29)');
 });
 
 test('kehote: sääntö selaimelle ja tagit siivoavalle natiiville (puhetagit: 1), ei vanhalle natiiville', async () => {

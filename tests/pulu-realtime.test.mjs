@@ -180,10 +180,11 @@ test('pulunKehote: ääni ja teksti jakavat saman pohjan, ääni ilman tekstimer
   const pohja = teksti.slice(0, teksti.indexOf('\n\nAVAINKÄSITTEET'));
   assert.ok(pohja.length > 10000, 'pohjakehote löytyy');
   assert.ok(aani.startsWith(pohja), 'äänikeskustelu ei saa samaa pohjaa');
-  for (const tekstiOsa of ['\nAVAINKÄSITTEET\n', '\nPAIKKA KARTALLA\n', '\nÄÄNITAGIT']) {
+  for (const tekstiOsa of ['\nAVAINKÄSITTEET\n', '\nÄÄNITAGIT']) {
     assert.ok(teksti.includes(tekstiOsa), `chatista puuttuu ${tekstiOsa}`);
     assert.ok(!aani.includes(tekstiOsa), `äänikehotteessa on ${tekstiOsa}`);
   }
+  assert.ok(!teksti.includes('PAIKKA KARTALLA'), 'chat ei pyydä paikkariviä (P-261221-29)');
   assert.ok(aani.includes('ÄÄNIKESKUSTELU'));
   assert.ok(aani.endsWith('Kaupunki, jossa pelaaja on: Oslo'));
   assert.equal(realtimeIstunto({ aani: 'ei-oikea' }).voice, 'ara', 'tuntematon ääni → pelin oletus');
