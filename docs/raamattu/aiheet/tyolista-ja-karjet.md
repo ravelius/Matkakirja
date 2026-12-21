@@ -1,4 +1,4 @@
-# tyolista-ja-karjet · vastuu KK · tarkistettu 8.12.2026
+# tyolista-ja-karjet · vastuu KK · tarkistettu 21.12.2026
 
 TAVOITE: Työ keskittyy harvaan: pelaaja saa valmiita kokonaisuuksia.
 
@@ -18,6 +18,7 @@ SÄÄNNÖT:
 14. Asennussivun osiot väkäsen takana; Iso kaari Jonossa-otsikon alla. [P-261123-68]
 16. Säätimet ja kytkimet: kortti saatimet 1–4. [P-261208-29]
 20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja käyttöliittymä vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 toinen kaupunki [P-261220-18][P-261220-19]. Alue Louvre – Pont Neuf – Notre-Dame ensin, ulkopuoliset kansiot jonon perään [P-261220-11]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet pois omistajan sanaan asti; muut elävän kaupungin kansiot JÄRJESTYS: varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta tarkistetaan, mitä vanhassa pelissä on; äänitteet vanhasta, ei generointia [P-261220-19]
+22. Opus-roolin kansio noin 6–8 h: liittyvät aloittamattomat yhteen, yksi palautus; Mac-ajot yhdessä erässä lopussa, väliajo vain jos seuraava osa riippuu luvusta. [P-261221-21]
 
 EI VIKA:
 - Kärjen ulkopuolinen odottaa.
