@@ -36,7 +36,7 @@ Lyhenteet: S = /Users/Shared/Claude, F = S/Matkakirja-fable/scratchpad. "Vain Ma
    (`node tools/raamattu-kirjaa.mjs "TILINVAIHTO …"`) ja F/asemataulu/osoitteet.md:n taulukkoon; Postivahdille, kun se on luotu.
 4. NOLLAUSAJAT [KK 13.12.2026 22.40]: kirjaa joka tilinvaihdossa kohdetilin viikkokiintiön nollausaika (get_usage) tähän listaan ja siirtoprompti.md:n A-osaan.
    - samireivinen@gmail.com (päätili, f04011ee): ma klo 09.00 (viimeksi 14.12.2026 09.00; kirjattu 13.12. 23.1x, 93 %).
-   - sami.reivinen@vvi.fi (ddaee6a2): ma klo 03.00 (seuraava 21.12.2026; kirjattu 14.12. 03.1x, 0 %; käytetty 98 %:iin 15.12. 21.44, vaihto → samireivinen@me.com [P-261215-8]).
+   - sami.reivinen@vvi.fi (ddaee6a2): ma klo 03.00 (seuraava 28.12.2026; kirjattu 21.12. 09.3x, 0 %; PT local_8d8ebf72).
    - samireivinen@me.com (3b47af34): ma klo 17.00 (seuraava 21.12.2026; kirjattu 15.12. 21.5x, 0 %; PT local_42a8adcc).
    - sami@valokuvaamoklik.fi (70b052cc): ti klo 01.00 (seuraava 22.12.2026; kirjattu 17.12. 08.3x, 0 %; PT local_cd7e8c8f).
    - vvi@vvi.fi (b408744a): pe klo 07.00 (seuraava 25.12.2026; kirjattu 19.12. 18.3x, 0 %; PT local_5df52e10).

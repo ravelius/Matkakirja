@@ -2,16 +2,301 @@
  "kysymykset": [],
  "rivit": [
   {
-   "otsikko": "Tilinvaihto päätilille samireivinen@gmail.com",
-   "teksti": "OMISTAJAN PÄÄTÖS 21.12. 00.07: \"Vaihdetaan nyt päätilille mahd nopeasti\". PT valmisteli 00.1x: siirtoprompti A-osa, osoitekirja-vvi-20261221.md, roolit luovuttavat.",
+   "otsikko": "Tilinvaihdossa tavalliseen päiväjärjestykseen: tehot takaisin, ei lisäsessioita",
+   "teksti": "Kortti tilit-ja-kiintio 9/16, docs/tilinvaihto.md 0.6 ja siirtoprompti päivitetty (PR 8677); koskee tätä vaihtoa: KS2, KS3, NS2 eivät jatka uudella tilillä.",
+   "lisa": "OMISTAJAN PÄÄTÖS 21.12. 09.24 (KK, P-261221-6): \"tilinvaihto-ohjeeseen voisi lisätä, että palataan takaisin normaaliin päiväjärjestykseen, eli lasketaan effortit takaisin, jos olit niitä nostanut, ja ei käytetä niitä ylimääräisiä sessioita.\"",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "PT",
+   "jarj": 100,
+   "ts": 1797838625874,
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10",
+   "valmistui": "21.12."
+  },
+  {
+   "otsikko": "Tilinvaihto: roolit luovuttavat, omistaja vaihtaa tilin",
+   "teksti": "PT valmistelee: siirtoprompti A päivitetty, osoitekirja talteen, roolit luovuttavat työn rajalla (käynnissä olevat ajot saa viedä loppuun); rivi KK:lle, kun omistaja voi vaihtaa.",
+   "lisa": "OMISTAJAN PÄÄTÖS 21.12. 09.00 (KK): \"Tehdään tilinvaihto\"; kohdetiliä ei nimetty, ei kysytä.",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "PT",
+   "jarj": 100,
+   "ts": 1797838625979,
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 21.12. 09.1x: 21.12. 09.3x: luovutukset 15/15 valmiit (luovutukset/*-20261221-09*.md); omistaja voi vaihtaa tilin.",
+   "valmistui": "21.12."
+  },
+  {
+   "otsikko": "Nopeusajo antaa luvut myös kuormassa, kolme epävakaata testiä odottaa ehtoa eikä … (JU)",
+   "teksti": "Aamun nopeusajo antaa joka päivä luvut: kuormassakin testien määrän, kaatuneet, vaiheiden kestot ja merkinnän siitä, kelpaako kesto vertailuun; katkennut vaihe ei vie mukanaan jo mitattua eikä estä seuraavia vaiheita. Kolme testiä ei enää hylkää toisten roolien paloja kuormassa, eikä yhtään rajaa löysätä. Kaksi uk-testiä voi ajaa rinnan. pienet-viat.md:n JU-osiosta poistuvat rivit, jotka on jo korjattu.",
    "lisa": "",
    "edistys": 1,
    "tila": "jonossa",
+   "tekija": "JU",
+   "jarj": -106,
+   "omistajalle": "Nopeusajo antaa luvut myös kuormassa, kolme epävakaata testiä odottaa ehtoa eikä ruutumäärää",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797833098495
+  },
+  {
+   "otsikko": "Joen reuna vanhan pelin mukaan, osa 2: kiinnitysrenkaat rantamuurissa ja kivipollarit … (KS2)",
+   "teksti": "Kun pelaaja kävelee Seinen alalaiturilla tai lentää matalalla sen yli, rantamuurissa riippuu tummia rautaisia kiinnitysrenkaita noin 15 m välein ja vesireunan reunakivellä seisoo kivipollareita noin 20 m välein, samoin mitoin ja samoilla säännöillä kuin vanhassa pelissä. Ylempää ne häipyvät omasta koostaan eivätkä näy pisteinä.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "KS",
+   "jarj": 0,
+   "omistajalle": "Joen reuna vanhan pelin mukaan, osa 2: kiinnitysrenkaat rantamuurissa ja kivipollarit laiturin",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797838304205
+  },
+  {
+   "otsikko": "Värin ulostulo vanhan pelin tavoin: valaistu putki lineaariseksi ja koodaus näyttöön … (VS)",
+   "teksti": "Kun pelaaja katsoo kaupunkia, valo ja värit näkyvät kuten vanhassa pelissä: varjot ovat vaaleammat, tummat katot ja tornit erottuvat eikä mikään pinta painu mustaksi, ja maa, puut, taivas, vesi ja teksti eivät haalistu. Koodissa väri kulkee yhdellä tavalla: valaistut pinnat lasketaan lineaarisena ja väri koodataan näyttöön yhdessä paikassa. Sen jälkeen vanhan pelin valon luvut siirtyvät sellaisinaan ja jokainen valon viritys tehdään vain kerran. Omistaja näkee muutoksen kuvina ennen kuin se menee junaan.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "VS",
+   "jarj": -15,
+   "omistajalle": "Värin ulostulo vanhan pelin tavoin: valaistu putki lineaariseksi ja koodaus näyttöön yhdessä",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797831415935
+  },
+  {
+   "otsikko": "Rantamuurin kaukotason kansi: muurin ja veden väli suljetaan kaukotasolla samoin kuin … (KS)",
+   "teksti": "muuratulla rannalla muurin ja veden väli on suljettu myös kaukotasolla samalla säännöllä kuin lähitasolla (yksi tapa: lähitason kansisääntö käytetään kaukotasolla, ei toista kantta). | KK:N PÄÄTÖS 07.22 21.12. (aiempi: M9 kauko lähitason etupinnalla) ENNEN: mittarin ETUPINTA-suodin käyttää kaukotasollakin lähitason etupintaa (272/299 rakoa muurin edessä vedessä) | NYT: A, kaukotasolla suodin kaukotason omalla etupinnalla; todelliset 17 kaukorakoa (7 rypästä) korjataan kansion säännöllä; lähitason M9:n kaatuminen mainissa (9, syvin 1,13 m) EI tämän kansion työtä → rivi KS:lle.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "KS",
+   "jarj": -65,
+   "omistajalle": "Rantamuurin kaukotason kansi: muurin ja veden väli suljetaan kaukotasolla samoin kuin lähitasolla",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797830646222
+  },
+  {
+   "otsikko": "Talojen pääsäikeen piikki iPadilla 66–128 ms → alle 20 ms: 1f6d5f4e ei korjannut iPadilla (LAV)",
+   "teksti": "LAV:n 1f6d5f4e (karsi() ilman teeVerkkoa) laski Macilla talojen pääsäikeen 18,73 → 7,5 ms, mutta iPadilla talojen suurin pääsäieaika pysyi 66–128 ms (VS i7 → i8b, LÄHDE-rivin TEE1-erittely-1.md ## i8b). Löydetään iPadin piikin kutsu ja poistetaan se pääsäikeestä niin, että talojen tyyli ja osat säilyvät.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "odottaa",
+   "tekija": "LAV",
+   "jarj": 1,
+   "omistajalle": "Talojen pääsäikeen piikki iPadilla 66–128 ms alle 20 ms: ei korjannut",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797828580915
+  },
+  {
+   "otsikko": "Napit ja käyttöliittymä vanhasta pelistä, seuraava puuttuva + pieni vika \"Vähennä … (NUI)",
+   "teksti": "Seuraava vanhan pelin nappi tai käyttöliittymän osa, jota uudessa pelissä ei vielä ole (ei noston palkki, valikko, nuolet, auto, zoom-napit, korttien äänet eikä vuodet: ne ovat nykyisessä kansiossa), toimii uudessa pelissä kuten vanhassa.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "NUI",
+   "jarj": -107,
+   "omistajalle": "Napit ja käyttöliittymä vanhasta pelistä, seuraava puuttuva + pieni vika \"Vähennä liikettä\"",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797828426026,
+   "tilanne": "21.12. 06.4x: PALAUTUS OK nui (sha edf735e64, 20261221-vanhan-pelin-napit-seuraava-puuttuva-ja-vahenna-liiketta-nui)",
+   "valmistui": "21.12."
+  },
+  {
+   "otsikko": "Kartan tarinamerkit ja nostojen piirrokset vanhasta pelistä (leikkeet, kyltit, poltetut … (SK)",
+   "teksti": "Pariisin kartalla näkyvät vanhan pelin tarinamerkit ja nostojen piirrokset (Grand Châtelet, Temple-torni, Orsay, Trocadéro ym.: leike tai kyltti) ja poltetut alat samoilla paikoilla ja samalla tavalla kuin vanhassa; napautus avaa oikean noston.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "SK",
+   "jarj": -6,
+   "omistajalle": "Kartan tarinamerkit ja nostojen piirrokset vanhasta pelistä",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797823660790
+  },
+  {
+   "otsikko": "Nostot ilman mallia vanhan mukaan: tähti ja hologrammi (NUI)",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-nostot-ilman-mallia-vanhan-mukaan-tahti-ja-hologrammi-nui (KK 21.12. 05.1x, omistaja 05.09; työjärjestys 2).",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "NUI",
+   "jarj": -106,
+   "omistajalle": "Nostot ilman mallia vanhan mukaan: tähti ja hologrammi",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797823720923
+  },
+  {
+   "otsikko": "Talotyypit katukuvan mukaan: talotyypit.py-säännöt, Haussmann ei vanhaksi rapatuksi (JU)",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-talotyypit-kuvan-mukaan-haussmann-ei-vanhaksi-rapatuksi-ju (KK 21.12. 05.1x, omistaja 05.09; työjärjestys 6).",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "LAV",
+   "jarj": 1,
+   "omistajalle": "Talotyypit katukuvan mukaan: talotyypit.py-säännöt, Haussmann ei vanhaksi rapatuksi",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797828581052
+  },
+  {
+   "otsikko": "Tiet vanhan pelin mukaan: seuraava puuttuva tien osa (KS2)",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-tiet-vanhan-pelin-mukaan-seuraava-puuttuva-tien-osa-ks2 (KK 21.12. 05.1x, omistaja 05.09; työjärjestys 5).",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "KS",
+   "jarj": -6,
+   "omistajalle": "Tiet vanhan pelin mukaan: seuraava puuttuva tien osa",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797838304300
+  },
+  {
+   "otsikko": "Korttien kuuntelu: tekstit vanhan mukaan, jotta äänite täsmää ja kaiutin näkyy (SK)",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-korttien-kuuntelu-tekstit-vanhan-mukaan-kaiutin-nakyviin-sk (KK 21.12. 05.1x, omistaja 05.09; työjärjestys 2).",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "SK",
+   "jarj": -7,
+   "omistajalle": "Korttien kuuntelu: tekstit vanhan mukaan, jotta äänite täsmää ja kaiutin näkyy",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797823662588
+  },
+  {
+   "otsikko": "Kadonneen rakennuksen palo ja sortuma noston kohtauksessa vanhasta (PK)",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-kadonneen-rakennuksen-palo-ja-sortuma-noston-kohtauksessa-vanhasta-pk (KK 21.12. 05.1x, omistaja 05.09; työjärjestys 2).",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "PK",
+   "jarj": -15,
+   "omistajalle": "Kadonneen rakennuksen palo ja sortuma noston kohtauksessa vanhasta",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797823715263
+  },
+  {
+   "otsikko": "Täysillä tokeneiden suhteen tilin nollaukseen 09.00 asti (omistaja 21.12. 05.09)",
+   "teksti": "OMISTAJAN PÄÄTÖS 21.12. 05.09: \"Tehkää täysillä tokeneiden suhteen.\" KK:n toimeenpano: ei säästötoimia eikä kattoja sessioille, rinnakkaistekijöille tai apulaisille 09.00 asti (annon katto 3 pois); raskaat ajot yhä enintään 2 rinnan. PT: anna PK/SK/KS2-kansiot, toinen lisäkansio SK, PK, KS2, NUI, JU, rinnakkaistekijä KS:lle ja NS:lle.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "PT",
+   "jarj": -200,
+   "omistajalle": "Työtä täysillä tilin nollaukseen asti.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797838634697,
+   "tilanne": "21.12. 09.3x: Suljettu: määräaika 21.12. 09.00 meni, tehot palautettu 10/10",
+   "valmistui": "21.12."
+  },
+  {
+   "otsikko": "Eiffel-torni rakentuu kertojan sanojen tahdissa vanhan pelin mukaan (PK)",
+   "teksti": "Kun kertoja kertoo Eiffel-tornin rakentamisesta, torni katoaa ja nousee pelaajan silmien edessä maasta huippuun kuten vanhassa pelissä: 1. taso, 2. taso, 3. taso ja huippu kertojan sanojen kohdalla. Kun nosto suljetaan, torni on heti kokonainen.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "PK",
+   "jarj": -10,
+   "omistajalle": "Eiffel-torni rakentuu kertojan sanojen tahdissa vanhan pelin mukaan",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797814952885
+  },
+  {
+   "otsikko": "Kartan tarinamerkit ja nostojen piirrokset vanhasta (SK)",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-kartan-tarinamerkit-ja-nostojen-piirrokset-vanhasta-sk (KK 21.12. 03.05, työjärjestys 2), säteet-kansion jälkeen.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "SK",
+   "jarj": -1,
+   "omistajalle": "Kartalle vanhan pelin tarinamerkit ja nostojen piirrokset.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797814851576
+  },
+  {
+   "otsikko": "Noston portti vanhasta: hengähdys lennon jälkeen ja jo perillä (PK)",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-noston-portti-vanhasta-hengahdys-lennon-jalkeen-ja-jo-perilla-pk (KK 21.12. 03.05, työjärjestys 2), PK:n avoimien jälkeen.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "PK",
+   "jarj": -16,
+   "omistajalle": "Nosto alkaa vanhan pelin tavoin lennon jälkeisen hengähdyksen jälkeen.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797823717772
+  },
+  {
+   "otsikko": "Joen reuna vanhan pelin mukaan: seuraava puuttuva osa (KS2)",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-joen-reuna-vanhan-pelin-mukaan-seuraava-puuttuva-ks2 (KK katsaus 21.12. 02.30 k. 2; työjärjestys 5), nykyisten töiden jälkeen.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "KS2",
+   "jarj": -7,
+   "omistajalle": "Joen rannalle seuraava vanhan pelin osa, jota uudessa vielä ei ole.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797827941483,
+   "tilanne": "21.12. 06.3x: PALAUTUS OK ks2 (sha 350bd26a0, 20261221-joen-reuna-vanhan-pelin-mukaan-seuraava-puuttuva-ks2)",
+   "valmistui": "21.12."
+  },
+  {
+   "otsikko": "Portin hukka 3: ensimmäinen yritys läpi yli 70 % ja portin oma hukka alle 5 % (JU)",
+   "teksti": "KK:n 18.12. 22.33 mittarit täyttyvät koko vuorokauden katsauksessa: hylättyjen osuus koneajasta alle 20 % (20.12.: 12 %, täyttyy jo), ensimmäinen yritys läpi yli 70 % (20.12.: 30/45 = 67 %), portin oma hukka alle 5 % (20.12.: 4/68 = 5,9 %, YLI).",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "JU",
+   "jarj": -101,
+   "omistajalle": "Portin hukka 3: ensimmäinen yritys läpi yli 70 % ja portin oma",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797814381251,
+   "tilanne": "21.12. 02.5x: PALAUTUS OK ju (sha 2bec8ba76, 20261221-portin-hukka-3-ensimmainen-yritys-yli-70-ja-oma-hukka-alle-5-ju)",
+   "valmistui": "21.12."
+  },
+  {
+   "otsikko": "Vanhan pelin napit: seuraava puuttuva ja Vähennä liikettä",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-vanhan-pelin-napit-seuraava-puuttuva-ja-vahenna-liiketta-nui (KK työn vahti 21.12. 01.44), nykyisen napit-kansion jälkeen.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "NUI",
+   "jarj": -100,
+   "omistajalle": "Seuraava vanhan pelin nappi uuteen peliin ja Vähennä liikettä -asetus toimimaan.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797811611338
+  },
+  {
+   "otsikko": "Portin hukka 3: ensimmäinen yritys yli 70 % ja oma hukka alle 5 %",
+   "teksti": "Kansio scratchpad/keskustelukanava/tehtavat/20261221-portin-hukka-3-ensimmainen-yritys-yli-70-ja-oma-hukka-alle-5-ju (KK työn vahti 21.12. 01.13). 20.12.: hylätyt 12 %, 1. yritys 67 %, oma hukka 5,9 %.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "JU",
+   "jarj": -103,
+   "omistajalle": "Tarkistus hylkää vielä hieman liian usein turhaan; korjataan, ettei koneaikaa hukata.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1797838618148,
+   "tilanne": "21.12. 09.3x: Suljettu: sama työ PALAUTUS OK ju 21.12. 02.5x (sha 2bec8ba76)",
+   "valmistui": "21.12."
+  },
+  {
+   "otsikko": "Kulkija b: hyppy maassa +8/+1 mainista",
+   "teksti": "b hyppy maassa +8/+1 mainista KS2:n jälkeen (302dee9e…3dc851af). KK:N PÄÄTÖS 20.12. 23.58 A; 1a PALAUTUS OK fe0b39b1.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "KS",
+   "jarj": 100,
+   "ts": 1797807231797
+  },
+  {
+   "otsikko": "Tilinvaihto päätilille samireivinen@gmail.com",
+   "teksti": "OMISTAJAN PÄÄTÖS 21.12. 00.07: \"Vaihdetaan nyt päätilille mahd nopeasti\". PT valmisteli 00.1x: siirtoprompti A-osa, osoitekirja-vvi-20261221.md, roolit luovuttavat.",
+   "lisa": "",
+   "edistys": 4,
+   "tila": "tehty",
    "tekija": "PT",
    "jarj": 100,
    "omistajalle": "Tili vaihdetaan päätilille heti.",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797804470356
+   "ts": 1797806540454,
+   "tilanne": "21.12. 00.4x: 21.12. 01.0x: kaikki roolit aloitettu, tilinvaihto-valmis 0, ohjeiden koe 10/10, siirtoprompti A merkitty"
   },
   {
    "otsikko": "Eiffel-torni rakentuu kertojan sanojen tahdissa vanhan pelin mukaan: noston kohtauksen … (PK)",
@@ -22,8 +307,9 @@
    "tekija": "PK",
    "jarj": -9,
    "omistajalle": "Eiffel-torni rakentuu kertojan sanojen tahdissa vanhan pelin mukaan: noston kohtauksen toiminnot datasta",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797802918881
+   "omistaja_vaihe": "kesken",
+   "ts": 1797814691015,
+   "tilanne": "21.12. 02.5x: 21.12. 03.1x: PT:n kaksoiskansio 20261221-eiffel-… peruttu (SEIS-KK, KK 03.05); voimassa kansio 20261220-eiffel-torni-rakentuu-kertojan-sanojen-tahdissa-noston-kohtauksen-toiminnot-vanhasta-pk.\n\nAiempi: 21.12. 02.5x: 21.12. 03.0x: Kansio scratchpad/keskustelukanava/tehtavat/20261221-eiffel-rakentuu-kertojan-tahdissa-vanhan-pelin-mukaan-pk (KK katsaus 02.30 k. 2), nykyisen intro-työn jälkeen."
   },
   {
    "otsikko": "Ihmiset pois näkyvistä",
@@ -65,22 +351,25 @@
    "edistys": 1,
    "tila": "jonossa",
    "tekija": "SK",
-   "jarj": 0,
+   "jarj": -2,
    "omistajalle": "Nostokohteiden säteet vanhan pelin mitoista: kadonnut rakennus ja tarinapaikka rajautuvat kokonsa mukaan",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797790271938
+   "omistaja_vaihe": "kesken",
+   "ts": 1797814953165,
+   "tilanne": "21.12. 02.5x: 21.12. 03.1x: PT:n kaksoiskansio 20261221-nostokohteiden-sateet-… peruttu (SEIS-KK, KK 03.05); voimassa kansio 20261220-nostokohteiden-sateet-vanhan-pelin-mitoista-…-sk.\n\nAiempi: 21.12. 02.5x: 21.12. 03.0x: Kansio scratchpad/keskustelukanava/tehtavat/20261221-nostokohteiden-sateet-vanhan-pelin-mitoista-sk (KK katsaus 02.30 k. 2), nykyisen nostot-työn jälkeen."
   },
   {
    "otsikko": "Palvelintarkistus kattaa nimetyt äänet ja kuvat: noston äänite, sanojen ajat, kortin kuva … (JU)",
    "teksti": "Kun pala tuo dataan tai koodiin uuden äänitteen, sanatiedoston, kuvan tai tehosteen nimen, portti tarkistaa heti, että tiedosto on palvelimella ja on sitä, mitä nimi lupaa, ja kertoo palauttajalle nimeltä, mikä puuttuu. Mainin koko viiteluettelo tarkistetaan lisäksi säännöllisesti ja ennen asennussivun vientiä, joten palvelimelta kadonnut tiedosto huomataan ennen omistajaa. Osoitesääntö on yhdessä paikassa: pelin oma sääntö ja tarkistuksen sääntö eivät voi erota huomaamatta.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "JU",
    "jarj": 0,
    "omistajalle": "Palvelintarkistus kattaa nimetyt äänet ja kuvat: noston äänite, sanojen ajat, kortin kuva",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797805317556
+   "ts": 1797806560732,
+   "tilanne": "21.12. 00.4x: PALAUTUS OK ju (sha 4b9d8e611, 20261220-palvelintarkistus-kattaa-nimetyt-aanet-ja-kuvat-puuttuva-aanite-tai-kuva-ei-paase-mainiin-ju)",
+   "valmistui": "21.12."
   },
   {
    "otsikko": "Talojen osakirjasto katukuvista: alueen Louvre – Pont Neuf – Notre-Dame talot luetaan … (LAV)",
@@ -111,12 +400,12 @@
    "teksti": "Kun nosto on auki, pelaaja pääsee palkista kaupungin jokaiseen paikkaan: kaupungin nimi avaa luettelon, nuolet vievät edelliseen ja seuraavaan, ja AUTO käy paikat läpi itsestään luennan tahdissa. Ruudun reunassa ovat plus ja miinus, joilla kohdetta katsotaan lähempää kierron jatkuessa. Kortti avautuu ja sulkeutuu paperin äänellä, ja nähtävyyden kortissa näkyy rakennusaika otsikon alla.",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "työn alla",
    "tekija": "NUI",
    "jarj": -41,
    "omistajalle": "Napit ja käyttöliittymä vanhasta pelistä: noston palkkiin kaupungin paikkojen valikko, nuolet ja",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797782472572
+   "ts": 1797808407658
   },
   {
    "otsikko": "Noston valo vanhasta pelistä: kun nosto aukeaa, muu kaupunki himmenee ja kohde jää valoon (VS)",
@@ -147,13 +436,15 @@
    "otsikko": "Pelin alku tulee pallolta ja intro saa äänet vanhan pelin mukaan: kamera laskeutuu … (PK)",
    "teksti": "Kun peli alkaa, pelaaja kuulee latausruudussa kaupungin nimen ja musiikin, ja maailman auetessa kamera on korkealla maapallon yllä ja laskeutuu yhtenä liikkeenä Pariisin ylle suoraan intron kierrokseen pysähtymättä. Musiikki soi katkeamatta latausruudusta intron loppuun, isoisän ääni alkaa kierroksen lopussa ja musiikki väistyy sen alta, kuten vanhassa pelissä. Sama kulku toimii jokaiselle kaupungille, jolla on intron taulukko ja äänidata.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "PK",
    "jarj": -7,
    "omistajalle": "Pelin alku tulee pallolta ja intro saa äänet vanhan pelin mukaan: kamera",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797779873655
+   "ts": 1797812460086,
+   "tilanne": "21.12. 02.2x: PALAUTUS OK pk (sha 68396d6af, 20261220-pelin-alku-pallolta-intron-alkuun-ja-intron-aanet-nimi-musiikki-ja-isoisan-luenta-pk)",
+   "valmistui": "21.12."
   },
   {
    "otsikko": "Katselupaikkatestin punainen A: alusta .porras puuttuu testin \"ylin piirretty pinta\" … (LAV)",
@@ -183,13 +474,15 @@
    "otsikko": "Noston esitys vanhan pelin mukaan: nähtävyyden 3D-mallin napautus avaa noston … (NUI)",
    "teksti": "Kun pelaaja napauttaa itse nähtävyyttä, vaikka Eiffel-tornin runkoa, aukeaa sama nosto kuin nimikyltistä. Nostossa, jolla ei ole 3D-kohdetta, kuva näkyy isona kehyksenä palkin alla kuten vanhassa pelissä, ja palkki kertoo jakson vuoden.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "NUI",
    "jarj": -42,
    "omistajalle": "Noston esitys vanhan pelin mukaan: nähtävyyden 3D-mallin napautus avaa noston, mallittoman noston",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797779115077
+   "ts": 1797808407658,
+   "tilanne": "21.12. 01.1x: PALAUTUS OK nui (sha 4aabbfe59, 20261220-noston-esitys-vanhan-mukaan-mallin-napautus-avaa-noston-kehyskuva-ja-vuosilappu-nui)",
+   "valmistui": "21.12."
   },
   {
    "otsikko": "Noston kamera-ajo napautuksesta loppuun vanhan pelin mukaan: kamera lähtee heti kun … (PK)",
@@ -298,14 +591,14 @@
    "otsikko": "Raskaat ajot enintään kaksi rinnan",
    "teksti": "OMISTAJAN PÄÄTÖS 16.14 P-261220-15: yksi yhteinen ajojono, enintään 2 rinnan; kansio 20261220-yksi-yhteinen-ajojono-raskaille-ajoille-enintaan-kaksi-rinnan-ju; kortti kone-ja-levy 2 (PR 8660); rivi kaikille tekijöille lähetetty",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 4,
+   "tila": "tehty",
    "tekija": "JU",
    "jarj": 100,
    "omistajalle": "Enintään kaksi raskasta ajoa kerrallaan, loput odottavat jonossa.",
    "omistaja_vaihe": "kesken",
-   "ts": 1797776835604,
-   "tilanne": "20.12. 16.2x: OMISTAJAN PÄÄTÖS 16.25 P-261220-16 (S-58, pysyvä): katto 2 omistajan, mittaus pois; JU:n M3 = ohjelman pakottama katto + testi, ydinkatto-vahti yhdeksi järjestelmäksi; kone-ja-levy (PR 8662), tilinvaihto.md (PR 8663), vakioaloitusviesti"
+   "ts": 1797806609936,
+   "tilanne": "21.12. 00.4x: PALAUTUS OK f513d1e1 20.12. 16.52 (M 5/5), JU 21.12.\n\nAiempi: 20.12. 16.2x: OMISTAJAN PÄÄTÖS 16.25 P-261220-16 (S-58, pysyvä): katto 2 omistajan, mittaus pois; JU:n M3 = ohjelman pakottama katto + testi, ydinkatto-vahti yhdeksi järjestelmäksi; kone-ja-levy (PR 8662), tilinvaihto.md (PR 8663), vakioaloitusviesti"
   },
   {
    "otsikko": "Yksi yhteinen ajojono ja lukko kaikille raskaille ajoille koneella, enintään 2 rinnan, ja … (JU)",
@@ -522,12 +815,12 @@
    "teksti": "Kolme sarjaa on koko Pariisilla vihreitä: maa ei nouse veden yläpuolelle rannan lähellä millään laatan tasolla, puita ja kalusteita ei ole rantaportaalla eikä veden alla, talojen osamerkit syntyvät, rantamuurissa on aukko vain rantaportaan kohdalla ja jokaisen sillan pää on piirretyllä pinnalla.",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "työn alla",
    "tekija": "KS",
    "jarj": -65,
    "omistajalle": "Koko Pariisin punaiset testit, joki, rannat ja siltojen päät: maa pysyy veden",
    "omistaja_vaihe": "kesken",
-   "ts": 1797802071873,
+   "ts": 1797807218801,
    "tilanne": "20.12. 15.2x: OMISTAJAN PÄÄTÖS 20.12. 15.26 (P-261220-13): rantamuurin nykyinen tarkkuus hyväksytty (>0,5 m 0,45 %, >0,2 m 2,89 %); KS asettaa RantamuurinMittarin rajat nykytasolle ja viennin ehto pysäyttää (kadut-ja-pinnat 26)"
   },
   {
@@ -639,12 +932,12 @@
    "teksti": "Kun swift-main liikkuu, ohjelma ajaa koko Pariisin testit mainin kärjestä, ja jos jokin muuttuu punaiseksi, se hakee syyllisen mergen itse ja kertoo sen PT:lle ja KK:lle yhdellä rivillä tunnin sisällä, niin ettei punainen main jää huomaamatta eikä syyllistä haeta käsin.",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "työn alla",
    "tekija": "JU",
-   "jarj": -2,
+   "jarj": -102,
    "omistajalle": "Koko Pariisin testit mainista ohjelmalla: punainen main huomataan tunnissa ja syyllinen merge",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797805317398
+   "ts": 1797814381251
   },
   {
    "otsikko": "Koko Pariisin kulkijatesti vihreäksi, KS2:n osa: kaupunkirajan uusien palojen viat … (KS2)",
@@ -664,14 +957,15 @@
    "otsikko": "Koko Pariisin kulkijatesti vihreäksi, KS:n osa: rannan hypyt siltojen päissä, kannen ja … (KS)",
    "teksti": "Koko Pariisin kulkijatesti ei kaadu yhteenkään mergen bd359646 tuomaan ongelmaan: rannan hypyt siltojen päissä ovat katon sisällä, kannen ja maan rajan siirtymät luettelon sisällä ja b-rivit lukon tasolla, ja kanavat ja lammet pysyvät sileinä.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "KS",
    "jarj": -66,
    "omistajalle": "Kävelijä kulkee rannoilla ja siltojen päissä ilman hyppyjä.",
    "omistaja_vaihe": "kesken",
-   "ts": 1797804651748,
-   "tilanne": "20.12. 23.2x: KS:n työjärjestys 23.5x: tämä NYT (1a), sitten punaiset testit (KS 20.12.)."
+   "ts": 1797807218801,
+   "tilanne": "21.12. 00.5x: PALAUTUS OK ks (sha fe0b39b16, 20261220-kulkijatesti-vihreaksi-rannan-hypyt-siltojen-paissa-ja-kannen-raja-ks)\n\nAiempi: 20.12. 23.2x: KS:n työjärjestys 23.5x: tämä NYT (1a), sitten punaiset testit (KS 20.12.).",
+   "valmistui": "21.12."
   },
   {
    "otsikko": "Koko Pariisin kulkijatesti kaatuu mainissa: bisect loppuun ja syyllinen merge nimetään (JU)",
@@ -704,13 +998,14 @@
    "teksti": "Omistaja: 'Huomaa virheet ekassa' (kuva 1). Yleisenä sääntönä kaikkiin kirkkoihin. OMISTAJAN PÄÄTÖS 20.12. 06.47 P-261220-1 (kuvat docs/raportit/kaappaukset/omistaja-20261220/0646-*.png, versio 0.298)",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
-   "tekija": "KS2",
-   "jarj": -2,
-   "tilanne": "20.12. 18.4x: aloitettu (siltakansio odottaa KOKO-vahtia): syy = valaistus (lyijy 0,1 × varjon taivasvalo, data kunnossa, nollanormaaleja 0 koko mallistossa); KK PAATETTAVA metallin taivasheijastus\n\nAiempi: 20.12. 07.0x: tehtävä lähti (20261220-kirkon-keskitorni-ei-musta-ks2)\n\nAiempi: 20.12. 06.5x: 20.12. kansio pyydetty SUUNNITTELULTA (PT)",
-   "ts": 1797802018950,
+   "tila": "odottaa",
+   "tekija": "KS",
+   "jarj": -3,
+   "tilanne": "21.12. 07.0x: palautus kesken: puuttuvat M M2\n\nAiempi: 21.12. 07.0x: palautus hylätty (uk)\n\nAiempi: 21.12. 07.0x: palautus hylätty (lahdeteksti)\n\nAiempi: 21.12. 07.0x: palautus hylätty (pelissa)\n\nAiempi: 20.12. 18.4x: aloitettu (siltakansio odottaa KOKO-vahtia): syy = valaistus (lyijy 0,1 × varjon taivasvalo, data kunnossa, nollanormaaleja 0 koko mallistossa); KK PAATETTAVA metallin taivasheijastus\n\nAiempi: 20.12. 07.0x: tehtävä lähti (20261220-kirkon-keskitorni-ei-musta-ks2)\n\nAiempi: 20.12. 06.5x: 20.12. kansio pyydetty SUUNNITTELULTA (PT)",
+   "ts": 1797838304393,
    "omistajalle": "Kirkon keskitorni ei musta",
-   "omistaja_vaihe": "kesken"
+   "omistaja_vaihe": "kesken",
+   "este": "palautus kesken: puuttuvat M M2"
   },
   {
    "otsikko": "Aukio ilman vihreitä raitoja ja valkoista viivaa, lyhtypylväät eivät rivissä keskellä aukiota (KS)",
@@ -721,7 +1016,7 @@
    "tekija": "KS",
    "jarj": -62,
    "tilanne": "20.12. 07.0x: tehtävä lähti (20261220-aukio-ilman-vihreita-raitoja-ja-lyhdyt-reunoilla-ks)\n\nAiempi: 20.12. 06.5x: 20.12. kansio pyydetty SUUNNITTELULTA (PT)",
-   "ts": 1797743424652,
+   "ts": 1797822719666,
    "omistajalle": "Aukio ilman vihreitä raitoja ja valkoista viivaa, lyhtypylväät eivät rivissä keskellä aukiota",
    "omistaja_vaihe": "kesken"
   },
@@ -1019,7 +1314,7 @@
    "jarj": -2,
    "omistajalle": "Työkalujen viat pois, jotta palautukset eivät kaadu turhaan",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797728739138,
+   "ts": 1797832999432,
    "tilanne": "20.12. 03.0x: palautus kesken: puuttuvat M M6",
    "este": "palautus kesken: puuttuvat M M6"
   },
@@ -1329,7 +1624,7 @@
    "jarj": 100,
    "omistajalle": "Rantamuurin juuren rako suljetaan myös kaukaa katsottuna.",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797706373499
+   "ts": 1797838304485
   },
   {
    "otsikko": "Uuden pelin kirjastoportti (JU)",
@@ -1621,14 +1916,15 @@
    "otsikko": "Ruutukuvan valmius odottaa rannat ja sillat",
    "teksti": "valmius (nakyvaaKesken) mukaan rannat ja sillat; pienet-viat r. 494 ja 465",
    "lisa": "TK/20261219-ruutukuvan-valmius-odottaa-rannat-ja-sillat-ks2",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "KS2",
    "jarj": -1,
-   "ts": 1797802019112,
-   "tilanne": "19.12. 19.0x: tehtävä lähti (20261219-ruutukuvan-valmius-odottaa-rannat-ja-sillat-ks2)",
+   "ts": 1797810411703,
+   "tilanne": "21.12. 01.4x: PALAUTUS OK ks2 (sha 1af317e21, 20261219-ruutukuvan-valmius-odottaa-rannat-ja-sillat-ks2)\n\nAiempi: 19.12. 19.0x: tehtävä lähti (20261219-ruutukuvan-valmius-odottaa-rannat-ja-sillat-ks2)",
    "omistajalle": "Ruutukuvan valmius odottaa rannat ja sillat",
-   "omistaja_vaihe": "kesken"
+   "omistaja_vaihe": "kesken",
+   "valmistui": "21.12."
   },
   {
    "otsikko": "Pariisin kohdetietojen rutiinikunto (SK): 28 riviä toinen lähde, 10 tyhjää tarinaa, 4 … (SK)",
@@ -2069,7 +2365,7 @@
    "jarj": 95,
    "omistajalle": "Rinnelampien ja porrastettujen altaiden maa veden tasoon: lampi ja allas omassa tasossaan",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797764511381
+   "ts": 1797838304579
   },
   {
    "otsikko": "Raideketju uudelleen uusia kansia vasten: raiteet.mkr.gz kohtaa nykyiset kannet ilman … (KS)",
@@ -2164,7 +2460,7 @@
    "jarj": -22,
    "omistajalle": "Kehätien ja katusiltojen kansien hypyt pois: vierekkäiset ajoradat kohtaavat samassa korkeudessa, kansi",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797617451178
+   "ts": 1797838304670
   },
   {
    "otsikko": "Nykyiset sillat mitattuun korkeuteen: jokaisen sillan kansi kulkee mitatulla korkeudella … (NS)",
@@ -2203,7 +2499,7 @@
    "jarj": 95,
    "omistajalle": "Ylempi rantakatu ja kanavien rannat mitattuun korkeuteen: katu, muurin harja ja kulkija",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797764511010
+   "ts": 1797838304762
   },
   {
    "otsikko": "Junat, metrot ja raitiovaunut kiskoille: Pariisin raiteilla kulkee liikennettä, joka … (PK)",
@@ -3325,7 +3621,7 @@
    "jarj": 95,
    "omistajalle": "Tunnelien suut ja ratakuilujen reunat: radat ja väylät kulkevat oikealla syvyydellä, kuiluilla",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797764511132,
+   "ts": 1797838304856,
    "tilanne": "17.12. 04.4x: Odottaa NS:n paloja 3–4 mainiin [KK 16.12. 07.0x] (PT 17.12. 04.4x: pala 3 luonnos, pala 4 ei palautusta)",
    "este": ""
   },
@@ -3962,14 +4258,15 @@
    "otsikko": "Ulkoiselle levylle tilaa: turhat omat tiedot pois ja aineisto NAS:lle",
    "teksti": "T7 4TB 100 % (11–17 Gi vapaana). Vain meidän kansiot (koodaus, Matkakirja-aanimasterit, -karttaseppa, -valoseppa, Simulaattorit): välimuistit ja käännökset pois heti, korvaamaton NAS:lle tarkistussummalla, yli 20 Gi epävarmat KK:lle.",
    "lisa": "OMISTAJAN PÄÄTÖS 15.12. klo 16.03 (KK): \"saisitko poistettua turhat omat tietosi T7:lta sekä siirrettyä tietoja Nas:lle jotta T7:lle saadaan lisää tilaa\". KK:n rajat viestissä 16.0x.",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "PT",
    "jarj": 0,
    "omistajalle": "Ulkoiselle levylle vapautetaan tilaa: turhat pois, aineisto verkkolevylle",
    "omistaja_vaihe": "kesken",
-   "ts": 1797750485744,
-   "tilanne": "20.12. 09.0x: Levy 111 Gi; NAS-siirto tarkistusvaiheessa\n\nAiempi: 20.12. 09.0x: 20.12. 09.1x: levy 111 Gi (swift-vs-reuna poistettu 2,7 Gi); NAS-siirto karttaseppä valmis, tarkistusvaihe (nas-siirto.zsh)\n\nAiempi: 16.12. 09.1x: Ruudut 146 G NAS:lle siirretty; karttasepän siirto keskeytetty hallitusti koneen uudelleenkäynnistyksen takia (lähde T7:llä), jatkuu käynnistyksen jälkeen; sitten proto-arkisto, karttaseppa ja linnanrakentaja."
+   "ts": 1797828787337,
+   "tilanne": "21.12. 06.5x: 21.12. 06.5x: VALMIS: karttaseppä 94G NAS:lle 04.03 (määrä 2874378 ja tarkistussumma täsmäsivät); T7 vapaana 1145 Gi.\n\nAiempi: 20.12. 09.0x: Levy 111 Gi; NAS-siirto tarkistusvaiheessa\n\nAiempi: 20.12. 09.0x: 20.12. 09.1x: levy 111 Gi (swift-vs-reuna poistettu 2,7 Gi); NAS-siirto karttaseppä valmis, tarkistusvaihe (nas-siirto.zsh)\n\nAiempi: 16.12. 09.1x: Ruudut 146 G NAS:lle siirretty; karttasepän siirto keskeytetty hallitusti koneen uudelleenkäynnistyksen takia (lähde T7:llä), jatkuu käynnistyksen jälkeen; sitten proto-arkisto, karttaseppa ja linnanrakentaja.",
+   "valmistui": "21.12."
   },
   {
    "otsikko": "Kone omistajalle klo 17.30 asti: Mac enintään 80 %",
@@ -5408,14 +5705,15 @@
    "otsikko": "Tilinvaihto 13.12. klo 23 (P-261213-38)",
    "teksti": "Omistaja 23.02: tämä tili loppuun, sessiot seis ja siirtoprompti. PT: siirtoprompti A päivitetty, junaportti seis, nollausaika tilinvaihto.md:hen.",
    "lisa": "KK 23.04 LUOVUTUS NYT + SEIS rooleille",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "PT",
    "jarj": 100,
    "omistajalle": "Tili vaihdetaan: sessiot pysäytetään ja siirtoprompti on valmis uudelle tilille.",
    "omistaja_vaihe": "kesken",
-   "ts": 1797197078838,
-   "tilanne": "13.12. 23.2x: P-261213-39 omistaja 23.24: tili ensin 99 %:iin. Junaportti ja vahdit käynnissä taas 23.2x; 99 %:ssa SEIS, siirtoprompti päivitetään silloin."
+   "ts": 1797838626082,
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 13.12. 23.2x: P-261213-39 omistaja 23.24: tili ensin 99 %:iin. Junaportti ja vahdit käynnissä taas 23.2x; 99 %:ssa SEIS, siirtoprompti päivitetään silloin.",
+   "valmistui": "21.12."
   },
   {
    "otsikko": "Palat uuteen peliin: Package.swift löytää palakansiot itse, ja rajatestit pitävät … (NS)",
@@ -6162,12 +6460,12 @@
    "teksti": "OMISTAJAN PÄÄTÖS 13.12. 00.36 (P-261213-2, CHAT→KK): linkki KK:n sanalla, kun junassa NS 4c8228e455 (8a43c669e), NS liikekevennyksen poisto, VS maan maalaus osat 1 ja 2. NS:n kiire yksin pois; VS:n maa osa 1 ja 2 kärkeen heti palautuksesta.",
    "lisa": "PT 00.4x: VS-ketju b9bb320ae→b7cbd315a→d0147d4db→9a7351430 junaportti-etusija.txt:n alkuun; Tarkastajalle etusija. JU:n linkkivahti pysäytetty (KK).",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "työn alla",
    "tekija": "PT",
    "jarj": 0,
    "omistajalle": "Seuraava versio odottaa maan maalausta, muistikorjausta ja liikekevennyksen poistoa.",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797490877207,
+   "ts": 1797838634697,
    "tilanne": "13.12. 00.4x: OMISTAJAN PÄÄTÖS 00.39 (P-261213-3): lisäehto NS e55764e08 (yksi päättäjä, haamukuvat), junan kärkeen ensin; ristiriita VS-maaketjun kanssa → VS rebasettaa e557:n jälkeen (PT 00.4x)."
   },
   {
@@ -6373,15 +6671,16 @@
    "otsikko": "Tilinvaihto 98 %:ssa: vvi@vvi.fi → sami.reivinen@vvi.fi (PT)",
    "teksti": "Sessiot jatkavat täydellä tahdilla 98 %:iin asti; siirtoprompti ja osoitekirja valmiina; 97 % LUOVUTUS NYT, 98 % SEIS (KK).",
    "lisa": "Omistaja 12.12. 18.56 (P-261212-14): \"tee tilinvaihto ja pysäytä sessiot 98% kohdalla, mutta ei yhtään aiemmin\"",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "PT",
    "jarj": 100,
    "omistajalle": "Tilinvaihto valmisteltu, sessiot pysähtyvät vasta 98 %:ssa",
    "omistaja_vaihe": "kesken",
    "pyynto": "P-261212-14",
-   "ts": 1797100034329,
-   "tilanne": "12.12. 20.2x: 12.12. 20.26: raja nostettu 99 %:iin (P-261212-15, omistaja: \"voitte jatkaa 99% asti\"); siirtoprompti päivitetty (PT)"
+   "ts": 1797838626194,
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 12.12. 20.2x: 12.12. 20.26: raja nostettu 99 %:iin (P-261212-15, omistaja: \"voitte jatkaa 99% asti\"); siirtoprompti päivitetty (PT)",
+   "valmistui": "21.12."
   },
   {
    "otsikko": "Auringolla yksi suunta: pilven varjon siirto ja voima, kadun varjon pituus ja korin … (KS)",
@@ -13097,15 +13396,15 @@
    "otsikko": "Tilinvaihto illalla (P-261207-58)",
    "teksti": "Omistaja vaihtaa tilin ennen nukkumaanmenoa; kaikki jatkavat täysillä. Siirtoprompti valmis: scratchpad/keskustelukanava/siirtoprompti-20261207.md",
    "lisa": "",
-   "edistys": 1,
-   "tila": "odottaa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "PT",
    "jarj": 100,
    "omistajalle": "Tilinvaihto on valmisteltu; kun vaihdat tilin, päätoimittaja käynnistää roolit uudella tilillä.",
    "omistaja_vaihe": "kesken",
-   "ts": 1796672144744,
-   "tilanne": "7.12. 21.3x: vaihto vasta 98 %:ssa (OMISTAJAN PÄÄTÖS 21.33, P-261207-63); KK ilmoittaa CHAT:lle\n\nAiempi: 7.12. 19.5x: Tahti hidastettu [P-261207-61, OMISTAJAN PÄÄTÖS 19.53]: tunnus kortin tilit-ja-kiintio sääntöön 2 (PR 8301, 8302 yhdistetty); viikko 76 % klo 19.54",
-   "este": "vaihto vasta 98 %:ssa (OMISTAJAN PÄÄTÖS 21.33, P-261207-63); KK ilmoittaa CHAT:lle"
+   "ts": 1797838626299,
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 7.12. 21.3x: vaihto vasta 98 %:ssa (OMISTAJAN PÄÄTÖS 21.33, P-261207-63); KK ilmoittaa CHAT:lle\n\nAiempi: 7.12. 19.5x: Tahti hidastettu [P-261207-61, OMISTAJAN PÄÄTÖS 19.53]: tunnus kortin tilit-ja-kiintio sääntöön 2 (PR 8301, 8302 yhdistetty); viikko 76 % klo 19.54",
+   "valmistui": "21.12."
   },
   {
    "otsikko": "pont-neufin-varret-ylemman-kadun-reunakiveen (NR)",
@@ -52600,7 +52899,7 @@
    "omistaja_versio": "224.308"
   }
  ],
- "ts": 1797805317556,
+ "ts": 1797838634697,
  "vahti": "kunnossa",
  "asiat": [
   {
@@ -52752,6 +53051,15 @@
    "laji": "EHTO",
    "mita": "Roolien nollaukset saa jatkossa tehdä kysymättä (etäohjaus ei estä); nollaa NS, NUI ja PT",
    "sana": "omistaja:20.12. klo 08.33",
+   "merkinnat": []
+  },
+  {
+   "tunnus": "A-261221-1",
+   "avattu": 1797826775635,
+   "kuka": "KK",
+   "laji": "EHTO",
+   "mita": "LAV seinäsävyt b/c on LAV:n oma ehdotus (KOE, ei omistajan pyytämä työ): vertailukuva nykyinen | b | c omistajalle ennen junaa, paras lukitaan yhdessä",
+   "sana": "omistaja:P-261208-4",
    "merkinnat": []
   }
  ]
