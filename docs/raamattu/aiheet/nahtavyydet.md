@@ -23,7 +23,7 @@ SÄÄNNÖT:
 
 EI VIKA:
 - Vanhan Tripo-mallin muoto, kuten Notre-Damen levenevät tornit, säilyy korvaamiseen asti.
-- Louvren lasipyramidi suuri ja sininen.
+- Lasipyramidi läpinäkyvä [P-261221-10]
 
 TEKOTAPA:
 - Kortit mallit-ja-3d, grafiikan-tuotanto, valmiin-maaritelma, kartan-merkit-ja-nimet, google-laatat-ja-ehdot.
