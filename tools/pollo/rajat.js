@@ -569,18 +569,33 @@ export function vertaaSalaisuus(annettu, oikea) {
  */
 const JATKOT_MERKKI = /^\s*jatkot?\s*:?\s*$/i;
 
+/*
+ * PAIKKARIVI POIS (omistaja 21.12.2026, P-261221-29: "Ei kamera saa lentää pulun vastauksessa"): riviä ei enää pyydetä, mutta malli
+ * voi kirjoittaa "PAIKKA: nimi | lat | lon | tarkkuus" itse. Rivi ei näy pelaajalle eikä päädy jatkokysymyksiin. Tavallinen
+ * "Paikka: …" ilman pystyviivaa on asiatekstiä ja jää.
+ */
+const PAIKKARIVI = /^[\s*_>-]*(?:PAIKKA[\s*_]*:|[Pp]aikka[\s*_]*:.*\|)/;
+const onPaikkarivi = (rivi) => PAIKKARIVI.test(rivi);
+/** Keskeneräinen rivi, joka voi vielä kasvaa paikkariviksi: pidätetään rivinvaihtoon asti. */
+const voisiOllaPaikkarivi = (rivi) => /^[\s*_>-]*(?:p|pa|pai|paik|paikk|paikka[\s*_]*(?::.*)?)?$/i.test(rivi);
+
+export function poistaPaikkarivit(teksti) {
+  return String(teksti ?? '').split('\n').filter((rivi) => !onPaikkarivi(rivi)).join('\n');
+}
+
 /**
- * Erottaa vastauksesta jatkokysymykset.
+ * Erottaa vastauksesta jatkokysymykset. Mallin itse kirjoittama paikkarivi poistuu molemmista.
  *
  * @returns {{vastaus: string, jatkot: string[]}}
  */
 export function poimiJatkot(teksti, maara = 3) {
-  const rivit = String(teksti ?? '').split('\n');
+  const siisti = poistaPaikkarivit(teksti);
+  const rivit = siisti.split('\n');
   let raja = -1;
   for (let i = rivit.length - 1; i >= 0; i -= 1) {
     if (JATKOT_MERKKI.test(rivit[i])) { raja = i; break; }
   }
-  if (raja < 0) return { vastaus: String(teksti ?? '').trim(), jatkot: [] };
+  if (raja < 0) return { vastaus: siisti.trim(), jatkot: [] };
   return {
     vastaus: rivit.slice(0, raja).join('\n').trim(),
     // Sama siivous kuin avausruudun ehdotuksilla: numerointi ja
@@ -686,17 +701,6 @@ export function mallikutsunKentat(malli, { maxTokens, lampotila = null }) {
   };
 }
 
-/**
- * Koskeeko kysymys sijaintia? Sama ehto kuin pelin js/pulu-paikka.js
- * onPaikkakysymys (testi vertaa niitä); worker ei tuo pelin tiedostoja.
- */
-export function onSijaintikysymys(teksti) {
-  const t = String(teksti ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
-  return /(^| )(missa|mihin|mista|minne)( |$)/.test(t)
-    || /(kartalla|kartalle|kartalta|sijaits|sijainti|paikanna)/.test(t);
-}
-
 /*
  * Sanarajaan (max_tokens) pysähtynyt teksti leikataan viimeiseen
  * kokonaiseen virkkeeseen, jotta pelaaja ei koskaan saa kesken sanan
@@ -772,12 +776,12 @@ export function luoJatkoSuodatin() {
             jono = '';
             return ulos;
           }
-          ulos += jono.slice(0, i + 1);
+          if (vapaa || !onPaikkarivi(jono.slice(0, i))) ulos += jono.slice(0, i + 1);
           jono = jono.slice(i + 1);
           vapaa = false;
           continue;
         }
-        if (vapaa || !voisiAlkaaJatkot(jono)) {
+        if (vapaa || !(voisiAlkaaJatkot(jono) || voisiOllaPaikkarivi(jono))) {
           vapaa = true;
           ulos += jono;
           jono = '';
@@ -789,7 +793,7 @@ export function luoJatkoSuodatin() {
     loppu() {
       if (jatkoissa) return { hanta: '', jatkot };
       if (!vapaa && JATKOT_MERKKI.test(jono)) return { hanta: '', jatkot: '' };
-      const hanta = jono;
+      const hanta = !vapaa && onPaikkarivi(jono) ? '' : jono;
       jono = '';
       return { hanta, jatkot: '' };
     },
@@ -805,7 +809,7 @@ export function luoJatkoSuodatin() {
  * kysymyksiä.
  */
 export function poimiEhdotukset(teksti, maara = 3) {
-  return String(teksti ?? '')
+  return poistaPaikkarivit(teksti)
     .split('\n')
     // Kysymysrivit ovat nappeja, eivät puhetta: puhetagit pois aina
     // (kehote kieltää ne näiltä riveiltä, tämä on varmistus).

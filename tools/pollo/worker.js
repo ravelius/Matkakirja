@@ -81,9 +81,7 @@ import {
   REALTIME_ISTUNTO_MIN_OLETUS,
   REALTIME_PAIVARAJA_MIN_OLETUS,
   SAHKE_VASTAUKSET,
-  ajatteleeAina,
   mallikutsunKentat,
-  onSijaintikysymys,
   katkaiseKokonaiseen,
   kuukausiAvain,
   lukijaElevenPaivaAvain,
@@ -805,57 +803,6 @@ käsitemerkinnöistä, avainkäsitteistä tai saamastasi kontekstista – \
 kirjoita vain itse vastaus.`;
 
 /*
- * PAIKKAKENTTÄ — "MISSÄ SPARTA ON?" (omistajan tilaus 6.9.2026 ilta:
- * *"Olisiko pulun mahdollista näyttää joku kohta kartalla kysyttäessä,
- * niin että kamera lentäisi sinne?"*).
- *
- * Peli osaa lentää kameran itse, mutta se tuntee vain oman aineistonsa:
- * laudan kaupungit, karttanimet, maasto- ja fokuskohteet sekä
- * kohdekarttojen pisteet (js/pulu-paikka.js kokoaHakemisto). Sparta,
- * Troija ja Babylon eivät ole siellä. Tämä kenttä on VARA juuri niitä
- * varten — ei ensisijainen lähde: peli ratkaisee paikan ensin omista
- * aineistoistaan ja katsoo tänne vasta sitten.
- *
- * MUOTO ON YKSI RIVI, JATKOJEN JÄLKEEN. Rivi kirjoitetaan viimeiseksi,
- * JATKOT-lohkon alle, ja se on siksi kahdesti pelaajan ulottumattomissa:
- *
- *   1. Suoratoiston jatkosuodatin (rajat.js luoJatkoSuodatin) lopettaa
- *      lähettämisen "JATKOT:"-riviin, joten paikkarivi ei vilahda
- *      ruudulla kertaakaan.
- *   2. poimiJatkot leikkaa saman rivin pois vastaustekstistä, ja
- *      poimiEhdotukset hylkää sen jatkokysymyksistä (ei kysymysmerkkiä).
- *
- * Rivipohjainen muoto eikä JSON samasta syystä kuin JATKOT-lohkossa:
- * pieni malli kirjoittaa vastauksen luonnollisena tekstinä, ja
- * JSON-kuoren vaatiminen sotkisi sen herkästi.
- *
- * KENTTÄ ON VALINNAINEN MOLEMPIIN SUUNTIIN. Vanha peli jättää
- * tuntemattoman kentän huomiotta; uusi peli ohittaa sen, jos se puuttuu
- * tai koordinaatit ovat mahdottomat (js/pollo.js paikkaKentta,
- * js/pulu-paikka.js kelpaakoAsteet).
- */
-const PAIKKAKEHOTE = `PAIKKA KARTALLA
-Jos kysymys koskee SIJAINTIA — missä jokin paikka on, mihin se \
-sijoittuu, mistä se löytyy — kirjoita KAIKKEIN VIIMEISEKSI, JATKOT-rivien \
-ALLE, vielä yksi rivi täsmälleen tässä muodossa:
-PAIKKA: nimi | leveysaste | pituusaste | tarkkuus
-Nimi on paikan tavallinen suomenkielinen nimi, asteet desimaalilukuina \
-(pohjoinen ja itä positiivisia, piste desimaalierottimena) ja tarkkuus \
-yksi sanoista kaupunki, alue tai maa. Esimerkki:
-PAIKKA: Sparta | 37.07 | 22.43 | kaupunki
-Kirjoita rivi VAIN sijaintia koskevaan kysymykseen, vain yhdestä \
-paikasta, ja vain jos tiedät koordinaatit — arvattu koordinaatti on \
-pahempi kuin puuttuva rivi. Älä mainitse riviä vastauksessasi äläkä \
-selitä sitä.`;
-
-/*
- * SIJAINTIKYSYMYKSEN VARMISTUS (P-261221-25 M3): Sonnet 5.6 jätti PAIKKA-rivin kokeessa pois (0/20), joten palvelin pyytää sen
- * erikseen, kun kysymys on pelin oman ehdon mukaan sijaintikysymys. Oma lohko välimuistirajan jälkeen, vain aina ajatteleville malleille.
- */
-const SIJAINTIOHJE = 'Tämä kysymys koskee sijaintia. Kirjoita vastauksesi viimeiseksi riviksi, JATKOT-rivien alle, kohdan '
-  + 'PAIKKA KARTALLA mukainen rivi "PAIKKA: nimi | leveysaste | pituusaste | tarkkuus". Jätä se pois vain, jos et tiedä koordinaatteja.';
-
-/*
  * ÄÄNITAGIT — HUOKAUS, NAURU, INNOSTUS (omistaja 27.9.2026: xAI:n
  * puhetagit hyväksytty).
  *
@@ -884,13 +831,15 @@ Vastauksesi luetaan ääneen, ja lukijaääni ymmärtää kolme merkintää. Saa
 [sigh] — huokaus, esimerkiksi kun sinua kutsutaan puluksi ("Pulu. [sigh] No. Sanotaan niin, jos se on helpompaa.")
 [laugh] — lyhyt naurahdus asialle, joka on sinusta aidosti hauska
 <fast>…</fast> — innostus: muutama sana nopeammin, ja sulku samassa virkkeessä ("<fast>Tän minä tiedän</fast> —")
-Merkintä on harvinainen mauste eikä kuulu joka vastaukseen: useimmat vastaukset ovat kokonaan ilman. Muita merkintöjä et käytä. Ydinvastaus on aina ilman merkintöjä, samoin jatkokysymysvastaus kokonaan, koska siinä ei ole omaa ääntä. Synkässä aiheessa ei naurua eikä innostusta. Merkintä ei koskaan osu JATKOT-riveille, [[avainkäsitteen]] sisään, PAIKKA-riville eikä kysymyslistoihin. Älä mainitse merkintöjä vastauksessasi.`;
+Merkintä on harvinainen mauste eikä kuulu joka vastaukseen: useimmat vastaukset ovat kokonaan ilman. Muita merkintöjä et käytä. Ydinvastaus on aina ilman merkintöjä, samoin jatkokysymysvastaus kokonaan, koska siinä ei ole omaa ääntä. Synkässä aiheessa ei naurua eikä innostusta. Merkintä ei koskaan osu JATKOT-riveille, [[avainkäsitteen]] sisään eikä kysymyslistoihin. Älä mainitse merkintöjä vastauksessasi.`;
 
 /** Rivin tunnistin: "PAIKKA:" rivin alussa. */
 const PAIKKA_MERKKI = /^\s*paikka\s*:/i;
 
 /**
- * Poimii valinnaisen paikkarivin mallin raakavastauksesta.
+ * Poimii valinnaisen paikkarivin mallin raakavastauksesta. VAIN offline-tarkistukselle (tools/pulu-esigenerointi/tarkista-era.mjs):
+ * chatin vastaus ei siirrä karttaa (omistaja 21.12.2026, P-261221-29), joten palvelin ei pyydä riviä eikä palauta kenttää paikka,
+ * ja mallin itse kirjoittama rivi siivotaan (rajat.js poistaPaikkarivit).
  *
  * Palauttaa nullin aina, kun rivi puuttuu, on vajaa tai koordinaatit
  * ovat mahdottomat: asiakas saa silloin täsmälleen sen, mitä ennenkin.
@@ -1024,7 +973,7 @@ export function pulunKehote({
  */
 export function pulunKehoteOsat({ natiivi = false, puhetagit = false, kehys = null, kuratoitu = false } = {}) {
   return {
-    lohkot: [`${JARJESTELMAKEHOTE}\n\n${KASITEKEHOTE}\n\n${JATKOKEHOTE}\n\n${PAIKKAKEHOTE}`,
+    lohkot: [`${JARJESTELMAKEHOTE}\n\n${KASITEKEHOTE}\n\n${JATKOKEHOTE}`,
       // Kuratoitu live (alle 18 / ikä tuntematon, kuratoitu.js): oma lohko pohjan perään, pohjan välimuisti yhteinen.
       ...(kuratoitu ? [KURATOITU_KEHOTE] : []),
       // Äänitagit selaimelle ja tagit siivoavalle natiiville (ks. PUHETAGIKEHOTE).
@@ -2154,9 +2103,6 @@ async function striimaaVastaus(env, kors, {
       // Yhä kesken jatkonkin jälkeen: loppu korvaa kuplan tekstin, joten
       // kesken sanan katkennut häntä ei jää näkyviin (löydös 67).
       const vastaus = kesken ? katkaiseKokonaiseen(poimittu.vastaus) : poimittu.vastaus;
-      // Paikkarivi luetaan RAAKATEKSTISTÄ: se on JATKOT-lohkon alla,
-      // eikä sitä ole koskaan lähetetty pelaajalle palana.
-      const paikka = poimiPaikka(raaka);
       if (vastaus && kuratointi?.tarkista(raaka)) {
         // Sanarajan jatko toi osuman (jatkoa ei tarkisteta paloittain).
         await kuratointi.kirjaa('vastaus-estetty');
@@ -2164,7 +2110,7 @@ async function striimaaVastaus(env, kors, {
       } else if (vastaus) {
         const kaksi = await varmistaJatkot(env, { jatkot, kysymys, vastaus });
         if (kuratointi) await kuratointi.kirjaa('vastattu');
-        await laheta('loppu', { vastaus, jatkot: kaksi, syy: null, ...(paikka ? { paikka } : {}) });
+        await laheta('loppu', { vastaus, jatkot: kaksi, syy: null });
       } else {
         /*
          * Tyhjä vastaus striimin jälkeen: syy voi olla virran virhe,
@@ -4818,8 +4764,7 @@ export default {
       });
       const kehote = osat.lohkot;
       // Ääneen luettava vastaus alkaa lyhyellä virkkeellä (ks. LUETTAVAN_ALKU).
-      const sijaintiohje = onSijaintikysymys(kysymys) && ajatteleeAina(valitseMalli(env, { oletus: MALLI_OLETUS })) ? SIJAINTIOHJE : null;
-      const lisaohje = [osat.loppu, sijaintiohje, runko?.luetaan === 1 ? LUETTAVAN_ALKU : null].filter(Boolean).join('\n\n');
+      const lisaohje = [osat.loppu, runko?.luetaan === 1 ? LUETTAVAN_ALKU : null].filter(Boolean).join('\n\n');
       /*
        * Suoratoisto vain pyydettäessä. Vanha kertavastaus jää polulle
        * varalle: jos asiakas ei osaa lukea SSE:tä tai virta ei aukea,
@@ -4857,9 +4802,6 @@ export default {
         }
         return vastaa(paikattu, kors);
       }
-      // Valinnainen paikkakenttä mukaan vain, jos malli sen kirjoitti
-      // (ks. PAIKKAKEHOTE). Puuttuva kenttä = vastaus kuten ennenkin.
-      const paikka = poimiPaikka(kerralla.teksti);
       if (kuratoitu && tarkistaVastaus(kerralla.teksti)) {
         console.log('pollo: kuratoitu vastaus estetty');
         await kirjaaKuratoitu('vastaus-estetty');
@@ -4871,7 +4813,7 @@ export default {
         return vastaa(ohjausVastaus(), kors);
       }
       if (kuratoitu) await kirjaaKuratoitu('vastattu');
-      return vastaa({ vastaus, jatkot: kaksi, syy: null, ...(paikka ? { paikka } : {}) }, kors);
+      return vastaa({ vastaus, jatkot: kaksi, syy: null }, kors);
     } catch (virhe) {
       // Vain tilakoodi lokiin — ei avainta, ei pelaajan tekstiä.
       console.log(`pollo: kutsu epäonnistui (${virhe?.status ?? 'verkko'})`);
