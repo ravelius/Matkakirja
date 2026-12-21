@@ -85,12 +85,6 @@ import { kytkeSyvennys } from './syvennys.js';
 import { kytkeSkandaalit } from './skandaalit.js';
 import { kytkeHistorianHetket } from './historian-hetket.js';
 import { kytkeOsiohakKuvat } from './lehtiosiot-kuvat.js';
-/*
- * Pulun paikkanäyttö (js/pulu-paikka.js, omistajan tilaus 6.9.2026):
- * kytkentä on tässä samasta syystä kuin yllä — paikannus tarvitsee
- * kartan ja kohdekerroksen, eikä pöllö saa tuoda niitä perässään.
- */
-import { kytkePulunPaikannus } from './pulu-paikka.js';
 import { animoiAvaus, asennaDialogianimaatiot, haamuSulku } from './avausanimaatio.js';
 import { lahetaKaynti, merkitseOmistajaOsoitteesta } from './kaynti.js';
 import { luoPohjaKortti } from './pohjat/pohjat.js';
@@ -112,7 +106,6 @@ kytkeSyvennys();
 kytkeSkandaalit();
 kytkeHistorianHetket();
 kytkeOsiohakKuvat();
-kytkePulunPaikannus();
 
 const PLAYER_COLOR = '#d94f3d';
 /*

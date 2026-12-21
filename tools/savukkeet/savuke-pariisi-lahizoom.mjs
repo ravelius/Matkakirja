@@ -3211,7 +3211,7 @@ if (lohko('liuska') && LIUSKA_KAYTOSSA) for (const ruutu of RUUDUT) {
           + '.pallolauta-nosto:not(.pallolauta-liuska-auki):not(.pallolauta-nosto-piilossa) '
           + '.pallolauta-nosto-siirto image').map((b) => ({ ...b, mikä: 'nimiö' })),
         ...kerää('.pallolauta-nappula').map((b) => ({ ...b, mikä: 'nappula' })),
-        ...kerää('.pulu-paikkamerkki.esilla, .pollo-nappi').map((b) => ({ ...b, mikä: 'pulu' })),
+        ...kerää('.pollo-nappi').map((b) => ({ ...b, mikä: 'pulu' })),
       ],
     };
   });

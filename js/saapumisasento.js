@@ -418,8 +418,7 @@ export function luentakuvanSijainti({
  *
  * Kuvan paikka EI ole ruutupiste vaan LAUDAN piste: kartan panorointi
  * ja zoomi siirtävät kuvaa kartan mukana, ja raahaus vaihtaa ankkurin
- * uuteen kartan kohtaan. Muunnos on sama kaava kuin pulun
- * paikkamerkillä (js/pulu-paikka.js), tässä molempiin suuntiin ja
+ * uuteen kartan kohtaan. Muunnos toimii molempiin suuntiin ja
  * ilman DOMia.
  *
  *     ruutuX = paneW/2 + (lautaX − keskus.x) · skaala
