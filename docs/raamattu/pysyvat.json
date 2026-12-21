@@ -1618,6 +1618,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-60",
+   "nimi": "kysymyskortit CHAT:n kautta",
+   "roolit": [
+    "KK"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "21.12.2026",
+     "klo": "17.46",
+     "lahde": "P-261221-17",
+     "sanat": "voit laittaa aina chatin kautta kysymyskortit jos tulee kysyttävää, sillä tavalla ne eivät katkaise sinun työtä mutta ne tulevat minulle heti näkyville",
+     "sha": "e944c529ad7470e6",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-21T15:46:30.602Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
