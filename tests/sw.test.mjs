@@ -238,6 +238,10 @@ test('linssimoduuleissa ei ole SVG-suodattimia', () => {
  * moduuli jää ilman tuojaa.
  */
 const NIPUTTAMATTOMAT = new Set([
+  // Asteet laudan koordinaateiksi: Pulun paikannäyttö poistui 21.12.2026
+  // (P-261221-29), ja jäljelle jääneen muunnoksen tuovat vain
+  // tools/fokuskartta/nostot.mjs ja testit, ei mikään selainmoduuli.
+  'js/pulu-paikka.js',
   // Elävä kartta (26.9.2026): natiivin datapaketit, joita mikään selainmoduuli ei
   // vielä tuo (kokoluokat luetaan sisältöpaketin viennissä).
   // Palautetaan MODULES-listalle, kun webin ensimmäinen tuoja ilmestyy.

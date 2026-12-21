@@ -1150,7 +1150,6 @@ const MODULES = [
   'js/ui.js',
 
   'js/muutokset.js',
-  'js/pulu-paikka.js',
   'js/kartta-liike.js',
   'js/tarkkuus-asetus.js',
   // Kehittäjän pikatie (?lauta=pallo&dev=<kaupunki>): main.js tuo sen staattisesti;
