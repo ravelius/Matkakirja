@@ -1,4 +1,4 @@
-# pulu-ja-kysymykset · vastuu SK · tarkistettu 6.12.2026
+# pulu-ja-kysymykset · vastuu SK · tarkistettu 21.12.2026
 
 TAVOITE: Kirjekyyhky Pulu (Livia) kulkee mukana ja vastaa kysyttäessä: tietää paljon, puhuu rennosti, sama kaikkialla.
 
@@ -23,7 +23,7 @@ SÄÄNNÖT:
 18. Huomiot hauskoja: kaupungin elämä ja ihmiset; juoruileva, nuori, nokkela; historian kaaret; kuiva rakennustieto nostoon. Ensin omistajalle. [P-261123-17] [P-261123-21]
 19. Pulu näkyy kaupungissa vain pyydetyssä esittelyssä; nostossa Pulun luenta alkaa heti isoisän perään. [P-261130-8]
 20. → tarinan-kuvat 9 [P-261205-9]
-21. Pulu ei lähde panoroidessa (oma orsi). Avoimessa nostossa Pulun ikkuna edessä; kysymykset avoimesta nostosta vain Pulun ikkunaan, kaikissa nostoissa. [P-261206-15]
+21. Pulu ei lähde panoroidessa (oma orsi). Joka avoimessa nostossa Pulun ikkuna edessä ja kysymykset vain siihen. [P-261206-15] Pulun vastaus ei liikuta kameraa. [P-261221-29]
 
 EI VIKA:
 - Pöllön mahtipontinen pohjustus ja Pulun säikähdys perillä.
