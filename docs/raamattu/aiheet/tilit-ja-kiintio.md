@@ -18,7 +18,7 @@ SÄÄNNÖT:
 13. Tilauksen käyttö ei ole ostamista. Generointiluvat: omistajan-kanssa ja grafiikan-tuotanto. [R-12.24]
 14. Omistajan pyytämien korjausten julkaisuun asti 90 % ei pysäytä työtä eikä vaihda tiliä, sitten raja palaa. [P-261119-34]
 15. Säästö: rajattu tuloste, haku Sonnetilla, turhat taidot pois. [P-261202-18] [P-261202-19] [P-261202-20] Herätys yksitellen [P-261208-3]. Kulutusvahti (4 x vrk) vie hukat KK:lle; SUUNNITTELU vain uuteen ja vaikeaan, rutiini Sonnetilla. [P-261216-2] [P-261214-4] [P-261208-38]
-16. Su-iltaan ei kattoja eikä säästöä (ohittaa 2, 15); lisäsessiot portin ohi. [P-261218-8] [P-261219-1]
+16. Vaihdossa: tehot kohta 9, ei lisäsessioita, katto 3. [P-261218-8] [P-261219-1] [P-261221-6]
 
 EI VIKA:
 - Täysi työtahti viikon lopulla.
