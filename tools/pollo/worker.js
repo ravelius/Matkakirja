@@ -81,7 +81,9 @@ import {
   REALTIME_ISTUNTO_MIN_OLETUS,
   REALTIME_PAIVARAJA_MIN_OLETUS,
   SAHKE_VASTAUKSET,
-  ajatteluKentat,
+  ajatteleeAina,
+  mallikutsunKentat,
+  onSijaintikysymys,
   katkaiseKokonaiseen,
   kuukausiAvain,
   lukijaElevenPaivaAvain,
@@ -845,6 +847,13 @@ Kirjoita rivi VAIN sijaintia koskevaan kysymykseen, vain yhdestä \
 paikasta, ja vain jos tiedät koordinaatit — arvattu koordinaatti on \
 pahempi kuin puuttuva rivi. Älä mainitse riviä vastauksessasi äläkä \
 selitä sitä.`;
+
+/*
+ * SIJAINTIKYSYMYKSEN VARMISTUS (P-261221-25 M3): Sonnet 5.6 jätti PAIKKA-rivin kokeessa pois (0/20), joten palvelin pyytää sen
+ * erikseen, kun kysymys on pelin oman ehdon mukaan sijaintikysymys. Oma lohko välimuistirajan jälkeen, vain aina ajatteleville malleille.
+ */
+const SIJAINTIOHJE = 'Tämä kysymys koskee sijaintia. Kirjoita vastauksesi viimeiseksi riviksi, JATKOT-rivien alle, kohdan '
+  + 'PAIKKA KARTALLA mukainen rivi "PAIKKA: nimi | leveysaste | pituusaste | tarkkuus". Jätä se pois vain, jos et tiedä koordinaatteja.';
 
 /*
  * ÄÄNITAGIT — HUOKAUS, NAURU, INNOSTUS (omistaja 27.9.2026: xAI:n
@@ -1811,6 +1820,7 @@ async function kutsuRajapintaa(env, {
 }) {
   // Testiliikenteelle testimalli, paitsi jaetuille välimuisteille (kulut.js, kulusuunnitelma K1).
   const malli = valitseMalli(env, { malliOhitus, jaettu, oletus: MALLI_OLETUS });
+  const kentat = mallikutsunKentat(malli, { maxTokens, lampotila });
   return fetch(RAJAPINTA, {
     method: 'POST',
     headers: {
@@ -1820,9 +1830,8 @@ async function kutsuRajapintaa(env, {
     },
     body: JSON.stringify({
       model: malli,
-      max_tokens: maxTokens,
-      // Ajattelu ei saa kuluttaa lyhyen vastauksen sanarajaa (löydös 67).
-      ...ajatteluKentat(malli),
+      // Ajattelu ei saa kuluttaa lyhyen vastauksen sanarajaa (löydös 67; mallikohtaiset kentät rajat.js mallikutsunKentat).
+      ...kentat.alku,
       /*
        * KEHOTTEEN VÄLIMUISTI (Fable 28.9.2026): järjestelmäkehote (~8 k
        * merkkiyksikköä, sama kaikille pelaajille) luetaan välimuistista
@@ -1841,8 +1850,9 @@ async function kutsuRajapintaa(env, {
       ],
       messages: viestit,
       // Lämpötila annetaan vain kun se on tarkoituksella asetettu:
-      // chat-vastaukset saavat mallin oletuksen, tuomiot temperature 0.
-      ...(lampotila === null ? {} : { temperature: lampotila }),
+      // chat-vastaukset saavat mallin oletuksen, tuomiot temperature 0
+      // (paitsi mallilla, joka hylkää kentän).
+      ...kentat.loppu,
       ...(striimi ? { stream: true } : {}),
     }),
   });
@@ -1859,6 +1869,7 @@ async function kutsuRajapintaa(env, {
 async function kysyMallitiedot(env, {
   jarjestelma, viestit, maxTokens, lampotila = null, lisaohje = null, malliOhitus = null, jaettu = false,
 }) {
+  const kutsuMs = Date.now();
   const vastaus = await kutsuRajapintaa(env, {
     jarjestelma, viestit, maxTokens, lampotila, lisaohje, malliOhitus, jaettu,
   });
@@ -1874,7 +1885,7 @@ async function kysyMallitiedot(env, {
     throw virhe;
   }
   const data = await vastaus.json();
-  console.log(kuluRivi(env, data?.model ?? valitseMalli(env, { malliOhitus, jaettu, oletus: MALLI_OLETUS }), data?.usage));
+  console.log(kuluRivi(env, data?.model ?? valitseMalli(env, { malliOhitus, jaettu, oletus: MALLI_OLETUS }), data?.usage, Date.now() - kutsuMs));
   return {
     teksti: (data?.content ?? [])
       .filter((lohko) => lohko?.type === 'text')
@@ -2046,6 +2057,7 @@ function valmisStriimi(kors, data, osoite = null) {
 async function striimaaVastaus(env, kors, {
   jarjestelma, kysymys = '', viestit, maxTokens, lisaohje = null, ajat = null, kuratointi = null,
 }) {
+  const kutsuMs = Date.now();
   const ylavirta = await kutsuRajapintaa(env, {
     jarjestelma, viestit, maxTokens, striimi: true, lisaohje,
   });
@@ -2083,6 +2095,7 @@ async function striimaaVastaus(env, kors, {
     let stop = null;
     const kaytto = {};
     let striiminMalli = null;
+    let ttftMs = null;
     /*
      * KURATOITU LIVE (kuratoitu.js): koko tähänastinen raakateksti tarkistetaan ennen jokaista palaa. Osuma lopettaa
      * virran lukemisen, eikä osuvaa palaa lähetetä; loppu-tapahtuman ohjaus korvaa asiakkaalla kuplan tekstin.
@@ -2099,6 +2112,7 @@ async function striimaaVastaus(env, kors, {
           jono = jono.slice(i + 1);
           const pala = striimiPala(rivi);
           if (pala?.teksti) {
+            ttftMs ??= Date.now() - kutsuMs;
             raaka += pala.teksti;
             estetty = kuratointi ? kuratointi.tarkista(raaka) : null;
             if (estetty) { lukija.cancel().catch(() => {}); break lue; }
@@ -2114,7 +2128,7 @@ async function striimaaVastaus(env, kors, {
           i = jono.indexOf('\n');
         }
       }
-      console.log(kuluRivi(env, striiminMalli ?? valitseMalli(env, { oletus: MALLI_OLETUS }), kaytto));
+      console.log(kuluRivi(env, striiminMalli ?? valitseMalli(env, { oletus: MALLI_OLETUS }), kaytto, ttftMs));
       if (estetty) {
         console.log(`pollo: kuratoitu vastaus estetty (${estetty})`);
         await kuratointi.kirjaa('vastaus-estetty');
@@ -4804,7 +4818,8 @@ export default {
       });
       const kehote = osat.lohkot;
       // Ääneen luettava vastaus alkaa lyhyellä virkkeellä (ks. LUETTAVAN_ALKU).
-      const lisaohje = [osat.loppu, runko?.luetaan === 1 ? LUETTAVAN_ALKU : null].filter(Boolean).join('\n\n');
+      const sijaintiohje = onSijaintikysymys(kysymys) && ajatteleeAina(valitseMalli(env, { oletus: MALLI_OLETUS })) ? SIJAINTIOHJE : null;
+      const lisaohje = [osat.loppu, sijaintiohje, runko?.luetaan === 1 ? LUETTAVAN_ALKU : null].filter(Boolean).join('\n\n');
       /*
        * Suoratoisto vain pyydettäessä. Vanha kertavastaus jää polulle
        * varalle: jos asiakas ei osaa lukea SSE:tä tai virta ei aukea,

@@ -76,7 +76,8 @@ test('/opas/kysy: proto3d-simu → Haiku, TF-appi kehittäjäkoodilla → Sonnet
     assert.equal((await kysy(ymparisto(), TF, { 'x-pollo-kehittaja': 'kk' })).status, 200);
   });
   assert.deepEqual(kutsut.map((k) => k.malli), [KULU_TESTIMALLI_OLETUS, 'claude-sonnet-5-5']);
-  const rivit = loki.filter((x) => x.startsWith('kulu: '));
+  // ttft = kellolukema (P-261221-25): muoto tarkistetaan, luku ei.
+  const rivit = loki.filter((x) => x.startsWith('kulu: ')).map((x) => x.replace(/ ttft=\d+$/, ''));
   assert.deepEqual(rivit, [`kulu: /opas/kysy testi ${KULU_TESTIMALLI_OLETUS} in=10 cw=0 cr=5 out=7`,
     'kulu: /opas/kysy peli claude-sonnet-5-5 in=10 cw=0 cr=5 out=7']);
 });
