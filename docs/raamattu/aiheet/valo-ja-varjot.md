@@ -1,4 +1,4 @@
-# valo-ja-varjot · vastuu VS · tarkistettu 9.12.2026
+# valo-ja-varjot · vastuu VS · tarkistettu 21.12.2026
 
 TAVOITE: Maailma näyttää valokuvalta oikeasta paikasta elokuvan lämmöllä: valo, varjot, sää ja taivas elävät itsestään, ei säätimiä. Jaettu kortista valo-ja-materiaalit. [KK 9.12.2026]
 
@@ -7,7 +7,7 @@ SÄÄNNÖT:
 3. Omien mallien valo, varjot ja AO leivotaan (malli valaisematta). Museossa ei reaaliaikavarjoja, SSAO:ta, GI:tä; juoksupelissä elävä varjo vain pelaajalla. Kartalla 2D-merkin varjo vain maahan koskevien osien alla. Pariisin 3D: leivotut nurkkavarjot luotainverkon rinnalla. [R-2.93][R-2.133][R-2.177][P-261111-2][R-2.167][P-261202-16]
 7. Museon kohdevalon keila tasainen, ei kuumaa kohtaa tai heijastusta teoksesta; seinä terävä pysähdysetäisyydeltä. Kehysten, patsaiden, nurkkien varjot pehmeät. [R-2.132][R-2.133]
 8. Sää: oletus selkeä, harvoin lyhyt kuuro pilvien tummuessa, joskus ukkonen, märät kiiltävät kadut, hosteet kevyitä. Vaihtuu tunnelman (nostot), ei oikean sään mukaan. [R-2.99][P-261204-4]
-9. Taivas (Pariisin maalattu kaikkialla) ja kaupunki elävät kevyesti: pilvet, usva, liput, savu, välke, linnut. Kaupungissa selvä valosuunta, varjot kevyet, pehmeät, latvoilla heikot, kaikille tapa B [P-261208-5][P-261208-30][P-261209-21][P-261209-40], pilvien valo- ja varjoläikät maassa kiinni; pilvien varjoläikät eivät osu nähtävyyksiin eivätkä niiden aukioihin, läikkä häipyy pehmeästi alueen reunalla [P-261209-46]; pallokierroksen pysäkillä kohdevalo kuin nostossa. [R-2.100][P-261118-29][P-261118-30][P-261118-35][P-261120-7][P-261202-26]
+9. Taivas (Pariisin maalattu kaikkialla) ja kaupunki elävät kevyesti: pilvet, usva, liput, savu, välke, linnut. Kaupungissa selvä valosuunta, varjot syvät kuten valokuvissa (varjo/valo näytöllä 0,45–0,55, auringon seinä 210–235) [P-261221-11], pehmeät, latvoilla heikot, kaikille tapa B [P-261208-5][P-261208-30][P-261209-21][P-261209-40], pilvien valo- ja varjoläikät maassa kiinni; pilvien varjoläikät eivät osu nähtävyyksiin eivätkä niiden aukioihin, läikkä häipyy pehmeästi alueen reunalla [P-261209-46]; pallokierroksen pysäkillä kohdevalo kuin nostossa. [R-2.100][P-261118-29][P-261118-30][P-261118-35][P-261120-7][P-261202-26]
 10. Yö = loppuilta: taivaanrannassa purppuraa, katu-, mainos- ja ikkunavalot; julkisivuvalo pohjapiirroksen mukaan. Kuuron jälkeen ehkä sateenkaari. Pariisin 3D-ilta (kehittäjälle): aurinko laskenut, kajo, taivas valoisa. [R-2.101][P-261129-26][P-261129-27]
 11. Nähtävyyksien auringon varjot poltetaan pintoihin yleisenä sääntönä kaikille nähtävyyksille (kaupungissa ei muistin vuoksi); sama lennossa ja kävellessä; työ alkaa introkorjauksen julkaisun jälkeen. [P-261211-28]
 12. Varjon reuna pehmennetään vain, kun pehmeä reuna on kuvassa vähintään noin kuvapisteen levyinen; tarkkuus seuraa kokoa kuvassa. [P-261212-2][P-261211-16]
