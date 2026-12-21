@@ -653,8 +653,48 @@ export function ajatteluKentat(malli) {
   if (/haiku-5/.test(m)) return { thinking: { type: 'disabled' } };
   if (/haiku|claude-3/.test(m)) return {};
   if (/sonnet-5-5/.test(m)) return { thinking: { type: 'between_tools' } };
-  if (/fable|mythos|opus-5-5/.test(m)) return { output_config: { effort: 'low' } };
+  if (ajatteleeAina(m)) return { output_config: { effort: 'low' } };
   return { thinking: { type: 'disabled' } };
+}
+
+/**
+ * Mallit, joilla ajattelua ei voi sulkea: `disabled` ja `between_tools` = 400.
+ * Sonnet 5.6 (omistaja 21.12.2026, P-261221-25) kuuluu näihin, Sonnet 5.5 ei.
+ */
+export function ajatteleeAina(malli) {
+  return /fable|mythos|opus-5-[56]|sonnet-5-6/.test(String(malli ?? ''));
+}
+
+/**
+ * Ajattelun vara tokeneina: ajattelu kuluttaa samaa `max_tokens`-rajaa kuin
+ * näkyvä teksti, joten kutsujan raja koskee tekstiä ja vara tulee sen päälle
+ * (chat 900 → 2 000). Vain käytetyt tokenit maksavat.
+ */
+export const AJATTELUVARA = 1100;
+
+/**
+ * PULUN MALLIKUTSU: kaikki mallikohtaiset kentät yhdessä paikassa. Uuden
+ * mallin säännöt lisätään tähän ja ajatteluKentat-funktioon, ei kutsuihin.
+ * `alku` tulee rungon alkuun, `loppu` viestien perään.
+ * Aina ajatteleva malli hylkää temperature-kentän (400), joten se jää pois.
+ */
+export function mallikutsunKentat(malli, { maxTokens, lampotila = null }) {
+  const aina = ajatteleeAina(malli);
+  return {
+    alku: { max_tokens: maxTokens + (aina ? AJATTELUVARA : 0), ...ajatteluKentat(malli) },
+    loppu: lampotila === null || aina ? {} : { temperature: lampotila },
+  };
+}
+
+/**
+ * Koskeeko kysymys sijaintia? Sama ehto kuin pelin js/pulu-paikka.js
+ * onPaikkakysymys (testi vertaa niitä); worker ei tuo pelin tiedostoja.
+ */
+export function onSijaintikysymys(teksti) {
+  const t = String(teksti ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  return /(^| )(missa|mihin|mista|minne)( |$)/.test(t)
+    || /(kartalla|kartalle|kartalta|sijaits|sijainti|paikanna)/.test(t);
 }
 
 /*

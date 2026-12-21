@@ -42,11 +42,12 @@ export function valitseMalli(env, { malliOhitus = null, jaettu = false, oletus }
 
 /**
  * Kululokirivi (Cloudflaren lokit → päivittäinen erittely): "kulu: <reitti> <luokka> <malli> in=… cw=… cr=… out=…".
- * Ei pelaajan tekstiä, vain tokenimäärät.
+ * Ei pelaajan tekstiä, vain tokenimäärät. `ttftMs` = ms mallikutsusta ensimmäiseen tekstipalaan (kertavastauksessa koko
+ * vastaukseen) → rivin loppuun " ttft=…"; puuttuu, jos tekstiä ei tullut (P-261221-25).
  */
-export function kuluRivi(env, malli, kaytto) {
+export function kuluRivi(env, malli, kaytto, ttftMs = null) {
   const k = kaytto ?? {};
   const cw = (k.cache_creation_input_tokens ?? 0);
   return `kulu: ${env?.KULU_REITTI ?? '?'} ${env?.KULU_LUOKKA ?? '?'} ${malli} in=${k.input_tokens ?? 0} cw=${cw} `
-    + `cr=${k.cache_read_input_tokens ?? 0} out=${k.output_tokens ?? 0}`;
+    + `cr=${k.cache_read_input_tokens ?? 0} out=${k.output_tokens ?? 0}${ttftMs === null ? '' : ` ttft=${ttftMs}`}`;
 }
