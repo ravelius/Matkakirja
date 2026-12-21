@@ -1,33 +1,13 @@
 /*
- * Savuke: PULU NÄYTTÄÄ PAIKAN KARTALLA (js/pulu-paikka.js).
+ * Savuke: PULUN VASTAUS EI LIIKUTA KARTTAA (omistaja 21.12.2026, P-261221-29: "Ei kamera saa lentää pulun vastauksessa").
  *
- * Omistajan tilaus 6.9.2026 ilta (iPad, keskustelu jossa pelaaja
- * kirjoitti *"Missä Sparta on?"*), sanatarkasti: *"Olisiko pulun
- * mahdollista näyttää joku kohta kartalla kysyttäessä, niin että kamera
- * lentäisi sinne? Sitten jonnekin tulisi palaa nappi jolla pääsisi
- * lähtöpaikkaan takaisin."*
+ * Molemmilla laudoilla (?lauta=kartta ja ?lauta=pallo):
+ *   1. "Missä Sparta on?", vaikka jäljitelty palvelin palauttaisi kentän paikka: näkymä pysyy paikallaan, 0 kamera-ajoa.
+ *   2. "Missä Rooma on?" (pelin oma aineisto): sama.
+ *   3. Vastaus näkyy tekstinä; ei merkkiä, ei Palaa-nappia, ei "Näytän kartalla" -riviä.
+ * Lisäksi palvelin poikki, "Missä Lontoo on?": näkymä pysyy paikallaan.
  *
- * ── VARTIOT, MOLEMMILLA LAUDOILLA (?lauta=kartta ja ?lauta=pallo) ──
- *
- *   1. "Missä Sparta on?" lennättää kameran: näkymän keskipiste on
- *      Spartan kohdalla ±2° (Sparta ei ole pelin omassa aineistossa,
- *      joten tämä on nimenomaan PALVELIMEN paikkakentän polku —
- *      workerin vastaus jäljitellään paikallisesti, verkkoon ei mennä).
- *   2. Merkki näkyy kartalla ja siinä lukee kohteen nimi.
- *   3. Palaa-nappi näkyy.
- *   4. Palaa-napin painallus palauttaa alkuperäisen näkymän ±1 %
- *      (keskipiste ja näkyvä leveys) ja poistaa merkin.
- *   5. Pelin OMA aineisto riittää ilman palvelinta: kun pöllöpalvelin
- *      on kokonaan poikki, "Missä Lontoo on?" lennättää kameran silti
- *      (tasokartalla mitattuna).
- *
- * Kuvat: ensimmäinen argumentti on kuvakansio.
- *
- * ÄMPÄRI KULKEE NODEN KAUTTA (CLAUDE.md: NODE_USE_ENV_PROXY=1) kuten
- * savuke-pallolaudassa: kontin selain ei osaa välityspalvelinta, Noden
- * fetch osaa. Ilman ämpäriä pallo ei lataudu, ja silloin savuke ajaa
- * vain tasokartan vartiot ja sanoo sen ääneen.
- *
+ * Verkkoon ei mene Pulun pyyntöjä. Pallo vaatii ämpärin; ilman sitä ajetaan vain tasokartta, ja savuke sanoo sen.
  * Aja:  NODE_USE_ENV_PROXY=1 node tools/savukkeet/savuke-pulu-paikka.mjs [kuvakansio]
  */
 import http from 'node:http';
@@ -36,7 +16,6 @@ import { extname, join } from 'node:path';
 
 import { Game } from '../../js/game.js';
 import { packById } from '../../js/pack.js';
-import { laudaltaAsteiksi } from '../../js/fokusmitat.js';
 import { avaaChromium } from '../selain.mjs';
 
 const JUURI = new URL('../..', import.meta.url).pathname;
@@ -108,6 +87,7 @@ async function avaaSivu({ lauta, paikka = null }) {
       localStorage.setItem('matkakirja-save-v1', data);
       localStorage.removeItem('matkakirja-lauta');
       localStorage.setItem('matkakirja-kehittaja', '1');
+      localStorage.setItem('matkakirja-aikuinen', '1');   // ikäkysymys (js/ikaraja.js) pysäyttäisi ensimmäisen kysymyksen
     } catch { /* yksityinen tila */ }
   }, tallenne);
   const sivu = await ctx.newPage();
@@ -156,7 +136,6 @@ async function avaaSivu({ lauta, paikka = null }) {
 
 /** Näkymän keskipiste ja leveys laudan yksiköissä. */
 const lueNakyma = (sivu) => sivu.evaluate(() => {
-  // Sama kahva kuin paikannuksella (js/pulu-paikka.js lahtonakyma):
   // ui.nakyvaAlue on laudasta riippumaton.
   const alue = window.matkakirja.ui.nakyvaAlue?.();
   return alue ? { x: alue.x + alue.w / 2, y: alue.y + alue.h / 2, leveys: alue.w } : null;
@@ -185,107 +164,57 @@ async function asetu(sivu, { kierroksia = 25, vali = 400 } = {}) {
   return edellinen;
 }
 
-/** Kysyy pululta ja odottaa, että merkki on noussut esiin. */
+/** Kysyy pululta; palauttaa kamera-ajojen määrän, vastauksen tekstin ja kartan jäänteet. */
 async function kysy(sivu, kysymys) {
   await sivu.evaluate(() => document.querySelector('.pollo-nappi')?.click());
   await sivu.waitForTimeout(700);
-  await sivu.evaluate((teksti) => {
-    void window.matkakirjaPollo?.kysy(teksti);
+  return sivu.evaluate(async (teksti) => {
+    const kamera = window.matkakirja.ui.kamera?.();
+    const alkuperainen = kamera?.ajaKamera;
+    let ajoja = 0;
+    if (kamera) kamera.ajaKamera = function laske(...a) { ajoja += 1; return alkuperainen.apply(this, a); };
+    void window.matkakirjaPollo?.kysy(teksti);   // lupaus voi odottaa luentaa: ei jäädä odottamaan sitä
+    await new Promise((ok) => { setTimeout(ok, 5000); });   // vastaus on paikallinen, entinen ajo kesti 1,5 s
+    if (kamera) kamera.ajaKamera = alkuperainen;
+    return {
+      mitattu: typeof alkuperainen === 'function',
+      ajoja,
+      teksti: document.querySelector('.pollo-paneeli, .pollo')?.textContent ?? document.body.textContent,
+      jaanteita: document.querySelectorAll('[class*="pulu-paikka"], .pulu-palaa').length,
+    };
   }, kysymys);
-  // waitForFunction eikä waitForSelector: mitattava asia on LUOKKA
-  // (merkki on noussut esiin), ei Playwrightin näkyvyyskäsitys.
-  return sivu.waitForFunction(
-    () => Boolean(document.querySelector('.pulu-paikkamerkki.esilla')),
-    null,
-    // Ajastinpolku eikä rAF: pallolaudalla kehykset menevät WebGL:ään,
-    // ja rAF-poll jäi näkemättä luokan vaihdon (mitattu 6.9.2026).
-    { timeout: 20000, polling: 250 },
-  ).then(() => true).catch(() => false);
 }
 
-/** Merkin ja napin tila ruudulla. */
-const lueNaytto = (sivu) => sivu.evaluate(() => {
-  const merkki = document.querySelector('.pulu-paikkamerkki');
-  const nappi = document.querySelector('.pulu-palaa');
-  const nakyy = (el, sisus = el) => Boolean(el) && el.classList.contains('esilla')
-    && !el.classList.contains('haipyva') && sisus?.getBoundingClientRect().width > 0;
-  return {
-    // Merkin ankkuri on nollan kokoinen (css .pulu-paikkamerkki), joten
-    // laatikko mitataan nimilaatasta.
-    merkki: nakyy(merkki, merkki?.querySelector('.pulu-paikkalaatta')),
-    merkinTeksti: merkki?.textContent ?? '',
-    nappi: nakyy(nappi),
-    napinTeksti: nappi?.textContent ?? '',
-    rivi: [...document.querySelectorAll('.pollo-paikkarivi')].map((el) => el.textContent).join(' | '),
-  };
-});
+/** Yksi kysymys: näkymä ennen ja jälkeen. */
+async function koe(sivu, nimi, kysymys, odotettu) {
+  const alku = await asetu(sivu);
+  const t = await kysy(sivu, kysymys);
+  const loppu = await asetu(sivu, { kierroksia: 12 });
+  const paikallaan = alku && loppu && ['x', 'y', 'leveys'].every((k) => Math.abs(alku[k] - loppu[k]) / alku.leveys <= 0.001);
+  vaadi(`${nimi}: näkymä ei liiku`, Boolean(paikallaan), `${JSON.stringify(alku)} → ${JSON.stringify(loppu)}`);
+  vaadi(`${nimi}: 0 kamera-ajoa`, t.mitattu && t.ajoja === 0, `ajoja ${t.ajoja}, mitattu ${t.mitattu}`);
+  vaadi(`${nimi}: ei merkkiä, Palaa-nappia eikä riviä`, t.jaanteita === 0 && !t.teksti.includes('Näytän kartalla'), `jäänteitä ${t.jaanteita}`);
+  if (odotettu) vaadi(`${nimi}: vastaus näkyy tekstinä`, t.teksti.includes(odotettu), t.teksti.slice(-200));
+}
 
-/** Yhden laudan koko kierros. */
 async function ajaLauta(lauta) {
   console.log(`\n=== ${lauta.toUpperCase()} ===`);
   const { ctx, sivu, virheet } = await avaaSivu({
-    lauta,
-    paikka: {
-      nimi: 'Sparta', lat: SPARTA.lat, lon: SPARTA.lon, tarkkuus: 'kaupunki',
-    },
+    lauta, paikka: { nimi: 'Sparta', lat: SPARTA.lat, lon: SPARTA.lon, tarkkuus: 'kaupunki' },
   });
-  const alku = await asetu(sivu);
-  vaadi(`${lauta}: lähtönäkymä luettavissa`, Boolean(alku?.leveys > 0), JSON.stringify(alku));
-
-  const nayttyi = await kysy(sivu, 'Missä Sparta on?');
-  // Ajo saa rauhassa loppua ennen mittausta.
-  const perilla = await asetu(sivu, { kierroksia: 12 });
-  const asteet = perilla ? laudaltaAsteiksi('maailmankartta', perilla.x, perilla.y) : null;
-  const dLat = asteet ? Math.abs(asteet.lat - SPARTA.lat) : 999;
-  const dLon = asteet ? Math.abs(asteet.lon - SPARTA.lon) : 999;
-  vaadi(`${lauta}: kamera lensi Spartaan ±2°`, dLat <= 2 && dLon <= 2,
-    `keskipiste ${asteet?.lat?.toFixed(2)} N / ${asteet?.lon?.toFixed(2)} E`);
-  tieto(`${lauta} näkyvä leveys perillä`, `${perilla?.leveys?.toFixed(0)} lautayksikköä`);
-
-  const naytto = await lueNaytto(sivu);
-  vaadi(`${lauta}: merkki näkyy kohteen nimellä`,
-    nayttyi && naytto.merkki && naytto.merkinTeksti.includes('Sparta'), JSON.stringify(naytto));
-  vaadi(`${lauta}: Palaa-nappi näkyy`, naytto.nappi && naytto.napinTeksti.includes('Palaa'),
-    JSON.stringify(naytto));
-  vaadi(`${lauta}: pulun paneeliin tuli rivi kartalla näytetystä paikasta`,
-    naytto.rivi.includes('Näytän kartalla') && naytto.rivi.includes('Sparta'), naytto.rivi);
-  if (KUVAKANSIO) await sivu.screenshot({ path: join(KUVAKANSIO, `${lauta}-1-sparta.png`), timeout: 120000 });
-
-  await sivu.evaluate(() => document.querySelector('.pulu-palaa')?.click());
-  const paluu = await asetu(sivu, { kierroksia: 12 });
-  const ero = (a, b) => Math.abs(a - b) / Math.max(1e-6, Math.abs(alku.leveys));
-  const sama = paluu && ero(paluu.x, alku.x) <= 0.01 && ero(paluu.y, alku.y) <= 0.01
-    && Math.abs(paluu.leveys - alku.leveys) / alku.leveys <= 0.01;
-  vaadi(`${lauta}: Palaa palauttaa alkuperäisen näkymän ±1 %`, sama,
-    `${JSON.stringify(alku)} → ${JSON.stringify(paluu)}`);
-  const jalkeen = await lueNaytto(sivu);
-  vaadi(`${lauta}: merkki ja nappi katosivat paluun jälkeen`,
-    !jalkeen.merkki && !jalkeen.nappi, JSON.stringify(jalkeen));
-  if (KUVAKANSIO) await sivu.screenshot({ path: join(KUVAKANSIO, `${lauta}-2-palattu.png`), timeout: 120000 });
-
+  await koe(sivu, `${lauta}, Sparta`, 'Missä Sparta on?', 'Eurotas-joen');
+  await koe(sivu, `${lauta}, Rooma`, 'Missä Rooma on?', 'Eurotas-joen');
+  if (KUVAKANSIO) await sivu.screenshot({ path: join(KUVAKANSIO, `${lauta}.png`), timeout: 120000 });
   if (virheet.length) tieto(`${lauta} sivun virheet`, virheet.slice(0, 3).join(' | '));
   await ctx.close();
 }
 
 await ajaLauta('kartta');
 if (AMPARI_TOIMII) await ajaLauta('pallo');
-else { kaikki += 6; console.log('SKIP  pallon vartiot (ämpäri ei vastaa)'); }
-
-/* ===== PELIN OMA AINEISTO ILMAN PALVELINTA ===== */
+else console.log('SKIP  pallon vartiot (ämpäri ei vastaa)');
 {
-  console.log('\n=== OMA AINEISTO, PALVELIN POIKKI ===');
   const { ctx, sivu } = await avaaSivu({ lauta: 'kartta', paikka: null });
-  const alku = await asetu(sivu);
-  await kysy(sivu, 'Missä Lontoo on?');
-  const perilla = await asetu(sivu, { kierroksia: 12 });
-  const asteet = perilla ? laudaltaAsteiksi('maailmankartta', perilla.x, perilla.y) : null;
-  // Lontoo: 51,51 N / -0,13 E (js/packs/maailmankartta.js CITIES).
-  const osui = asteet && Math.abs(asteet.lat - 51.51) <= 2 && Math.abs(asteet.lon + 0.13) <= 2;
-  vaadi('oma aineisto lennättää kameran ilman palvelinta', Boolean(osui),
-    `lähtö ${JSON.stringify(alku)} → ${asteet?.lat?.toFixed(2)} N / ${asteet?.lon?.toFixed(2)} E`);
-  const naytto = await lueNaytto(sivu);
-  vaadi('merkissä lukee Lontoo', naytto.merkinTeksti.includes('Lontoo'), JSON.stringify(naytto));
-  if (KUVAKANSIO) await sivu.screenshot({ path: join(KUVAKANSIO, 'kartta-3-oma-aineisto.png'), timeout: 120000 });
+  await koe(sivu, 'palvelin poikki, Lontoo', 'Missä Lontoo on?', null);
   await ctx.close();
 }
 

@@ -63,7 +63,7 @@ function chat(t){
  for(const key of ['poistaValmiit','suljeKuvapopup','nollaaTyhjaTila','viritaTyhjaTila','ankkuroiYlos','lopetaSanelu','peruLuenta','merkitseAuki','oikaiseNakyma','paivitaTyhjaTila','aloitaNaputus','liitaMatkakirjalinkit','naytaJatkot','liitaVastausKuva','liitaPoimintaNapit','lueVastaus','suljeMikkiKanava','purkaSaneluKuulijat','merkitseMikki'])p[key]=()=>{};
  p.sailytaVieritys=fn=>fn();p.taytaVastaus=(row,text)=>{row.textContent=text;};p.poimiLinkit=()=>[];p.paataLuenta=()=>false;
  p.naytaUusinta=()=>{p.uusinnat=(p.uusinnat||0)+1;};p.vaihdaTilaan=tila=>{p.tila=tila;};p.keraaMikkiDiagnoosi=async()=> 'koe';
- p.kysymysAvain=()=>'';p.konteksti=()=>'';p.naytaPaikkaKartalla=()=>null;
+ p.kysymysAvain=()=>'';p.konteksti=()=>'';
  p.asetaKesken=value=>{p.kesken=value;};p.lopetaNaputus=()=>{p.naputusStop++;};p.syotaLuennalle=()=>false;
  p.lisaaViesti=(laji,text)=>{const row={laji,textContent:text,isConnected:true,remove(){this.isConnected=false;}};rows.push(row);return row;};
  return p;
@@ -132,4 +132,16 @@ test('natiivisanelun epäämä lupa ja tyhjä lopputulos käyttävät samoja tag
  const native={sanelu:{luvat:async()=>({kunnossa:true}),aloita:async()=>{}},kuuntele:(key,fn)=>{listeners.set(key,fn);return()=>listeners.delete(key);}};
  await p.aloitaNatiiviSanelu(native);listeners.get('sanelu-valmis')({teksti:''});
  assert.equal(events.length,1);assert.equal(events[0].tilanneId,'mikrofoni.eikuullut');
+});
+
+test('Pulun kysymys ja vastaus eivät aja kameraa, vaikka paikka olisi pelin omassa aineistossa tai palvelimen kentässä (P-261221-29)',async t=>{
+ const p=chat(t);let ajoja=0;const kamera={ajaKamera:async()=>{ajoja+=1;}};
+ p.haeUi=()=>({kamera:()=>kamera,mapPane:{},nakyvaAlue:()=>({x:0,y:0,w:100,h:100})});
+ const paikka={nimi:'Sparta',lat:37.07,lon:22.43,tarkkuus:'kaupunki'};
+ for(const [kysymys,vastaus] of [['Missä Rooma on?','Rooma on Italiassa.'],['Missä Sparta on?','Sparta on Peloponnesoksella.']]){
+  t.mock.method(globalThis,'fetch',async()=>Response.json({vastaus,jatkot:[],paikka}));
+  await p.kysy(kysymys);
+  assert.equal(p.rows.filter(x=>x.laji==='pollo'&&x.isConnected).at(-1).textContent,vastaus);
+ }
+ assert.equal(ajoja,0);assert.equal(p.rows.some(x=>x.laji==='paikkarivi'),false);
 });
