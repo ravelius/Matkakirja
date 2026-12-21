@@ -87,6 +87,7 @@ async function avaaSivu({ lauta, paikka = null }) {
       localStorage.setItem('matkakirja-save-v1', data);
       localStorage.removeItem('matkakirja-lauta');
       localStorage.setItem('matkakirja-kehittaja', '1');
+      localStorage.setItem('matkakirja-aikuinen', '1');   // ikäkysymys (js/ikaraja.js) pysäyttäisi ensimmäisen kysymyksen
     } catch { /* yksityinen tila */ }
   }, tallenne);
   const sivu = await ctx.newPage();
