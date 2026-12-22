@@ -1,14 +1,14 @@
-# tyolista-ja-karjet · vastuu KK · tarkistettu 21.12.2026
+# tyolista-ja-karjet · vastuu KK · tarkistettu 22.12.2026
 
 TAVOITE: Työ keskittyy harvaan: pelaaja saa valmiita kokonaisuuksia.
 
 SÄÄNNÖT:
-1. KK omistaa työlistan rivit, kärjet, järjestyksen, osiin jaon. Lista on koko suunnitelma; roolit ja PT kirjaavat tilan. [P-261110-9]
+1. KK omistaa työlistan rivit, kärjet, järjestyksen, osiin jaon. Lista on koko suunnitelma; roolit ja PT kirjaavat. [P-261110-9]
 2. KK:n tehtävät omina riveinään; KK lukee listan nollattuna ensin. [R-7.4]
 3. Suunnitelman osat samoin. Rivillä tekijä, paikka jonossa ja kärki; tekijällä enintään yksi rivi työn alla; omistajaa odottava este alkaa sanalla SINÄ. [P-261110-9]
 4., 8., 15., 17.–19. → kansiot-ja-anto 1–6
-5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. [R-7.49][P-261125-28] Kärjessä nyt kohdan 20 järjestys. [P-261220-19]
-6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200]
+5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. [R-7.49][P-261125-28] Kärki nyt: kohta 20. [P-261220-19]
+6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200] Tauko (SEIS-KK.md), kunnes VS palauttaa Pariisi 60:n: LAV nähtävyyden valo, KS tunnelien suut ja rantamuurin kansi; muiden Mac-ajot VS:n jälkeen. [P-261222-18]
 7. Rivi valmis, kun työ on asennettavissa versiossa; versio riville, KK tarkistaa. [P-261110-9][P-261129-38]
 9. Yö kuten päivä (työ, jako, ajot, julkaisut); yöllä ei viestiä omistajalle. Tehdyt suljetaan, päätettävät KK:lle. [R-7.46][P-261201-35]
 10. Omistajan myöhemmäksi ajoittamaa ei aikaisteta. [R-7.46]
@@ -25,4 +25,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Rivit: tools/asemataulu/tyolista.py; järjestys: K/jarjestys.md.
-21. Odottaa omistajan sanaa: Bob 1.0 (github.com/Bndrwe/bob, MIT) nähtävyyksien mallintamiseen koodilla (skripti → GLB, umpinaisuustarkistus ja tarkistuskuva ennen junaa), koe yhdellä nähtävyydellä myöhemmin; ei asennusta eikä kansiota sitä ennen, ei pelin piirtoon. [P-261220-22]
+21. Odottaa omistajan sanaa: Bob 1.0 (github.com/Bndrwe/bob, MIT) nähtävyyksien mallinnukseen koodilla (GLB; umpinaisuus ja kuva ennen junaa), koe yhdellä; ei asennusta eikä kansiota, ei pelin piirtoon. [P-261220-22]
