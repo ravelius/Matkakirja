@@ -3,21 +3,21 @@
 TAVOITE: Työ keskittyy harvaan: pelaaja saa valmiita kokonaisuuksia.
 
 SÄÄNNÖT:
-1. KK omistaa työlistan rivit, kärjet, järjestyksen, osiin jaon. Lista on koko suunnitelma; roolit ja PT kirjaavat. [P-261110-9]
-2. KK:n tehtävät omina riveinään; KK lukee listan nollattuna ensin. [R-7.4]
-3. Suunnitelman osat samoin. Rivillä tekijä, paikka jonossa ja kärki; tekijällä enintään yksi rivi työn alla; omistajaa odottava este alkaa sanalla SINÄ. [P-261110-9]
+1. KK omistaa rivit, kärjet, järjestyksen, osiin jaon. Lista on koko suunnitelma; roolit ja PT kirjaavat. [P-261110-9]
+2. KK:n tehtävät omina riveinään; KK lukee listan ensin. [R-7.4]
+3. Suunnitelman osat samoin. Rivillä tekijä, paikka ja kärki; tekijällä enintään yksi rivi työn alla; omistajaa odottava este alkaa sanalla SINÄ. [P-261110-9]
 4., 8., 15., 17.–19. → kansiot-ja-anto 1–6
 5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. [R-7.49][P-261125-28] Kärki nyt: kohta 20. [P-261220-19]
-6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200] Tauko (SEIS-KK.md), kunnes VS palauttaa Pariisi 60:n: LAV nähtävyyden valo, KS tunnelien suut ja rantamuurin kansi; muiden Mac-ajot VS:n jälkeen. [P-261222-18]
-7. Rivi valmis, kun työ on asennettavissa versiossa; versio riville, KK tarkistaa. [P-261110-9][P-261129-38]
+6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200] Tauko Pariisi 60:een asti, KK avaa [P-261222-18]; sitten VS värit, varjot, lisäefektit; LAV talot katukuvista, kaukoportaat, Notre-Dame; KS, NS rannat, sillat, tiet; JU ajojono heti [P-261222-21].
+7. Rivi valmis, kun työ on asennettavassa versiossa (versio riville); KK tarkistaa. [P-261110-9][P-261129-38]
 9. Yö kuten päivä (työ, jako, ajot, julkaisut); yöllä ei viestiä omistajalle. Tehdyt suljetaan, päätettävät KK:lle. [R-7.46][P-261201-35]
 10. Omistajan myöhemmäksi ajoittamaa ei aikaisteta. [R-7.46]
-11. Asemataulu jäädytetty omistajan sanaan asti; tilannekuva KK:lta. [R-7.39]
-12. Kuntotarkastus kerran päivässä; KK korjaa punaiset heti, rivi omistajalle. [P-261112-11]
-13. Vahdit ja ajastukset tools/kunto/VAHDIT.md:ssä; lopetettu pois heti. [R-7.41]
+11. Asemataulu jäissä omistajan sanaan asti; tilannekuva KK:lta. [R-7.39]
+12. Kuntotarkastus päivittäin; KK korjaa punaiset heti, rivi omistajalle. [P-261112-11]
+13. Vahdit ja ajastukset tools/kunto/VAHDIT.md:ssä; lopetettu heti pois. [R-7.41]
 14. Asennussivun osiot väkäsen takana; Iso kaari Jonossa-otsikon alla. [P-261123-68]
 16. Säätimet ja kytkimet: kortti saatimet 1–4. [P-261208-29]
-20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja käyttöliittymä vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 toinen kaupunki [P-261220-18][P-261220-19]. Alue Louvre – Pont Neuf – Notre-Dame ensin, ulkopuoliset kansiot jonon perään [P-261220-11]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet pois omistajan sanaan asti; muut elävän kaupungin kansiot JÄRJESTYS: varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta tarkistetaan, mitä vanhassa pelissä on; äänitteet vanhasta, ei generointia [P-261220-19]
+20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja käyttöliittymä vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 toinen kaupunki [P-261220-18][P-261220-19]. Alue Louvre – Pont Neuf – Notre-Dame ensin, ulkopuoliset kansiot jonon perään [P-261220-11]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet aivan viimeiseksi; muut elävän kaupungin kansiot JÄRJESTYS: varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta tarkistetaan vanha peli; äänitteet vanhasta, ei generointia (poikkeus: aaniluvat 15) [P-261220-19]
 22. Opus-roolin kansio noin 6–8 h: liittyvät aloittamattomat yhteen, yksi palautus; Mac-ajot yhdessä erässä lopussa, väliajo vain jos seuraava osa riippuu luvusta. [P-261221-21]
 
 EI VIKA:
