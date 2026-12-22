@@ -12,17 +12,17 @@ SÄÄNNÖT:
 7. TF, lukitus, Mac-käännös vain omistajan pyynnöstä. [P-261209-10][P-261207-38][P-261204-28] Ilman kuva-ajoja. [P-261205-11]
 8. Osittaista julkaisua ei ehdoteta; viivästävä osa kärkeen. "Heti" ohittaa ehdot, ajot ilman testejä; ehdollinen täytyttyä; suoraan peliin = ilman kuvia, linkki omalla käskyllä. NYT-kuvan korjauspyyntö: KK heti, Kesken-riviksi. [P-261119-35]
 9. Versio haetusta junasta. [R-10.1]
-10. Web-repon sisältö-/raportti-/ohje-PR:t PT vihreinä. [R-10.12][P-261109-1]
+10. Web-repon sisältö-, raportti-, ohje-PR:t PT vihreinä. [R-10.12][P-261109-1]
 11. Palaute-erä junaan pääosan todennuttua; PT loput. [R-10.9]
 12. TF-vienti: lokirivi päähaaraan, paketti, TF; editori kiinni, yksitellen. [R-10.14]
 13. Muutosloki junassa → TF:n Mitä testata. [R-10.8]
 14. TF sisäisille (PT, KK); hyväksytty build beta-arvioon, ryhmille. [R-10.8]
-15. Osoittimet yhteisiä versioille: vanhalle osaamaton data uuteen osoittimeen; vastaus vain lisäten. [R-9.8]
+15. Osoittimet yhteisiä: vanhalle osaamaton data uuteen osoittimeen; vastaus vain lisäten. [R-9.8]
 16. Sisällön osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien JU PT:n kuittauksella. [R-10.14]
-17. Juna ajon jälkeen kuva-ajojen ohi, yli 10 min osiin. Päättömät testit rinnan; hyväksytyt yhteen versioon, punainen erikseen. [P-261114-4]
-18. Asenna-sivu: ylinnä Valmiina seuraavaan versioon; ei välilehtiä, ei Odottaa sinua -osiota [P-261222-31]; otsikot väkäsellä; julkaisun kello, muutosmäärä; ulkoasu päätös 76 (JU). [P-261219-15]
-19. Sivu ajan tasalla: joka työllä selkokielinen omistajan rivi; sivu-tila.py hälyttää vanhasta (JU). [P-261219-16]
-20. Uuden pelin kuvake on vanhan pelin kuvake; ei ehdokkaita (PK). [P-261222-30]
+17. Juna ajon jälkeen kuva-ajojen ohi, yli 10 min osiin. Päättömät testit rinnan; hyväksytyt yhteen versioon, punainen erikseen. [P-261114-4] Ajoraja 2, loman ajan 3. [P-261222-36]
+18. Asenna-sivu: ylinnä Valmiina seuraavaan versioon; ei välilehtiä, ei Odottaa sinua [P-261222-31]; otsikot väkäsellä; julkaisun kello, muutosmäärä; ulkoasu päätös 76 (JU). [P-261219-15]
+19. Joka työllä selkokielinen omistajan rivi; sivu-tila.py hälyttää vanhasta (JU). [P-261219-16]
+20. Uuden pelin kuvake = vanhan; ei ehdokkaita (PK). [P-261222-30]
 
 EI VIKA:
 - Vanhempaa ei voi asentaa.
