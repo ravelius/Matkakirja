@@ -12,6 +12,7 @@ SÄÄNNÖT:
 11. Nähtävyyksien auringon varjot poltetaan pintoihin yleisenä sääntönä kaikille nähtävyyksille (kaupungissa ei muistin vuoksi); sama lennossa ja kävellessä; työ alkaa introkorjauksen julkaisun jälkeen. [P-261211-28]
 12. Varjon reuna pehmennetään vain, kun pehmeä reuna on kuvassa vähintään noin kuvapisteen levyinen; tarkkuus seuraa kokoa kuvassa. [P-261212-2][P-261211-16]
 13. Taivaalla näkyy aurinko varjojen suunnassa (paistaa toistaiseksi aina samasta suunnasta), kuten vanhan pelin Karttataivas.shader Aurinko; testi: auringon paikka = varjojen suunta. [P-261219-14]
+14. Värimuutos ei vaalenna kuvaa kauttaaltaan; parikuva omistajalle ennen kytkentää [P-261222-1]
 
 EI VIKA:
 - Eiffelissä ei omaa kultavaloa tai kimallusta.
