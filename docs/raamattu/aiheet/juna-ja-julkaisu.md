@@ -22,7 +22,7 @@ SÄÄNNÖT:
 17. Juna ajon jälkeen kuva-ajojen ohi, yli 10 min osiin. Päättömät testit rinnan; hyväksytyt yhteen versioon, punainen erikseen. [P-261114-4]
 18. Asenna-sivu: otsikot väkäsellä; seuraavan julkaisun kello, tulevien muutosten määrä; ulkoasu päätös 76 (JU). [P-261219-15]
 19. Asenna-sivu ajan tasalla: joka työllä selkokielinen omistajan rivi päätöksistä ja palautuksista; sivu-tila.py hälyttää vanhasta (JU). [P-261219-16]
-20. Uuden pelin kuvake omasta kuvituksesta, erottuu vanhasta; kytkentä omistajan sanalla (NUI). [P-261222-26]
+20. Uuden pelin kuvake on vanhan pelin kuvake; ei uusia ehdokkaita (PK). [P-261222-30]
 
 EI VIKA:
 - Vanhempaa ei voi asentaa.
