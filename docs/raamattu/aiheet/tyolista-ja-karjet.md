@@ -1,4 +1,4 @@
-# tyolista-ja-karjet · vastuu KK · tarkistettu 22.12.2026
+# tyolista-ja-karjet · vastuu KK · tarkistettu 23.12.2026
 
 TAVOITE: Työ keskittyy harvaan: pelaaja saa valmiita kokonaisuuksia.
 
@@ -10,14 +10,14 @@ SÄÄNNÖT:
 5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. [R-7.49][P-261125-28] Kärki nyt: kohta 20. [P-261220-19]
 6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200] Tauot avaa KK [P-261222-18]; järjestys VS värit, varjot, lisäefektit; LAV talot katukuvista, kaukoportaat, Notre-Dame; KS, NS rannat, sillat, tiet; JU ajojono heti [P-261222-21].
 7. Rivi valmis, kun työ on asennettavassa versiossa (versio riville); KK tarkistaa. [P-261110-9][P-261129-38]
-9. Yö kuten päivä (työ, jako, ajot, julkaisut); yöllä ei viestiä omistajalle. Tehdyt suljetaan, päätettävät KK:lle. [R-7.46][P-261201-35]
+9. Yö kuten päivä (myös ajot, julkaisut), ei viestiä omistajalle. Tehdyt suljetaan, päätettävät KK:lle. [R-7.46][P-261201-35]
 10. Omistajan myöhemmäksi ajoittamaa ei aikaisteta. [R-7.46] Vuosiluvut nostopalkkiin nostojen jälkeen, kuvat ensin. [P-261222-27]
 11. Asemataulu jäissä omistajan sanaan asti; tilannekuva KK:lta. [R-7.39]
 12. Kuntotarkastus päivittäin; punaiset heti, rivi omistajalle. [P-261112-11]
 13. Vahdit ja ajastukset tools/kunto/VAHDIT.md:ssä; lopetettu heti pois. [R-7.41]
 14. Asennussivun osiot väkäsen takana; Iso kaari Jonossa-otsikon alla. [P-261123-68]
 16. Säätimet ja kytkimet: kortti saatimet 1–4. [P-261208-29]
-20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja käyttöliittymä vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 toinen kaupunki [P-261220-18][P-261220-19]. Louvre – Pont Neuf – Notre-Dame ensin, muut kansiot perään [P-261220-11]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet aivan viimeiseksi; muut elävän kaupungin kansiot JÄRJESTYS: varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta katso vanha peli; äänitteet vanhasta, ei generointia (poikkeus: aaniluvat 15) [P-261220-19]
+20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja käyttöliittymä vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 toinen kaupunki [P-261220-18][P-261220-19]. Louvre – Pont Neuf – Notre-Dame ensin [P-261220-11]: vanha peli tarkistuslista, ei maali [P-261223-2]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet viimeiseksi; muut elävän kaupungin kansiot JÄRJESTYS: varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta katso vanha peli; äänitteet vanhasta, ei generointia (poikkeus: aaniluvat 15) [P-261220-19]
 22. Opus-roolin kansio 6–8 h: liittyvät aloittamattomat yhteen, yksi palautus; Mac-ajot erässä lopussa, väliajo vain jos seuraava osa riippuu luvusta. [P-261221-21]
 
 EI VIKA:
@@ -25,4 +25,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Rivit: tools/asemataulu/tyolista.py; järjestys: K/jarjestys.md.
-21. Odottaa omistajan sanaa: Bob 1.0 (github.com/Bndrwe/bob, MIT) nähtävyyksien mallinnukseen koodilla (GLB; umpinaisuus ja kuva ennen junaa), koe yhdellä; ei asennusta eikä kansiota, ei pelin piirtoon. [P-261220-22]
+21. Odottaa omistajan sanaa: Bob 1.0 (github.com/Bndrwe/bob) nähtävyyksien mallinnukseen (GLB; umpinaisuus ja kuva ennen junaa), koe yhdellä; ei asennusta eikä kansiota, ei pelin piirtoon. [P-261220-22]
