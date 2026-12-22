@@ -11,7 +11,7 @@ SÄÄNNÖT:
 6. Vanhat sessiot jatkavat nollattuina, muuten arkistoon ja uudet. [R-12.23]
 7. Sallinnat ja hookit palautetaan, avaimia ei kysytä; tililtä toiselle vain kirjatut luvat. Lokiin. [R-12.23] [P-261117-59]
 8. Lopuksi tarkistus ja ohjeiden koe; rivi KK:lle. [R-12.23]
-9. Koodaavat Opus-roolit high, NR xhigh [P-261207-10]; NS, JU ja PT medium [P-261207-60], Lavastaja medium kokeena [P-261221-26]. VS xhigh Pariisi 60 -työn ajan, sitten high [P-261222-7]. Postivahti, Sisältökirjuri, Laitetestaaja ja Äänittäjä Sonnetilla. [R-7.9] [R-7.4] [P-261123-67]
+9. Koodaavat Opus-roolit high, NR xhigh [P-261207-10]; NS, JU ja PT medium [P-261207-60], Lavastaja medium kokeena [P-261221-26]. VS max Pariisi 60 -työn ajan, sitten high [P-261222-9]. Postivahti, Sisältökirjuri, Laitetestaaja ja Äänittäjä Sonnetilla. [R-7.9] [R-7.4] [P-261123-67]
 10. Max vain uuden suunnitteluun ja juurisyyhyn, jota yksi yritys ei ratkaissut. Julkaisija high vain CI-vikaan. [R-7.9]
 11. KK:n mallin ja tason valitsee omistaja; taso pysyy nollauksissa. [P-261111-12] [P-261116-17]
 12. Unity-komentorivi vain NS:n kautta; uudet lisäosat ja pilvisessiot vain omistajan luvalla. [R-7.13]
