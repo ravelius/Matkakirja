@@ -11,14 +11,14 @@ SÄÄNNÖT:
 6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200] Tauot avaa KK [P-261222-18]; järjestys VS värit, varjot, lisäefektit; LAV talot katukuvista, kaukoportaat, Notre-Dame; KS, NS rannat, sillat, tiet; JU ajojono heti [P-261222-21].
 7. Rivi valmis, kun työ on asennettavassa versiossa (versio riville); KK tarkistaa. [P-261110-9][P-261129-38]
 9. Yö kuten päivä (työ, jako, ajot, julkaisut); yöllä ei viestiä omistajalle. Tehdyt suljetaan, päätettävät KK:lle. [R-7.46][P-261201-35]
-10. Omistajan myöhemmäksi ajoittamaa ei aikaisteta. [R-7.46]
+10. Omistajan myöhemmäksi ajoittamaa ei aikaisteta. [R-7.46] Vuosiluvut nostopalkkiin nostojen jälkeen, kuvat ensin. [P-261222-27]
 11. Asemataulu jäissä omistajan sanaan asti; tilannekuva KK:lta. [R-7.39]
-12. Kuntotarkastus päivittäin; KK korjaa punaiset heti, rivi omistajalle. [P-261112-11]
+12. Kuntotarkastus päivittäin; punaiset heti, rivi omistajalle. [P-261112-11]
 13. Vahdit ja ajastukset tools/kunto/VAHDIT.md:ssä; lopetettu heti pois. [R-7.41]
 14. Asennussivun osiot väkäsen takana; Iso kaari Jonossa-otsikon alla. [P-261123-68]
 16. Säätimet ja kytkimet: kortti saatimet 1–4. [P-261208-29]
-20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja käyttöliittymä vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 toinen kaupunki [P-261220-18][P-261220-19]. Alue Louvre – Pont Neuf – Notre-Dame ensin, ulkopuoliset kansiot jonon perään [P-261220-11]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet aivan viimeiseksi; muut elävän kaupungin kansiot JÄRJESTYS: varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta tarkistetaan vanha peli; äänitteet vanhasta, ei generointia (poikkeus: aaniluvat 15) [P-261220-19]
-22. Opus-roolin kansio noin 6–8 h: liittyvät aloittamattomat yhteen, yksi palautus; Mac-ajot yhdessä erässä lopussa, väliajo vain jos seuraava osa riippuu luvusta. [P-261221-21]
+20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja käyttöliittymä vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 toinen kaupunki [P-261220-18][P-261220-19]. Louvre – Pont Neuf – Notre-Dame ensin, muut kansiot perään [P-261220-11]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet aivan viimeiseksi; muut elävän kaupungin kansiot JÄRJESTYS: varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta katso vanha peli; äänitteet vanhasta, ei generointia (poikkeus: aaniluvat 15) [P-261220-19]
+22. Opus-roolin kansio 6–8 h: liittyvät aloittamattomat yhteen, yksi palautus; Mac-ajot erässä lopussa, väliajo vain jos seuraava osa riippuu luvusta. [P-261221-21]
 
 EI VIKA:
 - Kärjen ulkopuolinen odottaa.
