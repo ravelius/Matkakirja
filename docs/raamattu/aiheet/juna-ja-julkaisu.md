@@ -20,9 +20,9 @@ SÄÄNNÖT:
 15. Osoittimet yhteisiä versioille: vanhalle osaamaton data uuteen osoittimeen; vastaus vain lisäten. [R-9.8]
 16. Sisällön osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien JU PT:n kuittauksella. [R-10.14]
 17. Juna ajon jälkeen kuva-ajojen ohi, yli 10 min osiin. Päättömät testit rinnan; hyväksytyt yhteen versioon, punainen erikseen. [P-261114-4]
-18. Asenna-sivu: otsikot väkäsellä; seuraavan julkaisun kello, tulevien muutosten määrä; ulkoasu päätös 76 (JU). [P-261219-15]
-19. Asenna-sivu ajan tasalla: joka työllä selkokielinen omistajan rivi päätöksistä ja palautuksista; sivu-tila.py hälyttää vanhasta (JU). [P-261219-16]
-20. Uuden pelin kuvake on vanhan pelin kuvake; ei uusia ehdokkaita (PK). [P-261222-30]
+18. Asenna-sivu: ylinnä Valmiina seuraavaan versioon; ei välilehtiä, ei Odottaa sinua -osiota [P-261222-31]; otsikot väkäsellä; julkaisun kello, muutosmäärä; ulkoasu päätös 76 (JU). [P-261219-15]
+19. Sivu ajan tasalla: joka työllä selkokielinen omistajan rivi; sivu-tila.py hälyttää vanhasta (JU). [P-261219-16]
+20. Uuden pelin kuvake on vanhan pelin kuvake; ei ehdokkaita (PK). [P-261222-30]
 
 EI VIKA:
 - Vanhempaa ei voi asentaa.
