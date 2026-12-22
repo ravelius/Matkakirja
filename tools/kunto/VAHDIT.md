@@ -21,6 +21,7 @@ Uusi tai poistuva vahti päivitetään tähän samassa PR:ssä kuin itse vahti.
 - launchagent | fi.matkakirja.cf-vahti | PT | cf-vahti-paiva.sh --kerran 60 min (hooks; loki _kunto/cf-vahti-launchd.log)
 - launchagent | fi.matkakirja.paivasiivous | PT | simu_yosiivous.py --paiva --aja 60 min (_levy)
 - launchagent | fi.matkakirja.kulutusvahti | PT | kulutusvahti.py: raportti rooleittain, herätykset ≤ 130/vrk (koe kulutusvahti-testi.py)
+- launchagent | fi.matkakirja.kuva-ajot | PT | ajomittari.py --posti klo 08 ja 20: kuva-ajot/kansio rooleittain kk-postiin (KK:N PÄÄTÖS 23.12.2026 00.52)
 - launchagent | fi.matkakirja.sivu-tarkistus | JU | sivu-tarkistus-tunti.zsh 60 min (julkaisija-tyokalut)
 - launchagent | fi.matkakirja.jonovahti | JU | jonovahti.py 15 min (julkaisija-tyokalut)
 - launchagent | fi.matkakirja.testivuoro-valitys | JU | testivuoro-valitys.zsh (julkaisija-tyokalut)
