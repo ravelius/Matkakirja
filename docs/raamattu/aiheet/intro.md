@@ -9,6 +9,7 @@ SÄÄNNÖT:
 4. Aloituskaupungissa oma luenta, aarreteksti vain omistajan sanalla; Pulu kertoo Pöllön katoamisesta, viimeinen repliikki ohje. [R-2.161] [P-261201-15]
 5. Pariisin kamera-intro pidetään noin 60 s; loppunäkymää (8,0 s) ei lyhennetä. [P-261220-10]
 6. Uuden pelin alku: maailmankartta → lento Ranskan kartalta lähemmäs Pariisia → introkuvat → lento tekstien välistä syvemmälle Pariisiin [P-261222-5]
+7. Introkuvien taustalla vanhan pelin intron kaksi kappaletta peräkkäin; musiikki jatkuu aloituslennon ajan [P-261222-12]
 
 EI VIKA:
 - Ei vielä merkittyjä.
