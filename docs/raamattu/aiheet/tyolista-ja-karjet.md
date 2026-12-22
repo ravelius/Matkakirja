@@ -8,7 +8,7 @@ SÄÄNNÖT:
 3. Suunnitelman osat samoin. Rivillä tekijä, paikka ja kärki; tekijällä enintään yksi rivi työn alla; omistajaa odottava este alkaa sanalla SINÄ. [P-261110-9]
 4., 8., 15., 17.–19. → kansiot-ja-anto 1–6
 5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa työtä tai kokeita ei aloiteta; odottavaa riviä ei poisteta. [R-7.49][P-261125-28] Kärki nyt: kohta 20. [P-261220-19]
-6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200] Tauko Pariisi 60:een asti, KK avaa [P-261222-18]; sitten VS värit, varjot, lisäefektit; LAV talot katukuvista, kaukoportaat, Notre-Dame; KS, NS rannat, sillat, tiet; JU ajojono heti [P-261222-21].
+6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200] Tauot avaa KK [P-261222-18]; järjestys VS värit, varjot, lisäefektit; LAV talot katukuvista, kaukoportaat, Notre-Dame; KS, NS rannat, sillat, tiet; JU ajojono heti [P-261222-21].
 7. Rivi valmis, kun työ on asennettavassa versiossa (versio riville); KK tarkistaa. [P-261110-9][P-261129-38]
 9. Yö kuten päivä (työ, jako, ajot, julkaisut); yöllä ei viestiä omistajalle. Tehdyt suljetaan, päätettävät KK:lle. [R-7.46][P-261201-35]
 10. Omistajan myöhemmäksi ajoittamaa ei aikaisteta. [R-7.46]
