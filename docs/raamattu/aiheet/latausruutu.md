@@ -12,7 +12,7 @@ SÄÄNNÖT:
 5. Saapuminen yhtenä liikkeenä: kuvat ovat ruudussa jo ennen kuin kartta alkaa kallistua, jolloin kallistuksen kuorma jää niiden alle, eikä kartta kierrä ennen niitä; kuvina tärkeimpien nähtävyyksien havainnekuvat; lento on jo käynnissä, kun viimeinen kuva häipyy (ei taukoa eikä nykäystä). [P-261124-27] [P-261201-5]
 6. Havainnekuvien koko sarja myös valmiiksi ladatussa kaupungissa (pituus säännön saapuminen-ja-intro 8 mukaan: Pariisi 5, aloituskaupunki 6, muut 3). Kuvien aikana vain William; isoisän tarina lennon lopussa Tuileries'n kohdalla (saapuminen-ja-intro 8–9). [P-261124-29] [P-261124-30]
 7. Kaupungin nimi ja slogan tulevat ruutuun tökkimättä: teksti lasketaan ennalta eikä raskas työ osu sen ajalle. [P-261130-9]
-8. Alkulento ei lataa mitään: kamera vain lähestyy, sitten introkuvat ja tekstit, vasta niiden jälkeen lataus. Musiikki ja kuvien vieritys etusijalla, lataus jaksotetaan ja väistää; pidempi lataus sallittu, kunhan kaikki on koko ajan pehmeää. Kun kuvat alkavat kiertää uudestaan, yksinkertainen latauspalkki. [P-261210-5]
+8. Alkulento ei lataa mitään: kamera vain lähestyy, sitten introkuvat ja tekstit; lataus kuvien aikana. Musiikki ja kuvien vieritys etusijalla, lataus jaksotetaan ja väistää; pidempi lataus sallittu, kunhan kaikki on koko ajan pehmeää. Kun kuvat alkavat kiertää uudestaan, yksinkertainen latauspalkki. [P-261222-11]
 9. Kuvan päällä olevan tekstin varjo häipyy nollaan ennen laatikon reunaa: ei näkyvää boksia. [P-261217-2]
 
 TARKISTUS:
