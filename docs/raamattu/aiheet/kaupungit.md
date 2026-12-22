@@ -16,7 +16,7 @@ SÄÄNNÖT:
 5., 14.–17., 22. (R1 junat) → tekstit-ja-kieli 17, kadun-ihmiset 5–6,11, kaupungin-pohja
 18. Kalusteet, pinnat → kadut-ja-pinnat 18, 23–26 [P-261129-19]
 19. Rakennus, silta, kohde napautettava; kyltit ≤ 2, lähin näkyvä, kiinni [P-261218-3][P-261129-36][-37][P-261204-39]
-21. Muiden opit SUUNNITTELULLE, ei kärki; vauhti VS:lle [P-261222-13][P-261219-22][P-261202-7][-49] Wien, Amsterdam: sillat Pariisin tapaan [P-261207-4] Kadut K2–K4 hidastuksen jälkeen [P-261204-40]
+21. Muiden opit SUUNNITTELULLE, ei kärki; vauhti VS:lle [P-261222-13][-14][P-261219-22][P-261202-7][-49] Wien, Amsterdam: sillat kuin Pariisi [P-261207-4] Kadut K2–K4 hidastuksen jälkeen [P-261204-40]
 23. Talo-osat katukuvista (Louvre–Notre-Dame ensin), kaikki kerrokset: tyylikausi, yleisyys, värit kirjastoon, pienet palat [P-261209-32][P-261220-17]
 24. Puut kerralla uusiksi: laji paikasta, piirtotapa tutkien; tiheä metsä pintana [P-261215-7][P-261218-4][-5]
 25. Talon portaat samasta talosta; vaihto kun ruutuvirhe ≤ 1 px [P-261215-15]
