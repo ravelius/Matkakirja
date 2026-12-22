@@ -5,7 +5,7 @@ TAVOITE: Pinnat, tekstuurit ja sävyt näyttävät valokuvalta oikeasta paikasta
 SÄÄNNÖT:
 2. Omat pinnat valokuvapohjaisia, ei toistoa; sävy ja kirkkaus todellisen, kontrasti ja terävyys ympäristön mukaan; normaali- ja karheuskartta. Pariisin nähtävyyksillä kiven saumat ja sävyvaihtelu, liuske, sinkki, rauta. Julkisivun ikkunat, liikkeet, kyltit ehjiä, jako seinän pituudesta; Pariisin ikkunassa piirretty huone. [R-2.93][R-2.181][P-261118-32][P-261122-9][P-261124-43][P-261128-1]
 4. Kaikki grafiikkakeinot käyttöön, taso laitteen mukaan; M1-iPad ei karsi keinoa pelistä. Heijastus kevyin hyvä. [R-2.133][P-261130-36]
-5. Joka etäisyydellä sama kaava, efektit aina päällä, ei kynnyksiä, liukuen [P-261209-12]; yksi elokuvallinen jälkikäsittely: viileät varjot, lämmin valo, maltillinen kylläisyys, rae, vinjetti kerran, hehku 0,15, halaatio 0,2, pehmennys kaukana. Juoksupelissä ei sävykäyrää; Pariisin 3D: varjon viileys valosta, kaukana aito utu. [R-2.102][P-261112-16][P-261127-7][P-261204-28]
+5. Joka etäisyydellä sama kaava, efektit aina päällä, ei kynnyksiä, liukuen [P-261209-12]; yksi elokuvallinen jälkikäsittely: viileät varjot, lämmin valo, maltillinen kylläisyys, rae, vinjetti kerran, hehku 0,15, halaatio 0,2, pehmennys kaukana. Juoksupelissä ei sävykäyrää; Pariisin 3D: varjon viileys valosta, kaukana aito utu. [R-2.102][P-261112-16][P-261127-7][P-261204-28] Uuteen peliin puuttuvat: sironta, pehmennys, hehku, rae vanhan mukaan; 60 kuvan päälle varaa efekteille [P-261222-16]
 6. Juoksupelin sävyt ja kontrasti havainnekuvan tasolla: ei liian tummaa eikä vahvaa. [P-261024-2]
 
 EI VIKA:
