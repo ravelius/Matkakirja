@@ -1,6 +1,6 @@
 # valo-ja-varjot · vastuu VS · tarkistettu 21.12.2026
 
-TAVOITE: Maailma näyttää valokuvalta oikeasta paikasta elokuvan lämmöllä: valo, varjot, sää ja taivas elävät itsestään, ei säätimiä. Jaettu kortista valo-ja-materiaalit. [KK 9.12.2026]
+TAVOITE: Maailma näyttää valokuvalta oikeasta paikasta elokuvan lämmöllä: valo, varjot, sää ja taivas elävät itsestään, ei säätimiä. [KK 9.12.2026]
 
 SÄÄNNÖT:
 1. Valolla näkyvä lähde: päivällä aurinko ja taivas, linnassa liekit, kuu, museossa kattovalo. Säteet vain aarteen ilmestyessä hologrammin jälkeen; korostusvalo ennallaan. [R-2.180][R-2.132][P-261117-117][P-261120-9]
@@ -12,7 +12,7 @@ SÄÄNNÖT:
 11. Nähtävyyksien auringon varjot poltetaan pintoihin yleisenä sääntönä kaikille nähtävyyksille (kaupungissa ei muistin vuoksi); sama lennossa ja kävellessä; työ alkaa introkorjauksen julkaisun jälkeen. [P-261211-28]
 12. Varjon reuna pehmennetään vain, kun pehmeä reuna on kuvassa vähintään noin kuvapisteen levyinen; tarkkuus seuraa kokoa kuvassa. [P-261212-2][P-261211-16]
 13. Taivaalla näkyy aurinko varjojen suunnassa (paistaa toistaiseksi aina samasta suunnasta), kuten vanhan pelin Karttataivas.shader Aurinko; testi: auringon paikka = varjojen suunta. [P-261219-14]
-14. Väri: sävyt ennallaan; vain tummuus tasojen 2–3 väliin, varjot yli tason 4, taivas; parikuva ennen kytkentää [P-261222-15][P-261222-33]
+14. Väri: sävyt ennallaan; tummuus tasojen 2–3 väliin, varjot yli 4; taivaan varjopuoli tummuu horisonttiin; vesivarjossa aallokko näkyy; parikuva ensin [P-261222-15][P-261222-33][P-261222-34]
 
 EI VIKA:
 - Eiffelissä ei omaa kultavaloa tai kimallusta.
