@@ -66,7 +66,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | tarinan-kuvat | Tarinan kuvat | NUI | 2.5 kt | 6.12.2026 |
 | levyn-siivous | Levyn siivous | PT | 1.7 kt | 17.12.2026 |
 | iphonen-asettelu | iPhonen asettelu | NUI | 0.9 kt | 7.12.2026 |
-| intro | Intro | NUI | 1.0 kt | 8.12.2026 |
+| intro | Intro | NUI | 1.1 kt | 8.12.2026 |
 | saatimet | Säätimet ja kytkimet | KK | 1.3 kt | 8.12.2026 |
 | valo-ja-varjot | Valo ja varjot | VS | 2.9 kt | 21.12.2026 |
 | materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.4 kt | 9.12.2026 |
