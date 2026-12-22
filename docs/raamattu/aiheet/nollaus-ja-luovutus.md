@@ -3,7 +3,7 @@
 TAVOITE: Kevyt konteksti joka sessiossa; seuraaja tietää, mikä on kesken ja missä.
 
 SÄÄNNÖT:
-1. Rajat pehmeä–kova (tokenit): Postivahti 130–200 k, PT 200–270 k, KK 230 (ennakko)–250 k, CHAT 330–350 k, NR kokeena 250–300 k, muut 220–250 k; apulainen 170 k. [P-261207-14] [P-261207-11] [R-7.37] [P-261112-15] [P-261202-15] [P-261206-23] [P-261210-13]
+1. Rajat pehmeä–kova (tokenit): Postivahti 130–200 k, PT 200–270 k, KK 230 (ennakko)–250 k, CHAT 330–350 k, NR kokeena 250–300 k, VS 380–400 k [P-261222-19], muut 220–250 k; apulainen 170 k. [P-261207-14] [P-261207-11] [R-7.37] [P-261112-15] [P-261202-15] [P-261206-23] [P-261210-13]
 2. Pehmeän rajan yli ei uutta isoa tehtävää; nollaus ensi tauolla, viimeistään kovalla; ajo loppuun (kova raja saa ylittyä). [R-7.37]
 3. Jokainen nollaa itsensä luvatta samassa vuorossa: luovutus kansioon (ei haaraa, PR:ää eikä viestiä; Postivahdin merkki); KK:lla ja PT:llä myös tallenne; nollaus. KK kertoo omistajalle ennen nollausta (CHAT merkeittä). [P-261104-6] [P-261111-5] [P-261112-10] [P-261117-18] [P-261120-28] [P-261128-32]
 4. 'Odotan nollausta' ei ole lopputila; estävä jonoviesti pois ja nollaus heti. [P-261105-6] [R-7.37]
