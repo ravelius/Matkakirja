@@ -3,7 +3,7 @@
 TAVOITE: Kevyt konteksti joka sessiossa; seuraaja tietää, mikä on kesken ja missä.
 
 SÄÄNNÖT:
-1. Rajat pehmeä–kova (tokenit): Postivahti 130–200 k, PT 200–270 k, KK 230 (ennakko)–250 k, CHAT 330–350 k, NR kokeena 250–300 k, VS Pariisi 60 -työn ajan 380–400 k (seuraavasta nollauksesta) [P-261222-8] [P-261222-19], muut 220–250 k; apulainen 170 k. [P-261207-14] [P-261207-11] [R-7.37] [P-261112-15] [P-261202-15] [P-261206-23] [P-261210-13]
+1. Rajat pehmeä–kova (tokenit): Postivahti 130–200 k, PT 200–270 k, KK 230 (ennakko)–250 k, CHAT 330–350 k, NR kokeena 250–300 k, VS Pariisi 60 -työn ajan 380–400 k [P-261222-8] [P-261222-19], muut 220–250 k; apulainen 170 k. [P-261207-14] [P-261207-11] [R-7.37] [P-261112-15] [P-261202-15] [P-261206-23] [P-261210-13]
 2. Pehmeän rajan yli ei uutta isoa tehtävää; nollaus ensi tauolla, viimeistään kovalla; ajo loppuun (kova raja saa ylittyä). [R-7.37]
 3. Jokainen nollaa itsensä luvatta samassa vuorossa: luovutus kansioon (ei haaraa, PR:ää eikä viestiä; Postivahdin merkki); KK:lla ja PT:llä myös tallenne; nollaus. KK kertoo omistajalle ennen nollausta (CHAT merkeittä). [P-261104-6] [P-261111-5] [P-261112-10] [P-261117-18] [P-261120-28] [P-261128-32]
 4. 'Odotan nollausta' ei ole lopputila; estävä jonoviesti pois ja nollaus heti. [P-261105-6] [R-7.37]
@@ -14,7 +14,7 @@ SÄÄNNÖT:
 9. MEMORY.md ≤ 3 kt; Postivahti mittaa, ylitys arkistoon samana päivänä. keskustelukanava/tila-nyt.md: 2 vrk (sitten arkisto/), rivi ≤ 400 merkkiä; pienet-viat.md: tehdyt arkistoon; päätöslokista vain hae tai grep -n P-tunnus. [P-261112-9] [R-7.22] [P-261207-70]
 10. Vahdin muistutus on käsky; Postivahti nollauttaa kovan rajan ylittäjän. PT:n 270 k on pakkonollaus; 20 min ilman luovutusta → KK. [R-7.37]
 11. Ei tiivistystä, ei edellisen jatkamista. [R-7.37]
-12. Tuloste ≤ 4000 merkkiä; koodi kapeasti (sed -n, grep -n), sama kohta kerran; testeistä ja käännöksistä vain virheet. Laaja luku Sonnet-apulaiselle (≤ 25 riviä, katto 8000). Kuvat ≤ 1000 px. PT nollautuu raskaan kertatyön perään. [P-261207-9] [R-7.37] [P-261109-5] [P-261128-31]
+12. Tuloste ≤ 4000 merkkiä (raja koneessa; loput tiedostossa) [P-261222-20]; koodi kapeasti (sed -n, grep -n), sama kohta kerran; testeistä ja käännöksistä vain virheet. Laaja luku Sonnet-apulaiselle (≤ 25 riviä, katto 8000). Kuvat ≤ 1000 px. PT nollautuu raskaan kertatyön perään. [P-261207-9] [R-7.37] [P-261109-5] [P-261128-31]
 13. PT luo ja irrottaa puuttuvan roolisession. [R-12.22]
 
 EI VIKA:
