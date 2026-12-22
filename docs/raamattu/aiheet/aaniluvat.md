@@ -13,6 +13,7 @@ SÄÄNNÖT:
 13. Musiikin prompt nimeää vain halutut soittimet ja tempon; ei tyylisanoja eikä muiden soittimien nimiä, koska ne tuovat lisää soittimia. Intron jatkokappale: vain basso ja rytmisoittimet intron tempossa, enintään kolme ottoa, ei peliin ennen omistajan valintaa. [P-261209-42] [P-261209-47]
 14. Kertojan äänitteen saa tehdä kysymättä, kun se vie alle 3 % äänitilin kuukausikiintiöstä; isompi kysytään. Ohittaa säännön 1 luvituksen kertojan äänitteeltä. [P-261209-51]
 15. Pariisin nähtävyyskorttien luennan saa äänittää (101 kohdetta) vasta, kun tekstit on verrattu vanhan pelin äänitteisiin: valmis äänite käytetään, vain uudet ja muuttuneet generoidaan. Luvut KK:lle ennen generointia. [P-261222-22]
+16. Luenta tehdään kerran, tallennetaan ämpäriin ja toistetaan sieltä: samaa tekstiä ei generoida uudelleen. Tunniste tekstin sisällöstä; ennen generointia haetaan, onko äänite jo tallessa. [P-261222-24]
 
 EI VIKA:
 - Ei vielä merkittyjä.
