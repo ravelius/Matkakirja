@@ -19,7 +19,7 @@ SÄÄNNÖT:
 14. TF sisäisille (PT, KK); hyväksytty build beta-arvioon, ryhmille. [R-10.8]
 15. Osoittimet yhteisiä: vanhalle osaamaton data uuteen osoittimeen; vastaus vain lisäten. [R-9.8]
 16. Sisällön osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien JU PT:n kuittauksella. [R-10.14]
-17. Juna ajon jälkeen kuva-ajojen ohi, yli 10 min osiin. Päättömät testit rinnan; hyväksytyt yhteen versioon, punainen erikseen. [P-261114-4] Ajoraja 2, yön kokeessa 3. [P-261222-35]
+17. Juna ajon jälkeen kuva-ajojen ohi, yli 10 min osiin. Päättömät testit rinnan; hyväksytyt yhteen versioon, punainen erikseen. [P-261114-4] Ajoraja 2, loman ajan 3. [P-261222-36]
 18. Asenna-sivu: ylinnä Valmiina seuraavaan versioon; ei välilehtiä, ei Odottaa sinua [P-261222-31]; otsikot väkäsellä; julkaisun kello, muutosmäärä; ulkoasu päätös 76 (JU). [P-261219-15]
 19. Joka työllä selkokielinen omistajan rivi; sivu-tila.py hälyttää vanhasta (JU). [P-261219-16]
 20. Uuden pelin kuvake = vanhan; ei ehdokkaita (PK). [P-261222-30]
