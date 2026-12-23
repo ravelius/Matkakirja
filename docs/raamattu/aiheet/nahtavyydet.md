@@ -10,7 +10,7 @@ SÄÄNNÖT:
 5. Mallilla omat värit, muiden nähtävyyksien valo ja kartan usva. [R-2.206][R-2.215]
 6. Piirretyssä kartassa nähtävyys ei peitä vettä edestä tai sivuilta. [R-2.204]
 7. Muoto verrataan ennen mallia oikeaan rakennukseen vapaista lähteistä, ei vain mallikarttaan; suunta ja julkisivu kahdesta. [R-2.206]
-8. Uudet nähtävyydet koodilla (Bob, ei pelin sisään) oikeissa mitoissa [P-261223-8]; turhat Tripot pois, muut skaalaamatta, koodiksi kaupunkia työstettäessä (Pariisi ensin); nostossa kohde ei suurene. [R-2.213][R-2.204][P-261206-11][P-261206-13]
+8. Uudet nähtävyydet koodilla (Bob: bob-koe/OHJE.md, ei peliin) oikeissa mitoissa [P-261223-8]; turhat Tripot pois, muut skaalaamatta, koodiksi kaupunkia työstettäessä (Pariisi ensin); nostossa kohde ei suurene. [R-2.213][R-2.204][P-261206-11][P-261206-13]
 9. Pallokartalla oma malli korvaa vain Googlen heikon tai sumennetun kohteen (Google piiloon, korkeus omasta mallista). Eiffel ja Tukholman kaupungintalo siellä Googlen, piirretyllä kartalla Eiffel oma. [R-2.91][R-2.92][P-261201-8]
 10. Uusi tai korjattu malli hyväksytään ennen junaa esityskameran (napautuslento 110–145 m) kuvilla neljästä suunnasta. [R-2.204]
 11. Kaupungissa ilman piirrettyä karttaa kohdekartta pelkkä värikartta: 6–8 kohdetta pohjana, enintään 15, numeroympyrät ilman miniatyyrejä. Uusi kohde vaatii kuratoidun jutun lähteineen; ei täytekohteita. [R-2.140]
@@ -26,6 +26,6 @@ EI VIKA:
 - Lasipyramidi läpinäkyvä [P-261221-10]
 
 TEKOTAPA:
-- Kortit mallit-ja-3d, grafiikan-tuotanto, valmiin-maaritelma, kartan-merkit-ja-nimet, google-laatat-ja-ehdot.
+- mallit-ja-3d, grafiikan-tuotanto, valmiin-maaritelma, kartan-merkit-ja-nimet, google-laatat-ja-ehdot.
 - Piirretty kartta RAKENNUSPERIAATE.md; nykytila docs/moduulit/kaupungit.md.
 - Esityskuvassa rakennus kolmannes leveydestä.
