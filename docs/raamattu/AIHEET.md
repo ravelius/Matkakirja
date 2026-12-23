@@ -46,7 +46,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | valmiin-maaritelma | Valmiin määritelmä | KK | 3.0 kt | 7.12.2026 |
 | juna-ja-julkaisu | Juna ja julkaisu | JU | 3.0 kt | 12.12.2026 |
 | laitteet-ja-simulaattorit | Laitteet ja simulaattorit | JU | 2.9 kt | 22.11.2026 |
-| kone-ja-levy | Kone ja levy | PT | 2.9 kt | 22.12.2026 |
+| kone-ja-levy | Kone ja levy | PT | 3.0 kt | 22.12.2026 |
 | tilit-ja-kiintio | Tilit ja kiintiö | PT | 3.0 kt | 22.12.2026 |
 | avaimet-ja-luvat | Avaimet ja luvat | PT | 2.8 kt | 12.11.2026 |
 | roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 13.12.2026 |
@@ -64,7 +64,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kadun-ihmiset | Kadun ihmiset | NUI | 2.4 kt | 7.12.2026 |
 | roolin-paatosvalta | Roolin päätösvalta | KK | 1.6 kt | 27.11.2026 |
 | tarinan-kuvat | Tarinan kuvat | NUI | 2.5 kt | 6.12.2026 |
-| levyn-siivous | Levyn siivous | PT | 1.7 kt | 17.12.2026 |
+| levyn-siivous | Levyn siivous | PT | 2.2 kt | 17.12.2026 |
 | iphonen-asettelu | iPhonen asettelu | NUI | 0.9 kt | 7.12.2026 |
 | intro | Intro | NUI | 1.3 kt | 8.12.2026 |
 | saatimet | Säätimet ja kytkimet | KK | 1.3 kt | 8.12.2026 |

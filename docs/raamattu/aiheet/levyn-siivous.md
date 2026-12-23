@@ -15,3 +15,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Siirrot tools/levy/ika_kartoitus.py, siirra_t7.py; yöllä simu_yosiivous.py.
+- Ydinkatto: julkaisija-tyokalut/ydinkatto-vahti.zsh (YDINKATTO.paalla; vapaa < 20 % = YDINKATTO_VAPAA; pois: YDINKATTO.pois-<P-tunnus> → käännös- ja paistoapurit tauolla jaksoittain, STOP/CONT ≤ 0,5 s); ju-vahti ei aloita uutta Mac-ajoa, kun tauko ≥ 30 %. Vain omat käännösapurit; ei mittaus- eikä iPad-ajon aikana; irrotettu varmistin antaa CONT:n vahdin kaatuessa. Aikakatkaisu tai vääristynyt luku tauon takia → taustaluokka ja rivi. [P-261209-11]
