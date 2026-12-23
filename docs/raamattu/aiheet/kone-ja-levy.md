@@ -14,12 +14,13 @@ SÄÄNNÖT:
 14. WindowServer-jumi (ehkä VNC) voi korjaantua itse; käynnistys omistajan sanalla. [P-261207-19] [P-261207-20]
 15. Näyttö on iltaisin pois: mikään tarkistus, mittaus tai kuva-ajo ei saa vaatia kytkettyä näyttöä, eikä sitä pyydetä omistajalta. [P-261214-16] (S-54)
 16. Ajot ja jono näkyvät omistajalle asennussivulla. [P-261221-22]
+17. AJOT, voimassa myös tilinvaihdon ja nollauksen yli (KK 23.12.2026): a) jo luvan saaneen ajon uusinta tai täydennyserä, enintään 5 min ja sama aihe: PT päättää ja kertoo tuloksen. b) Koko-Pariisi-vahti ajaa vain, kun testivuoron jonossa ei ole tekijää. c) Orvon testin lopettaa käynnistäjä omalla PID:llään. d) iPad-mittaus heti laitteen vapauduttua, ei yöhön (S-44). e) Mallien kolmio- ja Mt-rajat väistyneet, pelin mallikatto 96 Mt; luvut palautukseen ja VS:lle [P-261223-15].
 
 EI VIKA:
 - Tilan nopea pudotus voi olla swap.
 
 TEKOTAPA:
 - Ennen GPU-työtä tools/gpu-vapaa.sh.
-- Ydinkatto: julkaisija-tyokalut/ydinkatto-vahti.zsh (YDINKATTO.paalla; vapaa < 20 % = YDINKATTO_VAPAA; pois: YDINKATTO.pois-<P-tunnus> → käännös- ja paistoapurit tauolla jaksoittain, STOP/CONT ≤ 0,5 s); ju-vahti ei aloita uutta Mac-ajoa, kun tauko ≥ 30 %. Vain omat käännösapurit; ei mittaus- eikä iPad-ajon aikana; irrotettu varmistin antaa CONT:n vahdin kaatuessa. Aikakatkaisu tai vääristynyt luku tauon takia → taustaluokka ja rivi. [P-261209-11]
+- Ydinkatto (vahti ja tauko): kortti levyn-siivous, TEKOTAPA.
 
 
