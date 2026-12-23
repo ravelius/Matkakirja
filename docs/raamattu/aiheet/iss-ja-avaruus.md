@@ -1,4 +1,4 @@
-# iss-ja-avaruus · vastuu VS · tarkistettu 12.11.2026
+# iss-ja-avaruus · vastuu VS · tarkistettu 23.12.2026
 
 TAVOITE: Pelaaja nousee raketilla avaruusasemalle, ohjaa sitä ja kuvaa minkä tahansa paikan Maasta omaksi julisteekseen. Astronautin kamerassa hän selaa aseman oikeita valokuvia, ja kypäräpäinen Pulu kertoo niistä.
 
@@ -13,6 +13,7 @@ SÄÄNNÖT:
 8. Valokuva aukeaa koko ruutuun: laajennettava selite vasemmalla ylhäällä, X oikealla ylhäällä, pienoiskuvat vasemmalla alhaalla. NASA-kuvan valkoinen tunnuspalkki rajataan pois. [R-2.117] [R-2.116]
 9. Astropulu on kypäräpäinen minipulu ilman ympyrää. Se tuntee avatun kuvan eikä paljasta pelaajan sijaintia; kuvalle tehdään ensikatselulla kolme lyhyttä kysymystä, jotka vaihtuvat kuvan mukana. [R-2.117] [R-2.31]
 10. Ohjaamossa kuuluu satunnaisesti NASAn aitoja radioäänitteitä. Astronautin kuvissa soi taustaäänenä hiljainen avaruushumina ilman musiikkia. [R-2.104] [R-2.117]
+11. Uuteen peliin ISS-osuus tehdään yhtenä isona palana alusta loppuun omassa sessiossa, vanhan pelin osuus pohjana. [P-261223-34]
 
 EI VIKA:
 - Tähdet pysyvät paikallaan suurimmassakin vauhdissa.
