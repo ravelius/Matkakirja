@@ -7,7 +7,7 @@ SÄÄNNÖT:
 2. Museo kootaan maa kerrallaan: maan teoksista oma galleria maan tyylillä samalla perustalla. Aikakausisiipiä ei ole; maan sisällä kokoelma saa olla omana siipenään. Uusi museo on pelkkää sisältöä samalle esitysmoottorille. [R-2.124][R-2.125][R-2.126]
 3. Maalaukset, valokuvat ja grafiikka (vain PD tai CC0) ovat seinillä, veistokset ja tilataide huoneissa. Veistokset ovat vapaita 3D-skannauksia (PD, CC0 tai CC BY tekijät mainiten); puuttuva mallinnetaan. [R-2.124][R-2.126]
 4. Joka salissa on opastettu kierros: kamera kulkee itse, kertoja puhuu ja ilmaan piirtyvät vuosiluvut, suuntaukset ja syntykaupungit. Sen voi ohittaa tai pysäyttää teoksen ääreen. [R-2.123]
-5. Teokseen siirrytään kelattavasta nimiluettelosta ja siirtymä kuljetaan kävellen. Esityksessä ruudulla ovat vain linssien yhteiset napit; zoom- ja info-ohjausnappia ei ole. [R-2.127][R-2.70]
+5. Teos valitaan kelattavasta nimiluettelosta, ja siirto on pehmeä kaari. Esityksessä ruudulla ovat vain linssien yhteiset napit; ei zoom- eikä info-ohjausnappia. [R-2.127][R-2.70][P-261223-30]
 6. Suurennus tuplanapautuksella tai nipistyksellä n. 2,5-kertaiseksi; kierros odottaa sen ajan. [R-2.127]
 7. Pysähdyksessä teos näkyy kehyksineen kokonaan ja kehys täyttää rajaavan suunnan lähes reunasta reunaan. Taulu ei peity koskaan; jos tila ei riitä, kamera perääntyy pehmeästi. [R-2.128][R-2.130]
 8. Joka teoksella on tietokortti Moderni-kirjasimella: tekijä elinvuosineen, nimi, vuosi, tekniikka, koko, museo ja lyhyt esittely. Kierros pysähtyy kortin ajaksi. [R-2.129]
