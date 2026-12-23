@@ -20,7 +20,7 @@ SÄÄNNÖT:
 15. Tarinan kuva vasta puheena olevassa kohdassa; mainitusta (kaiverrukset) kuva. Yleisesittelyssä ei turhan tarkkoja tietoja. [P-261202-25]
 16. Kohteen, myös haetun, teksti ja lisätieto näkyviin ilman napautusta (maksu: oikeudet-ja-ansainta 3). [P-261204-14][P-261204-18]
 17. Puuttuva pelikuva Codexille: VS; piste ja suunta PT:ltä. [P-261211-34]
-18. Pariisin osat: Opukselle kova tavoite ja vapaat kädet, kohde kerralla, ei väliversioita, oma xhigh-sessio; valokuvia (vanhat ensin), Codexin havainnekuvat; kirjasto tyyleittäin; VS: nopeus; Bob ajan tasalla. Notre-Damen sisus oma pala. [P-261223-32][P-261223-14][P-261223-15][P-261223-16][P-261223-17][P-261223-18][P-261223-21][P-261223-22][P-261223-24][P-261223-26]
+18. Pariisin osat: Opukselle kova tavoite, vapaat kädet, kohde kerralla, ei väliversioita, xhigh; valokuvia (vanhat ensin), Codexin havainnekuvat; kirjasto tyyleittäin; VS: nopeus; Bobin päivitys heti mallin alussa. Notre-Damen sisus oma pala. [P-261223-32][P-261223-14][P-261223-15][P-261223-16][P-261223-17][P-261223-18][P-261223-21][P-261223-22][P-261223-26][P-261223-49]
 
 EI VIKA:
 - Tripo-mallin muoto (Notre-Damen tornit) korvaamiseen asti.
