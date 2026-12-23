@@ -13,16 +13,43 @@
 # Toinen nimetty poikkeus (OMISTAJAN PÄÄTÖS 7.12.2026 klo 09.13, P-261207-17): Panoramaxin kuvapalvelin PANORAMAX_S3, jonka robots.txt
 # antaa 403 (kuvat Panoramaxin IGN-rajapinnan ohjaamina). VAIN kun robots.txt ei aukea: luettu robots.txt, joka kieltää, pätee yhä.
 # Väli 8 s ja muut varmistukset ennallaan; poikkeus kirjataan tulokseen ja lokiin.
-import sys, os, re, time, json, urllib.request, urllib.error, urllib.parse
+# Kolmas nimetty poikkeus (OMISTAJAN PÄÄTÖS 23.12.2026 klo 08.38, P-261223-10): Wikimedia Commonsin kuvat vertailukuviksi palvelimelta
+# upload.wikimedia.org robots.txt:stä huolimatta, VAIN lipulla --commons-kuva ja kaikki pakollisina: --loki <tiedosto>,
+# --lahde https://commons.wikimedia.org/wiki/File:<nimi> (sama tiedosto kuin osoitteessa) ja --lisenssi <vapaa lisenssi: CC0, PD, CC BY, CC BY-SA>.
+# Vain kuvatiedosto polusta /wikipedia/commons/, vastauksen tyyppi image/*, yksi haku kerrallaan (lukko) ja väli vähintään 8 s.
+# Vanhat versiot (/archive/) pysyvät kiellettyinä. 23.12.2026 robots.txt kieltää palvelimella vain ne, joten poikkeus on varalla.
+# Palvelimen torjunta (403, 429) pysäyttää kuten muutkin. Lisenssin tarkistaa kutsuja tiedoston sivulta; ovi ei lue sitä itse.
+import sys, os, re, time, json, fcntl, urllib.request, urllib.error, urllib.parse
 UA = "lisenssitarkistus-tyokalu/1.0"
 NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
 # KK:N PÄÄTÖS 28.11.2026 klo 02.37 (kortti lisenssit-ja-lataukset 6 [R-2.183]: kuvaava tunniste ilman omistajan sähköpostia; kortti
 # voittaa 23.11. 20.48): sama tunniste KAIKILLE palvelimille, ei osoitetta, ei projektin URL:ää eikä nimeä. Hylkäys → rivi KK:lle.
 UA_WIKIMEDIA = UA
 PANORAMAX_S3 = "panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net"
+COMMONS_KUVAT = "upload.wikimedia.org"
+COMMONS_PAATE = re.compile(r'\.(jpe?g|png|gif|webp|tiff?)$', re.I)
+VAPAA_LISENSSI = re.compile(r'(CC0([ -]1\.0)?|PD(-[A-Za-z0-9-]+)?|Public domain|CC[ -]BY(-SA)?([ -][1-4]\.[05])?([ -][a-z]{2})?)', re.I)
 def ua_hostille(url):
     return UA
 import tempfile
+def commons_este(url, lahde, lisenssi, lokip):
+    """Syy, miksi Commons-kuvan poikkeus ei kelpaa; None = kelpaa (P-261223-10)."""
+    u = urllib.parse.urlsplit(url)
+    osat = u.path.split('/')
+    if u.scheme != 'https' or u.netloc.lower() != COMMONS_KUVAT: return f"vain https://{COMMONS_KUVAT}"
+    if not u.path.startswith('/wikipedia/commons/') or '..' in urllib.parse.unquote(u.path).split('/') or u.query: return "vain polku /wikipedia/commons/ ilman kyselyä"
+    if u.path.startswith('/wikipedia/commons/archive/'): return "vanhat versiot (archive) pysyvät kiellettyinä"
+    if not COMMONS_PAATE.search(u.path): return "vain kuvatiedosto (jpg, png, gif, webp, tif)"
+    if not lokip: return "--loki puuttuu"
+    if not lisenssi or not VAPAA_LISENSSI.fullmatch(lisenssi.strip()): return f"--lisenssi puuttuu tai ei ole vapaa ({lisenssi})"
+    l = urllib.parse.urlsplit(lahde or '')
+    if l.scheme != 'https' or l.netloc.lower() != 'commons.wikimedia.org' or not l.path.startswith('/wiki/File:'):
+        return "--lahde puuttuu tai ei ole https://commons.wikimedia.org/wiki/File:<nimi>"
+    nimi = osat[-2] if osat[3:4] == ['thumb'] else osat[-1]   # pienennös: /thumb/a/ab/<nimi>/<leveys>px-<nimi>
+    puhdas = lambda s: urllib.parse.unquote(s).replace(' ', '_')
+    if puhdas(l.path[len('/wiki/File:'):]) != puhdas(nimi): return "--lahde on eri tiedosto kuin osoite"
+    return None
+
 TILA = os.environ.get("HAE_TILA") or os.path.join(tempfile.gettempdir(), "hae-robots-tila.json")
 MAX = 200 * 1024 * 1024
 
@@ -148,12 +175,28 @@ def main():
         i = arg.index('--loki')
         if i + 1 >= len(arg): print("VIRHE käyttö: --loki <tiedosto>"); return 2
         lokip = arg[i + 1]; del arg[i:i + 2]
+    commons = '--commons-kuva' in arg
+    if commons: arg.remove('--commons-kuva')
+    tiedot = {}
+    for n in ('--lahde', '--lisenssi'):
+        if n in arg:
+            i = arg.index(n)
+            if i + 1 >= len(arg): print(f"VIRHE käyttö: {n} <arvo>"); return 2
+            tiedot[n] = ' '.join(arg[i + 1].split()); del arg[i:i + 2]
     kuiva = '--kuiva' in arg
     if kuiva: arg.remove('--kuiva')
     if (kuiva and len(arg) != 1) or (not kuiva and len(arg) != 2):
-        print("VIRHE käyttö: hae-robots.py <url> <tulostiedosto> [--loki f] [--wikimedia-rajapinta] | --kuiva <url>"); return 2
+        print("VIRHE käyttö: hae-robots.py <url> <tulostiedosto> [--loki f] [--wikimedia-rajapinta] [--commons-kuva --lahde <File-sivu> --lisenssi <vapaa>] | --kuiva <url>"); return 2
     url = arg[0]; ulos = None if kuiva else arg[1]
-    r = _aja(url, ulos, kuiva, wmf)
+    if commons:
+        este = commons_este(uri(url), tiedot.get('--lahde'), tiedot.get('--lisenssi'), lokip)
+        if este: r = (1, f"KIELLETTY --commons-kuva: {este}")
+        else:
+            with open(TILA + '.commons.lukko', 'w') as lukko:   # yksi kerrallaan
+                fcntl.flock(lukko, fcntl.LOCK_EX)
+                r = _aja(url, ulos, kuiva, wmf, True)
+            r = (r[0], f"{r[1]}; lähde {tiedot['--lahde']}; lisenssi {tiedot['--lisenssi']} (P-261223-10)")
+    else: r = _aja(url, ulos, kuiva, wmf)
     loki(f"{url} :: {r[1]}", lokip)
     print(r[1]); return r[0]
 
@@ -169,7 +212,7 @@ def talleta_429(e, ulos):
     except Exception as x:
         return f"; runkoa ei saatu ({type(x).__name__})"
 
-def _aja(url, ulos, kuiva, wmf):
+def _aja(url, ulos, kuiva, wmf, commons=False):
     url = uri(url)  # robots-polku ja haku samassa koodatussa muodossa
     u = urllib.parse.urlsplit(url)
     host = u.netloc
@@ -188,11 +231,15 @@ def _aja(url, ulos, kuiva, wmf):
         if s is False:
             if wmf and re.search(r'(^|\.)(wikimedia|wikipedia)\.org$', host.split(':')[0]) and polku.startswith('/w/api.php'):
                 poikkeus = ' POIKKEUS: Wikimedian rajapinta (kortti lisenssit-ja-lataukset, EI VIKA)'; continue
+            if commons:   # osoite, lähde ja lisenssi tarkistettu: commons_este
+                poikkeus = ' POIKKEUS: Commons-kuva vertailuun (P-261223-10)'; continue
             return 1, f"KIELLETTY robots.txt estää polun nimelle {nimi}: {polku}"
     if kuiva: return 0, f"OK kuiva: robots sallii {polku}{poikkeus}"
     d = max([viive.get(n.lower(), 0) for n in NIMET] + [8])  # pyyda() pienentää välin 0:ksi vain paikallisessa testissä
     try:
         with pyyda(url, host, d) as r:
+            if commons and not (r.headers.get('Content-Type') or '').lower().startswith('image/'):
+                return 1, f"KIELLETTY vastaus ei ole kuva ({r.headers.get('Content-Type')})"
             os.makedirs(os.path.dirname(os.path.abspath(ulos)), exist_ok=True)
             koko = 0
             with open(ulos, 'wb') as f:
@@ -211,4 +258,4 @@ def _aja(url, ulos, kuiva, wmf):
     except Exception as e:
         return 1, f"VIRHE {type(e).__name__}: {e}"
 
-sys.exit(main())
+if __name__ == '__main__': sys.exit(main())

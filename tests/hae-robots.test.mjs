@@ -131,3 +131,58 @@ test('429: rungon syy näkyy tuloksessa ja runko talletetaan, kohdetiedostoa ei 
   assert.match(readFileSync(ulos + '.429.txt', 'utf8'), /Too many requests/);
   assert.equal(existsSync(ulos), false);
 });
+
+// Commons-kuvien poikkeus (OMISTAJAN PÄÄTÖS 23.12.2026 klo 08.38, P-261223-10): ei verkkoa, robots.txt (kieltää kaiken) ja haku korvattu.
+const KUVA = 'https://upload.wikimedia.org/wikipedia/commons/a/ab/Pont_des_Arts.jpg';
+const SIVU = 'https://commons.wikimedia.org/wiki/File:Pont_des_Arts.jpg';
+function commons(argv, tyyppi = 'image/jpeg') {
+  const koodi = `
+import importlib.util, io, sys, json
+s = importlib.util.spec_from_file_location('h', ${JSON.stringify(TYO)}); h = importlib.util.module_from_spec(s); s.loader.exec_module(h)
+haut = []
+class V(io.BytesIO):
+    headers = {'Content-Type': ${JSON.stringify(tyyppi)}}
+h.hae_robots = lambda o: ('User-agent: *\\nDisallow: /', None)
+def pyyda(url, host, viive=8):
+    haut.append([url, viive]); return V(b'kuva')
+h.pyyda = pyyda
+sys.argv = ['h'] + json.loads(sys.argv[1])
+k = h.main()
+print(json.dumps([k, haut]))`;
+  const ulos = execFileSync('python3', ['-I', '-B', '-c', koodi, JSON.stringify(argv)], { env: { ...process.env, HAE_TILA: join(tmp, 'tila.json') } }).toString().trim().split('\n');
+  const [koodiluku, haut] = JSON.parse(ulos.pop());
+  return { koodi: koodiluku, haut, teksti: ulos.join('\n') };
+}
+
+test('Commons-kuva: poikkeus vain lipulla; lähde, lisenssi ja P-tunnus lokiin, väli ≥ 8 s', () => {
+  const f = join(tmp, 'c.jpg'); const l = join(tmp, 'c-loki.txt');
+  const ok = ['--commons-kuva', '--lahde', SIVU, '--lisenssi', 'CC BY-SA 4.0', '--loki', l];
+  const ilman = commons([KUVA, f, '--loki', l]);
+  assert.equal(ilman.koodi, 1); assert.match(ilman.teksti, /KIELLETTY robots/); assert.equal(ilman.haut.length, 0);
+  const r = commons([KUVA, f, ...ok]);
+  assert.equal(r.koodi, 0); assert.equal(r.haut.length, 1); assert.ok(r.haut[0][1] >= 8); assert.equal(readFileSync(f, 'utf8'), 'kuva');
+  const rivi = readFileSync(l, 'utf8').trim().split('\n').pop();
+  assert.match(rivi, /P-261223-10/); assert.ok(rivi.includes(SIVU)); assert.match(rivi, /lisenssi CC BY-SA 4\.0/);
+  const pieni = 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Pont_des_Arts.jpg/1280px-Pont_des_Arts.jpg';
+  assert.equal(commons([pieni, f, ...ok]).koodi, 0);
+});
+
+test('Commons-kuva: muu palvelin, polku, tiedostotyyppi, lähde, lisenssi tai puuttuva loki ei avaa mitään', () => {
+  const f = join(tmp, 'd.jpg'); const l = join(tmp, 'd-loki.txt');
+  const a = (url, lahde, lisenssi, lokilla = true) => commons([url, f, '--commons-kuva', ...(lahde ? ['--lahde', lahde] : []), ...(lisenssi ? ['--lisenssi', lisenssi] : []), ...(lokilla ? ['--loki', l] : [])]);
+  const huonot = [
+    [KUVA.replace('upload.wikimedia.org', 'commons.wikimedia.org'), SIVU, 'CC0'], [KUVA.replace('upload.wikimedia.org', 'upload.wikimedia.org.example.com'), SIVU, 'CC0'],
+    [KUVA.replace('https', 'http'), SIVU, 'CC0'], [KUVA.replace('commons/a', 'en/a'), SIVU, 'CC0'], [KUVA.replace('commons/a', 'commons/archive/a'), SIVU, 'CC0'], [KUVA.replace('.jpg', '.webm'), SIVU.replace('.jpg', '.webm'), 'CC0'],
+    [KUVA, null, 'CC0'], [KUVA, SIVU.replace('Pont', 'Muu'), 'CC0'], [KUVA, 'https://example.com/wiki/File:Pont_des_Arts.jpg', 'CC0'],
+    [KUVA, SIVU, null], [KUVA, SIVU, 'CC BY-NC 4.0'], [KUVA, SIVU, 'CC BY-ND 4.0'], [KUVA, SIVU, 'CC BY-NC-SA 3.0'], [KUVA, SIVU, 'Fair use'], [KUVA, SIVU, 'CC0', false],
+  ];
+  for (const h of huonot) { const r = a(...h); assert.equal(r.koodi, 1, h.join(' ')); assert.equal(r.haut.length, 0, h.join(' ')); assert.match(r.teksti, /KIELLETTY/); }
+  assert.ok(!existsSync(f));
+  for (const v of ['CC0', 'PD-old-100', 'Public domain', 'CC BY 2.0', 'CC-BY-SA-3.0']) assert.equal(a(KUVA, SIVU, v).koodi, 0, v);
+});
+
+test('Commons-kuva: vastaus, joka ei ole kuva, ei tallennu', () => {
+  const f = join(tmp, 'e.jpg');
+  const r = commons([KUVA, f, '--commons-kuva', '--lahde', SIVU, '--lisenssi', 'CC0', '--loki', join(tmp, 'e-loki.txt')], 'text/html');
+  assert.equal(r.koodi, 1); assert.match(r.teksti, /ei ole kuva/); assert.ok(!existsSync(f));
+});
