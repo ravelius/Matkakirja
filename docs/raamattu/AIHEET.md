@@ -14,7 +14,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kamera | Kamera | PK | 3.0 kt | 10.12.2026 |
 | juoksupeli | Juoksupeli | PK | 3.0 kt | 7.12.2026 |
 | linnat-ja-dioraamat | Linnat ja dioraamat | LAV | 3.0 kt | 12.11.2026 |
-| museot | Museot | LAV | 2.9 kt | 12.11.2026 |
+| museot | Museot | LAV | 3.0 kt | 12.11.2026 |
 | linssit | Linssit | VS | 3.0 kt | 12.11.2026 |
 | iss-ja-avaruus | ISS ja avaruus | VS | 2.6 kt | 12.11.2026 |
 | isoisa-ja-tarina | Isoisä ja tarina | SK | 3.0 kt | 17.11.2026 |
