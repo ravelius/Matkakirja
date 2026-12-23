@@ -4,14 +4,14 @@ TAVOITE: Työ keskittyy harvaan: pelaaja saa valmiita kokonaisuuksia.
 
 SÄÄNNÖT:
 1. KK omistaa rivit, kärjet, järjestyksen, osiin jaon. Lista on koko suunnitelma; roolit ja PT kirjaavat. [P-261110-9]
-2. KK:n tehtävät riveinä; KK lukee listan ensin. [R-7.4]
+2. KK:n tehtävät riveinä; lista luetaan ensin. [R-7.4]
 3. Rivillä tekijä, paikka ja kärki; tekijällä enintään yksi rivi työn alla; omistajaa odottava este alkaa sanalla SINÄ. [P-261110-9]
 4., 8., 15., 17.–19. → kansiot-ja-anto 1–6
 5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa ei aloiteta; odottavaa riviä ei poisteta. [R-7.49][P-261125-28] Kärki nyt: kohta 20.
-6. Tauolla tai perutussa projektissa uusi erä vain omistajan sanalla. [R-2.200] Tauot avaa KK [P-261222-18]; järjestys VS värit, varjot, lisäefektit; LAV tärkeimmät kohteet todellisiksi, sitten talot katukuvista [P-261223-4]; KS, NS rannat, sillat, tiet; JU ajojono heti [P-261222-21].
+6. Tauolla tai perutussa uusi erä vain omistajan sanalla. [R-2.200] Tauot avaa KK [P-261222-18]; järjestys VS värit, varjot, lisäefektit; LAV tärkeimmät kohteet todellisiksi, sitten talot katukuvista [P-261223-4]; KS, NS rannat, sillat, tiet; JU ajojono heti [P-261222-21].
 7. Rivi valmis, kun työ on asennettavassa versiossa (versio riville); KK tarkistaa. [P-261110-9][P-261129-38]
 9. Yö kuten päivä (myös ajot, julkaisut), ei viestiä omistajalle. Tehdyt suljetaan, päätettävät KK:lle. [R-7.46][P-261201-35]
-10. Omistajan myöhemmäksi ajoittamaa ei aikaisteta. [R-7.46] Vuosiluvut nostopalkkiin nostojen jälkeen, kuvat ensin. [P-261222-27]
+10. Omistajan myöhemmäksi ajoittamaa ei aikaisteta. [R-7.46] ISS omaksi peliksi myöhemmin, pysyy Matkakirjassa: nyt vain oma moduuli. [P-261223-52]
 11. Asemataulu jäissä omistajan sanaan asti; tilannekuva KK:lta. [R-7.39]
 12. Kuntotarkastus päivittäin; punaiset heti, rivi omistajalle. [P-261112-11]
 13. Vahdit: tools/kunto/VAHDIT.md; lopetettu heti pois. [R-7.41]
