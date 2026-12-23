@@ -3,7 +3,7 @@
 TAVOITE: Pelaaja kulkee taidemuseossa kuin parhaassa näyttelyssä: kamera vie rauhallisesti teokselta toiselle, kertoja kertoo ja jokainen teos näkyy kokonaan kauniissa valossa. Museo on hiljainen paikka keskittyä taiteeseen.
 
 SÄÄNNÖT:
-1. Taidemuseo on vain natiivissa ja avautuu linssinä. Linssien yhteinen tapa pätee, mutta aloitusnäkymä on näyttelyn valinta eikä ⚙:tä ole. Kartalla museon oma taulunkehysmerkki avaa museon ja rakennus esittelyn, ilman valintakysymystä. [R-2.123] [R-2.70] [P-261112-31]
+1. Taidemuseo on vain natiivissa ja avautuu linssinä. Linssien yhteinen tapa pätee, mutta aloitusnäkymä on näyttelyn valinta eikä ⚙:tä ole. Kartalla museon oma taulunkehysmerkki avaa museon ja rakennus esittelyn, ilman valintakysymystä. [R-2.123] [R-2.70] [P-261112-31] Louvre nyt Swiftiin. [P-261223-27]
 2. Museo kootaan maa kerrallaan: maan teoksista oma galleria maan tyylillä samalla perustalla. Aikakausisiipiä ei ole; maan sisällä kokoelma saa olla omana siipenään. Uusi museo on pelkkää sisältöä samalle esitysmoottorille. [R-2.124] [R-2.125] [R-2.126]
 3. Maalaukset, valokuvat ja grafiikka (vain PD tai CC0) ovat seinillä, veistokset ja tilataide huoneissa. Veistokset ovat vapaita 3D-skannauksia (PD, CC0 tai CC BY tekijät mainiten); puuttuva mallinnetaan. [R-2.124] [R-2.126]
 4. Joka salissa on opastettu kierros: kamera kulkee itse, kertoja puhuu ja ilmaan piirtyvät vuosiluvut, suuntaukset ja syntykaupungit. Kierroksen voi ohittaa tai pysäyttää teoksen ääreen. [R-2.123]
