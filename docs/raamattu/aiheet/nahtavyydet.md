@@ -1,6 +1,6 @@
 # nahtavyydet · vastuu KS · tarkistettu 23.12.2026
 
-TAVOITE: Pelaaja tunnistaa nähtävyydet kaukaa ja näkee ne oikean kokoisina ja muotoisina elävässä kaupungissa.
+TAVOITE: Pelaaja tunnistaa nähtävyydet kaukaa ja näkee ne oikean kokoisina ja muotoisina.
 
 SÄÄNNÖT:
 1. Nähtävyys kaikkialla todellisessa koossa ja muodossa; kaukaa erottuu värillä, ääriviivalla, kyltillä, ei koolla. [R-2.204][P-261204-19]
@@ -20,7 +20,7 @@ SÄÄNNÖT:
 15. Tarinan kuva vasta puheena olevassa kohdassa; mainitusta (kaiverrukset) kuva. Yleisesittelyssä ei turhan tarkkoja tietoja. [P-261202-25]
 16. Kohteen, myös haetun, teksti ja lisätieto heti näkyviin ilman napautusta (maksu: oikeudet-ja-ansainta 3). [P-261204-14][P-261204-18]
 17. Puuttuva pelikuva Codexille: VS kuvaa; piste ja suunta PT:n kautta. [P-261211-34]
-18. Pariisin kaikki osat läpi: Opukselle tavoite, useita hyviä valokuvia, Codexin havainnekuvat rinnalle ja vapaat kädet; osat kirjastoon tyylikausittain; VS varmistaa nopeuden. [P-261223-14][P-261223-15][P-261223-16][P-261223-17]
+18. Pariisin kaikki osat läpi: Opukselle tavoite, useita hyviä valokuvia (vanhat ensin), Codexin havainnekuvat rinnalle ja vapaat kädet; osat kirjastoon tyylikausittain; VS varmistaa nopeuden. [P-261223-14][P-261223-15][P-261223-16][P-261223-17][P-261223-18]
 
 EI VIKA:
 - Tripo-mallin muoto (Notre-Damen tornit) korvaamiseen asti.
