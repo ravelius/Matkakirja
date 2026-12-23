@@ -3,9 +3,9 @@
 TAVOITE: Peli etenee joka päivä; tilin vaihto ei katkaise työtä. Kevyin riittävä malli venyttää kiintiötä.
 
 SÄÄNNÖT:
-1. Omistajan tilit vuorotellen, kukin ~1,5 vrk. [P-261207-37] [P-261110-10] [P-261128-21] [P-261128-25] 99 %:ssa kaikki sessiot lopettavat ja tili vaihdetaan; tiliä ei tiedetä etukäteen. [P-261130-11] [P-261201-16] [P-261205-7] Julkaisu vain omistajan sanalla, ei 97 %:n linkkiä. [P-261205-4]
+1. Omistajan tilit vuorotellen, kukin ~1,5 vrk. [P-261207-37] [P-261110-10] [P-261128-21] [P-261128-25] 99 %:ssa SEIS ja rivi omistajalle: ei luovutuksia eikä tilinvaihtoa, omistaja nollaa kiintiön itse. [P-261223-43] Julkaisu vain omistajan sanalla, ei 97 %:n linkkiä. [P-261205-4]
 2. Viikkoraja ei hidasta, ellei omistaja pyydä (silloin vain nimetty työ). 5 h:n nollauduttua normaali tahti: roolilla kaksi tehtävää, yksi apulainen; vain vikoja ja sujuvuutta, ei uutta grafiikkaa eikä ominaisuuksia. Ei tiedoksi-kopioita eikä välitysviestejä. [P-261111-11] [P-261125-12] [P-261201-36] [P-261201-38] [P-261204-36] [P-261207-63]
-3. Vaihtoa ei valmistella eikä luovuteta ennen rajaa. Rajat: samireivinen@gmail.com 85 %, sami.reivinen@vvi.fi 98 %. [P-261113-15] [P-261118-1] [P-261118-3] [P-261201-19] [P-261207-5] [P-261207-63] Omistajan nimeämä vaihto heti. [P-261209-27] [P-261219-5] [P-261221-1] [P-261221-5]
+3. Vaihtoa ei valmistella eikä luovuteta ennen rajaa. Raja: samireivinen@gmail.com 85 %, muilla 99 % (kohta 1). [P-261113-15] [P-261118-1] [P-261118-3] [P-261201-19] [P-261207-5] [P-261207-63] Omistajan nimeämä vaihto heti. [P-261209-27] [P-261219-5] [P-261221-1] [P-261221-5]
 4. Omistaja kertoo PT:lle tilin vaihtuneen (siirtoprompti.md); PT antaa aloitusohjeen. [R-12.23] [P-261128-26] [P-261201-17] [P-261201-18] [P-261201-20] [P-261201-21] [P-261201-24]
 5. Uuden tilin käyttöraja kysytään vain tilinvaihdossa. [R-12.21]
 6. Vanhat sessiot jatkavat nollattuina, muuten arkistoon ja uudet. [R-12.23]
