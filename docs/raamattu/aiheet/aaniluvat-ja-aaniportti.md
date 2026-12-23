@@ -3,7 +3,7 @@
 TAVOITE: Osoitin: kortti jaettu kahtia, aaniluvat (luvat, määrät, generointi, musiikki, hinta) ja aaniportti (portti, tarkastus, ajot, masterit, kuuntelu); numerot ennallaan. [KK 9.12.2026]
 
 SÄÄNNÖT:
-1. Puheajon lupa alle 3 %: kortti aaniluvat 1. [R-5.1]
+1. Puheajon lupa alle 3 %: kortti aaniluvat 1. [R-5.1] Kertalupa: Pariisin kaupunkikierroksen Place Saint-Michel uudelleen korjatulla tekstillä, sama ääni. [P-261223-25]
 2. Omistajan lupa (yli 3 %, musiikki, tehosteet): kortti aaniluvat 2. [R-5.1]
 3. Uudet tekstit ja näyte: kortti aaniluvat 3. [R-5.1]
 4. Pelin puhetoiminnot: kortti aaniluvat 4. [R-5.3]
