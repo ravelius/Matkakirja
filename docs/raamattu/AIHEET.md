@@ -69,7 +69,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | intro | Intro | NUI | 1.3 kt | 8.12.2026 |
 | saatimet | Säätimet ja kytkimet | KK | 1.3 kt | 8.12.2026 |
 | valo-ja-varjot | Valo ja varjot | VS | 3.0 kt | 23.12.2026 |
-| materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.5 kt | 9.12.2026 |
+| materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.9 kt | 23.12.2026 |
 | aaniluvat | Ääniluvat | ÄÄ | 2.9 kt | 22.12.2026 |
 | aaniportti | Ääniportti | ÄÄ | 1.5 kt | 9.12.2026 |
 | nostot | Nostot | NUI | 2.5 kt | 9.12.2026 |
