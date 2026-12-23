@@ -6,11 +6,11 @@ SÄÄNNÖT:
 1. Koodilla: talokone taloille, tyyppimallit merkkirakennuksille, tunnetuimmat erikseen. Uusi Tripo/Codex-malli vain omistajan sanalla; tehdyt jäävät [P-261109-2][P-261111-13]
 2. Uusi kaupunki: pohja komennolla, merkit tyypittäen, sama vakioajo; ei kaupunkiehtoja, vain taulurivi [P-261111-13]
 3. Talojen korkeus GHSL:stä kertoimella, nimetyt tornit taulusta. Katukuvat lähimmältä tasolta lähes vaakaan [P-261112-12]
-4. Uusi tekotapa ensin pienellä alalla [P-261109-2]
-6. Ensin Pariisi, Lontoo, Amsterdam, Wien, Rooma, kartta ensin; muut läpipeluun jälkeen. Pariisiin ei uusia käsintehtyjä kohteita; keskeneräiset valmiiksi; 2. kierros odottaa [P-261114-14][R-2.215][P-261112-13][-35][P-261113-2][-3][-8][P-261208-40]
+4. Uusi tapa ensin pienellä alalla [P-261109-2]
+6. Pariisi, Lontoo, Amsterdam, Wien, Rooma, kartta ensin; muut läpipeluun jälkeen. Pariisiin ei uusia käsintehtyjä kohteita; keskeneräiset valmiiksi; 2. kierros odottaa [P-261114-14][R-2.215][P-261112-13][-35][P-261113-2][-3][-8][P-261208-40]
 7. Nimen/merkin napautus lentää kaupunkiin (60°, kierto), ei korttia. Avauskortti kutsukortista, piirroskartassa kohteista. Saapuessa ei aukea mitään; lehti syventää [P-261110-11][P-261102-3][R-2.138][P-261112-32] Pienet nähtävyyskuvat vain nähtävyyskartassa [P-261120-17]
 8. Fokuskortteja ei kaupungeissa; täysi sisältö vain pää- ja aarrekaupungissa [R-2.10]
-9. Maa ilman pelikaupunkia: Firenzen mallin kaupunki, sitten reitit [R-2.147] Isoisän reitin sisältö heti, ilman konetta; kaupungit omistajalta [P-261223-36]
+9. Maa ilman pelikaupunkia: Firenzen mallin kaupunki, sitten reitit [R-2.147] Isoisän reitin sisältö heti ilman konetta: Amsterdam, Wien, Hallstatt ensin [P-261223-36][-37]
 10.–12., 20. → maailma-ja-rajaukset 10–13
 13. Vain Pariisi, kävely vasta maassa (vapaa pois [P-261211-32][P-261222-32]), Seine alas. Ihmiset, autot, veneet omistajan sanalla [P-261220-17]. 3D-talot elävästä kartasta, tarkkuus etäisyydestä, aukottomat puut [P-261203-6], ruoho kauas saumatta [P-261203-7], kevennys kokeen jälkeen [P-261125-21][-19][P-261114-5][P-261117-54][-108][P-261122-46][-48][-49][-51][-52] Pariisi valmis vain realistisena [P-261130-34] Ranta suora ja tyyni, ei vesiraitoja [P-261218-1][-2] Kävelyalueet pääkohteille, valo etukäteen; muu kevyt. Kirjastot maa- tai maanosittain [P-261130-37]
 5., 14.–17., 22. → tekstit-ja-kieli 17, kadun-ihmiset 5–6,11, kaupungin-pohja
@@ -22,7 +22,7 @@ SÄÄNNÖT:
 25. Talon portaat samasta talosta; vaihto kun ruutuvirhe ≤ 1 px [P-261215-15]
 
 EI VIKA:
-- Kaupunkikortin pieni herokuva.
+- Kortin pieni herokuva.
 
 TEKOTAPA:
 - Koodi docs/moduulit/kaupungit.md; työkalut suunnitelmat/20261111-kolme-tyokalua*
