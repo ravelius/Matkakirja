@@ -8,7 +8,7 @@ SÄÄNNÖT:
 3. KK:n ehto vain kokeille ja kuvina näytettävälle, kirjaan EHTO lähteineen; numero pois linkistä ennen näyttöä. [P-261112-5]
 4. Ennen linkkiä: käännös virheetön (testit 2), ei-tyhjä aloituskuva, sisältö, media palvelimella, Uutta-rivi. [P-261201-3] Julkaisun jälkeen JU:n kuvasarja (lento ylhäällä/matalalla, lasku, katselupaikka, lepo, paluu taustalta). [P-261212-18]
 5. Linkistä rivi tekijälle, PT:lle; KK:lle ehdosta, omistajan asiasta. Omistajalle kerran/versio, vain sisältö. Asennussivu koko läpi. [P-261129-32]
-6. Linkki aikataulussa (6, 14, 19, 22) KK:n sanalla JU:lle; lisälinkki omistajan sanalla [P-261208-8]; omistajan korjauspyyntö heti junasta [P-261209-9]. [P-261206-27]
+6. Linkki aikataulussa (6, 14, 19, 22) KK:n sanalla; lisälinkki omistajan sanalla [P-261208-8]; omistajan korjauspyyntö heti junasta [P-261209-9]. [P-261206-27]
 7. TF, lukitus, Mac-käännös vain omistajan pyynnöstä. [P-261209-10][P-261207-38][P-261204-28] Ilman kuva-ajoja. [P-261205-11]
 8. Osittaista julkaisua ei ehdoteta; viivästävä osa kärkeen. "Heti" ohittaa ehdot, ajot ilman testejä; ehdollinen täytyttyä; suoraan peliin = ilman kuvia, linkki omalla käskyllä. NYT-kuvan korjauspyyntö: KK heti, Kesken-riviksi. [P-261119-35]
 9. Versio haetusta junasta. [R-10.1]
@@ -20,9 +20,9 @@ SÄÄNNÖT:
 15. Osoittimet yhteisiä: vanhalle osaamaton data uuteen osoittimeen; vastaus vain lisäten. [R-9.8]
 16. Sisällön osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien JU PT:n kuittauksella. [R-10.14]
 17. Juna ajon jälkeen kuva-ajojen ohi, yli 10 min osiin. Päättömät testit rinnan; hyväksytyt yhteen versioon, punainen erikseen. [P-261114-4] Ajoraja 2, loman ajan 3. [P-261222-36]
-18. Asenna-sivu: ylinnä Valmiina seuraavaan versioon; ei välilehtiä, ei Odottaa sinua [P-261222-31]; otsikot väkäsellä; julkaisun kello, muutosmäärä; ulkoasu päätös 76 (JU). [P-261219-15]
-19. Joka työllä selkokielinen omistajan rivi; sivu-tila.py hälyttää vanhasta (JU). [P-261219-16]
-20. Uuden pelin kuvake = vanhan; ei ehdokkaita (PK). [P-261222-30]
+18. Asenna: ylinnä Valmiina seuraavaan versioon; ei välilehtiä, ei Odottaa sinua [P-261222-31]; otsikot väkäsellä; julkaisun kello, muutosmäärä; ulkoasu päätös 76. [P-261219-15]
+19. Joka työllä selkokielinen omistajan rivi, tekijä lihavoituna; sivu-tila.py hälyttää vanhasta. [P-261219-16][P-261223-35]
+20. Uuden pelin kuvake = vanhan; ei ehdokkaita. [P-261222-30]
 
 EI VIKA:
 - Vanhempaa ei voi asentaa.
