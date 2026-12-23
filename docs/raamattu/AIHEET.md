@@ -64,7 +64,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | kadun-ihmiset | Kadun ihmiset | NUI | 2.4 kt | 7.12.2026 |
 | roolin-paatosvalta | Roolin päätösvalta | KK | 1.6 kt | 27.11.2026 |
 | tarinan-kuvat | Tarinan kuvat | NUI | 2.5 kt | 6.12.2026 |
-| levyn-siivous | Levyn siivous | PT | 1.7 kt | 17.12.2026 |
+| levyn-siivous | Levyn siivous | PT | 2.2 kt | 17.12.2026 |
 | iphonen-asettelu | iPhonen asettelu | NUI | 0.9 kt | 7.12.2026 |
 | intro | Intro | NUI | 1.3 kt | 8.12.2026 |
 | saatimet | Säätimet ja kytkimet | KK | 1.3 kt | 8.12.2026 |
