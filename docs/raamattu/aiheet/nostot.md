@@ -14,12 +14,13 @@ SÄÄNNÖT:
 10. Nostoja EU-maa 40–50, pieni ≥15, muu Eurooppa 30; luonto, historia, kulttuuri, ruoka, tekniikka. [R-11.15]
 16. Kertojan vuodet oikealla: ≤4 (iPhone 2); napautus avaa kaikki; piilossa kortti auki. [P-261117-70] [P-261118-14] [P-261119-5]
 17. Nostovalikko vaalea, ~80 % palkista joka tasolla; Lehti väistyy, tagit kerralla; symboli edessä; maalla lippu, valittu isona suluissa. [P-261117-79] [P-261117-120] [P-261121-17] [P-261128-13]
-18. Nostopalkki keskellä (iPad, kortti auki); iPhonella palkkionappi palkissa, ei numeroa. [P-261118-40] [P-261122-42]
+18. Nostopalkki keskellä (iPad, kortti auki); uudessa pelissä ei tehtävänappia. [P-261118-40] [P-261122-42]
 19. Leveällä: striiminosto aina vasempaan sivuun, muu avattuna. [P-261207-75]
 20. +/− pienet (iPad), symboli keskellä. [P-261203-10]
 21. Paikkanosto: luentanappi sama; kuva täysi, nimi kuvatekstinä, lisäkuvat pikkuina; avattu ämpäriin kuin esihaut. Pulu: 2 kysymystä, ei aloitusta. [P-261205-5] [P-261205-12] [P-261205-13]
 22. → tarinan-kuvat 6–8, 10. [P-261121-16] [P-261206-10] [P-261206-14] [P-261206-16] [P-261206-17] [P-261206-22]
 23. Uuden pelin nosto on kuin vanhassa: nostopalkki, tekstin avaus napauttamalla ja muut osat, myös ulkoasu sama, kirjasin EB Garamond [P-261222-6][P-261222-2][P-261222-3]
+24. Uuden pelin nostopalkki poikkeaa vanhasta omistajan valinnasta: AUTO ylärivillä, ei tehtävä- eikä käyntinappia, pitkä nimi yhdellä rivillä myös vuosilukujen rinnalla, peitto 85 %. Muu: ui-pohjat 6. [P-261223-60]
 
 EI VIKA:
 - Ei vielä merkittyjä.
