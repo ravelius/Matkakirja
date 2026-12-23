@@ -1,4 +1,4 @@
-# lisenssit-ja-lataukset · vastuu PT · tarkistettu 14.11.2026
+# lisenssit-ja-lataukset · vastuu PT · tarkistettu 23.12.2026
 
 TAVOITE: Pelin aineistot ovat luvallisia ja tekijä näkyy; mikään ei poistu oikeuksien takia.
 
@@ -18,7 +18,7 @@ SÄÄNNÖT:
 13. Tekoälykuva (OpenAI) tai Tripo-malli saa näkyä pelin ulkopuolella merkittynä tekoälyn tekemäksi, omalla nimellä ja ihmisen katsomana; ei logoja eikä julkisia Tripo-gallerioita. Maksetun tilauksen malli jää omaksi. [P-261117-10]
 
 EI VIKA:
-- Wikimedian /w/-rajapinta ja Panoramax-kuvapalvelin (robots.txt 403). [P-261207-17]
+- Wikimedian /w/ ja Panoramax [P-261207-17]; Commons-vertailukuvat [P-261223-10].
 
 TEKOTAPA:
 - LAHTEET.md, vie-paketti.sh --kuiva.
