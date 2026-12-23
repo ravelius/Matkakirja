@@ -4,7 +4,7 @@ TAVOITE: Työ keskittyy harvaan: pelaaja saa valmiita kokonaisuuksia.
 
 SÄÄNNÖT:
 1. KK omistaa rivit, kärjet, järjestyksen, osiin jaon. Lista on koko suunnitelma; roolit ja PT kirjaavat. [P-261110-9]
-2. KK:n tehtävät riveinä; KK lukee ne ensin. [R-7.4]
+2. KK:n tehtävät riveinä; KK lukee listan ensin. [R-7.4]
 3. Rivillä tekijä, paikka ja kärki; tekijällä enintään yksi rivi työn alla; omistajaa odottava este alkaa sanalla SINÄ. [P-261110-9]
 4., 8., 15., 17.–19. → kansiot-ja-anto 1–6
 5. Kärjen ulkopuolinen työ vain omistajan sanalla; kärjet vaihtaa vain omistaja. Tulkinnalla kärkeen kuuluvaa ei aloiteta; odottavaa riviä ei poisteta. [R-7.49][P-261125-28] Kärki nyt: kohta 20.
@@ -19,7 +19,7 @@ SÄÄNNÖT:
 16. Säätimet ja kytkimet: kortti saatimet 1–4. [P-261208-29]
 20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja käyttöliittymä vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 toinen kaupunki [P-261220-18][P-261220-19]. Louvre – Pont Neuf – Notre-Dame ensin [P-261220-11]: vanha peli tarkistuslista, ei maali [P-261223-2]; uusi kansio vain maalisivun kohtiin 1–7 (K/suunnitelmat/*-maali-*) [P-261223-4]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet viimeiseksi; muut elävän kaupungin kansiot varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta katso vanha peli; äänitteet vanhasta, ei generointia (poikkeus: aaniluvat 15)
 22. Opus-roolin kansio 6–8 h: liittyvät aloittamattomat yhteen, yksi palautus; Mac-ajot erässä lopussa, väliajo vain, jos jatko riippuu luvusta. [P-261221-21]
-23. Commons-vertailukuvat LAV, Saint-Michelin puhe (vain se); ei Äänet-kytkintä [P-261223-10]
+23. Commons-vertailukuvat LAV, vain Saint-Michelin puhe; ei Äänet-kytkintä [P-261223-10]
 
 EI VIKA:
 - Kärjen ulkopuolinen odottaa.
