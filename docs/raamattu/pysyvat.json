@@ -1640,6 +1640,29 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-61",
+   "nimi": "omistajan-yhden-kirjaimen-vastaus",
+   "roolit": [
+    "KK",
+    "CHAT"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "23.12.2026",
+     "klo": "16.26",
+     "lahde": "P-261223-39",
+     "sanat": "Käytän jatkossa vain ensimmäistä kirjainta tällaisissa",
+     "sha": "edb8a0ec1a51a507",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-23T14:26:06.210Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
