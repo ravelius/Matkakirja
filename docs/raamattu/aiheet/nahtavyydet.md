@@ -1,12 +1,12 @@
 # nahtavyydet · vastuu KS · tarkistettu 23.12.2026
 
-TAVOITE: Pelaaja tunnistaa nähtävyydet kaukaa ja näkee ne oikean kokoisina ja muotoisina.
+TAVOITE: Pelaaja tunnistaa nähtävyydet kaukaa ja näkee ne oikeassa koossa ja muodossa.
 
 SÄÄNNÖT:
-1. Nähtävyys kaikkialla todellisessa koossa ja muodossa; kaukaa erottuu värillä, ääriviivalla, kyltillä, ei koolla. [R-2.204][P-261204-19]
+1. Nähtävyys aina oikeassa koossa ja muodossa; kaukaa erottaa väri, ääriviiva ja kyltti, ei koko. [R-2.204][P-261204-19]
 2. Raivaus vain mallin pohja; talot heti ulkopuolelle. [R-2.204]
-3. Jokaisella nähtävyydellä oma malli yhteiselläkin pohjalla, uusittavissa erikseen. [R-2.206]
-4. Lähimaasto ei kuulu malliin (oma mäki tai kallio kuuluu), puut erikseen. Puu ei jää talon alle. [R-2.206][P-261124-12][P-261201-7]
+3. Oma, erikseen uusittava malli yhteiselläkin pohjalla. [R-2.206]
+4. Lähimaasto ei kuulu malliin (oma mäki tai kallio kuuluu), puut erikseen. Ei puuta talon alle. [R-2.206][P-261124-12][P-261201-7]
 5. Mallilla omat värit, muiden valo ja kartan usva. [R-2.206][R-2.215]
 6. Piirretyssä kartassa nähtävyys ei peitä vettä edestä tai sivuilta. [R-2.204]
 7. Muoto verrataan ennen mallia oikeaan vapaista lähteistä, ei vain mallikarttaan; suunta ja julkisivu kahdesta. [R-2.206]
@@ -19,8 +19,8 @@ SÄÄNNÖT:
 14. Sillat: Pont Royal ensin rinnakkaiskuvana, malli muille: pilarien lisäkkeille hattu porrastetuista kivilaatoista, lika ja ikä, kaaren alapinta holvikiviksi. [P-261130-27]
 15. Tarinan kuva vasta puheena olevassa kohdassa; mainitusta (kaiverrukset) kuva. Yleisesittelyssä ei turhan tarkkoja tietoja. [P-261202-25]
 16. Kohteen, myös haetun, teksti ja lisätieto heti näkyviin ilman napautusta (maksu: oikeudet-ja-ansainta 3). [P-261204-14][P-261204-18]
-17. Puuttuva pelikuva Codexille: VS kuvaa; piste ja suunta PT:n kautta. [P-261211-34]
-18. Pariisin kaikki osat läpi: Opukselle tavoite, useita hyviä valokuvia (vanhat ensin), Codexin havainnekuvat rinnalle ja vapaat kädet; osat kirjastoon tyylikausittain; VS varmistaa nopeuden. [P-261223-14][P-261223-15][P-261223-16][P-261223-17][P-261223-18]
+17. Puuttuva pelikuva Codexille: VS; piste ja suunta PT:ltä. [P-261211-34]
+18. Pariisin osat: Opukselle kova tavoite ja vapaat kädet, kohde kerralla, ei väliversioita, oma xhigh-sessio; valokuvia (vanhat ensin), Codexin havainnekuvat; kirjasto tyyleittäin; VS: nopeus; Bob ajan tasalla. [P-261223-14][P-261223-15][P-261223-16][P-261223-17][P-261223-18][P-261223-21][P-261223-22][P-261223-24][P-261223-26]
 
 EI VIKA:
 - Tripo-mallin muoto (Notre-Damen tornit) korvaamiseen asti.
@@ -29,4 +29,4 @@ EI VIKA:
 TEKOTAPA:
 - mallit-ja-3d, grafiikan-tuotanto, valmiin-maaritelma, kartan-merkit-ja-nimet, google-laatat-ja-ehdot.
 - Piirretty kartta RAKENNUSPERIAATE.md; nykytila docs/moduulit/kaupungit.md.
-- Esityskuvassa rakennus 1/3 leveydestä.
+- Esityskuva: rakennus 1/3 leveydestä.
