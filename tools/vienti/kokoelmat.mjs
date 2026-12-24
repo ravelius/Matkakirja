@@ -1089,11 +1089,28 @@ function maastonimiKokoelma() {
     {}, rivit);
 }
 
+/*
+ * UUDEN PELIN KORVAUKSET: sisältöpaketti poikkeaa vanhan pelin pakkauksesta vain omistajan päätöksellä.
+ * js/packs jää ennalleen (vanhaan peliin ei kosketa). Kun vanha rivi muuttuu, korvaus ei enää osu eikä tee mitään.
+ * P-261223-45 (23.12.2026 klo 18.44): Pariisin isoisän merkintä on huhtikuulta (reitti Pariisi → Amsterdam toukokuussa).
+ */
+export function uudenPelinKorvaukset(nimiavaruudet) {
+  const polku = 'js/packs/fokusvirrat.js';
+  const ns = nimiavaruudet.get(polku);
+  const pariisi = ns?.FOKUSVIRRAT?.pariisi;
+  if (!pariisi?.matkakirja?.paikkarivi) return nimiavaruudet;
+  const paikkarivi = pariisi.matkakirja.paikkarivi.replace('Pariisi, lokakuussa 1873.', 'Pariisi, huhtikuussa 1873.');
+  // Kopio: moduulit/-vienti ja vanhan pelin oliot pysyvät koskematta.
+  return new Map(nimiavaruudet).set(polku, { ...ns,
+    FOKUSVIRRAT: { ...ns.FOKUSVIRRAT, pariisi: { ...pariisi, matkakirja: { ...pariisi.matkakirja, paikkarivi } } } });
+}
+
 /**
  * nimiavaruudet: Map<moduulipolku, moduulin nimiavaruus>; media =
  * media.json:n rivit (skeema 1.15: lehtien kuvien url, varat ja mitat).
  */
-export function kokoaKokoelmat(nimiavaruudet, { media = [] } = {}) {
+export function kokoaKokoelmat(lahdeAvaruudet, { media = [] } = {}) {
+  const nimiavaruudet = uudenPelinKorvaukset(lahdeAvaruudet);
   const ns = {
     AFRICA_EVENTS: nimiavaruudet.get('js/packs/africa.js')?.AFRICA?.events,
     ...nimiavaruudet.get(LAUTA),
