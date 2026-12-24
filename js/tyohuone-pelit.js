@@ -66,7 +66,7 @@ export const PELIT = {
     {
       nimi: 'Isoisän väittämä',
       tila: 'pelissä (laudoilla joilla väittämäpankki)',
-      kuvaus: 'Päiväkirjamerkintä vuosilta 1873–1875: pitääkö tämä yhä '
+      kuvaus: 'Merkintä vuosien 1873–1875 päiväkirjasta: pitääkö tämä yhä '
         + 'paikkansa? Kaksi nappia — totta tai taru. Paikka näkyy '
         + 'otsikossa.',
       synkka: 'Merkintä sidottu paikkaan; sävy on suoraan isoisän.',

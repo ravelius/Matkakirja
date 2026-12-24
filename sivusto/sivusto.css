@@ -476,8 +476,8 @@ button { font: inherit; color: inherit; }
   .tarina__ruudukko, .sovellus__ruudukko, .kaista__ruudukko, .missa { grid-template-columns: minmax(0, 1fr); }
   .tarina__kuva { width: min(78%, 340px); order: -1; }
   .luvut { grid-template-columns: minmax(0, 1fr); gap: 22px; }
-  .luvut li { grid-template-columns: 7.2rem 1fr; align-items: center; gap: 1rem; }
-  .luvut strong { font-size: 2.7rem; }
+  /* "1873–1875" ei mahdu numerosarakkeeseen: luku ja selite allekkain. */
+  .luvut strong, .luvut .luvut__vali { font-size: 2.7rem; }
   .hetki { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .hetki__kuvat, .hetki__teksti, .hetki--kaanto .hetki__kuvat, .hetki--kaanto .hetki__teksti { grid-column: 1 / -1; order: initial; }
   .hetki__numero { font-size: 3rem; }
