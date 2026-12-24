@@ -1,6 +1,6 @@
 # isoisa-ja-tarina · vastuu SK · tarkistettu 24.12.2026
 
-TAVOITE: Pelaaja perii isoisänsä Horatio Foggin matkalaukun ja kulkee tämän päiväkirjan jäljillä. Avautuu kadonnut maailma, ja lapsenlapsi oppii ymmärtämään isoisää.
+TAVOITE: Pelaaja perii isoisänsä Horatio Foggin matkalaukun ja kulkee tämän vuosien 1873–1875 päiväkirjan jäljillä. Avautuu kadonnut maailma, ja hän oppii ymmärtämään isoisää.
 
 SÄÄNNÖT:
 1. Kaanonia ja hyväksyttyjä tekstejä muutetaan vain KK:n päätöksellä, myös kun kuva sitä vaatisi. [R-3.1] [R-2.211] [P-261111-5]
@@ -19,7 +19,7 @@ SÄÄNNÖT:
 14. Aarteesta vihjaa vain muutama sivuhuomio per manner, ei symboleja. [R-3.11]
 15. Isoisä on vain päiväkirjassa: ei repliikkejä muualle; hän ei kirjoita, piirrä, vihjaa eikä palkitse nykyhetkessä. Jäävät: alun uni, reittiviiva, linssi, karttaliite. [P-261116-31] [P-261119-31] [P-261119-32] [P-261119-33]
 16. Isoisän linssi näyttää vain vuoden 1873 rajat ja nimet, Horation reitin, hänen kuvansa ja ajan äänet, ei aikajanaa. [R-2.108]
-17. Matka: kevät 1873 – syksy 1875; 1874–75 kuukaudet alustavia, lukitaan maanosittain. [P-261224-19]
+17. Matka: kevät 1873–syksy 1875; 1874–75 alustavia, lukitaan maanosittain. [P-261224-19]
 
 EI VIKA:
 - Aloituskaupungissa isoisä ei puhu.
