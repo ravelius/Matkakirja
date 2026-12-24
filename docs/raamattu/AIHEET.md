@@ -17,7 +17,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | museot | Museot | LAV | 3.0 kt | 12.11.2026 |
 | linssit | Linssit | VS | 3.0 kt | 12.11.2026 |
 | iss-ja-avaruus | ISS ja avaruus | VS | 2.7 kt | 23.12.2026 |
-| isoisa-ja-tarina | Isoisä ja tarina | SK | 3.0 kt | 17.11.2026 |
+| isoisa-ja-tarina | Isoisä ja tarina | SK | 3.0 kt | 24.12.2026 |
 | pulu-ja-kysymykset | Pulu ja kysymykset | SK | 3.0 kt | 21.12.2026 |
 | lehti-ja-nostot | Lehti ja nostot | NUI | 1.8 kt | 20.12.2026 |
 | saapuminen-ja-intro | Saapuminen ja intro | NUI | 3.0 kt | 10.12.2026 |
