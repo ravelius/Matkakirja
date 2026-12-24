@@ -24,6 +24,10 @@
 # robots.txt ja vastauksen luku) ja yksi 8 s:n väli edellisen vastauksen alusta. 429 tai 503 → seis-aika tilaan (Retry-After, puuttuu → 15 min; 429:n jälkeen AINA
 # vähintään 15 min, PT 24.12.: kuvapalvelin pyysi 10 s, mutta torjui yhä tunnin päästä), ja ovi kieltäytyy
 # siltä palvelimelta kaikilta, kunnes aika on kulunut. Tila ei aukea → ei haeta. --otsakkeet <tiedosto> tallettaa jokaisen vastauksen otsakkeet.
+# PYSYVÄ SEIS (PT 24.12.2026): sivun 403 on torjunta. Sivusto suljetaan kaikilta sessioilta, kunnes PT avaa sen (24.12. Britannica vastasi 403,
+# ja ovi haki silti 5 sivua lisää, koska vain 429 ja 503 kirjasivat seis-ajan). www.x ja x ovat sama sivusto, Wikimedia yksi. robots.txt:n 403 on
+# kieltäytyminen kuten ennenkin eikä merkitse sivustoa. PANORAMAX_S3 ei sulkeudu: S3 vastaa 403 myös puuttuvasta tiedostosta.
+# VAIN PT avaa: hae-robots.py --avaa-pysyva-seis <palvelin> --lupa "<kuka, milloin, miksi>"; avaus jää tilatiedostoon.
 # WIKIMEDIAN YHTEYSOSOITE (OMISTAJAN PÄÄTÖS 24.12.2026 klo 10.22, P-261224-17): omistajan antama osoite vain Wikimedia-hakujen
 # User-Agentiin, ei muualle eikä gitiin. Se luetaan tiedostosta YHTEYS (ei komentoriviltä eikä ympäristöstä: ne näkyvät prosessilistassa).
 # Tiedosto puuttuu tai ei kelpaa → Wikimediasta ei haeta mitään, ei edes robots.txt:tä. Osoite peitetään kaikesta tulosteesta (peita).
@@ -132,9 +136,15 @@ def tila(host):
 def kello(s):
     return time.strftime('%d.%m. klo %H.%M.%S', time.localtime(s))
 
+def sivusto(host):
+    """Pysyvän seisin avain: portti pois, www.x = x, Wikimedian palvelimet yhdessä."""
+    return host if paikallinen(host) else avain(koneen_nimi(host)).removeprefix('www.')
+
 def tarkista_seis(host):
     with tila(host) as t:
         s = t.get('_seis', {}).get(avain(host))
+        p = t.get('_pysyva', {}).get(sivusto(host))
+    if p: raise OvenEste(f"KIELLETTY pysyvä seis: {p['host']} vastasi {p['koodi']} {kello(p['klo'])}; koskee kaikkia sessioita, vain PT avaa, ei kierretä")
     if s and s['asti'] > time.time():
         raise OvenEste(f"KIELLETTY seis-aika {kello(s['asti'])} asti: {s['host']} vastasi {s['koodi']} {kello(s['klo'])}; koskee kaikkia sessioita, ei kierretä")
 
@@ -154,6 +164,18 @@ def kirjaa_seis(host, koodi, otsakkeet, ruuhka=False):
         asti = max(nyt + kesto, s.get(avain(host), {}).get('asti', 0))
         s[avain(host)] = {'asti': asti, 'koodi': koodi, 'host': host, 'klo': nyt}
     return f"; seis {kello(asti)} asti kaikilta sessioilta"
+
+def kirjaa_pysyva(host, koodi):
+    if koneen_nimi(host) == PANORAMAX_S3: return ''
+    with tila(host) as t:
+        t.setdefault('_pysyva', {}).setdefault(sivusto(host), {'koodi': koodi, 'host': host, 'klo': time.time()})
+    return '; pysyvä seis kaikilta sessioilta, vain PT avaa'
+
+def avaa_pysyva(host, lupa):
+    with tila(host) as t:
+        vanha = t.get('_pysyva', {}).pop(sivusto(host), None)
+        if vanha: t.setdefault('_avatut', []).append({**vanha, 'avattu': time.time(), 'lupa': lupa})
+    return (0, f"OK pysyvä seis avattu: {sivusto(host)}; lupa: {lupa}") if vanha else (1, f"VIRHE ei pysyvää seisiä: {sivusto(host)}")
 
 def odota(host, viive):
     global _wm_lukko
@@ -319,6 +341,12 @@ def main():
     wmf = '--wikimedia-rajapinta' in arg
     if wmf: arg.remove('--wikimedia-rajapinta')
     global OTSAKKEET
+    if '--avaa-pysyva-seis' in arg:
+        if len(arg) != 4 or arg[0] != '--avaa-pysyva-seis' or arg[2] != '--lupa' or not arg[3].strip() or '/' in arg[1]:
+            print('VIRHE käyttö: --avaa-pysyva-seis <palvelin> --lupa "<kuka, milloin, miksi>"'); return 2
+        try: r = avaa_pysyva(arg[1], ' '.join(arg[3].split()))
+        except OvenEste as e: r = (1, str(e))
+        print(peita(r[1])); return r[0]
     lokip = None
     for n in ('--loki', '--otsakkeet'):
         if n in arg:
@@ -416,6 +444,7 @@ def _hae(url, ulos, kuiva, wmf, commons=False):
     except OvenEste: raise
     except urllib.error.HTTPError as e:
         runko = talleta_runko(e, ulos) if e.code in (429, 503) else ''
+        if e.code == 403: e.seis = kirjaa_pysyva(host, 403)
         return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{virheen_tiedot(e)}{'; otsakkeet: ' + ' | '.join(k + '=' + peita(str(v))[:80] for k, v in e.headers.items()) if e.code in (429, 503) and e.headers else ''}; ei kierretä" + runko
     except Exception as e:
         return 1, f"VIRHE {type(e).__name__}: {e}"
