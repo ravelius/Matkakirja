@@ -1,4 +1,10 @@
-# Peilaa pelin kuvat, liput ja äänet omaan ämpäriin (Cloudflare R2).
+# Peilaa pelin äänet omaan ämpäriin (Cloudflare R2).
+#
+# KUVAT JA LIPUT PEILATAAN MACILLA (KK:N PÄÄTÖS 24.12.2026 klo 11.0x):
+# .github/workflows/peilaa-macilla.yml. Wikimediasta haetaan vain
+# haku-ovesta, ja sen yhteysosoite on vain Macilla, ei GitHubissa. Tämä
+# ajo ei kysy Wikimediasta mitään. Kumpikin ajo vie manifestista vain
+# omat lajinsa (tools/peili-ampari.sh), joten ne eivät sotke toisiaan.
 #
 # Ennen tätä peilattu aineisto asui omassa repossaan
 # (ravelius/Matkakirja-media): työkalu kirjoitti sinne, repo julkaistiin
@@ -19,7 +25,7 @@
 #      muutokset (tyylit, dokumentit, pelilogiikka) eivät käynnistä ajoa.
 #   2. Kerran viikossa. Jos jokin lähde oli poikki peilaushetkellä, tiedosto
 #      jäi puuttumaan hiljaa — viikkoajo poimii sen kun lähde palaa.
-#   3. Käsin Actions-välilehdeltä, jolloin voi valita yhden lajin.
+#   3. Käsin Actions-välilehdeltä.
 #
 # Aiempi kommentti varoitti, ettei tätä saa ajaa pushista, koska ajo kestää
 # kymmeniä minuutteja. Se pätee vain ensimmäiseen ajoon: kun ämpärissä on jo
@@ -73,6 +79,7 @@ on:
       # Työkalu päättää mitä ja miten peilataan.
       - 'tools/peilaa-media.mjs'
       - 'tools/leikkaa-mp3.mjs'
+      - 'tools/peili-ampari.sh'
       # Ajo itse: näin sen muutokset tulevat kokeilluiksi heti eivätkä
       # jää piiloon seuraavaan kertaan asti.
       - '.github/workflows/peilaa.yml'
@@ -81,12 +88,6 @@ on:
     # ruuhkaisimmat ja ajo voi silloin jäädä odottamaan konetta.
     - cron: '15 4 * * 0'
   workflow_dispatch:
-    inputs:
-      lajit:
-        description: 'Mitkä lajit peilataan'
-        type: choice
-        default: 'kaikki'
-        options: ['kaikki', 'kuvat', 'liput', 'aanet']
 
 permissions:
   contents: read
@@ -116,6 +117,8 @@ jobs:
     # varalta, että kertaheitolla lisätään paljon uutta aineistoa.
     timeout-minutes: 300
     env:
+      PEILI_TILI: ${{ secrets.R2_ACCOUNT_ID }}
+      PEILI_AMPARI: ${{ secrets.R2_BUCKET }}
       AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
       AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
       AWS_DEFAULT_REGION: auto
@@ -127,7 +130,7 @@ jobs:
       # koko ajoa (run 33621762982, 2.9.2026): aws-cli yrittää nyt
       # jokaista pyyntöä kymmenen kertaa adaptiivisella takaisinvedolla
       # ennen luovutusta, minkä lisäksi jokainen aws-komento alla on
-      # vielä oman kolmen yrityksen silmukkansa sisällä (funktio "yrita").
+      # vielä oman kolmen yrityksen silmukkansa sisällä (tools/peili-ampari.sh).
       AWS_MAX_ATTEMPTS: '10'
       AWS_RETRY_MODE: adaptive
       JULKINEN: https://pub-7bc0ed2083a74a68bd7115618bca4709.r2.dev
@@ -138,193 +141,19 @@ jobs:
         with:
           node-version: '22'
 
-      # Puuttuva salaisuus tulee muuten vastaan vasta aws-clin virheenä
-      # "Invalid endpoint: https://.r2.cloudflarestorage.com", josta ei
-      # arvaa mistä on kyse. Näin ajo kertoo heti mikä nimi puuttuu.
-      # Arvoja ei tulosteta, vain onko ne asetettu.
-      - name: Tarkista että salaisuudet ovat tallessa
-        env:
-          TILI: ${{ secrets.R2_ACCOUNT_ID }}
-          AVAIN: ${{ secrets.R2_ACCESS_KEY_ID }}
-          SALAISUUS: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-          AMPARI: ${{ secrets.R2_BUCKET }}
-        run: |
-          set -euo pipefail
-          puuttuu=""
-          [ -n "$TILI" ]      || puuttuu="$puuttuu R2_ACCOUNT_ID"
-          [ -n "$AVAIN" ]     || puuttuu="$puuttuu R2_ACCESS_KEY_ID"
-          [ -n "$SALAISUUS" ] || puuttuu="$puuttuu R2_SECRET_ACCESS_KEY"
-          [ -n "$AMPARI" ]    || puuttuu="$puuttuu R2_BUCKET"
-          if [ -n "$puuttuu" ]; then
-            echo "::error::Näitä salaisuuksia ei löydy tästä reposta:$puuttuu"
-            echo "Lisää ne osoitteessa Settings > Secrets and variables >"
-            echo "Actions > Repository secrets. Huomaa: salaisuudet ovat"
-            echo "repokohtaisia — toiseen repoon lisätyt eivät näy täällä."
-            exit 1
-          fi
-          echo "Kaikki neljä salaisuutta löytyvät."
-
-      # Ei enää koko ämpärin latausta (ks. selitys workflow'n alussa ja
-      # tools/peilaa-media.mjs:n alussa) — pelkkä manifesti riittää
-      # työkalulle päättämään, mitkä nimet on jo peilattu. "yrita" on
-      # oma kolmen yrityksen silmukka aws-clin omien (AWS_MAX_ATTEMPTS)
-      # yritysten päälle: jos koko komento silti epäonnistuu kolmesti
-      # (esim. R2 on poikki useita minuutteja), ajo kaatuu selvästi sen
-      # sijaan että roikkuisi tai jatkaisi tyhjällä manifestilla.
+      # Vain manifesti eikä koko ämpäriä (ks. alku): se riittää työkalulle
+      # päättämään, mitkä nimet on jo peilattu. Puuttuva salaisuus, nouto,
+      # uusinnat ja vienti: tools/peili-ampari.sh.
       - name: Nouda manifesti ämpäristä
-        run: |
-          set -uo pipefail
-          mkdir -p media
-          paate="--endpoint-url https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com"
-          # Kolme yritystä ennen luovutusta. Puuttuva manifesti (tyhjä
-          # ämpäri, ensimmäinen ajo ikinä) EI ole virhe eikä kuluta
-          # yrityksiä — silloin työkalu vain aloittaa tyhjästä.
-          yritys=0
-          onnistui=0
-          while [ "$yritys" -lt 3 ]; do
-            yritys=$((yritys + 1))
-            loki=$(aws s3 cp "s3://${{ secrets.R2_BUCKET }}/manifesti.json" media/manifesti.json \
-              $paate --cli-connect-timeout 10 --cli-read-timeout 60 2>&1)
-            koodi=$?
-            if [ "$koodi" -eq 0 ]; then
-              onnistui=1
-              break
-            fi
-            if echo "$loki" | grep -qiE 'does not exist|NoSuchKey|404'; then
-              echo "Ämpärissä ei vielä ole manifesti.json:ia — ensimmäinen ajo, jatketaan tyhjästä."
-              onnistui=1
-              break
-            fi
-            echo "$loki"
-            echo "Manifestin nouto epäonnistui (yritys $yritys/3)."
-            [ "$yritys" -lt 3 ] && sleep 5
-          done
-          if [ "$onnistui" -ne 1 ]; then
-            echo "::error::Manifestin nouto epäonnistui kolmen yrityksen jälkeen."
-            exit 1
-          fi
-          if [ -f media/manifesti.json ]; then
-            echo "Manifesti noudettu: $(wc -c < media/manifesti.json) tavua"
-          fi
+        run: tools/peili-ampari.sh nouda
 
-      # Wikimedia haetaan vain haku-ovesta (tools/hae-robots.py), ja ovi
-      # pitää väliajat ja tauot kiinteässä tilakansiossa. Ilman kansiota
-      # ovi ei hae mitään. Lajit ajetaan peräkkäin samalla koneella, joten
-      # tahti ja palvelimen pyytämä tauko ovat niille yhteiset. Haut
-      # avaa ja sulkee tools/peilaa-media.mjs:n kytkin WIKIMEDIA_AUKI.
-      - name: Haku-oven tilakansio
-        run: sudo install -d -o "$(id -un)" /Users/Shared/Claude/hakuovi
+      # Laji kerrallaan: tekstihaku (--vain tekstit) on kirjoittamisen
+      # raaka-ainetta eikä kuulu ämpäriin.
+      - name: Peilaa puuttuvat äänet
+        run: node tools/peilaa-media.mjs --ulos media --vain aanet
 
-      - name: Peilaa puuttuvat
-        env:
-          # Lajivalinta on olemassa vain käsin käynnistettäessä. Pushista ja
-          # ajastuksesta inputs.lajit on tyhjä merkkijono, jolloin alla oleva
-          # vertailu ohittaisi kaikki lajit ja ajo menisi läpi vihreänä
-          # peilaamatta mitään. Oletus on siksi pakko antaa tässä.
-          LAJIT: ${{ inputs.lajit || 'kaikki' }}
-        run: |
-          set -euo pipefail
-          # Työkalu ajetaan laji kerrallaan, jotta tekstihaku
-          # (--vain tekstit) jää pois: se lataa satoja wikiartikkeleita
-          # kirjoittamisen raaka-aineeksi eikä kuulu ämpäriin.
-          # Osittainen ajo säilyttää muiden lajien merkinnät manifestissa.
-          ajettu=0
-          for laji in kuvat liput aanet; do
-            if [ "$LAJIT" != "kaikki" ] && [ "$LAJIT" != "$laji" ]; then continue; fi
-            echo "::group::$laji"
-            node tools/peilaa-media.mjs --ulos media --vain "$laji"
-            echo "::endgroup::"
-            ajettu=$((ajettu + 1))
-          done
-          # Vihreä ajo, joka ei peilannut mitään, on pahempi kuin punainen:
-          # se näyttää siltä että aineisto on kunnossa.
-          if [ "$ajettu" -eq 0 ]; then
-            echo "::error::Yhtään lajia ei peilattu (LAJIT='$LAJIT')."
-            exit 1
-          fi
-
-      # tests/media.test.mjs vertaa pelin polkusäännön manifestiin, mutta
-      # ohittaa itsensä hiljaa jos manifestia ei ole koneella. Nyt se on:
-      # äsken kirjoitettu media/manifesti.json. Tämä on ainoa paikka
-      # missä tarkistus ajetaan koko aineistoa vasten — ilman sitä
-      # eriytynyt nimeäminen huomattaisiin vasta pelissä puuttuvana
-      # kuvana.
-      #
-      # TARKISTUS ON PEILAUKSEN JÄLKEEN, EI ENNEN. Ennen se ajettiin
-      # heti ämpäristä noudon jälkeen, ja se lukitsi ajon: jos
-      # ämpärissä ollut manifesti oli säännön kanssa ristiriidassa,
-      # testi kaatui ennen kuin peilaus ehti kirjoittaa uuden. Ainoa
-      # ajo, joka olisi voinut korjata manifestin, oli se joka ei
-      # koskaan päässyt alkuun. Sen manifestin sisällölle ei tässä
-      # vaiheessa voi enää tehdä mitään — se on mennyttä aikaa.
-      #
-      # Tässä kohtaa tarkistuksella on merkitystä: se katsoo juuri sitä
-      # manifestia, joka on lähdössä ämpäriin, ja estää rikkinäisen
-      # manifestin julkaisemisen. Vartija on siis tiukempi kuin ennen —
-      # se vahtii kirjoitusta, ei lukemista. Peilaus ehtii tehdä turhaa
-      # työtä ennen kaatumista, mutta sen työ on joka tapauksessa
-      # talletettu levylle eikä ämpäriin.
       - name: Tarkista polkusäännöt manifestia vasten
         run: node --test tests/media.test.mjs
 
-      # Kolme yritystä per komento: jos yksittäinen pyyntö kaatuu R2:n
-      # tilapäiseen katkoon aws-clin omien (AWS_MAX_ATTEMPTS=10)
-      # yritysten jälkeenkin, koko vaihe ei saa luovuttaa heti.
-      - name: Vie ämpäriin
-        run: |
-          set -uo pipefail
-          paate="--endpoint-url https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com"
-          ampari="s3://${{ secrets.R2_BUCKET }}"
-          yrita() {
-            local yritys=0
-            while [ "$yritys" -lt 3 ]; do
-              yritys=$((yritys + 1))
-              "$@" && return 0
-              echo "Epäonnistui (yritys $yritys/3): $*"
-              [ "$yritys" -lt 3 ] && sleep 5
-            done
-            return 1
-          }
-          set -e
-          for kansio in kuvat liput aanet; do
-            [ -d "media/$kansio" ] || continue
-            yrita aws s3 sync "media/$kansio" "$ampari/$kansio" $paate \
-              --size-only --no-progress --cache-control "public, max-age=2592000" \
-              --cli-connect-timeout 10 --cli-read-timeout 120
-          done
-          # Manifesti muuttuu joka ajolla ja työhuone lukee sen: lyhyt
-          # välimuisti, ettei tilastoihin jää eilistä lukemaa.
-          yrita aws s3 cp media/manifesti.json "$ampari/manifesti.json" $paate \
-            --content-type application/json --cache-control "public, max-age=300" \
-            --cli-connect-timeout 10 --cli-read-timeout 60
-          # --delete on tarkoituksella pois: vanha tiedosto ämpärissä ei
-          # haittaa ketään, mutta vahingossa tyhjentynyt ämpäri rikkoisi
-          # pelin kaikilta kerralla.
-
-      - name: Tarkista että aineisto vastaa ja CORS on kunnossa
-        run: |
-          set -euo pipefail
-          # GET-pyynnöllä: R2 vertaa metodia CORS-säännön
-          # AllowedMethods-listaan, eikä HEADiin tule otsaketta lainkaan
-          # kun sääntö sallii vain GETin.
-          tarkista() {
-            vastaus=$(curl -sS -D- -o /dev/null --max-time 30 -r 0-99 \
-              -H 'Origin: https://ravelius.github.io' "$JULKINEN/$1")
-            koodi=$(printf '%s' "$vastaus" | grep -m1 -oE 'HTTP/[0-9.]+ [0-9]+' | tail -1 | awk '{print $2}')
-            cors=$(printf '%s' "$vastaus" | grep -ic '^access-control-allow-origin' || true)
-            echo "$1 -> $koodi, CORS $cors"
-            case "$koodi" in 200|206) ;; *) exit 1 ;; esac
-            test "$cors" != "0"
-          }
-          # Näyte poimitaan manifestista, ei paikalliselta levyltä: media/
-          # sisältää enää tällä ajolla uudet tiedostot (ks. selitys
-          # ylempänä), ja tyypillisellä ajolla kansio on usein tyhjä
-          # vaikka ämpärissä on satoja vanhoja tiedostoja. Manifesti on
-          # juuri vietyä ämpärin sisältöä vastaava, joten se kelpaa
-          # näytteeksi aina — myös silloin kun mikään ei muuttunut.
-          for kansio in kuvat liput aanet; do
-            tiedosto=$(jq -r --arg k "$kansio" \
-              '.[$k] | to_entries | .[0].value.tiedosto // empty' media/manifesti.json)
-            [ -n "$tiedosto" ] && tarkista "$tiedosto"
-          done
-          tarkista "manifesti.json"
+      - name: Vie ämpäriin ja tarkista
+        run: tools/peili-ampari.sh vie aanet
