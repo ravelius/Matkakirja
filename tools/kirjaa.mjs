@@ -31,6 +31,7 @@
  *   node tools/kirjaa.mjs hyvaksy-aihe <tunnus> "<nimi>" <vastuu>               vain KK
  *   node tools/kirjaa.mjs yhdista-aihe <pois> <kohde>                          vain KK: kohdekortti ensin, sitten aihe pois (KK 20.12. 13.10)
  *   Kirjaukset kulkevat työpuun /Users/Shared/Claude/wt/raamattu haarasta kirjaus PR:nä mainiin (PT yhdistää vihreänä).
+ *   Sähköpostiosoitteen muotoinen teksti HYLÄTÄÄN kaikissa kirjaavissa komennoissa: tilin lyhyt nimi tilalle (P-261224-25).
  *   node tools/kirjaa.mjs alusta                             kerran: rakenteen rekisteröinti (vain ilman rekisteriä)
  *   node tools/kirjaa.mjs tila [--json]                       mittarit (myös kuntotarkastus, luku 13)
  *
@@ -374,7 +375,25 @@ const vaadiOmistajanSana = (p) => {
   return paatosRivi(p) || kuolema(`HYLÄTTY: ${p} ei ole päätöslokissa (kirjaa ensin paatos)`);
 };
 
+// Osoitevahti (omistajan päätös 24.12.2026 klo 11.02, P-261224-25): sähköpostiosoitteen muotoista tekstiä ei kirjata varastoon.
+// Tilistä käytetään lyhyttä nimeä (osoitekirja). Osoitetta ei tulosteta virheeseen. Sallitut: tiedostonimi (kuva@2x.png) ja ssh-osoite.
+const OSOITE = /[\p{L}\d._%+-]+(?:@|%40)(?:[\p{L}\d](?:[\p{L}\d-]*[\p{L}\d])?\.)+\p{L}{2,}/gu;
+const EI_OSOITE = /^git@github\.com$|\.(?:png|jpe?g|webp|gif|tiff?|svg|fbx|glb|json|mjs|js|css|md)$/i;
+const osoiteRivit = (t) => t.split('\n').flatMap((r, i) => ((r.match(OSOITE) || []).some((o) => !EI_OSOITE.test(o)) ? [i + 1] : []));
+function osoitevahti(osat) {
+  const lukevat = [undefined, 'hae', 'aiheet', 'lue', 'sanat', 'tila'];
+  if (lukevat.includes(osat[0])) return;
+  const ohje = 'käytä tilin lyhyttä nimeä (/Users/Shared/Claude/osoitekirja.md, Tilien lyhyet nimet; P-261224-25)';
+  if (osat.some((o) => osoiteRivit(o).length)) kuolema(`HYLÄTTY: tekstissä on sähköpostiosoite; ${ohje}`);
+  if (!['kortti', 'pelissa'].includes(osat[0])) return;   // vain näiden sisältö menee varastoon (--lahde-tallenne ei mene)
+  for (const f of osat.slice(1).filter((o) => existsSync(o) && statSync(o).isFile())) {
+    const r = osoiteRivit(readFileSync(f, 'utf8'));
+    if (r.length) kuolema(`HYLÄTTY: tiedostossa on sähköpostiosoite (rivi ${r.slice(0, 5).join(', ')}); ${ohje}`);
+  }
+}
+
 // --- komennot ---
+osoitevahti(argv);
 luoPuu();
 const [komento, ...loput] = argv;
 const vaadiAihe = (a) => {

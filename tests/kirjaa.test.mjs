@@ -77,3 +77,57 @@ test('kirjaa kortti: kuollut docs/-viite hylätään, olemassa oleva menee läpi
   const hyva = kortti('| osa | ohje docs/ON.md 12 |\n');
   assert.equal(hyva.status, 0, hyva.stdout + hyva.stderr);
 });
+
+// Osoitevahti (omistajan päätös 24.12.2026 klo 11.02, P-261224-25): sähköpostiosoitetta ei kirjata varastoon.
+test('kirjaa: sähköpostiosoitteen muotoinen teksti hylätään, tilin lyhyt nimi ja kuva@2x.png kelpaavat', async () => {
+  const { mkdtempSync, mkdirSync, writeFileSync, copyFileSync, readFileSync, existsSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const T = mkdtempSync(join(tmpdir(), 'kirjaa-osoite-'));
+  const g = (...a) => spawnSync('git', ['-C', T, ...a], { encoding: 'utf8' });
+  g('init', '-q'); g('config', 'user.email', 'koe@example.invalid'); g('config', 'user.name', 'koe');
+  mkdirSync(join(T, 'docs/raamattu'), { recursive: true });
+  copyFileSync('docs/raamattu/aiheet.json', join(T, 'docs/raamattu/aiheet.json'));
+  g('add', '-A'); g('commit', '-qm', 'alku');
+  const env = { ...process.env, KIRJAA_JUURI: T, KIRJAA_LUKULOKI: join(T, 'lukuloki.tsv') };
+  const kirjaa = (...a) => spawnSync('node', [join(process.cwd(), 'tools/kirjaa.mjs'), ...a], { env, encoding: 'utf8' });
+  const paatos = (sanat, ...muut) => kirjaa('paatos', 'kamera', '--klo', '11.00', '--pvm', '22.11.2026', '--kuka', 'PT', sanat, ...muut);
+  const loki = join(T, 'docs/raamattu/paatokset/2026-11/22.md');
+  const hylatty = (r, salaisuus) => {
+    assert.equal(r.status, 2, r.stdout + r.stderr);
+    assert.match(r.stderr, /HYLÄTTY: .*sähköpostiosoite/);
+    assert.ok(!(r.stdout + r.stderr).includes(salaisuus), 'osoitetta ei tulosteta');
+  };
+  hylatty(paatos('vaihda tilille keksitty.nimi@example.com nyt'), 'keksitty.nimi');
+  hylatty(paatos('vaihda tili', '--toimeenpano', 'tili keksitty%40example.com'), 'keksitty');
+  hylatty(paatos('vaihda tilille päivi.äijälä@esimerkki.fi.'), 'päivi');
+  hylatty(kirjaa('uusi-aihe', 'koe', 'Koe', '--perustelu', 'kysy: Keksitty@Example.COM'), 'Keksitty');
+  const kortti = join(T, 'kortti.md');
+  writeFileSync(kortti, '# kamera · vastuu PK · tarkistettu 12.11.2026\nTAVOITE: kysy keksitty@example.com\n');
+  const k = kirjaa('kortti', 'kamera', kortti);
+  hylatty(k, 'keksitty'); assert.match(k.stderr, /rivi 2/);
+  hylatty(kirjaa('pelissa', kortti), 'keksitty');
+  assert.ok(!existsSync(loki), 'mitään ei kirjattu');
+  const ok = paatos('vaihda tilille vvi-tili, kuva@2x.png ja klo 11 @ Pariisi');
+  assert.equal(ok.status, 0, ok.stdout + ok.stderr);
+  assert.match(readFileSync(loki, 'utf8'), /vvi-tili, kuva@2x\.png/);
+  assert.notEqual(kirjaa('hae', 'keksitty@example.com').status, 2);   // lukeva haku ei hylkää
+});
+
+test('peilin suodin: tilin osoite lyhyeksi nimeksi, tuntematon osoite pysäyttää', async () => {
+  const { mkdtempSync, writeFileSync, readFileSync, existsSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const { join } = await import('node:path');
+  const T = mkdtempSync(join(tmpdir(), 'peili-osoite-'));
+  const kirja = join(T, 'kirja.md'), lahde = join(T, 'lahde.md');
+  writeFileSync(kirja, '## Tilien lyhyet nimet\n\n| Lyhyt nimi | Osoite | Org |\n|---|---|---|\n| koetili | keksitty@koe.fi | abc |\n');
+  const aja = (teksti, tulos, OSOITEKIRJA = kirja) => { writeFileSync(lahde, teksti);
+    return spawnSync('python3', ['-I', 'tools/tyotavat/osoitteet-nimiksi.py', lahde, join(T, tulos)], { env: { ...process.env, OSOITEKIRJA }, encoding: 'utf8' }); };
+  assert.equal(aja('tili Keksitty@koe.fi. ja keksitty%40koe.fi; keksitty@koe.fi-tilille; noreply@anthropic.com, a@2x.png\n', 'a').status, 0);
+  assert.equal(readFileSync(join(T, 'a'), 'utf8'), 'tili koetili. ja koetili; koetilille; noreply@anthropic.com, a@2x.png\n');
+  for (const [teksti, tulos, kirjaPolku] of [['yksi\nmuu.keksitty@koe.fi\n', 'b', kirja], ['yksi\nkeksitty@koe.fi\n', 'c', join(T, 'ei-ole.md')]]) {
+    const r = aja(teksti, tulos, kirjaPolku);
+    assert.equal(r.status, 1); assert.match(r.stderr, /OSOITE-EPÄILY, ei kopioitu: .* rivit 2/);
+    assert.ok(!r.stderr.includes('keksitty@')); assert.ok(!existsSync(join(T, tulos)));
+  }
+});

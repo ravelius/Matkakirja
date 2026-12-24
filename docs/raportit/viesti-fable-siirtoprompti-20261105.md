@@ -1,6 +1,6 @@
 # Siirtoprompti tilinvaihtoon (PÄÄTOIMITTAJA 5.11.2026 klo 17.10; omistaja 17.05 ja 17.06)
 
-Vanha tili: sami.reivinen@vvi.fi (org ddaee6a2), viikko 96 % klo 17.03. UUSI TILI: päätili (org f04011ee, raja 92 %, omistaja 17.06).
+Vanha tili: reivinen-tili (org ddaee6a2), viikko 96 % klo 17.03. UUSI TILI: päätili (org f04011ee, raja 92 %, omistaja 17.06).
 Tilin taulu Rq5ajPU4SraE2XKd7BYAix (scratchpad/asemataulu/osoitteet.md: read + publish samaan osoitteeseen).
 Käytännön lista: docs/tilinvaihto.md kohdat 0.0–8 (kotikansiot 1.5, OHJEIDEN KOE 8); VOIMASSA OLEVA ARVO voittaa.
 

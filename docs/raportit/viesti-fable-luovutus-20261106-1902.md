@@ -1,4 +1,4 @@
-# PT:n luovutus 6.11.2026 klo 19.02 (uusi tili vvi@vvi.fi; konteksti 30 %)
+# PT:n luovutus 6.11.2026 klo 19.02 (uusi tili vvi-tili; konteksti 30 %)
 
 Korvaa -1830:n AUKI-listan; sen OPIT, OMISTAJAN PÄÄTÖKSET ja JUNARUNKO -1458 voimassa. Id:t osoitekirjassa. Taulu Qo5w6Wk4JSYRwYbyf2fJrm.
 
@@ -7,7 +7,7 @@ Korvaa -1830:n AUKI-listan; sen OPIT, OMISTAJAN PÄÄTÖKSET ja JUNARUNKO -1458 
 - Tilinvaihto valmis: tilinvaihto-valmis.mjs paluu 0, ohjeiden koe 10/10 uusinnassa, rivi KK:lle lähetetty. Ei toistoa.
 
 ## OMISTAJAN PÄÄTÖKSET 18.49 (lokissa, PR 6384)
-- vvi@vvi.fi raja 99 %: rivi, ei keventämistä.
+- vvi-tili raja 99 %: rivi, ei keventämistä.
 - Eiffelin reuna (ajo 28) Kelpaa: hyväksytty, mutta lähtee vasta, kun Eiffel ja Pariisin mallit menevät runkoon 603d4213a (rungossa ei Eiffeliä). KS 0ab14d552, haara karttaseppa/nahtavyydet-219; Y:ssä 1ab552a69. KK:n viestin sha 33ea85e3b oli NUI:n mittausrivi "ei junaan": jätetään pois, kun Y kootaan junaan.
 - Maalattu taivas #2178 Kokeillaan: väliversio pelikokeeseen, KK sopii muodon ja tilaa Codexilta koko kierroksen. VS 38ab4d14d (linssiseppa2/maalattu-taivas, koe, ei junaan), varjostin ajamatta.
 

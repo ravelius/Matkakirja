@@ -33,5 +33,5 @@ Vahdit Monitorilla 30 min: /Users/Shared/Claude/hooks/codex-posti-vahti.sh ja od
 - JU: nollaus kun lisäys pushattu (aloitusviestissä yhdistelmä + junakuittaukset).
 
 ## TILI
-- vvi@vvi.fi viikko 89 % (13.13), ~1,6 %/h → 99 % ~19–20. Koodaustili: 99 %:ssa yksi rivi omistajalle (KK), ei keventämistä.
-  Ehdokkaat: päätili (nollautui 2.11.) tai sami.reivinen@vvi.fi; omistaja valitsee. Ohje docs/tilinvaihto.md.
+- vvi-tili viikko 89 % (13.13), ~1,6 %/h → 99 % ~19–20. Koodaustili: 99 %:ssa yksi rivi omistajalle (KK), ei keventämistä.
+  Ehdokkaat: päätili (nollautui 2.11.) tai reivinen-tili; omistaja valitsee. Ohje docs/tilinvaihto.md.

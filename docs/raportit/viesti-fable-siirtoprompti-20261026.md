@@ -1,6 +1,6 @@
 # Siirtoprompti tilinvaihtoon (PÄÄTOIMITTAJA 26.10.2026 klo 16.1x; omistaja 16.05: "tee siirtoprompti toiselle tilille. osaako uusi tili nyt paremmin aloittaa ja lukea ohjeet heti aluksi?")
 
-Vanha tili: vvi@vvi.fi (koodaustili), viikko 96 %, nollautuu to 30.10. klo 07; sen taulu Qo5w6Wk4JSYRwYbyf2fJrm.
+Vanha tili: vvi-tili (koodaustili), viikko 96 %, nollautuu to 30.10. klo 07; sen taulu Qo5w6Wk4JSYRwYbyf2fJrm.
 UUSI TILI: omistajan valitsema. Uusi PT katsoo
 tilin rivin ja taulun scratchpad/asemataulu/osoitteet.md:stä (Artifact list: jos tilillä on jo taulu, read + publish samaan osoitteeseen).
 Käytännön lista: docs/tilinvaihto.md kohdat 0.0–8 (UUSI kohta 1.5 kotikansiot ja kohdan 8 OHJEIDEN KOE); VOIMASSA OLEVA ARVO voittaa.

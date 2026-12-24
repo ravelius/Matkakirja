@@ -3,7 +3,8 @@
 # Järjestys: projekti (tyhjä) → Access-sovellus → tarkistus 302 → vasta sitten sisältö (aanisivu-julkaise.zsh).
 set -eu
 source ~/.zshrc >/dev/null 2>&1
-P=${1:-matkakirja-aanet}; EMAIL=samireivinen@gmail.com
+P=${1:-matkakirja-aanet}; EMAIL=$(awk -F' *[|] *' '$2=="päätili"{print $3; exit}' /Users/Shared/Claude/osoitekirja.md)   # osoite vain osoitekirjassa (P-261224-25)
+[[ $EMAIL == *@*.* ]] || { echo "VIRHE: päätilin osoite puuttuu osoitekirjasta"; exit 1 }
 A=https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID
 H=(-H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json")
 r=$(curl -s "${H[@]}" "$A/pages/projects/$P")

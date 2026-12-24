@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 23.10.2026 klo 12.45 (konteksti 29 %; tili vvi@vvi.fi, viikko 3 %)
+# Päätoimittajan luovutus 23.10.2026 klo 12.45 (konteksti 29 %; tili vvi-tili, viikko 3 %)
 
 Id:t: /Users/Shared/Claude/osoitekirja.md (päivitetty 23.10.). PT local_5df52e10. Edellinen luovutus -20261021-2210.
 Postiworktree: /Users/Shared/Claude/wt/fable-posti-0945 (push "${C}:refs/heads/claude/postilaatikko"). Omistaja matkalla ma 26.10. asti.

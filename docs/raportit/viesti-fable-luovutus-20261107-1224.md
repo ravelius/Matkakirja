@@ -1,4 +1,4 @@
-# PT:n luovutus 7.11.2026 klo 12.24 (tili vvi@vvi.fi; konteksti 30 %, pehmeä raja)
+# PT:n luovutus 7.11.2026 klo 12.24 (tili vvi-tili; konteksti 30 %, pehmeä raja)
 
 Korvaa -1137:n JUNA- ja AJOSSA-kohdat; -1104:n ja -1012:n OPIT, -0855:n ULKOISEN EHDOT ja ALOITUKSESSA voimassa. Id:t osoitekirjassa. Taulu Qo5w6Wk4JSYRwYbyf2fJrm. Loki: worktree /Users/Shared/Claude/wt/pt-loki-20261107-1049 (switch -c uusi origin/main; node tools/raamattu-kirjaa.mjs); pelkän lokin PR:lle ei ajeta tarkistuksia, tarkista gh pr diff --name-only ja yhdistä. Monitorit: hooks/odottajat-vahti.py, hooks/codex-posti-vahti.sh, levy alle 20 Gi (30 min, viritä uudelleen).
 Proton commitit: git -C /Users/Shared/Claude/wt/proto-karttaseppa-vahdit, remote natiivi-backup; eivät näy tämän checkoutin origin:ssa.

@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 24.10.2026 klo 01.35 (konteksti 30 %; tili vvi@vvi.fi)
+# Päätoimittajan luovutus 24.10.2026 klo 01.35 (konteksti 30 %; tili vvi-tili)
 
 Id:t: /Users/Shared/Claude/osoitekirja.md. PT local_5df52e10. Edellinen luovutus -20261023-1745 (lue vain tämä).
 Viestit: mcp__ccd_session_mgmt__send_message session id:llä. Asemataulu: Matkakirja-fable/scratchpad/asemataulu/data/talo/{junat,tyolista}.json

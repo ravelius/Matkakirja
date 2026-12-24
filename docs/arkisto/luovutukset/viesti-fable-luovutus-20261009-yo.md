@@ -7,7 +7,7 @@ Raamattu + loki tältä illalta: ccf439054 (haara fable-raamattu-ilta4, PR rauha
 
 ## 1. Omistajan päätökset ja toimet
 - **21.58 kortti "Kyllä (suositus)": MUISTIAJO ENNEN TESTFLIGHTIÄ** – muistia lisäävä juna → Release-laitekäännös iPad Pro 13:lla (00008103) Pariisissa muistilokilla ennen VIE:tä; jetsam tai < 0,5 Gt vapaata pysäyttää junan (Raamattu KEHITYSTAHTI). Julkaisija ja Natiiviseppä tietävät.
-- **Pilvikrediitti**: omistajan kuvakaappaus 21.2x: sovelluksen tilin krediitti 250 $ / 250 $ käyttämättä (vanhenee 5.11.). Komentorivi on toisella tilillä (sami.reivinen@vvi.fi, org ddaee6a2…), jonka krediitti loppui 7.10.; sovelluksen tili on org 70b052cc… (env CLAUDE_CODE_ORGANIZATION_UUID).
+- **Pilvikrediitti**: omistajan kuvakaappaus 21.2x: sovelluksen tilin krediitti 250 $ / 250 $ käyttämättä (vanhenee 5.11.). Komentorivi on toisella tilillä (reivinen-tili, org ddaee6a2…), jonka krediitti loppui 7.10.; sovelluksen tili on org 70b052cc… (env CLAUDE_CODE_ORGANIZATION_UUID).
 - **OMISTAJAN TOIMET KONEELLA (pyydä, kun hän on koneella; ei puhelimella)**: 1) `claude auth login` → tarkista `claude auth status` orgId = 70b052cc… → jatka Pulu tämän tilin krediitillä; 2) Freesound-OAuth: käynnistä vahti `node /Users/Shared/Claude/proto-3d/tyokalut/pelikoodari-ajot/freesound-oauth.mjs` (avaimet ~/.zshrc), anna linkki (`--linkki`), omistaja kirjoittaa koodin ITSE tiedostoon ~/.freesound-koodi 10 min sisällä (PT ei käsittele koodia); Pelikoodarin lataaja (pid 1255) odottaa tokenia ja hakee 39 originaalia.
 - Omistaja kysyi 20.2x "Uskotko että Notre damesta tulee vielä hyvä?" → vastattu: kyllä, kun muoto korjataan; tehty (kohta 4).
 

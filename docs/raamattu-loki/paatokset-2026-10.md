@@ -1,8 +1,8 @@
 Päätösloki 2026-10. Uusi kohta lisätään loppuun komennolla `node tools/raamattu-kirjaa.mjs "<OTSIKKO>" "<teksti>"`; haku: `node tools/loki-hae.mjs <hakusana>`.
 
-## TILINVAIHTO: KOODAUSTILI SAMI@VALOKUVAAMOKLIK.FI (15.10.2026 klo 12.32)
+## TILINVAIHTO: KOODAUSTILI KLIK-TILI (15.10.2026 klo 12.32)
 
-Omistaja vaihtoi tilin 15.10.2026 klo 12.0x (VVI-tilin viikko 97 %; omistaja 11.52: "tehdään tilinvaihto heti sen jälkeen jos se on järkevää sinun mielestä"). Uusi tili sami@valokuvaamoklik.fi, Max; viikko nollautuu perjantaisin klo 08.00. Viikkoraja omistajan kortilla klo 12.16 (Keskustelukanava): "99 %, vain koodausta (Suositus)" eli koodaustili: Postivahti hälyttää 96 % ja 99 %, 99 %:ssa yksi rivi omistajalle. Asemataulu https://claude.ai/artifact/Qo5w6Wk4JSYRwYbyf2fJrm. Sessiot: KESKUSTELUKANAVA luotiin ensimmäisenä omistajan pyynnöstä (local_dfa7296a, Opus max); omistaja antoi luvan vaihtaa sen id:n tiedostoihin ~/.claude/CLAUDE.md ja aloitus.md. Tilin 12 vanhaa roolisessiota tyhjennettiin ja käynnistettiin luovutuksista; Äänittäjä ja Asemataulu luotiin start_session + detach_session -kaavalla ilman GUI-ohjausta. Kaikki id:t osoitekirjassa.
+Omistaja vaihtoi tilin 15.10.2026 klo 12.0x (VVI-tilin viikko 97 %; omistaja 11.52: "tehdään tilinvaihto heti sen jälkeen jos se on järkevää sinun mielestä"). Uusi tili klik-tili, Max; viikko nollautuu perjantaisin klo 08.00. Viikkoraja omistajan kortilla klo 12.16 (Keskustelukanava): "99 %, vain koodausta (Suositus)" eli koodaustili: Postivahti hälyttää 96 % ja 99 %, 99 %:ssa yksi rivi omistajalle. Asemataulu https://claude.ai/artifact/Qo5w6Wk4JSYRwYbyf2fJrm. Sessiot: KESKUSTELUKANAVA luotiin ensimmäisenä omistajan pyynnöstä (local_dfa7296a, Opus max); omistaja antoi luvan vaihtaa sen id:n tiedostoihin ~/.claude/CLAUDE.md ja aloitus.md. Tilin 12 vanhaa roolisessiota tyhjennettiin ja käynnistettiin luovutuksista; Äänittäjä ja Asemataulu luotiin start_session + detach_session -kaavalla ilman GUI-ohjausta. Kaikki id:t osoitekirjassa.
 
 ## OMISTAJAN LINJAUKSET 15.10.2026 (PT:N LUOVUTUKSEN KOHTA 2) (15.10.2026 klo 12.32)
 
@@ -21,9 +21,9 @@ Codex välitti postilaatikkoon (63c2dc8d1) omistajan sanat Pekingin mallinnus-ch
 
 Omistaja 15.10.2026 klo 12.27 (Keskustelukanava), sanatarkasti: "tuota ulkoista asemataulua ei tarvita, asemataulu avataan aina vain suoraan tähän keskustelun yhteyteen. avaa se nyt". Työtapa: KK avaa taulun omaan sivupaneeliinsa (Artifact read + muuttamaton julkaisu samaan osoitteeseen) luonnin ja jokaisen nollauksen jälkeen; ei Chrome-ikkunaa eikä ehdotuksia siitä. Päivitetty docs/tilinvaihto.md ja docs/aloitusviestit/keskustelukanava.md.
 
-## KORJAUS: TILINVAIHDON TILI ON VVI@VVI.FI (15.10.2026 klo 13.55)
+## KORJAUS: TILINVAIHDON TILI ON VVI-TILI (15.10.2026 klo 13.55)
 
-Kohdan TILINVAIHTO: KOODAUSTILI SAMI@VALOKUVAAMOKLIK.FI (15.10.2026 klo 12.32) tili oli väärin: sovelluksen tili on vvi@vvi.fi (accountUuid c01e5d1e, org b408744a "vvi@vvi.fi's Organization"); sami@valokuvaamoklik.fi oli vain komentorivin vanha kirjautuminen. Omistaja kirjautui komentoriville samalle tilille 15.10. klo 13.5x (KK tarkisti). Viikkoraja 99 % ennallaan.
+Kohdan TILINVAIHTO: KOODAUSTILI KLIK-TILI (15.10.2026 klo 12.32) tili oli väärin: sovelluksen tili on vvi-tili (accountUuid c01e5d1e, org b408744a "vvi-tili's Organization"); klik-tili oli vain komentorivin vanha kirjautuminen. Omistaja kirjautui komentoriville samalle tilille 15.10. klo 13.5x (KK tarkisti). Viikkoraja 99 % ennallaan.
 
 ## OMISTAJAN PÄÄTÖS: VIIKKORAJAKYSELY VAIN TILINVAIHDOSSA (15.10.2026 klo 13.55)
 
@@ -2328,13 +2328,13 @@ ammattikirjastoista (Soundly, Sonniss). Perutaanko lupa, jotta kuumailmapallonki
 
 Omistaja (KK:n välittämä): "saat käyttää 80% asti viikkolimitin. pysähdy sen jälkeen. perjantai aamuna aukeaa toisen tilin limit. mutta tarvitsen coworkin puolella loput 20%". Toteutus: Raamattu 12.21 tämän viikon poikkeus; Postivahti välittää kaikille, 78 % luovutus, 80 % pysäytys; ei uusia isoja eriä eikä agentteja.
 
-## TILINVAIHTO 23.10.2026 (vvi@vvi.fi) (23.10.2026 klo 11.27)
+## TILINVAIHTO 23.10.2026 (vvi-tili) (23.10.2026 klo 11.27)
 
-PT local_5df52e10 23.10. klo 11.2x–11.5x: tili vvi@vvi.fi (koodaustili, raja 99 %, viikko nollautuu pe 7.59). Uudet sessiot KK + 10 roolia (Postivahti, Asemataulu, Natiiviseppä, Pelikoodari, Lavastaja, Valoseppä, Natiivi-UI, Äänittäjä, Julkaisija, Laitetestaaja); levossa Linssiseppä, Karttaseppä, Projektiseppä, Työkaluseppä, Sisältökirjuri (id:t vanhalla tilillä). Taulu Qo5w6Wk4JSYRwYbyf2fJrm. Studiojaon puuttuvat osat jaettu: A taide Valoseppä, B 3D ja kuvat + C museo ja 3D-maamerkki Lavastaja, B koodi + C historiapeli ja minipeli Pelikoodari, B julkaisu Julkaisija + Natiiviseppä.
+PT local_5df52e10 23.10. klo 11.2x–11.5x: tili vvi-tili (koodaustili, raja 99 %, viikko nollautuu pe 7.59). Uudet sessiot KK + 10 roolia (Postivahti, Asemataulu, Natiiviseppä, Pelikoodari, Lavastaja, Valoseppä, Natiivi-UI, Äänittäjä, Julkaisija, Laitetestaaja); levossa Linssiseppä, Karttaseppä, Projektiseppä, Työkaluseppä, Sisältökirjuri (id:t vanhalla tilillä). Taulu Qo5w6Wk4JSYRwYbyf2fJrm. Studiojaon puuttuvat osat jaettu: A taide Valoseppä, B 3D ja kuvat + C museo ja 3D-maamerkki Lavastaja, B koodi + C historiapeli ja minipeli Pelikoodari, B julkaisu Julkaisija + Natiiviseppä.
 
-## VIIKKORAJA vvi@vvi.fi 99 % (omistaja 23.10. klo 11.28) (23.10.2026 klo 11.30)
+## VIIKKORAJA vvi-tili 99 % (omistaja 23.10. klo 11.28) (23.10.2026 klo 11.30)
 
-Omistajan kortti KK:ssa 11.28: "Saako uutta tiliä käyttää koko viikon kiintiön loppuun asti?" → "Kyllä, loppuun asti (Suositus)". Tilin vvi@vvi.fi raja tällä viikolla 99 % (koodaustilin VOIMASSA OLEVA ARVO). Samalla 11.28 omistaja salli KK-id:n vaihdon koneen yhteiseen CLAUDE.md:hen (KK teki 11.29: local_6088bfc8).
+Omistajan kortti KK:ssa 11.28: "Saako uutta tiliä käyttää koko viikon kiintiön loppuun asti?" → "Kyllä, loppuun asti (Suositus)". Tilin vvi-tili raja tällä viikolla 99 % (koodaustilin VOIMASSA OLEVA ARVO). Samalla 11.28 omistaja salli KK-id:n vaihdon koneen yhteiseen CLAUDE.md:hen (KK teki 11.29: local_6088bfc8).
 
 ## VASTAUS AINA KORTILLA (omistaja 23.10. klo 11.34) (23.10.2026 klo 11.34)
 
@@ -2662,7 +2662,7 @@ Pyyntö sanatarkasti: "rautatiet näkyvät liian voimakkaasti ja ilmeisesti usea
 
 ## TILINVAIHTO 26.10.2026 klo 16.3x (26.10.2026 klo 16.32)
 
-Tilinvaihto tilille sami.reivinen@vvi.fi (org ddaee6a2). PT local_8d8ebf72, KK local_d5f31591, 10 roolia uusina sessioina (id:t osoitekirjassa); levossa olevat roolit tämän tilin vanhoihin sessioihin. Taulu R6VQFTUNq629zSzah719Uy. Kotikansiot mainiin (posti oma haara, siirtoseppä ohitettu). Ohjeiden koe 10/10, tilinvaihto-valmis.mjs 0. OPPI: paivita-kotikansiot.sh --ohita ottaa pilkkulistan (--ohita a,b), toistettu lippu ohittaa vain viimeisen.
+Tilinvaihto tilille reivinen-tili (org ddaee6a2). PT local_8d8ebf72, KK local_d5f31591, 10 roolia uusina sessioina (id:t osoitekirjassa); levossa olevat roolit tämän tilin vanhoihin sessioihin. Taulu R6VQFTUNq629zSzah719Uy. Kotikansiot mainiin (posti oma haara, siirtoseppä ohitettu). Ohjeiden koe 10/10, tilinvaihto-valmis.mjs 0. OPPI: paivita-kotikansiot.sh --ohita ottaa pilkkulistan (--ohita a,b), toistettu lippu ohittaa vain viimeisen.
 
 ## KOMENTORIVIN KIRJAUTUMINEN POIS TILINVAIHDOSTA (omistaja 26.10.2026 klo 16.41) (26.10.2026 klo 16.41)
 
@@ -3183,7 +3183,7 @@ Kortti KK:ssa: 'Kelpaavatko viisi uutta muistokuvaa?' → 'Kelpaavat (suositus)'
 
 ## TILINVAIHTO PYYDETTY (omistaja 29.10. klo 12.53) (29.10.2026 klo 12.56)
 
-Omistaja KK:ssa: 'tee siirtoprompti toiselle tilille'. Vanha tili sami.reivinen@vvi.fi (org ddaee6a2), viikko 97 %, nollautuu 2.11. klo 03. Siirtoprompti docs/raportit/viesti-fable-siirtoprompti-20261029.md (PT 12.55); uusi tili omistajan valitsema, rivi osoitteet.md:hen uuden PT:n toimesta.
+Omistaja KK:ssa: 'tee siirtoprompti toiselle tilille'. Vanha tili reivinen-tili (org ddaee6a2), viikko 97 %, nollautuu 2.11. klo 03. Siirtoprompti docs/raportit/viesti-fable-siirtoprompti-20261029.md (PT 12.55); uusi tili omistajan valitsema, rivi osoitteet.md:hen uuden PT:n toimesta.
 
 ## TILINVAIHTO 29.10.2026 klo 13.xx (29.10.2026 klo 13.06)
 
@@ -3391,7 +3391,7 @@ Omistaja (KK:n kortti, sanatarkasti): 'Tehdäänkö kontekstivahdille rivi, jonk
 
 ## TILINVAIHTO 31.10.2026 klo 22.3x (31.10.2026 klo 22.36)
 
-Päätililtä (org f04011ee, viikko 91 %) tilille org b408744a (tili c01e5d1e, vvi@vvi.fi). Vanhan tilin sessiot eivät näy tällä tilillä, joten nollaus samoina sessioina ei ollut mahdollinen: luotiin uudet KK (local_37f7c945), JU, NS, KS, VS, PK, NUI, LAV, Postivahti ja Asemataulu; PT local_5df52e10. Levossa olevat roolit merkitty osoitekirjaan ilman sessiota. Asemataulu: Qo5w6Wk4JSYRwYbyf2fJrm (tämän tilin vanha taulu päivitetty). Luovutus-PR:t 5750–5757 yhdistetty, kotikansiot mainiin (ohitettu posti, siirtoseppa, aanittaja, laitetestaaja).
+Päätililtä (org f04011ee, viikko 91 %) tilille org b408744a (tili c01e5d1e, vvi-tili). Vanhan tilin sessiot eivät näy tällä tilillä, joten nollaus samoina sessioina ei ollut mahdollinen: luotiin uudet KK (local_37f7c945), JU, NS, KS, VS, PK, NUI, LAV, Postivahti ja Asemataulu; PT local_5df52e10. Levossa olevat roolit merkitty osoitekirjaan ilman sessiota. Asemataulu: Qo5w6Wk4JSYRwYbyf2fJrm (tämän tilin vanha taulu päivitetty). Luovutus-PR:t 5750–5757 yhdistetty, kotikansiot mainiin (ohitettu posti, siirtoseppa, aanittaja, laitetestaaja).
 
 ## ASEMATAULU: EI 5 MIN PÄIVITYSTÄ ILMAN BOOSTIA (31.10.2026 klo 22.51)
 

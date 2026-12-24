@@ -1,9 +1,9 @@
 # Siirtoprompti tilinvaihtoon (KESKUSTELUKANAVA 26.11.2026 klo 22.11)
 
-OMISTAJAN PYYNTÖ 26.11. klo 22.10 (sanatarkasti): "Tee siirto prompti valmiiksi vvi@vvi.fl" (KK:n tulkinta: tili vvi@vvi.fi; aiemmat siirrot samalle tilille 6.11. ja 13.11., docs/raportit/viesti-fable-siirtoprompti-20261113.md).
+OMISTAJAN PYYNTÖ 26.11. klo 22.10 (sanatarkasti): "Tee siirto prompti valmiiksi vvi-tili" (KK:n tulkinta: tili vvi-tili; aiemmat siirrot samalle tilille 6.11. ja 13.11., docs/raportit/viesti-fable-siirtoprompti-20261113.md).
 Vanha tili: PÄÄTILI (org f04011ee), viikko 92 % / Fable 40 % klo 22.11 (KK luki get_usagen), nollautuu 30.11. klo 09.00. Päätilin raja 92 % on täynnä.
-UUSI TILI: vvi@vvi.fi (org b408744a, koodaustili; käytetään loppuun, rivi omistajalle vain 99 %:ssa). Nollautumisaikaa ei ole kirjattu → uusi PT lukee get_usagen heti ja kertoo lukeman KK:lle.
-KK:n id tilillä vvi@vvi.fi: local_37f7c945-e1a0-4638-90b8-93c389a36fbe (~/.claude/CLAUDE.md).
+UUSI TILI: vvi-tili (org b408744a, koodaustili; käytetään loppuun, rivi omistajalle vain 99 %:ssa). Nollautumisaikaa ei ole kirjattu → uusi PT lukee get_usagen heti ja kertoo lukeman KK:lle.
+KK:n id tilillä vvi-tili: local_37f7c945-e1a0-4638-90b8-93c389a36fbe (~/.claude/CLAUDE.md).
 Menettely: docs/tilinvaihto.md 0.0–8; VOIMASSA OLEVA ARVO voittaa. Säännöt: `node tools/kirjaa.mjs lue tilit-ja-kiintio`.
 
 ## 0. Omistajalle
@@ -11,7 +11,7 @@ Vaihda tili, avaa istunto kansiossa /Users/Shared/Claude/Matkakirja-fable (Opus 
 
 ## 1. Viesti uuteen sessioon
 
-> Olet PÄÄTOIMITTAJA (Opus, medium), Matkakirjan päätoimittaja; tili vaihtui juuri tilille vvi@vvi.fi (org b408744a). Nimeä sessio "PÄÄTOIMITTAJA (Opus, medium)". Checkout /Users/Shared/Claude/Matkakirja-fable. Aja git fetch origin. ENNEN MUUTA lue CLAUDE.md, docs/raamattu/A-peli.md, B-linjaukset.md, C-talo.md, tiedosto docs/raportit/viesti-fable-siirtoprompti-20261126.md KOKONAAN, PT:n uusin luovutus KOKONAAN (`ls -t /Users/Shared/Claude/luovutukset/paatoimittaja-* | head -1`) ja docs/tilinvaihto.md (0.0–8). Kortit: `node tools/kirjaa.mjs lue tilit-ja-kiintio` ja `lue nollaus-ja-luovutus`. Sitten get_usage: viikkolukema ja tili KK:lle heti. Etäyhteys vain KK:lle.
+> Olet PÄÄTOIMITTAJA (Opus, medium), Matkakirjan päätoimittaja; tili vaihtui juuri tilille vvi-tili (org b408744a). Nimeä sessio "PÄÄTOIMITTAJA (Opus, medium)". Checkout /Users/Shared/Claude/Matkakirja-fable. Aja git fetch origin. ENNEN MUUTA lue CLAUDE.md, docs/raamattu/A-peli.md, B-linjaukset.md, C-talo.md, tiedosto docs/raportit/viesti-fable-siirtoprompti-20261126.md KOKONAAN, PT:n uusin luovutus KOKONAAN (`ls -t /Users/Shared/Claude/luovutukset/paatoimittaja-* | head -1`) ja docs/tilinvaihto.md (0.0–8). Kortit: `node tools/kirjaa.mjs lue tilit-ja-kiintio` ja `lue nollaus-ja-luovutus`. Sitten get_usage: viikkolukema ja tili KK:lle heti. Etäyhteys vain KK:lle.
 > KAIKKI TYÖ ON PYSÄYTETTY (OMISTAJAN PÄÄTÖS 26.11.2026 klo 07.04, P-261126-2: "Lopeta kaikki työ sen jälkeen"): tilinvaihto EI käynnistä työtä. Pystyyn vain PÄÄTOIMITTAJA, KESKUSTELUKANAVA ja Postivahti. Roolisessiot tyhjennetään ja nimetään, mutta niille EI lähetetä aloitusviestiä, tehtävää, Jatka-kehotusta eikä ajoa ennen kuin KK välittää rivin "OMISTAJAN PÄÄTÖS klo HH.MM: …", joka purkaa pysäytyksen. Ei iPad-kierrosta, ei yön tarkistusajoja, ei katsauskehotuksia.
 > SESSIOT ENSIN: tyhjennä tämän tilin roolisessiot send_messagella "lataa clear_session ja kutsu self" (list_events = 0): KESKUSTELUKANAVA ensin, sitten Postivahti ja muut osoitekirjan (/Users/Shared/Claude/osoitekirja.md) roolit. Puuttuvat luodaan vasta, kun pysäytys puretaan (tilinvaihto.md kohta 2), vanhat arkistoidaan kysymättä; id:t osoitekirjaan `node tools/tyotavat/paivita-idt.mjs … --kirjoita`. ~/.claude/CLAUDE.md tuntee KK:n id:t; jos KK:n id vaihtuu, omistaja lisää sen omalla viestillään.
 > Ajastukset (tilinvaihto.md 0.5) tarkistetaan ja puuttuvat luodaan: ne ovat ylläpitoa (levyn siivous, kuntotarkastus, asennussivun kunto); niiden huomioista ei aloiteta työtä pysäytyksen aikana.

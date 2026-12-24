@@ -5,6 +5,9 @@ Nämä ohjeet ja skriptit ajetaan Macilla polusta, joka EI ole gitissä. Peili o
 kylmä sessio löytää ne. **Mac-polku on totuus**: sessiot lukevat ja ajavat aina Mac-polkua, eivät peiliä. Jos Mac-tiedosto
 on kadonnut (uusi kone), se palautetaan peilistä: `cp tools/tyotavat/<tiedosto> <alkuperäinen polku>`.
 
+Osoitteet: peili.sh vaihtaa tilien sähköpostiosoitteet lyhyiksi nimiksi (osoitteet-nimiksi.py, vastaavuus vain Macin osoitekirjassa; P-261224-25).
+Kuvaajien osoitteet: nähtävyyksien rivit (kirjasto-rivit.tsv, aineet-rivit.tsv) kirjastoon vain tekijat-ilman-osoitetta.py:n läpi; tekijän tunnus ja kuvan numero jäävät.
+
 Avaintarkistus 14.10.2026: `grep -i -E 'key|token|secret|password|sk-'` – osumat olivat vain sanoja (tokenien laskenta,
 `sorted(key=…)`), ei avaimia. Avaimia ei koskaan tänne (ks. Raamattu, MAC STUDIO … MISSÄ AVAIMET OVAT).
 

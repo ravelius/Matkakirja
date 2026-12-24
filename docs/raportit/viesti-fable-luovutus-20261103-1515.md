@@ -42,4 +42,4 @@ Vahdit Monitorilla 30 min: /Users/Shared/Claude/hooks/codex-posti-vahti.sh ja od
 - Levy: JU siirsi isot videot T7:lle, PK karsi _tyo 15 → 1 Gt; 40 Gi vapaana 14.0x.
 
 ## TILI
-- vvi@vvi.fi viikko oli 89 % 13.13 (~1,6 %/h) → 99 % ~19–20. 99 %:ssa yksi rivi omistajalle KK:n kautta (docs/tilinvaihto.md).
+- vvi-tili viikko oli 89 % 13.13 (~1,6 %/h) → 99 % ~19–20. 99 %:ssa yksi rivi omistajalle KK:n kautta (docs/tilinvaihto.md).

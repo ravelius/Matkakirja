@@ -64,7 +64,7 @@ Git: tiedostot ovat toisen käyttäjän omistamia, joten git tarvitsee
 luvan, ja identiteetti asetetaan samaksi kuin ennen:
 
 ```bash
-git config --global --add safe.directory '*' && git config --global user.name "Sami Reivinen" && git config --global user.email "samireivinen@SamiMacStudio2.localdomain"
+git config --global --add safe.directory '*' && git config --global user.name "Sami Reivinen" && git config --global user.email "<koneen oletusosoite>"
 ```
 
 Tarkistus:
@@ -179,7 +179,7 @@ Olet Fable, Matkakirjan päätoimittaja, ensimmäistä kertaa Macin käyttäjäs
 
 Pystytys, tässä järjestyksessä, jokainen askel tarkistettuna:
 1. Shell: lisää ~/.zshrc-tiedostoon Homebrew shellenv ja `source /Users/samireivinen/.matkakirja-avaimet.zsh` (jos avaintiedostoa ei ole tai sitä ei voi lukea, pysähdy ja kerro: omistaja ajaa ohjeen kohdan 2 vanhassa käyttäjässä). Tarkista `node --version` ja että env-muuttuja AMPARI on asetettu (älä tulosta avainten arvoja).
-2. Git: `git config --global --add safe.directory '*'`, user.name "Sami Reivinen", user.email "samireivinen@SamiMacStudio2.localdomain". Tarkista `git status -sb` kaikissa seitsemässä hakemistossa (Matkakirja-fable, -sonnet3, -opus, -opus2, -nostot, -sonnet, -raamattu) ja `git worktree prune` päärepossa.
+2. Git: `git config --global --add safe.directory '*'`, user.name "Sami Reivinen", user.email "<koneen oletusosoite>". Tarkista `git status -sb` kaikissa seitsemässä hakemistossa (Matkakirja-fable, -sonnet3, -opus, -opus2, -nostot, -sonnet, -raamattu) ja `git worktree prune` päärepossa.
 3. gh: aja `gh auth status`; jos ei kirjautunut, käynnistä `gh auth login -h github.com -p https -w`, näytä koodi omistajalle AskUserQuestion-kortilla ja odota; sitten `gh auth refresh -s workflow`.
 4. Clauden muisti: kopioi /Users/Shared/Matkakirja-yhteinen/claude-muisti/memory kansioon ~/.claude/projects/-Users-samireivinen-Matkakirja-fable/ (luo kansio).
 5. Playwright: `npx playwright install chromium` päärepossa; tarkista `node --test` -ajo yhdellä nopealla testitiedostolla.

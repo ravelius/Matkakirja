@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 29.10.2026 klo 07.25 (tili sami.reivinen@vvi.fi, PT local_8d8ebf72, konteksti 30 %)
+# Päätoimittajan luovutus 29.10.2026 klo 07.25 (tili reivinen-tili, PT local_8d8ebf72, konteksti 30 %)
 
 Id:t: /Users/Shared/Claude/osoitekirja.md. Edellinen -20261028-2123. Taulu: scratchpad/asemataulu/data/talo/*.json
 (.tmp + os.replace + copymode, ylätason `d['ts']` nykyhetkeen; apuskriptit scratchpadissa eivät säily → kirjoita uudet).

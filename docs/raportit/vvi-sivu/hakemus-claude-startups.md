@@ -1,14 +1,14 @@
 # Claude for Startups -hakemus (VVI, 7.10.2026)
 
 Ohjelma: https://claude.com/programs/startups. Ehdot: yritys perustettu viimeisen 5 vuoden aikana (VVI Oy noin 1,5 v,
-täyttää), Claude Console -tili yrityssähköpostilla, jonka verkkotunnus vastaa verkkosivua (vvi@vvi.fi ↔ vvi.fi),
+täyttää), Claude Console -tili yrityssähköpostilla, jonka verkkotunnus vastaa verkkosivua (vvi-tili ↔ vvi.fi),
 lyhyt kuvaus, Anthropicin käyttöehtojen noudattaminen. Rahoitusta ei vaadita. Edut: vuosi Claude Teamia (enintään
 5 Premium-paikkaa uudelle Team-käyttäjälle), 1 000 $ API-krediittiä (vanhenee 6 kk), korkeammat API-rajat, Applied
 AI -tiimin tapaamiset kahden viikon välein, kumppanietuja.
 
 ## Vaiheet
 
-1. Kirjaudu Claude Consoleen (platform.claude.com) osoitteella vvi@vvi.fi.
+1. Kirjaudu Claude Consoleen (platform.claude.com) osoitteella vvi-tili.
 2. Avaa hakulomake sivulta https://claude.com/programs/startups.
 3. Täytä kentät alla olevilla vastauksilla. Verkkosivuksi Matkakirja-alasivu (esim. https://vvi.fi/matkakirja), kun se on julki.
 4. Päätös tulee yleensä minuuteissa, tai käsin tarkistettaessa 2–3 arkipäivässä. Hyväksynnän jälkeen ota Team ja krediitit käyttöön Startups-portaalissa.

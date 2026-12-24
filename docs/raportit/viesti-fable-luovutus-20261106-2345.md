@@ -1,4 +1,4 @@
-# PT:n luovutus 6.11.2026 klo 23.45 (tili vvi@vvi.fi; konteksti 30 %)
+# PT:n luovutus 6.11.2026 klo 23.45 (tili vvi-tili; konteksti 30 %)
 
 Korvaa -2301:n AJOSSA-listan; sen OPIT, HUOM ja ALOITUKSESSA voimassa. Id:t osoitekirjassa. Taulu Qo5w6Wk4JSYRwYbyf2fJrm.
 

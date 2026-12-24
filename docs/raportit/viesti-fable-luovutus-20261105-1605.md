@@ -5,7 +5,7 @@ Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-11-05-klo-1259-1
 
 ## KIIRE: VIIKKOKÄYTTÖ
 - 93 % klo 15.58, tahti noin 2,3 %/h: 96 % noin 17.15, 99 % noin 18.30. Nollaus 9.11. klo 03.00.
-- 96 %:ssa valmistele tilinvaihto (docs/tilinvaihto.md). vvi@vvi.fi käytettävissä pe 6.11. 07.00 alkaen; tänään ainoa ehdokas päätili ja siihen KK:n kortti ennen 18.30. KK:lle kerrottu 15.58.
+- 96 %:ssa valmistele tilinvaihto (docs/tilinvaihto.md). vvi-tili käytettävissä pe 6.11. 07.00 alkaen; tänään ainoa ehdokas päätili ja siihen KK:n kortti ennen 18.30. KK:lle kerrottu 15.58.
 - 12.21: koodaustilillä 99 % = yksi rivi omistajalle, EI keventämistä eikä pysäytystä. Postivahti hälyttää 96 %:ssa. Tarkista, että Postivahti luki oikaisuni: 7.37 pätee ennallaan (ohjeeni "vain kovalla rajalla" peruttu).
 - Levy 106 Gi (129 Gi klo 12.56), T7 331 Gi. NS:n T7 → NAS osa 2:n poistolupaa ei ole tullut; tarkista NS:n luovutuksesta.
 

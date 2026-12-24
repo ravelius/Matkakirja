@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 27.10.2026 klo 11.45 (tili sami.reivinen@vvi.fi, PT local_8d8ebf72, konteksti 28 %)
+# Päätoimittajan luovutus 27.10.2026 klo 11.45 (tili reivinen-tili, PT local_8d8ebf72, konteksti 28 %)
 
 Id:t: /Users/Shared/Claude/osoitekirja.md (Äänittäjä local_726ba209 käytössä). Edellinen -20261026-2255.
 Taulu https://claude.ai/artifact/R6VQFTUNq629zSzah719Uy; paikallinen kopio scratchpad/asemataulu/data/talo. **ArtifactData

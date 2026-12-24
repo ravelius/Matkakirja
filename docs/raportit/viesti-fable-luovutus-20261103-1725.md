@@ -1,7 +1,7 @@
 # PT:n luovutus 3.11.2026 klo 17.25 (konteksti 30 %, pehmeä raja)
 
 Edellinen: viesti-fable-luovutus-20261103-1630.md. Osoitteet: /Users/Shared/Claude/osoitekirja.md (PT local_8d8ebf72, KK local_d5f31591).
-Tili sami.reivinen@vvi.fi (org ddaee6a2), viikko 2 %. Taulu https://claude.ai/artifact/R6VQFTUNq629zSzah719Uy.
+Tili reivinen-tili (org ddaee6a2), viikko 2 %. Taulu https://claude.ai/artifact/R6VQFTUNq629zSzah719Uy.
 Vahdit Monitorilla 30 min: `python3 -u /Users/Shared/Claude/hooks/odottajat-vahti.py | grep -E "ODOTTAA|TYHJÄKÄYNTI"` ja
 `bash /Users/Shared/Claude/hooks/codex-posti-vahti.sh`. `date` ennen aikaleimoja. Ei jonokierros-cronia.
 

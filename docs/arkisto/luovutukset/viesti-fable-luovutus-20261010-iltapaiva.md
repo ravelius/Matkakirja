@@ -7,7 +7,7 @@ mergen jälkeen `sh tools/uusi-worktree.sh --poista fable-raamattu-1010b`.
 OMISTAJA ON HEREILLÄ ja muokkaa Asemataulua aktiivisesti. Kysymykset aina korttina. Rutiinivuoron loppuun vain "–".
 
 ## 1. Tili ja sessiot
-- Tili: sovellus org f04011ee (samireivinen@gmail.com), viikko 17 % 15.2x, RAJA 99 % (omistaja kortilla 14.1x; Postivahdille kerrottu), nollautuu ma 12.10. klo 10.00.
+- Tili: sovellus org f04011ee (päätili), viikko 17 % 15.2x, RAJA 99 % (omistaja kortilla 14.1x; Postivahdille kerrottu), nollautuu ma 12.10. klo 10.00.
 - Komentorivi kirjattu samalle tilille 14.19 (claude auth status orgId f04011ee) → pilvikrediitti käytössä (omistaja 14.4x: "pilvikreditit eivät ole vielä alkaneet kulua").
 - 12 roolisessiota tyhjennetty ja aloitettu 14.1x. Id:t: Postivahti local_63227b57-d045-4b93-ab52-cddc04e3b90f, Julkaisija local_1325b8e8-c39c-49f0-9ba2-7cabd4f44629,
   Natiiviseppä local_04e2850b-d63c-481d-be73-c7d784a7cbcb, NUI local_e9fdc695-8421-4c14-a187-8881e73c835a, LS1 local_4b4b976c-42b6-4050-9232-dcd14ad3b2a4,

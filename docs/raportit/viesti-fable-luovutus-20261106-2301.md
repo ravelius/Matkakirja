@@ -1,4 +1,4 @@
-# PT:n luovutus 6.11.2026 klo 23.01 (tili vvi@vvi.fi; konteksti 31 %)
+# PT:n luovutus 6.11.2026 klo 23.01 (tili vvi-tili; konteksti 31 %)
 
 Korvaa -2208:n AJOSSA-listan; sen OPIT ja HUOM voimassa, samoin -2017:n, -1902:n ja -1830:n OPIT, OMISTAJAN PÄÄTÖKSET ja JUNARUNKO -1458. Id:t osoitekirjassa. Taulu Qo5w6Wk4JSYRwYbyf2fJrm.
 

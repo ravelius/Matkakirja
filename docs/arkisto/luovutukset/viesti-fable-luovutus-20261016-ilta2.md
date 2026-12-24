@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 16.10.2026 klo 18.4x (konteksti 29 %, juna 196 lähti; tili vvi@vvi.fi)
+# Päätoimittajan luovutus 16.10.2026 klo 18.4x (konteksti 29 %, juna 196 lähti; tili vvi-tili)
 
 PT local_5df52e10-10e4-4b72-9554-0049db300dfe, KK local_dfa7296a-d3d3-41ef-a2b1-dbc42a652589. Id:t /Users/Shared/Claude/osoitekirja.md. Asemataulu https://claude.ai/artifact/Qo5w6Wk4JSYRwYbyf2fJrm. Paikallinen talo/junat.json + tyolista.json: scratchpad/asemataulu/data/talo/ (ajan tasalla 18.46: rivi "Juna 197" avattu, "TF 196" Uutta-listana).
 

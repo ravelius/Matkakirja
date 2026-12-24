@@ -1,6 +1,6 @@
 # Päätoimittajan luovutus 13.10.2026 klo 00.5x (konteksti 66 % → oma nollaus; omistaja NUKKUU 22.58 alkaen, yövaltuutus)
 
-Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili samireivinen@gmail.com (Max, raja 99 %, viikko 23 %, nollautuu ma 19.10. 03.59). Edellinen: viesti-fable-luovutus-20261012-ilta3.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-12-klo-2156-0056.md. Muisti: fable-tila-20261012-yo, yovaltuutus-20261012.
+Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili päätili (Max, raja 99 %, viikko 23 %, nollautuu ma 19.10. 03.59). Edellinen: viesti-fable-luovutus-20261012-ilta3.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-12-klo-2156-0056.md. Muisti: fable-tila-20261012-yo, yovaltuutus-20261012.
 
 ## 0. YÖVALTUUTUS (omistaja 22.58: "Menen nukkumaan. Saat hyväksyä puolestani kuvat ja muut")
 - PT hyväksyy kuvat ja tekstit omistajan puolesta. EI: julkaisua (juna 186 vain omistajan pyynnöstä), uusia maksullisia generointeja yli olemassa olevien lupien, kuuntelua vaativia makuvalintoja (museon 3 sellokappaletta, kipin soittolista, jazz, porttikäytävän äänimaisema).

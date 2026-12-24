@@ -1,4 +1,4 @@
-# PT:n luovutus 7.11.2026 klo 06.52 (tili vvi@vvi.fi; konteksti 30 %)
+# PT:n luovutus 7.11.2026 klo 06.52 (tili vvi-tili; konteksti 30 %)
 
 Korvaa -0355:n AJOSSA-listan; -0355:n, -0222:n, -0034:n ja -2345:n OPIT, YÖN RAJAT ja ALOITUKSESSA voimassa. Id:t osoitekirjassa. Taulu Qo5w6Wk4JSYRwYbyf2fJrm. Tallenne /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-11-07-klo-0356-0649.md (rinnalla 0614-0641 on väärä: tallenna-keskustelu.py ilman uuid:tä poimi toisen session, anna session uuid).
 

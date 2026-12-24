@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 25.10.2026 klo 08.45 (konteksti 30 %; tili vvi@vvi.fi)
+# Päätoimittajan luovutus 25.10.2026 klo 08.45 (konteksti 30 %; tili vvi-tili)
 
 Id:t: /Users/Shared/Claude/osoitekirja.md. PT local_5df52e10. Edellinen -20261025-0640 (lue vain tämä).
 Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-25-klo-0642-0844.md

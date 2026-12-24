@@ -22,7 +22,7 @@ enemmän hehkua → uusi havainnekuva), 5 h -kiintiön taukoraja 98 %, WORKTREE-
   masterissa. Build 11 -SHA Natiivisepältä kun kamerareitti + 44 mukana; versio 1.0.11 (#3107, laskuri 10),
   -nographics, #3110, EI hakulistan vaihtoa (omistaja ajoi set-key-partition-list; 2RX77QMLHA:n poisto jäi).
 - Build 12: radiouudistus (mastot, hämärä, yövalot, linnut), paneelin pinnat leivottu (linssiseppa/radio-mastot ef6918a).
-- Tiimit: Developer = samireivinen@me.com RCD77XPB7M (kaikki käännökset ja TestFlight); F72JLS57C5 oli gmailin Personal
+- Tiimit: Developer = me-tili RCD77XPB7M (kaikki käännökset ja TestFlight); F72JLS57C5 oli gmailin Personal
   Team, poistettu koodista. Kehitys-App ID fi.matkakirja.peli.kehitys; iso iPad 00008103-001819421413401E asennettu.
 
 ## Kuvaputki (Codex, claude/postilaatikko)

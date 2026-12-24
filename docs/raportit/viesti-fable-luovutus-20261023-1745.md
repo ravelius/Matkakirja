@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 23.10.2026 klo 17.45 (konteksti 30 %; tili vvi@vvi.fi, viikko 12 %)
+# Päätoimittajan luovutus 23.10.2026 klo 17.45 (konteksti 30 %; tili vvi-tili, viikko 12 %)
 
 Id:t: /Users/Shared/Claude/osoitekirja.md. PT local_5df52e10. Edellinen luovutus -20261023-1500 (lue vain tämä).
 Viestit: SendMessage pysähtyy 10 viestin jälkeen → käytä mcp__ccd_session_mgmt__send_message session id:llä (Raamattu 12.20).
