@@ -198,8 +198,8 @@ def vain_paikallinen(self, osoite):
     return aito(self, osoite)
 socket.socket.connect = vain_paikallinen
 s = importlib.util.spec_from_file_location('h', ${JSON.stringify(TYO)}); h = importlib.util.module_from_spec(s); s.loader.exec_module(h)
-h.TILA = sys.argv[1]; h.VALI_S = float(sys.argv[2])
-sys.argv = ['h'] + sys.argv[3:]
+h.TILA = sys.argv[1]; h.VALI_S = float(sys.argv[2]); h.SEIS_S = float(sys.argv[3])
+sys.argv = ['h'] + sys.argv[4:]
 sys.exit(h.main())`;
 async function wikimedia(vastaa, koe) {
   const pyynnot = []; let auki = 0; let enintaan = 0;
@@ -218,9 +218,9 @@ async function wikimedia(vastaa, koe) {
   const tila = join(tmp, `wm-${tiloja += 1}.json`);
   const env = { ...process.env, http_proxy: osoite, https_proxy: osoite, HAE_TILA: join(tmp, 'ei-kayteta.json'), HAE_VALI_S: '0' };
   for (const k of ['no_proxy', 'NO_PROXY', 'HTTP_PROXY', 'HTTPS_PROXY']) delete env[k];
-  const hae = (url, { vali: s = 0, lisa = [] } = {}) => new Promise((res) => {
+  const hae = (url, { vali: s = 0, seis = 900, lisa = [] } = {}) => new Promise((res) => {
     const ulos = join(tmp, `wm-ulos-${tiloja += 1}`);
-    const p = spawn('python3', ['-I', '-B', '-c', AJURI, tila, String(s), url, ulos, ...lisa], { env });
+    const p = spawn('python3', ['-I', '-B', '-c', AJURI, tila, String(s), String(seis), url, ulos, ...lisa], { env });
     let out = ''; p.stdout.on('data', (d) => (out += d)); p.stderr.on('data', (d) => (out += d));
     p.on('close', (code) => res({ code, out: out.trim(), ulos }));
   });
@@ -242,7 +242,7 @@ test('Wikimedia: yksi lukko ja yksi väli kaikille palvelimille, myös robots.tx
 test('Wikimedia: 429 sulkee kaikki Wikimedian palvelimet kaikilta, kunnes Retry-After on kulunut; muut palvelimet jatkavat', async () => {
   let raja = true;
   await wikimedia((u) => (u.pathname === '/kuva.jpg' && raja ? { status: 429, otsakkeet: { 'Retry-After': '4' }, runko: '<p>liikaa</p>' } : {}), async ({ hae, pyynnot, tila }) => {
-    const r = await hae('http://upload.wikimedia.org/kuva.jpg'); raja = false;
+    const r = await hae('http://upload.wikimedia.org/kuva.jpg', { seis: 1 }); raja = false;   // vähimmäistauko lyhennetty: Retry-After 4 on pidempi ja voittaa
     assert.equal(r.code, 1); assert.match(r.out, /^VIRHE HTTP 429; Retry-After 4; seis .* asti kaikilta/); assert.match(readFileSync(`${r.ulos}.429.txt`, 'utf8'), /liikaa/);
     const s = luetila(tila)._seis.wikimedia; assert.equal(s.koodi, 429); assert.ok(Math.abs(s.asti - s.klo - 4) < 0.1);
     const n = pyynnot.length;
@@ -262,10 +262,20 @@ test('Wikimedia: 503 robots.txt:stä ilman Retry-Afteria = seis 15 min; päiväm
     const s = luetila(tila)._seis.wikimedia; assert.ok(Math.abs(s.asti - s.klo - 900) < 1);
     assert.match((await hae('http://commons.wikimedia.org/x')).out, /^KIELLETTY seis-aika/); assert.equal(pyynnot.length, 1);
   });
-  const asti = new Date(Date.now() + 120_000).toUTCString();
+  const asti = new Date(Date.now() + 1_800_000).toUTCString();
   await wikimedia(() => ({ status: 429, otsakkeet: { 'Retry-After': asti } }), async ({ hae, tila }) => {
     await hae('http://commons.wikimedia.org/x'); assert.ok(Math.abs(luetila(tila)._seis.wikimedia.asti * 1000 - Date.parse(asti)) < 1500);
   });
+});
+
+test('429: vähintään 15 min tauko kaikille, vaikka Retry-After on lyhyempi; pidempi voittaa; 503 noudattaa Retry-Afteria (PT 24.12.2026)', async () => {
+  for (const [status, ra, kesto] of [[429, '10', 900], [429, '0', 900], [429, '3600', 3600], [503, '10', 10]]) {
+    await wikimedia((u) => (u.pathname === '/x' ? { status, otsakkeet: { 'Retry-After': ra } } : {}), async ({ hae, pyynnot, tila }) => {
+      await hae('http://upload.wikimedia.org/x'); const s = luetila(tila)._seis.wikimedia;
+      assert.ok(Math.abs(s.asti - s.klo - kesto) < 1, `${status} ja Retry-After ${ra}: ${s.asti - s.klo} s`);
+      const n = pyynnot.length; assert.match((await hae('http://fi.wikipedia.org/y')).out, /^KIELLETTY seis-aika/); assert.equal(pyynnot.length, n);
+    });
+  }
 });
 
 test('429 odotuksen aikana: jonossa ollut sessio ei tee pyyntöä', async () => {

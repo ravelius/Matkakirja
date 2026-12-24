@@ -21,7 +21,8 @@
 # Palvelimen torjunta (403, 429) pysäyttää kuten muutkin. Lisenssin tarkistaa kutsuja tiedoston sivulta; ovi ei lue sitä itse.
 # YHTEINEN TILA (KK 24.12.2026 klo 8.3x): väli ja seis-ajat ovat kaikille sessioille samassa tiedostossa TILA (HAE_TILA kelpaa vain
 # paikalliselle palvelimelle). Wikimedian kaikki palvelimet ovat YKSI palvelin: yksi lukko (yksi pyyntö kerrallaan koko koneella, myös
-# robots.txt ja vastauksen luku) ja yksi 8 s:n väli. 429 tai 503 → seis-aika tilaan (Retry-After, puuttuu → 15 min), ja ovi kieltäytyy
+# robots.txt ja vastauksen luku) ja yksi 8 s:n väli. 429 tai 503 → seis-aika tilaan (Retry-After, puuttuu → 15 min; 429:n jälkeen AINA
+# vähintään 15 min, PT 24.12.: kuvapalvelin pyysi 10 s, mutta torjui yhä tunnin päästä), ja ovi kieltäytyy
 # siltä palvelimelta kaikilta, kunnes aika on kulunut. Tila ei aukea → ei haeta. --otsakkeet <tiedosto> tallettaa jokaisen vastauksen otsakkeet.
 import sys, os, re, time, json, fcntl, contextlib, email.utils, urllib.request, urllib.error, urllib.parse
 UA = "lisenssitarkistus-tyokalu/1.0"
@@ -55,7 +56,7 @@ def commons_este(url, lahde, lisenssi, lokip):
 
 TILA = "/Users/Shared/Claude/hakuovi/tila.json"   # kiinteä: sama kaikille sessioille ja työpuille
 VALI_S = 8
-SEIS_S = 15 * 60               # 429 tai 503 ilman kelvollista Retry-Afteria
+SEIS_S = 15 * 60               # 429 vähintään; 503 ilman kelvollista Retry-Afteria
 SEIS_ENINT_S = 30 * 86400      # virheellinen jättiarvo ei sulje ovea pysyvästi
 MAX = 200 * 1024 * 1024
 WIKIMEDIA = re.compile(r'(^|\.)(wikimedia|wikipedia|wikidata|mediawiki|wikisource|wiktionary|wikivoyage|wikibooks|wikiquote|wikinews|wikiversity|wikifunctions)\.org$')
@@ -120,10 +121,11 @@ def seis_sekunnit(ra):
 
 def kirjaa_seis(host, e):
     ra = e.headers.get('Retry-After') if e.headers else None
-    nyt = time.time()
+    nyt, kesto = time.time(), seis_sekunnit(ra)
+    if e.code == 429: kesto = max(kesto, SEIS_S)
     with tila(host) as t:
         s = t.setdefault('_seis', {})
-        asti = max(nyt + seis_sekunnit(ra), s.get(avain(host), {}).get('asti', 0))
+        asti = max(nyt + kesto, s.get(avain(host), {}).get('asti', 0))
         s[avain(host)] = {'asti': asti, 'koodi': e.code, 'host': host, 'klo': nyt}
     return f"; seis {kello(asti)} asti kaikilta sessioilta"
 
