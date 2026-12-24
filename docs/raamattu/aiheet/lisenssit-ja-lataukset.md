@@ -8,7 +8,7 @@ SÄÄNNÖT:
 3. Lisenssi luetaan lähteen rajapinnasta tai kuvauksesta, ei tunnisteesta; kuva katsotaan silmin. Uudelleenpakatusta alkuperäinen lähde; valmiin 3D-mallin lupa alkuperäiseltä mallisivulta ennen kokeilua. [R-11.1] [P-261107-1] [P-261201-28]
 4. Tekijä ja lisenssi näkyvät teoskortissa tai lähdeluettelossa, ei tehtävänäkymissä. BY(-SA)-aineistosta kirjataan tekijä, teos, lisenssi ja linkki; muokattu BY-SA-kuva samalla lisenssillä. [R-11.1] [R-11.5] [P-261113-13]
 5. Verkosta vain virallisista rajapinnoista tai robots.txt:n ja ehtojen sallimista poluista, ei ohitusta; kielto pysäyttää haun, saatua ei käytetä. [R-2.183]
-6. Wikimedian rajapinta peräkkäin, kuvaava tunniste ilman omistajan sähköpostia. Freesound vain rajapinnalla; ei Overpassia eikä OSM:n latauspalvelimia. [R-2.183]
+6. Wikimedian rajapinta peräkkäin, yhteysosoite vain User-Agentissa [P-261224-17]. Freesound vain rajapinnalla; ei Overpassia eikä OSM:n latauspalvelimia. [R-2.183]
 7. Pelin ämpäri ei ole jakelua: ostettu ja ladattu sisältö viedään sinne; lisenssistä katsotaan pelikäyttö (kaupallisuus, nimeäminen, tekoälykoulutuskielto). [R-11.4]
 8. Tilauskirjaston raakatiedostot NAS:lla, ämpärissä vain käsitellyt; peliin viemättömät poistetaan tilauksen päättyessä vain ehdosta. [R-5.20]
 9. Museoteos saa olla Commonsin kopio, vaikka museo rajaa kaupallisen käytön; poisto museon pyynnöstä; ei massahakuja museoiden palvelimille. [R-2.126]
