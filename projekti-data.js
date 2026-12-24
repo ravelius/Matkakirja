@@ -15,7 +15,7 @@ window.PROJEKTIDATA = {
      "Euroopan viimeistely: kaikki kaupungit ja maat samalle sisältötasolle ennen muita maanosia"
     ],
     "kappaleet": [
-     "Matkakirja ja unohdettu aarre on suomenkielinen seikkailupeli, jossa pelaaja oppii maailmasta matkustaessaan. Nuori Fogg seuraa isoisänsä vuoden 1873 matkapäiväkirjaa ja etsii kadonneen luettelon unohdettuja aarteita. Peli on tehty 13 vuotta täyttäneille ja aikuisille. Kartalla eletään nykyajassa, mutta ulkoasu on vanhan matkakirjan: pergamenttia, mustetta ja käsin piirretyn kartan tuntua. Peli toimii selaimessa jo nyt, ja iOS-sovellus on sisäisessä testauksessa. Peli on ilmainen mahdollisimman pitkälle; tulot tulevat lisätoiminnoista."
+     "Matkakirja ja unohdettu aarre on suomenkielinen seikkailupeli, jossa pelaaja oppii maailmasta matkustaessaan. Nuori Fogg seuraa isoisänsä vuosien 1873–1875 matkapäiväkirjaa ja etsii kadonneen luettelon unohdettuja aarteita. Peli on tehty 13 vuotta täyttäneille ja aikuisille. Kartalla eletään nykyajassa, mutta ulkoasu on vanhan matkakirjan: pergamenttia, mustetta ja käsin piirretyn kartan tuntua. Peli toimii selaimessa jo nyt, ja iOS-sovellus on sisäisessä testauksessa. Peli on ilmainen mahdollisimman pitkälle; tulot tulevat lisätoiminnoista."
     ]
    },
    {
@@ -41,7 +41,7 @@ window.PROJEKTIDATA = {
      "luennan säätimet (nopeus, jatko samasta kohdasta) molempiin versioihin"
     ],
     "kappaleet": [
-     "Jokaisesta kaupungista ja jo yli sadasta maasta on oma lehti, joka on kirjoitettu vuoden 1873 matkakirjan hengessä mutta nykytiedon varassa: historiaa, historian hetkiä, kadonneita aarteita, kulttuuria ja arkea. Kartalla nostot johdattavat nähtävyyksiin ja tarinoihin, ja jokaisella nostolla on oma kuvansa. Tekstit voi kuunnella: isoisän ääni lukee lehtiä, ja pelin oma opas, Pulu-kyyhky, vastaa pelaajan kysymyksiin. Valokuvat ja vanhat kuvat ovat vapaasti käytettäviä (public domain tai Creative Commons), ja nähtävyyksien kuvat ovat pelille tehtyjä havainnekuvia pelin omaan tyyliin. Kuvien lisenssit on inventoitu; tekijämerkinnät tulevat näkyviin peliin."
+     "Jokaisesta kaupungista ja jo yli sadasta maasta on oma lehti, joka on kirjoitettu vuosien 1873–1875 matkakirjan hengessä mutta nykytiedon varassa: historiaa, historian hetkiä, kadonneita aarteita, kulttuuria ja arkea. Kartalla nostot johdattavat nähtävyyksiin ja tarinoihin, ja jokaisella nostolla on oma kuvansa. Tekstit voi kuunnella: isoisän ääni lukee lehtiä, ja pelin oma opas, Pulu-kyyhky, vastaa pelaajan kysymyksiin. Valokuvat ja vanhat kuvat ovat vapaasti käytettäviä (public domain tai Creative Commons), ja nähtävyyksien kuvat ovat pelille tehtyjä havainnekuvia pelin omaan tyyliin. Kuvien lisenssit on inventoitu; tekijämerkinnät tulevat näkyviin peliin."
     ]
    },
    {

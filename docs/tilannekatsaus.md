@@ -12,7 +12,7 @@ tekstit päivittää päätoimittaja.
 Tila: pelattavissa, kehitys jatkuu
 
 Matkakirja ja unohdettu aarre on suomenkielinen seikkailupeli, jossa pelaaja oppii
-maailmasta matkustaessaan. Nuori Fogg seuraa isoisänsä vuoden 1873 matkapäiväkirjaa ja
+maailmasta matkustaessaan. Nuori Fogg seuraa isoisänsä vuosien 1873–1875 matkapäiväkirjaa ja
 etsii kadonneen luettelon unohdettuja aarteita. Peli on tehty 13 vuotta täyttäneille ja
 aikuisille. Kartalla eletään nykyajassa, mutta ulkoasu on vanhan matkakirjan: pergamenttia,
 mustetta ja käsin piirretyn kartan tuntua. Peli toimii selaimessa jo nyt, ja iOS-sovellus
@@ -45,7 +45,7 @@ Seuraavaksi:
 
 Tila: tuotannossa, laajenee
 
-Jokaisesta kaupungista ja jo yli sadasta maasta on oma lehti, joka on kirjoitettu vuoden 1873 matkakirjan
+Jokaisesta kaupungista ja jo yli sadasta maasta on oma lehti, joka on kirjoitettu vuosien 1873–1875 matkakirjan
 hengessä mutta nykytiedon varassa: historiaa, historian hetkiä, kadonneita aarteita, kulttuuria
 ja arkea. Kartalla nostot johdattavat nähtävyyksiin ja tarinoihin, ja jokaisella nostolla on
 oma kuvansa. Tekstit voi kuunnella: isoisän ääni lukee lehtiä, ja pelin oma opas, Pulu-kyyhky,

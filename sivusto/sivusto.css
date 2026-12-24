@@ -242,6 +242,7 @@ button { font: inherit; color: inherit; }
 .luvut { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 3vw, 44px); margin-top: clamp(48px, 7vw, 96px); padding-top: clamp(28px, 4vw, 48px); border-top: 1px solid var(--reunus); }
 .luvut li { display: grid; gap: 0.35rem; align-content: start; }
 .luvut strong { font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: 0.95; font-weight: 700; color: var(--kartta-muste); font-variant-numeric: lining-nums; letter-spacing: -0.01em; }
+.luvut .luvut__vali { font-size: clamp(2.4rem, 4.4vw, 3.9rem); line-height: calc(clamp(2.5rem, 6vw, 4.6rem) * 0.95); white-space: nowrap; }
 .luvut span { color: var(--muste-pehmea); font-size: 1.02rem; line-height: 1.45; max-width: 16em; }
 
 .reitti { margin-top: clamp(56px, 8vw, 110px); }
