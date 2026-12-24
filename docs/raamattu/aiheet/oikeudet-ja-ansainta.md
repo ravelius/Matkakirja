@@ -10,12 +10,12 @@ SÄÄNNÖT:
 5. Teosta, jonka tekijä on kuollut alle 70 v sitten (Espanja 80), ei tehdä omaksi kuvaksi, havainnekuvaksi eikä 3D-malliksi edes sivuaiheena; se näkyy vain Googlen laatoissa ja kertojan puheessa. Codexin tilauksesta se jää pois. [R-11.8]
 6. Suojattua valaistusta ei jäljitellä: maamerkeille yleinen lämmin valonheitin, Eiffel-torni yöllä vain katuvaloissa. [R-11.8]
 7. Rakennus tehdään vain maassa, jossa kaupallinen panoraamavapaus kattaa sen. Alle 70 v vanha suunnitelma tarkistetaan ensin; epäselvässä maassa elävän taiteilijan teos ei ole pääaihe. [R-11.8] [R-11.10]
-8. Riskikohde vaihdetaan vapaaseen korvaajaan tai poistetaan (ks. EI VIKA). Omistajan sallimat poikkeusmallit: julkaisun tarkistuslista. [R-11.8]
+8. Riskikohde vaihdetaan vapaaseen korvaajaan tai poistetaan. Omistajan sallimat poikkeusmallit: julkaisun tarkistuslista. [R-11.8]
 9. Maon muotokuvaa ei mallinneta eikä tilalle jätetä kehystä; iskulausetaulut ovat tekstittömiä tai puuttuvat. [R-11.9]
 10. Tunnistettavasta elävästä ihmisestä ei tehdä havainnekuvaa eikä valita lähikuvaa, eikä tuotemerkki ole pääaihe. [R-11.10]
-11. Peli ei ole kaupallista kuvaamista: kulttuuriperintölakien ehdot (Italia, Espanja, Portugali, Slovenia) eivät estä omia kohdemalleja eivätkä kameran suuntaa. Poikkeus Kreikka: valtion muistomerkeistä ja museoesineistä ei uusia valokuvia (rajaus: lisenssit-ja-lataukset). [R-11.8] [R-11.10]
+11. Peli ei ole kaupallista kuvaamista: kulttuuriperintölakien ehdot (Italia, Espanja, Portugali, Slovenia) eivät estä omia kohdemalleja eivätkä kameran suuntaa. Poikkeus Kreikka: valtion muistomerkeistä ja museoesineistä ei uusia valokuvia (lisenssit-ja-lataukset). [R-11.8] [R-11.10]
 12. App Storen ja somen mainoskuvissa ei ole Kreikan valtion muistomerkkejä, Ranskan kansallisia domaaneja eikä Eiffelin yövaloa. [R-11.10]
-13. Ennen App Store -julkaisua juristi arvioi Kreikan maksun ja Ranskan domaanien opetusvapautuksen; siihen asti kuvia ei poisteta. [R-11.10]
+13. Ennen julkaisua juristi arvioi Kreikan maksun, Ranskan domaanien opetusvapautuksen ja 3D-mallit (CDPA 62, Auteurswet 18); siihen asti kuvia ei poisteta. [R-11.10]
 14. Pinnat generoidaan vain kaupallisen käytön sallivilla malleilla. [R-2.95]
 15. Uusi rajattu kuvalaji (tietokortti-kuvat:*) lisätään alueellisetpiilotukset.json-tiedostoon ja paketin kokoelmaan. [R-11.10] [KK 5.12.2026]
 16. Kuvan lisenssi näkyy vasta kokoruudun kuvassa, ja siinäkin pienellä. [P-261205-8]
@@ -26,4 +26,4 @@ EI VIKA:
 
 TEKOTAPA:
 - Tarkistuslista: juna-ja-julkaisu.
-- Maiden tausta: docs/raportit/selvitys-eurooppa-kulttuuriperinto-20261009.md.
+- Tausta: docs/raportit/selvitys-eurooppa-kulttuuriperinto-20261009.md.
