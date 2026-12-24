@@ -208,31 +208,33 @@ testiSharpilla('kattavuus laskee hyväksytyt taulut kortin lajeja vasten', () =>
   assert.deepEqual(kattavuus(ctx, 'pariisi', { kortti }), { kaikki: 2, katettu: 1, puuttuu: ['penkki'] });
 });
 
-// KK:N PÄÄTÖS 28.11.2026 klo 02.37 (kortti lisenssit-ja-lataukset 6): yhteysosoitetta ei lähetetä millekään palvelimelle.
-test('M4: yhteysosoitetta ei lähetetä millekään palvelimelle (myös Wikimedia)', () => {
+// OMISTAJAN PÄÄTÖS 24.12.2026 (P-261224-17): yhteysosoite lähtee vain Wikimedian palvelimille ja vain https:llä. Osoite on tässä keksitty.
+test('M4: yhteysosoite vain Wikimedialle, ei muille palvelimille', () => {
+  const kansio = mkdtempSync(join(tmpdir(), 'referenssi-yhteys-'));
+  const yhteys = join(kansio, 'yhteys.txt'); writeFileSync(yhteys, 'koe@example.org\n');
   const koodi = `
 import sys
 src = open(sys.argv[1]).read().split('def main')[0].replace('sys.exit(main())', '')
 ns = {'__name__': 'x'}
 exec(compile(src, 'h', 'exec'), ns)
-for u in sys.argv[2:]:
-    print(u, '@' in ns['ua_hostille'](u))
+ns['YHTEYS'] = sys.argv[2]
+for u in sys.argv[3:]:
+    try: tulos = 'osoite' if '@' in ns['ua_hostille'](u) else 'paljas'
+    except ns['OvenEste']: tulos = 'este'
+    print(u, tulos)
 `;
   const osoitteet = {
-    'https://upload.wikimedia.org/a.jpg': false,
-    'https://commons.wikimedia.org/w/api.php?x=1': false,
-    'https://wikimedia.org/robots.txt': false,
-    'http://upload.wikimedia.org/a.jpg': false,
-    'https://upload.wikimedia.org:80@evil.example/': false,
-    'https://upload.wikimedia.org@evil.example/': false,
-    'https://evilwikimedia.org/': false,
-    'https://wikimedia.org.evil.example/': false,
-    'https://fi.wikipedia.org/': false,
-    'http://127.0.0.1:8080/x': false,
+    'https://upload.wikimedia.org/a.jpg': 'osoite',
+    'https://commons.wikimedia.org/w/api.php?x=1': 'osoite',
+    'https://wikimedia.org/robots.txt': 'osoite',
+    'https://fi.wikipedia.org/': 'osoite',
+    'http://upload.wikimedia.org/a.jpg': 'este',
+    'https://upload.wikimedia.org:80@evil.example/': 'paljas',
+    'https://upload.wikimedia.org@evil.example/': 'paljas',
+    'https://evilwikimedia.org/': 'paljas',
+    'https://wikimedia.org.evil.example/': 'paljas',
+    'http://127.0.0.1:8080/x': 'paljas',
   };
-  const ulos = execFileSync('python3', ['-I', '-c', koodi, new URL('../tools/hae-robots.py', import.meta.url).pathname, ...Object.keys(osoitteet)], { encoding: 'utf8' });
-  for (const rivi of ulos.trim().split('\n')) {
-    const i = rivi.lastIndexOf(' ');
-    assert.equal(rivi.slice(i + 1) === 'True', osoitteet[rivi.slice(0, i)], rivi);
-  }
+  const ulos = execFileSync('python3', ['-I', '-c', koodi, new URL('../tools/hae-robots.py', import.meta.url).pathname, yhteys, ...Object.keys(osoitteet)], { encoding: 'utf8' });
+  assert.deepEqual(Object.fromEntries(ulos.trim().split('\n').map((r) => r.split(' '))), osoitteet);
 });

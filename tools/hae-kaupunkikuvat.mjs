@@ -13,7 +13,9 @@
  * 1. Wikimedia Commons -KATEGORIA, ei artikkelin kuvat. Artikkelissa on
  *    tyypillisesti 3–10 kuvaa, kategoriassa satoja: Dubrovnikin
  *    kategoria täytti 500 tiedoston hakurajan. Sama lisenssi ja sama
- *    peilausputki kuin nykyisillä kuvilla.
+ *    peilausputki kuin nykyisillä kuvilla. Haku kulkee haku-ovesta
+ *    (tools/kaupunkikuvat-commons.mjs); jos ovi on kiinni, se sanotaan
+ *    ja kuvat tulevat vain muista lähteistä.
  * 2. Library of Congress täydentää (omistajan päätös). Photochrom-
  *    kokoelma on vuosilta 1890–1910 eli juuri isoisän aikaa, public
  *    domain, eikä vaadi avainta.
@@ -45,6 +47,7 @@
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { commonsKategoria, tiedostotiedot } from './kaupunkikuvat-commons.mjs';
 
 const JUURI = join(dirname(fileURLToPath(import.meta.url)), '..');
 const arvo = (nimi, oletus) => {
@@ -95,49 +98,6 @@ async function hae(osoite, yrityksia = 6) {
     await nuku(3000 * (i + 1));
   }
   return null;
-}
-
-/** Commons-kategorian tiedostot. Kategoria arvataan artikkelin nimestä. */
-async function commonsKategoria(nimi) {
-  const osoite = 'https://commons.wikimedia.org/w/api.php?action=query'
-    + `&list=categorymembers&cmtitle=Category:${encodeURIComponent(nimi)}`
-    + '&cmtype=file&cmlimit=500&format=json';
-  const data = await hae(osoite);
-  return (data?.query?.categorymembers ?? []).map((x) => x.title);
-}
-
-/** Tiedostojen tiedot: kuvaus, tekijä, lisenssi, koko, osoite. */
-async function tiedostotiedot(tiedostot) {
-  const ulos = [];
-  // API ottaa 50 nimeä kerralla.
-  for (let i = 0; i < tiedostot.length; i += 50) {
-    const pala = tiedostot.slice(i, i + 50);
-    const osoite = 'https://commons.wikimedia.org/w/api.php?action=query'
-      + '&prop=imageinfo&iiprop=url|size|extmetadata|mime'
-      + `&iiurlwidth=1200&titles=${encodeURIComponent(pala.join('|'))}&format=json`;
-    const data = await hae(osoite);
-    for (const sivu of Object.values(data?.query?.pages ?? {})) {
-      const tieto = sivu.imageinfo?.[0];
-      if (!tieto) continue;
-      const meta = tieto.extmetadata ?? {};
-      const puhdista = (teksti) => (teksti ?? '')
-        .replace(/<[^>]*>/g, ' ')
-        .replace(/&[a-z]+;/g, ' ')
-        .replace(/\s+/g, ' ')
-        .trim();
-      ulos.push({
-        tiedosto: sivu.title.replace(/^File:/, ''),
-        leveys: tieto.width,
-        korkeus: tieto.height,
-        kuvaus: puhdista(meta.ImageDescription?.value).slice(0, 600),
-        tekija: puhdista(meta.Artist?.value).slice(0, 120),
-        lisenssi: puhdista(meta.LicenseShortName?.value),
-        vuosi: puhdista(meta.DateTimeOriginal?.value).slice(0, 40),
-      });
-    }
-    await nuku(400);
-  }
-  return ulos;
 }
 
 /*

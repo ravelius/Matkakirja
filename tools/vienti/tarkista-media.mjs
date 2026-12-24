@@ -9,6 +9,11 @@
  * kaikille. Jos url ei vastaa 200, kokeillaan varat järjestyksessä —
  * samoin kuin peli tekee. Tulos: <vienti>/media-tarkistus.json.
  *
+ * WIKIMEDIAA EI KYSYTÄ (PT 24.12.2026): sieltä haetaan vain haku-ovesta
+ * tools/hae-robots.py, ja tämä ajo kysyi puuttuvat kuvat Commonsista oven
+ * ohi. Aukon löytämiseen riittää ämpäri: kun se ei vastaa ja jäljellä on
+ * vain Commons-vara, tila on `kysymatta`, ei `vara` eikä `puuttuu`.
+ *
  * Tämä on erillään viennistä, koska verkko ei ole deterministinen: vienti
  * pysyy tavulleen toistettavana, ja tarkistus kertoo ämpärin tilan
  * ajohetkellä. Linkit, tiedostonimet ilman sääntöä ja ulkoiset kuva-URLit
@@ -36,35 +41,24 @@ for (const v of viitteet) {
   lajeittain.get(v.laji).push(v);
 }
 
-/*
- * Commons vastaa 429 nopeaan rinnakkaiseen sarjaan, ja 429 näkyi ennen
- * puuttuvana kuvana (luovutuksen velka 1, 23.9.2026). Siksi Commons-
- * pyynnöt kulkevat jonossa ≥ 1,1 s välein User-Agentin kanssa, ja 429
- * yritetään uudelleen kasvavalla odotuksella. Ämpäri ei kuristu, joten
- * sen pyynnöt pysyvät rinnakkaisina.
- */
+/** Wikimedian palvelin (kaikki hankkeet): osoitteeseen ei tehdä pyyntöä. */
+const WIKIMEDIA = /(^|\.)(wikimedia|wikipedia|wikidata|mediawiki|wikisource|wiktionary|wikivoyage|wikibooks|wikiquote|wikinews|wikiversity|wikifunctions)\.org\.?$/;
+const kysytaan = (url) => !WIKIMEDIA.test(new URL(url).hostname);
 const UA = { 'User-Agent': 'Matkakirja-tarkistus/1.0 (https://github.com/ravelius/Matkakirja)' };
 const nuku = (ms) => new Promise((r) => { setTimeout(r, ms); });
-let commonsJono = Promise.resolve();
 
+/** 429 näkyi ennen puuttuvana kuvana (luovutuksen velka 1, 23.9.2026): siksi uusi yritys kasvavalla odotuksella. */
 async function vastaa(url) {
-  const commons = /^https:\/\/commons\.wikimedia\.org\//.test(url);
-  const hae = async () => {
-    for (let y = 0; y < 4; y += 1) {
-      try {
-        const r = await fetch(url, { method: 'HEAD', headers: UA });
-        if (r.status !== 429) return r.status;
-      } catch {
-        return 'virhe';
-      }
-      await nuku(2000 * 2 ** y);
+  for (let y = 0; y < 4; y += 1) {
+    try {
+      const r = await fetch(url, { method: 'HEAD', headers: UA });
+      if (r.status !== 429) return r.status;
+    } catch {
+      return 'virhe';
     }
-    return 429;
-  };
-  if (!commons) return hae();
-  const vuoro = commonsJono.then(async () => { const s = await hae(); await nuku(1100); return s; });
-  commonsJono = vuoro.catch(() => {});
-  return vuoro;
+    await nuku(2000 * 2 ** y);
+  }
+  return 429;
 }
 
 async function rinnakkain(lista, n, f) {
@@ -81,13 +75,14 @@ for (const [laji, lista] of [...lajeittain].sort()) {
   const n = kaikki ? lista.length : Math.min(otos, lista.length);
   const valitut = kaikki ? lista : Array.from({ length: n }, (_, k) => lista[Math.floor((k * lista.length) / n)]);
   const tilat = await rinnakkain(valitut, 12, async (v) => {
-    for (const url of [v.url, ...(v.varat ?? [])]) {
+    const osoitteet = [v.url, ...(v.varat ?? [])];
+    for (const url of osoitteet.filter(kysytaan)) {
       if ((await vastaa(url)) === 200) return url === v.url ? 'ok' : 'vara';
     }
-    return 'puuttuu';
+    return osoitteet.every(kysytaan) ? 'puuttuu' : 'kysymatta';
   });
   const laske = (t) => tilat.filter((x) => x === t).length;
-  tulos.lajit[laji] = { tarkistettu: n, ok: laske('ok'), varalla: laske('vara'), puuttuu: laske('puuttuu') };
+  tulos.lajit[laji] = { tarkistettu: n, ok: laske('ok'), varalla: laske('vara'), puuttuu: laske('puuttuu'), kysymatta: laske('kysymatta') };
   valitut.forEach((v, k) => {
     if (tilat[k] !== 'ok') tulos.puuttuvat.push({ laji, arvo: v.arvo, url: v.url, tila: tilat[k] });
   });

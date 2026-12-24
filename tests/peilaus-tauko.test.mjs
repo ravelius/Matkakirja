@@ -25,6 +25,7 @@ const [, ovi, osoite, ulos, ...liput] = process.argv.slice(2);
 if (!ovi.endsWith('hae-robots.py')) process.exit(3);
 fs.appendFileSync(process.env.KOE_LOKI, ['ovi', osoite, ...liput].join(' ') + '\\n');
 const u = new URL(osoite);
+if (process.env.KOE_YHTEYS === 'puuttuu') { console.log('VIRHE yhteysosoite puuttuu; ei haeta (Wikimedia, x)'); process.exit(1); }
 if (process.env.KOE_TORJU && osoite.includes(process.env.KOE_TORJU)) {
   fs.writeFileSync(ulos + '.429.txt', 'Too many requests');
   console.log('VIRHE HTTP 429; Retry-After 10; seis 24.12. klo 12.00.00 asti kaikilta sessioilta; ei kierretä'); process.exit(1);
@@ -65,7 +66,7 @@ before(() => {
 after(() => rmSync(tmp, { recursive: true, force: true }));
 
 /** Työkalu koepuuhun: oikeat apumoduulit linkkeinä, omat pienet paketit ja kytkin haluttuun asentoon. */
-function peilaa(nimi, { auki, aikaraja, vain, torju = '', kuvat = ['Yksi_kuva.jpg'], manifesti = {} }) {
+function peilaa(nimi, { auki, aikaraja, vain, torju = '', yhteys = '', kuvat = ['Yksi_kuva.jpg'], manifesti = {} }) {
   const puu = join(tmp, nimi); const media = join(puu, 'media');
   for (const k of ['tools', 'js/packs', 'js/linssit', 'media']) mkdirSync(join(puu, k), { recursive: true });
   const linkki = (f) => symlinkSync(join(REPO, f), join(puu, f));
@@ -79,7 +80,7 @@ function peilaa(nimi, { auki, aikaraja, vain, torju = '', kuvat = ['Yksi_kuva.jp
   writeFileSync(join(puu, 'tools/peilaa-media.mjs'), koodi);
   writeFileSync(join(media, 'manifesti.json'), JSON.stringify(manifesti));
   const loki = join(puu, 'loki.txt'); writeFileSync(loki, '');
-  const env = { ...process.env, PATH: join(tmp, 'bin') + delimiter + process.env.PATH, KOE_LOKI: loki, KOE_TORJU: torju };
+  const env = { ...process.env, PATH: join(tmp, 'bin') + delimiter + process.env.PATH, KOE_LOKI: loki, KOE_TORJU: torju, KOE_YHTEYS: yhteys };
   delete env.GITHUB_ACTIONS;
   const r = spawnSync(process.execPath, [join(puu, 'tools/peilaa-media.mjs'), ...(vain ? ['--vain', vain] : [])], { env, encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr);
@@ -136,6 +137,12 @@ test('auki, palvelin torjuu kesken: loput odottavat, uutta pyyntöä ei tehdä, 
   assert.deepEqual(r.ovi.map((o) => o.replace(/\?.*/, '')), ['https://commons.wikimedia.org/w/api.php', 'https://upload.wikimedia.org/1200/File%3AA.jpg', 'https://upload.wikimedia.org/1200/File%3AB.jpg']);
   assert.deepEqual(kuvatiedostot(r), ['a.jpg']); assert.ok(r.manifesti.aanet[AANI].koko > 0);
   assert.match(r.ulos, /Virheitä: 0/); assert.match(r.ulos, /tauolla \(VIRHE HTTP 429;.*\): 4 odottaa/);
+});
+
+test('auki, yhteysosoite puuttuu (GitHubin kone): yksi kutsu ovelle, loput odottavat, ei virheitä', () => {
+  const r = peilaa('yhteys', { auki: true, kuvat: ['A.jpg', 'B.jpg'], yhteys: 'puuttuu' });
+  assert.equal(r.ovi.length, 1); assert.ok(r.manifesti.aanet[AANI].koko > 0);
+  assert.match(r.ulos, /Virheitä: 0/); assert.match(r.ulos, /tauolla \(VIRHE yhteysosoite puuttuu;.*\): 4 odottaa/);
 });
 
 test('auki, aikaraja täynnä: loput odottavat seuraavaa ajoa', () => {

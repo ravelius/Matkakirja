@@ -132,10 +132,11 @@ rinnakkaistuvat, Commonsin kuvaliikenne EI (IP-kohtainen kuristus,
 | 4. Pistokokeet: sisältödiff (tools/vertaa-sisaltodiff.mjs), kuvathumbit silmin, faktapisto | Fable | — |
 | 5. PR + raportti omistajalle | Fable | — |
 
-- **Kuvahaun varareitti ruuhkassa:** .github/workflows/
-  nouda-tarkistuskuvat.yml (Actions-ajo eri IP:stä; artefakti
-  ladataan ja KATSOTAAN silmin). Avaimellisiin töihin vain
-  Actions-ajurit (GOOGLE_API_KEY ei koskaan konttiin).
+- **Kuvahaku ruuhkassa:** odotetaan. Wikimediasta haetaan vain
+  haku-ovesta (tools/hae-robots.py), eikä taukoa kierretä toisesta
+  IP-osoitteesta (nouda-tarkistuskuvat.yml poistettu 24.12.2026).
+  Avaimellisiin töihin vain Actions-ajurit (GOOGLE_API_KEY ei koskaan
+  konttiin).
 - **Adversariaalinen faktatarkistus HARKITEN:** täysi riippumaton
   vastatarkastaja (ei näe kirjoittajan perusteluja, ohje "oleta että
   jotain on pielessä") vain minitehtäville ja lukuja sisältäville

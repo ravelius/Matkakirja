@@ -120,7 +120,7 @@ test('viitehaku kulkee kokonaan haku-ovesta: rajapinta lipulla, kuvat ilman, tyy
 
 test('Wikimedian tauko keskeyttää viitehaun: ei uusintaa, ei tulosta "ei kuvia"', async () => {
   for (const virhe of ['VIRHE HTTP 429; Retry-After 10; seis 24.12. klo 10.00.00 asti kaikilta sessioilta; ei kierretä',
-    'KIELLETTY seis-aika 24.12. klo 10.00.00 asti: upload.wikimedia.org vastasi 429']) {
+    'KIELLETTY seis-aika 24.12. klo 10.00.00 asti: upload.wikimedia.org vastasi 429', 'VIRHE yhteysosoite puuttuu; ei haeta (Wikimedia, x)']) {
     for (const asetukset of [{ kategoria: 'Torni' }, { wiki: 'Torni' }, {}]) {
       await ovella([['', { virhe }]], async ({ kutsut }) => {
         await assert.rejects(haeViitekuvat('Torni', 'Tampere', asetukset), (e) => e instanceof OviKiinni && e.message === virhe);
