@@ -1637,6 +1637,16 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-12-21T15:46:30.602Z"
+    },
+    {
+     "pvm": "24.12.2026",
+     "klo": "10.05",
+     "lahde": "P-261224-9",
+     "sanat": "Omistaja Johtajan ikkunassa (sanatarkasti): 'Laita jatkossa kysymykset chattiin kysymys korteilla jotta ei mene minulta ohi'",
+     "sha": "4ff7562c1daaf7dd",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-12-24T08:05:20.431Z"
     }
    ],
    "muutokset": []
