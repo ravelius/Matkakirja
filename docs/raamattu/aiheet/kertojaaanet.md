@@ -1,6 +1,6 @@
 # kertojaaanet · vastuu ÄÄ · tarkistettu 12.11.2026
 
-TAVOITE: Äänet tuttuja ja pysyviä: isoisä kertoo omat tekstinsä, William lukee muut rauhallisesti ja Pulu vastaa lyhyesti. Puhe on selvää suomea.
+TAVOITE: Pysyvät äänet: isoisä kertoo omansa, William muut, Pulu vastaa lyhyesti. Selvää suomea.
 
 SÄÄNNÖT:
 1. Isoisän tekstit (saapumiset, kohtaamiset, aarteet, matkakirjan luennat) lukee Viisas Kertoja mallilla eleven_v3. [R-5.7] [R-5.22]
@@ -19,7 +19,7 @@ SÄÄNNÖT:
 14. Äänitetään vain korjattu ja tarkistettu teksti. [R-3.17] [R-2.76]
 15. Puhe pakotettu suomeksi; teksti alkaa suomenkielisellä sanalla. Ranskaksi lausuttu otto (Bizet-nosto) uusitaan suomenkielisellä alkulauseella, joka leikataan. [R-5.4] [R-5.1] [P-261128-10]
 16. Nuoren keisarin äänissä ei kuulu hengitystä eikä huohotusta. [R-5.29]
-17. Pariisin nostojen puuttuvat palat äänitetään etukäteen; vanhan muodon nostot vasta uudelleenkirjoituksen jälkeen. [P-261124-1]
+17. Pariisin nostojen puuttuvat palat äänitetään etukäteen; vanhan muodon nostot vasta uudelleenkirjoituksen jälkeen. [P-261124-1] Pariisin 18 asiakorjausta saa äänittää; muut odottavat. [P-261224-18]
 
 EI VIKA:
 - ISS:n kypärähengitys.
@@ -28,5 +28,5 @@ EI VIKA:
 TEKOTAPA:
 - Lupa, kustannus, portti, tasoitus, ei tarkistuskuuntelua: kortti aaniluvat-ja-aaniportti.
 - Suomipakotus tools/elevenlabs-kieli.mjs ja tools/tarkista-puhekutsut.sh; pyynnöt tools/elevenlabs_kieli.py; pankki tools/aanipankki/; isoisä tools/generoi-avaus.mjs.
-- Puheellinen kohtaus hyväksytään äänellisestä tallenteesta.
+- Puhekohtaus hyväksytään tallenteesta.
 
