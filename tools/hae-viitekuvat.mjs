@@ -46,7 +46,7 @@
  * verkon yli.
  *
  * Käyttö komentoriviltä:
- *   NODE_USE_ENV_PROXY=1 node tools/hae-viitekuvat.mjs \
+ *   node tools/hae-viitekuvat.mjs \
  *     "Yusuf Balasaguni mausoleum" "Kashgar" [maara]
  *   ... [--json tiedosto.json]   tallentaa myös base64-kuvat
  *
@@ -59,7 +59,12 @@
  * kaksi (ks. tools/hero-ajuri.mjs ja docs/moduulit/viitekuvat.md).
  */
 
-const AGENTTI = 'Matkakirja/1.0 (https://github.com/ravelius/Matkakirja)';
+import { spawnSync } from 'node:child_process';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
 const COMMONS = 'https://commons.wikimedia.org/w/api.php';
 const OPENVERSE = 'https://api.openverse.org/v1/images/';
 
@@ -115,61 +120,68 @@ const puhdista = (html) => String(html ?? '')
   .replace(/\s+/g, ' ')
   .trim();
 
-const odota = (ms) => new Promise((s) => { setTimeout(s, ms); });
+/** Haku-ovi: python3 -I tools/hae-robots.py <url> <ulos> [--wikimedia-rajapinta]. Palauttaa { ok, viesti }. */
+const ROBOTS = fileURLToPath(new URL('./hae-robots.py', import.meta.url));
+export function robotsOvi(url, ulos, { wmf = false } = {}) {
+  const arg = ['-I', ROBOTS, url, ulos];
+  if (wmf) arg.push('--wikimedia-rajapinta');
+  const r = spawnSync('python3', arg, { encoding: 'utf8', timeout: 15 * 60 * 1000 });
+  const viesti = String(r.stdout || r.stderr || `ei vastausta (${r.error?.message ?? r.status})`).trim().split('\n').pop();
+  return { ok: r.status === 0, viesti };
+}
 
 /*
- * VAIHDETTAVA SIIRTO (RT1, 23.11.2026): oletus on suora fetch, kuten ennen.
- * tools/referenssi.mjs asettaa tilalle siirron, joka kulkee robots-oven
- * (tools/hae-robots.py), välimuistin ja pyyntölokin kautta. Siirto tarjoaa
+ * Palvelin pyysi tauon (429, 503) tai yhteinen seis-aika on voimassa.
+ * Tämä ei ole "kohteesta ei ole kuvia": haku keskeytetään ja virhe
+ * kerrotaan kutsujalle. Uutta yritystä ei tehdä, koska ovi kieltäytyy
+ * kaikilta sessioilta, kunnes tauko on ohi.
+ */
+export class OviKiinni extends Error {}
+
+/** Yksi haku oven kautta; palauttaa vastauksen tavut. Väli, robots.txt ja tauot ovat oven asia. */
+function ovesta(url) {
+  const kansio = mkdtempSync(join(tmpdir(), 'viitekuva-'));
+  try {
+    const ulos = join(kansio, 'vastaus');
+    const { ok, viesti } = robotsOvi(url, ulos, { wmf: /\/w\/api\.php\?/.test(url) });
+    if (!ok) throw new (/seis-aika|HTTP (429|503)/.test(viesti) ? OviKiinni : Error)(viesti);
+    return readFileSync(ulos);
+  } finally { rmSync(kansio, { recursive: true, force: true }); }
+}
+
+/** Rajapinnan JSON oven kautta (myös tools/varmista-hero-viitteet.mjs). */
+export function oviJson(url) { return JSON.parse(ovesta(url).toString('utf8')); }
+
+/*
+ * VAIHDETTAVA SIIRTO (RT1, 23.11.2026): oletus on haku-ovi
+ * (tools/hae-robots.py, PT 24.12.2026; ennen suora fetch).
+ * tools/referenssi.mjs asettaa tilalle siirron, joka kulkee saman oven
+ * sekä välimuistin ja pyyntölokin kautta. Siirto tarjoaa
  * { json(url) → olio, tavut(url) → { puskuri, tyyppi } }.
  */
 let siirto = null;
 export function asetaSiirto(uusi) { siirto = uusi ?? null; }
 
-/*
- * Rajapintakutsu, joka kunnioittaa palvelimen omaa Retry-Afteria.
- * Commons rajoittaa jaettua ulosmenevää osoitetta herkästi, ja
- * eräajossa se osuu — luovuttaminen ensimmäiseen 429:ään näyttäisi
- * siltä kuin kohteesta ei olisi kuvia, mikä on juuri se virhe, jota
- * tämä työkalu on tekemässä mahdottomaksi.
- */
 async function haeJson(url) {
-  if (siirto?.json) return siirto.json(url);
-  let v;
-  for (let y = 0; y < 5; y += 1) {
-    v = await fetch(url, { headers: { 'user-agent': AGENTTI, accept: 'application/json' } });
-    if (v.ok) break;
-    if (v.status !== 429 && v.status < 500) break;
-    const pyydetty = Number(v.headers.get('retry-after')) || 0;
-    await odota(Math.min(Math.max(pyydetty * 1000, 2000 * (y + 1)), 20000));
-  }
-  if (!v.ok) throw new Error(`HTTP ${v.status}`);
-  return v.json();
+  return siirto?.json ? siirto.json(url) : oviJson(url);
 }
 
-/*
- * Pikkukuvan lataus. Commons vastaa 429:llä (Retry-After: 10), jos
- * samasta kohteesta pyytää monta vielä renderöimätöntä pikkukuvaa
- * peräkkäin. Odotetaan siis se aika, jonka palvelin itse pyytää —
- * viisi yritystä riittää neljän viitteen noutamiseen.
- */
+/** Kuvan tyyppi tiedoston alusta: ovi ei palauta content-typeä. */
+function kuvanTyyppi(b) {
+  if (b.subarray(0, 4).toString('latin1') === '\x89PNG') return 'image/png';
+  if (b.subarray(0, 4).toString('latin1') === 'RIFF' && b.subarray(8, 12).toString('latin1') === 'WEBP') return 'image/webp';
+  if (b.subarray(0, 4).toString('latin1') === 'GIF8') return 'image/gif';
+  return 'image/jpeg';
+}
+
+/** Pikkukuvan lataus. */
 async function haeTavut(url) {
   if (siirto?.tavut) return siirto.tavut(url);
-  let v;
-  for (let y = 0; y < 5; y += 1) {
-    v = await fetch(url, { headers: { 'user-agent': AGENTTI } });
-    if (v.ok) break;
-    if (v.status !== 429 && v.status < 500) break;
-    const pyydetty = Number(v.headers.get('retry-after')) || 0;
-    await odota(Math.min(Math.max(pyydetty * 1000, 2000 * (y + 1)), 20000));
-  }
-  if (!v.ok) throw new Error(`HTTP ${v.status}`);
-  const puskuri = Buffer.from(await v.arrayBuffer());
+  const puskuri = ovesta(url);
   if (puskuri.length > VIITTEEN_KOKOKATTO) {
     throw new Error(`liian iso (${puskuri.length} tavua)`);
   }
-  const tyyppi = (v.headers.get('content-type') || '').split(';')[0].trim();
-  return { puskuri, tyyppi: /^image\//.test(tyyppi) ? tyyppi : 'image/jpeg' };
+  return { puskuri, tyyppi: kuvanTyyppi(puskuri) };
 }
 
 /*
@@ -445,6 +457,7 @@ async function etsiOpenverse(kysely, raja = 20) {
  *                (esim. ['observation', 'deck'] Näsinneulan yläosalle).
  *   maara      — enintään näin monta viitettä (katto VIITTEITA_ENINTAAN)
  *   lataa      — false palauttaa pelkät tiedot ilman base64-latausta
+ * Heittää OviKiinni-virheen, kun Wikimedia on tauolla (tools/hae-robots.py).
  * @returns {Promise<{maara: number, kuvat: object[], kyselyt: string[],
  *   varmuus: 'kategoria'|'tekstihaku'|'epavarma', kategoria: ?string,
  *   hylatyt: object[]}>}
@@ -474,12 +487,14 @@ export async function haeViitekuvat(kohde, kaupunki = '', asetukset = {}) {
   } else if (asetukset.wiki) {
     kyselyt.push(`wikidata: ${asetukset.wiki}`);
     try { kategoria = await haeKategoria(asetukset.wiki); } catch (e) {
+      if (e instanceof OviKiinni) throw e;
       console.error(`kategorian haku "${asetukset.wiki}" epäonnistui:`, e.message);
     }
   }
   if (kategoria) {
     kyselyt.push(`commons-kategoria: ${kategoria}`);
     try { lisaa(await etsiKategoriasta(kategoria)); } catch (e) {
+      if (e instanceof OviKiinni) throw e;
       console.error(`kategoriahaku "${kategoria}" epäonnistui:`, e.message);
     }
     // Yksi taso alaspäin, jos kategoria itse on lähes tyhjä
@@ -492,6 +507,7 @@ export async function haeViitekuvat(kohde, kaupunki = '', asetukset = {}) {
           lisaa(await etsiKategoriasta(alakat, 40));
         }
       } catch (e) {
+        if (e instanceof OviKiinni) throw e;
         console.error('alakategorioiden haku epäonnistui:', e.message);
       }
     }
@@ -513,6 +529,7 @@ export async function haeViitekuvat(kohde, kaupunki = '', asetukset = {}) {
           else hylatyt.push({ nimi: k.nimi, syy: 'ei vastaa kohteen nimeä' });
         }
       } catch (e) {
+        if (e instanceof OviKiinni) throw e;
         console.error(`commons-haku "${q}" epäonnistui:`, e.message);
       }
     }
@@ -584,9 +601,6 @@ export async function haeViitekuvat(kohde, kaupunki = '', asetukset = {}) {
     } catch (e) {
       console.error(`lataus epäonnistui (${k.nimi}):`, e.message);
     }
-    // Pieni tauko: peräkkäiset pikkukuvapyynnöt samasta kohteesta
-    // laukaisevat Commonsin renderöintirajoituksen.
-    await odota(1200);
   }
 
   return { maara: kelvolliset.length, kuvat, kyselyt, varmuus, kategoria, hylatyt };
@@ -627,7 +641,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     suosi,
     maara: n ? Number(n) : VIITTEITA_ENINTAAN,
     lataa: true,
-  });
+  }).catch((e) => { console.error(`HAKU KESKEYTYI: ${e.message}`); process.exit(1); });
   console.log(`# kohde: ${kohde ?? wiki}${kaupunki ? ` (${kaupunki})` : ''}`);
   console.log(`# kyselyt: ${tulos.kyselyt.join(' | ')}`);
   console.log(`# TUNNISTUS: ${tulos.varmuus}${tulos.kategoria ? ` (${tulos.kategoria})` : ''}`);

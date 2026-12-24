@@ -27,17 +27,15 @@
  * <kuvajuuri>/pyynnot.log (toisen ajon jälkeen rivejä ei ole lisää).
  */
 import { createHash } from 'node:crypto';
-import { spawnSync } from 'node:child_process';
 import {
   existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync, renameSync, rmSync, readdirSync,
 } from 'node:fs';
 import { join, dirname, basename } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import sharp from 'sharp';
-import { arvioiTiedosto, asetaSiirto } from './hae-viitekuvat.mjs';
+import { arvioiTiedosto, asetaSiirto, robotsOvi } from './hae-viitekuvat.mjs';
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), '..');
-const ROBOTS = join(REPO, 'tools', 'hae-robots.py');
 const COMMONS = 'https://commons.wikimedia.org/w/api.php';
 
 export const KUVAN_PITKA_SIVU = 1600;
@@ -49,15 +47,6 @@ export const ODOTUKSET_S = [30, 60, 120, 240, 480];
 /* ------------------------------------------------------------------ */
 /* Konteksti ja verkko-ovi                                              */
 /* ------------------------------------------------------------------ */
-
-/** Oikea ovi: python3 -I tools/hae-robots.py <url> <ulos> [--wikimedia-rajapinta]. Palauttaa { ok, viesti }. */
-export function robotsOvi(url, ulos, { wmf = false } = {}) {
-  const arg = ['-I', ROBOTS, url, ulos];
-  if (wmf) arg.push('--wikimedia-rajapinta');
-  const r = spawnSync('python3', arg, { encoding: 'utf8', timeout: 15 * 60 * 1000 });
-  const viesti = String(r.stdout || r.stderr || `ei vastausta (${r.error?.message ?? r.status})`).trim().split('\n').pop();
-  return { ok: r.status === 0, viesti };
-}
 
 export function luoKonteksti(o = {}) {
   return {
