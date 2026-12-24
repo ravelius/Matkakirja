@@ -109,8 +109,9 @@ const AIKARAJA_S = 1200;
  * WIKIMEDIA-HAKUJEN KYTKIN, ainoa laatuaan (KK 24.12.2026).
  *   false = tauko: Wikimediaan ei lähde yhtään pyyntöä. Puuttuvat kuvat
  *           jäävät odottamaan, äänet peilataan ja ajo päättyy vihreänä.
- *   true  = haut haku-oven tahdilla. Tämän rivin muutos mainiin käynnistää
- *           peilausajon itsestään (peilaa.yml), ja se hakee odottaneet.
+ *   true  = haut haku-oven tahdilla. Odottaneet hakee seuraava Mac-ajo
+ *           (peilaa-macilla.yml, joka yö ja käsin). GitHubin koneella ovi
+ *           ei hae: sillä ei ole yhteysosoitetta (P-261224-17).
  */
 const WIKIMEDIA_AUKI = false;
 

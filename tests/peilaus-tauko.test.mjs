@@ -150,9 +150,13 @@ test('auki, aikaraja täynnä: loput odottavat seuraavaa ajoa', () => {
   assert.deepEqual(r.ovi, []); assert.match(r.ulos, /aikaraja täyttyi\): 1 odottaa/);
 });
 
-test('työnkulku luo haku-oven tilakansion ennen peilausta: muuten ovi ei hae GitHubin koneella mitään', () => {
-  const tila = readFileSync(join(REPO, 'tools/hae-robots.py'), 'utf8').match(/^TILA = "(.+)"/m)[1];
-  const kulku = readFileSync(join(REPO, '.github/workflows/peilaa.yml'), 'utf8').split('\n').filter((r) => !/^\s*#/.test(r));
-  const luonti = kulku.findIndex((r) => r.includes('install -d') && r.trimEnd().endsWith(` ${dirname(tila)}`));
-  assert.ok(luonti > 0, dirname(tila)); assert.ok(luonti < kulku.findIndex((r) => r.includes('node tools/peilaa-media.mjs')));
+test('Wikimedia peilataan vain Macilla: GitHubin kone hakee äänet, Mac kuvat ja liput (KK 24.12.2026)', () => {
+  const kulku = (n) => readFileSync(join(REPO, '.github/workflows', n), 'utf8').split('\n').filter((r) => !/^\s*#/.test(r)).join('\n');
+  const lajit = (t) => [...t.matchAll(/peilaa-media\.mjs --ulos media --vain (\S+)/g)].map((m) => m[1]);
+  const github = kulku('peilaa.yml'); const mac = kulku('peilaa-macilla.yml');
+  assert.match(github, /runs-on: ubuntu-latest/); assert.deepEqual(lajit(github), ['aanet']); assert.match(github, /peili-ampari\.sh vie aanet$/m);
+  assert.match(mac, /runs-on: \[self-hosted, macOS\]/); assert.deepEqual(lajit(mac), ['kuvat', 'liput']); assert.match(mac, /peili-ampari\.sh vie kuvat liput$/m);
+  // julkinen repo: self-hosted-kone ei saa laueta pushista eikä PR:stä, ja kesken olevaa ajoa ei katkaista
+  assert.doesNotMatch(mac, /^\s*(push|pull_request\w*):/m); assert.match(mac, /github\.actor == github\.repository_owner/); assert.match(mac, /cancel-in-progress: false/);
+  assert.doesNotMatch(github + mac, /yhteysosoite|wikimedia-yhteys/i);   // osoite vain Macin tiedostosta, ovi lukee sen itse
 });

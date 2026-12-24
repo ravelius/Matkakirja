@@ -56,7 +56,7 @@ export function markdown(tarkistus, ryhmat, { commit = '', ajettu = '' } = {}) {
     '',
     ...osio('Puuttuu kokonaan', ryhmat.puuttuu, 'Ei vastaa ämpäristä eikä varareitiltä: todennäköisesti väärä tiedostonimi datassa.'),
     ...osio('Vain varareitillä', ryhmat.varalla, 'Alkuperäinen lähde vastaa, mutta ämpäristä puuttuu: aja peilaus (`.github/workflows/peilaa.yml`) tai tarkista `tools/peilaa-media.mjs`:n lähteet.'),
-    ...osio('Puuttuu ämpäristä, Commonsia ei kysytty', ryhmat.kysymatta, 'Ämpäri ei vastaa. Viikkoajo ei kysy Commonsista, joten peilaamaton kuva ja väärä tiedostonimi näyttävät samalta: aja peilaus, ja jos kuva puuttuu yhä, tarkista nimi.'),
+    ...osio('Puuttuu ämpäristä, Commonsia ei kysytty', ryhmat.kysymatta, 'Ämpäri ei vastaa. Viikkoajo ei kysy Commonsista, joten peilaamaton kuva ja väärä tiedostonimi näyttävät samalta: aja peilaus (`.github/workflows/peilaa-macilla.yml`), ja jos kuva puuttuu yhä, tarkista nimi.'),
     ...osio('Repon varapolut (ei aukko)', ryhmat.varapolku, '`oma`-kentän repopolku; saman rivin `ampari`-osoite on oikea (siirtoputkiraportin havainto 1). Tiedoksi.'),
     'Issue päivittyy joka viikko ja sulkeutuu itsestään, kun aukkoja ei ole.',
   ].join('\n');
