@@ -132,7 +132,7 @@ export const TIETAJATASOT = [
     nimi: 'Isoisän perillinen',
     raja: 6000,
     varssy: 'Kirja kädestä käteen käy, / tieto suvussa syvenee.',
-    onnittelu: 'Sinusta on tullut Isoisän perillinen! Vuoden 1873 matkapäiväkirja '
+    onnittelu: 'Sinusta on tullut Isoisän perillinen! Vuosien 1873–1875 matkapäiväkirja '
       + 'on nyt yhtä paljon sinun kuin hänen.',
   },
   {

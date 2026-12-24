@@ -76,7 +76,7 @@ export const PERIAATTEET = {
       + 'että maailma on suurempi kuin oma ympäristö. Jokaisella '
       + 'pysähdyksellä on jotain katsottavaa: valokuva silloin ja nyt, maan '
       + 'tunnusluvut, kaupungin musiikkia ja ruokaa.' },
-    { otsikko: 'Kaksi ääntä', teksti: 'Isoisän päiväkirja vuodelta 1873 ja nuoren Foggin havainto tänään. '
+    { otsikko: 'Kaksi ääntä', teksti: 'Isoisän päiväkirja vuosilta 1873–1875 ja nuoren Foggin havainto tänään. '
       + 'Vanha ääni loistaa siinä, mikä ei ole muuttunut, ja on toivottoman '
       + 'vanhentunut nimissä ja rajoissa.' },
     { otsikko: 'Totuus ja lähteet', teksti: 'Jokainen väittämä on tarkistettavissa. Epävarmaa ei väitetä eikä '

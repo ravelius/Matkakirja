@@ -161,8 +161,8 @@ export const KEKSINNOT = [
       + 'liikevaisto ja rohkaisu veivät koneet tehtaisiin. Vanhoilla '
       + 'päivillään hän kokeili kaikkea kopiokoneesta veistoksia '
       + 'jäljentävään koneeseen ja kirjoitti, ettei ollut koskaan tuntenut '
-      + 'itseään keksijäksi vaan parantelijaksi. Foggin isoisän matkatessa '
-      + 'vuonna 1873 Wattin patentin vanhenemisesta oli kulunut 73 vuotta, '
+      + 'itseään keksijäksi vaan parantelijaksi. Foggin isoisän '
+      + 'lähtövuonna 1873 Wattin patentin vanhenemisesta oli kulunut 73 vuotta, '
       + 'ja hänen koneensa jälkeläiset vetivät jo junia ja laivoja koko '
       + 'Euroopassa.',
     /*
@@ -257,7 +257,7 @@ export const KEKSINNOT = [
       + 'kylpyläkaupungissa Balaruc-les-Bainsissa keksittyään sitä ennen '
       + 'itsetoimivan hydraulisen vesipumpun. Perheen paperitehdas jatkoi '
       + 'toimintaansa nimellä Canson-Montgolfier. Kun Foggin isoisä '
-      + 'matkusti vuonna 1873, tehdas valmisti yhä paperia Annonayssa — '
+      + 'lähti matkaan vuonna 1873, tehdas valmisti yhä paperia Annonayssa — '
       + 'ja pallosta oli tullut sodan väline: kolme vuotta aiemmin '
       + 'piiritetystä Pariisista oli noussut noin 66 ilmapalloa, jotka '
       + 'veivät postia ja sotaministeri Léon Gambettan saksalaisten '
@@ -324,7 +324,7 @@ export const KEKSINNOT = [
       + 'sieltä enää. Hän tutki myös lintuja ja kuvasi ensimmäisenä '
       + 'tarkasti, miten vastakuoriutunut käenpoikanen työntää '
       + 'isäntälinnun munat pesästä. Vaimo Catherine kuoli tuberkuloosiin '
-      + '1815, esikoispoika jo 1810. Kun Foggin isoisä matkusti vuonna '
+      + '1815, esikoispoika jo 1810. Kun Foggin isoisä lähti matkaan vuonna '
       + '1873, rokotus oli Britanniassa lakisääteinen pakko: vuoden 1871 '
       + 'laki asetti jokaiseen piiriin rokotusvirkailijan ja sakot '
       + 'laiminlyönnistä, ja pakko oli synnyttänyt äänekkään '
@@ -383,7 +383,7 @@ export const KEKSINNOT = [
       + 'kotiinsa vetäytyvä: hän meni naimisiin 49-vuotiaana, sai kolme '
       + 'poikaa ja siirtyi vanhoilla päivillään Camnagon tilalleen pois '
       + 'julkisuudesta. Napoleon teki hänestä kreivin 1810. Kun Foggin '
-      + 'isoisä matkusti vuonna 1873, Voltan pinon jälkeläiset eli '
+      + 'isoisä lähti matkaan vuonna 1873, Voltan pinon jälkeläiset eli '
       + 'kemialliset paristot antoivat virran Euroopan lennätinasemille — '
       + 'mutta niiden yksinvalta oli päättymässä, sillä Zénobe Gramme oli '
       + 'esitellyt Pariisin tiedeakatemialle 1871 dynamon, joka tekee '
@@ -442,7 +442,7 @@ export const KEKSINNOT = [
       + 'lähes viisikymppisenä hän alkoi keksiä koneita. Lyonin kutojat '
       + 'vastustivat konetta rajusti, ja kaupunki nousi kutojakapinaan '
       + 'vielä 1831 ja 1834, Jacquardin kuolinvuonna. Kun Foggin isoisä '
-      + 'matkusti vuonna 1873, Lyon oli yhä Euroopan silkkikaupunki ja '
+      + 'lähti matkaan vuonna 1873, Lyon oli yhä Euroopan silkkikaupunki ja '
       + 'reikäkorttiketju sen arkinen työkalu; keksijälle oli pystytetty '
       + 'patsas kotikaupunkiin jo 1840.',
     kuva: {
@@ -500,7 +500,7 @@ export const KEKSINNOT = [
       + 'kehitti kaivoslampun samaan aikaan kuin Humphry Davy, häntä '
       + 'syytettiin idean varastamisesta — ja hän kantoi loppuikänsä '
       + 'epäluuloa teoreettisia oppineita kohtaan. Kun Foggin isoisä '
-      + 'matkusti vuonna 1873, Stephenson oli ollut kuolleena 25 vuotta, '
+      + 'lähti matkaan vuonna 1873, Stephenson oli ollut kuolleena 25 vuotta, '
       + 'Newcastleen oli pystytetty muistomerkki 1862 ja hänen '
       + 'valitsemansa raideleveys oli tulossa maailman standardiksi.',
     kuva: {
@@ -542,7 +542,7 @@ export const KEKSINNOT = [
       + '\n\n'
       + 'Rautatiet ottivat laitteen käyttöön junien ohjaamiseen. Vuonna 1845 '
       + 'lennätin auttoi pidättämään murhaajan, joka oli paennut junalla — ja '
-      + 'siitä alkoi laitteen maine. Isoisän matkan aikaan 1873 lennätinkaapelit '
+      + 'siitä alkoi laitteen maine. Isoisän lähtövuonna 1873 lennätinkaapelit '
       + 'ylittivät jo Atlantin.',
     henkilojuttu: 'William Fothergill Cooke (1806–1879) oli kirurgin poika, joka '
       + 'palveli viisi vuotta Intian armeijassa ja opiskeli sen jälkeen '
@@ -559,7 +559,7 @@ export const KEKSINNOT = [
       + 'päässeet yksimielisyyteen siitä, kumman keksintö lennätin oli. '
       + 'Wheatstone kammosi esiintymistä niin, että hänen ensimmäinen '
       + 'luentosarjansa King\'s Collegessa epäonnistui täysin. Kun Foggin '
-      + 'isoisä matkusti vuonna 1873, molemmat elivät ja olivat '
+      + 'isoisä lähti matkaan vuonna 1873, molemmat elivät ja olivat '
       + 'ritareita: Wheatstone valittiin sinä vuonna Ranskan '
       + 'tiedeakatemian ulkojäseneksi ja sai Ampère-mitalin, ja Cookelle '
       + 'oli myönnetty 1871 valtion eläke, sillä hänen rahansa olivat '
@@ -625,7 +625,7 @@ export const KEKSINNOT = [
       + 'sanoin: ”Olen siepannut valon — olen pysäyttänyt sen lennon.” '
       + 'Maaliskuussa 1839 dioraamateatteri paloi, ja Daguerre kehotti '
       + 'palomiehiä pelastamaan viidennen kerroksen, jossa olivat hänen '
-      + 'levynsä ja muistiinpanonsa. Kun Foggin isoisä matkusti vuonna '
+      + 'levynsä ja muistiinpanonsa. Kun Foggin isoisä lähti matkaan vuonna '
       + '1873, dagerrotypia oli jo mennyttä aikaa: märkälevymenetelmä oli '
       + 'syrjäyttänyt sen 1850-luvulla, ja jo 1860 harva valokuvaaja '
       + 'käytti enää Daguerren hopealevyjä.',
@@ -684,7 +684,7 @@ export const KEKSINNOT = [
       + 'Robert Mushet, jonka keksintö korjasi menetelmän viimeisen '
       + 'virheen, jäi puille paljaille; eläkettä Bessemer alkoi maksaa '
       + 'vasta kun Mushetin 16-vuotias tytär tuli yksin Lontooseen '
-      + 'vaatimaan sitä. Kun Foggin isoisä matkusti vuonna 1873, Bessemer '
+      + 'vaatimaan sitä. Kun Foggin isoisä lähti matkaan vuonna 1873, Bessemer '
       + 'oli Iron and Steel Instituten puheenjohtaja, virassa 1871–1873.',
     kuva: {
       osoite: `${KEKSINTO_KUVAJUURI}/muotokuva/1856-henry-bessemer.jpg`,
@@ -737,7 +737,7 @@ export const KEKSINNOT = [
       + '\n\n'
       + 'Nobel oli yksinäinen, masennukseen taipuvainen ja jatkuvasti '
       + 'kivuilta kärsivä mies. Hän ei mennyt naimisiin, ja tehtaitaan '
-      + 'hän johti kirjeitse ympäri Eurooppaa. Kun Foggin isoisä matkusti '
+      + 'hän johti kirjeitse ympäri Eurooppaa. Kun Foggin isoisä lähti matkaan '
       + 'vuonna 1873, Nobel muutti Hampurin liepeiltä Krümmelistä '
       + 'Pariisiin Avenue de Malakoffin varrelle ja asui siellä vuoteen '
       + '1891. Dynamiitti oli silloin kuuden vuoden ikäinen; palkinnoista '
@@ -796,7 +796,7 @@ export const KEKSINNOT = [
       + 'saadakseen toisen vaimonsa suostumaan, ja avioerosta noussut '
       + 'kohu maksoi hänelle paikan Venäjän tiedeakatemiassa. Kemian '
       + 'ohella hän tutki öljyä, mittayksiköitä ja Jäämerta. Kun Foggin '
-      + 'isoisä matkusti vuonna 1873, jaksollinen järjestelmä oli neljän '
+      + 'isoisä lähti matkaan vuonna 1873, jaksollinen järjestelmä oli neljän '
       + 'vuoden ikäinen ja yhä pelkkä väite: ensimmäinen Mendelejevin '
       + 'ennustama alkuaine, gallium, löytyi vasta 1875 ja skandium ja '
       + 'germanium sen jälkeen.',
@@ -979,7 +979,7 @@ export const KEKSINNOT = [
       + 'ja Herman Schumm. Myöhemmin Otto menetti tärkeimmän patenttinsa, '
       + 'kun hänen entinen työnjohtajansa Gottlieb Daimler löysi '
       + 'vanhemman ranskalaisen patentin samaan ajatukseen. Kun Foggin '
-      + 'isoisä matkusti vuonna 1873, Otton ja Eugen Langenin yhtiö oli '
+      + 'isoisä lähti matkaan vuonna 1873, Otton ja Eugen Langenin yhtiö oli '
       + 'juuri muuttanut Kölnin Deutziin ja ottanut nimen '
       + 'Gasmotoren-Fabrik Deutz — mutta myytävä kone oli yhä äänekäs '
       + 'ilmakehämoottori, ja nelitahtiseen oli kolme vuotta.',
@@ -1036,7 +1036,7 @@ export const KEKSINNOT = [
       + 'kansainvälistyi heti, ja veljet hoitivat Lontoon ja Pietarin. '
       + 'Hän kannatti avoimesti työväen aseman parantamista ja kirjoitti, '
       + 'ettei päämääränä saa olla tehdas, jossa ”työn orjat” raatavat '
-      + 'rikkaiden käsissä. Kun Foggin isoisä matkusti vuonna 1873, '
+      + 'rikkaiden käsissä. Kun Foggin isoisä lähti matkaan vuonna 1873, '
       + 'Siemens & Halske oli jo rakentanut yli 11 000 kilometrin '
       + 'lennätinlinjan Lontoosta Kalkuttaan, mutta sähköveturiin oli '
       + 'kuusi vuotta ja aatelisarvoonsa viisitoista.',
@@ -1093,7 +1093,7 @@ export const KEKSINNOT = [
       + 'Vuonna 1868 Pasteur sai aivohalvauksen, joka halvaannutti hänen '
       + 'vasemman puolensa; sen jälkeen kokeet tekivät hänen ohjeidensa '
       + 'mukaan avustajat Émile Roux ja Charles Chamberland. Kun Foggin '
-      + 'isoisä matkusti vuonna 1873, halvauksesta toipunut 50-vuotias '
+      + 'isoisä lähti matkaan vuonna 1873, halvauksesta toipunut 50-vuotias '
       + 'Pasteur valittiin Ranskan lääketieteen akatemian jäseneksi — '
       + 'raivotautirokotteeseen oli vielä kaksitoista vuotta.',
     kuva: {
@@ -1151,7 +1151,7 @@ export const KEKSINNOT = [
       + 'pois epäluotettavan yhtiökumppanin. Kun auto ei mennyt kaupaksi, '
       + 'hän ajoi 1888 poikiensa kanssa 104 kilometriä Mannheimista '
       + 'Pforzheimiin miehelleen kertomatta ja keksi matkalla jarrupalat. '
-      + 'Kun Foggin isoisä matkusti vuonna 1873, Benz oli 28-vuotias '
+      + 'Kun Foggin isoisä lähti matkaan vuonna 1873, Benz oli 28-vuotias '
       + 'vastavihitty konepajanpitäjä, jonka yritys oli kaatumassa; '
       + 'esikoispoika Eugen syntyi samana vuonna, ja autoon oli '
       + 'kolmetoista vuotta.',
@@ -1207,7 +1207,7 @@ export const KEKSINNOT = [
       + 'Kun koe lopulta onnistui, Hertz ei nähnyt sille mitään käyttöä: '
       + 'kyse oli hänen mukaansa vain siitä, että Maxwell oli ollut '
       + 'oikeassa. Hän kuoli 36-vuotiaana leikkauksen jälkitautiin. Kun '
-      + 'Foggin isoisä matkusti vuonna 1873, Hertz oli 16-vuotias '
+      + 'Foggin isoisä lähti matkaan vuonna 1873, Hertz oli 16-vuotias '
       + 'koululainen Hampurissa — ja samana vuonna ilmestyi James Clerk '
       + 'Maxwellin teos A Treatise on Electricity and Magnetism, jonka '
       + 'ennustuksen Hertz viisitoista vuotta myöhemmin todisti todeksi.',
@@ -1263,7 +1263,7 @@ export const KEKSINNOT = [
       + 'olivat Titanicin radiohuoneessa 1912. Fysiikan Nobelin hän sai '
       + '1909 yhdessä Ferdinand Braunin kanssa. Vuonna 1923 hän liittyi '
       + 'Italian fasistiseen puolueeseen ja nousi sen aikana maan '
-      + 'tiedeakatemian johtoon. Kun Foggin isoisä matkusti vuonna 1873, '
+      + 'tiedeakatemian johtoon. Kun Foggin isoisä lähti matkaan vuonna 1873, '
       + 'Marconia ei ollut vielä olemassa — hän syntyi seuraavana '
       + 'keväänä, eikä kukaan ollut vielä osoittanut radioaaltojen olevan '
       + 'olemassa.',
@@ -1319,7 +1319,7 @@ export const KEKSINNOT = [
       + 'kieltäytyi pitämästä Nobel-luentoa ja määräsi kirjeenvaihtonsa '
       + 'hävitettäväksi kuolemansa jälkeen. Patenttia hän ei ottanut, '
       + 'koska halusi löydön kaikkien käyttöön. Kun Foggin isoisä '
-      + 'matkusti vuonna 1873, Röntgen oli 28-vuotias apulainen, joka '
+      + 'lähti matkaan vuonna 1873, Röntgen oli 28-vuotias apulainen, joka '
       + 'seurasi opettajaansa August Kundtia Würzburgista Strasbourgiin; '
       + 'vaimo Anna Bertha oli naitu vuotta aiemmin, eikä rahaa juuri '
       + 'ollut.',
@@ -1378,7 +1378,7 @@ export const KEKSINNOT = [
       + '1905 keskittyäkseen väriin; heidän autochrome-menetelmänsä tuli '
       + 'markkinoille 1907. Kymmenessä vuodessa yhtiön kuvaajat olivat '
       + 'silti ehtineet tehdä yli tuhat lyhyttä elokuvaa arjesta ja '
-      + 'työstä. Kun Foggin isoisä matkusti vuonna 1873, '
+      + 'työstä. Kun Foggin isoisä lähti matkaan vuonna 1873, '
       + 'Auguste oli kymmenen ja Louis kahdeksan vuoden ikäinen '
       + 'koulupoika Lyonissa, ja heidän isänsä otti muotokuvia '
       + 'lasilevyille.',
@@ -1444,7 +1444,7 @@ export const KEKSINNOT = [
       + 'tappaa hänet, ja toinen räjähdys vei häneltä kuukausia '
       + 'sairaalassa sekä osan näöstä. Vuonna 1913 hän katosi yöllä '
       + 'laivasta matkalla Antwerpenistä Lontooseen; pankkitilit olivat '
-      + 'tyhjät, ja kuolinsyy on yhä avoin. Kun Foggin isoisä matkusti '
+      + 'tyhjät, ja kuolinsyy on yhä avoin. Kun Foggin isoisä lähti matkaan '
       + 'vuonna 1873, Diesel päätti peruskoulunsa luokkansa parhaana ja '
       + 'kirjoittautui Augsburgin vasta perustettuun teollisuuskouluun.',
     kuva: {
@@ -1501,7 +1501,7 @@ export const KEKSINNOT = [
       + 'ja suoritti kaksi tutkintoa. Kotimaahan hän olisi halunnut '
       + 'jäädä, mutta Krakovan yliopisto ei ottanut naista töihin, ja '
       + 'Pierre Curien kirje käänsi hänet takaisin Pariisiin. Kun '
-      + 'Foggin isoisä matkusti vuonna '
+      + 'Foggin isoisä lähti matkaan vuonna '
       + '1873, Maria oli viisivuotias Varsovassa eikä radioaktiivisuutta '
       + 'tunnettu lainkaan — koko sanan hän keksi itse vasta '
       + 'neljännesvuosisataa myöhemmin.',
@@ -1558,7 +1558,7 @@ export const KEKSINNOT = [
       + 'armeijasta 52-vuotiaana huonosti sujuneiden sotaharjoitusten '
       + 'jälkeen, hän erotti ensimmäisen insinöörinsä ja kiinnitti '
       + 'lopulta vaimonsa maat lainan vakuudeksi. Kun Foggin isoisä '
-      + 'matkusti vuonna 1873, Zeppelin ylennettiin toukokuussa majuriksi '
+      + 'lähti matkaan vuonna 1873, Zeppelin ylennettiin toukokuussa majuriksi '
       + '— ja vasta seuraavan vuoden maaliskuussa hän kirjoitti '
       + 'päiväkirjaansa ensimmäisen kuvauksen jäykkärunkoisesta '
       + 'ilmalaivasta, jonka sisällä olisi useita erillisiä kaasusäkkejä.',
@@ -1615,7 +1615,7 @@ export const KEKSINNOT = [
       + 'saadakseen koneen nokan ylös. Douaissa pakoputken eriste irtosi '
       + 'ja poltti hänen kenkänsä puhki, mutta hän lensi lentonsa '
       + 'loppuun; kolmannen asteen palovammat paranivat yli kaksi '
-      + 'kuukautta. Kun Foggin isoisä matkusti vuonna 1873, Blériot oli '
+      + 'kuukautta. Kun Foggin isoisä lähti matkaan vuonna 1873, Blériot oli '
       + 'vuoden ikäinen lapsi Cambraissa, eikä yksikään ihminen ollut '
       + 'vielä lentänyt moottorikoneella.',
     kuva: {
@@ -1682,7 +1682,7 @@ export const KEKSINNOT = [
       + 'sinettivahasta. Kun hän tuli esittelemään laitettaan Daily '
       + 'Expressin toimitukseen, uutispäällikkö pyysi hankkiutumaan eroon '
       + '”hullusta, jolla on kone langattomaan näkemiseen”. Kun Foggin '
-      + 'isoisä matkusti vuonna 1873, Bairdia ei ollut syntynyt — mutta '
+      + 'isoisä lähti matkaan vuonna 1873, Bairdia ei ollut syntynyt — mutta '
       + 'helmikuussa 1873 Willoughby Smith kertoi Lontoon '
       + 'lennätininsinööreille, että valo muuttaa seleenin '
       + 'sähkönjohtavuutta. Siitä havainnosta alkoi tie televisioon.',
@@ -1740,7 +1740,7 @@ export const KEKSINNOT = [
       + 'havaitsi, että antiseptiset aineet tappoivat haavoittuneita '
       + 'enemmän kuin itse tulehdus, ja osoitti sen kokeella 1917 — mutta '
       + 'armeijan lääkärit jatkoivat entiseen tapaan. Kun Foggin isoisä '
-      + 'matkusti vuonna 1873, tulehtuneelle haavalle ei ollut mitään '
+      + 'lähti matkaan vuonna 1873, tulehtuneelle haavalle ei ollut mitään '
       + 'tehtävissä: Joseph Lister oli tuonut karbolihapon leikkaussaliin '
       + 'vasta 1860-luvun puolivälissä, eikä bakteereja tappavia '
       + 'lääkkeitä ollut olemassa.',

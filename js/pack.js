@@ -110,7 +110,7 @@ export function factSource(fact) {
 
 export const VOICES = {
   nuori: 'Nuoren Foggin havainto',
-  isoisa: 'Isoisän päiväkirjasta, 1873',
+  isoisa: 'Isoisän päiväkirjasta',
 };
 
 /** Kumman äänellä tieto kerrotaan: 'isoisa' vai 'nuori'. */

@@ -317,7 +317,7 @@ export function renderQuiz(ui) {
     // Väittämässä puhuu isoisä, ei peli: otsikko kertoo äänen ja paikan,
     // jota merkintä koskee — se on usein muu kuin pelaajan sijainti.
     const aihe = quiz.place ? ` · ${quiz.place}` : '';
-    otsikko = `Isoisän päiväkirjasta, 1873${aihe} — pitääkö tämä yhä paikkansa?`;
+    otsikko = `Isoisän päiväkirjasta${aihe} — pitääkö tämä yhä paikkansa?`;
   } else if (kaariTarina) {
     /*
      * Tarinakaaren kohtaaminen: kehyksenä kaupunki ja kohtaaminen —
