@@ -138,9 +138,12 @@ suositus osuisi kaikkeen eikä erottelisi mitään.
 Viitehaku yksinään (ei maksa mitään, ei generoi):
 
 ```
-NODE_USE_ENV_PROXY=1 node tools/hae-viitekuvat.mjs "Näsinneula" "Tampere" \
+node tools/hae-viitekuvat.mjs "Näsinneula" "Tampere" \
   --wiki "Näsinneula" --suosi "deck,obsevation,ravintola"
 ```
+
+Kaikki haut kulkevat haku-ovesta (`tools/hae-robots.py`). Kun Wikimedia on tauolla,
+haku keskeytyy virheeseen `KIELLETTY seis-aika …` eikä väitä, ettei kuvia ole.
 
 Tulostaa tunnistustavan, kelvollisten kuvien lukumäärän, valitut
 viitteet tekijöineen ja lisensseineen sekä hylätyt.
