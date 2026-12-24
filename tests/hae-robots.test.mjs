@@ -188,6 +188,21 @@ test('Commons-kuva: vastaus, joka ei ole kuva, ei tallennu', () => {
   assert.equal(r.koodi, 1); assert.match(r.teksti, /ei ole kuva/); assert.ok(!existsSync(f));
 });
 
+test('rajapinta-poikkeus lipulla: Commons, Wikipedia ja Wikidata (KK 24.12.2026); muu polku tai palvelin pysyy kiinni', () => {
+  const f = join(tmp, 'api.json'); const lippu = '--wikimedia-rajapinta';
+  for (const h of ['commons.wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org']) {
+    const url = `https://${h}/w/api.php?action=query`;
+    const r = commons([url, f, lippu]);
+    assert.equal(r.koodi, 0, r.teksti); assert.equal(r.haut.length, 1); assert.match(r.teksti, /POIKKEUS: Wikimedian rajapinta/);
+    for (const argv of [[url, f], [`https://${h}/wiki/Q90`, f, lippu]]) {
+      const e = commons(argv); assert.equal(e.koodi, 1, argv.join(' ')); assert.equal(e.haut.length, 0);
+    }
+  }
+  for (const h of ['wikidata.org.example.com', 'eiwikidata.org', 'query.wikidata.com']) {
+    assert.equal(commons([`https://${h}/w/api.php?action=query`, f, lippu]).haut.length, 0, h);
+  }
+});
+
 // Wikimedian yhteinen lukko, väli ja seis-aika (KK 24.12.2026 klo 8.3x). EI VERKKOA: http_proxy vie kaikki pyynnöt paikalliselle
 // palvelimelle, ja ajuri estää yhteyden kaikkialle muualle kuin 127.0.0.1:een.
 const AJURI = `

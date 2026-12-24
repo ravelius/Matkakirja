@@ -207,6 +207,14 @@ jobs:
             echo "Manifesti noudettu: $(wc -c < media/manifesti.json) tavua"
           fi
 
+      # Wikimedia haetaan vain haku-ovesta (tools/hae-robots.py), ja ovi
+      # pitää väliajat ja tauot kiinteässä tilakansiossa. Ilman kansiota
+      # ovi ei hae mitään. Lajit ajetaan peräkkäin samalla koneella, joten
+      # tahti ja palvelimen pyytämä tauko ovat niille yhteiset. Haut
+      # avaa ja sulkee tools/peilaa-media.mjs:n kytkin WIKIMEDIA_AUKI.
+      - name: Haku-oven tilakansio
+        run: sudo install -d -o "$(id -un)" /Users/Shared/Claude/hakuovi
+
       - name: Peilaa puuttuvat
         env:
           # Lajivalinta on olemassa vain käsin käynnistettäessä. Pushista ja
