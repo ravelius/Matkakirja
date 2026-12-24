@@ -21,7 +21,7 @@
 # Palvelimen torjunta (403, 429) pysäyttää kuten muutkin. Lisenssin tarkistaa kutsuja tiedoston sivulta; ovi ei lue sitä itse.
 # YHTEINEN TILA (KK 24.12.2026 klo 8.3x): väli ja seis-ajat ovat kaikille sessioille samassa tiedostossa TILA (HAE_TILA kelpaa vain
 # paikalliselle palvelimelle). Wikimedian kaikki palvelimet ovat YKSI palvelin: yksi lukko (yksi pyyntö kerrallaan koko koneella, myös
-# robots.txt ja vastauksen luku) ja yksi 8 s:n väli. 429 tai 503 → seis-aika tilaan (Retry-After, puuttuu → 15 min; 429:n jälkeen AINA
+# robots.txt ja vastauksen luku) ja yksi 8 s:n väli edellisen vastauksen alusta. 429 tai 503 → seis-aika tilaan (Retry-After, puuttuu → 15 min; 429:n jälkeen AINA
 # vähintään 15 min, PT 24.12.: kuvapalvelin pyysi 10 s, mutta torjui yhä tunnin päästä), ja ovi kieltäytyy
 # siltä palvelimelta kaikilta, kunnes aika on kulunut. Tila ei aukea → ei haeta. --otsakkeet <tiedosto> tallettaa jokaisen vastauksen otsakkeet.
 import sys, os, re, time, json, fcntl, contextlib, email.utils, urllib.request, urllib.error, urllib.parse
@@ -141,6 +141,11 @@ def odota(host, viive):
     if vuoro > nyt: time.sleep(vuoro - nyt)
     tarkista_seis(host)     # toinen sessio on voinut saada 429:n odotuksen aikana
 
+def leimaa(host):
+    # väli alkaa vastauksesta, ei varatusta vuorosta: kuormassa pyyntö lähtee vuoronsa jälkeen myöhässä, ja seuraava tuli liian pian
+    # (24.12. mitattu 740 ms, kun väli oli 1 s). Toisen session myöhempi varaus säilyy (max).
+    with tila(host) as t: t[avain(host)] = max(t.get(avain(host), 0), time.time())
+
 def vapauta():
     global _wm_lukko
     if _wm_lukko: _wm_lukko.close()
@@ -180,6 +185,7 @@ def pyyda(url, host, viive=0):   # odota() pitää vähintään VALI_S:n
         e.seis = kirjaa_seis(host, e) if e.code in (429, 503) else ''
         talleta_otsakkeet(url, e.code, e.headers)
         raise
+    finally: leimaa(host)
     talleta_otsakkeet(url, r.status, r.headers)
     return r
 

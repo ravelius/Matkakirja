@@ -191,7 +191,7 @@ test('Commons-kuva: vastaus, joka ei ole kuva, ei tallennu', () => {
 // Wikimedian yhteinen lukko, väli ja seis-aika (KK 24.12.2026 klo 8.3x). EI VERKKOA: http_proxy vie kaikki pyynnöt paikalliselle
 // palvelimelle, ja ajuri estää yhteyden kaikkialle muualle kuin 127.0.0.1:een.
 const AJURI = `
-import importlib.util, sys, json, socket
+import importlib.util, sys, json, socket, os
 aito = socket.socket.connect
 def vain_paikallinen(self, osoite):
     if osoite[0] != '127.0.0.1': raise AssertionError('VERKKOON EI SAA MENNÄ: ' + str(osoite))
@@ -200,6 +200,11 @@ socket.socket.connect = vain_paikallinen
 s = importlib.util.spec_from_file_location('h', ${JSON.stringify(TYO)}); h = importlib.util.module_from_spec(s); s.loader.exec_module(h)
 h.TILA = sys.argv[1]; h.VALI_S = float(sys.argv[2]); h.SEIS_S = float(sys.argv[3])
 sys.argv = ['h'] + sys.argv[4:]
+aito_avaa = h._AVAA.open
+def myohassa(req, **k):   # kuormitettu kone: robots.txt-pyyntö lähtee vasta tämän verran vuoronsa jälkeen
+    if req.full_url.endswith('/robots.txt'): h.time.sleep(float(os.environ['KOE_LAHTOVIIVE']))
+    return aito_avaa(req, **k)
+h._AVAA.open = myohassa
 sys.exit(h.main())`;
 async function wikimedia(vastaa, koe) {
   const pyynnot = []; let auki = 0; let enintaan = 0;
@@ -218,9 +223,9 @@ async function wikimedia(vastaa, koe) {
   const tila = join(tmp, `wm-${tiloja += 1}.json`);
   const env = { ...process.env, http_proxy: osoite, https_proxy: osoite, HAE_TILA: join(tmp, 'ei-kayteta.json'), HAE_VALI_S: '0' };
   for (const k of ['no_proxy', 'NO_PROXY', 'HTTP_PROXY', 'HTTPS_PROXY']) delete env[k];
-  const hae = (url, { vali: s = 0, seis = 900, lisa = [] } = {}) => new Promise((res) => {
+  const hae = (url, { vali: s = 0, seis = 900, lahto = 0, lisa = [] } = {}) => new Promise((res) => {
     const ulos = join(tmp, `wm-ulos-${tiloja += 1}`);
-    const p = spawn('python3', ['-I', '-B', '-c', AJURI, tila, String(s), String(seis), url, ulos, ...lisa], { env });
+    const p = spawn('python3', ['-I', '-B', '-c', AJURI, tila, String(s), String(seis), url, ulos, ...lisa], { env: { ...env, KOE_LAHTOVIIVE: String(lahto) } });
     let out = ''; p.stdout.on('data', (d) => (out += d)); p.stderr.on('data', (d) => (out += d));
     p.on('close', (code) => res({ code, out: out.trim(), ulos }));
   });
@@ -229,29 +234,30 @@ async function wikimedia(vastaa, koe) {
 const luetila = (f) => JSON.parse(readFileSync(f, 'utf8'));
 
 test('Wikimedia: yksi lukko ja yksi väli kaikille palvelimille, myös robots.txt; vastauksen luku lukon alla', async () => {
-  // vastaus (1,3 s) on väliä (1 s) hitaampi: ilman lukkoa toinen sessio ehtisi rinnalle
+  // vastaus (1,3 s) on väliä (1 s) hitaampi: ilman lukkoa toinen sessio ehtisi rinnalle. Joka toinen pyyntö lähtee 0,3 s myöhässä.
+  // Väli pitää kuormasta riippumatta: ovi odottaa sen edellisen vastauksen jälkeen, ja palvelin kirjaa pyynnön ennen vastausta.
   await wikimedia((u) => (u.pathname === '/hidas' ? { viive: 1300 } : {}), async ({ hae, pyynnot, enintaan }) => {
-    const t = await Promise.all(['commons.wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org', 'www.mediawiki.org'].map((h) => hae(`http://${h}/hidas`, { vali: 1 })));
+    const t = await Promise.all(['commons.wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org', 'www.mediawiki.org'].map((h) => hae(`http://${h}/hidas`, { vali: 1, lahto: 0.3 })));
     for (const r of t) assert.equal(r.code, 0, r.out);
     assert.equal(pyynnot.length, 8); assert.equal(enintaan(), 1, 'enintään yksi pyyntö kerrallaan');
-    for (let i = 1; i < 8; i += 1) assert.ok(pyynnot[i].klo - pyynnot[i - 1].klo >= 950, `väli ${i}: ${pyynnot[i].klo - pyynnot[i - 1].klo} ms`);
+    for (let i = 1; i < 8; i += 1) assert.ok(pyynnot[i].klo - pyynnot[i - 1].klo >= 990, `väli ${i}: ${pyynnot[i].klo - pyynnot[i - 1].klo} ms`);
     for (const p of pyynnot) assert.equal(p.ua, 'lisenssitarkistus-tyokalu/1.0');
   });
 });
 
 test('Wikimedia: 429 sulkee kaikki Wikimedian palvelimet kaikilta, kunnes Retry-After on kulunut; muut palvelimet jatkavat', async () => {
   let raja = true;
-  await wikimedia((u) => (u.pathname === '/kuva.jpg' && raja ? { status: 429, otsakkeet: { 'Retry-After': '4' }, runko: '<p>liikaa</p>' } : {}), async ({ hae, pyynnot, tila }) => {
-    const r = await hae('http://upload.wikimedia.org/kuva.jpg', { seis: 1 }); raja = false;   // vähimmäistauko lyhennetty: Retry-After 4 on pidempi ja voittaa
-    assert.equal(r.code, 1); assert.match(r.out, /^VIRHE HTTP 429; Retry-After 4; seis .* asti kaikilta/); assert.match(readFileSync(`${r.ulos}.429.txt`, 'utf8'), /liikaa/);
-    const s = luetila(tila)._seis.wikimedia; assert.equal(s.koodi, 429); assert.ok(Math.abs(s.asti - s.klo - 4) < 0.1);
+  await wikimedia((u) => (u.pathname === '/kuva.jpg' && raja ? { status: 429, otsakkeet: { 'Retry-After': '600' }, runko: '<p>liikaa</p>' } : {}), async ({ hae, pyynnot, tila }) => {
+    const r = await hae('http://upload.wikimedia.org/kuva.jpg', { seis: 1 }); raja = false;   // vähimmäistauko lyhennetty: Retry-After 600 on pidempi ja voittaa
+    assert.equal(r.code, 1); assert.match(r.out, /^VIRHE HTTP 429; Retry-After 600; seis .* asti kaikilta/); assert.match(readFileSync(`${r.ulos}.429.txt`, 'utf8'), /liikaa/);
+    const s = luetila(tila)._seis.wikimedia; assert.equal(s.koodi, 429); assert.ok(Math.abs(s.asti - s.klo - 600) < 0.1);
     const n = pyynnot.length;
     for (const h of ['upload.wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org']) {
       const e = await hae(`http://${h}/x`); assert.equal(e.code, 1); assert.match(e.out, /^KIELLETTY seis-aika .*upload\.wikimedia\.org vastasi 429/); assert.ok(!/HTTP 429/.test(e.out));
     }
     assert.equal(pyynnot.length, n, 'seis-aikana ei yhtään pyyntöä');
     assert.equal((await hae('http://example.org/x')).code, 0, 'muu palvelin ei ole seis');
-    await new Promise((res) => setTimeout(res, Math.max(0, s.asti * 1000 - Date.now()) + 100));
+    const t = luetila(tila); t._seis.wikimedia.asti = Date.now() / 1000 - 1; writeFileSync(tila, JSON.stringify(t));   // aika kuluu tilassa, ei kellossa
     assert.equal((await hae('http://fi.wikipedia.org/x')).code, 0, 'aika kulunut: ovi auki');
   });
 });
