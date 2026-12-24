@@ -25,7 +25,7 @@ export const OPAS_KAYDYT = 40;
 export const OPAS_TOIVE_KATTO = 300;
 /** Paikan pitää olla näin lähellä kaupunkia (tai nykyistä paikkaa); kauempaa löytynyt on väärä samanniminen artikkeli. */
 export const OPAS_KAUPUNGIN_SADE_M = 40000;
-const UA = 'Matkakirja-opas/1.0 (https://matkakirja.app; peli@matkakirja.app)';
+const UA = 'Matkakirja-opas/1.0 (+https://matkakirja.app)';
 const KIELET = ['fi', 'en'];   // kaupungin sijainti: fi, sitten en
 
 export const OPAS_KEHOTE = `Olet Matkakirja-pelin kertoja ja opas, ja puhut suomea. Kuulijasi on nuori Fogg, isoisänsä \

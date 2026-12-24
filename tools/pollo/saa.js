@@ -8,7 +8,7 @@
  */
 
 export const SAA_RAJAPINTA = 'https://api.met.no/weatherapi/locationforecast/2.0/complete';
-export const SAA_UA = 'Matkakirja-opas/1.0 (https://matkakirja.app; peli@matkakirja.app)';
+export const SAA_UA = 'Matkakirja-opas/1.0 (+https://matkakirja.app)';
 export const SAA_VALIMUISTI_S = 15 * 60;
 export const SAA_LAHDE = { nimi: 'MET Norway (Norjan ilmatieteen laitos)', lisenssi: 'CC BY 4.0', url: 'https://api.met.no/' };
 export const SAA_TILAT = ['selkea', 'pilvinen', 'sade', 'sumu', 'lumi', 'ukkonen'];

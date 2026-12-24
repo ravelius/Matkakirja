@@ -24,7 +24,7 @@ import { kokoaAineisto } from './tee-opas-aineisto.mjs';
 
 const TAMA = dirname(fileURLToPath(import.meta.url));
 const JUURI = join(TAMA, '..', '..');
-const UA = 'Matkakirja-opas/1.0 (https://matkakirja.app; peli@matkakirja.app)';
+const UA = 'Matkakirja-opas/1.0 (+https://matkakirja.app)';
 const PEILI = 'https://media.matkakirja.app/';
 // Lista uuteen polkuun joka erällä (--versio v3 …; ämpäri ei ylikirjoita). Kuvat pysyvät kansiossa kuvat-v1/kuvat/.
 export const KUVALISTA_POLKU = `opas/kuvat-${process.argv.includes('--versio') ? process.argv[process.argv.indexOf('--versio') + 1] : 'v2'}/kuvat.json`;
