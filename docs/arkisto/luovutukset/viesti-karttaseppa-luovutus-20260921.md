@@ -39,7 +39,7 @@
 
 ## Työkalut ja polut
 - Worktree `/Users/samireivinen/Matkakirja-opus2`, haarat `karttaseppa-<aihe>` origin/v1973-prep:stä.
-  Commit: `git -c user.name=ravelius -c user.email=sami@valokuvaamoklik.fi commit`.
+  Commit: `git -c user.name=ravelius -c user.email=<klik-tilin osoite osoitekirjasta> commit`.
 - Env: PLAYWRIGHT_JS=/Users/samireivinen/Matkakirja-fable/node_modules/playwright/index.js,
   PW_CHROMIUM=".../ms-playwright/chromium-1234/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing".
   Ämpärin avaimet ~/.zshrc (AMPARI, PAATE, AWS_*); Bash-työkalu ei lue sitä → `zsh -c 'source ~/.zshrc; …'` tai skripti.

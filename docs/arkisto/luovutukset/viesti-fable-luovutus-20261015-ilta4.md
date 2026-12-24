@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 15.10.2026 klo 18.3x (oma nollaus, konteksti 30 %; tili vvi@vvi.fi)
+# Päätoimittajan luovutus 15.10.2026 klo 18.3x (oma nollaus, konteksti 30 %; tili vvi-tili)
 
 PT local_5df52e10-10e4-4b72-9554-0049db300dfe, KK local_dfa7296a-d3d3-41ef-a2b1-dbc42a652589. Id:t /Users/Shared/Claude/osoitekirja.md. Asemataulu https://claude.ai/artifact/Qo5w6Wk4JSYRwYbyf2fJrm; paikalliset muutokset scratchpad/asemataulu/data/talo/{junat,tyolista}.json (Postivahti vie). PT:n worktree /Users/Shared/Claude/wt/fable-iss-yotaivas (PR #4637: Raamattu + loki 17.51, 18.10, 18.28, 18.31 + tämä luovutus) → Julkaisija mergeää kun CI vihreä; sen jälkeen `tools/uusi-worktree.sh --poista`.
 

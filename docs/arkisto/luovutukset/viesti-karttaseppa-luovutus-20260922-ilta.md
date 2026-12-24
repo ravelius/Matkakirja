@@ -7,7 +7,7 @@ worktreessä `/Users/koodaus/Matkakirja-karttaseppa-pr` (haarat `karttaseppa-<ai
 origin/mainista); mittaus-worktree `/Users/koodaus/Matkakirja-karttaseppa-ablaatio`
 (main + `?kerrokset=porrasN`-lippu + tahditus). node_modules: symlinkki
 `/Users/samireivinen/Matkakirja-fable/node_modules` (poista ennen committia).
-Commit `-c user.name=ravelius -c user.email=sami@valokuvaamoklik.fi`. Älä kutsu
+Commit `-c user.name=ravelius -c user.email=<klik-tilin osoite osoitekirjasta>`. Älä kutsu
 change_directorya rooli-worktreehen (ei mennyt läpi; omistaja tekee Choose folder).
 
 ## Mainissa tänään

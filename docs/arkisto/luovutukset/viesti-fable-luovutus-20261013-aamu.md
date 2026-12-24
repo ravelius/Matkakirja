@@ -1,6 +1,6 @@
 # Päätoimittajan luovutus 13.10.2026 klo 07.0x (konteksti 65 % → oma nollaus; omistaja HEREILLÄ 06.55 alkaen)
 
-Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili samireivinen@gmail.com (Max, raja 99 %, viikko 44 %). Edellinen: viesti-fable-luovutus-20261013-yo.md. Muisti: fable-tila-20261013-aamuyo (yön tila).
+Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili päätili (Max, raja 99 %, viikko 44 %). Edellinen: viesti-fable-luovutus-20261013-yo.md. Muisti: fable-tila-20261013-aamuyo (yön tila).
 
 ## 0. OMISTAJAN PÄÄTÖKSET 06.57 (kortti, aamuyhteenvedon jälkeen; kuvat lähetetty 06.56)
 - JUNA 186: "Julkaise nyt" → PT lähetti NS:lle ja Julkaisijalle "OMISTAJA PYYSI JULKAISUA". Julkaisija tarvitsee omistajan rivin OMAAN ikkunaansa: "Julkaise 186: TF ja web-merget" (vertaisviesti ei ole lupa). Asemataulussa talo/toimi-julkaisija (VAATII TOIMIA) → poista, kun Julkaisija kuittaa luvan.

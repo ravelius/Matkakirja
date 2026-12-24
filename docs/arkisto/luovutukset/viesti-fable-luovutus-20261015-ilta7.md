@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 15.10.2026 klo 22.5x (konteksti 30 %; tili vvi@vvi.fi)
+# Päätoimittajan luovutus 15.10.2026 klo 22.5x (konteksti 30 %; tili vvi-tili)
 
 PT local_5df52e10-10e4-4b72-9554-0049db300dfe, KK local_dfa7296a-d3d3-41ef-a2b1-dbc42a652589. Id:t /Users/Shared/Claude/osoitekirja.md. Asemataulu https://claude.ai/artifact/Qo5w6Wk4JSYRwYbyf2fJrm; paikalliset muutokset scratchpad/asemataulu/data/talo/junat.json (Postivahti vie). Kaikki päätökset 21.03–22.40 kirjattu lokiin (#4655, #4656, #4660, #4667, #4668, #4669, #4673, #4674).
 

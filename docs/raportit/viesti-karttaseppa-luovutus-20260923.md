@@ -3,7 +3,7 @@
 Rooli-worktree `/Users/samireivinen/Matkakirja-karttaseppa` haarassa
 `karttaseppa-tyo-20260922` (EI mergetä — mergetyn haaran worktree katoaa).
 Erät tehdään omissa worktreissä `/Users/koodaus/wt-karttaseppa-<aihe>`
-origin/mainista. Commit `-c user.name=ravelius -c user.email=sami@valokuvaamoklik.fi`.
+origin/mainista. Commit `-c user.name=ravelius -c user.email=<klik-tilin osoite osoitekirjasta>`.
 Savukkeet: `PLAYWRIGHT_JS=/Users/samireivinen/Matkakirja-fable/node_modules/playwright/index.js`,
 `NODE_USE_ENV_PROXY=1`; node_modules symlinkki worktreehen vain ajon ajaksi
 (poista ennen committia; `git stash push -u` vie symlinkin mukanaan →

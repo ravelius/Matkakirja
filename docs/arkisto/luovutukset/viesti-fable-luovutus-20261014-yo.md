@@ -1,6 +1,6 @@
 # Päätoimittajan luovutus 14.10.2026 klo 00.0x (konteksti 62 % → oma nollaus; omistaja HEREILLÄ)
 
-Session local_593b89a1-2514-4d74-b956-2a73db862382, tili sami.reivinen@vvi.fi (Max, RAJA 99 %, viikko 6 %, nollautuu ti 20.10. klo 01.59). Edellinen: viesti-fable-luovutus-20261013-ilta2.md + siirtoprompti-20261013. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-13-klo-2151-0000.md. Muisti: fable-tila-20261013-yo (päätila), musiikki-ei-savelkorkeuden-siirtoa, vain-eurooppa (linssit koko maailma!), julkaisu-vasta-omistajan-pyynnosta. Sovellus bypass-tilassa; Asemataulu- ja Äänittäjä-sessiot auto-tilassa → niille AINA mcp__ccd_session_mgmt__send_message session id:llä (roolien SendMessage pidätetään).
+Session local_593b89a1-2514-4d74-b956-2a73db862382, tili reivinen-tili (Max, RAJA 99 %, viikko 6 %, nollautuu ti 20.10. klo 01.59). Edellinen: viesti-fable-luovutus-20261013-ilta2.md + siirtoprompti-20261013. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-13-klo-2151-0000.md. Muisti: fable-tila-20261013-yo (päätila), musiikki-ei-savelkorkeuden-siirtoa, vain-eurooppa (linssit koko maailma!), julkaisu-vasta-omistajan-pyynnosta. Sovellus bypass-tilassa; Asemataulu- ja Äänittäjä-sessiot auto-tilassa → niille AINA mcp__ccd_session_mgmt__send_message session id:llä (roolien SendMessage pidätetään).
 
 ## 0. AJASTUKSET
 - CronList ensin; jos JONOKIERROS puuttuu → CronCreate 7,27,47 (teksti aloitusviestissä). Odottajavahti Monitor uudelleen 30 min välein.

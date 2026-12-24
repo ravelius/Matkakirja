@@ -1,6 +1,6 @@
 # Siirtoprompti tilinvaihtoon (PÄÄTOIMITTAJA 20.10.2026 klo 17.5x; omistaja 17.49: "kun saat iphoneeni uuden version niin tehdään heti sen perään tilin vaihto, 95% käytetty")
 
-Vanha tili: sami.reivinen@vvi.fi (org ddaee6a2; KK:n faktakorjaus 17.54), viikko 95 %, nollautuu 26.10. aamuyöllä; sen
+Vanha tili: reivinen-tili (org ddaee6a2; KK:n faktakorjaus 17.54), viikko 95 %, nollautuu 26.10. aamuyöllä; sen
 taulu on ollut R6VQFTUNq629zSzah719Uy. UUSI TILI = PÄÄTILI (omistaja 17.54: "päätili. ollaan nyt tuolla tilillä jota suosittelet
 ja se on kohta kulutettu"), Asemataulu https://claude.ai/artifact/Rq5ajPU4SraE2XKd7BYAix (read + publish samaan osoitteeseen,
 tietokanta tiedostoista). PT tarkistaa `claude auth status` (komentorivi samalle tilille). Raja: päätilin linja on 50 %

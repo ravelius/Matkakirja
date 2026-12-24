@@ -11,7 +11,7 @@ Edellinen: viesti-fable-luovutus-20261105-1055.md (sen Mittaukset ja Opit voimas
 - 12.50 Tiny Warsaw / Tiny Prague -rakennustapa: odottaa KK:n suunnitelmaa ja korttia, ei roolien työtä ennen sitä (työlistalla).
 
 ## TILA
-- Viikkokäyttö 85 % (12.29), tahti ~1,8 %/h, 99 % noin 20.20, nollaus 9.11. klo 03.00. Koodaustili: 99 % → KK:n rivi ja kortti. VALMISTELE TILINVAIHTO 96 %:SSA: ehdokkaat päätili tai vvi@vvi.fi pe 6.11. 07.00 jälkeen. Postivahti hälyttää 96 ja 99 %.
+- Viikkokäyttö 85 % (12.29), tahti ~1,8 %/h, 99 % noin 20.20, nollaus 9.11. klo 03.00. Koodaustili: 99 % → KK:n rivi ja kortti. VALMISTELE TILINVAIHTO 96 %:SSA: ehdokkaat päätili tai vvi-tili pe 6.11. 07.00 jälkeen. Postivahti hälyttää 96 ja 99 %.
 - Levy 129 Gi, T7 330 Gi.
 - Pariisin pohja julkaisija/pariisi-219 99035b765 (natiivi-backup): runko 0a353e6d0 + kääntö ebc8ce01e + 694e1783a + e4180ac69, tyyli e30, Unity 0 virhettä, kuvat katsottu (Välimeri kahta väriä ja Sveitsi vaalea = VS:n korjaukset eivät mukana, oikein). PARIISIN PIIRROS EI OLE HAARASSA: tuotava erikseen ennen kokonaisuuden katselua. VS 9afad1ef6 ei mukaan (toisi Euroopan korjaukset oletuksena).
 - Aloituslennon osat: A, D, D2, E koodissa natiivi-ui/pariisi-lento-219 d81627510, kääntyy, YHTÄÄN KUVAA EI KATSOTTU. B: NS, kaarta ei lukittu (proto-3d/_tyo/natiiviseppa/aloituslento/osa-b.md), NUI:n ajoitus odottaa kameraa. C: KS:n paikat tehty, Louvre ja Riemukaari odottavat Codexin kuvia. Testit vasta valmiina, ei junaan.

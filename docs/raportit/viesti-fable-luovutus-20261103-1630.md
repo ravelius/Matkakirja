@@ -1,7 +1,7 @@
 # PT:n luovutus 3.11.2026 klo 16.30 – TILINVAIHTO
 
 Edellinen: viesti-fable-luovutus-20261103-1515.md. Osoitteet: /Users/Shared/Claude/osoitekirja.md. Syy: tilinvaihto (omistaja 16.26).
-UUSI TILI: sami.reivinen@vvi.fi (org ddaee6a2, Asemataulu R6VQFTUNq629zSzah719Uy; omistaja 16.28 kortilla). Ohje docs/tilinvaihto.md 0 → 1 → 1.5 → 2.
+UUSI TILI: reivinen-tili (org ddaee6a2, Asemataulu R6VQFTUNq629zSzah719Uy; omistaja 16.28 kortilla). Ohje docs/tilinvaihto.md 0 → 1 → 1.5 → 2.
 Vahdit Monitorilla 30 min: codex-posti-vahti.sh ja odottajat-vahti.py (grep ODOTTAA|TYHJÄKÄYNTI). `date` ennen aikaleimoja.
 
 ## TILINVAIHDON TILA 16.30

@@ -1,6 +1,6 @@
 # Päätoimittajan luovutus 20.10.2026 klo 18.15 (TILINVAIHTO päätilille)
 
-Vanha PT local_8d8ebf72 (tili sami.reivinen@vvi.fi, viikko 96 %). Uusi PT aloittaa siirtopromptilla
+Vanha PT local_8d8ebf72 (tili reivinen-tili, viikko 96 %). Uusi PT aloittaa siirtopromptilla
 docs/raportit/viesti-fable-siirtoprompti-20261020.md (main, #5050). Id:t /Users/Shared/Claude/osoitekirja.md (uudet päivitetään vaihdossa).
 Päätilin Asemataulu https://claude.ai/artifact/Rq5ajPU4SraE2XKd7BYAix; tietokanta tiedostoista scratchpad/asemataulu/data/talo/*.json
 (tyolista v130 ajan tasalla 18.0x). Edellinen luovutus -1740 (#5048) on historiaa.
@@ -25,5 +25,5 @@ Lavastaja 03c0f6b8b (+ v6, Codex PT734–737 → rakennukset-v13) · VS 810d8d3b
 17.49/17.54 tilinvaihto päätilille iPhonen jälkeen · 11.45 SIMU HARVOIN · ei keventämistä.
 
 ## 4. Muuta
-- Faktakorjaus: 19.–20.10. tili oli sami.reivinen@vvi.fi (ei gmail); korjattu osoitekirjaan, osoitteet.md:hen ja muistiin.
+- Faktakorjaus: 19.–20.10. tili oli reivinen-tili (ei gmail); korjattu osoitekirjaan, osoitteet.md:hen ja muistiin.
 - Kertojan "Moona Lisa" palautelistalla (ei äänitystä). TKS: esikatselukoe yöllä. Projektiseppä ja Työkaluseppä levossa.

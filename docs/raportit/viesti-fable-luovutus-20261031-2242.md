@@ -3,7 +3,7 @@
 Edellinen: viesti-fable-luovutus-20261031-2210.md (lue sekin). Osoitteet: /Users/Shared/Claude/osoitekirja.md.
 
 ## TILINVAIHTO VALMIS (tilinvaihto-valmis.mjs paluu 0, ohjeiden koe 10/10, lokissa)
-- Tili vvi@vvi.fi (org b408744a, tili c01e5d1e). Vanhan tilin sessiot eivät näkyneet → uudet sessiot: KK, JU, NS, KS, VS, PK, NUI,
+- Tili vvi-tili (org b408744a, tili c01e5d1e). Vanhan tilin sessiot eivät näkyneet → uudet sessiot: KK, JU, NS, KS, VS, PK, NUI,
   LAV, Postivahti, Asemataulu; PT local_5df52e10. Levossa olevat roolit osoitekirjassa ilman sessiota.
 - Taulu Qo5w6Wk4JSYRwYbyf2fJrm (versio 12, tietokanta täytetty). Tämän tilin vanhat sessiot arkistoitu; vanha KK local_6088bfc8
   kiinnitetty → omistaja arkistoi sivupalkista.

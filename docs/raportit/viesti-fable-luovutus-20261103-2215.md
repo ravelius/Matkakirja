@@ -1,6 +1,6 @@
 # PT:n luovutus 3.11.2026 klo 22.15 (konteksti 30 %, pehmeä raja)
 
-Edellinen: viesti-fable-luovutus-20261103-2027.md. Tili vvi@vvi.fi (KK local_d5f31591-…). Taulu https://claude.ai/artifact/R6VQFTUNq629zSzah719Uy. Id:t osoitekirjasta.
+Edellinen: viesti-fable-luovutus-20261103-2027.md. Tili vvi-tili (KK local_d5f31591-…). Taulu https://claude.ai/artifact/R6VQFTUNq629zSzah719Uy. Id:t osoitekirjasta.
 Vahdit Monitorilla 30 min (postilaatikko ls-remote, codex-posti-vahti.sh, odottajat-vahti.py | grep ODOTTAA|TYHJÄKÄYNTI|TILA), uudelleen joka päättymisellä.
 
 ## Tehty

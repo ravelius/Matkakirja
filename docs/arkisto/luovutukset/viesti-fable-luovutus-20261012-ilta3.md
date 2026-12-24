@@ -1,6 +1,6 @@
 # Päätoimittajan luovutus 12.10.2026 klo 21.5x (konteksti 81 % → oma nollaus; omistaja HEREILLÄ ja aktiivinen)
 
-Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31 (CLI 5fdfeb41), tili samireivinen@gmail.com (Max, RAJA 99 %, viikko 10 %, nollautuu ma 19.10. 03.59). Edellinen: viesti-fable-luovutus-20261012-ilta2.md (toinen tili). Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-12-klo-1924-2151.md. Kirjattavat: scratchpad/kirjattavat-20261006.md (12.10. 19.2x–21.5x lisätty).
+Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31 (CLI 5fdfeb41), tili päätili (Max, RAJA 99 %, viikko 10 %, nollautuu ma 19.10. 03.59). Edellinen: viesti-fable-luovutus-20261012-ilta2.md (toinen tili). Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-12-klo-1924-2151.md. Kirjattavat: scratchpad/kirjattavat-20261006.md (12.10. 19.2x–21.5x lisätty).
 
 ## 0. TILINVAIHTO TEHTY 19.2x–19.4x
 - 12 vanhaa roolisessiota tyhjennetty + aloitusviestit + mallit/effortit + RC; Äänittäjä luotu GUI:lla (local_726ba209). Id:t muistissa fable-tila-20261012-ilta3. 7 vanhaa pilvisessiota omistaja arkistoi.

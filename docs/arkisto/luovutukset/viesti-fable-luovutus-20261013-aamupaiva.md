@@ -1,6 +1,6 @@
 # Päätoimittajan luovutus 13.10.2026 klo 10.2x (konteksti 64 % → oma nollaus; omistaja HEREILLÄ ja Macilla)
 
-Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili samireivinen@gmail.com (Max, raja 99 %, viikko 64 %, 5 h nollautui 10.20 → 0 %, seuraava nollaus 15.20). Edellinen: viesti-fable-luovutus-20261013-aamu.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-13-klo-0725-1020.md. Muisti: fable-tila-20261013-aamu, olavinlinna-tauolla-20261013, asemataulu-oma-sessio, asemataulu-merkinnat-20261013. Sovellus on bypass-tilassa (omistaja 08.5x).
+Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili päätili (Max, raja 99 %, viikko 64 %, 5 h nollautui 10.20 → 0 %, seuraava nollaus 15.20). Edellinen: viesti-fable-luovutus-20261013-aamu.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-13-klo-0725-1020.md. Muisti: fable-tila-20261013-aamu, olavinlinna-tauolla-20261013, asemataulu-oma-sessio, asemataulu-merkinnat-20261013. Sovellus on bypass-tilassa (omistaja 08.5x).
 
 ## 0. OMISTAJAN PÄÄTÖKSET TÄNÄÄN (07.25–10.20)
 - OLAVINLINNA TAUOLLE (09.2x): klo 10.20 jälkeen VAIN viisi tilaa (keittiö, porttikäytävä, pikkupiha, linnantupa, voudin sali): LR:n korjaukset → LS2:n pelikuvat → PT kuittaa → Siirtosepän botti 17/17 → NS: juna 187, jos ei ole lähtenyt, muuten oma juna + iPadin muistiajo. Sen jälkeen linna tauolla, ei uusia tiloja. Raamattu + loki PR #4551 (Julkaisija mergeää).

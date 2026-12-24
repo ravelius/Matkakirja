@@ -1,4 +1,4 @@
-# PT:n luovutus 7.11.2026 klo 11.37 (tili vvi@vvi.fi; konteksti 30 %, pehmeä raja)
+# PT:n luovutus 7.11.2026 klo 11.37 (tili vvi-tili; konteksti 30 %, pehmeä raja)
 
 Korvaa -1104:n AJOSSA-kohdan; -1104:n ja -1012:n OPIT, -0855:n ULKOISEN EHDOT ja ALOITUKSESSA voimassa. Id:t osoitekirjassa. Taulu Qo5w6Wk4JSYRwYbyf2fJrm; viimeksi viety tyolista 242, junat 191, muutoksia sen jälkeen viemättä: lue versio ja vie set file_path + if_version. Loki-PR:t: worktree /Users/Shared/Claude/wt/pt-loki-20261107-1049 (switch -c uusi origin/main, node tools/raamattu-kirjaa.mjs). Monitorit: codex-posti-vahti.sh, odottajat-vahti.py, levy alle 20 Gi (30 min, viritä uudelleen).
 

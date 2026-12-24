@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 23.10.2026 klo 15.00 (konteksti 30 %; tili vvi@vvi.fi, viikko 8 %)
+# Päätoimittajan luovutus 23.10.2026 klo 15.00 (konteksti 30 %; tili vvi-tili, viikko 8 %)
 
 Id:t: /Users/Shared/Claude/osoitekirja.md. PT local_5df52e10. Edellinen luovutus -20261023-1245.
 Postiworktree: /Users/Shared/Claude/wt/fable-posti-0945 (detach origin/claude/postilaatikko, push "HEAD:refs/heads/claude/postilaatikko").

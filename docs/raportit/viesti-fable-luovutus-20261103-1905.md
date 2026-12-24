@@ -1,7 +1,7 @@
 # PT:n luovutus 3.11.2026 klo 19.05 (konteksti 30 %, pehmeä raja)
 
 Edellinen: viesti-fable-luovutus-20261103-1725.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-11-03-klo-1730-1901.md.
-Tili sami.reivinen@vvi.fi, viikko 7 %. Taulu https://claude.ai/artifact/R6VQFTUNq629zSzah719Uy. Id:t osoitekirjasta.
+Tili reivinen-tili, viikko 7 %. Taulu https://claude.ai/artifact/R6VQFTUNq629zSzah719Uy. Id:t osoitekirjasta.
 Vahdit Monitorilla 30 min: `python3 -u /Users/Shared/Claude/hooks/odottajat-vahti.py | grep --line-buffered -E "ODOTTAA|TYHJÄKÄYNTI|TILA"`
 ja `bash /Users/Shared/Claude/hooks/codex-posti-vahti.sh`. Codex-kuittaus postilaatikkoon: oma skripti (git read-tree + commit-tree +
 push "${C}:refs/heads/claude/postilaatikko"); nimeä vastaus `<rooli>-codex-<aihe>-…-kuittaus.md`, muuten Postivahdin vahti hälyttää.

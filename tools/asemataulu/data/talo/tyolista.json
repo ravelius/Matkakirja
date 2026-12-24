@@ -10,7 +10,7 @@
    "tekija": "PT",
    "jarj": 100,
    "ts": 1797838625874,
-   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10",
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille reivinen-tili tehty 21.12. 09.28, ohjeiden koe läpi 10/10",
    "valmistui": "21.12."
   },
   {
@@ -22,7 +22,7 @@
    "tekija": "PT",
    "jarj": 100,
    "ts": 1797838625979,
-   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 21.12. 09.1x: 21.12. 09.3x: luovutukset 15/15 valmiit (luovutukset/*-20261221-09*.md); omistaja voi vaihtaa tilin.",
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille reivinen-tili tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 21.12. 09.1x: 21.12. 09.3x: luovutukset 15/15 valmiit (luovutukset/*-20261221-09*.md); omistaja voi vaihtaa tilin.",
    "valmistui": "21.12."
   },
   {
@@ -286,7 +286,7 @@
    "ts": 1797807231797
   },
   {
-   "otsikko": "Tilinvaihto päätilille samireivinen@gmail.com",
+   "otsikko": "Tilinvaihto päätilille päätili",
    "teksti": "OMISTAJAN PÄÄTÖS 21.12. 00.07: \"Vaihdetaan nyt päätilille mahd nopeasti\". PT valmisteli 00.1x: siirtoprompti A-osa, osoitekirja-vvi-20261221.md, roolit luovuttavat.",
    "lisa": "",
    "edistys": 4,
@@ -4172,8 +4172,8 @@
    "valmistui": "15.12."
   },
   {
-   "otsikko": "Tilinvaihto samireivinen@me.com (PT)",
-   "teksti": "OMISTAJAN PÄÄTÖS 15.12. 21.44 (P-261215-8): \"Vaihdetaan tili samireivinen@me.com. Ei näytä tulevan resetiä tänään\". SEIS kaikille 21.4x, siirtoprompti.md päivitetty.",
+   "otsikko": "Tilinvaihto me-tili (PT)",
+   "teksti": "OMISTAJAN PÄÄTÖS 15.12. 21.44 (P-261215-8): \"Vaihdetaan tili me-tili. Ei näytä tulevan resetiä tänään\". SEIS kaikille 21.4x, siirtoprompti.md päivitetty.",
    "lisa": "Uusi PT jatkaa: luovutukset/paatoimittaja-20261215-2155.md",
    "edistys": 4,
    "tila": "tehty",
@@ -5712,7 +5712,7 @@
    "omistajalle": "Tili vaihdetaan: sessiot pysäytetään ja siirtoprompti on valmis uudelle tilille.",
    "omistaja_vaihe": "kesken",
    "ts": 1797838626082,
-   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 13.12. 23.2x: P-261213-39 omistaja 23.24: tili ensin 99 %:iin. Junaportti ja vahdit käynnissä taas 23.2x; 99 %:ssa SEIS, siirtoprompti päivitetään silloin.",
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille reivinen-tili tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 13.12. 23.2x: P-261213-39 omistaja 23.24: tili ensin 99 %:iin. Junaportti ja vahdit käynnissä taas 23.2x; 99 %:ssa SEIS, siirtoprompti päivitetään silloin.",
    "valmistui": "21.12."
   },
   {
@@ -6668,7 +6668,7 @@
    "valmistui": "12.12."
   },
   {
-   "otsikko": "Tilinvaihto 98 %:ssa: vvi@vvi.fi → sami.reivinen@vvi.fi (PT)",
+   "otsikko": "Tilinvaihto 98 %:ssa: vvi-tili → reivinen-tili (PT)",
    "teksti": "Sessiot jatkavat täydellä tahdilla 98 %:iin asti; siirtoprompti ja osoitekirja valmiina; 97 % LUOVUTUS NYT, 98 % SEIS (KK).",
    "lisa": "Omistaja 12.12. 18.56 (P-261212-14): \"tee tilinvaihto ja pysäytä sessiot 98% kohdalla, mutta ei yhtään aiemmin\"",
    "edistys": 5,
@@ -6679,7 +6679,7 @@
    "omistaja_vaihe": "kesken",
    "pyynto": "P-261212-14",
    "ts": 1797838626194,
-   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 12.12. 20.2x: 12.12. 20.26: raja nostettu 99 %:iin (P-261212-15, omistaja: \"voitte jatkaa 99% asti\"); siirtoprompti päivitetty (PT)",
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille reivinen-tili tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 12.12. 20.2x: 12.12. 20.26: raja nostettu 99 %:iin (P-261212-15, omistaja: \"voitte jatkaa 99% asti\"); siirtoprompti päivitetty (PT)",
    "valmistui": "21.12."
   },
   {
@@ -13403,7 +13403,7 @@
    "omistajalle": "Tilinvaihto on valmisteltu; kun vaihdat tilin, päätoimittaja käynnistää roolit uudella tilillä.",
    "omistaja_vaihe": "kesken",
    "ts": 1797838626299,
-   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille sami.reivinen@vvi.fi tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 7.12. 21.3x: vaihto vasta 98 %:ssa (OMISTAJAN PÄÄTÖS 21.33, P-261207-63); KK ilmoittaa CHAT:lle\n\nAiempi: 7.12. 19.5x: Tahti hidastettu [P-261207-61, OMISTAJAN PÄÄTÖS 19.53]: tunnus kortin tilit-ja-kiintio sääntöön 2 (PR 8301, 8302 yhdistetty); viikko 76 % klo 19.54",
+   "tilanne": "21.12. 09.3x: Suljettu: vaihto tilille reivinen-tili tehty 21.12. 09.28, ohjeiden koe läpi 10/10\n\nAiempi: 7.12. 21.3x: vaihto vasta 98 %:ssa (OMISTAJAN PÄÄTÖS 21.33, P-261207-63); KK ilmoittaa CHAT:lle\n\nAiempi: 7.12. 19.5x: Tahti hidastettu [P-261207-61, OMISTAJAN PÄÄTÖS 19.53]: tunnus kortin tilit-ja-kiintio sääntöön 2 (PR 8301, 8302 yhdistetty); viikko 76 % klo 19.54",
    "valmistui": "21.12."
   },
   {
@@ -14634,7 +14634,7 @@
    "valmistui": "7.12."
   },
   {
-   "otsikko": "Pysäytys ja tilinvaihto sami.reivinen@vvi.fi:hin (P-261207-1)",
+   "otsikko": "Pysäytys ja tilinvaihto reivinen-tili:hin (P-261207-1)",
    "teksti": "OMISTAJAN PÄÄTÖS 7.12. 00.03 \"Pysäytä nyt\": roolit pysäytetty (Johtaja 00.04), PT pysäytti ajot, jonot (PITO-TILINVAIHTO), ajastetut tehtävät ja cronit; siirtoprompti A päivitetty.",
    "lisa": "",
    "edistys": 4,
@@ -14662,8 +14662,8 @@
    "omistaja_versio": "224.301"
   },
   {
-   "otsikko": "Tilinvaihto tilille sami.reivinen@vvi.fi: valmistelu",
-   "teksti": "Omistaja vaihtaa itse, kun nykyinen tili loppuu (sami.reivinen@vvi.fi nollautuu 03.00); PT valmistelee tilinvaihto.md:n mukaan; aloituksessa sessiot luovat CHAT:n itse (P-261206-37)",
+   "otsikko": "Tilinvaihto tilille reivinen-tili: valmistelu",
+   "teksti": "Omistaja vaihtaa itse, kun nykyinen tili loppuu (reivinen-tili nollautuu 03.00); PT valmistelee tilinvaihto.md:n mukaan; aloituksessa sessiot luovat CHAT:n itse (P-261206-37)",
    "lisa": "",
    "edistys": 4,
    "tila": "tehty",
@@ -17749,7 +17749,7 @@
    "omistajalle": "Tili vaihdetaan heti, kun linkki 289 on julkaistu.",
    "omistaja_vaihe": "ei aloitettu",
    "ts": 1796361953331,
-   "tilanne": "4.12. 07.2x: Tili vaihdettu 4.12. 07.2x (vvi@vvi.fi).\n\nAiempi: 4.12. 07.2x: Tili vaihdettu 4.12. 07.2x: vvi@vvi.fi (b408744a), viikko 0 %; samat sessiot nollattu, id:t päivitetty (osoitekirja, roolit.tsv); NR ilman sessiota (luonti Remote Controlista estetty).",
+   "tilanne": "4.12. 07.2x: Tili vaihdettu 4.12. 07.2x (vvi-tili).\n\nAiempi: 4.12. 07.2x: Tili vaihdettu 4.12. 07.2x: vvi-tili (b408744a), viikko 0 %; samat sessiot nollattu, id:t päivitetty (osoitekirja, roolit.tsv); NR ilman sessiota (luonti Remote Controlista estetty).",
    "valmistui": "4.12."
   },
   {
@@ -24630,7 +24630,7 @@
   },
   {
    "otsikko": "Tilinvaihto me.com-tilille 98 %:ssa: siirtoprompti ja LOPETA TYÖ (PT)",
-   "teksti": "Omistaja 1.12. 12.21 (P-261201-16): vaihdetaan samireivinen@me.com-tilille, kun viikko 98 %. PT: hälytys KK:lle 96 % ja 98 % (kk-posti HETI; Postivahti KIERROS.md + PT:n kiintiövahti); 98 %:ssa siirtoprompti-20261201.md (pohja 20261130, tilit toisin päin, me.com-tilin KK/PT/Postivahti-id:t), polku KK:lle; KK antaa sen omistajalle ja lähettää LOPETA TYÖ. Ei valmistelua rooleilta ennen 98 %:a [KK 1.12. 12.21].",
+   "teksti": "Omistaja 1.12. 12.21 (P-261201-16): vaihdetaan me-tilille, kun viikko 98 %. PT: hälytys KK:lle 96 % ja 98 % (kk-posti HETI; Postivahti KIERROS.md + PT:n kiintiövahti); 98 %:ssa siirtoprompti-20261201.md (pohja 20261130, tilit toisin päin, me.com-tilin KK/PT/Postivahti-id:t), polku KK:lle; KK antaa sen omistajalle ja lähettää LOPETA TYÖ. Ei valmistelua rooleilta ennen 98 %:a [KK 1.12. 12.21].",
    "lisa": "Viikko 87 % klo 12.2x, ~3 %/h → 98 % noin klo 16 (arvio, ei lykkäys).",
    "edistys": 5,
    "tila": "valmis",
@@ -28024,8 +28024,8 @@
    "omistaja_versio": "224.260"
   },
   {
-   "otsikko": "Tilinvaihto uudelle tilille samireivinen@me.com 99 %:ssa (PT)",
-   "teksti": "OMISTAJAN PÄÄTÖS 28.11. klo 16.05: uusi tili samireivinen@me.com, vaihto 99 %:ssa, julkaisu ennen sitä (linkki 4/4 JU 16.06).",
+   "otsikko": "Tilinvaihto uudelle tilille me-tili 99 %:ssa (PT)",
+   "teksti": "OMISTAJAN PÄÄTÖS 28.11. klo 16.05: uusi tili me-tili, vaihto 99 %:ssa, julkaisu ennen sitä (linkki 4/4 JU 16.06).",
    "lisa": "Siirtoprompti: /Users/Shared/Claude/luovutukset/siirtoprompti-20261128.md. Kaikki sessiot uusina; KK:n uusi id omistaja lisää ~/.claude/CLAUDE.md:hen.",
    "edistys": 5,
    "tila": "valmis",
@@ -29776,7 +29776,7 @@
    "omistaja_vaihe": "valmis",
    "pyynto": "P-261127-1",
    "ts": 1795849581793,
-   "tilanne": "28.11. 09.0x: tilinvaihto vvi@vvi.fi 27.11. tehty (#7647), työ jatkuu; PT:n työ nyt T7-siivous\n\nAiempi: 27.11. 21.0x: 27.11. 21.07: juna 224 liikkuu (1946335ef 21.03); T7-siivous: 3 isoa poistoa tehty (T7 174 Gi vapaana), vanhat ajot odottavat vapaata konetta; ST0-sisätilakoe Codexilta 2 erää LAV:lle",
+   "tilanne": "28.11. 09.0x: tilinvaihto vvi-tili 27.11. tehty (#7647), työ jatkuu; PT:n työ nyt T7-siivous\n\nAiempi: 27.11. 21.0x: 27.11. 21.07: juna 224 liikkuu (1946335ef 21.03); T7-siivous: 3 isoa poistoa tehty (T7 174 Gi vapaana), vanhat ajot odottavat vapaata konetta; ST0-sisätilakoe Codexilta 2 erää LAV:lle",
    "omistaja_versio": "224.255",
    "valmistui": "28.11."
   },
@@ -29884,7 +29884,7 @@
    "omistaja_vaihe": "valmis",
    "pyynto": "P-261125-33",
    "ts": 1796149178973,
-   "tilanne": "27.11. 07.2x: Venytys päättyi tilinvaihtoon 27.11. (vvi@vvi.fi); työ jatkuu P-261127-1\n\nAiempi: 27.11. 07.2x: Päättyi tilinvaihtoon 27.11. (vvi@vvi.fi, viikko 2 %); omistaja 07.22: Jatka töitä (P-261127-1)\n\nAiempi: 26.11. 22.1x: 26.11. 22.1x: päätili 92 %. OMISTAJAN PYYNTÖ 22.10: siirtoprompti tilille vvi@vvi.fi (KK valmis, docs/raportit/viesti-fable-siirtoprompti-20261126.md); PT:n luovutus paatoimittaja-20261126-2215.md. Vaihto omistajan hetkellä; työ pysyy pysäytettynä (P-261126-2).\n\nAiempi: 26.11. 12.1x: 26.11. 12.01: viikko 89 %; HETI-rivit KK:lle 85 % (07.00) ja 89 % (12.01). Kaikki roolit levossa (P-261126-2), Postivahdin tuntiherätys pois.",
+   "tilanne": "27.11. 07.2x: Venytys päättyi tilinvaihtoon 27.11. (vvi-tili); työ jatkuu P-261127-1\n\nAiempi: 27.11. 07.2x: Päättyi tilinvaihtoon 27.11. (vvi-tili, viikko 2 %); omistaja 07.22: Jatka töitä (P-261127-1)\n\nAiempi: 26.11. 22.1x: 26.11. 22.1x: päätili 92 %. OMISTAJAN PYYNTÖ 22.10: siirtoprompti tilille vvi-tili (KK valmis, docs/raportit/viesti-fable-siirtoprompti-20261126.md); PT:n luovutus paatoimittaja-20261126-2215.md. Vaihto omistajan hetkellä; työ pysyy pysäytettynä (P-261126-2).\n\nAiempi: 26.11. 12.1x: 26.11. 12.01: viikko 89 %; HETI-rivit KK:lle 85 % (07.00) ja 89 % (12.01). Kaikki roolit levossa (P-261126-2), Postivahdin tuntiherätys pois.",
    "valmistui": "27.11."
   },
   {
@@ -32502,7 +32502,7 @@
    "omistajalle": "Tilin vaihto valmistellaan niin, että kaikki säilyy",
    "omistaja_vaihe": "valmis",
    "ts": 1795543643902,
-   "tilanne": "24.11. 12.3x: 24.11. 08.4x vaihto tilille valokuvaamoklik tehty, osoitekirja päivitetty, roolit jatkoivat (PT 12.5x)\n\nAiempi: 24.11. 08.2x: OMISTAJAN PÄÄTÖS 08.25 (P-261124-8): uusi tili sami@valokuvaamoklik.fi. Luovutukset valmiit, siirtoprompti /Users/Shared/Claude/luovutukset/siirtoprompti-20261124.md päivitetty."
+   "tilanne": "24.11. 12.3x: 24.11. 08.4x vaihto tilille valokuvaamoklik tehty, osoitekirja päivitetty, roolit jatkoivat (PT 12.5x)\n\nAiempi: 24.11. 08.2x: OMISTAJAN PÄÄTÖS 08.25 (P-261124-8): uusi tili klik-tili. Luovutukset valmiit, siirtoprompti /Users/Shared/Claude/luovutukset/siirtoprompti-20261124.md päivitetty."
   },
   {
    "otsikko": "Kokonaisuuskokeilu: Carrousel'n riemukaari valmiiksi",
@@ -33333,7 +33333,7 @@
    "omistajalle": "Työkalu referenssi: referenssitaulu ja rinnakkaiskuva komennolla",
    "omistaja_vaihe": "valmis",
    "ts": 1795463341120,
-   "tilanne": "23.11. 20.4x: OMISTAJAN PÄÄTÖS 20.48 (P-261123-65): Wikimedian pyyntöihin yhteysosoite vvi@vvi.fi; lataus 1 pyyntö, väli 8 s (KK 20.49 SK:lle)\n\nAiempi: 23.11. 19.4x: ESTYNYT: upload.wikimedia.org 429 (19.35, ei kierretä); työkalu alkuperäiseen osoitteeseen cc58782b28, testit vihreät; uusi yritys aikaisintaan 20.35 (myös kuvat P1/O1/G1)"
+   "tilanne": "23.11. 20.4x: OMISTAJAN PÄÄTÖS 20.48 (P-261123-65): Wikimedian pyyntöihin yhteysosoite vvi-tili; lataus 1 pyyntö, väli 8 s (KK 20.49 SK:lle)\n\nAiempi: 23.11. 19.4x: ESTYNYT: upload.wikimedia.org 429 (19.35, ei kierretä); työkalu alkuperäiseen osoitteeseen cc58782b28, testit vihreät; uusi yritys aikaisintaan 20.35 (myös kuvat P1/O1/G1)"
   },
   {
    "otsikko": "Selainsavuke 6b: nimiöleikkaukset 390x844 (SK)",
@@ -34056,8 +34056,8 @@
    "tilanne": "23.11. 12.1x: SK PR 7455 tools/hae-robots.py + kortti PR 7454; Tarkastaja KELPAA"
   },
   {
-   "otsikko": "Tilinvaihto sami.reivinen@vvi.fi-tilille: siirtoprompti (PT)",
-   "teksti": "Omistaja 23.11. 11.15: \"tee siirtoprompti sami.reivinen@vvi.fi tilille\" [P-261123-26]. Valmis: /Users/Shared/Claude/luovutukset/siirtoprompti-20261123.md. Ei SEIS-tilaa (KK 11.16).",
+   "otsikko": "Tilinvaihto reivinen-tilille: siirtoprompti (PT)",
+   "teksti": "Omistaja 23.11. 11.15: \"tee siirtoprompti reivinen-tili tilille\" [P-261123-26]. Valmis: /Users/Shared/Claude/luovutukset/siirtoprompti-20261123.md. Ei SEIS-tilaa (KK 11.16).",
    "lisa": "",
    "edistys": 5,
    "tila": "valmis",
@@ -44882,7 +44882,7 @@
    "omistaja_versio": "224.199"
   },
   {
-   "otsikko": "Tilinvaihto 99 %:ssa: vvi@vvi.fi → sami.reivinen@vvi.fi",
+   "otsikko": "Tilinvaihto 99 %:ssa: vvi-tili → reivinen-tili",
    "teksti": "Omistaja 17.58: 'Tee tili vaihto 99%'. Siirtoprompti valmis: luovutukset/siirtoprompti-20261116.md.",
    "lisa": "99 %:ssa: roolien luovutukset, PT:n taulukko kohta 2, tallenteet; omistaja liittää siirtopromptin uuden tilin PT:lle.",
    "edistys": 4,
@@ -50955,7 +50955,7 @@
   },
   {
    "otsikko": "Tilinvaihto 9.11.: raja 99 %",
-   "teksti": "Omistaja 09.58 kortti: sami.reivinen@vvi.fi käytetään 99 %:iin asti (Suositus).",
+   "teksti": "Omistaja 09.58 kortti: reivinen-tili käytetään 99 %:iin asti (Suositus).",
    "lisa": "Postivahti hälyttää 96 ja 99 %",
    "edistys": 5,
    "tila": "valmis",

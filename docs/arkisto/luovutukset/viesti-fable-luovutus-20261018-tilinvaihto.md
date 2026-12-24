@@ -15,7 +15,7 @@ RC päälle, odottajavahti-Monitor (30 min, uudelleen joka vanhenemisella), get_
   viikko 69 %, nollautuu ma 19.10. klo 09.59 (06.59Z); 5 h 0 %. RAJA 99 % (omistajan kortti KK:ssa 01.03: "99 %, juna 201
   valmiiksi (Suositus)"; päätilin 50 %:n sääntö ei koske tätä vaihtoa) → 99 %:ssa vain rivi omistajalle KK:n kautta. Kerrottu
   Postivahdille 01.2x.
-- KOMENTORIVI yhä vanhalla tilillä (`claude auth status`: vvi@vvi.fi, org b408744a; sovellus org f04011ee…) → omistajan toimi
+- KOMENTORIVI yhä vanhalla tilillä (`claude auth status`: vvi-tili, org b408744a; sovellus org f04011ee…) → omistajan toimi
   KK:n kautta: `claude auth login` (docs/tilinvaihto.md kohta 0). Ei vielä välitetty KK:lle.
 - docs/tilinvaihto.md:n muu tarkistuslista (omistajan toimet, sallinnat, lisäosat, cronit) KÄYMÄTTÄ → Sonnet-ali-agentti listaa
   puuttuvat (päätili on ollut käytössä 10.–12.10., moni voi olla kunnossa), PT kokoaa omistajan toimet yhdeksi KK-viestiksi.

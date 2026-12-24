@@ -1,4 +1,4 @@
-# PT:n luovutus 7.11.2026 klo 1012 (tili vvi@vvi.fi; konteksti 30 %)
+# PT:n luovutus 7.11.2026 klo 1012 (tili vvi-tili; konteksti 30 %)
 
 Korvaa -0855:n TILA- ja AJOSSA-kohdat; -0855:n ULKOISEN EHDOT, OPIT ja ALOITUKSESSA voimassa. Id:t osoitekirjassa, EI muistista. Taulu Qo5w6Wk4JSYRwYbyf2fJrm.
 

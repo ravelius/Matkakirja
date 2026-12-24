@@ -1,6 +1,6 @@
 # Päätoimittajan luovutus 13.10.2026 klo 21.0x (konteksti 62 % → oma nollaus; omistaja HEREILLÄ ja Macilla)
 
-Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili samireivinen@gmail.com (Max, raja 99 %, viikko 98 %, 5 h nollautui 20.40). Edellinen: viesti-fable-luovutus-20261013-ilta.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-13-klo-1823-2058.md. Muisti: fable-tila-20261013-ilta2, pt-hyvaksyy-codex-kuvat-20261013, julkaisu-vasta-omistajan-pyynnosta, keskitys-ydinprojektit-20261010 (Peking Codexille). Sovellus bypass-tilassa.
+Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili päätili (Max, raja 99 %, viikko 98 %, 5 h nollautui 20.40). Edellinen: viesti-fable-luovutus-20261013-ilta.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-13-klo-1823-2058.md. Muisti: fable-tila-20261013-ilta2, pt-hyvaksyy-codex-kuvat-20261013, julkaisu-vasta-omistajan-pyynnosta, keskitys-ydinprojektit-20261010 (Peking Codexille). Sovellus bypass-tilassa.
 
 ## 0. AJASTUKSET (palauta heti nollauksen jälkeen)
 - CronCreate JONOKIERROS 7,27,47 (teksti aloitusviestissä). Odottajavahti Monitor uudelleen 30 min välein.

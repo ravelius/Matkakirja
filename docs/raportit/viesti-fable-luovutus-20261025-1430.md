@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 25.10.2026 klo 14.30 (talviaika EET; konteksti 33 %; tili vvi@vvi.fi)
+# Päätoimittajan luovutus 25.10.2026 klo 14.30 (talviaika EET; konteksti 33 %; tili vvi-tili)
 
 Id:t: /Users/Shared/Claude/osoitekirja.md. PT local_5df52e10. Edellinen -20261025-1212 (lue vain tämä).
 ALOITA: tuotannonohjauksen osio 0, node tools/raamattu-luku.mjs 7.47 (PT: luvut 7, 8, 9, 12, 14, 4.1, docs/tilinvaihto.md).

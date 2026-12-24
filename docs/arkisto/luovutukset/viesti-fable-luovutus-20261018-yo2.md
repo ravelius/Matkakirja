@@ -28,7 +28,7 @@ LR:n kehyskuvat → PT täysikokoisena → KK → LUKITSE 201 → JU → TF. Him
 - KS: Kiina v7 f1bc1d501 simu 201-kuvien jälkeen → pätkä PT:lle; Reykjavik nimellä "Islanti" minipallo-pisteissä.
 
 ## 3. Tilinvaihto (Sonnet-tarkistus 01.4x)
-Omistajan toimet (KK:lle, kohta 5): `claude auth login --claudeai --email samireivinen@gmail.com`, puhelimen sovellus samaan tiliin,
+Omistajan toimet (KK:lle, kohta 5): `claude auth login --claudeai --email päätili`, puhelimen sovellus samaan tiliin,
 pilviympäristö Default, push-ilmoitukset päällä vastoin 14.10. päätöstä (vain omistaja). PT:n omat: vanhat id:t (paivita-idt.mjs
 worktreessa), peili.sh, TILINVAIHTO-merkintä lokiin.
 

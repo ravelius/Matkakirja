@@ -7,7 +7,7 @@ laudalla). Malli ja taso: docs/mantereet-tyoaineisto/takyt-ateena.md.
 ## Tarkistustapa
 
 - Wikipedia-artikkelit haettu komennolla
-  `curl -sS -A "MatkakirjaResearch/1.0 (samireivinen@gmail.com)" "https://en.wikipedia.org/w/api.php?action=query&titles=<ARTIKKELI>&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1"`.
+  `curl -sS -A "MatkakirjaResearch/1.0 (yhteysosoite koneen asetuksesta)" "https://en.wikipedia.org/w/api.php?action=query&titles=<ARTIKKELI>&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1"`.
 - 429-vastauksiin (rajoitus) uusi yritys kasvavalla viiveellä (2 s, 4 s,
   6 s, 8 s...) sekä User-Agent-otsikko mukaan — ilman sitä osa hauista
   epäonnistui heti. Kaikki tässä raportissa käytetyt haut onnistuivat

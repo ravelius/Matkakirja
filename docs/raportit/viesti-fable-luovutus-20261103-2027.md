@@ -1,7 +1,7 @@
 # PT:n luovutus 3.11.2026 klo 20.27 (konteksti 30 %, pehmeä raja)
 
 Edellinen: viesti-fable-luovutus-20261103-1905.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-11-03-klo-1905-2026.md.
-Tili sami.reivinen@vvi.fi, viikko 11 %. Taulu https://claude.ai/artifact/R6VQFTUNq629zSzah719Uy. Id:t osoitekirjasta.
+Tili reivinen-tili, viikko 11 %. Taulu https://claude.ai/artifact/R6VQFTUNq629zSzah719Uy. Id:t osoitekirjasta.
 Vahdit Monitorilla 30 min (codex-posti-vahti.sh, odottajat-vahti.py | grep ODOTTAA|TYHJÄKÄYNTI|TILA), uudelleen joka päättymisellä.
 
 ## Tehty

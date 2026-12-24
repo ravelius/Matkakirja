@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 26.10.2026 klo 16.17 (TILINVAIHTO; vanha tili vvi@vvi.fi, viikko 96 %)
+# Päätoimittajan luovutus 26.10.2026 klo 16.17 (TILINVAIHTO; vanha tili vvi-tili, viikko 96 %)
 
 Id:t: /Users/Shared/Claude/osoitekirja.md (päivitetään uudella tilillä). Edellinen -20261026-1545 (sen kohdat 1–3 voimassa, alla muutokset).
 ALOITA: docs/raportit/viesti-fable-siirtoprompti-20261026.md KOKONAAN (kohta 1 = uuden PT:n ohje), docs/tilinvaihto.md.

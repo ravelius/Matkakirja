@@ -1,7 +1,7 @@
 # Karttasepän luovutus 21.9.2026 ilta (sessio 2 → sessio 3)
 
 Seuraava sessio: worktree `~/Matkakirja-karttaseppa` (omistaja luo), haarat `karttaseppa-<aihe>`
-origin/mainista. Commit: `git -c user.name=ravelius -c user.email=sami@valokuvaamoklik.fi commit`.
+origin/mainista. Commit: `git -c user.name=ravelius -c user.email=<klik-tilin osoite osoitekirjasta> commit`.
 Uusia worktreitä ei voi luoda /Users/samireivinen-kotiin (ACL) — käytä /Users/koodaus/… tai
 omistajan luomaa kansiota. Worktreissä ei ole node_modulesia: symlinkkaa väliaikaisesti
 `/Users/samireivinen/Matkakirja-opus2/node_modules` (poista ennen committia, .gitignore ei

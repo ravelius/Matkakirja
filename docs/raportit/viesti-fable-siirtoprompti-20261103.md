@@ -4,7 +4,7 @@ Omistaja 16.31 (pysyvä): "kirjautumisohjeita ei tarvitse, riittää pelkkä sii
 komennolla sessiot ja käyttää niitä samoja mikäli mahdollista tai jos luo uudet niin sitten arkistoi ne vanhat automaattisesti.
 puhdista itse alussa aina päätoimittajan mille välitän siirtopromptin"
 
-Vanha tili: vvi@vvi.fi (org b408744a), viikko ~96 % 16.26. UUSI TILI: sami.reivinen@vvi.fi (org ddaee6a2, omistaja 16.28 kortilla);
+Vanha tili: vvi-tili (org b408744a), viikko ~96 % 16.26. UUSI TILI: reivinen-tili (org ddaee6a2, omistaja 16.28 kortilla);
 sen taulu R6VQFTUNq629zSzah719Uy (scratchpad/asemataulu/osoitteet.md: read + publish samaan osoitteeseen).
 Käytännön lista: docs/tilinvaihto.md kohdat 0.0–8 (kotikansiot 1.5, OHJEIDEN KOE 8); VOIMASSA OLEVA ARVO voittaa. Pohja: siirtoprompti-20261029.
 
@@ -18,7 +18,7 @@ Käytännön lista: docs/tilinvaihto.md kohdat 0.0–8 (kotikansiot 1.5, OHJEIDE
 
 ## 1. Viesti tyhjennettyyn PÄÄTOIMITTAJA-sessioon (local_5df52e10) uudella tilillä
 
-> Olet PÄÄTOIMITTAJA (Opus, medium), Matkakirjan päätoimittaja; tili vaihtui juuri (sami.reivinen@vvi.fi). Pidä session nimi
+> Olet PÄÄTOIMITTAJA (Opus, medium), Matkakirjan päätoimittaja; tili vaihtui juuri (reivinen-tili). Pidä session nimi
 > "PÄÄTOIMITTAJA (Opus, medium)". Checkout /Users/Shared/Claude/Matkakirja-fable. Aja git fetch origin. ENNEN MUUTA lue
 > tuotannonohjauksen osio 0 (git show origin/main:docs/tuotanto/tuotannonohjaus.md), oma rivisi `node tools/raamattu-luku.mjs 7.47`,
 > tämä tiedosto (git show origin/main:docs/raportit/viesti-fable-siirtoprompti-20261103.md) KOKONAAN, PT:n uusin luovutus

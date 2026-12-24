@@ -65,4 +65,4 @@ docs/raportit/viesti-karttaseppa-luovutus-20260921.md: työkalut, polut, poltot)
   ämpärin avaimet ~/.zshrc (AMPARI, PAATE, AWS_*), aws-asetukset.conf.
 - PLAYWRIGHT_JS ja PW_CHROMIUM: ks. edellinen luovutus; Chromiumin GPU
   headlessissä vaatii `--use-angle=metal` (muistiinpano gpu-headless-metal).
-- Commit-identiteetti: `git -c user.name=ravelius -c user.email=sami@valokuvaamoklik.fi commit`.
+- Commit-identiteetti: `git -c user.name=ravelius -c user.email=<klik-tilin osoite osoitekirjasta> commit`.

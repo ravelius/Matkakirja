@@ -91,7 +91,7 @@ KATSOTTAVA ennen käyttöä.
  * yhteys katkeaa ajoittain (ConnectTimeoutError), ja ilman kiinniottoa
  * yksi katkos kaataa koko erän kesken. */
 import fs from 'node:fs';
-const ua = { 'User-Agent': 'Matkakirja/1.0 (https://github.com/ravelius/Matkakirja; sami.reivinen@vvi.fi)' };
+const ua = { 'User-Agent': 'Matkakirja/1.0 (https://github.com/ravelius/Matkakirja; yhteysosoite koneen asetuksesta)' };
 const nimet = process.argv.slice(2);
 const odota = (ms) => new Promise((s) => setTimeout(s, ms));
 async function sitkeasti(url, tyyppi) {

@@ -1,4 +1,4 @@
-# Päätoimittajan luovutus 17.10.2026 klo 22.3x (konteksti 30 %; tili vvi@vvi.fi; viikko 88 %)
+# Päätoimittajan luovutus 17.10.2026 klo 22.3x (konteksti 30 %; tili vvi-tili; viikko 88 %)
 
 PT local_5df52e10-10e4-4b72-9554-0049db300dfe, KK local_dfa7296a-d3d3-41ef-a2b1-dbc42a652589 (KK 37 %, nollaus vain omistajan kortilla).
 Id:t /Users/Shared/Claude/osoitekirja.md. Asemataulu https://claude.ai/artifact/Qo5w6Wk4JSYRwYbyf2fJrm (junat v112: TF 200 testaajilla,

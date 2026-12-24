@@ -1,6 +1,6 @@
 # Päätoimittajan luovutus 13.10.2026 klo 13.35 (konteksti 65 % → oma nollaus; omistaja HEREILLÄ ja Macilla)
 
-Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili samireivinen@gmail.com (Max, raja 99 %, viikko 79 %, 5 h 59 %, nollautuu 15.20). Edellinen: viesti-fable-luovutus-20261013-aamupaiva.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-13-klo-1022-1334.md. Muisti: fable-tila-20261013-paiva. Sovellus bypass-tilassa.
+Session local_8d8ebf72-60f5-4fde-8625-6a8084d0bc31, tili päätili (Max, raja 99 %, viikko 79 %, 5 h 59 %, nollautuu 15.20). Edellinen: viesti-fable-luovutus-20261013-aamupaiva.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-13-klo-1022-1334.md. Muisti: fable-tila-20261013-paiva. Sovellus bypass-tilassa.
 
 ## 00. MAC KÄYNNISTETÄÄN UUDELLEEN 13.4x (omistajan kortti "Kyllä, nyt")
 Kaikki taustaajot, cronit ja Monitorit kuolivat. Kun omistaja kirjautuu takaisin ja kirjoittaa "jatka": 1) PT:n oma nollaus (konteksti 65 %: clear_session self + Postivahti lähettää aloitusviestin), 2) jokaiselle roolille viesti "Mac käynnistettiin uudelleen: palauta ajastuksesi (cronit) ja Monitorit luovutuksesi mukaan, käynnistä keskeytyneet ajot uudelleen" + RC päälle kaikille, 3) NS: iPadin muistiajo uudelleen, 4) KS: pääkaupunkikarttojen piirto uudelleen, 5) Asemataulu: vienti 5 min + kulutus.py, 6) SK: Codex-posti */5, 7) Julkaisija: vuorojono. Hiljainen tunti päättyy 14.15.

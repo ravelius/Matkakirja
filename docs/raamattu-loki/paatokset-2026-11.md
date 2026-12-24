@@ -200,7 +200,7 @@ Omistajan havainto 3.11.2026 klo 15.14 (KK:n kautta): "nyt isolla ipadilla näky
 
 ## TILINVAIHTO 3.11.2026 klo 16.5x (3.11.2026 klo 16.51)
 
-Tilille sami.reivinen@vvi.fi (org ddaee6a2): tämän tilin 29.10. sessiot tyhjennetty (self-clear) ja käytössä (PT local_8d8ebf72, KK local_d5f31591 + 9 roolia), ei arkistoitavaa; taulu R6VQFTUNq629zSzah719Uy; ohjeiden koe 10/10 (7.34 korjattu PR 6182); opit PR 6183; tilinvaihto-valmis 0 (PR 6184).
+Tilille reivinen-tili (org ddaee6a2): tämän tilin 29.10. sessiot tyhjennetty (self-clear) ja käytössä (PT local_8d8ebf72, KK local_d5f31591 + 9 roolia), ei arkistoitavaa; taulu R6VQFTUNq629zSzah719Uy; ohjeiden koe 10/10 (7.34 korjattu PR 6182); opit PR 6183; tilinvaihto-valmis 0 (PR 6184).
 
 ## PARIISIN KOEALUE STRIIMIKARTAN PÄÄLLE (omistaja 3.11.2026 klo 16.51) (3.11.2026 klo 16.52)
 
@@ -571,7 +571,7 @@ Omistaja 6.11.2026 klo 17.24 (KK): kortti "Piirretäänkö Seinen yli kulkevat k
 
 ## PÄÄTILIN RAJA 92 % VAHVISTETTU (omistaja 17.30) (6.11.2026 klo 17.32)
 
-Omistaja 6.11.2026 klo 17.30 (KK): "tämän tilin voi käyttää 92% asti". Vahvistaa Raamatun 12.21, ei sääntömuutosta. KK antaa 85 %:n TOIMI-listan; vaihto tilille vvi@vvi.fi, siirtoviesti KK:n kautta 90 %:n luovutusten jälkeen.
+Omistaja 6.11.2026 klo 17.30 (KK): "tämän tilin voi käyttää 92% asti". Vahvistaa Raamatun 12.21, ei sääntömuutosta. KK antaa 85 %:n TOIMI-listan; vaihto tilille vvi-tili, siirtoviesti KK:n kautta 90 %:n luovutusten jälkeen.
 
 ## NÄHTÄVYYKSILLE PIENET KOVAT VARJOT (omistaja 17.32) (6.11.2026 klo 17.35)
 
@@ -583,7 +583,7 @@ Omistaja 6.11.2026 klo 17.33 (KK): "lähden kotiin. julkaise TF kun pariisi valm
 
 ## TILINVAIHTO KOTOA (omistaja 17.36) (6.11.2026 klo 17.37)
 
-Omistaja 6.11.2026 klo 17.36 (KK): kortti tilinvaihdosta = "Vaihdan kotoa (Suositus)": hän vaihtaa näytön jaolla, kun KK tuo siirtoviestin. Työt jatkuvat; 90 %:ssa luovutukset ja siirtoprompti (vvi@vvi.fi) KK:lle. Tilin raja kysytään kortilla siirtoviestin kanssa.
+Omistaja 6.11.2026 klo 17.36 (KK): kortti tilinvaihdosta = "Vaihdan kotoa (Suositus)": hän vaihtaa näytön jaolla, kun KK tuo siirtoviestin. Työt jatkuvat; 90 %:ssa luovutukset ja siirtoprompti (vvi-tili) KK:lle. Tilin raja kysytään kortilla siirtoviestin kanssa.
 
 ## TAIVAS: YKSI CODEX-LUONNOS (omistaja 17.36) (6.11.2026 klo 17.37)
 
@@ -595,11 +595,11 @@ Omistaja 6.11.2026 klo 18.09 (KK, kortti): Riemukaari #2172 = "Kelpaa (Suositus)
 
 ## TILINVAIHTO ALKAA (omistaja 18.23) (6.11.2026 klo 18.28)
 
-Omistaja 6.11.2026 klo 18.23 (KK): "Paras olisi noiden kahden väliltä. Tehdään tilisiirto jo nyt tämän muutoksen jälken". KK:n tulkinta: muutos = taivaan väliversion kuvaluonnos, pelikoe uudelle tilille. Tilinvaihto vvi@vvi.fi alkoi heti, ei 90 %:ssa; viikko 88 % 18.26. Siirtoprompti viesti-fable-siirtoprompti-20261106.md, luovutus -1830.
+Omistaja 6.11.2026 klo 18.23 (KK): "Paras olisi noiden kahden väliltä. Tehdään tilisiirto jo nyt tämän muutoksen jälken". KK:n tulkinta: muutos = taivaan väliversion kuvaluonnos, pelikoe uudelle tilille. Tilinvaihto vvi-tili alkoi heti, ei 90 %:ssa; viikko 88 % 18.26. Siirtoprompti viesti-fable-siirtoprompti-20261106.md, luovutus -1830.
 
-## TILINVAIHTO vvi@vvi.fi 6.11. (6.11.2026 klo 18.45)
+## TILINVAIHTO vvi-tili 6.11. (6.11.2026 klo 18.45)
 
-Omistajan siirtoprompti 6.11. Uusi tili vvi@vvi.fi (org b408744a, koodaustili, viikko 0 % klo 18.39). Tämän tilin sessiot tyhjennetty ja käytössä, taulu Qo5w6Wk4JSYRwYbyf2fJrm. Todettu: kotikansioajo 5.11. 21.07 vei Postivahdin kansion koti-haaraan ja KIERROS.md, NOLLAUS.md ja codex-odottaa.py katosivat juuresta; palautettu main-peilistä ja työkalu ohittaa Matkakirja-postin. Sovellus kytkee etäyhteyden itse käynnistyvälle sessiolle; PT kytki pois 9 roolilta, KK:lle jää (omistaja 6.11. 16.08). KS, VS ja PK jäivät kotikansiossa jälkeen omien tiedostojen takia; CLAUDE.md sama kuin mainissa.
+Omistajan siirtoprompti 6.11. Uusi tili vvi-tili (org b408744a, koodaustili, viikko 0 % klo 18.39). Tämän tilin sessiot tyhjennetty ja käytössä, taulu Qo5w6Wk4JSYRwYbyf2fJrm. Todettu: kotikansioajo 5.11. 21.07 vei Postivahdin kansion koti-haaraan ja KIERROS.md, NOLLAUS.md ja codex-odottaa.py katosivat juuresta; palautettu main-peilistä ja työkalu ohittaa Matkakirja-postin. Sovellus kytkee etäyhteyden itse käynnistyvälle sessiolle; PT kytki pois 9 roolilta, KK:lle jää (omistaja 6.11. 16.08). KS, VS ja PK jäivät kotikansiossa jälkeen omien tiedostojen takia; CLAUDE.md sama kuin mainissa.
 
 ## OHJEIDEN KOE 6.11.: 12.17:n vanha simulaattorirajaus pois (6.11.2026 klo 18.48)
 
@@ -607,7 +607,7 @@ Kokeen vastaus 9 nojasi 12.17:n vanhaan lauseeseen (omistaja 5.10.: simulaattori
 
 ## OMISTAJAN PÄÄTÖKSET 6.11. 18.49 (KK) (6.11.2026 klo 18.50)
 
-Tili vvi@vvi.fi: raja 99 % (Suositus): rivi 99 %:ssa, ei keventämistä eikä pysäytystä; Raamattu 12.21. Eiffelin reuna (ajo 28) Kelpaa (Suositus): saa avoimeen junaan; KK:n viestin sha 33ea85e3b on ajon 28 kärki eli mittausrivi 'ei junaan', ei itse korjaus; junaan vain Eiffelin reunan korjaus. Maalattu taivas #2178 Kokeillaan (Suositus): väliversio pelikokeeseen PT:n kautta; KK sopii muodon Valosepän kanssa ja tilaa Codexilta koko kierroksen.
+Tili vvi-tili: raja 99 % (Suositus): rivi 99 %:ssa, ei keventämistä eikä pysäytystä; Raamattu 12.21. Eiffelin reuna (ajo 28) Kelpaa (Suositus): saa avoimeen junaan; KK:n viestin sha 33ea85e3b on ajon 28 kärki eli mittausrivi 'ei junaan', ei itse korjaus; junaan vain Eiffelin reunan korjaus. Maalattu taivas #2178 Kokeillaan (Suositus): väliversio pelikokeeseen PT:n kautta; KK sopii muodon Valosepän kanssa ja tilaa Codexilta koko kierroksen.
 
 ## KOVAT VARJOT KELPAAVAT KOKEENA (omistaja 19.08) (6.11.2026 klo 19.09)
 
@@ -1014,7 +1014,7 @@ Omistaja 9.11.2026 klo 08.32 (KK:n välittämä, sanatarkasti): "Se aiempi versi
 
 ## TILINVAIHTO 9.11.2026 klo 09.5x (9.11.2026 klo 10.01)
 
-PT local_8d8ebf72: tili sami.reivinen@vvi.fi (org ddaee6a2, Ultra), viikko 0 %; raja 99 % (omistaja 09.58 kortti). Tämän tilin 10 roolisessiota tyhjennetty (clear, list_events 0) ja aloitettu; id:t osoitekirjaan; taulu R6VQFTUNq629zSzah719Uy (Asemataulu v19). Ohjeiden koe: kysymys 6 (yksittäinen kuva omistajalle) puuttui lukulistalta → 7.47 KAIKILLE + 4.48.
+PT local_8d8ebf72: tili reivinen-tili (org ddaee6a2, Ultra), viikko 0 %; raja 99 % (omistaja 09.58 kortti). Tämän tilin 10 roolisessiota tyhjennetty (clear, list_events 0) ja aloitettu; id:t osoitekirjaan; taulu R6VQFTUNq629zSzah719Uy (Asemataulu v19). Ohjeiden koe: kysymys 6 (yksittäinen kuva omistajalle) puuttui lukulistalta → 7.47 KAIKILLE + 4.48.
 
 ## FPV-DRONEN ALOITUSKUVA (omistaja 9.11.2026 klo 10.16) (9.11.2026 klo 10.17)
 

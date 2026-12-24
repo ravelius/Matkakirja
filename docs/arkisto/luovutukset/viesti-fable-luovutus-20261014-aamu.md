@@ -1,6 +1,6 @@
 # Päätoimittajan luovutus 14.10.2026 klo 07.0x (konteksti 64 % → oma nollaus; omistaja HEREILLÄ)
 
-Session local_593b89a1-2514-4d74-b956-2a73db862382, tili sami.reivinen@vvi.fi (Max, raja 99 %, viikko 23 %, nollautuu ti 20.10. 01.59). Edellinen: viesti-fable-luovutus-20261014-yo.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-14-klo-0004-0705.md. Muisti: fable-tila-20261014-aamu (päätila). Äänittäjä + Asemataulu auto-tilassa → niille AINA mcp__ccd_session_mgmt__send_message session id:llä.
+Session local_593b89a1-2514-4d74-b956-2a73db862382, tili reivinen-tili (Max, raja 99 %, viikko 23 %, nollautuu ti 20.10. 01.59). Edellinen: viesti-fable-luovutus-20261014-yo.md. Keskustelu: /Users/Shared/Claude/keskustelut/Paatoimittaja-2026-10-14-klo-0004-0705.md. Muisti: fable-tila-20261014-aamu (päätila). Äänittäjä + Asemataulu auto-tilassa → niille AINA mcp__ccd_session_mgmt__send_message session id:llä.
 
 ## 0. AJASTUKSET
 - CronList; JONOKIERROS 7,27,47 (teksti scratchpad/jonokierros-teksti.md, päivitetty junaan 189 + levysääntö: EI natiiviseppa-* -kansioita siirtoon). Odottajavahti Monitor 30 min välein.

@@ -95,7 +95,7 @@ lataus/tallennus ASC-API:sta joka ajolla ennen käyttöä).
 valmis: ilmoita Fablelle yhdellä rivillä ja tarkista että sisäinen
 testiryhmä sai buildin.
 
-**ASC-käyttäjäkutsu** `samireivinen@me.com`: ajo onnistui, mutta
+**ASC-käyttäjäkutsu** `me-tili`: ajo onnistui, mutta
 API palautti 409 ("Ei uutta kutsua lähetetty") — tili tai kutsu on
 ilmeisesti jo olemassa tällä App Store Connect -tiimillä. Ei
 todennettu tarkemmin (ASC:n web-UI kertoisi tarkan tilan).

@@ -6,6 +6,7 @@
 #   bash tools/tyotavat/peili.sh --tarkista   # listaa erot, ei kopioi (exit 1, jos eroja)
 #   bash tools/tyotavat/peili.sh              # kopioi Macin versiot peiliin (sitten commit + push)
 # Ennen kopiointia tarkistetaan, ettei tiedostossa ole avaimia; osuma pysäyttää kopioinnin.
+# Tilien osoitteet vaihtuvat lyhyiksi nimiksi (osoitteet-nimiksi.py, P-261224-25); muu osoite pysäyttää kopioinnin.
 KOHDE="$(cd "$(dirname "$0")" && pwd)"
 ASEMA="$(cd "$KOHDE/../asemataulu" && pwd)"
 HOOKS="$(cd "$KOHDE/../hooks" && pwd)"
@@ -42,17 +43,21 @@ for n in valoseppa-vahti.zsh valoseppa-vahti-kaynnista.zsh lukkovahti.zsh olavin
   PARIT+=("$J/$n|$KOHDE/julkaisija/$n")
 done
 EROJA=0
+SUODIN="$KOHDE/osoitteet-nimiksi.py"
+TILAP="$(mktemp -d)" || exit 1
+trap 'rm -rf "$TILAP"' EXIT
 for pari in "${PARIT[@]}"; do
   lahde="${pari%%|*}"; kohde="${pari##*|}"
   if [ ! -f "$lahde" ]; then echo "PUUTTUU Macilta: $lahde"; EROJA=1; continue; fi
-  if cmp -s "$lahde" "$kohde"; then continue; fi
+  if ! python3 -I "$SUODIN" "$lahde" "$TILAP/suodatettu"; then EROJA=1; continue; fi
+  if cmp -s "$TILAP/suodatettu" "$kohde"; then continue; fi
   EROJA=1
   if [ "$1" = "--tarkista" ]; then echo "ERO: $lahde -> $kohde"; continue; fi
   if grep -q -E 'sk-ant-|ghp_|github_pat_|AKIA[0-9A-Z]{12}|xi-api-key|Bearer [A-Za-z0-9]|"(api_?key|token|secret)" *: *"[^"]+"' "$lahde"; then
     echo "AVAINEPÄILY, ei kopioitu: $lahde"; continue
   fi
   mkdir -p "$(dirname "$kohde")"
-  cp "$lahde" "$kohde" && echo "päivitetty: $kohde"
+  cp "$TILAP/suodatettu" "$kohde" && { [ ! -x "$lahde" ] || chmod +x "$kohde"; } && echo "päivitetty: $kohde"
 done
 [ "$1" = "--tarkista" ] && exit $EROJA
 exit 0

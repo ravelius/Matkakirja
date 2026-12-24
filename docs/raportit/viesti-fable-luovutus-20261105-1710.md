@@ -4,8 +4,8 @@ Edellinen: viesti-fable-luovutus-20261105-1605.md (sen Opit ja roolien taustat v
 Siirtoprompti: viesti-fable-siirtoprompti-20261105.md.
 
 ## TILI
-- Vanha: sami.reivinen@vvi.fi (koodaustili), viikko 96 % klo 17.03. Uusi: päätili, org f04011ee.
-- Päätilin raja 92 % (omistaja 17.06, Raamattu 12.21). Viikkokäyttö on lukematta: get_usage heti. vvi@vvi.fi vapautuu pe 6.11. klo 07.00, ja seuraava vaihto on sinne.
+- Vanha: reivinen-tili (koodaustili), viikko 96 % klo 17.03. Uusi: päätili, org f04011ee.
+- Päätilin raja 92 % (omistaja 17.06, Raamattu 12.21). Viikkokäyttö on lukematta: get_usage heti. vvi-tili vapautuu pe 6.11. klo 07.00, ja seuraava vaihto on sinne.
 - AVOIN RISKI: ~/.claude/CLAUDE.md tuntee KK:n id:n vain tileille sami.reivinen ja vvi. Jos päätilin KK:n id on eri, KK pyytää omistajalta lisäyksen omalla viestillään. Ilman sitä roolit eivät tunnista OMISTAJAN PÄÄTÖS -viestejä. PT ei muuta CLAUDE.md:tä.
 
 ## OMISTAJAN PÄÄTÖKSET 16.10–17.06 (2.210, 2.215 ja 12.21 mainissa tai tässä PR:ssä)

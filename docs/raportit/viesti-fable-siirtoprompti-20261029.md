@@ -1,6 +1,6 @@
 # Siirtoprompti tilinvaihtoon (PÄÄTOIMITTAJA 29.10.2026 klo 12.55; omistaja 12.53: "tee siirtoprompti toiselle tilille")
 
-Vanha tili: sami.reivinen@vvi.fi (org ddaee6a2), viikko 97 %, nollautuu su 2.11. klo 03; sen taulu R6VQFTUNq629zSzah719Uy.
+Vanha tili: reivinen-tili (org ddaee6a2), viikko 97 %, nollautuu su 2.11. klo 03; sen taulu R6VQFTUNq629zSzah719Uy.
 UUSI TILI: omistajan valitsema. Uusi PT katsoo tilin rivin ja taulun scratchpad/asemataulu/osoitteet.md:stä (Artifact list: jos
 tilillä on jo taulu, read + publish samaan osoitteeseen; muuten publish uutena ja rivi taulukkoon).
 Käytännön lista: docs/tilinvaihto.md kohdat 0.0–8 (kotikansiot 1.5, OHJEIDEN KOE kohdassa 8); VOIMASSA OLEVA ARVO voittaa.

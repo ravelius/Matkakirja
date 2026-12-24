@@ -1,4 +1,4 @@
-# PT:n luovutus 7.11.2026 klo 11.04 (tili vvi@vvi.fi; konteksti 30 %, pehmeä raja)
+# PT:n luovutus 7.11.2026 klo 11.04 (tili vvi-tili; konteksti 30 %, pehmeä raja)
 
 Korvaa -1012:n TILA- ja AJOSSA-kohdat; -1012:n TF-kuvaus ja -0855:n ULKOISEN EHDOT, OPIT ja ALOITUKSESSA voimassa. Id:t osoitekirjassa. Taulu Qo5w6Wk4JSYRwYbyf2fJrm. Loki-PR:t: worktree /Users/Shared/Claude/wt/pt-loki-20261107-1049 (switch -c uusi origin/main, node tools/raamattu-kirjaa.mjs "OTSIKKO" "teksti", ilman kelloa otsikossa; työkalu lisää sen). Merge heti, kun tila on CLEAN; näissä ei ole tarkistuksia.
 Työlista: tools/asemataulu/tyolista.py tilanne lisää oman aikaleimansa, älä kirjoita sitä tekstiin. Säilyttää vain yhden edellisen tekstin. Taululle set file_path + if_version (viety 10.3x; versio 233; muutoksia sen jälkeen viemättä).
