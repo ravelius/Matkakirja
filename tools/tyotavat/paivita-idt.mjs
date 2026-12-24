@@ -100,6 +100,11 @@ function main() {
     console.error('Käyttö: node tools/tyotavat/paivita-idt.mjs "Rooli=local_<uuid>" … [--kirjoita]');
     process.exit(2);
   }
+  // Osoitevahti (P-261224-25): varastoon ei sähköpostiosoitetta; osoitetta ei tulosteta.
+  if (args.some((x) => /\S(?:@|%40)\S+\.\p{L}{2,}/u.test(x))) {
+    console.error('HYLÄTTY: tekstissä on sähköpostiosoite; käytä tilin lyhyttä nimeä (osoitekirja, Tilien lyhyet nimet; P-261224-25)');
+    process.exit(2);
+  }
   if (!existsSync(OSOITEKIRJA)) { console.error(`osoitekirjaa ei ole: ${OSOITEKIRJA}`); process.exit(2); }
   const ok = lueOsoitekirja(readFileSync(OSOITEKIRJA, 'utf8'));
   let pari;
