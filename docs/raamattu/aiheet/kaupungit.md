@@ -11,7 +11,7 @@ SÄÄNNÖT:
 8. Fokuskortteja ei kaupungeissa; täysi sisältö vain pää- ja aarrekaupungissa [R-2.10]
 9. Maa ilman kaupunkia: Firenzen malli, sitten reitit [R-2.147] Isoisän reitin sisältö heti koneetta: Amsterdam, Wien, Hallstatt ensin [P-261223-36][-37]
 10.–12., 20. → maailma-ja-rajaukset 10–13
-13. Vain Pariisi, kävely vasta maassa (vapaa pois [P-261211-32][P-261222-32]), Seine alas. Ihmiset, autot, veneet omistajan sanalla; ihmiset seuraavaksi [P-261220-17][P-261224-57]. 3D-talot elävästä kartasta, tarkkuus etäisyydestä, aukottomat puut [P-261203-6], ruoho kauas saumatta [P-261203-7], kevennys kokeen jälkeen [P-261125-21][-19][P-261114-5][P-261117-54][-108][P-261122-46][-48][-49][-51][-52] Pariisi valmis vain realistisena [P-261130-34] Ranta suora, tyyni, ei raitoja [P-261218-1][-2] Kävelyalueet pääkohteille, valo etukäteen; muu kevyt. Kirjastot maa- tai maanosittain [P-261130-37]
+13. Vain Pariisi, kävely vasta maassa (vapaa pois [P-261211-32][P-261222-32]), Seine alas. Ihmiset, autot, veneet omistajan sanalla; ihmiset jos M1 60 fps [P-261220-17][P-261224-64]. 3D-talot elävästä kartasta, tarkkuus etäisyydestä, aukottomat puut [P-261203-6], ruoho kauas saumatta [P-261203-7], kevennys kokeen jälkeen [P-261125-21][-19][P-261114-5][P-261117-54][-108][P-261122-46][-48][-49][-51][-52] Pariisi valmis vain realistisena [P-261130-34] Ranta suora, tyyni, ei raitoja [P-261218-1][-2] Kävelyalueet pääkohteille, valo etukäteen; muu kevyt. Kirjastot maa- tai maanosittain [P-261130-37]
 5., 14.–17., 22. → tekstit-ja-kieli 17, kadun-ihmiset 5–6,11, kaupungin-pohja
 18. Kalusteet, pinnat → kadut-ja-pinnat 18, 23–26 [P-261129-19]
 19. Kohde napautettava; kyltit ≤2, lähin näkyvä, kiinni [P-261218-3][P-261129-36][-37][P-261204-39]
