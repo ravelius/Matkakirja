@@ -194,13 +194,13 @@ async function arkki(otsikko, laatat, sarakkeita = 3, laatanLeveys = 320, kuvanK
 /* Komento: ehdota                                                      */
 /* ------------------------------------------------------------------ */
 
-const kuvaTiedot = (leveys) => `&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=${leveys}&iiurlheight=${leveys}`;
+const KUVATIEDOT = '&prop=imageinfo&iiprop=url|size|extmetadata';
 
-function hakuUrl(haku, raja, leveys) {
+function hakuUrl(haku, raja) {
   if (/^Category:/i.test(haku)) {
-    return `${COMMONS}?action=query&format=json&generator=categorymembers&gcmtitle=${encodeURIComponent(haku)}&gcmtype=file&gcmlimit=${raja}${kuvaTiedot(leveys)}`;
+    return `${COMMONS}?action=query&format=json&generator=categorymembers&gcmtitle=${encodeURIComponent(haku)}&gcmtype=file&gcmlimit=${raja}${KUVATIEDOT}`;
   }
-  return `${COMMONS}?action=query&format=json&generator=search&gsrsearch=${encodeURIComponent(haku)}&gsrnamespace=6&gsrlimit=${raja}${kuvaTiedot(leveys)}`;
+  return `${COMMONS}?action=query&format=json&generator=search&gsrsearch=${encodeURIComponent(haku)}&gsrnamespace=6&gsrlimit=${raja}${KUVATIEDOT}`;
 }
 
 /** Valinnan järjestys: nykykuva ensin, eri tekijät ennen samojen toistoa, sitten tarkkuus. */
@@ -222,7 +222,7 @@ function jarjesta(ehdokkaat, n) {
 }
 
 export async function ehdota(ctx, taulu, haku, { n = 8, vainLista = false } = {}) {
-  const d = await jsonHaku(ctx, hakuUrl(haku, 50, 330));
+  const d = await jsonHaku(ctx, hakuUrl(haku, 50));
   const sivut = Object.values(d?.query?.pages ?? {});
   const kelvolliset = [];
   const hylatyt = new Map();
@@ -273,7 +273,7 @@ export async function lisaa(ctx, tunnus, otsikko, { rooli, ruutu } = {}) {
   const vanha = taulu.kuvat.find((k) => k.tiedosto_commons === nimi);
   if (vanha) { ctx.log(`# ${vanha.id} on jo taulussa (${nimi}); ei verkkoa`); return vanha; }
   // Lisenssi ja tekijä rajapinnasta ENNEN kuvan latausta: hylätty kuva ei koskaan lataudu.
-  const url = `${COMMONS}?action=query&format=json&titles=${encodeURIComponent(nimi)}${kuvaTiedot(KUVAN_PITKA_SIVU)}`;
+  const url = `${COMMONS}?action=query&format=json&titles=${encodeURIComponent(nimi)}${KUVATIEDOT}`;
   const d = await jsonHaku(ctx, url);
   const sivu = Object.values(d?.query?.pages ?? {})[0];
   if (!sivu || sivu.missing !== undefined) throw new Error(`HYLÄTTY: tiedostoa ei löydy Commonsista: ${nimi}`);

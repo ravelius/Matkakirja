@@ -41,7 +41,7 @@ function valeovi(tiedostot, { ensin429 = 0 } = {}) {
       const pages = Object.fromEntries(lista.map((t, i) => [String(i + 1), {
         title: t.title,
         imageinfo: [{
-          width: t.w, height: t.h, thumburl: `https://upload.test/thumb/${encodeURIComponent(t.title)}`,
+          width: t.w, height: t.h, url: `https://upload.test/${encodeURIComponent(t.title)}`, thumburl: `https://thumb.test/${encodeURIComponent(t.title)}`,
           descriptionurl: `https://commons.wikimedia.org/wiki/${encodeURIComponent(t.title)}`,
           extmetadata: { License: { value: t.lisenssiTunnus ?? '' }, LicenseShortName: { value: t.lisenssi }, Artist: { value: `<a href="x">${t.tekija}</a>` }, DateTimeOriginal: { value: '2019-05-04' } },
         }],

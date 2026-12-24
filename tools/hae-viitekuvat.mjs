@@ -158,7 +158,8 @@ export function oviJson(url) { return JSON.parse(ovesta(url).toString('utf8')); 
  * (tools/hae-robots.py, PT 24.12.2026; ennen suora fetch).
  * tools/referenssi.mjs asettaa tilalle siirron, joka kulkee saman oven
  * sekä välimuistin ja pyyntölokin kautta. Siirto tarjoaa
- * { json(url) → olio, tavut(url) → { puskuri, tyyppi } }.
+ * { json(url) → olio, tavut(url) → { puskuri }, pienenna(tavut, leveys) → tavut }.
+ * Puuttuva kohta kulkee oletuksen kautta.
  */
 let siirto = null;
 export function asetaSiirto(uusi) { siirto = uusi ?? null; }
@@ -175,10 +176,13 @@ function kuvanTyyppi(b) {
   return 'image/jpeg';
 }
 
-/** Pikkukuvan lataus. */
-async function haeTavut(url) {
-  if (siirto?.tavut) return siirto.tavut(url);
-  const puskuri = ovesta(url);
+/** Viitteen kokoinen kuva: Commonsista tulee alkuperäinen, ja se pienennetään itse. */
+async function haeTavut({ lahde, lataus, leveys }) {
+  // Ennen hakua: ilman sharpia haettua alkuperäistä ei voisi käyttää.
+  const pienenna = lahde === 'commons' && leveys > VIITTEEN_LEVEYS
+    ? siirto?.pienenna ?? (await import('./pienenna-kuva.mjs')).pienenna : null;
+  const alku = siirto?.tavut ? (await siirto.tavut(lataus)).puskuri : ovesta(lataus);
+  const puskuri = pienenna ? await pienenna(alku, VIITTEEN_LEVEYS) : alku;
   if (puskuri.length > VIITTEEN_KOKOKATTO) {
     throw new Error(`liian iso (${puskuri.length} tavua)`);
   }
@@ -285,8 +289,8 @@ const tekijaAvain = (t) => String(t ?? '').toLowerCase().replace(/[^a-z0-9]+/g, 
 /* Lähde 1: Wikimedia Commons                                           */
 /* ------------------------------------------------------------------ */
 
-const IIPROP = '&prop=imageinfo&iiprop=url|size|extmetadata'
-  + `&iiurlwidth=${VIITTEEN_LEVEYS}`;
+// Ei iiurlwidthiä: valmiit pienennökset ovat palvelimella, jolta ovi ei hae (24.12.2026).
+const IIPROP = '&prop=imageinfo&iiprop=url|size|extmetadata';
 
 /**
  * Yksi imageinfo-sivu → { tietue, syy }. Tietue on null, jos kuva ei kelpaa;
@@ -317,7 +321,7 @@ export function arvioiTiedosto(s) {
       leveys: ii.width ?? 0,
       korkeus: ii.height ?? 0,
       sivu: ii.descriptionurl ?? `https://commons.wikimedia.org/wiki/${encodeURIComponent(s.title)}`,
-      lataus: ii.thumburl ?? ii.url,
+      lataus: ii.url,
       alkuperainen: ii.url ?? null,
     },
     syy: null,
@@ -597,7 +601,7 @@ export async function haeViitekuvat(kohde, kaupunki = '', asetukset = {}) {
   for (const k of valitut) {
     if (!lataa) { kuvat.push({ ...k }); continue; }
     try {
-      const { puskuri, tyyppi } = await haeTavut(k.lataus);
+      const { puskuri, tyyppi } = await haeTavut(k);
       kuvat.push({ ...k, mime: tyyppi, tavut: puskuri.length, b64: puskuri.toString('base64') });
     } catch (e) {
       console.error(`lataus epäonnistui (${k.nimi}):`, e.message);

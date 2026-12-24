@@ -5,21 +5,25 @@
   kuva.py rakenna <kaupunki>         lukee <kaupunki>/ehdotus.json, validoi, lataa, rajaa, kirjoittaa
                                      <kaupunki>/<kaupunki>-historia-yksityiskohdat.json ja <kaupunki>/kuvat/<hash>.jpg
 Vain PD / CC0 / CC BY / CC BY-SA (omistaja 19.10.2026, Raamattu 11.1: BY-SA tekijän nimellä kuten CC BY, muokattu kuva samalla lisenssillä; ei NC, ei ND). Käytä aina `python3 -I`."""
-import sys, os, re, json, time, hashlib, io, urllib.request, urllib.parse
-from PIL import Image
+import sys, os, re, json, hashlib, io, subprocess, tempfile, urllib.parse
+from PIL import Image, ImageOps
+Image.MAX_IMAGE_PIXELS = 10**9   # Commonsissa on satojen megapikselien karttoja
 W = os.path.dirname(os.path.abspath(__file__))
-UA = 'lisenssitarkistus-tyokalu/1.0'   # KK:N PÄÄTÖS 28.11. 02.37 (kortti lisenssit-ja-lataukset 6): ei osoitetta, URL:ää eikä nimeä
+OVI = os.path.join(W, '..', 'hae-robots.py')
 API = 'https://commons.wikimedia.org/w/api.php'
 
 def get(url, binary=False):
-    for i in range(6):
-        try:
-            r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=60)
-            b = r.read(); time.sleep(1.0)
-            return b if binary else json.loads(b)
-        except Exception as e:
-            if i == 5: raise
-            time.sleep(4 * (i + 1))
+    """Haku-ovesta (väli, robots.txt ja tauot ovat oven asia); torjunta pysäyttää heti, ei uutta yritystä."""
+    with tempfile.TemporaryDirectory() as k:
+        ulos = os.path.join(k, 'vastaus')
+        r = subprocess.run([sys.executable, '-I', OVI, url, ulos] + ([] if binary else ['--wikimedia-rajapinta']), capture_output=True, text=True)
+        if r.returncode: raise SystemExit('Haku-ovi: ' + ((r.stdout or r.stderr).strip().split('\n') or ['ei vastausta'])[-1])
+        with open(ulos, 'rb') as f: b = f.read()
+    return b if binary else json.loads(b)
+
+def kuva(ii):
+    """Alkuperäinen kuva näytettävässä asennossa. Valmiit pienennökset ovat palvelimella, jolta ovi ei hae (24.12.2026)."""
+    return ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii['url'], True)))).convert('RGB')
 
 def api(**p):
     p.update(format='json', formatversion='2')
@@ -39,9 +43,8 @@ def lisenssi(ext):
     if m: return 'CC BY ' + m.group(1), l
     return None, l
 
-def info(title, width=None):
+def info(title):
     p = dict(action='query', titles=title, prop='imageinfo', iiprop='url|size|mime|extmetadata')
-    if width: p['iiurlwidth'] = width
     pg = api(**p)['query']['pages'][0]
     if 'imageinfo' not in pg: raise SystemExit('Ei löydy: ' + title)
     return pg['imageinfo'][0]
@@ -57,10 +60,9 @@ def haku(q):
         print(('OK  ' if lic else 'EI  ') + pg['title'] + ' | ' + (lic or raw) + ' | ' + strip(ext.get('Artist', {}).get('value', ''))[:40] + ' | %dx%d' % (ii.get('width', 0), ii.get('height', 0)))
 
 def esikatsele(title):
-    ii = info(title, 800)
-    b = get(ii.get('thumburl') or ii['url'], True)
+    im = kuva(info(title)); im.thumbnail((800, 10**6), Image.LANCZOS)
     out = os.path.join(W, 'esikatselu', re.sub(r'[^A-Za-z0-9]+', '_', title[5:])[:70] + '.jpg')
-    Image.open(io.BytesIO(b)).convert('RGB').save(out, quality=85)
+    im.save(out, quality=85)
     print(out)
 
 def sana_ala(teksti, ankkuri):
@@ -96,10 +98,7 @@ def rakenna(k):
         if not lic: print('VIRHE lisenssi ei kelpaa: %s (%s)' % (e['commons_tiedosto'], raw)); sys.exit(1)
         ow, oh = ii0['width'], ii0['height']
         r = e.get('rajaus') or [0, 0, 1, 1]
-        tarve = min(ow, int(1280 / max(r[2] - r[0], 0.05)) + 1)
-        ii = info(e['commons_tiedosto'], tarve) if tarve < ow else ii0
-        b = get(ii.get('thumburl') or ii['url'], True)
-        im = Image.open(io.BytesIO(b)).convert('RGB'); w, h = im.size
+        im = kuva(ii0); w, h = im.size
         im = im.crop((round(r[0] * w), round(r[1] * h), round(r[2] * w), round(r[3] * h)))
         if im.size[0] > 1280: im = im.resize((1280, round(im.size[1] * 1280 / im.size[0])), Image.LANCZOS)
         buf = io.BytesIO(); im.save(buf, 'JPEG', quality=86, optimize=True); data = buf.getvalue()
@@ -134,10 +133,7 @@ def taivas(k):
         if not lic: print('VIRHE lisenssi ei kelpaa: %s (%s)' % (e['commons_tiedosto'], raw)); sys.exit(1)
         ow, oh = ii0['width'], ii0['height']
         r = e.get('rajaus') or [0, 0, 1, 1]
-        tarve = min(ow, int(1280 / max(r[2] - r[0], 0.05)) + 1)
-        ii = info(e['commons_tiedosto'], tarve) if tarve < ow else ii0
-        b = get(ii.get('thumburl') or ii['url'], True)
-        im = Image.open(io.BytesIO(b)).convert('RGB'); w, h = im.size
+        im = kuva(ii0); w, h = im.size
         im = im.crop((round(r[0] * w), round(r[1] * h), round(r[2] * w), round(r[3] * h)))
         if im.size[0] > 1280: im = im.resize((1280, round(im.size[1] * 1280 / im.size[0])), Image.LANCZOS)
         buf = io.BytesIO(); im.save(buf, 'JPEG', quality=86, optimize=True); data = buf.getvalue()

@@ -19,7 +19,7 @@ import { chmodSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from 'node:os';
 import { delimiter, join } from 'node:path';
 import {
-  haeViitekuvat, lisenssiKelpaa, OviKiinni, VIITTEITA_ENINTAAN, VAHIMMAISLEVEYS,
+  asetaSiirto, haeViitekuvat, lisenssiKelpaa, OviKiinni, VIITTEITA_ENINTAAN, VAHIMMAISLEVEYS,
 } from '../tools/hae-viitekuvat.mjs';
 
 test('lisenssisuodatin päästää läpi vain PD, CC0, CC BY ja CC BY-SA', () => {
@@ -105,9 +105,12 @@ const SIVUT = { json: { query: { pages: { 1: sivu('alfa', 'A'), 2: sivu('beeta',
 test('viitehaku kulkee kokonaan haku-ovesta: rajapinta lipulla, kuvat ilman, tyyppi tiedoston alusta', async () => {
   await ovella([
     ['generator=categorymembers', SIVUT], ['list=categorymembers', { json: { query: { categorymembers: [] } } }],
-    ['pikku-alfa', { b64: Buffer.from('\x89PNG....', 'latin1').toString('base64') }], ['pikku-beeta', { b64: Buffer.from('\xff\xd8\xff.', 'latin1').toString('base64') }],
+    ['wikimedia.org/alfa.jpg', { b64: Buffer.from('\x89PNG....', 'latin1').toString('base64') }], ['wikimedia.org/beeta.jpg', { b64: Buffer.from('\xff\xd8\xff.', 'latin1').toString('base64') }],
   ], async ({ kutsut }) => {
-    const t = await haeViitekuvat('Torni', '', { kategoria: 'Torni' });
+    // Alkuperäinen (3000 px) pienennetään viitteen leveyteen; oikea pienennys: tests/pienenna-kuva.test.mjs (sharp).
+    const leveydet = []; asetaSiirto({ pienenna: async (tavut, leveys) => { leveydet.push(leveys); return tavut; } });
+    const t = await haeViitekuvat('Torni', '', { kategoria: 'Torni' }).finally(() => asetaSiirto(null));
+    assert.deepEqual(leveydet, [1024, 1024]);
     assert.equal(t.varmuus, 'kategoria');
     assert.deepEqual(t.kuvat.map((k) => [k.nimi.replace(/^File:/, ''), k.mime]).sort(), [['Torni alfa.jpg', 'image/png'], ['Torni beeta.jpg', 'image/jpeg']]);
     assert.equal(kutsut().length, 4);

@@ -30,7 +30,6 @@ tools/astronaut/ehdokkaat.mjs
 tools/fetch-flags.mjs
 tools/fetch-photos.mjs
 tools/hae-commons-tekijat.mjs
-tools/hae-commons.mjs
 tools/hae-kaupunkiaanet.mjs
 tools/hae-kielet.mjs
 tools/hae-leviaminen.mjs
@@ -40,7 +39,6 @@ tools/hae-muuttoliike.mjs
 tools/hae-saa-asemat.mjs
 tools/hae-tahdet.mjs
 tools/hae-vuorikuvat.mjs
-tools/historiakuvat/kuva.py
 tools/kirjoita-kuvakortit.mjs
 tools/kirjoita-maatiedot.mjs
 tools/lisaa-kuvapinoon.mjs
