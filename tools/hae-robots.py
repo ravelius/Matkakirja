@@ -145,14 +145,14 @@ def seis_sekunnit(ra):
     except (ValueError, TypeError, OverflowError): return SEIS_S
     return min(s, SEIS_ENINT_S) if s > 0 else SEIS_S
 
-def kirjaa_seis(host, e):
-    ra = e.headers.get('Retry-After') if e.headers else None
+def kirjaa_seis(host, koodi, otsakkeet, ruuhka=False):
+    ra = otsakkeet.get('Retry-After') if otsakkeet else None
     nyt, kesto = time.time(), seis_sekunnit(ra)
-    if e.code == 429: kesto = max(kesto, SEIS_S)
+    if koodi == 429 or ruuhka: kesto = max(kesto, SEIS_S)
     with tila(host) as t:
         s = t.setdefault('_seis', {})
         asti = max(nyt + kesto, s.get(avain(host), {}).get('asti', 0))
-        s[avain(host)] = {'asti': asti, 'koodi': e.code, 'host': host, 'klo': nyt}
+        s[avain(host)] = {'asti': asti, 'koodi': koodi, 'host': host, 'klo': nyt}
     return f"; seis {kello(asti)} asti kaikilta sessioilta"
 
 def odota(host, viive):
@@ -209,7 +209,7 @@ def pyyda(url, host, viive=0):   # odota() pitää vähintään VALI_S:n
     req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "*/*"})
     try: r = _AVAA.open(req, timeout=60)
     except urllib.error.HTTPError as e:
-        e.seis = kirjaa_seis(host, e) if e.code in (429, 503) else ''
+        e.seis = kirjaa_seis(host, e.code, e.headers) if e.code in (429, 503) else ''
         talleta_otsakkeet(url, e.code, e.headers)
         raise
     finally: leimaa(host)
@@ -220,6 +220,24 @@ def virheen_tiedot(e):
     """Retry-After ja seis-aika tulosriville."""
     ra = e.headers.get('Retry-After') if e.headers else None
     return (f'; Retry-After {str(ra).strip()}' if ra else '') + getattr(e, 'seis', '')
+
+# RAJAPINNAN VIRHE KOODILLA 200 (PT 24.12.2026): MediaWiki vastaa virheenkin HTTP 200:lla (esim. cirrussearch-too-busy-error), ja ovi näytti
+# sen OK:na. Virhe = otsake MediaWiki-API-Error tai JSON-vastauksen kenttä error tai errors. Ruuhkavirhe on torjunta: sama seis-aika kuin 429:llä.
+RUUHKA = re.compile(r'too-busy|ratelimited|maxlag', re.I)
+
+def rajapintavirhe(polku, otsakkeet):
+    """(koodi, selitys), jos tallennettu rajapintavastaus on virhe; muuten None."""
+    koodi, info = (otsakkeet.get('MediaWiki-API-Error') or '').strip(), ''
+    try:
+        with open(polku, encoding='utf-8') as f: d = json.load(f)
+    except ValueError: d = None   # muu kuin JSON: vain otsake kertoo
+    e = (d.get('error') or d.get('errors')) if isinstance(d, dict) else None
+    if isinstance(e, list): e = e[0]
+    if isinstance(e, dict):
+        koodi = koodi or str(e.get('code') or 'tuntematon')
+        info = str(e.get('info') or e.get('text') or e.get('html') or e.get('*') or '')
+    elif e: koodi, info = koodi or 'tuntematon', str(e)
+    return (koodi[:80], ' '.join(info.split())[:200]) if koodi else None
 
 ROBOTS_RIVI = re.compile(r'(?im)^\s*(user-agent|allow|disallow|sitemap|crawl-delay)\s*:')
 
@@ -387,6 +405,13 @@ def _hae(url, ulos, kuiva, wmf, commons=False):
                     if koko > MAX:
                         f.close(); os.remove(ulos); return 1, "VIRHE yli 200 Mt, keskeytetty"
                     f.write(osa)
+            virhe = rajapintavirhe(ulos, r.headers) if avain(host) == 'wikimedia' and u.path == '/w/api.php' else None
+            if virhe:
+                os.remove(ulos)   # virhe ei saa näyttää valmiilta vastaukselta seuraavalle ajolle
+                selitys = f"{virhe[0]}: {virhe[1]}" if virhe[1] else virhe[0]
+                if not RUUHKA.search(virhe[0]): return 1, f"VIRHE rajapinta: {selitys}"
+                # sanat "HTTP 429": kutsujat (hae-viitekuvat.mjs, peilaa-media.mjs) lopettavat haut niistä
+                return 1, f"VIRHE rajapinnan ruuhka, sama kuin HTTP 429: {selitys}{kirjaa_seis(host, virhe[0], r.headers, ruuhka=True)}; ei kierretä"
         return 0, f"OK {koko} tavua; robots={'ei robots.txt' if not teksti else 'sallii'}{poikkeus}"
     except OvenEste: raise
     except urllib.error.HTTPError as e:

@@ -397,3 +397,41 @@ test('yhteysosoite: palvelimen toistama tunniste peitetään tulosrivistä, loki
     }
   }
 });
+
+// Rajapinnan virhe koodilla 200 (PT 24.12.2026).
+const API = 'https://commons.wikimedia.org/w/api.php?action=query';
+const RAJAPINTA = { lisa: ['--wikimedia-rajapinta'] };
+const vastaus = (runko, otsakkeet) => (u) => (u.pathname === '/w/api.php' ? { otsakkeet, runko: typeof runko === 'string' ? runko : JSON.stringify(runko) } : {});
+
+test('rajapinnan ruuhkavirhe koodilla 200: VIRHE, tiedostoa ei synny, seis vähintään 15 min kaikilta Wikimedian palvelimilta', async () => {
+  const info = 'Search is currently too busy.  Please try again later.';
+  const tapaukset = [
+    [{ error: { code: 'cirrussearch-too-busy-error', info } }, {}], [{ errors: [{ code: 'ratelimited', text: info }] }, {}],
+    [{ error: { code: 'maxlag', info } }, { 'Retry-After': '5' }], ['<?xml version="1.0"?><api/>', { 'MediaWiki-API-Error': 'ratelimited' }],
+  ];
+  await Promise.all(tapaukset.map(([runko, otsakkeet]) => wikimedia(vastaus(runko, otsakkeet), async ({ hae, pyynnot, tila }) => {
+    const r = await hae(API, RAJAPINTA); const alku = Date.now() / 1000;
+    assert.equal(r.code, 1, r.out); assert.match(r.out, /^VIRHE rajapinnan ruuhka, sama kuin HTTP 429: (cirrussearch-too-busy-error|ratelimited|maxlag).*; seis .* asti kaikilta sessioilta; ei kierretä$/);
+    assert.ok(!existsSync(r.ulos)); const { asti } = luetila(tila)._seis.wikimedia;
+    assert.ok(asti - alku > 880 && asti - alku < 910, `seis ${asti - alku} s`);
+    const n = pyynnot.length; const e = await hae('https://upload.wikimedia.org/kuva.jpg');
+    assert.equal(e.code, 1); assert.match(e.out, /KIELLETTY seis-aika .*commons\.wikimedia\.org vastasi (cirrus|ratelimited|maxlag)/); assert.equal(pyynnot.length, n);
+  })));
+});
+
+test('muu rajapintavirhe: VIRHE ilman seis-aikaa; oikea vastaus ja muu polku ennallaan', async () => {
+  await Promise.all([
+    wikimedia(vastaus({ error: { code: 'badvalue', info: 'Unrecognized value' } }), async ({ hae, tila }) => {
+      const r = await hae(API, RAJAPINTA); assert.equal(r.code, 1); assert.equal(r.out, 'VIRHE rajapinta: badvalue: Unrecognized value');
+      assert.ok(!existsSync(r.ulos)); assert.equal(luetila(tila)._seis, undefined);
+    }),
+    // error muualla kuin ylimmällä tasolla ei ole virhe, eikä tiedoston sivua tulkita
+    wikimedia(vastaus({ query: { pages: { 1: { title: 'error', error: 'x' } } }, warnings: { main: {} } }), async ({ hae }) => {
+      const r = await hae(API, RAJAPINTA); assert.equal(r.code, 0, r.out); assert.match(r.out, /^OK /); assert.ok(existsSync(r.ulos));
+    }),
+    wikimedia(() => ({}), async ({ hae }) => { const r = await hae(API, RAJAPINTA); assert.equal(r.code, 0, r.out); }),
+    wikimedia((u) => (u.pathname === '/wiki/x.json' ? { runko: '{"error":{"code":"ratelimited"}}' } : {}), async ({ hae }) => {
+      const r = await hae('https://commons.wikimedia.org/wiki/x.json'); assert.equal(r.code, 0, r.out);
+    }),
+  ]);
+});
