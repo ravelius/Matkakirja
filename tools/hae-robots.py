@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # hae-robots.py: YKSI haku-ovi verkkoon (PT 23.11.2026, KK:N PÄÄTÖS 12.12; kortti lahteet-ja-tarkistus). Lukee robots.txt:n ENNEN ensimmäistä
 # pyyntöä ja kieltäytyy itse kielletystä polusta; kaikki verkkohaut (sivut, kuvat, tiedostot) kulkevat tämän kautta.
-# Käyttö: python3 -I tools/hae-robots.py <url> <tulostiedosto> [--loki <tiedosto>] [--wikimedia-rajapinta]
+# Käyttö: python3 -I tools/hae-robots.py <url> <tulostiedosto> [--loki <tiedosto>] [--otsakkeet <tiedosto>] [--wikimedia-rajapinta]
 #         python3 -I tools/hae-robots.py --kuiva <url>          (vain robots-tarkistus, ei haeta sivua)
 # Tulostus: OK <tavut> | KIELLETTY <syy> | VIRHE <syy>; paluukoodi 0 OK, 1 kielletty tai virhe, 2 käyttövirhe.
 # Säännöt: robots.txt haetaan ja tulkitaan (Allow/Disallow, * ja $) KOLMELLE agenttinimelle: oma, ClaudeBot ja *;
@@ -16,10 +16,14 @@
 # Kolmas nimetty poikkeus (OMISTAJAN PÄÄTÖS 23.12.2026 klo 08.38, P-261223-10): Wikimedia Commonsin kuvat vertailukuviksi palvelimelta
 # upload.wikimedia.org robots.txt:stä huolimatta, VAIN lipulla --commons-kuva ja kaikki pakollisina: --loki <tiedosto>,
 # --lahde https://commons.wikimedia.org/wiki/File:<nimi> (sama tiedosto kuin osoitteessa) ja --lisenssi <vapaa lisenssi: CC0, PD, CC BY, CC BY-SA>.
-# Vain kuvatiedosto polusta /wikipedia/commons/, vastauksen tyyppi image/*, yksi haku kerrallaan (lukko) ja väli vähintään 8 s.
+# Vain kuvatiedosto polusta /wikipedia/commons/, vastauksen tyyppi image/*, yksi haku kerrallaan (Wikimedian yhteinen lukko) ja väli vähintään 8 s.
 # Vanhat versiot (/archive/) pysyvät kiellettyinä. 23.12.2026 robots.txt kieltää palvelimella vain ne, joten poikkeus on varalla.
 # Palvelimen torjunta (403, 429) pysäyttää kuten muutkin. Lisenssin tarkistaa kutsuja tiedoston sivulta; ovi ei lue sitä itse.
-import sys, os, re, time, json, fcntl, urllib.request, urllib.error, urllib.parse
+# YHTEINEN TILA (KK 24.12.2026 klo 8.3x): väli ja seis-ajat ovat kaikille sessioille samassa tiedostossa TILA (HAE_TILA kelpaa vain
+# paikalliselle palvelimelle). Wikimedian kaikki palvelimet ovat YKSI palvelin: yksi lukko (yksi pyyntö kerrallaan koko koneella, myös
+# robots.txt ja vastauksen luku) ja yksi 8 s:n väli. 429 tai 503 → seis-aika tilaan (Retry-After, puuttuu → 15 min), ja ovi kieltäytyy
+# siltä palvelimelta kaikilta, kunnes aika on kulunut. Tila ei aukea → ei haeta. --otsakkeet <tiedosto> tallettaa jokaisen vastauksen otsakkeet.
+import sys, os, re, time, json, fcntl, contextlib, email.utils, urllib.request, urllib.error, urllib.parse
 UA = "lisenssitarkistus-tyokalu/1.0"
 NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
 # KK:N PÄÄTÖS 28.11.2026 klo 02.37 (kortti lisenssit-ja-lataukset 6 [R-2.183]: kuvaava tunniste ilman omistajan sähköpostia; kortti
@@ -31,7 +35,6 @@ COMMONS_PAATE = re.compile(r'\.(jpe?g|png|gif|webp|tiff?)$', re.I)
 VAPAA_LISENSSI = re.compile(r'(CC0([ -]1\.0)?|PD(-[A-Za-z0-9-]+)?|Public domain|CC[ -]BY(-SA)?([ -][1-4]\.[05])?([ -][a-z]{2})?)', re.I)
 def ua_hostille(url):
     return UA
-import tempfile
 def commons_este(url, lahde, lisenssi, lokip):
     """Syy, miksi Commons-kuvan poikkeus ei kelpaa; None = kelpaa (P-261223-10)."""
     u = urllib.parse.urlsplit(url)
@@ -50,22 +53,102 @@ def commons_este(url, lahde, lisenssi, lokip):
     if puhdas(l.path[len('/wiki/File:'):]) != puhdas(nimi): return "--lahde on eri tiedosto kuin osoite"
     return None
 
-TILA = os.environ.get("HAE_TILA") or os.path.join(tempfile.gettempdir(), "hae-robots-tila.json")
+TILA = "/Users/Shared/Claude/hakuovi/tila.json"   # kiinteä: sama kaikille sessioille ja työpuille
+VALI_S = 8
+SEIS_S = 15 * 60               # 429 tai 503 ilman kelvollista Retry-Afteria
+SEIS_ENINT_S = 30 * 86400      # virheellinen jättiarvo ei sulje ovea pysyvästi
 MAX = 200 * 1024 * 1024
+WIKIMEDIA = re.compile(r'(^|\.)(wikimedia|wikipedia|wikidata|mediawiki|wikisource|wiktionary|wikivoyage|wikibooks|wikiquote|wikinews|wikiversity|wikifunctions)\.org$')
+OTSAKKEET = None               # --otsakkeet <tiedosto>
+_wm_lukko = None               # Wikimedian lukko: pidetään ensimmäisestä pyynnöstä haun loppuun
 
-def lue_tila():
-    try: return json.load(open(TILA))
-    except Exception: return {}
+class OvenEste(Exception):
+    """Ovi ei tee pyyntöä (seis-aika tai tila ei aukea); teksti on tulosrivi."""
 
-def talleta(t):
-    json.dump(t, open(TILA, "w"))
+def koneen_nimi(host):
+    return (urllib.parse.urlsplit('//' + host).hostname or '').rstrip('.')
+
+def avain(host):
+    return 'wikimedia' if WIKIMEDIA.search(koneen_nimi(host)) else host
+
+def paikallinen(host):
+    return koneen_nimi(host) in ('127.0.0.1', 'localhost')
+
+def tilan_polku(host):
+    return (paikallinen(host) and os.environ.get('HAE_TILA')) or TILA
+
+def lukitse(polku):
+    # ryhmän kirjoitusoikeus: tila on yhteinen myös koneen toiselle käyttäjälle
+    os.makedirs(os.path.dirname(polku), exist_ok=True)
+    f = os.fdopen(os.open(polku, os.O_RDWR | os.O_CREAT, 0o664), 'r+')
+    with contextlib.suppress(OSError): os.fchmod(f.fileno(), 0o664)
+    fcntl.flock(f, fcntl.LOCK_EX)
+    return f
+
+@contextlib.contextmanager
+def tila(host):
+    """Yhteinen tila lukon alla: luettu sanakirja, muutokset talteen lopuksi. Lyhyt: ei odotusta eikä verkkoa tämän sisällä."""
+    polku = tilan_polku(host)
+    try:
+        with lukitse(polku + '.lukko'):
+            try:
+                with open(polku, encoding='utf-8') as f: t = json.load(f)
+            except FileNotFoundError: t = {}
+            yield t
+            osa = f'{polku}.{os.getpid()}.osa'
+            with open(osa, 'w', encoding='utf-8') as f: json.dump(t, f)
+            with contextlib.suppress(OSError): os.chmod(osa, 0o664)
+            os.replace(osa, polku)
+    except (OSError, ValueError) as e:
+        raise OvenEste(f"VIRHE oven yhteinen tila ei aukea ({polku}: {type(e).__name__}); ei haeta")
+
+def kello(s):
+    return time.strftime('%d.%m. klo %H.%M.%S', time.localtime(s))
+
+def tarkista_seis(host):
+    with tila(host) as t:
+        s = t.get('_seis', {}).get(avain(host))
+    if s and s['asti'] > time.time():
+        raise OvenEste(f"KIELLETTY seis-aika {kello(s['asti'])} asti: {s['host']} vastasi {s['koodi']} {kello(s['klo'])}; koskee kaikkia sessioita, ei kierretä")
+
+def seis_sekunnit(ra):
+    ra = str(ra or '').strip()
+    if re.fullmatch(r'[0-9]{1,18}', ra): return min(int(ra), SEIS_ENINT_S)
+    try: s = email.utils.parsedate_to_datetime(ra).timestamp() - time.time()
+    except (ValueError, TypeError, OverflowError): return SEIS_S
+    return min(s, SEIS_ENINT_S) if s > 0 else SEIS_S
+
+def kirjaa_seis(host, e):
+    ra = e.headers.get('Retry-After') if e.headers else None
+    nyt = time.time()
+    with tila(host) as t:
+        s = t.setdefault('_seis', {})
+        asti = max(nyt + seis_sekunnit(ra), s.get(avain(host), {}).get('asti', 0))
+        s[avain(host)] = {'asti': asti, 'koodi': e.code, 'host': host, 'klo': nyt}
+    return f"; seis {kello(asti)} asti kaikilta sessioilta"
 
 def odota(host, viive):
-    t = lue_tila(); viim = t.get(host, 0)
-    vaite = 0 if host.split(':')[0] in ('127.0.0.1', 'localhost') and os.environ.get('HAE_VALI_S') == '0' else max(8, viive)  # väli 0 vain paikallisessa testissä
-    d = viim + vaite - time.time()
-    if d > 0: time.sleep(d)
-    t[host] = time.time(); talleta(t)
+    global _wm_lukko
+    vali = 0 if paikallinen(host) and os.environ.get('HAE_VALI_S') == '0' else max(VALI_S, viive)  # väli 0 vain paikallisessa testissä
+    tarkista_seis(host)
+    if avain(host) == 'wikimedia' and not _wm_lukko:
+        _wm_lukko = lukitse(tilan_polku(host) + '.wikimedia.lukko')
+    with tila(host) as t:   # vuoro varataan lukon alla: kaksi sessiota ei saa samaa hetkeä
+        nyt = time.time()
+        vuoro = t[avain(host)] = max(nyt, t.get(avain(host), 0) + vali)
+    if vuoro > nyt: time.sleep(vuoro - nyt)
+    tarkista_seis(host)     # toinen sessio on voinut saada 429:n odotuksen aikana
+
+def vapauta():
+    global _wm_lukko
+    if _wm_lukko: _wm_lukko.close()
+    _wm_lukko = None
+
+def talleta_otsakkeet(url, koodi, otsakkeet):
+    if not OTSAKKEET: return
+    os.makedirs(os.path.dirname(os.path.abspath(OTSAKKEET)), exist_ok=True)
+    with open(OTSAKKEET, 'a', encoding='utf-8') as f:
+        f.write(f"{kello(time.time())} {url}\nHTTP {koodi}\n" + ''.join(f"{k}: {x}\n" for k, x in (otsakkeet.items() if otsakkeet else ())) + '\n')
 
 class _EiOhjausta(urllib.request.HTTPRedirectHandler):
     # uudelleenohjausta ei seurata: kohde on toinen palvelin ja polku, jonka robots.txt pitää lukea erikseen (uusi kutsu tämän oven kautta)
@@ -86,11 +169,22 @@ def uri(url):
     return urllib.parse.urlunsplit((u.scheme, netloc, q(u.path, "/%:@!$&'()*+,;=-._~"),
                                     q(u.query, "=&%:@!$'()*+,;/?-._~"), q(u.fragment, "%:@!$&'()*+,;=/?-._~")))
 
-def pyyda(url, host, viive=8):
+def pyyda(url, host, viive=0):   # odota() pitää vähintään VALI_S:n
     odota(host, viive)
     url = uri(url)
     req = urllib.request.Request(url, headers={"User-Agent": ua_hostille(url), "Accept": "*/*"})
-    return _AVAA.open(req, timeout=60)
+    try: r = _AVAA.open(req, timeout=60)
+    except urllib.error.HTTPError as e:
+        e.seis = kirjaa_seis(host, e) if e.code in (429, 503) else ''
+        talleta_otsakkeet(url, e.code, e.headers)
+        raise
+    talleta_otsakkeet(url, r.status, r.headers)
+    return r
+
+def virheen_tiedot(e):
+    """Retry-After ja seis-aika tulosriville."""
+    ra = e.headers.get('Retry-After') if e.headers else None
+    return (f'; Retry-After {str(ra).strip()}' if ra else '') + getattr(e, 'seis', '')
 
 ROBOTS_RIVI = re.compile(r'(?im)^\s*(user-agent|allow|disallow|sitemap|crawl-delay)\s*:')
 
@@ -98,7 +192,7 @@ def robots_muotoinen(teksti):
     t = teksti.lstrip('\ufeff \t\r\n')
     return not t.startswith('<') and bool(ROBOTS_RIVI.search(t))
 
-def hae_robots(osoite):
+def hae_robots(osoite, ulos=None):
     # KK:N PÄÄTÖS 27.11.2026 klo 13.35 (LAV:n ESTO, PN7 osa 2): robots.txt:n 3xx-ohjaus seurataan (enintään 5 hyppyä, vain http/https);
     # ohjauksen jälkeen päätös VAIN lopullisesta 200-vastauksesta, joka on robots-muotoinen. 5xx, 404 ohjauksen jälkeen ja kaikki muu = KIELLETTY.
     # Suora 404 (ei ohjausta) = ei rajoituksia kuten ennen. Palauttaa (teksti, None) tai (None, KIELLETTY-syy).
@@ -108,6 +202,7 @@ def hae_robots(osoite):
         try:
             with pyyda(osoite, h) as r:
                 teksti, koodi = r.read(2_000_000).decode('utf-8', 'replace'), r.status
+        except OvenEste: raise
         except urllib.error.HTTPError as e:
             kohde = e.headers.get('Location') if e.headers else None
             if 300 <= e.code < 400 and kohde:
@@ -117,7 +212,7 @@ def hae_robots(osoite):
                     return None, f"KIELLETTY robots.txt ohjautui muuhun kuin http(s)-osoitteeseen ({uusi}); ei kierretä"
                 osoite, hypyt = uusi, hypyt + 1; continue
             if e.code == 404 and hypyt == 0: return '', None
-            return None, f"KIELLETTY robots.txt antoi HTTP {e.code}{f' {hypyt} ohjauksen jälkeen' if hypyt else ''}; ei kierretä"
+            return None, f"KIELLETTY robots.txt antoi HTTP {e.code}{f' {hypyt} ohjauksen jälkeen' if hypyt else ''}{virheen_tiedot(e)}; ei kierretä" + (talleta_runko(e, ulos) if ulos and e.code in (429, 503) else '')
         except Exception as e:
             return None, f"KIELLETTY robots.txt ei auennut ({type(e).__name__}); ei kierretä"
         if hypyt and (koodi != 200 or not robots_muotoinen(teksti)):
@@ -170,11 +265,15 @@ def main():
     arg = sys.argv[1:]
     wmf = '--wikimedia-rajapinta' in arg
     if wmf: arg.remove('--wikimedia-rajapinta')
+    global OTSAKKEET
     lokip = None
-    if '--loki' in arg:
-        i = arg.index('--loki')
-        if i + 1 >= len(arg): print("VIRHE käyttö: --loki <tiedosto>"); return 2
-        lokip = arg[i + 1]; del arg[i:i + 2]
+    for n in ('--loki', '--otsakkeet'):
+        if n in arg:
+            i = arg.index(n)
+            if i + 1 >= len(arg): print(f"VIRHE käyttö: {n} <tiedosto>"); return 2
+            if n == '--loki': lokip = arg[i + 1]
+            else: OTSAKKEET = arg[i + 1]
+            del arg[i:i + 2]
     commons = '--commons-kuva' in arg
     if commons: arg.remove('--commons-kuva')
     tiedot = {}
@@ -186,25 +285,23 @@ def main():
     kuiva = '--kuiva' in arg
     if kuiva: arg.remove('--kuiva')
     if (kuiva and len(arg) != 1) or (not kuiva and len(arg) != 2):
-        print("VIRHE käyttö: hae-robots.py <url> <tulostiedosto> [--loki f] [--wikimedia-rajapinta] [--commons-kuva --lahde <File-sivu> --lisenssi <vapaa>] | --kuiva <url>"); return 2
+        print("VIRHE käyttö: hae-robots.py <url> <tulostiedosto> [--loki f] [--otsakkeet f] [--wikimedia-rajapinta] [--commons-kuva --lahde <File-sivu> --lisenssi <vapaa>] | --kuiva <url>"); return 2
     url = arg[0]; ulos = None if kuiva else arg[1]
     if commons:
         este = commons_este(uri(url), tiedot.get('--lahde'), tiedot.get('--lisenssi'), lokip)
         if este: r = (1, f"KIELLETTY --commons-kuva: {este}")
         else:
-            with open(TILA + '.commons.lukko', 'w') as lukko:   # yksi kerrallaan
-                fcntl.flock(lukko, fcntl.LOCK_EX)
-                r = _aja(url, ulos, kuiva, wmf, True)
+            r = _aja(url, ulos, kuiva, wmf, True)
             r = (r[0], f"{r[1]}; lähde {tiedot['--lahde']}; lisenssi {tiedot['--lisenssi']} (P-261223-10)")
     else: r = _aja(url, ulos, kuiva, wmf)
     loki(f"{url} :: {r[1]}", lokip)
     print(r[1]); return r[0]
 
-def talleta_429(e, ulos):
-    # KK:N PÄÄTÖS 30.11.2026 klo 00.22: 429-vastauksen runko (palvelimen ilmoittama syy) talteen, ei uutta pyyntöä.
+def talleta_runko(e, ulos):
+    # KK:N PÄÄTÖS 30.11.2026 klo 00.22: 429-vastauksen (24.12. myös 503) runko (palvelimen ilmoittama syy) talteen, ei uutta pyyntöä.
     try:
         runko = e.read(65536)
-        polku = os.path.abspath(ulos) + '.429.txt'
+        polku = f'{os.path.abspath(ulos)}.{e.code}.txt'
         os.makedirs(os.path.dirname(polku), exist_ok=True)
         with open(polku, 'wb') as f: f.write(runko)
         teksti = re.sub(r'(?is)<(style|script)\b.*?</\1>|<[^>]+>', ' ', runko.decode('utf-8', 'replace'))
@@ -212,14 +309,19 @@ def talleta_429(e, ulos):
     except Exception as x:
         return f"; runkoa ei saatu ({type(x).__name__})"
 
-def _aja(url, ulos, kuiva, wmf, commons=False):
+def _aja(*a):
+    try: return _hae(*a)
+    except OvenEste as e: return 1, str(e)
+    finally: vapauta()
+
+def _hae(url, ulos, kuiva, wmf, commons=False):
     url = uri(url)  # robots-polku ja haku samassa koodatussa muodossa
     u = urllib.parse.urlsplit(url)
     host = u.netloc
     polku = u.path or '/'
     if u.query: polku += '?' + u.query
     robots = f"{u.scheme}://{host}/robots.txt"
-    teksti, syy = hae_robots(robots)
+    teksti, syy = hae_robots(robots, ulos)
     poikkeus = ''
     if syy and u.scheme == 'https' and host.lower() == PANORAMAX_S3:
         teksti, poikkeus = '', f' POIKKEUS: Panoramax-kuvapalvelin, robots.txt ei auennut ({syy}) (P-261207-17)'
@@ -235,7 +337,7 @@ def _aja(url, ulos, kuiva, wmf, commons=False):
                 poikkeus = ' POIKKEUS: Commons-kuva vertailuun (P-261223-10)'; continue
             return 1, f"KIELLETTY robots.txt estää polun nimelle {nimi}: {polku}"
     if kuiva: return 0, f"OK kuiva: robots sallii {polku}{poikkeus}"
-    d = max([viive.get(n.lower(), 0) for n in NIMET] + [8])  # pyyda() pienentää välin 0:ksi vain paikallisessa testissä
+    d = max([viive.get(n.lower(), 0) for n in NIMET] + [VALI_S])  # odota() pienentää välin 0:ksi vain paikallisessa testissä
     try:
         with pyyda(url, host, d) as r:
             if commons and not (r.headers.get('Content-Type') or '').lower().startswith('image/'):
@@ -251,10 +353,10 @@ def _aja(url, ulos, kuiva, wmf, commons=False):
                         f.close(); os.remove(ulos); return 1, "VIRHE yli 200 Mt, keskeytetty"
                     f.write(osa)
         return 0, f"OK {koko} tavua; robots={'ei robots.txt' if not teksti else 'sallii'}{poikkeus}"
+    except OvenEste: raise
     except urllib.error.HTTPError as e:
-        ra = e.headers.get('Retry-After') if e.headers else None
-        runko = talleta_429(e, ulos) if e.code == 429 else ''
-        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{'; Retry-After ' + str(ra).strip() if ra else ''}{'; otsakkeet: ' + ' | '.join(k + '=' + str(v)[:80] for k, v in e.headers.items()) if e.code == 429 and e.headers else ''}; ei kierretä" + runko
+        runko = talleta_runko(e, ulos) if e.code in (429, 503) else ''
+        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{virheen_tiedot(e)}{'; otsakkeet: ' + ' | '.join(k + '=' + str(v)[:80] for k, v in e.headers.items()) if e.code in (429, 503) and e.headers else ''}; ei kierretä" + runko
     except Exception as e:
         return 1, f"VIRHE {type(e).__name__}: {e}"
 

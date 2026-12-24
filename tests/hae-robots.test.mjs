@@ -3,7 +3,7 @@ import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'node:http';
 import { execFileSync, spawn } from 'node:child_process';
-import { mkdtempSync, readFileSync, existsSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, writeFileSync, existsSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -12,7 +12,7 @@ const TYO = join(dirname(fileURLToPath(import.meta.url)), '..', 'tools', 'hae-ro
 let robots = { status: 200, body: '' };
 let kohde = { status: 200, body: '' };
 let osumat = [];
-let srv; let port; let tmp;
+let srv; let port; let tmp; let tiloja = 0;   // joka ajolle oma tila: 429 ja 503 jättävät seis-ajan
 
 before(async () => {
   tmp = mkdtempSync(join(tmpdir(), 'hae-robots-'));
@@ -34,7 +34,7 @@ after(() => { srv.close(); rmSync(tmp, { recursive: true, force: true }); });
 function aja(...args) {
   osumat = [];
   return new Promise((res) => {
-    const p = spawn('python3', ['-I', TYO, ...args], { env: { ...process.env, HAE_VALI_S: '0', HAE_TILA: join(tmp, 'tila.json') } });
+    const p = spawn('python3', ['-I', TYO, ...args], { env: { ...process.env, HAE_VALI_S: '0', HAE_TILA: join(tmp, `tila-${tiloja += 1}.json`) } });
     let out = ''; p.stdout.on('data', (d) => (out += d)); p.stderr.on('data', (d) => (out += d));
     p.on('close', (code) => res({ code, out: out.trim() }));
   });
@@ -142,14 +142,15 @@ s = importlib.util.spec_from_file_location('h', ${JSON.stringify(TYO)}); h = imp
 haut = []
 class V(io.BytesIO):
     headers = {'Content-Type': ${JSON.stringify(tyyppi)}}
-h.hae_robots = lambda o: ('User-agent: *\\nDisallow: /', None)
+h.TILA = sys.argv[2]
+h.hae_robots = lambda o, ulos=None: ('User-agent: *\\nDisallow: /', None)
 def pyyda(url, host, viive=8):
     haut.append([url, viive]); return V(b'kuva')
 h.pyyda = pyyda
 sys.argv = ['h'] + json.loads(sys.argv[1])
 k = h.main()
 print(json.dumps([k, haut]))`;
-  const ulos = execFileSync('python3', ['-I', '-B', '-c', koodi, JSON.stringify(argv)], { env: { ...process.env, HAE_TILA: join(tmp, 'tila.json') } }).toString().trim().split('\n');
+  const ulos = execFileSync('python3', ['-I', '-B', '-c', koodi, JSON.stringify(argv), join(tmp, 'commons-tila.json')]).toString().trim().split('\n');
   const [koodiluku, haut] = JSON.parse(ulos.pop());
   return { koodi: koodiluku, haut, teksti: ulos.join('\n') };
 }
@@ -185,4 +186,105 @@ test('Commons-kuva: vastaus, joka ei ole kuva, ei tallennu', () => {
   const f = join(tmp, 'e.jpg');
   const r = commons([KUVA, f, '--commons-kuva', '--lahde', SIVU, '--lisenssi', 'CC0', '--loki', join(tmp, 'e-loki.txt')], 'text/html');
   assert.equal(r.koodi, 1); assert.match(r.teksti, /ei ole kuva/); assert.ok(!existsSync(f));
+});
+
+// Wikimedian yhteinen lukko, väli ja seis-aika (KK 24.12.2026 klo 8.3x). EI VERKKOA: http_proxy vie kaikki pyynnöt paikalliselle
+// palvelimelle, ja ajuri estää yhteyden kaikkialle muualle kuin 127.0.0.1:een.
+const AJURI = `
+import importlib.util, sys, json, socket
+aito = socket.socket.connect
+def vain_paikallinen(self, osoite):
+    if osoite[0] != '127.0.0.1': raise AssertionError('VERKKOON EI SAA MENNÄ: ' + str(osoite))
+    return aito(self, osoite)
+socket.socket.connect = vain_paikallinen
+s = importlib.util.spec_from_file_location('h', ${JSON.stringify(TYO)}); h = importlib.util.module_from_spec(s); s.loader.exec_module(h)
+h.TILA = sys.argv[1]; h.VALI_S = float(sys.argv[2])
+sys.argv = ['h'] + sys.argv[3:]
+sys.exit(h.main())`;
+async function wikimedia(vastaa, koe) {
+  const pyynnot = []; let auki = 0; let enintaan = 0;
+  const vali = http.createServer((q, s) => {
+    const u = new URL(q.url); auki += 1; enintaan = Math.max(enintaan, auki);
+    pyynnot.push({ url: q.url, klo: Date.now(), ua: q.headers['user-agent'] });
+    const v = vastaa(u) ?? {};
+    setTimeout(() => {
+      auki -= 1; s.statusCode = v.status ?? 200;
+      for (const [k, x] of Object.entries(v.otsakkeet ?? {})) s.setHeader(k, x);
+      s.end(v.runko ?? (u.pathname === '/robots.txt' ? 'User-agent: *\nAllow: /\n' : 'sisalto'));
+    }, v.viive ?? 0);
+  });
+  await new Promise((r) => vali.listen(0, '127.0.0.1', r));
+  const osoite = `http://127.0.0.1:${vali.address().port}`;
+  const tila = join(tmp, `wm-${tiloja += 1}.json`);
+  const env = { ...process.env, http_proxy: osoite, https_proxy: osoite, HAE_TILA: join(tmp, 'ei-kayteta.json'), HAE_VALI_S: '0' };
+  for (const k of ['no_proxy', 'NO_PROXY', 'HTTP_PROXY', 'HTTPS_PROXY']) delete env[k];
+  const hae = (url, { vali: s = 0, lisa = [] } = {}) => new Promise((res) => {
+    const ulos = join(tmp, `wm-ulos-${tiloja += 1}`);
+    const p = spawn('python3', ['-I', '-B', '-c', AJURI, tila, String(s), url, ulos, ...lisa], { env });
+    let out = ''; p.stdout.on('data', (d) => (out += d)); p.stderr.on('data', (d) => (out += d));
+    p.on('close', (code) => res({ code, out: out.trim(), ulos }));
+  });
+  try { await koe({ hae, pyynnot, tila, enintaan: () => enintaan }); } finally { vali.close(); }
+}
+const luetila = (f) => JSON.parse(readFileSync(f, 'utf8'));
+
+test('Wikimedia: yksi lukko ja yksi väli kaikille palvelimille, myös robots.txt; vastauksen luku lukon alla', async () => {
+  // vastaus (1,3 s) on väliä (1 s) hitaampi: ilman lukkoa toinen sessio ehtisi rinnalle
+  await wikimedia((u) => (u.pathname === '/hidas' ? { viive: 1300 } : {}), async ({ hae, pyynnot, enintaan }) => {
+    const t = await Promise.all(['commons.wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org', 'www.mediawiki.org'].map((h) => hae(`http://${h}/hidas`, { vali: 1 })));
+    for (const r of t) assert.equal(r.code, 0, r.out);
+    assert.equal(pyynnot.length, 8); assert.equal(enintaan(), 1, 'enintään yksi pyyntö kerrallaan');
+    for (let i = 1; i < 8; i += 1) assert.ok(pyynnot[i].klo - pyynnot[i - 1].klo >= 950, `väli ${i}: ${pyynnot[i].klo - pyynnot[i - 1].klo} ms`);
+    for (const p of pyynnot) assert.equal(p.ua, 'lisenssitarkistus-tyokalu/1.0');
+  });
+});
+
+test('Wikimedia: 429 sulkee kaikki Wikimedian palvelimet kaikilta, kunnes Retry-After on kulunut; muut palvelimet jatkavat', async () => {
+  let raja = true;
+  await wikimedia((u) => (u.pathname === '/kuva.jpg' && raja ? { status: 429, otsakkeet: { 'Retry-After': '4' }, runko: '<p>liikaa</p>' } : {}), async ({ hae, pyynnot, tila }) => {
+    const r = await hae('http://upload.wikimedia.org/kuva.jpg'); raja = false;
+    assert.equal(r.code, 1); assert.match(r.out, /^VIRHE HTTP 429; Retry-After 4; seis .* asti kaikilta/); assert.match(readFileSync(`${r.ulos}.429.txt`, 'utf8'), /liikaa/);
+    const s = luetila(tila)._seis.wikimedia; assert.equal(s.koodi, 429); assert.ok(Math.abs(s.asti - s.klo - 4) < 0.1);
+    const n = pyynnot.length;
+    for (const h of ['upload.wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org']) {
+      const e = await hae(`http://${h}/x`); assert.equal(e.code, 1); assert.match(e.out, /^KIELLETTY seis-aika .*upload\.wikimedia\.org vastasi 429/); assert.ok(!/HTTP 429/.test(e.out));
+    }
+    assert.equal(pyynnot.length, n, 'seis-aikana ei yhtään pyyntöä');
+    assert.equal((await hae('http://example.org/x')).code, 0, 'muu palvelin ei ole seis');
+    await new Promise((res) => setTimeout(res, Math.max(0, s.asti * 1000 - Date.now()) + 100));
+    assert.equal((await hae('http://fi.wikipedia.org/x')).code, 0, 'aika kulunut: ovi auki');
+  });
+});
+
+test('Wikimedia: 503 robots.txt:stä ilman Retry-Afteria = seis 15 min; päivämäärämuoto luetaan', async () => {
+  await wikimedia((u) => (u.pathname === '/robots.txt' ? { status: 503 } : {}), async ({ hae, pyynnot, tila }) => {
+    const r = await hae('http://www.wikidata.org/x'); assert.equal(r.code, 1); assert.match(r.out, /^KIELLETTY robots.txt antoi HTTP 503; seis/);
+    const s = luetila(tila)._seis.wikimedia; assert.ok(Math.abs(s.asti - s.klo - 900) < 1);
+    assert.match((await hae('http://commons.wikimedia.org/x')).out, /^KIELLETTY seis-aika/); assert.equal(pyynnot.length, 1);
+  });
+  const asti = new Date(Date.now() + 120_000).toUTCString();
+  await wikimedia(() => ({ status: 429, otsakkeet: { 'Retry-After': asti } }), async ({ hae, tila }) => {
+    await hae('http://commons.wikimedia.org/x'); assert.ok(Math.abs(luetila(tila)._seis.wikimedia.asti * 1000 - Date.parse(asti)) < 1500);
+  });
+});
+
+test('429 odotuksen aikana: jonossa ollut sessio ei tee pyyntöä', async () => {
+  await wikimedia((u) => (u.pathname === '/raja' ? { status: 429, viive: 700 } : {}), async ({ hae, pyynnot }) => {
+    const eka = hae('http://commons.wikimedia.org/raja', { vali: 0.5 });
+    while (pyynnot.length < 2) await new Promise((res) => setTimeout(res, 20));   // toinen tulee, kun ensimmäinen odottaa vastausta
+    const toka = await hae('http://fr.wikipedia.org/x', { vali: 0.5 });
+    assert.match((await eka).out, /HTTP 429/); assert.match(toka.out, /^KIELLETTY seis-aika/); assert.equal(pyynnot.length, 2);
+  });
+});
+
+test('tila: kiinteä polku, HAE_TILA ei koske Wikimediaa, rikkinäinen tila = ei haeta; --otsakkeet tallettaa kaikki vastaukset', async () => {
+  assert.match(readFileSync(TYO, 'utf8'), /^TILA = "\/Users\/Shared\/Claude\/hakuovi\/tila\.json"/m);
+  await wikimedia(() => ({ otsakkeet: { 'X-Koe': 'arvo' } }), async ({ hae, pyynnot, tila }) => {
+    const o = join(tmp, 'otsakkeet.txt');
+    const r = await hae('http://commons.wikimedia.org/x', { lisa: ['--otsakkeet', o] }); assert.equal(r.code, 0, r.out);
+    assert.ok(!existsSync(join(tmp, 'ei-kayteta.json'))); assert.ok(luetila(tila).wikimedia > 0);
+    const t = readFileSync(o, 'utf8'); assert.equal(t.match(/^HTTP 200$/gm).length, 2); assert.equal(t.match(/^X-Koe: arvo$/gm).length, 2); assert.match(t, /robots\.txt/);
+    writeFileSync(tila, '{rikki');
+    const e = await hae('http://commons.wikimedia.org/x'); assert.equal(e.code, 1); assert.match(e.out, /^VIRHE oven yhteinen tila ei aukea/); assert.equal(pyynnot.length, 2);
+  });
 });
