@@ -21,6 +21,7 @@ SÄÄNNÖT:
 22. → tarinan-kuvat 6–8, 10. [P-261121-16] [P-261206-10] [P-261206-14] [P-261206-16] [P-261206-17] [P-261206-22]
 23. Uuden pelin nosto on kuin vanhassa: nostopalkki, tekstin avaus napauttamalla ja muut osat, myös ulkoasu sama, kirjasin EB Garamond [P-261222-6][P-261222-2][P-261222-3]
 24. Uuden pelin nostopalkki poikkeaa vanhasta omistajan valinnasta: AUTO ylärivillä, ei tehtävä- eikä käyntinappia, pitkä nimi yhdellä rivillä myös vuosilukujen rinnalla, peitto 85 %. Muu: ui-pohjat 6. [P-261223-60]
+25. Noston kamera: yksi pitkä otos kuten hyväksytyssä Eiffelissä; sama malli joka nähtävyyteen. [P-261224-41] [P-261224-48]
 
 EI VIKA:
 - Ei vielä merkittyjä.
