@@ -15,6 +15,7 @@ SÄÄNNÖT:
 10. Session lupaikkunan hyväksyy vain omistaja sen omassa ikkunassa; PT ei välitä sitä. Tarpeet kootaan yhteen tai käytetään jo ladattua. [R-11.5]
 11. Hylätty lupa tai esto koskee koko toimea: sitä ei muotoilla uudelleen, pilkota eikä ajeta skriptin tai toisen session kautta, ja lukko jää paikalleen. [R-7.25] [P-261105-4]
 12. Lupaa ei kysytä siihen, minkä kortti tai PT:n käsky jo sallii. [R-7.34]
+13. VVI:n yhteysosoite saa olla etusivulla ja docs/merimaailma/index.html (portin poikkeus), muualla ei sähköpostiosoitteita. [P-261117-20] [P-261224-25] [P-261224-40]
 
 EI VIKA:
 - Pulu-savuke ilman koodeja Macilla on osittainen.
