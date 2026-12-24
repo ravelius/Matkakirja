@@ -19,6 +19,7 @@ const VERKKO = /\bfetch\b|\bhttps?\.(get|request)\(|\b(axios|undici|httpx|aiohtt
 const POIKKEUKSET = [
   [/^tools\/hae-robots\.py$/, 'haku-ovi itse'],
   [/^tools\/pollo\/worker\.js$/, 'tuotantopalvelin, ei aja tällä koneella'],
+  [/^tools\/peilaa-media\.mjs$/, 'curl vain äänille, Wikimedia ovesta: tests/peilaus-tauko.test.mjs ajaa työkalun ja valvoo curlin osoitteet'],
   [/^tools\/savuk(e-|keet\/)/, 'selaintesti: fetch välittää sivun omat pyynnöt'],
 ];
 
@@ -46,7 +47,6 @@ tools/lisaa-kuvapinoon.mjs
 tools/lisaa-tekijat.mjs
 tools/oppaan-kuvat-taulu.py
 tools/oppaan-kuvat.mjs
-tools/peilaa-media.mjs
 tools/pollo/tee-opas-kuvat.mjs
 tools/sisalto/kaupunkikeskustat.mjs
 tools/sisalto/kohdesijainnit.mjs

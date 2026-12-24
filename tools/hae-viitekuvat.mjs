@@ -139,7 +139,7 @@ export function robotsOvi(url, ulos, { wmf = false } = {}) {
 export class OviKiinni extends Error {}
 
 /** Yksi haku oven kautta; palauttaa vastauksen tavut. Väli, robots.txt ja tauot ovat oven asia. */
-function ovesta(url) {
+export function ovesta(url) {
   const kansio = mkdtempSync(join(tmpdir(), 'viitekuva-'));
   try {
     const ulos = join(kansio, 'vastaus');

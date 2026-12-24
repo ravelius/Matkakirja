@@ -41,12 +41,19 @@
  * edelleen normaalisti niissä (harvinaisissa) tapauksissa, joissa se on
  * jo levyllä — esim. kehittäjän omalla koneella ajettaessa koko peili on
  * usein jo paikallaan.
+ *
+ * WIKIMEDIA VAIN HAKU-OVESTA (KK 24.12.2026). Kuvat, liput ja tekstit
+ * haetaan ovella tools/hae-robots.py: yksi pyyntö kerrallaan, vähintään
+ * 8 s väliä ja tauko, kun palvelin pyytää. Haut avataan ja suljetaan
+ * YHDELLÄ kytkimellä WIKIMEDIA_AUKI (alla). Äänet (Freesound,
+ * archive.org) haetaan curlilla kytkimestä riippumatta.
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync, statSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { leikkaaMp3 } from './leikkaa-mp3.mjs';
+import { ovesta, oviJson } from './hae-viitekuvat.mjs';
 // Peilin nimeämissääntö on pelin puolella, ja tämä työkalu käyttää
 // juuri sitä — ei omaa kopiotaan. Kaksi kopiota ehti kerran eriytyä:
 // työkalu nimesi tunnistamattoman ääniosoitteen silmukan indeksillä ja
@@ -98,30 +105,58 @@ const AGENTTI = 'Matkakirja/1.0 (https://github.com/ravelius/Matkakirja)';
 // varmuudella.
 const AIKARAJA_S = 1200;
 
+/*
+ * WIKIMEDIA-HAKUJEN KYTKIN, ainoa laatuaan (KK 24.12.2026).
+ *   false = tauko: Wikimediaan ei lähde yhtään pyyntöä. Puuttuvat kuvat
+ *           jäävät odottamaan, äänet peilataan ja ajo päättyy vihreänä.
+ *   true  = haut haku-oven tahdilla. Tämän rivin muutos mainiin käynnistää
+ *           peilausajon itsestään (peilaa.yml), ja se hakee odottaneet.
+ */
+const WIKIMEDIA_AUKI = false;
+
+// Oven tahdilla yksi kuva vie noin 17 s (robots.txt ja kuva, 8 s kumpikin).
+// Työnkulku katkeaa 300 minuutissa ja vie ämpäriin vasta lopuksi, joten
+// pitkä jono jaetaan ajoille: kuvat ja liput enintään 2 h kumpikin.
+const WIKIMEDIA_AIKA_MS = 2 * 3600 * 1000;
+
+const ALKU = Date.now();
+/** Syy, miksi Wikimediasta ei haeta; null = haetaan. */
+let wikimediaTauko = WIKIMEDIA_AUKI ? null : 'kytkin WIKIMEDIA_AUKI on false';
+let odottaa = 0;
+
+function wikimediaKiinni() {
+  if (!wikimediaTauko && Date.now() - ALKU >= WIKIMEDIA_AIKA_MS) wikimediaTauko = 'ajon aikaraja täyttyi';
+  return wikimediaTauko !== null;
+}
+
 /**
- * Yksi HTTP-haku curlilla. node:n fetch ei pääse hiekkalaatikon läpi.
+ * Oven virhe. Kun palvelin torjuu tai ovi kieltäytyy, loppuajo ei kysy
+ * Wikimediasta enää mitään; yksittäinen puuttuva tiedosto ei pysäytä.
+ */
+function oviVirhe(e) {
+  if (/^KIELLETTY|HTTP (403|429|503)\b|tila ei aukea/.test(e.message)) wikimediaTauko = e.message.slice(0, 300);
+  return e.message.slice(0, 200);
+}
+
+/**
+ * Yksi tiedosto curlilla (äänet). node:n fetch ei pääse hiekkalaatikon läpi.
  *
  * Yksittäinen epäonnistuminen ei saa kaataa koko ajoa, joten virhe
- * palautetaan koodina. Tiedostoa haettaessa palautetaan myös ladattu
- * koko ja palvelimen ilmoittama koko, jotta katkennut lataus voidaan
- * tunnistaa — pelkkä HTTP 200 ei kerro, tuliko tiedosto kokonaan.
+ * palautetaan koodina. Mukana palautetaan ladattu koko, jotta katkennut
+ * lataus voidaan tunnistaa — pelkkä HTTP 200 ei kerro, tuliko tiedosto
+ * kokonaan.
  */
-function hae(url, tiedosto = null) {
+function hae(url, tiedosto) {
   const args = ['-sSL', '--max-time', String(AIKARAJA_S), '--retry', '2', '--retry-delay', '3',
-    '-A', AGENTTI, url];
-  if (tiedosto) args.push('-o', tiedosto, '-w', '%{http_code} %{size_download} %{size_header}');
+    '-A', AGENTTI, url, '-o', tiedosto, '-w', '%{http_code} %{size_download} %{size_header}'];
   try {
     const ulos = execFileSync('curl', args, { maxBuffer: 3e8, timeout: (AIKARAJA_S + 30) * 1000 });
-    if (!tiedosto) return ulos;
     const [koodi, ladattu] = ulos.toString().trim().split(/\s+/);
     return { koodi, ladattu: Number(ladattu) || 0 };
-  } catch (e) {
-    if (tiedosto) {
-      // Keskeneräinen tiedosto pois, jottei sitä pidetä valmiina.
-      try { rmSync(tiedosto, { force: true }); } catch { /* ei ollut */ }
-      return { koodi: 'virhe', ladattu: 0 };
-    }
-    throw e;
+  } catch {
+    // Keskeneräinen tiedosto pois, jottei sitä pidetä valmiina.
+    try { rmSync(tiedosto, { force: true }); } catch { /* ei ollut */ }
+    return { koodi: 'virhe', ladattu: 0 };
   }
 }
 
@@ -356,27 +391,35 @@ function karsi(laji, avaimet) {
   if (poistettu) console.log(`  ${laji}: ${poistettu} vanhentunutta riviä pois manifestista`);
 }
 
-function commonsMeta(nimet) {
-  const url = 'https://commons.wikimedia.org/w/api.php?format=json&action=query'
-    + '&prop=imageinfo&iiprop=url|extmetadata&titles='
-    + encodeURIComponent(nimet.map((t) => `File:${t}`).join('|'));
-  try {
-    const d = JSON.parse(hae(url).toString());
-    const ulos = {};
-    for (const sivu of Object.values(d.query?.pages ?? {})) {
-      const nimi = sivu.title.replace(/^File:/, '');
-      if (sivu.missing !== undefined || !sivu.imageinfo) { ulos[nimi] = null; continue; }
-      const m = sivu.imageinfo[0].extmetadata ?? {};
-      const puhdista = (v) => (v ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
-      ulos[nimi] = {
-        lisenssi: puhdista(m.LicenseShortName?.value),
-        tekija: puhdista(m.Artist?.value).slice(0, 120),
-      };
-    }
-    return ulos;
-  } catch {
-    return {};
+/**
+ * Erän lisenssit, tekijät ja kuvien osoitteet yhdellä kyselyllä.
+ * Special:FilePath ohjaa toiselle palvelimelle eikä ovi seuraa ohjauksia,
+ * joten pienennöksen osoite kysytään rajapinnasta (iiurlwidth). Palauttaa
+ * nimi → { url, lisenssi, tekija }; Commonsista puuttuva nimi jää pois.
+ */
+function commonsMeta(nimet, leveys) {
+  const { query = {} } = oviJson('https://commons.wikimedia.org/w/api.php?format=json&action=query&redirects=1'
+    + `&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=${leveys}&titles=`
+    + encodeURIComponent(nimet.map((t) => `File:${t}`).join('|')));
+  // Rajapinta vastaa siistityllä nimellä (alaviivat, alkukirjain) ja
+  // siirretyn tiedoston uudella nimellä.
+  const siirrot = new Map([...(query.normalized ?? []), ...(query.redirects ?? [])].map((r) => [r.from, r.to]));
+  const sivut = new Map(Object.values(query.pages ?? {}).map((sivu) => [sivu.title, sivu.imageinfo?.[0]]));
+  const puhdista = (v) => (v ?? '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+  const ulos = new Map();
+  for (const nimi of nimet) {
+    let otsikko = `File:${nimi}`;
+    for (let i = 0; i < 3 && siirrot.has(otsikko); i += 1) otsikko = siirrot.get(otsikko);
+    const tieto = sivut.get(otsikko);
+    if (!tieto) continue;
+    const m = tieto.extmetadata ?? {};
+    ulos.set(nimi, {
+      url: tieto.thumburl ?? tieto.url,
+      lisenssi: puhdista(m.LicenseShortName?.value),
+      tekija: puhdista(m.Artist?.value).slice(0, 120),
+    });
   }
+  return ulos;
 }
 
 async function lataaKuvat(nimet, alikansio, leveys) {
@@ -398,37 +441,47 @@ async function lataaKuvat(nimet, alikansio, leveys) {
       if (jaAmparissa) ohitettu += 1;
       return !jaAmparissa;
     });
-    const meta = uudet.length ? commonsMeta(uudet) : {};
+    let meta = new Map();
+    let metaVika = null;
+    if (uudet.length && !wikimediaKiinni()) {
+      try { meta = commonsMeta(uudet, leveys); } catch (e) { metaVika = oviVirhe(e); }
+    }
     for (const nimi of uudet) {
       const kohde = peiliKuvaPolku(nimi, alikansio).slice(alikansio.length + 1);
       const polku = join(kansio, kohde);
+      const { url, ...tiedot } = meta.get(nimi) ?? {};
+      // Aiemman ajon lisenssi ja tekijä säilyvät, kun niitä ei nyt saada.
+      const { lisenssi, tekija } = manifesti[alikansio][nimi] ?? {};
       manifesti[alikansio][nimi] = {
         tiedosto: `${alikansio}/${kohde}`,
         alkuperainen: `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(nimi)}`,
-        ...(meta[nimi] ?? {}),
+        lisenssi,
+        tekija,
+        ...tiedot,
       };
-      const url = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(nimi)}?width=${leveys}`;
       if (existsSync(polku) && !kelpaa(polku, null)) {
         manifesti[alikansio][nimi].koko = statSync(polku).size;
         continue;
       }
-      const { koodi } = hae(url, polku);
-      if (koodi !== '200') {
-        // curl kirjoittaa myös virhesivun kohteeseen. Se näyttäisi
-        // seuraavalla ajolla valmiilta tiedostolta, joten se poistetaan.
-        rmSync(polku, { force: true });
-        virheet.push(`${alikansio}: ${nimi} → HTTP ${koodi}`);
-      } else {
-        const vika = kelpaa(polku, null);
-        if (vika) {
-          rmSync(polku, { force: true });
-          virheet.push(`${alikansio}: ${nimi} → ${vika}`);
-        } else {
-          manifesti[alikansio][nimi].koko = statSync(polku).size;
-          kokoYhteensa += statSync(polku).size;
-        }
+      // Rivi ilman kokoa = ei vielä peilissä: seuraava ajo yrittää uudelleen.
+      if (wikimediaKiinni()) { odottaa += 1; continue; }
+      let vika = metaVika ?? (url ? null : 'ei löydy Commonsista');
+      if (!vika) {
+        try {
+          writeFileSync(polku, ovesta(url));
+          vika = kelpaa(polku, null);
+        } catch (e) { vika = oviVirhe(e); }
       }
-      nuku(350);
+      if (wikimediaTauko) {
+        odottaa += 1;
+      } else if (vika) {
+        // Virhesivu näyttäisi seuraavalla ajolla valmiilta tiedostolta.
+        rmSync(polku, { force: true });
+        virheet.push(`${alikansio}: ${nimi} → ${vika}`);
+      } else {
+        manifesti[alikansio][nimi].koko = statSync(polku).size;
+        kokoYhteensa += statSync(polku).size;
+      }
     }
     console.log(`  ${alikansio}: ${Math.min(i + 20, nimet.length)}/${nimet.length}`
       + ` (${uudet.length} uutta, ${era.length - uudet.length} jo ämpärissä)`);
@@ -523,6 +576,21 @@ function lataaAanet(urlit) {
   if (ohitettu) console.log(`  aanet: yhteensä ${ohitettu} ohitettu — jo ämpärissä`);
 }
 
+/** Wikipedian artikkeli pelkkänä tekstinä, tai null. `osa` = '&exintro=1' antaa vain johdannon. */
+function wikiTeksti(kieli, otsikko, osa = '') {
+  if (wikimediaKiinni()) return null;
+  try {
+    const d = oviJson(`https://${kieli}.wikipedia.org/w/api.php?format=json&action=query&redirects=1`
+      + `&prop=extracts|pageprops&ppprop=disambiguation&explaintext=1&exsectionformat=plain${osa}`
+      + `&titles=${encodeURIComponent(otsikko)}`);
+    const sivu = Object.values(d.query?.pages ?? {})[0];
+    return sivu?.extract && !sivu.pageprops ? { title: sivu.title, teksti: sivu.extract } : null;
+  } catch (e) {
+    oviVirhe(e);
+    return null;
+  }
+}
+
 /**
  * Raaka-aine omien artikkelien kirjoittamiseen: sekä suomen- että
  * englanninkielinen Wikipedia-teksti jokaisesta otsikosta samaan
@@ -536,35 +604,28 @@ function lataaTekstit(otsikot) {
   mkdirSync(kansio, { recursive: true });
   for (const [i, otsikko] of otsikot.entries()) {
     const kohde = `${turvanimi(otsikko)}.json`;
-    manifesti.tekstit[otsikko] = { tiedosto: `lahteet/${kohde}`, alkuperainen: null };
     const polku = join(kansio, kohde);
-    if (existsSync(polku)) continue;
+    const levylla = existsSync(polku);
+    if (!levylla && wikimediaKiinni()) { odottaa += 1; continue; }
+    manifesti.tekstit[otsikko] = { tiedosto: `lahteet/${kohde}`, alkuperainen: null };
+    if (levylla) continue;
     // Molemmat kielet talteen: englanninkielinen on lähes aina laajempi,
     // ja siitä poimitaan lisäaineistoa kun suomenkielinen on tynkä.
     const tulos = { otsikko, fi: null, en: null };
     for (const kieli of ['fi', 'en']) {
-      try {
-        const d = JSON.parse(hae(
-          `https://${kieli}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(otsikko)}`,
-        ).toString());
-        if (d.type === 'disambiguation' || !d.extract) { nuku(250); continue; }
-        tulos[kieli] = { title: d.title, tiivistelma: d.extract, artikkeli: null };
-        if (kieli === 'fi') {
-          manifesti.tekstit[otsikko].alkuperainen = `https://fi.wikipedia.org/wiki/${encodeURIComponent(otsikko)}`;
-        }
-      } catch { /* kokeillaan seuraavaa kieltä */ }
-      nuku(250);
-      if (!tulos[kieli]) continue;
-      try {
-        const d = JSON.parse(hae(
-          `https://${kieli}.wikipedia.org/w/api.php?format=json&action=query&prop=extracts`
-          + `&explaintext=1&exsectionformat=plain&redirects=1&titles=${encodeURIComponent(otsikko)}`,
-        ).toString());
-        const sivu = Object.values(d.query?.pages ?? {})[0];
-        if (sivu?.extract) tulos[kieli].artikkeli = sivu.extract.slice(0, 30000);
-      } catch { /* pelkkä tiivistelmä riittää */ }
-      nuku(250);
+      const johdanto = wikiTeksti(kieli, otsikko, '&exintro=1');
+      if (!johdanto) continue;
+      if (kieli === 'fi') {
+        manifesti.tekstit[otsikko].alkuperainen = `https://fi.wikipedia.org/wiki/${encodeURIComponent(otsikko)}`;
+      }
+      tulos[kieli] = {
+        title: johdanto.title,
+        tiivistelma: johdanto.teksti,
+        artikkeli: wikiTeksti(kieli, otsikko)?.teksti.slice(0, 30000) ?? null,
+      };
     }
+    // Kesken jäänyttä ei tallenneta: tiedosto näyttäisi seuraavalla ajolla valmiilta.
+    if (wikimediaTauko) { odottaa += 1; continue; }
     if (!tulos.fi && !tulos.en) virheet.push(`lahteet: ${otsikko} → ei artikkelia kummallakaan kielellä`);
     writeFileSync(polku, JSON.stringify(tulos, null, 1));
     if ((i + 1) % 10 === 0) console.log(`  tekstit: ${i + 1}/${otsikot.length}`);
@@ -630,3 +691,8 @@ pelin repossa.
 
 console.log(`\nValmis. Ladattu ${(kokoYhteensa / 1e6).toFixed(1)} Mt. Virheitä: ${virheet.length}`);
 for (const v of virheet.slice(0, 30)) console.log('  ', v);
+// Vihreä ajo ei saa näyttää valmiilta, kun jotakin jäi hakematta.
+if (odottaa) {
+  console.log(`${process.env.GITHUB_ACTIONS ? '::warning::' : ''}Wikimedia-haut tauolla (${wikimediaTauko}): `
+    + `${odottaa} odottaa seuraavaa ajoa.`);
+}

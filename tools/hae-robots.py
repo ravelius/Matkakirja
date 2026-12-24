@@ -8,8 +8,8 @@
 # jos yksikin kieltää polun, kieltäydytään. robots.txt 404 = ei rajoituksia; muu virhe (403, yhteys) = kieltäydytään.
 # robots.txt:n 3xx-ohjaus seurataan ≤ 5 hyppyä; ohjauksen jälkeen kelpaa vain 200 + robots-muotoinen (KK 27.11. 13.35). Sivun ohjausta ei seurata.
 # Väli samalle palvelimelle vähintään 8 s (tai Crawl-delay, jos suurempi). Enintään 200 Mt. Ei kiertoa: ei muuta UA:ta.
-# Ainoa nimetty poikkeus: Wikimedian rajapinta /w/api.php vain lipulla --wikimedia-rajapinta (kortti lisenssit-ja-lataukset: EI VIKA,
-# säännöt 5–6); lippu kirjataan tulokseen ja lokiin. Mikään muu kielletty polku ei avaudu millään lipulla.
+# Ainoa nimetty poikkeus: Wikimedian rajapinta /w/api.php (wikimedia.org, wikipedia.org ja KK 24.12.2026 wikidata.org) vain lipulla
+# --wikimedia-rajapinta (kortti lisenssit-ja-lataukset: EI VIKA, säännöt 5–6); lippu kirjataan tulokseen ja lokiin. Mikään muu kielletty polku ei avaudu millään lipulla.
 # Toinen nimetty poikkeus (OMISTAJAN PÄÄTÖS 7.12.2026 klo 09.13, P-261207-17): Panoramaxin kuvapalvelin PANORAMAX_S3, jonka robots.txt
 # antaa 403 (kuvat Panoramaxin IGN-rajapinnan ohjaamina). VAIN kun robots.txt ei aukea: luettu robots.txt, joka kieltää, pätee yhä.
 # Väli 8 s ja muut varmistukset ennallaan; poikkeus kirjataan tulokseen ja lokiin.
@@ -339,7 +339,7 @@ def _hae(url, ulos, kuiva, wmf, commons=False):
         # erityisnimi voittaa *:n vain jos se on listattu; muuten tarkistetaan *
         s = sallittu(ryh, nimi, polku)
         if s is False:
-            if wmf and re.search(r'(^|\.)(wikimedia|wikipedia)\.org$', host.split(':')[0]) and polku.startswith('/w/api.php'):
+            if wmf and re.search(r'(^|\.)(wikimedia|wikipedia|wikidata)\.org$', host.split(':')[0]) and polku.startswith('/w/api.php'):
                 poikkeus = ' POIKKEUS: Wikimedian rajapinta (kortti lisenssit-ja-lataukset, EI VIKA)'; continue
             if commons:   # osoite, lähde ja lisenssi tarkistettu: commons_este
                 poikkeus = ' POIKKEUS: Commons-kuva vertailuun (P-261223-10)'; continue
