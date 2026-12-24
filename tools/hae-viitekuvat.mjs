@@ -145,7 +145,7 @@ export function ovesta(url) {
   try {
     const ulos = join(kansio, 'vastaus');
     const { ok, viesti } = robotsOvi(url, ulos, { wmf: /\/w\/api\.php\?/.test(url) });
-    if (!ok) throw new (/seis-aika|HTTP (429|503)|yhteysosoite puuttuu/.test(viesti) ? OviKiinni : Error)(viesti);
+    if (!ok) throw new (/seis-aika|pysyvä seis|HTTP (429|503)|yhteysosoite puuttuu/.test(viesti) ? OviKiinni : Error)(viesti);
     return readFileSync(ulos);
   } finally { rmSync(kansio, { recursive: true, force: true }); }
 }

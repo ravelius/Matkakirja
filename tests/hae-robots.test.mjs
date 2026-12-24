@@ -247,8 +247,8 @@ async function wikimedia(vastaa, koe, yhteys = `${KOEOSOITE}\n`) {   // null = o
   const tiedosto = join(tmp, `yhteys-${tiloja}.txt`); if (yhteys !== null) writeFileSync(tiedosto, yhteys);
   const env = { ...process.env, KOE_YHTEYS: tiedosto, http_proxy: osoite, https_proxy: osoite, HAE_TILA: join(tmp, 'ei-kayteta.json'), HAE_VALI_S: '0' };
   for (const k of ['no_proxy', 'NO_PROXY', 'HTTP_PROXY', 'HTTPS_PROXY']) delete env[k];
-  const hae = (url, { vali: s = 0, seis = 900, lahto = 0, lisa = [] } = {}) => new Promise((res) => {
-    const ulos = join(tmp, `wm-ulos-${tiloja += 1}`);
+  const hae = (url, { vali: s = 0, seis = 900, lahto = 0, lisa = [], ulos: muu } = {}) => new Promise((res) => {
+    const ulos = muu ?? join(tmp, `wm-ulos-${tiloja += 1}`);
     const p = spawn('python3', ['-I', '-B', '-c', AJURI, tila, String(s), String(seis), url, ulos, ...lisa], { env: { ...env, KOE_LAHTOVIIVE: String(lahto) } });
     let out = ''; p.stdout.on('data', (d) => (out += d)); p.stderr.on('data', (d) => (out += d));
     p.on('close', (code) => res({ code, out: out.trim(), ulos }));
@@ -432,6 +432,44 @@ test('muu rajapintavirhe: VIRHE ilman seis-aikaa; oikea vastaus ja muu polku enn
     wikimedia(() => ({}), async ({ hae }) => { const r = await hae(API, RAJAPINTA); assert.equal(r.code, 0, r.out); }),
     wikimedia((u) => (u.pathname === '/wiki/x.json' ? { runko: '{"error":{"code":"ratelimited"}}' } : {}), async ({ hae }) => {
       const r = await hae('https://commons.wikimedia.org/wiki/x.json'); assert.equal(r.code, 0, r.out);
+    }),
+  ]);
+});
+
+// Pysyvä seis 403:sta (PT 24.12.2026): Britannica vastasi 403, ja ovi haki silti 5 sivua lisää.
+test('403: pysyvä seis koko sivustolle kaikilta sessioilta, ei vanhene; muut sivustot jatkavat; avaus vaatii luvan ja jää tilaan', async () => {
+  await wikimedia((u) => (u.pathname === '/kielletty' ? { status: 403, runko: '<p>Forbidden</p>' } : {}), async ({ hae, pyynnot, tila }) => {
+    const r = await hae('https://www.britannica.com/kielletty', { seis: 0 });
+    assert.equal(r.code, 1); assert.match(r.out, /^VIRHE HTTP 403.*; pysyvä seis kaikilta sessioilta, vain PT avaa/); assert.ok(!existsSync(r.ulos));
+    const t = luetila(tila); t._pysyva['britannica.com'].klo -= 400 * 86400; writeFileSync(tila, JSON.stringify(t));   // yli vuosi sitten: ei vanhene
+    const n = pyynnot.length;
+    for (const u of ['https://www.britannica.com/toinen', 'https://britannica.com/', 'https://WWW.Britannica.com:443/x', 'http://www.britannica.com/x']) {
+      const e = await hae(u, { seis: 0 }); assert.equal(e.code, 1, u); assert.match(e.out, /^KIELLETTY pysyvä seis: www\.britannica\.com vastasi 403 .*vain PT avaa, ei kierretä$/, u);
+    }
+    assert.equal(pyynnot.length, n, 'suljetulta sivustolta ei pyydetä edes robots.txt:tä');
+    for (const u of ['https://eibritannica.com/x', 'https://fi.wikipedia.org/wiki/x']) assert.equal((await hae(u)).code, 0, u);
+
+    const avaa = (...a) => hae('--avaa-pysyva-seis', { ulos: a[0], lisa: a.slice(1) });
+    for (const a of [['www.britannica.com'], ['www.britannica.com', '--lupa', ' '], ['https://www.britannica.com/x', '--lupa', 'PT']]) assert.equal((await avaa(...a)).code, 2, a.join(' '));
+    assert.equal((await hae('https://www.britannica.com/toinen')).code, 1);
+    const ok = await avaa('www.britannica.com', '--lupa', 'PT 24.12. klo 12: koe'); assert.equal(ok.code, 0, ok.out);
+    assert.equal((await avaa('www.britannica.com', '--lupa', 'PT')).code, 1);   // ei enää suljettu
+    assert.deepEqual(luetila(tila)._avatut.map((x) => [x.host, x.koodi, x.lupa]), [['www.britannica.com', 403, 'PT 24.12. klo 12: koe']]);
+    assert.equal((await hae('https://www.britannica.com/toinen')).code, 0);
+  });
+});
+
+test('403: Wikimedia sulkeutuu yhtenä; robots.txt:n 403, 404 ja Panoramaxin kuvapalvelin eivät sulje sivustoa', async () => {
+  const S3 = 'panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net';
+  await Promise.all([
+    wikimedia((u) => (u.pathname === '/kuva.jpg' ? { status: 403 } : {}), async ({ hae, pyynnot }) => {
+      assert.match((await hae('https://upload.wikimedia.org/kuva.jpg')).out, /pysyvä seis/); const n = pyynnot.length;
+      assert.match((await hae('https://fi.wikipedia.org/wiki/x')).out, /^KIELLETTY pysyvä seis: upload\.wikimedia\.org/); assert.equal(pyynnot.length, n);
+    }),
+    wikimedia((u) => ({ status: u.pathname === '/robots.txt' && u.hostname !== 'puuttuu.example' ? 403 : u.pathname === '/robots.txt' ? 200 : u.pathname === '/x' ? 404 : 403 }), async ({ hae, tila }) => {
+      assert.match((await hae('https://robots.example/x')).out, /^KIELLETTY robots\.txt/); assert.match((await hae('https://puuttuu.example/x')).out, /^VIRHE HTTP 404/);
+      const e = await hae(`https://${S3}/kuva.jpg`); assert.equal(e.code, 1); assert.match(e.out, /^VIRHE HTTP 403/); assert.doesNotMatch(e.out, /pysyvä/);
+      assert.equal(luetila(tila)._pysyva, undefined);
     }),
   ]);
 });
