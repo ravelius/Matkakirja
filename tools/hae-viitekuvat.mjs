@@ -131,7 +131,8 @@ export function robotsOvi(url, ulos, { wmf = false } = {}) {
 }
 
 /*
- * Palvelin pyysi tauon (429, 503) tai yhteinen seis-aika on voimassa.
+ * Palvelin pyysi tauon (429, 503), yhteinen seis-aika on voimassa tai
+ * ovelta puuttuu Wikimedian yhteysosoite (P-261224-17).
  * Tämä ei ole "kohteesta ei ole kuvia": haku keskeytetään ja virhe
  * kerrotaan kutsujalle. Uutta yritystä ei tehdä, koska ovi kieltäytyy
  * kaikilta sessioilta, kunnes tauko on ohi.
@@ -144,7 +145,7 @@ export function ovesta(url) {
   try {
     const ulos = join(kansio, 'vastaus');
     const { ok, viesti } = robotsOvi(url, ulos, { wmf: /\/w\/api\.php\?/.test(url) });
-    if (!ok) throw new (/seis-aika|HTTP (429|503)/.test(viesti) ? OviKiinni : Error)(viesti);
+    if (!ok) throw new (/seis-aika|HTTP (429|503)|yhteysosoite puuttuu/.test(viesti) ? OviKiinni : Error)(viesti);
     return readFileSync(ulos);
   } finally { rmSync(kansio, { recursive: true, force: true }); }
 }

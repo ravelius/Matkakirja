@@ -7,8 +7,11 @@
 # Siirtoputkiraportin osa 5.7, riski 5: aukko näkyy pelissä vasta
 # varareitin kautta tai ei ollenkaan.
 #
-# EI PR-PORTISSA (Fable): verkko ei ole deterministinen, ja Commons
-# kuristaa. Ajokone on GitHubin ubuntu, ei omistajan Mac.
+# WIKIMEDIAA EI KYSYTÄ (PT 24.12.2026): ajo katsoo vain ämpärin ja muut
+# omat osoitteet. Puuttuvan kuvan Commons-vara raportoidaan kysymättä.
+#
+# EI PR-PORTISSA (Fable): verkko ei ole deterministinen. Ajokone on
+# GitHubin ubuntu, ei omistajan Mac.
 
 name: Ämpärin aukot (viikoittain)
 

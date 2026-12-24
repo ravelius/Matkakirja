@@ -24,18 +24,44 @@
 # robots.txt ja vastauksen luku) ja yksi 8 s:n väli edellisen vastauksen alusta. 429 tai 503 → seis-aika tilaan (Retry-After, puuttuu → 15 min; 429:n jälkeen AINA
 # vähintään 15 min, PT 24.12.: kuvapalvelin pyysi 10 s, mutta torjui yhä tunnin päästä), ja ovi kieltäytyy
 # siltä palvelimelta kaikilta, kunnes aika on kulunut. Tila ei aukea → ei haeta. --otsakkeet <tiedosto> tallettaa jokaisen vastauksen otsakkeet.
+# WIKIMEDIAN YHTEYSOSOITE (OMISTAJAN PÄÄTÖS 24.12.2026 klo 10.22, P-261224-17): omistajan antama osoite vain Wikimedia-hakujen
+# User-Agentiin, ei muualle eikä gitiin. Se luetaan tiedostosta YHTEYS (ei komentoriviltä eikä ympäristöstä: ne näkyvät prosessilistassa).
+# Tiedosto puuttuu tai ei kelpaa → Wikimediasta ei haeta mitään, ei edes robots.txt:tä. Osoite peitetään kaikesta tulosteesta (peita).
 import sys, os, re, time, json, fcntl, contextlib, email.utils, urllib.request, urllib.error, urllib.parse
 UA = "lisenssitarkistus-tyokalu/1.0"
 NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
-# KK:N PÄÄTÖS 28.11.2026 klo 02.37 (kortti lisenssit-ja-lataukset 6 [R-2.183]: kuvaava tunniste ilman omistajan sähköpostia; kortti
-# voittaa 23.11. 20.48): sama tunniste KAIKILLE palvelimille, ei osoitetta, ei projektin URL:ää eikä nimeä. Hylkäys → rivi KK:lle.
-UA_WIKIMEDIA = UA
+# Tunniste on sama KAIKILLE palvelimille: ei osoitetta, ei projektin URL:ää eikä nimeä (KK:N PÄÄTÖS 28.11.2026 klo 02.37, kortti
+# lisenssit-ja-lataukset 6 [R-2.183]). AINOA POIKKEUS on Wikimedia: YHTEYS_PALVELIMET saa lisäksi yhteysosoitteen (P-261224-17, alku yllä).
+# Hylkäys → rivi KK:lle.
+YHTEYS = "/Users/Shared/Claude/hakuovi/wikimedia-yhteys.txt"   # kiinteä, 0600, gitin ulkopuolella; sisältöä ei tulosteta
+YHTEYS_PALVELIMET = re.compile(r'([a-z0-9-]+\.)*(wikimedia|wikipedia|wikidata)\.org')
+# vain ASCII ilman välejä: rivinvaihto otsakkeessa kaataisi haun virheeseen, jossa osoite näkyy
+YHTEYS_MUOTO = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+')
+_peite = None                  # osoitteen kaikki kirjoitusasut, kun osoite on luettu
 PANORAMAX_S3 = "panoramax-storage-public-fast.s3.gra.perf.cloud.ovh.net"
 COMMONS_KUVAT = "upload.wikimedia.org"
 COMMONS_PAATE = re.compile(r'\.(jpe?g|png|gif|webp|tiff?)$', re.I)
 VAPAA_LISENSSI = re.compile(r'(CC0([ -]1\.0)?|PD(-[A-Za-z0-9-]+)?|Public domain|CC[ -]BY(-SA)?([ -][1-4]\.[05])?([ -][a-z]{2})?)', re.I)
+def yhteysosoite():
+    """Osoite tiedostosta YHTEYS; None = puuttuu tai ei kelpaa. Luettu osoite peitetään tästä eteenpäin kaikesta tulosteesta."""
+    global _peite
+    try:
+        with open(YHTEYS, encoding='ascii') as f: osoite = f.read(1000).strip()
+    except (OSError, ValueError): return None
+    if not YHTEYS_MUOTO.fullmatch(osoite): return None
+    # palvelin voi toistaa tunnisteen vastauksessaan myös koodattuna: joka merkki sellaisenaan, %40, &#64;, &#x40; tai \u0040
+    _peite = re.compile(''.join(f'(?:{re.escape(m)}|%{ord(m):02x}|&#0*{ord(m)};|&#x0*{ord(m):x};|\\\\u00{ord(m):02x})' for m in osoite), re.I)
+    return osoite
+def peita(teksti):
+    return _peite.sub('[yhteysosoite]', teksti) if _peite else teksti
 def ua_hostille(url):
-    return UA
+    """User-Agent yhdelle pyynnölle, osoitteen oman palvelimen mukaan (myös robots.txt:n ohjauksen jokainen hyppy erikseen)."""
+    u = urllib.parse.urlsplit(url)
+    if not YHTEYS_PALVELIMET.fullmatch((u.hostname or '').rstrip('.')): return UA
+    if u.scheme != 'https': raise OvenEste("KIELLETTY Wikimediasta haetaan vain https-osoitteesta")
+    osoite = yhteysosoite()
+    if not osoite: raise OvenEste(f"VIRHE yhteysosoite puuttuu; ei haeta (Wikimedia, {YHTEYS})")
+    return f"{UA} ({osoite})"
 def commons_este(url, lahde, lisenssi, lokip):
     """Syy, miksi Commons-kuvan poikkeus ei kelpaa; None = kelpaa (P-261223-10)."""
     u = urllib.parse.urlsplit(url)
@@ -155,7 +181,7 @@ def talleta_otsakkeet(url, koodi, otsakkeet):
     if not OTSAKKEET: return
     os.makedirs(os.path.dirname(os.path.abspath(OTSAKKEET)), exist_ok=True)
     with open(OTSAKKEET, 'a', encoding='utf-8') as f:
-        f.write(f"{kello(time.time())} {url}\nHTTP {koodi}\n" + ''.join(f"{k}: {x}\n" for k, x in (otsakkeet.items() if otsakkeet else ())) + '\n')
+        f.write(peita(f"{kello(time.time())} {url}\nHTTP {koodi}\n" + ''.join(f"{k}: {x}\n" for k, x in (otsakkeet.items() if otsakkeet else ())) + '\n'))
 
 class _EiOhjausta(urllib.request.HTTPRedirectHandler):
     # uudelleenohjausta ei seurata: kohde on toinen palvelin ja polku, jonka robots.txt pitää lukea erikseen (uusi kutsu tämän oven kautta)
@@ -177,9 +203,10 @@ def uri(url):
                                     q(u.query, "=&%:@!$'()*+,;/?-._~"), q(u.fragment, "%:@!$&'()*+,;=/?-._~")))
 
 def pyyda(url, host, viive=0):   # odota() pitää vähintään VALI_S:n
-    odota(host, viive)
     url = uri(url)
-    req = urllib.request.Request(url, headers={"User-Agent": ua_hostille(url), "Accept": "*/*"})
+    ua = ua_hostille(url)   # ennen odotusta ja lukkoa: ilman yhteysosoitetta Wikimediaan ei lähde yhtään pyyntöä
+    odota(host, viive)
+    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "*/*"})
     try: r = _AVAA.open(req, timeout=60)
     except urllib.error.HTTPError as e:
         e.seis = kirjaa_seis(host, e) if e.code in (429, 503) else ''
@@ -267,7 +294,7 @@ def sallittu(ryh, nimi, polku):
 
 def loki(rivi, polku):
     if polku:
-        with open(polku, 'a', encoding='utf-8') as f: f.write(time.strftime('%H.%M') + ' ' + rivi + '\n')
+        with open(polku, 'a', encoding='utf-8') as f: f.write(time.strftime('%H.%M') + ' ' + peita(rivi) + '\n')
 
 def main():
     arg = sys.argv[1:]
@@ -303,12 +330,12 @@ def main():
             r = (r[0], f"{r[1]}; lähde {tiedot['--lahde']}; lisenssi {tiedot['--lisenssi']} (P-261223-10)")
     else: r = _aja(url, ulos, kuiva, wmf)
     loki(f"{url} :: {r[1]}", lokip)
-    print(r[1]); return r[0]
+    print(peita(r[1])); return r[0]
 
 def talleta_runko(e, ulos):
     # KK:N PÄÄTÖS 30.11.2026 klo 00.22: 429-vastauksen (24.12. myös 503) runko (palvelimen ilmoittama syy) talteen, ei uutta pyyntöä.
     try:
-        runko = e.read(65536)
+        runko = peita(e.read(65536).decode('latin-1')).encode('latin-1')   # latin-1: tavut säilyvät ennallaan
         polku = f'{os.path.abspath(ulos)}.{e.code}.txt'
         os.makedirs(os.path.dirname(polku), exist_ok=True)
         with open(polku, 'wb') as f: f.write(runko)
@@ -364,7 +391,7 @@ def _hae(url, ulos, kuiva, wmf, commons=False):
     except OvenEste: raise
     except urllib.error.HTTPError as e:
         runko = talleta_runko(e, ulos) if e.code in (429, 503) else ''
-        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{virheen_tiedot(e)}{'; otsakkeet: ' + ' | '.join(k + '=' + str(v)[:80] for k, v in e.headers.items()) if e.code in (429, 503) and e.headers else ''}; ei kierretä" + runko
+        return 1, f"VIRHE HTTP {e.code}{' uudelleenohjaus: ' + str(e.msg) if 300 <= e.code < 400 else ''}{virheen_tiedot(e)}{'; otsakkeet: ' + ' | '.join(k + '=' + peita(str(v))[:80] for k, v in e.headers.items()) if e.code in (429, 503) and e.headers else ''}; ei kierretä" + runko
     except Exception as e:
         return 1, f"VIRHE {type(e).__name__}: {e}"
 

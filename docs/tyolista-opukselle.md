@@ -35,7 +35,7 @@
 > 15.8.2026):** kun Kööpenhaminan lehtimalli on valmis ja sitä
 > aletaan kopioida muihin kaupunkeihin, Opus käy samalla läpi
 > jokaisen lehden KAIKKI etusivukuvat silmin (esikatselu ladataan ja
-> katsotaan — ruuhkassa .github/workflows/nouda-tarkistuskuvat.yml)
+> katsotaan; Wikimediasta vain haku-ovesta tools/hae-robots.py)
 > ja vaihtaa visuaalisesti heikot. Esimerkki hylättävästä: kuva jossa
 > pääosassa on varjo tai yksityiskohta eikä itse kaupunki.
 

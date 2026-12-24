@@ -15,10 +15,12 @@
  *   puuttuu   ei vastaa ämpäristä eikä miltään varareitiltä (väärä nimi?)
  *   varalla   ämpäristä puuttuu, mutta alkuperäinen lähde vastaa:
  *             peilaus (tools/peilaa-media.mjs) ei ole hakenut sitä
+ *   kysymatta ämpäristä puuttuu, ja ainoa vara on Commons, jota viikkoajo
+ *             ei kysy (Wikimedia vain haku-ovesta, PT 24.12.2026)
  *   varapolku `oma`-kentän repopolku, jonka rivillä on oikea ämpäriosoite
  *             (siirtoputkiraportin havainto 1): ei ämpärin aukko
  *
- * GITHUB_OUTPUT: aukkoja=<puuttuu + varalla>.
+ * GITHUB_OUTPUT: aukkoja=<puuttuu + varalla + kysymatta>.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -27,15 +29,18 @@ import { fileURLToPath } from 'node:url';
 /** Ryhmittelee tarkistuksen puuttuvat. `media` = media.json:n viitteet. */
 export function ryhmittele(tarkistus, media) {
   const esiintymat = new Map(media.map((v) => [v.arvo, v.esiintymat]));
-  const ryhmat = { puuttuu: [], varalla: [], varapolku: [] };
+  const ryhmat = { puuttuu: [], varalla: [], kysymatta: [], varapolku: [] };
   for (const p of tarkistus.puuttuvat) {
     const e = esiintymat.get(p.arvo) ?? [];
     const vainOma = e.length > 0 && e.every((x) => /\/oma$/.test(x.polku));
-    const ryhma = vainOma ? 'varapolku' : p.tila === 'vara' ? 'varalla' : 'puuttuu';
+    const ryhma = vainOma ? 'varapolku' : p.tila === 'vara' ? 'varalla' : p.tila === 'kysymatta' ? 'kysymatta' : 'puuttuu';
     ryhmat[ryhma].push({ ...p, moduuli: e[0]?.moduuli ?? '?' });
   }
   return ryhmat;
 }
+
+/** Aukot: kaikki, mitä ämpäri ei anna. Repon varapolku ei ole aukko. */
+export const aukkoja = (ryhmat) => ryhmat.puuttuu.length + ryhmat.varalla.length + ryhmat.kysymatta.length;
 
 /** Markdown issueen. */
 export function markdown(tarkistus, ryhmat, { commit = '', ajettu = '' } = {}) {
@@ -47,10 +52,11 @@ export function markdown(tarkistus, ryhmat, { commit = '', ajettu = '' } = {}) {
   const tarkistettu = Object.values(tarkistus.lajit).reduce((a, l) => a + l.tarkistettu, 0);
   return [
     `Viikoittainen ämpärin tarkistus (\`tools/vienti/tarkista-media.mjs --kaikki\`)${commit ? `, commit ${commit.slice(0, 9)}` : ''}${ajettu ? `, ${ajettu}` : ''}.`,
-    `Tarkistettu ${tarkistettu} pelin omaa mediaosoitetta. Aukkoja **${ryhmat.puuttuu.length + ryhmat.varalla.length}**.`,
+    `Tarkistettu ${tarkistettu} pelin omaa mediaosoitetta. Aukkoja **${aukkoja(ryhmat)}**.`,
     '',
     ...osio('Puuttuu kokonaan', ryhmat.puuttuu, 'Ei vastaa ämpäristä eikä varareitiltä: todennäköisesti väärä tiedostonimi datassa.'),
     ...osio('Vain varareitillä', ryhmat.varalla, 'Alkuperäinen lähde vastaa, mutta ämpäristä puuttuu: aja peilaus (`.github/workflows/peilaa.yml`) tai tarkista `tools/peilaa-media.mjs`:n lähteet.'),
+    ...osio('Puuttuu ämpäristä, Commonsia ei kysytty', ryhmat.kysymatta, 'Ämpäri ei vastaa. Viikkoajo ei kysy Commonsista, joten peilaamaton kuva ja väärä tiedostonimi näyttävät samalta: aja peilaus, ja jos kuva puuttuu yhä, tarkista nimi.'),
     ...osio('Repon varapolut (ei aukko)', ryhmat.varapolku, '`oma`-kentän repopolku; saman rivin `ampari`-osoite on oikea (siirtoputkiraportin havainto 1). Tiedoksi.'),
     'Issue päivittyy joka viikko ja sulkeutuu itsestään, kun aukkoja ei ole.',
   ].join('\n');

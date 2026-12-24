@@ -8,6 +8,11 @@
 #
 # Ajetaan käsin (workflow_dispatch): kuvahaku on kertaluonteista
 # aineistotyötä eikä kuulu jokaiseen puskuun.
+#
+# COMMONS VAIN HAKU-OVESTA (PT 24.12.2026): ovi tools/hae-robots.py ei hae
+# Wikimediasta ilman yhteysosoitetta (P-261224-17), eikä sitä ole tällä
+# koneella. Täällä kuvat tulevat siksi vain Library of Congressista ja
+# Europeanasta, ja ajo sanoo sen; Commons-osa ajetaan omalla koneella.
 name: Kuvahaku
 
 on:

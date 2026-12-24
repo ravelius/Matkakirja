@@ -204,29 +204,37 @@ test('rajapinta-poikkeus lipulla: Commons, Wikipedia ja Wikidata (KK 24.12.2026)
 });
 
 // Wikimedian yhteinen lukko, väli ja seis-aika (KK 24.12.2026 klo 8.3x). EI VERKKOA: http_proxy vie kaikki pyynnöt paikalliselle
-// palvelimelle, ja ajuri estää yhteyden kaikkialle muualle kuin 127.0.0.1:een.
+// palvelimelle, ja ajuri estää yhteyden kaikkialle muualle kuin 127.0.0.1:een. Myös https-pyyntö menee sinne selväkielisenä (ei
+// CONNECTia eikä TLS:ää): Wikimediasta haetaan vain https:llä, ja palvelin näkee User-Agentin. Yhteysosoite on keksitty (KOE_YHTEYS).
+const KOEOSOITE = 'yhteys+koe@posti.example.org';
+const KOETUNNISTE = `lisenssitarkistus-tyokalu/1.0 (${KOEOSOITE})`;
 const AJURI = `
-import importlib.util, sys, json, socket, os
+import importlib.util, sys, json, socket, os, http.client, urllib.request
 aito = socket.socket.connect
 def vain_paikallinen(self, osoite):
     if osoite[0] != '127.0.0.1': raise AssertionError('VERKKOON EI SAA MENNÄ: ' + str(osoite))
     return aito(self, osoite)
 socket.socket.connect = vain_paikallinen
 s = importlib.util.spec_from_file_location('h', ${JSON.stringify(TYO)}); h = importlib.util.module_from_spec(s); s.loader.exec_module(h)
-h.TILA = sys.argv[1]; h.VALI_S = float(sys.argv[2]); h.SEIS_S = float(sys.argv[3])
+h.TILA = sys.argv[1]; h.VALI_S = float(sys.argv[2]); h.SEIS_S = float(sys.argv[3]); h.YHTEYS = os.environ['KOE_YHTEYS']
 sys.argv = ['h'] + sys.argv[4:]
+class Selvana(urllib.request.HTTPSHandler):
+    def https_open(self, req):
+        req._tunnel_host = None; req.selector = req.full_url
+        return self.do_open(http.client.HTTPConnection, req)
+h._AVAA = urllib.request.build_opener(h._EiOhjausta, Selvana)
 aito_avaa = h._AVAA.open
 def myohassa(req, **k):   # kuormitettu kone: robots.txt-pyyntö lähtee vasta tämän verran vuoronsa jälkeen
     if req.full_url.endswith('/robots.txt'): h.time.sleep(float(os.environ['KOE_LAHTOVIIVE']))
     return aito_avaa(req, **k)
 h._AVAA.open = myohassa
 sys.exit(h.main())`;
-async function wikimedia(vastaa, koe) {
+async function wikimedia(vastaa, koe, yhteys = `${KOEOSOITE}\n`) {   // null = osoitetiedostoa ei ole
   const pyynnot = []; let auki = 0; let enintaan = 0;
   const vali = http.createServer((q, s) => {
     const u = new URL(q.url); auki += 1; enintaan = Math.max(enintaan, auki);
     pyynnot.push({ url: q.url, klo: Date.now(), ua: q.headers['user-agent'] });
-    const v = vastaa(u) ?? {};
+    const v = vastaa(u, q) ?? {};
     setTimeout(() => {
       auki -= 1; s.statusCode = v.status ?? 200;
       for (const [k, x] of Object.entries(v.otsakkeet ?? {})) s.setHeader(k, x);
@@ -236,7 +244,8 @@ async function wikimedia(vastaa, koe) {
   await new Promise((r) => vali.listen(0, '127.0.0.1', r));
   const osoite = `http://127.0.0.1:${vali.address().port}`;
   const tila = join(tmp, `wm-${tiloja += 1}.json`);
-  const env = { ...process.env, http_proxy: osoite, https_proxy: osoite, HAE_TILA: join(tmp, 'ei-kayteta.json'), HAE_VALI_S: '0' };
+  const tiedosto = join(tmp, `yhteys-${tiloja}.txt`); if (yhteys !== null) writeFileSync(tiedosto, yhteys);
+  const env = { ...process.env, KOE_YHTEYS: tiedosto, http_proxy: osoite, https_proxy: osoite, HAE_TILA: join(tmp, 'ei-kayteta.json'), HAE_VALI_S: '0' };
   for (const k of ['no_proxy', 'NO_PROXY', 'HTTP_PROXY', 'HTTPS_PROXY']) delete env[k];
   const hae = (url, { vali: s = 0, seis = 900, lahto = 0, lisa = [] } = {}) => new Promise((res) => {
     const ulos = join(tmp, `wm-ulos-${tiloja += 1}`);
@@ -252,58 +261,58 @@ test('Wikimedia: yksi lukko ja yksi väli kaikille palvelimille, myös robots.tx
   // vastaus (1,3 s) on väliä (1 s) hitaampi: ilman lukkoa toinen sessio ehtisi rinnalle. Joka toinen pyyntö lähtee 0,3 s myöhässä.
   // Väli pitää kuormasta riippumatta: ovi odottaa sen edellisen vastauksen jälkeen, ja palvelin kirjaa pyynnön ennen vastausta.
   await wikimedia((u) => (u.pathname === '/hidas' ? { viive: 1300 } : {}), async ({ hae, pyynnot, enintaan }) => {
-    const t = await Promise.all(['commons.wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org', 'www.mediawiki.org'].map((h) => hae(`http://${h}/hidas`, { vali: 1, lahto: 0.3 })));
+    const t = await Promise.all(['commons.wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org', 'www.mediawiki.org'].map((h) => hae(`https://${h}/hidas`, { vali: 1, lahto: 0.3 })));
     for (const r of t) assert.equal(r.code, 0, r.out);
     assert.equal(pyynnot.length, 8); assert.equal(enintaan(), 1, 'enintään yksi pyyntö kerrallaan');
     for (let i = 1; i < 8; i += 1) assert.ok(pyynnot[i].klo - pyynnot[i - 1].klo >= 990, `väli ${i}: ${pyynnot[i].klo - pyynnot[i - 1].klo} ms`);
-    for (const p of pyynnot) assert.equal(p.ua, 'lisenssitarkistus-tyokalu/1.0');
+    for (const p of pyynnot) assert.equal(p.ua, p.url.includes('mediawiki') ? 'lisenssitarkistus-tyokalu/1.0' : KOETUNNISTE, p.url);
   });
 });
 
 test('Wikimedia: 429 sulkee kaikki Wikimedian palvelimet kaikilta, kunnes Retry-After on kulunut; muut palvelimet jatkavat', async () => {
   let raja = true;
   await wikimedia((u) => (u.pathname === '/kuva.jpg' && raja ? { status: 429, otsakkeet: { 'Retry-After': '600' }, runko: '<p>liikaa</p>' } : {}), async ({ hae, pyynnot, tila }) => {
-    const r = await hae('http://upload.wikimedia.org/kuva.jpg', { seis: 1 }); raja = false;   // vähimmäistauko lyhennetty: Retry-After 600 on pidempi ja voittaa
+    const r = await hae('https://upload.wikimedia.org/kuva.jpg', { seis: 1 }); raja = false;   // vähimmäistauko lyhennetty: Retry-After 600 on pidempi ja voittaa
     assert.equal(r.code, 1); assert.match(r.out, /^VIRHE HTTP 429; Retry-After 600; seis .* asti kaikilta/); assert.match(readFileSync(`${r.ulos}.429.txt`, 'utf8'), /liikaa/);
     const s = luetila(tila)._seis.wikimedia; assert.equal(s.koodi, 429); assert.ok(Math.abs(s.asti - s.klo - 600) < 0.1);
     const n = pyynnot.length;
     for (const h of ['upload.wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org']) {
-      const e = await hae(`http://${h}/x`); assert.equal(e.code, 1); assert.match(e.out, /^KIELLETTY seis-aika .*upload\.wikimedia\.org vastasi 429/); assert.ok(!/HTTP 429/.test(e.out));
+      const e = await hae(`https://${h}/x`); assert.equal(e.code, 1); assert.match(e.out, /^KIELLETTY seis-aika .*upload\.wikimedia\.org vastasi 429/); assert.ok(!/HTTP 429/.test(e.out));
     }
     assert.equal(pyynnot.length, n, 'seis-aikana ei yhtään pyyntöä');
     assert.equal((await hae('http://example.org/x')).code, 0, 'muu palvelin ei ole seis');
     const t = luetila(tila); t._seis.wikimedia.asti = Date.now() / 1000 - 1; writeFileSync(tila, JSON.stringify(t));   // aika kuluu tilassa, ei kellossa
-    assert.equal((await hae('http://fi.wikipedia.org/x')).code, 0, 'aika kulunut: ovi auki');
+    assert.equal((await hae('https://fi.wikipedia.org/x')).code, 0, 'aika kulunut: ovi auki');
   });
 });
 
 test('Wikimedia: 503 robots.txt:stä ilman Retry-Afteria = seis 15 min; päivämäärämuoto luetaan', async () => {
   await wikimedia((u) => (u.pathname === '/robots.txt' ? { status: 503 } : {}), async ({ hae, pyynnot, tila }) => {
-    const r = await hae('http://www.wikidata.org/x'); assert.equal(r.code, 1); assert.match(r.out, /^KIELLETTY robots.txt antoi HTTP 503; seis/);
+    const r = await hae('https://www.wikidata.org/x'); assert.equal(r.code, 1); assert.match(r.out, /^KIELLETTY robots.txt antoi HTTP 503; seis/);
     const s = luetila(tila)._seis.wikimedia; assert.ok(Math.abs(s.asti - s.klo - 900) < 1);
-    assert.match((await hae('http://commons.wikimedia.org/x')).out, /^KIELLETTY seis-aika/); assert.equal(pyynnot.length, 1);
+    assert.match((await hae('https://commons.wikimedia.org/x')).out, /^KIELLETTY seis-aika/); assert.equal(pyynnot.length, 1);
   });
   const asti = new Date(Date.now() + 1_800_000).toUTCString();
   await wikimedia(() => ({ status: 429, otsakkeet: { 'Retry-After': asti } }), async ({ hae, tila }) => {
-    await hae('http://commons.wikimedia.org/x'); assert.ok(Math.abs(luetila(tila)._seis.wikimedia.asti * 1000 - Date.parse(asti)) < 1500);
+    await hae('https://commons.wikimedia.org/x'); assert.ok(Math.abs(luetila(tila)._seis.wikimedia.asti * 1000 - Date.parse(asti)) < 1500);
   });
 });
 
 test('429: vähintään 15 min tauko kaikille, vaikka Retry-After on lyhyempi; pidempi voittaa; 503 noudattaa Retry-Afteria (PT 24.12.2026)', async () => {
   for (const [status, ra, kesto] of [[429, '10', 900], [429, '0', 900], [429, '3600', 3600], [503, '10', 10]]) {
     await wikimedia((u) => (u.pathname === '/x' ? { status, otsakkeet: { 'Retry-After': ra } } : {}), async ({ hae, pyynnot, tila }) => {
-      await hae('http://upload.wikimedia.org/x'); const s = luetila(tila)._seis.wikimedia;
+      await hae('https://upload.wikimedia.org/x'); const s = luetila(tila)._seis.wikimedia;
       assert.ok(Math.abs(s.asti - s.klo - kesto) < 1, `${status} ja Retry-After ${ra}: ${s.asti - s.klo} s`);
-      const n = pyynnot.length; assert.match((await hae('http://fi.wikipedia.org/y')).out, /^KIELLETTY seis-aika/); assert.equal(pyynnot.length, n);
+      const n = pyynnot.length; assert.match((await hae('https://fi.wikipedia.org/y')).out, /^KIELLETTY seis-aika/); assert.equal(pyynnot.length, n);
     });
   }
 });
 
 test('429 odotuksen aikana: jonossa ollut sessio ei tee pyyntöä', async () => {
   await wikimedia((u) => (u.pathname === '/raja' ? { status: 429, viive: 700 } : {}), async ({ hae, pyynnot }) => {
-    const eka = hae('http://commons.wikimedia.org/raja', { vali: 0.5 });
+    const eka = hae('https://commons.wikimedia.org/raja', { vali: 0.5 });
     while (pyynnot.length < 2) await new Promise((res) => setTimeout(res, 20));   // toinen tulee, kun ensimmäinen odottaa vastausta
-    const toka = await hae('http://fr.wikipedia.org/x', { vali: 0.5 });
+    const toka = await hae('https://fr.wikipedia.org/x', { vali: 0.5 });
     assert.match((await eka).out, /HTTP 429/); assert.match(toka.out, /^KIELLETTY seis-aika/); assert.equal(pyynnot.length, 2);
   });
 });
@@ -312,10 +321,79 @@ test('tila: kiinteä polku, HAE_TILA ei koske Wikimediaa, rikkinäinen tila = ei
   assert.match(readFileSync(TYO, 'utf8'), /^TILA = "\/Users\/Shared\/Claude\/hakuovi\/tila\.json"/m);
   await wikimedia(() => ({ otsakkeet: { 'X-Koe': 'arvo' } }), async ({ hae, pyynnot, tila }) => {
     const o = join(tmp, 'otsakkeet.txt');
-    const r = await hae('http://commons.wikimedia.org/x', { lisa: ['--otsakkeet', o] }); assert.equal(r.code, 0, r.out);
+    const r = await hae('https://commons.wikimedia.org/x', { lisa: ['--otsakkeet', o] }); assert.equal(r.code, 0, r.out);
     assert.ok(!existsSync(join(tmp, 'ei-kayteta.json'))); assert.ok(luetila(tila).wikimedia > 0);
     const t = readFileSync(o, 'utf8'); assert.equal(t.match(/^HTTP 200$/gm).length, 2); assert.equal(t.match(/^X-Koe: arvo$/gm).length, 2); assert.match(t, /robots\.txt/);
     writeFileSync(tila, '{rikki');
-    const e = await hae('http://commons.wikimedia.org/x'); assert.equal(e.code, 1); assert.match(e.out, /^VIRHE oven yhteinen tila ei aukea/); assert.equal(pyynnot.length, 2);
+    const e = await hae('https://commons.wikimedia.org/x'); assert.equal(e.code, 1); assert.match(e.out, /^VIRHE oven yhteinen tila ei aukea/); assert.equal(pyynnot.length, 2);
   });
+});
+
+// Wikimedian yhteysosoite (OMISTAJAN PÄÄTÖS 24.12.2026 klo 10.22, P-261224-17): vain Wikimedialle, ei koskaan tulosteisiin.
+const PALJAS = 'lisenssitarkistus-tyokalu/1.0';
+const vuotaa = (t) => /yhteys\+koe|posti\.example/i.test(t);
+
+test('yhteysosoite: Wikimedia saa sen https:llä, muu palvelin ei', async () => {
+  await wikimedia(() => ({}), async ({ hae, pyynnot }) => {
+    for (const h of ['commons.wikimedia.org', 'upload.wikimedia.org', 'wikimedia.org', 'fi.wikipedia.org', 'www.wikidata.org', 'COMMONS.Wikimedia.org', 'commons.wikimedia.org:443']) {
+      pyynnot.length = 0; const r = await hae(`https://${h}/x`); assert.equal(r.code, 0, r.out);
+      assert.deepEqual(pyynnot.map((p) => p.ua), [KOETUNNISTE, KOETUNNISTE], h); assert.ok(!vuotaa(r.out));
+    }
+    for (const h of ['example.org', 'wikimedia.org.example.com', 'eiwikimedia.org', 'wikipedia.org.example.com', 'www.mediawiki.org']) {
+      pyynnot.length = 0; const r = await hae(`https://${h}/x`); assert.equal(r.code, 0, r.out);
+      assert.deepEqual(pyynnot.map((p) => p.ua), [PALJAS, PALJAS], h);
+    }
+    pyynnot.length = 0;
+    const r = await hae('http://commons.wikimedia.org/x'); assert.equal(r.code, 1); assert.match(r.out, /^KIELLETTY Wikimediasta haetaan vain https/); assert.equal(pyynnot.length, 0);
+  });
+});
+
+test('yhteysosoite: robots.txt:n ohjaus toiselle palvelimelle vie tavallisen tunnisteen; http-ohjaus Wikimediaan ei lähde', async () => {
+  await wikimedia((u) => (u.hostname === 'commons.wikimedia.org' && u.pathname === '/robots.txt' ? { status: 302, otsakkeet: { Location: 'https://muu.example.com/robots.txt' } } : {}), async ({ hae, pyynnot }) => {
+    const r = await hae('https://commons.wikimedia.org/x'); assert.equal(r.code, 0, r.out);
+    assert.deepEqual(pyynnot.map((p) => [new URL(p.url).hostname, p.ua]), [['commons.wikimedia.org', KOETUNNISTE], ['muu.example.com', PALJAS], ['commons.wikimedia.org', KOETUNNISTE]]);
+  });
+  await wikimedia((u) => (u.hostname === 'muu.example.com' ? { status: 302, otsakkeet: { Location: 'http://commons.wikimedia.org/robots.txt' } } : {}), async ({ hae, pyynnot }) => {
+    const r = await hae('https://muu.example.com/x'); assert.equal(r.code, 1); assert.match(r.out, /vain https/); assert.deepEqual(pyynnot.map((p) => p.ua), [PALJAS]);
+  });
+});
+
+test('yhteysosoite puuttuu tai ei kelpaa: Wikimediaan ei yhtään pyyntöä eikä varausta, sisältö ei näy; muut palvelimet jatkavat', async () => {
+  for (const yhteys of [null, '', '\n', 'ei osoite', `${KOEOSOITE}\nX-Lisa: 1`, `${KOEOSOITE} toinen@posti.example.org`, 'yhteys+koe@posti.example.örg']) {
+    await wikimedia(() => ({}), async ({ hae, pyynnot, tila }) => {
+      for (const lisa of [[], ['--wikimedia-rajapinta']]) {
+        const r = await hae('https://commons.wikimedia.org/w/api.php?action=query', { lisa });
+        assert.equal(r.code, 1); assert.match(r.out, /^VIRHE yhteysosoite puuttuu; ei haeta/); assert.ok(!vuotaa(r.out), 'sisältö ei näy'); assert.ok(!existsSync(r.ulos));
+      }
+      assert.equal(pyynnot.length, 0); assert.ok(!existsSync(tila), 'ei vuoron varausta');
+      assert.equal((await hae('https://example.org/x')).code, 0);
+    }, yhteys);
+  }
+  assert.match(readFileSync(TYO, 'utf8'), /^YHTEYS = "\/Users\/Shared\/Claude\/hakuovi\/wikimedia-yhteys\.txt"/m);
+});
+
+test('yhteysosoite: rivinvaihto ja välit tiedoston reunoilla eivät päädy otsakkeeseen', async () => {
+  await wikimedia(() => ({}), async ({ hae, pyynnot }) => {
+    const r = await hae('https://commons.wikimedia.org/x'); assert.equal(r.code, 0, r.out); assert.deepEqual(pyynnot.map((p) => p.ua), [KOETUNNISTE, KOETUNNISTE]);
+  }, `  ${KOEOSOITE} \r\n\n`);
+});
+
+test('yhteysosoite: palvelimen toistama tunniste peitetään tulosrivistä, lokista, otsakkeista ja 429- ja 503-rungosta', async () => {
+  const kaiku = (ua) => {
+    const koodattu = (f) => [...KOEOSOITE].map(f).join('');
+    return [ua, ua.toUpperCase(), encodeURIComponent(KOEOSOITE), KOEOSOITE.replace('@', '&#64;'), koodattu((m) => `&#x${m.charCodeAt(0).toString(16)};`),
+      koodattu((m) => `\\u00${m.charCodeAt(0).toString(16)}`)].join(' ');
+  };
+  for (const status of [429, 503]) {
+    for (const missa of ['/robots.txt', '/x']) {
+      await wikimedia((u, q) => (u.pathname === missa ? { status, otsakkeet: { 'X-Kaiku': `${'a'.repeat(40)} ${q.headers['user-agent']}`, 'Retry-After': '10' }, runko: `<p>Ä liikaa: ${kaiku(q.headers['user-agent'])}</p>` } : {}), async ({ hae, tila }) => {
+        const o = join(tmp, `kaiku-${status}-${missa.slice(1)}.txt`); const l = `${o}.loki`;
+        const r = await hae('https://upload.wikimedia.org/x', { lisa: ['--otsakkeet', o, '--loki', l] });
+        const runko = readFileSync(`${r.ulos}.${status}.txt`, 'utf8');
+        assert.equal(r.code, 1); assert.match(runko, /Ä liikaa: lisenssitarkistus-tyokalu\/1\.0 \(\[yhteysosoite\]\)/); assert.equal(runko.match(/\[yhteysosoite\]/g).length, 6);
+        assert.match(r.out, /\[yhteysosoite\]/); assert.match(readFileSync(o, 'utf8'), /X-Kaiku: a+ lisenssitarkistus-tyokalu\/1\.0 \(\[yhteysosoite\]\)/);
+        for (const t of [r.out, runko, readFileSync(o, 'utf8'), readFileSync(l, 'utf8'), readFileSync(tila, 'utf8')]) assert.ok(!vuotaa(t), t);
+      });
+    }
+  }
 });

@@ -13,10 +13,11 @@ import { readFileSync } from 'node:fs';
 import { ryhmittele, markdown } from '../tools/vienti/aukkoraportti.mjs';
 
 const tarkistus = {
-  lajit: { 'kuva-commons': { tarkistettu: 10, ok: 8, varalla: 1, puuttuu: 1 }, 'aani-oma': { tarkistettu: 2, ok: 1, varalla: 0, puuttuu: 1 } },
+  lajit: { 'kuva-commons': { tarkistettu: 10, ok: 8, varalla: 1, puuttuu: 1, kysymatta: 1 }, 'aani-oma': { tarkistettu: 2, ok: 1, varalla: 0, puuttuu: 1 } },
   puuttuvat: [
     { laji: 'kuva-commons', arvo: 'Väärä nimi.jpg', tila: 'puuttuu' },
     { laji: 'kuva-commons', arvo: 'Peilaamaton.jpg', tila: 'vara' },
+    { laji: 'kuva-commons', arvo: 'Kysymatta.jpg', tila: 'kysymatta' },
     { laji: 'aani-oma', arvo: 'assets/audio/x-lyria.mp3', tila: 'puuttuu' },
   ],
 };
@@ -26,18 +27,20 @@ const media = [
   { arvo: 'assets/audio/x-lyria.mp3', esiintymat: [{ moduuli: 'js/c.js', polku: '/2/oma' }] },
 ];
 
-test('ryhmittely: puuttuu, varalla ja repon varapolku erikseen', () => {
+test('ryhmittely: puuttuu, varalla, kysymättä ja repon varapolku erikseen', () => {
   const r = ryhmittele(tarkistus, media);
   assert.deepEqual(r.puuttuu.map((x) => x.arvo), ['Väärä nimi.jpg']);
   assert.deepEqual(r.varalla.map((x) => x.arvo), ['Peilaamaton.jpg']);
+  assert.deepEqual(r.kysymatta.map((x) => x.arvo), ['Kysymatta.jpg']);
   assert.deepEqual(r.varapolku.map((x) => x.arvo), ['assets/audio/x-lyria.mp3']);
 });
 
-test('raportti laskee aukoiksi vain puuttuvat ja varalla olevat', () => {
+test('raportti laskee aukoiksi puuttuvat, varalla olevat ja kysymättömät', () => {
   const md = markdown(tarkistus, ryhmittele(tarkistus, media), { commit: 'abcdef123456', ajettu: '2026-09-28' });
-  assert.match(md, /Tarkistettu 12 pelin omaa mediaosoitetta\. Aukkoja \*\*2\*\*/);
+  assert.match(md, /Tarkistettu 12 pelin omaa mediaosoitetta\. Aukkoja \*\*3\*\*/);
   assert.match(md, /### Puuttuu kokonaan: 1/);
   assert.match(md, /### Vain varareitillä: 1/);
+  assert.match(md, /### Puuttuu ämpäristä, Commonsia ei kysytty: 1/);
   assert.match(md, /### Repon varapolut \(ei aukko\): 1/);
 });
 

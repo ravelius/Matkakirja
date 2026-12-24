@@ -1,5 +1,5 @@
 // Wikimedia-haut kulkevat vain haku-ovesta tools/hae-robots.py (PT 24.12.2026): yksi pyyntö kerrallaan, 8 s:n väli ja kaikille
-// yhteinen tauko 429:n jälkeen. Tämä testi estää UUDET suorat haut tools/-kansiossa. Vanhat on lueteltu VANHAT-listassa: niitä ei
+// yhteinen tauko 429:n jälkeen. Tämä testi estää UUDET suorat haut tools/-kansiossa ja työnkuluissa. Vanhat on lueteltu VANHAT-listassa: niitä ei
 // ajeta ennen siirtoa oveen, ja siirretty työkalu poistetaan listalta (testi kaatuu, kunnes rivi on poissa). Listaan ei lisätä.
 // Siirto: robotsOvi tai oviJson tiedostosta tools/hae-viitekuvat.mjs, Pythonissa ja komentorivillä suoraan tools/hae-robots.py.
 // Raja: testi näkee tiedoston, jossa on sekä suora verkkokutsu että Wikimedian palvelun nimi. Osoite, joka tulee vain
@@ -20,6 +20,7 @@ const POIKKEUKSET = [
   [/^tools\/hae-robots\.py$/, 'haku-ovi itse'],
   [/^tools\/pollo\/worker\.js$/, 'tuotantopalvelin, ei aja tällä koneella'],
   [/^tools\/peilaa-media\.mjs$/, 'curl vain äänille, Wikimedia ovesta: tests/peilaus-tauko.test.mjs ajaa työkalun ja valvoo curlin osoitteet'],
+  [/^tools\/vienti\/tarkista-media\.mjs$/, 'kysyy vain ämpäristä ja omista osoitteista: tests/tarkista-media.test.mjs ajaa työkalun ja valvoo osoitteet'],
   [/^tools\/savuk(e-|keet\/)/, 'selaintesti: fetch välittää sivun omat pyynnöt'],
 ];
 
@@ -31,7 +32,6 @@ tools/fetch-photos.mjs
 tools/hae-commons-tekijat.mjs
 tools/hae-commons.mjs
 tools/hae-kaupunkiaanet.mjs
-tools/hae-kaupunkikuvat.mjs
 tools/hae-kielet.mjs
 tools/hae-leviaminen.mjs
 tools/hae-maatunnukset.mjs
@@ -65,11 +65,10 @@ tools/taydenna-kaupungit.mjs
 tools/tee-kuvataulu.py
 tools/tee-maakuntavektorit.mjs
 tools/vienti/hae-asukkaat.mjs
-tools/vienti/tarkista-media.mjs
 `.trim().split('\n');
 
 /** Koodi ilman kommentteja ja selainajojen estorivejä (sivu.route(/wikimedia/, … abort())). Merkkijonojen osoitteet säilyvät: kommentti alkaa rivin alusta tai välilyönnin jälkeen. */
-const koodi = (nimi, teksti) => (/\.(py|z?sh|bash)$/.test(nimi)
+const koodi = (nimi, teksti) => (/\.(py|z?sh|bash|ya?ml)$/.test(nimi)
   ? teksti.replace(/^\s*#.*$/gm, '')
   : teksti.replace(/^\s*\/\*[\s\S]*?\*\//gm, '').replace(/(^|\s)\/\/.*$/gm, '$1').replace(/^.*\.route\(.*\babort\(.*$/gm, ''));
 
@@ -98,6 +97,17 @@ test('tools/-kansiossa ei ole uusia suoria Wikimedia-hakuja, ja siirretty työka
   assert.deepEqual(siirretyt, [], `Ei enää suoraa hakua: poista rivit VANHAT-listalta:\n${siirretyt.join('\n')}`);
 });
 
+/** Työnkulut, joissa osuma ei ole haku. */
+const KULKUPOIKKEUKSET = new Set(['generoi-ihmeet.yml']);   // Wikipedia vain kommentissa, fetch menee kuvageneraattoriin
+
+test('työnkuluissa ei ole suoria Wikimedia-hakuja eikä VANHAT-listan työkalujen ajoja', () => {
+  const kansio = join(JUURI, '.github/workflows');
+  const kulut = readdirSync(kansio).filter((n) => /\.ya?ml$/.test(n)).map((n) => [n, readFileSync(join(kansio, n), 'utf8')]);
+  assert.deepEqual(kulut.filter(([n, t]) => !KULKUPOIKKEUKSET.has(n) && suoraHaku(n, t)).map(([n]) => n), []);
+  const ajot = kulut.flatMap(([n, t]) => VANHAT.filter((v) => koodi(n, t).includes(v)).map((v) => `${n}: ${v}`));
+  assert.deepEqual(ajot, []);
+});
+
 test('tunnistin löytää suoran haun ja ohittaa oven, kommentit ja muut palvelimet', () => {
   for (const [nimi, teksti] of [
     ['tools/a.mjs', "const v = await fetch('https://commons.wikimedia.org/w/api.php?action=query');"],
@@ -106,6 +116,7 @@ test('tunnistin löytää suoran haun ja ohittaa oven, kommentit ja muut palveli
     ['tools/a.mjs', "https.get('https://upload.wikimedia.org/x.jpg');"],
     ['tools/a.py', "API = 'https://commons.wikimedia.org/w/api.php'\nurllib.request.urlopen(API)"],
     ['tools/a.sh', 'curl -s https://fi.wikipedia.org/wiki/Oulu'],
+    ['nouda.yml', '      - run: |\n          curl -sSL "https://commons.wikimedia.org/wiki/Special:FilePath/x.jpg"'],
   ]) assert.ok(suoraHaku(nimi, teksti), teksti);
   for (const [nimi, teksti] of [
     ['tools/a.mjs', "import { oviJson } from './hae-viitekuvat.mjs';\noviJson('https://commons.wikimedia.org/w/api.php?action=query');"],
