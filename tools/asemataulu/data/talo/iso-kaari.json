@@ -4,18 +4,18 @@
   "vaiheet": [
     {
       "nimi": "Pariisin peruskartta",
-      "tila": "työn alla, tämän hetken painopiste",
+      "tila": "työn alla; ensin alue Louvre – Pont Neuf – Notre-Dame: rannat, sillanpäät ja kävelysilta Pont des Arts",
       "kuvaus": "Maa, kadut, sillat, rannat ja vesi oikein koko kaupungissa."
     },
     {
       "nimi": "Puut, talot ja valo",
-      "tila": "työn alla; talojen tyylit ja osat tuodaan vanhasta pelistä",
-      "kuvaus": "Puulajit paikan mukaan, talot ja katot, yksi varjo kaikelle."
+      "tila": "työn alla; nyt Louvren lasipyramidi läpinäkyväksi sekä illan ja palon valo",
+      "kuvaus": "Kaupunki näyttää mahdollisimman todelliselta, ei piirretyltä: valo ja syvät varjot kuten valokuvissa, sävyt ja talojen osat katukuvista, puulajit paikan mukaan."
     },
     {
       "nimi": "Katselupaikat ja nähtävyydet",
-      "tila": "työn alla; kohteiden esittelyt ja kamera-ajot tuodaan vanhasta pelistä sellaisinaan",
-      "kuvaus": "Kaupunkia katsotaan lennosta ja katselupaikoilta; kävely tulee vasta, kun olet kokeillut katselupaikkoja."
+      "tila": "työn alla, tämän hetken painopiste; Louvre, Institut de France ja Sainte-Chapelle rakennetaan paremmiksi valokuvien ja havainnekuvien mukaan, osat yhteiseen kirjastoon tyylikausittain; samalla tavalla käydään läpi kaikki Pariisin osat (päätöksesi 23.12.)",
+      "kuvaus": "Vain muutama paikka, joihin voi laskeutua ja kävellä: tärkeimmät nähtävyydet ensin, sitten muutama kadunpätkä tapahtumineen. Niihin valmiiksi lasketut varjot ja tarkat pinnat. Notre-Damen sisätila liitetään, kun ulkopuoli on valmis."
     },
     {
       "nimi": "Matka maailmalla",
@@ -24,12 +24,12 @@
     },
     {
       "nimi": "Sama peli kevyemmille laitteille",
-      "tila": "alussa",
-      "kuvaus": "Neljä kuvan laatutasoa laitteen mukaan."
+      "tila": "myöhemmin",
+      "kuvaus": "Nyt riittää, että peli pyörii 60 kuvaa sekunnissa M1-iPadilla. Vanhempien laitteiden kevennykset mietitään myöhemmin."
     },
     {
       "nimi": "Pariisi valmis",
-      "tila": "odottaa vaiheita 1–5",
+      "tila": "odottaa vaiheita 1–4",
       "kuvaus": "Tekstit ja äänet tarkistettu, peli mitattu iPadilla ja iPhonella, ja sinä sanot \"Pariisi valmis\": ensimmäinen TestFlight."
     },
     {

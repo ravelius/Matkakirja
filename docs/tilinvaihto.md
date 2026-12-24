@@ -54,11 +54,10 @@ Ilman yösiivousta iPad- ja poster-välimuisti jäävät tyhjentämättä (lokit
 asennussivu jäävät tarkistamatta ja ajojen hälytykset KK:lle pois. Kehotteen muutos: PT päivittää sekä ajastuksen että tämän tiedoston.
 Kohdan 5 kielto koskee cron-silmukoiden korvaamista, ei näitä ajastuksia.
 
-## 0.6 Tavallinen päiväjärjestys uudella tilillä (OMISTAJAN PÄÄTÖS 21.12.2026 klo 09.24, P-261221-6)
-Omistaja: "tilinvaihto-ohjeeseen voisi lisätä, että palataan takaisin normaaliin päiväjärjestykseen, eli lasketaan effortit takaisin, jos olit niitä nostanut, ja ei käytetä niitä ylimääräisiä sessioita."
-- Tehot tavallisiin (kortti tilit-ja-kiintio 9): nostetut tasot ja otsikot takaisin ennen työn jatkamista.
-- Ylimääräiset sessiot (KS2, KS3, NS2 ym. rinnakkaistekijät) EIVÄT jatka uudella tilillä: niiden rivit ja kansiot takaisin päärooleille (KS, NS), varaukset siirretään.
-- Annon katto 3 ja säästösäännöt (kortti tilit-ja-kiintio 15) voimassa.
+## 0.6 Lisäsessiot ja tehot jatkavat vaihdossa (OMISTAJAN PÄÄTÖS 24.12.2026 klo 13.04, P-261224-34; korvaa P-261221-6:n)
+Omistaja: "Miksi nuo on suljettu tarkoituksella? Tarkoitus tehdä maksimi määrä töitä"; kortin vastaus: "Sääntö pois kokonaan".
+- Ylimääräiset sessiot (KS-2, KS3, NS2 ym. rinnakkaistekijät) ja voimassa olevat tehot jatkavat uudella tilillä.
+- Tehojen tasot: kortti tilit-ja-kiintio 9 ja 16. Säästösäännöt: saman kortin kohta 15.
 
 ## 1. Kaikki sessiot nollataan heti aluksi (omistaja 30.10.2026 klo 19.22; Raamattu 7.37)
 SIIRTOPROMPTI (omistaja 3.11.2026 klo 16.31, pysyvä): "kirjautumisohjeita ei tarvitse, riittää pelkkä siirtoprompti. tärkeää että seuraava tili tyhjentää clear komennolla sessiot ja käyttää niitä samoja mikäli mahdollista tai jos luo uudet niin sitten arkistoi ne vanhat automaattisesti. puhdista itse alussa aina päätoimittajan mille välitän siirtopromptin" – omistajalle ei anneta kirjautumisohjeita; PT tyhjentää itsensä KK:n pyynnöstä ennen siirtopromptin antamista (sovellus ei salli KK:n tyhjentää PT:tä: clear_session vain oma tai itse käynnistetty; PT: RC pois → clear_session self, KK tarkistaa list_events = 0; KK 3.11.), ja uuden tilin PT tyhjentää ensin kaikki sessiot ja käyttää samoja id:itä, tai luo uudet ja arkistoi vanhat kysymättä. TOTEUTUS (PT 3.11.2026 16.4x): toisen tilin sessiot eivät näy uudella tilillä, mutta uuden tilin omat aiemmat roolisessiot näkyvät; ne tyhjenevät send_messagella "lataa clear_session ja kutsu self" (list_events = 0), ja niiden id:t viedään osoitekirjaan paivita-idt.mjs:llä; arkistoitavaa ei jää.
