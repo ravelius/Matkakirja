@@ -1,6 +1,6 @@
 # nahtavyydet · vastuu KS · tarkistettu 24.12.2026
 
-TAVOITE: Pelaaja tunnistaa nähtävyydet kaukaa oikeassa koossa ja muodossa.
+TAVOITE: Nähtävyydet tunnistaa kaukaa oikeassa koossa ja muodossa.
 
 SÄÄNNÖT:
 1. Aina oikea koko ja muoto; kaukaa erottaa väri, ääriviiva, kyltti, ei koko. [R-2.204][P-261204-19]
@@ -12,9 +12,9 @@ SÄÄNNÖT:
 7. Muoto ensin vapaista lähteistä, ei vain mallikartasta; suunta ja julkisivu kahdesta. [R-2.206]
 8. Uudet koodilla (Bob: bob-koe/OHJE.md, ei peliin) oikeissa mitoissa [P-261223-8]; turhat Tripot pois, muut skaalaamatta, koodiksi kaupungin vuorolla (Pariisi ensin); nostossa kohde ei suurene. [R-2.213][R-2.204][P-261206-11][P-261206-13]
 9. Pallokartalla oma malli korvaa vain Googlen heikon tai sumennetun kohteen (Google piiloon, korkeus omasta mallista). Eiffel ja Tukholman kaupungintalo siellä Googlen; piirretyllä Eiffel oma. [R-2.91][R-2.92][P-261201-8]
-10. Uusi ja korjattu malli ennen junaa: esityskameran (110–145 m) kuvat 4 suunnasta. [R-2.204]
+10. Uusi/korjattu malli ennen junaa: esityskameran (110–145 m) kuvat 4 suuntaa. [R-2.204]
 11. Ilman piirrettyä karttaa värikartta: 6–8 kohdetta, ≤ 15, numeroympyrät ilman miniatyyrejä. Uudelle kuratoitu juttu lähteineen. [R-2.140]
-12. Louvre: vesi huipusta maljoihin, altaaseen; ei harmautta läheltä; uusi kivi- ja kattoväri. [P-261224-50] [P-261122-28][P-261122-44][P-261123-7]
+12. Louvre: vesi huipusta altaaseen; läheltä ei harmaa; kuin valokuva, valmis omistajan sanasta. [P-261224-50][P-261224-51][P-261122-28][P-261122-44][P-261123-7]
 13. Seine 6–8 m kadun alle: kivimuurit, alalaiturit, portaat; vasta kadun pinta ja talosyvyys. [P-261122-50]
 14. Sillat: Pont Royal ensin rinnakkaiskuvana, sitten muut: pilarien lisäkkeille porrastettu laattahattu, lika, ikä, kaaren alle holvikivet. [P-261130-27]
 15. Tarinan kuva vasta kohdassaan; mainitusta (kaiverrukset) kuva. Yleisesittely ei turhan tarkka. [P-261202-25]
