@@ -43,7 +43,7 @@
  * Juuri: --juuri <kansio> tai KIRJAA_JUURI, muuten git-juuri. Lukuloki: KIRJAA_LUKULOKI.
  */
 import { createHash } from 'node:crypto';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { ohjeTiedostot } from './kirjaa-ohjeet.mjs';
@@ -256,18 +256,42 @@ function luoPuu() {
   execFileSync('git', ['-C', KOTI, 'fetch', '-q', 'origin', 'main'], { stdio: 'ignore' });
   execFileSync('git', ['-C', KOTI, 'worktree', 'add', '-q', '-B', 'kirjaus', PUU, 'origin/main'], { stdio: 'ignore' });
 }
+// Yksi kirjoittava komento kerrallaan (24.12.2026: toinen prosessi nollasi haaran ennen kuin ensimmäinen oli avannut PR:n, ja
+// kirjaus katosi). Komento käynnistää itsensä uudelleen ytimen lukon alla: lukko vapautuu aina prosessin päättyessä, myös kaatuessa.
+function lukonAlle() {
+  if (process.env.KIRJAA_LUKOSSA === PUU) return;
+  const lukko = `${PUU}.lukko`, odotus = process.env.KIRJAA_LUKKO_S || '180';
+  const [ohjelma, alku] = process.platform === 'darwin'
+    ? ['/usr/bin/lockf', ['-k', '-t', odotus, lukko]]
+    : ['flock', ['-o', '-E', '75', '-w', odotus, lukko]];
+  const r = spawnSync(ohjelma, [...alku, process.execPath, ...process.argv.slice(1)],
+    { stdio: 'inherit', env: { ...process.env, KIRJAA_LUKOSSA: PUU } });
+  if (r.error) kuolema(`HYLÄTTY: kirjauslukkoa ei saatu (${r.error.message}); mitään ei kirjattu`);
+  if (r.status === 75) kuolema(`HYLÄTTY: toinen kirjaus kesti yli ${odotus} s (${lukko}); mitään ei kirjattu, aja uudelleen`);
+  process.exit(r.status ?? 1);
+}
 function valmistelePuu() {
   if (!KIRJAUSPUU) return;
+  lukonAlle();
   luoPuu();
   git('fetch', '-q', 'origin', 'main');
   if (git('status', '--porcelain').trim()) kuolema(`HYLÄTTY: kirjauspuussa ${PUU} on commitoimattomia muutoksia (ohi oven?); PT selvittää`);
-  if (!avoinPr()) git('reset', '-q', '--hard', 'origin/main');  // edelliset kirjaukset ovat mainissa (tai hylätty)
+  let pr;
+  try { pr = avoinPr(); } catch (e) { kuolema(`HYLÄTTY: GitHub ei kertonut, onko kirjaus-PR auki (${ghVirhe(e)}); mitään ei kirjattu, aja uudelleen`); }
+  if (pr) return;
+  if (git('rev-list', '--count', 'origin/main..HEAD').trim() === '0') { git('reset', '-q', '--hard', 'origin/main'); return; } // kaikki on mainissa
+  // PR puuttuu, mutta haarassa on kirjauksia, joita mainissa ei ole: ne säilyvät, ja commit() avaa niille PR:n.
+  try { git('rebase', '-q', 'origin/main'); } catch {
+    try { git('rebase', '--abort'); } catch { /* ei kesken */ }
+    kuolema(`HYLÄTTY: kirjauspuussa ${PUU} on kirjauksia, jotka eivät ole mainissa eivätkä yhdisty siihen; PT selvittää, mitään ei poistettu`);
+  }
+  console.error('HUOM: haarassa kirjaus oli kirjauksia ilman PR:ää; ne säilyivät ja menevät samaan PR:ään.');
 }
+const ghVirhe = (e) => String(e.stderr || e.message).trim().split('\n')[0].slice(0, 160);
+// Virhe heitetään: "gh ei vastannut" ei saa näyttää samalta kuin "PR:ää ei ole".
 function avoinPr() {
-  try {
-    return execFileSync('gh', ['pr', 'list', '--head', 'kirjaus', '--state', 'open', '--json', 'url', '-q', '.[0].url'],
-      { cwd: JUURI, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
-  } catch { return ''; }
+  return execFileSync('gh', ['pr', 'list', '--head', 'kirjaus', '--state', 'open', '--json', 'url', '-q', '.[0].url'],
+    { cwd: JUURI, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 }
 function commit(viesti, polut) {
   git('add', '--', ...polut.map((p) => relative(JUURI, p)));
@@ -275,12 +299,12 @@ function commit(viesti, polut) {
   const h = git('log', '-1', '--format=%h').trim();
   if (!KIRJAUSPUU) return h;
   git('push', '-q', '--force-with-lease', 'origin', 'HEAD:refs/heads/kirjaus'); // täysi viite: toimii myös, kun etähaara on poistettu yhdistämisen jälkeen (KK 22.2x)
-  let pr = avoinPr();
-  if (!pr) {
-    pr = execFileSync('gh', ['pr', 'create', '--head', 'kirjaus', '--base', 'main', '--title', 'Kirjaus: Raamattu (kirjaa.mjs)',
+  let pr;
+  try {
+    pr = avoinPr() || execFileSync('gh', ['pr', 'create', '--head', 'kirjaus', '--base', 'main', '--title', 'Kirjaus: Raamattu (kirjaa.mjs)',
       '--body', 'Raamatun kirjaukset komennolla tools/kirjaa.mjs. PT yhdistää, kun checks ovat vihreät.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)'],
-    { cwd: JUURI, encoding: 'utf8' }).trim();
-  }
+    { cwd: JUURI, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+  } catch (e) { kuolema(`KIRJATTU ${h} ja työnnetty haaraan kirjaus, mutta PR jäi avaamatta (${ghVirhe(e)}); seuraava kirjaus avaa sen, älä kirjaa samaa uudelleen`); }
   return `${h} → ${pr}`;
 }
 
