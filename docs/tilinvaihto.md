@@ -37,7 +37,7 @@ Lyhenteet: S = /Users/Shared/Claude, F = S/Matkakirja-fable/scratchpad. "Vain Ma
 4. NOLLAUSAJAT [KK 13.12.2026 22.40]: kirjaa joka tilinvaihdossa kohdetilin viikkokiintiön nollausaika (get_usage) tähän listaan ja siirtoprompti.md:n A-osaan.
    - päätili (f04011ee): ma klo 09.00 (viimeksi 14.12.2026 09.00; kirjattu 13.12. 23.1x, 93 %).
    - reivinen-tili (ddaee6a2): ma klo 03.00 (seuraava 28.12.2026; kirjattu 21.12. 09.3x, 0 %; PT local_8d8ebf72).
-   - me-tili (3b47af34): ma klo 17.00 (seuraava 21.12.2026; kirjattu 15.12. 21.5x, 0 %; PT local_42a8adcc).
+   - me-tili (3b47af34): ma klo 17.00 (seuraava 28.12.2026; kirjattu 24.12. 23.3x, 3 %; PT local_42a8adcc).
    - klik-tili (70b052cc): ti klo 01.00 (seuraava 22.12.2026; kirjattu 17.12. 08.3x, 0 %; PT local_cd7e8c8f).
    - vvi-tili (b408744a): pe klo 07.00 (seuraava 25.12.2026; kirjattu 19.12. 18.3x, 0 %; PT local_5df52e10).
    - muut tilit: ei vielä kirjattu.
