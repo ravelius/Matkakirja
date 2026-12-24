@@ -24,12 +24,19 @@ import { ohjeTiedostot } from '../tools/kirjaa-ohjeet.mjs';
 const JUURI = fileURLToPath(new URL('../', import.meta.url));
 const DOCS = new URL('../docs/', import.meta.url);
 
-/** Raamatun uusi koti: kortit, perusta ja KIRJASTOT (docs/raamattu/**.md). */
+const PAATOSLOKI = join(JUURI, 'docs/raamattu/paatokset');
+
+/**
+ * Raamatun uusi koti: kortit, perusta ja KIRJASTOT (docs/raamattu/**.md).
+ * Päätösloki docs/raamattu/paatokset/ jää pois: se on historiaa kuten arkisto,
+ * ja sen rivit voivat mainita toisen repon tai sittemmin poistetun tiedoston.
+ */
 function korttiTekstit() {
   const out = [];
   const kayLapi = (d) => {
     for (const f of readdirSync(d)) {
       const q = join(d, f);
+      if (q === PAATOSLOKI) continue;
       if (statSync(q).isDirectory()) kayLapi(q); else if (f.endsWith('.md')) out.push(q);
     }
   };

@@ -5,7 +5,7 @@ TAVOITE: Jokaisella kaupungilla ja kohtauksella on oma kappaleensa, puhe kuuluu 
 SÄÄNNÖT:
 1. Uusi musiikki tehdään vain Lyrialla. Valmis tai vapaa kappale vain omistajan erillisellä luvalla. [R-5.15]
 2. Jokaisella kohtauksella (linssi, lehti, laukku, kohtaaminen, välinäytös, loppu) on oma raita. Aikajanalinssin raita on saumaton silmukka avauksesta sulkemiseen. [R-5.15] [R-2.72]
-3. Kartalla soi vain kaupungin oma kappale: nopea intro, sitten hitaampi kappale hiljempaa kerran; lähtiessä se häipyy. Ilman omaa hidasta kappaletta arvotaan yhteisestä joukosta, ei samaa peräkkäin. [R-5.18]
+3. Kartalla soi vain kaupungin oma kappale: nopea intro, sitten hitaampi hiljempaa; se ei lopu, seuraava tai sama jatkaa [KK 24.12.2026]; lähtiessä häipyy. Ilman omaa hidasta kappaletta arvotaan yhteisestä joukosta, ei samaa peräkkäin. [R-5.18]
 4. Kehote lyhyt ja pelkästään myönteinen; sovitus keveä ja harva: 2–3 soitinta, leikkisä, ei kasvua. [R-5.16]
 5. Musiikin sävelkorkeutta tai tempoa ei muuteta jälkikäteen; väärältä kuulostava tehdään uudelleen tai hylätään. [R-5.16]
 6. Musiikki on selvästi kertojan ja Pulun alla, Pulu hieman kertojan alla; musiikki väistyy puheen alta ja hiljenee tauolla. [R-5.16] [R-5.9] [R-2.72]
@@ -21,7 +21,7 @@ SÄÄNNÖT:
 16. Noston kertomuksen aikana ei musiikkia, vain aidot äänet; kaupungin hidas kappale alkaa vasta kohtauksen jälkeen. [P-261203-20]
 
 EI VIKA:
-- Kaupungin kappaleiden jälkeen kartalla on hiljaista seuraavaan kaupunkiin.
+- Kaupungin jälkeen kartalla on hiljaista.
 - Olavinlinnan loppumusiikki on vapaa kappale, ei Lyria-raita.
 
 TEKOTAPA:
