@@ -1,0 +1,1 @@
+P-261224-2 · Poistin 107 Notre-Dame-kuvakopion päällekkäiset levylohkot APFS-klooneilla ja varmistin kuvat T7:lle. Käynnistyslevyltä vapautui 0,169 GiB. Kaikki 858 tiedostoa säilyivät, Swift-työkopiossa ei ollut poistettavia käännöksiä ja ~/.codex on jo T7:llä.
