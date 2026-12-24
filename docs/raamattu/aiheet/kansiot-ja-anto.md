@@ -8,7 +8,7 @@ SÄÄNNÖT:
 3. Koko ominaisuus yhtenä tehtävänä pelissä näkyvään asti: ei esityö-, arkki- eikä kytkentäpaloja. Osaa ei hiota ennen oikeaa näköä; varaus siirretään. [P-261129-18]
 4. Ei turhaa työtä: ennen kansiota haku vanhasta pelistä, kirjastosta ja avoimista kansioista; valmis tuodaan. Kansiossa rivi VANHA, portti vaatii. [P-261219-2]
 5. Vanhan pelin nosto tuodaan sellaisenaan: kohteen napautus avaa vanhan pelin noston (koko teksti js/packs/nahtavyysjutut.js + jaksokuvat); kohteelle, jolla on nosto, ei erillistä tarinakylttiä eikä uutta lyhyttä tekstiä (koko Pariisi). [P-261219-9]
-6. Vanhan pelin kaupunki-introt tuodaan reitteineen ja ajoituksineen sellaisinaan, Pariisi ensin; ei uutta suunnittelua. [P-261219-10] Nostojen kamera-ajot suunnitellaan uudelleen: yksi pitkä, vaihteleva otos kertojan ajalle; ensin Eiffelistä video omistajalle, muut vasta hänen hyväksyttyään. [P-261224-41]
+6. Vanhan pelin kaupunki-introt tuodaan reitteineen ja ajoituksineen sellaisinaan, Pariisi ensin; ei uutta suunnittelua. [P-261219-10] Nostojen kamera-ajot suunnitellaan uudelleen: yksi pitkä, vaihteleva otos kertojan ajalle; Eiffelin video hyväksytty malliksi, muut samalla tavalla, sitten metrolinja. [P-261224-41] [P-261224-48]
 
 EI VIKA:
 - Ei vielä merkittyjä.
