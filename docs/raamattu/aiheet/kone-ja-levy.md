@@ -8,8 +8,8 @@ SÄÄNNÖT:
 3. Mittausikkunassa ei pushata eikä ajeta savukkeita; commit jää paikalliseksi. [R-12.13]
 4. Toisen prosessia ei pysäytetä jumissakaan (prioriteetin saa laskea); pid omistajalle. [R-12.13]
 5. Salasanaton sudo: vain 4 huoltokomentoa, uuden lisää vain omistaja; komento yksin sallintarivin muodossa. [R-12.11]
-6. Vapaata riittää 110 Gi. [P-261115-2] Alle 100 Gi: rivi PT:lle; alle 20 Gi: ei käännöksiä, Mac-ajoja, paistoja. [R-12.19] [P-261207-22]
-- Säännöt 7–12 (siivous, sijoittelu ja työpuut): kortti levyn-siivous.
+6. Vapaata riittää 110 Gi. [P-261115-2] Alle 100 Gi: rivi PT:lle; < 60: yksi ensikäännös; < 55: ajoraja 3, valmis oma .build pois, ellei jonossa; < 45: ei ensikäännöksiä (KK 24.12.); alle 20 Gi: ei käännöksiä, Mac-ajoja, paistoja. [R-12.19] [P-261207-22]
+- Säännöt 7–12 (siivous, työpuut) ja ydinkatto: kortti levyn-siivous.
 13. KK yhdistää koneajot (yksi/laite): KONETYÖ-rivi (laji, paino, arvio), raskaita yksi kerrallaan, kevyttä rinnalla; katsaukseen tyhjäkäynti (min) ja ruuhkat. [P-261125-32] [P-261201-35]
 14. WindowServer-jumi (ehkä VNC) voi korjaantua itse; käynnistys omistajan sanalla. [P-261207-19] [P-261207-20]
 15. Näyttö on iltaisin pois: mikään tarkistus, mittaus tai kuva-ajo ei saa vaatia kytkettyä näyttöä, eikä sitä pyydetä omistajalta. [P-261214-16] (S-54)
@@ -21,6 +21,3 @@ EI VIKA:
 
 TEKOTAPA:
 - Ennen GPU-työtä tools/gpu-vapaa.sh.
-- Ydinkatto (vahti ja tauko): kortti levyn-siivous, TEKOTAPA.
-
-
