@@ -3760,12 +3760,8 @@ export const MAA_KATEGORIAT = {
             + 'noin seitsemän metriä. Laskuveden aikaan kivinen ranta '
             + 'paljastuu keskellä miljoonakaupunkia, ja sinne lasketaan '
             + 'portaita pitkin etsimään savipiippuja ja astiansirpaleita. '
-            + 'Etsijöitä sanotaan mudlarkeiksi. Ranta ei silti ole vapaata '
-            + 'riistaa: lupa on ostettava satamaviranomaiselta, ja kun lupia '
-            + 'oli kertynyt noin 5 000, myynti keskeytettiin vuonna 2022. Se '
-            + 'avattiin uudelleen 2024, mutta lupia jaetaan enintään 4 000. '
-            + 'Arkeologisesti kiinnostavat löydöt, kuten yli kolmesataa '
-            + 'vuotta vanhat esineet, on ilmoitettava Lontoon museolle.',
+            + 'Etsijöitä sanotaan mudlarkeiksi. Ranta ei silti ole '
+            + 'vapaata riistaa: etsimiseen tarvitaan satamaviranomaisen lupa.',
           lyhyt: 'Mudlarkeiksi kutsuttiin lontoolaisia, jotka etsivät Thamesin rannoilta myytävää tavaraa.',
           selite: 'Mudlarkeiksi kutsuttiin 1700- ja 1800-luvun lontoolaisia, '
             + 'jotka etsivät Thamesin rannoilta myytävää tavaraa, ja etsintä '
