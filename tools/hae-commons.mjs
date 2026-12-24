@@ -4,18 +4,16 @@
 //   node commons.mjs tiedot "File:Foo.jpg" "File:Bar.jpg"
 //   node commons.mjs lataa "Foo.jpg" 900        -> kuvat/foo.jpg
 //
+// Haut kulkevat haku-ovesta (hae-robots.py): väli, robots.txt ja tauot ovat oven asia. Lataus hakee alkuperäisen ja pienentää
+// sen itse (sharp: tools/mac-ajovalmis.sh --sharp), koska valmiit pienennökset ovat palvelimella, jolta ovi ei hae (24.12.2026).
+//
 // Tulostaa aina sen, mitä tarkistettiin (kpl-määrät), ei vain tulosta.
 
-import { execFileSync } from 'node:child_process';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { oviJson as json, ovesta } from './hae-viitekuvat.mjs';
 
-const AGENTTI = 'Matkakirja/1.0 (https://github.com/ravelius/Matkakirja)';
 const KUVAT = join(process.env.KUVAKANSIO ?? import.meta.dirname, 'kuvat');
-const curl = (args) => execFileSync('curl',
-  ['-sS', '--max-time', '60', '--retry', '2', '--retry-delay', '3', '-A', AGENTTI, ...args],
-  { maxBuffer: 1e8 });
-const json = (url) => JSON.parse(curl(['-sS', url]).toString());
 const API = 'https://commons.wikimedia.org/w/api.php';
 
 const SALLITUT = /^(cc0|cc-by-sa-[0-9.]+|cc-by-[0-9.]+|pd|public domain)/i;
@@ -23,7 +21,7 @@ const SALLITUT = /^(cc0|cc-by-sa-[0-9.]+|cc-by-[0-9.]+|pd|public domain)/i;
 function haku(kysely, raja = 20) {
   const url = `${API}?action=query&format=json&generator=search`
     + `&gsrsearch=${encodeURIComponent(kysely)}&gsrnamespace=6&gsrlimit=${raja}`
-    + '&prop=imageinfo&iiprop=extmetadata|url|size&iiurlwidth=600';
+    + '&prop=imageinfo&iiprop=extmetadata|url|size';
   const d = json(url);
   const sivut = Object.values(d.query?.pages || {});
   console.log(`# haku "${kysely}": ${sivut.length} osumaa`);
@@ -38,7 +36,7 @@ function haku(kysely, raja = 20) {
 
 function tiedot(...titles) {
   const url = `${API}?action=query&format=json&titles=${encodeURIComponent(titles.join('|'))}`
-    + '&prop=imageinfo&iiprop=extmetadata|url|size&iiurlwidth=600';
+    + '&prop=imageinfo&iiprop=extmetadata|url|size';
   const d = json(url);
   const sivut = Object.values(d.query?.pages || {});
   console.log(`# tiedot: pyydetty ${titles.length}, saatu ${sivut.length}`);
@@ -57,10 +55,13 @@ function tiedot(...titles) {
   }
 }
 
-function lataa(nimi, leveys = 900) {
+async function lataa(nimi, leveys = 900) {
+  const { pienenna } = await import('./pienenna-kuva.mjs');   // ennen hakua: ilman sharpia kuvaa ei voisi käyttää
   mkdirSync(KUVAT, { recursive: true });
-  const url = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(nimi)}?width=${leveys}`;
-  const buf = curl(['-L', url]);
+  const d = json(`${API}?action=query&format=json&redirects=1&prop=imageinfo&iiprop=url&titles=${encodeURIComponent(`File:${nimi.replace(/^File:/i, '')}`)}`);
+  const url = Object.values(d.query?.pages ?? {})[0]?.imageinfo?.[0]?.url;
+  if (!url) throw new Error(`ei löydy Commonsista: ${nimi}`);
+  const buf = await pienenna(ovesta(url), Number(leveys));
   const tied = nimi.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
   const pol = join(KUVAT, tied.endsWith('-jpg') || tied.endsWith('-png') ? tied.replace(/-(jpg|png)$/, '.$1') : tied + '.jpg');
   writeFileSync(pol, buf);
@@ -98,5 +99,5 @@ if (komento === 'luokka') luokka(loput[0], loput[1]);
 else if (komento === 'alaluokat') alaluokat(loput[0], loput[1]);
 else if (komento === 'haku') haku(loput[0], loput[1]);
 else if (komento === 'tiedot') tiedot(...loput);
-else if (komento === 'lataa') lataa(loput[0], loput[1]);
+else if (komento === 'lataa') await lataa(loput[0], loput[1]);
 else console.log('komennot: haku | tiedot | lataa');

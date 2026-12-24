@@ -38,7 +38,7 @@ export function tiedostotiedot(tiedostot) {
     const pala = tiedostot.slice(i, i + 50);
     const osoite = 'https://commons.wikimedia.org/w/api.php?action=query'
       + '&prop=imageinfo&iiprop=url|size|extmetadata|mime'
-      + `&iiurlwidth=1200&titles=${encodeURIComponent(pala.join('|'))}&format=json`;
+      + `&titles=${encodeURIComponent(pala.join('|'))}&format=json`;
     const data = ovelta(osoite);
     for (const sivu of Object.values(data?.query?.pages ?? {})) {
       const tieto = sivu.imageinfo?.[0];
