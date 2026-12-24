@@ -306,9 +306,9 @@ export const FOKUSVIRTA_LONTOO = {
        * FAKTAT: js/packs/maa-kategoriat.js, GBR/luonto, nosto "Joki,
        * joka laskee joka päivä" (jo hyväksyttyä pelidataa) —
        * vuorovesiraja Teddingtonissa, noin seitsemän metrin vaihtelu,
-       * mudlarkit, satamaviranomaisen luvat, lupamyynnin keskeytys
-       * 2022 ja avaus 2024 enintään 4 000 luvalla, yli kolmesataa
-       * vuotta vanhojen löytöjen ilmoitusvelvollisuus. Tähän ei ole
+       * mudlarkit ja satamaviranomaisen luvat. Lupamäärät, vuodet 2022
+       * ja 2024 sekä museoilmoitus poistettiin 24.12.2026 (ei kahta
+       * itsenäistä lähdettä; museoilmoitus lisäksi vanhentunut). Tähän ei ole
        * lisätty yhtään uutta faktaväitettä: aihe on maalehdessä, ja
        * täky kertoo sen isoisän merkinnän kulmasta.
        */
@@ -324,12 +324,8 @@ export const FOKUSVIRTA_LONTOO = {
         + 'kahdesti vuorokaudessa, keskustassa parhaimmillaan noin seitsemän metriä. Laskuveden '
         + 'aikaan kivinen ranta paljastuu keskellä miljoonakaupunkia, ja sinne lasketaan portaita '
         + 'pitkin etsimään savipiippuja ja astiansirpaleita. Etsijöitä sanotaan mudlarkeiksi, ja '
-        + 'ammatti on vanha. Ranta ei silti ole vapaata riistaa: lupa on ostettava '
-        + 'satamaviranomaiselta, ja kun lupia oli kertynyt noin 5 000, myynti keskeytettiin '
-        + 'vuonna 2022. Se avattiin uudelleen 2024, mutta lupia jaetaan enintään 4 000. '
-        + 'Arkeologisesti kiinnostavat löydöt, kuten yli kolmesataa vuotta vanhat esineet, on '
-        + 'ilmoitettava Lontoon museolle — joki antaa, mutta se mitä se antaa, ei aina jää '
-        + 'löytäjälle.',
+        + 'ammatti on vanha. Ranta ei silti ole '
+        + 'vapaata riistaa: etsimiseen tarvitaan satamaviranomaisen lupa.',
       lahde: 'pelin oma tarkistettu aineisto js/packs/maa-kategoriat.js '
         + '(GBR/luonto). Tarkistettu 1.9.2026.',
       /*
@@ -355,9 +351,7 @@ export const FOKUSVIRTA_LONTOO = {
         ],
         oikea: 1,
         fakta: 'Vuorovesi ulottuu Teddingtonin sulkuun asti. Rannalla '
-          + 'saa etsiä vain satamaviranomaisen luvalla, ja arkeologisesti '
-          + 'kiinnostavat löydöt, kuten yli kolmesataa vuotta vanhat '
-          + 'esineet, on ilmoitettava Lontoon museolle.',
+          + 'saa etsiä vain satamaviranomaisen luvalla.',
       },
     },
     {

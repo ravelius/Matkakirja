@@ -2757,17 +2757,7 @@ export const NAHTAVYYSJUTUT = {
         + 'paljastuu keskellä miljoonakaupunkia, ja sinne lasketaan portaita '
         + 'pitkin etsimään savipiippuja ja astiansirpaleita. Etsijöitä sanotaan '
         + 'mudlarkeiksi, ja ammatti on vanha. Ranta ei silti ole '
-        + 'vapaata riistaa: lupa on ostettava satamaviranomaiselta, ja kun lupia '
-        + 'oli kertynyt noin 5 000, myynti keskeytettiin vuonna 2022. Se '
-        + 'avattiin '
-        + 'uudelleen 2024, mutta lupia jaetaan enintään 4 000. Arkeologisesti '
-        + 'kiinnostavat löydöt, kuten yli kolmesataa vuotta vanhat esineet, on '
-        + 'ilmoitettava Lontoon museolle — joki antaa, '
-        + 'mutta se mitä se antaa, ei aina jää löytäjälle.',
-      vuodet: [
-        { kohta: 'vuonna 2022', vuosi: '2022', selite: 'myynti keskeytettiin' },
-        { kohta: 'uudelleen 2024', vuosi: '2024', selite: 'myynti uudelleen' },
-      ],
+        + 'vapaata riistaa: etsimiseen tarvitaan satamaviranomaisen lupa.',
       kuvat: [
         {
           tiedosto: 'Mudlarks by Millennium Bridge.jpg',
