@@ -5,7 +5,11 @@
 #         python3 -I tools/hae-robots.py --kuiva <url>          (vain robots-tarkistus, ei haeta sivua)
 # Tulostus: OK <tavut> | KIELLETTY <syy> | VIRHE <syy>; paluukoodi 0 OK, 1 kielletty tai virhe, 2 käyttövirhe.
 # Säännöt: robots.txt haetaan ja tulkitaan (Allow/Disallow, * ja $) KOLMELLE agenttinimelle: oma, ClaudeBot ja *;
-# jos yksikin kieltää polun, kieltäydytään. robots.txt 404 = ei rajoituksia; muu virhe (403, yhteys) = kieltäydytään.
+# jos yksikin kieltää polun, kieltäydytään. robots.txt 404 = ei rajoituksia; muu HTTP-virhe (403, 5xx) = kieltäydytään.
+# KIELTO JA YHTEYSVIRHE ERIKSEEN (PT 24.12.2026, KK 19.42): KIELLETTY = sivuston oma kielto, ei koskaan uudelleen. Jos yhteys katkeaa robots.txt:ää
+# luettaessa (URLError, RemoteDisconnected, aikakatkaisu), tulos on VIRHE eikä sivulta haeta mitään. Palvelin saa YHDEN uuden yrityksen, aikaisintaan
+# SEIS_S:n päästä; ennen sitä ja toisen virheen jälkeen ovi kieltäytyy ilman verkkoa. Luettu vastaus nollaa laskurin; toisen virheen jälkeen
+# palvelimen avaa PT (--avaa-pysyva-seis). Viallinen osoite (lainausmerkit, ei http(s), huono portti) = VIRHE käyttö, koodi 2, ennen verkkoa.
 # robots.txt:n 3xx-ohjaus seurataan ≤ 5 hyppyä; ohjauksen jälkeen kelpaa vain 200 + robots-muotoinen (KK 27.11. 13.35). Sivun ohjausta ei seurata.
 # Väli samalle palvelimelle vähintään 8 s (tai Crawl-delay, jos suurempi). Enintään 200 Mt. Ei kiertoa: ei muuta UA:ta.
 # Ainoa nimetty poikkeus: Wikimedian rajapinta /w/api.php (wikimedia.org, wikipedia.org ja KK 24.12.2026 wikidata.org) vain lipulla
@@ -31,7 +35,7 @@
 # WIKIMEDIAN YHTEYSOSOITE (OMISTAJAN PÄÄTÖS 24.12.2026 klo 10.22, P-261224-17): omistajan antama osoite vain Wikimedia-hakujen
 # User-Agentiin, ei muualle eikä gitiin. Se luetaan tiedostosta YHTEYS (ei komentoriviltä eikä ympäristöstä: ne näkyvät prosessilistassa).
 # Tiedosto puuttuu tai ei kelpaa → Wikimediasta ei haeta mitään, ei edes robots.txt:tä. Osoite peitetään kaikesta tulosteesta (peita).
-import sys, os, re, time, json, fcntl, contextlib, email.utils, urllib.request, urllib.error, urllib.parse
+import sys, os, re, time, json, fcntl, contextlib, email.utils, http.client, urllib.request, urllib.error, urllib.parse
 UA = "lisenssitarkistus-tyokalu/1.0"
 NIMET = [UA.split('/')[0], "ClaudeBot", "*"]
 # Tunniste on sama KAIKILLE palvelimille: ei osoitetta, ei projektin URL:ää eikä nimeä (KK:N PÄÄTÖS 28.11.2026 klo 02.37, kortti
@@ -125,7 +129,9 @@ def tila(host):
             try:
                 with open(polku, encoding='utf-8') as f: t = json.load(f)
             except FileNotFoundError: t = {}
+            ennen = json.dumps(t)
             yield t
+            if json.dumps(t) == ennen: return   # pelkkä luku ei kirjoita
             osa = f'{polku}.{os.getpid()}.osa'
             with open(osa, 'w', encoding='utf-8') as f: json.dump(t, f)
             with contextlib.suppress(OSError): os.chmod(osa, 0o664)
@@ -147,6 +153,23 @@ def tarkista_seis(host):
     if p: raise OvenEste(f"KIELLETTY pysyvä seis: {p['host']} vastasi {p['koodi']} {kello(p['klo'])}; koskee kaikkia sessioita, vain PT avaa, ei kierretä")
     if s and s['asti'] > time.time():
         raise OvenEste(f"KIELLETTY seis-aika {kello(s['asti'])} asti: {s['host']} vastasi {s['koodi']} {kello(s['klo'])}; koskee kaikkia sessioita, ei kierretä")
+
+def tarkista_yhteys(host):
+    """Pyyntö robots.txt:ään vain, jos sen edellinen yhteysvirhe sallii yhden uuden yrityksen."""
+    with tila(host) as t: y = t.get('_yhteys', {}).get(host.lower())
+    if y and y['n'] >= 2: raise OvenEste(f"VIRHE robots.txt ei auennut kahdella yrityksellä ({y['laji']}, {kello(y['klo'])}); sivulta ei haeta, ei uutta yritystä, vain PT avaa")
+    if y and y['asti'] > time.time(): raise OvenEste(f"VIRHE robots.txt ei auennut ({y['laji']}, {kello(y['klo'])}); sivulta ei haeta, yksi uusi yritys {kello(y['asti'])} jälkeen")
+
+def kirjaa_yhteysvirhe(host, laji):
+    nyt = time.time()
+    with tila(host) as t:
+        k = t.setdefault('_yhteys', {}); y = k.get(host.lower())
+        # rinnakkaisen session virhe ennen uusintahetkeä on samaa ensimmäistä yritystä
+        if not y or nyt >= y['asti']: y = k[host.lower()] = {'n': (y['n'] if y else 0) + 1, 'klo': nyt, 'asti': nyt + SEIS_S, 'laji': laji}
+    return f"yksi uusi yritys {kello(y['asti'])} jälkeen" if y['n'] < 2 else 'toinen kerta, ei uutta yritystä, vain PT avaa'
+
+def nollaa_yhteys(host):
+    with tila(host) as t: t.get('_yhteys', {}).pop(host.lower(), None)
 
 def seis_sekunnit(ra):
     ra = str(ra or '').strip()
@@ -174,6 +197,10 @@ def kirjaa_pysyva(host, koodi):
 def avaa_pysyva(host, lupa):
     with tila(host) as t:
         vanha = t.get('_pysyva', {}).pop(sivusto(host), None)
+        for h in [h for h, y in t.get('_yhteys', {}).items() if y['n'] >= 2 and sivusto(h) == sivusto(host)]:
+            y = {**t['_yhteys'].pop(h), 'host': h, 'koodi': 'robots.txt ei auennut'}
+            if vanha: t.setdefault('_avatut', []).append({**y, 'avattu': time.time(), 'lupa': lupa})
+            else: vanha = y
         if vanha: t.setdefault('_avatut', []).append({**vanha, 'avattu': time.time(), 'lupa': lupa})
     return (0, f"OK pysyvä seis avattu: {sivusto(host)}; lupa: {lupa}") if vanha else (1, f"VIRHE ei pysyvää seisiä: {sivusto(host)}")
 
@@ -224,6 +251,17 @@ def uri(url):
     return urllib.parse.urlunsplit((u.scheme, netloc, q(u.path, "/%:@!$&'()*+,;=-._~"),
                                     q(u.query, "=&%:@!$'()*+,;/?-._~"), q(u.fragment, "%:@!$&'()*+,;=/?-._~")))
 
+def osoitevirhe(url):
+    """Syy, jos osoite on viallinen; muuten None. Ei verkkoa."""
+    if re.match(r'''[\s"'`<“”„‘’«»]''', url) or re.search(r'[\s"`>“”»]$', url): return 'lainausmerkki tai väli osoitteen alussa tai lopussa'
+    if re.search(r'[\x00-\x1f\x7f]', url): return 'ohjausmerkki osoitteessa'
+    try:
+        u = urllib.parse.urlsplit(uri(url)); u.port
+    except ValueError as e: return f'{type(e).__name__}: {e}'
+    if u.scheme not in ('http', 'https'): return 'alussa pitää olla http:// tai https://'
+    if not re.fullmatch(r'[A-Za-z0-9._-]+|[0-9A-Fa-f:.]+', u.hostname or ''): return 'palvelimen nimi puuttuu tai on viallinen'
+    return None
+
 def pyyda(url, host, viive=0):   # odota() pitää vähintään VALI_S:n
     url = uri(url)
     ua = ua_hostille(url)   # ennen odotusta ja lukkoa: ilman yhteysosoitetta Wikimediaan ei lähde yhtään pyyntöä
@@ -270,13 +308,17 @@ def robots_muotoinen(teksti):
 def hae_robots(osoite, ulos=None):
     # KK:N PÄÄTÖS 27.11.2026 klo 13.35 (LAV:n ESTO, PN7 osa 2): robots.txt:n 3xx-ohjaus seurataan (enintään 5 hyppyä, vain http/https);
     # ohjauksen jälkeen päätös VAIN lopullisesta 200-vastauksesta, joka on robots-muotoinen. 5xx, 404 ohjauksen jälkeen ja kaikki muu = KIELLETTY.
-    # Suora 404 (ei ohjausta) = ei rajoituksia kuten ennen. Palauttaa (teksti, None) tai (None, KIELLETTY-syy).
-    hypyt = 0
+    # Suora 404 (ei ohjausta) = ei rajoituksia kuten ennen. Palauttaa (teksti, None) tai (None, KIELLETTY-syy tai yhteysvirheen VIRHE-syy).
+    hypyt, alku = 0, urllib.parse.urlsplit(osoite).netloc
+    tarkista_yhteys(alku)
     while True:
         h = urllib.parse.urlsplit(osoite).netloc
         try:
             with pyyda(osoite, h) as r:
-                teksti, koodi = r.read(2_000_000).decode('utf-8', 'replace'), r.status
+                data, koodi = r.read(2_000_000), r.status
+                # read(n) ei itse huomaa kesken katkennutta vastausta; vajaa robots.txt voisi näyttää sallivalta
+                if len(data) < 2_000_000 and getattr(r, 'length', None): raise http.client.IncompleteRead(data, r.length)
+                teksti = data.decode('utf-8', 'replace')
         except OvenEste: raise
         except urllib.error.HTTPError as e:
             kohde = e.headers.get('Location') if e.headers else None
@@ -285,11 +327,18 @@ def hae_robots(osoite, ulos=None):
                 uusi = urllib.parse.urljoin(osoite, kohde)
                 if urllib.parse.urlsplit(uusi).scheme not in ('http', 'https'):
                     return None, f"KIELLETTY robots.txt ohjautui muuhun kuin http(s)-osoitteeseen ({uusi}); ei kierretä"
+                if osoitevirhe(uusi): return None, f"KIELLETTY robots.txt ohjautui vialliseen osoitteeseen ({uusi}); ei kierretä"
                 osoite, hypyt = uusi, hypyt + 1; continue
+            nollaa_yhteys(alku)   # palvelin vastasi (ohjauksen välivastaus ei nollaa: kohde voi yhä katketa)
             if e.code == 404 and hypyt == 0: return '', None
             return None, f"KIELLETTY robots.txt antoi HTTP {e.code}{f' {hypyt} ohjauksen jälkeen' if hypyt else ''}{virheen_tiedot(e)}; ei kierretä" + (talleta_runko(e, ulos) if ulos and e.code in (429, 503) else '')
+        except (OSError, http.client.HTTPException) as e:   # yhteys, ei sivuston kielto
+            syy = getattr(e, 'reason', None)
+            laji = type(e).__name__ + (f': {type(syy).__name__}' if isinstance(syy, Exception) else '')
+            return None, f"VIRHE robots.txt ei auennut ({laji}); sivulta ei haettu mitään, {kirjaa_yhteysvirhe(alku, laji)}"
         except Exception as e:
             return None, f"KIELLETTY robots.txt ei auennut ({type(e).__name__}); ei kierretä"
+        nollaa_yhteys(alku)
         if hypyt and (koodi != 200 or not robots_muotoinen(teksti)):
             return None, f"KIELLETTY robots.txt {hypyt} ohjauksen jälkeen ei ole robots-muotoinen 200-vastaus ({osoite}); ei kierretä"
         return teksti, None
@@ -368,6 +417,10 @@ def main():
     if (kuiva and len(arg) != 1) or (not kuiva and len(arg) != 2):
         print("VIRHE käyttö: hae-robots.py <url> <tulostiedosto> [--loki f] [--otsakkeet f] [--wikimedia-rajapinta] [--commons-kuva --lahde <File-sivu> --lisenssi <vapaa>] | --kuiva <url>"); return 2
     url = arg[0]; ulos = None if kuiva else arg[1]
+    vika = osoitevirhe(url)
+    if vika:
+        rivi = f"VIRHE käyttö: viallinen osoite, ei haettu mitään ({vika}): {url!r}"
+        loki(rivi, lokip); print(peita(rivi)); return 2
     if commons:
         este = commons_este(uri(url), tiedot.get('--lahde'), tiedot.get('--lisenssi'), lokip)
         if este: r = (1, f"KIELLETTY --commons-kuva: {este}")
@@ -404,7 +457,7 @@ def _hae(url, ulos, kuiva, wmf, commons=False):
     robots = f"{u.scheme}://{host}/robots.txt"
     teksti, syy = hae_robots(robots, ulos)
     poikkeus = ''
-    if syy and u.scheme == 'https' and host.lower() == PANORAMAX_S3:
+    if syy and syy.startswith('KIELLETTY') and u.scheme == 'https' and host.lower() == PANORAMAX_S3:
         teksti, poikkeus = '', f' POIKKEUS: Panoramax-kuvapalvelin, robots.txt ei auennut ({syy}) (P-261207-17)'
     elif syy: return 1, syy
     ryh, viive = ryhmat(teksti)

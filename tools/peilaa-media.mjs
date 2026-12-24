@@ -135,7 +135,7 @@ function wikimediaKiinni() {
  * Wikimediasta enää mitään; yksittäinen puuttuva tiedosto ei pysäytä.
  */
 function oviVirhe(e) {
-  if (/^KIELLETTY|HTTP (403|429|503)\b|tila ei aukea|yhteysosoite puuttuu/.test(e.message)) wikimediaTauko = e.message.slice(0, 300);
+  if (/^KIELLETTY|robots\.txt ei auennut|HTTP (403|429|503)\b|tila ei aukea|yhteysosoite puuttuu/.test(e.message)) wikimediaTauko = e.message.slice(0, 300);
   return e.message.slice(0, 200);
 }
 

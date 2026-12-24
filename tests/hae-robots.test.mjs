@@ -234,7 +234,7 @@ async function wikimedia(vastaa, koe, yhteys = `${KOEOSOITE}\n`) {   // null = o
   const vali = http.createServer((q, s) => {
     const u = new URL(q.url); auki += 1; enintaan = Math.max(enintaan, auki);
     pyynnot.push({ url: q.url, klo: Date.now(), ua: q.headers['user-agent'] });
-    const v = vastaa(u, q) ?? {};
+    const v = vastaa(u, q, s) ?? {}; if (v.ohita) { auki -= 1; return; }   // koe katkaisi yhteyden itse
     setTimeout(() => {
       auki -= 1; s.statusCode = v.status ?? 200;
       for (const [k, x] of Object.entries(v.otsakkeet ?? {})) s.setHeader(k, x);
@@ -472,4 +472,58 @@ test('403: Wikimedia sulkeutuu yhtenä; robots.txt:n 403, 404 ja Panoramaxin kuv
       assert.equal(luetila(tila)._pysyva, undefined);
     }),
   ]);
+});
+
+// KIELTO, YHTEYSVIRHE JA VIALLINEN OSOITE ERIKSEEN (PT 24.12.2026, KK 19.42). Ei verkkoa: sama ajuri kuin yllä.
+const KATKAISU = { RemoteDisconnected: (q) => q.socket.destroy(), IncompleteRead: (q, s) => { s.writeHead(200, { 'Content-Length': '999' }); s.write('User-agent: *\n'); setTimeout(() => q.socket.destroy(), 50); } };
+
+test('robots.txt: yhteysvirhe on VIRHE, sivulta ei haeta mitään; yksi uusi yritys vasta tauon jälkeen, sitten vain PT avaa', async () => {
+  for (const [laji, katko] of Object.entries(KATKAISU)) {
+    let poikki = true;
+    await wikimedia((u, q, s) => { if (poikki && u.pathname === '/robots.txt') { katko(q, s); return { ohita: true }; } return {}; }, async ({ hae, pyynnot, tila }) => {
+      const r = await hae('https://katko.example/x', { seis: 900 });
+      assert.equal(r.code, 1); assert.match(r.out, new RegExp(`^VIRHE robots\\.txt ei auennut \\(${laji}\\); sivulta ei haettu mitään, yksi uusi yritys`)); assert.ok(!existsSync(r.ulos));
+      const e = await hae('https://katko.example/toinen'); assert.equal(e.code, 1); assert.match(e.out, /^VIRHE robots\.txt ei auennut .*yksi uusi yritys/);
+      assert.deepEqual(pyynnot.map((p) => p.url), ['https://katko.example/robots.txt'], 'ennen taukoa ei pyyntöä');
+      assert.equal((await hae('https://muu.example/x')).code, 1);   // muu palvelin: oma laskuri
+      const t = luetila(tila); assert.equal(t._yhteys['katko.example'].n, 1); t._yhteys['katko.example'].asti = 0; writeFileSync(tila, JSON.stringify(t));
+      const n = pyynnot.length; const k = await hae('https://katko.example/x'); assert.match(k.out, /^VIRHE .*toinen kerta, ei uutta yritystä/); assert.equal(pyynnot.length, n + 1);
+      const l = luetila(tila); l._yhteys['katko.example'].asti = 0; writeFileSync(tila, JSON.stringify(l)); poikki = false;
+      const m = await hae('https://katko.example/x'); assert.equal(m.code, 1); assert.match(m.out, /^VIRHE .*kahdella yrityksellä.*vain PT avaa/); assert.equal(pyynnot.length, n + 1);
+      const a = await hae('--avaa-pysyva-seis', { ulos: 'katko.example', lisa: ['--lupa', 'PT koe'] }); assert.equal(a.code, 0, a.out);
+      assert.equal((await hae('https://katko.example/x')).code, 0); assert.equal(luetila(tila)._yhteys['katko.example'], undefined);
+    });
+  }
+});
+
+test('robots.txt: onnistunut uusi yritys nollaa laskurin; URLError ja aikakatkaisu ovat yhteysvirheitä; kielto ei kirjaudu yhteysvirheeksi', async () => {
+  let poikki = true;
+  await wikimedia((u, q) => { if (poikki && u.pathname === '/robots.txt') { q.socket.destroy(); return { ohita: true }; } return u.hostname === 'kielto.example' ? { status: 403 } : {}; }, async ({ hae, tila }) => {
+    await hae('https://katko.example/x', { seis: 0 }); poikki = false;
+    assert.equal((await hae('https://katko.example/x')).code, 0); assert.deepEqual(luetila(tila)._yhteys, {});
+    assert.match((await hae('https://kielto.example/x')).out, /^KIELLETTY robots\.txt antoi HTTP 403/); assert.deepEqual(luetila(tila)._yhteys, {});
+  });
+  const koe = `import importlib.util, sys, urllib.error
+s = importlib.util.spec_from_file_location('h', ${JSON.stringify(TYO)}); h = importlib.util.module_from_spec(s); s.loader.exec_module(h)
+h.TILA = sys.argv[1]; haut = []
+for i, e in enumerate([urllib.error.URLError(ConnectionRefusedError(61, 'x')), TimeoutError('timed out'), ValueError('muu')]):
+    def pyyda(url, host, viive=0): haut.append(url); raise e
+    h.pyyda = pyyda
+    print(h._aja(f'https://${'p{i}'}.example/x', sys.argv[1] + '.ulos', False, False)[1])
+h.pyyda = lambda url, host, viive=0: (_ for _ in ()).throw(TimeoutError())
+print(h._aja('https://' + h.PANORAMAX_S3 + '/x', sys.argv[1] + '.ulos', False, False)[1]); print(len(haut))`;
+  const rivit = execFileSync('python3', ['-I', '-B', '-c', koe, join(tmp, `yv-${tiloja += 1}.json`)], { encoding: 'utf8' }).trim().split('\n');
+  assert.match(rivit[0], /^VIRHE robots\.txt ei auennut \(URLError: ConnectionRefusedError\)/); assert.match(rivit[1], /^VIRHE robots\.txt ei auennut \(TimeoutError\)/);
+  assert.match(rivit[2], /^KIELLETTY robots\.txt ei auennut \(ValueError\)/); assert.match(rivit[3], /^VIRHE robots\.txt ei auennut/, 'Panoramaxin poikkeus ei koske yhteysvirhettä');
+  assert.equal(rivit[4], '3', 'vain robots.txt:n pyynnöt, ei sivua');
+});
+
+test('viallinen osoite on käyttövirhe (koodi 2) ennen verkkoa', async () => {
+  await wikimedia(() => ({}), async ({ hae, pyynnot, tila }) => {
+    for (const u of ['"https://a.example/x"', "'https://a.example/x'", 'https://a.example/x"', '”https://a.example/x”', ' https://a.example/x', 'a.example/x', 'ftp://a.example/x', 'https://', 'https:///x', 'https://a.example:portti/x', 'https://[a.example/x', 'https://a b.example/x', 'https://a.example/x\ny']) {
+      const r = await hae(u); assert.equal(r.code, 2, `${u}: ${r.out}`); assert.match(r.out, /^VIRHE käyttö: viallinen osoite/, u); assert.ok(!existsSync(r.ulos));
+    }
+    assert.equal(pyynnot.length, 0); assert.ok(!existsSync(tila));
+    for (const u of ["https://a.example/L'Arc_d'Or'", 'https://a.example/Kahvila "Rotonde" 1.jpg', 'https://ä.example/Hôtel']) assert.equal((await hae(u)).code, 0, u);
+  });
 });
