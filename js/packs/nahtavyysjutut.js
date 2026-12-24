@@ -8530,7 +8530,7 @@ export const NAHTAVYYSJUTUT = {
     'Hagia Sofia': {
       aika: '532–537',
       teksti: 'Keisari Justinianus I rakennutti nykyisen Hagia Sofian '
-          + 'uskomattoman nopeasti, vain viidessä vuodessa 532–537. '
+          + 'uskomattoman nopeasti, alle kuudessa vuodessa 532–537. '
           + 'Rakennustöitä johtivat kaksi matemaatikkoa, ja työmaalla '
           + 'saattoi olla yhtä aikaa yli 10 000 työntekijää.'
         + '\n\n'
@@ -8552,9 +8552,9 @@ export const NAHTAVYYSJUTUT = {
       kuvat: [
         {
           tiedosto: 'Hagia Sophia Mars 2013.jpg',
-          lyhyt: 'Keisari Justinianus I rakennutti Hagia Sofian viidessä vuodessa 532–537, kupoli lähes 56 metriä.',
-          selite: 'Keisari Justinianus I rakennutti Hagia Sofian vain '
-            + 'viidessä vuodessa 532–537, ja lähes 56 metriin kohoava '
+          lyhyt: 'Keisari Justinianus I rakennutti Hagia Sofian alle kuudessa vuodessa 532–537, kupoli lähes 56 metriä.',
+          selite: 'Keisari Justinianus I rakennutti Hagia Sofian alle '
+            + 'kuudessa vuodessa 532–537, ja lähes 56 metriin kohoava '
             + 'kupoli teki siitä aikansa suurimman katetun tilan.',
           lahde: 'Arild Vågen, Wikimedia Commons (CC BY-SA 3.0)',
         },
