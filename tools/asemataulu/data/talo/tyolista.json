@@ -2,16 +2,646 @@
  "kysymykset": [],
  "rivit": [
   {
-   "otsikko": "Varjopuolen vaalennus vain nähtävyyksiin: tavalliset talot vanhaan valokaavaan (VS)",
-   "teksti": "Varjopuolen vaalennus vain nähtävyyksiin: tavalliset talot vanhaan valokaavaan",
+   "otsikko": "Tilinvaihto me-tilille 24.12.",
+   "teksti": "Omistaja päätti klo 23.1x vaihtaa tilin heti 97 %:ssa (P-261224-59); roolit jatkavat uudella tilillä luovutuksistaan",
+   "lisa": "Ohje luovutukset/siirtoprompti.md; PT:n luovutus paatoimittaja-20261224-2253.md",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "PT",
+   "jarj": 100,
+   "omistajalle": "Tili vaihdetaan nyt, ja kaikki jatkavat töitään uudella tilillä siitä, mihin jäivät.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798146931883
+  },
+  {
+   "otsikko": "Koneen ja sessioiden säännöt siirtyvät tilinvaihdossa",
+   "teksti": "Omistaja ei tarvitse konetta itse: ajojen määrä vain läpimenon mukaan, ja illan säännöt siirtyvät uudelle tilille",
+   "lisa": "P-261224-58; docs/tilinvaihto.md 0.6, kortti kone-ja-levy, siirtoprompti; PR 8966",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "PT",
+   "jarj": 100,
+   "omistajalle": "Koneen ja töiden säännöt siirtyvät mukana, kun tili vaihtuu",
+   "omistaja_vaihe": "ei aloitettu",
+   "pyynto": "P-261224-58",
+   "ts": 1798143836090,
+   "tilanne": "24.12. 22.2x: Mainissa (PR 8966)",
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Pariisin kierroksella näkyvät rakennukset ilman omaa mallia: lista (SUUNNITTELU)",
+   "teksti": "Lasketaan kameran reitiltä, mitkä tunnetut rakennukset näkyvät eikä niillä ole vielä mallia.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "SUUNNITTELU",
+   "karki": "Kaupungit",
+   "jarj": 100,
+   "omistajalle": "Selvitetään, mitkä Pariisin tunnetut rakennukset kaipaavat vielä mallin",
+   "omistaja_vaihe": "ei aloitettu",
+   "tilanne": "24.12. 21.0x: 24.12. 21.1x: Annettu (PT).",
+   "ts": 1798139250254
+  },
+  {
+   "otsikko": "Rooman Altare della Patria: massat ja katot (NAH-TUILERIES)",
+   "teksti": "Muistomerkki saa mitoiltaan oikean mallin; korkeudet kartta-aineistosta.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "NAH-TUILERIES",
+   "karki": "Kaupungit",
+   "jarj": 100,
+   "omistajalle": "Rooman Altare della Patria saa oikeanmuotoisen mallin",
+   "omistaja_vaihe": "ei aloitettu",
+   "tilanne": "24.12. 21.0x: 24.12. 21.1x: Kohde annettu (PT).",
+   "ts": 1798139250119
+  },
+  {
+   "otsikko": "Lontoon maa oikealle korkeudelle Environment Agencyn laserista (KS)",
+   "teksti": "Kun pelaaja lentää tai kävelee Lontoossa, maa on oikealla korkeudella ja näkymä on mahdollisimman realistinen oikeaan paikkaan verrattuna: kohteet seisovat katujensa ja aukioidensa tasossa eivätkä kummulla tai kuopassa, ranta ja vesi ovat oikeassa korossa toisiinsa nähden, ja kaupungin oikeat korkeuserot näkyvät. Sama työkalu tekee ruudukon mille tahansa kaupungille, jolla on paljaan maan rasterilähde.",
    "lisa": "",
    "edistys": 1,
    "tila": "jonossa",
+   "tekija": "KS",
+   "jarj": 60,
+   "omistajalle": "Lontoon maa oikealle korkeudelle Environment Agencyn laserista",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798139249472
+  },
+  {
+   "otsikko": "Wienin maan korkeus BEV:n paljaan maan mallista (KS)",
+   "teksti": "Kun pelaaja lentää tai kävelee Wienissä, maa on oikealla korkeudella ja näkymä on mahdollisimman realistinen oikeaan paikkaan verrattuna: kohteet seisovat katujensa ja aukioidensa tasossa eivätkä kummulla tai kuopassa, ranta ja vesi ovat oikeassa korossa toisiinsa nähden, ja kaupungin oikeat korkeuserot näkyvät. Sama työkalu tekee ruudukon mille tahansa kaupungille, jolla on paljaan maan rasterilähde.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "KS",
+   "jarj": 60,
+   "omistajalle": "Wienin maan korkeus BEV:n paljaan maan mallista",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798139249605
+  },
+  {
+   "otsikko": "Amsterdamin kanavien ja katujen korot AHN-aineistosta (KS)",
+   "teksti": "Kun pelaaja lentää tai kävelee Amsterdamissa, maa on oikealla korkeudella ja näkymä on mahdollisimman realistinen oikeaan paikkaan verrattuna: kohteet seisovat katujensa ja aukioidensa tasossa eivätkä kummulla tai kuopassa, ranta ja vesi ovat oikeassa korossa toisiinsa nähden, ja kaupungin oikeat korkeuserot näkyvät. Sama työkalu tekee ruudukon mille tahansa kaupungille, jolla on paljaan maan rasterilähde.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "KS",
+   "jarj": 60,
+   "omistajalle": "Amsterdamin kanavien ja katujen korot AHN-aineistosta",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798139249732
+  },
+  {
+   "otsikko": "Rooman maa oikealle korkeudelle rakennusten alla ja Colosseumin kellarin aukko (KS)",
+   "teksti": "Kun pelaaja lentää tai kävelee Roomassa, maa on oikealla korkeudella ja näkymä on mahdollisimman realistinen oikeaan paikkaan verrattuna: Colosseum seisoo aukionsa tasossa eikä kuopassa tai kummulla, sen kellarin käytävät näkyvät areenan lattian aukosta eikä maa täytä niitä, ja Pantheonin, Trevin ja Forumin maa on mitatulla korkeudella. Sama sääntö ja sama data-muoto toimivat missä tahansa kaupungissa.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "odottaa",
+   "tekija": "KS",
+   "jarj": 90,
+   "omistajalle": "Rooman maa oikealle korkeudelle rakennusten alla ja Colosseumin kellarin aukko",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798138048267,
+   "tilanne": "24.12. 20.4x: Odottaa, kunnes Rooma tuodaan uuteen peliin [PT]."
+  },
+  {
+   "otsikko": "Lontoon Globe-teatterin malli: massa ja katto (NAH-TUILERIES)",
+   "teksti": "Globe-teatteri saa mitoiltaan oikean mallin; korkeudet laserista ja kartta-aineistosta.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "odottaa",
+   "tekija": "NAH-TUILERIES",
+   "karki": "Kaupungit",
+   "jarj": 100,
+   "ts": 1798139249984,
+   "tilanne": "24.12. 21.0x: 24.12. 21.1x: Massat ja katto tehty (54c18368f); julkisivut odottavat valokuvalupaa, muunnos ajojonoa.\n\nAiempi: 24.12. 20.3x: Laser (DSM ja DTM, OGL v3, P-261224-54) haussa; massa ja katto työn alla.\n\nAiempi: 24.12. 20.4x: Kansio valmis (nahtavyydet/lontoo-globe). PT antoi luvan laserhakuun (DSM ja DTM, OGL v3, P-261224-54); massa ja katto työn alla.",
+   "omistajalle": "Lontoon Globe-teatterin muoto tehty, julkisivut odottavat valokuvia",
+   "omistaja_vaihe": "kesken",
+   "este": "valokuvalupa ja ajojono"
+  },
+  {
+   "otsikko": "Maalialueen luetut äänet, äänimaisema ja musiikin saumat kuntoon olemassa olevasta … (ÄÄ)",
+   "teksti": "Kun pelaaja kulkee Louvrelta Pont Neufin yli Notre-Damelle, jokainen kertojan ääni kuuluu yhtä voimakkaana ja ehjänä, ja kaupungin äänet ja musiikki jatkuvat ilman kuoppaa, katkoa tai naksahdusta.",
+   "lisa": "",
+   "edistys": 4,
+   "tila": "tehty",
+   "tekija": "ÄÄ",
+   "jarj": 0,
+   "omistajalle": "Maalialueen luetut äänet, äänimaisema ja musiikin saumat kuntoon olemassa olevasta aineistosta",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798139863300,
+   "tilanne": "24.12. 21.1x: 21 luentaa äänitetty (1 370 kr = 0,08 %), muu kansio palautettu; avoinna Pont Saint-Louis (SK:n teksti) ja M4:n laituri/tori; PALAUTUS.md\n\nAiempi: 24.12. 21.0x: Luennat (22) odottavat LUKIJAN läpilukua: luennat/TEKSTIT-LUKIJALLE.md; muu kansio palautettu 24.12. (PALAUTUS.md)",
+   "este": "Luennat (22) odottavat LUKIJAN läpilukua: luennat/TEKSTIT-LUKIJALLE.md; muu kansio palautettu 24.12. (PALAUTUS.md)"
+  },
+  {
+   "otsikko": "Pariisin rakennusten puuttuvat nimet ja tekstit",
+   "teksti": "Mallikohteet, joilla ei ole kohderiviä tai tekstiä: ensin Préfecture de police ja Châtelet'n teatterit. Kansio 20261224-pariisin-mallikohteiden-puuttuvat-kohderivit-sk",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "SK",
+   "jarj": 0,
+   "omistajalle": "Pariisin rakennusten puuttuvat nimet ja tekstit",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798135007695
+  },
+  {
+   "otsikko": "Maa ei nouse nähtävyyksien askelmien ja kivijalan kansien yli (KS3)",
+   "teksti": "Maalialueen (Louvre – Pont Neuf – Notre-Dame) nähtävyyksien askelmat ja kivijalan kannet näkyvät kokonaan maan päällä, samalla yleisellä säännöllä koko Pariisissa (maali kohta 3: ehjät).",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "KS3",
+   "jarj": 0,
+   "omistajalle": "Maa ei nouse nähtävyyksien askelmien ja kivijalan kansien yli",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798134485473
+  },
+  {
+   "otsikko": "Ihmiset kaduille seuraavaan versioon",
+   "teksti": "P-261224-57: omistaja katsoo ensin uuden version sujuvuuden; sitten ihmiset päälle, yksi elävä osa kerrallaan, nopeus iPadilla ennen ja jälkeen (ElavatOsat.swift)",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "odottaa",
+   "tekija": "JU",
+   "jarj": 100,
+   "omistajalle": "Ihmiset kaduille seuraavaan versioon, kun olet katsonut uuden",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798132302813
+  },
+  {
+   "otsikko": "Linkki ennen tilinvaihtoa",
+   "teksti": "P-261224-55: JU tekee mainista heti, ihmiset, autot ja veneet pois",
+   "lisa": "",
+   "edistys": 4,
+   "tila": "tehty",
+   "tekija": "JU",
+   "jarj": 0,
+   "omistajalle": "Uusi asennettava versio ennen tilin vaihtoa",
+   "omistaja_vaihe": "valmis",
+   "ts": 1798133951711,
+   "tilanne": "24.12. 19.3x: Linkki 0.482 julkaistu 24.12. klo 19.38, main c7901027b (JU)",
+   "omistaja_versio": "0.482"
+  },
+  {
+   "otsikko": "Asennettava uusi versio ennen tilinvaihtoa",
+   "teksti": "Uusi versio asennussivulle mainista ennen tilinvaihtoa (JU). Ihmiset, autot ja veneet pois päältä.",
+   "lisa": "Omistaja 24.12. klo 19.05, P-261224-55: 'Kyllä, ennen vaihtoa'. Main c7901027b, koekäännös ajossa, versiorivit Johtajalla.",
+   "edistys": 4,
+   "tila": "tehty",
+   "tekija": "JU",
+   "jarj": 100,
+   "omistajalle": "Uusi versio asennussivulle ennen tilinvaihtoa.",
+   "omistaja_vaihe": "valmis",
+   "ts": 1798133951971,
+   "tilanne": "24.12. 19.3x: Linkki 0.482 julkaistu 24.12. klo 19.38, main c7901027b (JU)",
+   "omistaja_versio": "0.482"
+  },
+  {
+   "otsikko": "OGL v3 -aineistolla pysyvä latauslupa",
+   "teksti": "Lupa kortissa lisenssit-ja-lataukset [P-261224-54, PR 8957]",
+   "lisa": "Banqueting Housen laserruutu: KIRJURI-HALLSTATT",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "PT",
+   "jarj": 100,
+   "omistajalle": "Britannian viranomaisten avointa aineistoa saa ladata peliin",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798131876980,
+   "tilanne": "24.12. 19.0x: Kirjattu korttiin, ruudun haku annettu tekijälle",
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Lampien rannat ilman kaistaleita ja vesiporrasta (KS3)",
+   "teksti": "Pariisin lampien rannoissa ei ole maan loveja vedessä eikä saman lammen sisällä vedenpinnan porrasta.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "KS3",
+   "jarj": 0,
+   "omistajalle": "Lampien rannat ilman kaistaleita ja vesiporrasta",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798131303026
+  },
+  {
+   "otsikko": "Matkapäiväkirja vuosilta 1873–1875",
+   "teksti": "Pelin kuvauksen kohta 2 ja README sekä kortit tekstit-ja-kieli 1, linssit 12 ja isoisa-ja-tarina 17.",
+   "lisa": "Omistaja 24.12.2026 klo 18.29 CHATin kortilla: 'Kyllä, 1873–1875 (suositus)'. PR ravelius/Matkakirja#8954.",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "PT",
+   "jarj": 100,
+   "omistajalle": "Pelin kuvaus: matkapäiväkirja vuosilta 1873–1875",
+   "omistaja_vaihe": "ei aloitettu",
+   "tilanne": "24.12. 18.3x: PR 8954 yhdistetty mainiin 24.12. klo 18.33\n\nAiempi: 24.12. 18.3x: PR auki, odottaa tarkistuksia",
+   "pyynto": "P-261224-53",
+   "ts": 1798129946165,
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Isoisän matka 1873–1875: A0 + A2 -yleistekstit (SK)",
+   "teksti": "Pelaaja näkee yleisteksteissä, että isoisän matka ja päiväkirja kattavat vuodet 1873–1875, ei pelkkää vuotta 1873.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "SK",
+   "jarj": 0,
+   "omistajalle": "Isoisän matka 1873–1875: + -yleistekstit",
+   "omistaja_vaihe": "kesken",
+   "ts": 1798131944476,
+   "tilanne": "24.12. 19.0x: PALAUTUS OK sk (sha 01812d6e0): LUKIJAn puhelinasettelu korjattu; Tarkastajan jonossa\n\nAiempi: 24.12. 19.0x: PALAUTUS OK sk (sha 7736bac29): työhuoneen Reittipulman vuodet korjattu; Tarkastajan jonossa, LUKIJAlle ilmoitettu\n\nAiempi: 24.12. 18.4x: PALAUTUS OK sk (sha 7f66a6a64, 20261224-isoisan-matka-1873-1875-tekstit-sk)\n\nAiempi: 24.12. 18.3x: TARKASTUS b428237d4 KORJATTAVA: rivi auki\n\nAiempi: 24.12. 18.2x: PALAUTUS OK sk (sha b428237d4, 20261224-isoisan-matka-1873-1875-tekstit-sk)\n\nAiempi: 24.12. 18.2x: palautus hylätty (uk)\n\nAiempi: 24.12. 18.2x: palautus hylätty (lahdeteksti)\n\nAiempi: 24.12. 18.2x: palautus hylätty (pelissa)\n\nAiempi: 24.12. 18.2x: palautus hylätty (kirjasto)",
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Laiturien takamuurit mitattuun paikkaan",
+   "teksti": "1. vaihe: maalialueen pisimmät yli 2 m:n jaksot (Carrousel–Sully, saaret). Sitten loput 6,7 km, jos ero näkyy iPad-nipussa.",
+   "lisa": "KK 24.12.2026 klo 18.25. NS:n laiturileikkauksen ja erän 0b jälkeen; ei omaa kansiota. P-261220-13 koski vain vesirajan muuria. Tiedosto ks-tyo/rantamuurit/PAATETTAVA-takamuurit.md",
+   "edistys": 1,
+   "tila": "odottaa",
+   "tekija": "KS",
+   "jarj": 100,
+   "omistajalle": "Seinen laiturien takamuurit siirretään mitattuun paikkaan",
+   "omistaja_vaihe": "ei aloitettu",
+   "tilanne": "24.12. 18.2x: Odottaa NS:n laiturileikkausta ja erää 0b",
+   "ts": 1798129401974
+  },
+  {
+   "otsikko": "Kadonneet: purun sana sammuttaa hologrammin ja nykyinen rakennus palaa (PK)",
+   "teksti": "Kun kertoja sanoo rakennuksen puretuksi, hologrammi sammuu ja nykyinen paikka palaa näkyviin noston loppuun asti.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "PK",
+   "jarj": -65,
+   "omistajalle": "Kadonneet: purun sana sammuttaa hologrammin ja nykyinen rakennus palaa",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798129361156
+  },
+  {
+   "otsikko": "Nähtävyyksien varjot tarkoiksi valmiiksi laskettuina, Louvre ensin (LAV)",
+   "teksti": "Omistaja 24.12. klo 18.14: listojen, pylväiden, kaarien ja ikkunasyvennysten varjot lasketaan Macilla valmiiksi. Ensin valitaan laskentatapa.",
+   "lisa": "P-261224-52",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "LAV",
+   "jarj": 100,
+   "omistajalle": "Nähtävyyksien pienetkin varjot näkyvät kaikilla laitteilla, Louvre ensin.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798129057247
+  },
+  {
+   "otsikko": "Petit Palais'n täydennetty kaukomalli ja entinen Mairie du 1er uutena mallina peliin (JU) … (JU)",
+   "teksti": "Petit Palais näyttää kaukaa ehjältä, ja entinen Mairie du 1er seisoo Place du Louvrella tarkkana mallina ilman vanhaa taloa sen paikalla.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "JU",
+   "jarj": -23,
+   "omistajalle": "Petit Palais'n täydennetty kaukomalli ja entinen Mairie du 1er uutena mallina peliin",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798133951579
+  },
+  {
+   "otsikko": "Louvren uudet muodot ja uusi kiven ja katon väri peliin",
+   "teksti": "Omistaja 24.12. klo 17.51: \"Uusi väri peliin (suositus)\" [P-261224-50]. Uusi kiven, liuskeen ja sinkin väri junaan uusien muotojen kanssa.",
+   "lisa": "LAV vie, JU junaan; ehto: tiivistetestit vihreät",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "LAV",
+   "jarj": 100,
+   "tilanne": "24.12. 17.5x: LAV: Louvren omat testit vihreät, mutta pintasääntö muuttaa 200 siltaa kultaisesta; korjaa sillat ensin, sitten juna\n\nAiempi: 24.12. 17.5x: Viety LAV:lle ja JU:lle 17.5x",
+   "ts": 1798127616123
+  },
+  {
+   "otsikko": "Neljän kaupungin paikkaäänet valmiiksi leikattuina (ÄÄ)",
+   "teksti": "Neljän kaupungin paikkaäänet valmiiksi leikattuina",
+   "lisa": "",
+   "edistys": 4,
+   "tila": "tehty",
+   "tekija": "ÄÄ",
+   "jarj": 0,
+   "omistajalle": "Neljän kaupungin paikkaäänet valmiiksi leikattuina",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798135717886,
+   "tilanne": "24.12. 20.0x: Palautettu 24.12. klo 19.45: 4 kaupunkia, 77 paikkaa, ei kuunneltu, 13 koordinaattia tyhjänä; PALAUTUS.md tehtäväkansiossa"
+  },
+  {
+   "otsikko": "Laajat kuvasarjat pois ennen palautusta",
+   "teksti": "Tekijä ajaa vain muunnoksen, käännöksen, testit ja viennin; ulkoasu ja liike katsotaan julkaisun jälkeen yhtenä nippuna iPadilla",
+   "lisa": "Jonon karsinta: suunnitelmat/20261224-jonon-karsinta.md",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "JU",
+   "jarj": 100,
+   "omistajalle": "Kuvasarjat pois ennen palautusta, ulkoasu katsotaan iPadilla",
+   "omistaja_vaihe": "ei aloitettu",
+   "tilanne": "24.12. 17.2x: Käskyt lähetetty 17.3x; portti ja iPad-lista JU:lla",
+   "pyynto": "P-261224-49",
+   "ts": 1798125946563
+  },
+  {
+   "otsikko": "Maan merkkien latauksen muistihuippu pienemmäksi, sama kuva (JU)",
+   "teksti": "Pelaaja näkee saman kartan; kaupungin lataus tarvitsee vähemmän muistia, joten M1-iPadilla on enemmän varaa.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "JU",
+   "jarj": -21,
+   "omistajalle": "Maan merkkien latauksen muistihuippu pienemmäksi, sama kuva",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798124698865
+  },
+  {
+   "otsikko": "Tuileries'n puisto uusina malleina peliin (JU) · JU 24.12.2026 (JU)",
+   "teksti": "Tuileries'n puistossa näkyvät uudet terassit, portaat, muurit, kaiteet, altaat, aidat ja patsaat, ja kulkija kävelee niiden päällä eikä niiden läpi.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "JU",
+   "jarj": -20,
+   "omistajalle": "Tuileries'n puisto uusina malleina peliin · 24.12.2026",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798123024125
+  },
+  {
+   "otsikko": "Perusmaan tarkempi korkeusruudukko: rantojen ja kanavien kadut oikeaan korkeuteen (NS)",
+   "teksti": "Rantojen ja kanavien kadut ja luiskat liittyvät maahan oikeassa korkeudessa: perusmaan 10 metrin ruudukko tarkennetaan. Vasta maalin jälkeen.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "myöhemmin",
+   "tekija": "NS",
+   "jarj": 100,
+   "omistajalle": "Rantojen ja kanavien kadut liittyvät maahan tarkemmin",
+   "omistaja_vaihe": "ei aloitettu",
+   "tilanne": "24.12. 16.2x: KK:N PÄÄTÖS 24.12. 16.27: oma työ vasta maalin jälkeen. Pohja: /Users/Shared/Claude/ns-tyo/luiskat-j/m9-saannot/TULOS.md (päät 102 → 77, +702 kt; vaikuttaa veteen, taloihin ja kansiin, vaatii palvelinviennin)",
+   "ts": 1798122499312
+  },
+  {
+   "otsikko": "Notre-Dame, pappila ja Hôtel de Ville uusina malleina peliin (JU) · JU 24.12.2026 (JU)",
+   "teksti": "Notre-Dame, sen pappila ja Hôtel de Ville näkyvät pelissä uusina tarkkoina malleina, eikä niiden kohdalla ole vanhaa mallia tai taloa.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "JU",
+   "jarj": -19,
+   "omistajalle": "Notre-Dame, pappila ja Hôtel de Ville uusina malleina peliin · 24.12.2026",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798144000997,
+   "tilanne": "24.12. 22.2x: PALAUTUS OK ju (sha 590262ff8, 20261224-notre-dame-ja-hotel-de-ville-peliin-ju)",
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Tehosteet uusimmille laitteille: valo, syvyys, kiilto, viimeistely (VS)",
+   "teksti": "Neljä pakettia tasoille 3–4, tasot 1–2 ennallaan: ensin valo, sitten syvyys, kiilto ja viimeistely. Joka paketista omistajalle kuvaparit Ilman | Kanssa kuudesta paikasta ennen peliä.",
+   "lisa": "P-261224-47 (omistaja 24.12. klo 15.46), -43, -45. Suunnitelma scratchpad/keskustelukanava/suunnitelmat/20261224-tehosteet-valo-ja-syvyys.md. Kansio SUUNNITTELULLA 24.12. klo 15.5x; VS teho MAX kansion annon jälkeen. Mittaus M1-iPad Pro 13:lla arviona, iPad Pro 11:tä ei käytetä. Hinta ms ennen ja jälkeen optimoinnin joka pakettiin.",
+   "edistys": 1,
+   "tila": "odottaa",
+   "tekija": "VS",
+   "jarj": -38,
+   "omistajalle": "Uusimmilla laitteilla kuva saa kirkkaan valon, syvyyttä, kiiltoa ja pehmeät reunat",
+   "omistaja_vaihe": "kesken",
+   "pyynto": "P-261224-47",
+   "ts": 1798142351760,
+   "tilanne": "24.12. 18.1x: Omistaja 24.12. klo 18.14: syvyysvaiheen valmiiksi laskettava osa tulee kaikille laitteille, jos peli pysyy sujuvana M1-iPadilla. Pelin aikana laskettava osa jää uusimmille. Valo tehdään ensin."
+  },
+  {
+   "otsikko": "Kaupunkikierroksen pysähdykset metrolinjana reunaan",
+   "teksti": "Kuten vanhassa pelissä: napautus lentää kohteeseen, Edellinen ja Seuraava tauolla (omistaja 24.12.).",
+   "lisa": "P-261224-44; PK, Eiffelin kameran jälkeen",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "PK",
+   "jarj": -66,
+   "omistajalle": "Kierroksen pysähdykset näkyvät reunassa metrolinjana, ja napauttamalla pääsee suoraan kohteeseen.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798129360761
+  },
+  {
+   "otsikko": "Uuden pelin pienet viat nippuna 3 (NUI): suurennoksen terävä kuva, nopan äänet ja … (NUI)",
+   "teksti": "Noston suurennos näkyy terävänä ja noppa kuuluu kuten vanhassa pelissä; Pariisin portaiden jäännösvian syy on korjattu (otsikko; pienet-viat.md ## NUI).",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "NUI",
+   "jarj": -45,
+   "omistajalle": "Uuden pelin pienet viat nippuna 3: suurennoksen terävä kuva, nopan äänet ja",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798127501560
+  },
+  {
+   "otsikko": "Seinen laitureilla puurivit vain siellä, missä aineistossa on puita (KS)",
+   "teksti": "Pelaaja näkee laitureilla puut oikeilla paikoilla, eikä rivejä paikoissa, joissa puita ei ole.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "KS",
+   "jarj": -12,
+   "omistajalle": "Seinen laitureilla puurivit vain siellä, missä aineistossa on puita",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798118861838
+  },
+  {
+   "otsikko": "Nostojen kamera-ajot yhtenä pitkänä otoksena: yhteinen ratasääntö ja ratatyökalu, Eiffel … (PK)",
+   "teksti": "mahdollisimman realistinen näkymä oikeaan paikkaan verrattuna. Pelaaja napauttaa Eiffel-tornia ja näkee koko kertojan ajan yhden pitkän otoksen kuin elokuvassa: kamera tulee matalalta Seinen yli, lentää jalkojen välistä tornin alle juuri kun kertoja puhuu vanhasta kentästä ja torni haihtuu sen ympäriltä, vetäytyy tyhjälle kentälle, kiertää ja nousee tornin rakentuessa tasanteiden ohi huipulle, käy huipun yli ja laskeutuu laajassa kaaressa puistoon ensimmäisen kerroksen nimien eteen. Kamera ei kertaakaan käänny takaisin eikä palaa samaa reittiä; vauhti, korkeus, etäisyys ja kuvakulma vaihtuvat tarinan tahdissa ilman nykäyksiä. Sama sääntö ja työkalu antavat myöhemmin jokaiselle nostolle oman kuvausidean.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "PK",
+   "jarj": -64,
+   "omistajalle": "Nostojen kamera-ajot yhtenä pitkänä otoksena: yhteinen ratasääntö ja ratatyökalu, Eiffel ensin malliksi",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798121535849
+  },
+  {
+   "otsikko": "Tuulikukko-pulma Pariisiin",
+   "teksti": "Vanhan pelin tuulikukkopulma uuteen peliin.",
+   "lisa": "KK 24.12. 15.18: ei nyt, ei kuulu maaliin; aarretehtävä on toistaiseksi tietovisa (kortti aarteet 3)",
+   "edistys": 1,
+   "tila": "odottaa",
+   "tekija": "PK",
+   "jarj": 100,
+   "ts": 1798118287183
+  },
+  {
+   "otsikko": "Pelipäiväputki: raha peräkkäisistä pelipäivistä",
+   "teksti": "Kolmesta peräkkäisestä pelipäivästä saa rahapalkinnon, pidemmästä putkesta isomman.",
+   "lisa": "Kortti talous-ja-pisteet 10 [R-2.192]; KK 24.12. 15.18: maalitöiden jälkeen",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "PK",
+   "jarj": 100,
+   "ts": 1798118287064
+  },
+  {
+   "otsikko": "Maanjaon patchin otsakkeesta koneen antama osoite pois (JU)",
+   "teksti": "Pelaaja ei näe mitään; koodivarastossa ei ole koneen muodostamaa sähköpostiosoitetta patchin otsakkeessa.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "JU",
+   "jarj": -15,
+   "omistajalle": "Maanjaon patchin otsakkeesta koneen antama osoite pois",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798117510017,
+   "tilanne": "24.12. 15.0x: PALAUTUS OK ju (sha d48ca181b, 20261224-maanjaon-patchin-otsakkeesta-koneen-osoite-pois-ju)",
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Hôtel-Dieu uutena mallina peliin (JU) · JU 24.12.2026 (JU)",
+   "teksti": "Notre-Damen aukion pohjoisreunalla seisoo Hôtel-Dieu omana mallinaan, eikä sen paikalla ole enää vanhoja taloja.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "JU",
+   "jarj": 0,
+   "omistajalle": "Hôtel-Dieu uutena mallina peliin · 24.12.2026",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798117510017
+  },
+  {
+   "otsikko": "Ajojono: raja ei vuoda, lähdesäännöt yksi kerrallaan ja rantaehdon tulos uudelleen … (JU)",
+   "teksti": "Pelaaja ei näe mitään; koneella on ajossa enintään rajan verran raskaita ajoja, eikä puuvienti odota turhaan jonossa.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "JU",
+   "jarj": -15,
+   "omistajalle": "Ajojono: raja ei vuoda, lähdesäännöt yksi kerrallaan ja rantaehdon tulos uudelleen samoilla",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798134453340,
+   "tilanne": "24.12. 19.4x: PALAUTUS OK ju (sha 79df0a998, 20261224-ajojonon-raja-ei-vuoda-ja-rantaehdon-uudelleenkaytto-ju)",
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Johtajan etäohjaus aina päällä",
+   "teksti": "Johtajan etäohjaus on aina päällä; pois vain tyhjennyksen ajaksi. PT tarkistaa jokaisen nollauksen jälkeen.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "PT",
+   "jarj": 100,
+   "tilanne": "24.12. 14.1x: Kortti päivitetty (PR 8922); PT tarkistaa jokaisen Johtajan nollauksen jälkeen\n\nAiempi: 24.12. 14.1x: Päällä klo 14.17; kortti nollaus-ja-luovutus päivitetään",
+   "pyynto": "P-261224-38",
+   "ts": 1798114734709,
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Nähtävyysmallit tulevat ja palaavat kuvaan näkyvän koon mukaan, eikä yksikään jää pois … (LAV)",
+   "teksti": "Pelaaja näkee jokaisen lähellä olevan nähtävyyden, ja kauas jäänyt malli palaa, kun hän tulee takaisin.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "työn alla",
+   "tekija": "LAV",
+   "jarj": -23,
+   "omistajalle": "Nähtävyysmallit tulevat ja palaavat kuvaan näkyvän koon mukaan, eikä yksikään jää pois",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798129209404
+  },
+  {
+   "otsikko": "Mallien muistikatto 96 → 300 Mt (VS)",
+   "teksti": "Mallien muistikatto 96 → 300 Mt",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "VS",
+   "jarj": -36,
+   "omistajalle": "Mallien muistikatto 96 300 Mt",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798137778317,
+   "tilanne": "24.12. 20.4x: Mainissa cc0e80741 24.12. klo 14.07.",
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Pariisin puuttuvat puut kaupungin rekisteristä",
+   "teksti": "Johtajan päätös 24.12. n. 13.4x: koko kaupunki heti (69 895 puuta), mittaus heti perään.",
+   "lisa": "Tekijä NS2; Vert-Galantin 24 puuta samaan tiedostoon; vienti, kun kuvaparit ovat valmiit.",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "NS",
+   "jarj": 100,
+   "omistajalle": "Pariisiin tulee kymmeniätuhansia puuttuvia puita",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798112039635
+  },
+  {
+   "otsikko": "Notre-Dame ja Hôtel-Dieu peliin, mallikatto 128 Mt",
+   "teksti": "Johtajan päätös 24.12. n. 13.4x: vienti heti, katto 96 → 128 Mt, iPad-mittaus heti perään (S-01).",
+   "lisa": "Notre-Dame ed63fb60 (ehto: alapintojen laskenta puhdas), Hôtel-Dieu e6ae5aba; varoitus tai kaatuminen → katto takaisin.",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "JU",
+   "jarj": 100,
+   "omistajalle": "Uusi Notre-Dame ja Hôtel-Dieu tulevat peliin",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798112039508
+  },
+  {
+   "otsikko": "Uusi tili jatkaa täyttä käyttöä 25.12. loppuun",
+   "teksti": "Omistaja 24.12. klo 13.25 (P-261224-37): ohjeet lisäsessioiden käytöstä myös tilinvaihto-ohjeeseen; ajot optimoitu niin, ettei koneesta tule jarrua.",
+   "lisa": "docs/tilinvaihto.md 0.6, PR 8918 (PT); kortti tilit-ja-kiintio. Lisäsessiot irrotetaan Johtajan alta (Johtaja, 1/19).",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "PT",
+   "jarj": 100,
+   "omistajalle": "Seuraava tili jatkaa lisäsessioita ja täyttä käyttöä, eikä kone jää jarruksi",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798111672188,
+   "tilanne": "24.12. 13.2x: PT 24.12.: 0.6 mainissa (PR 8918), kortti tilit-ja-kiintio (PR 8919)",
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Ajot optimoitu: kone täyteen, mutta ei jarruksi (JU, PT)",
+   "teksti": "Omistaja 24.12. klo 12.55 (P-261224-33): \"Katsokaa että ajot optimoitu\"; kortti 12.56: \"Maksimi käyttö mutta optimointi jotta koneesta ei tule jarru\". JU säätää ajorajaa 2–4 koneen vapaan tehon mukaan, roolit kokoavat ajot eriksi, ajojonon nopeutus alkaa heti linkin jälkeen.",
+   "lisa": "",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "JU",
+   "jarj": 100,
+   "omistajalle": "Koneen ajot järjestetään niin, että kone on täysillä mutta ei jarruta.",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798109932617
+  },
+  {
+   "otsikko": "Äänitaulujen haku uusitaan virheen jälkeen, musiikki ja luennat erikseen (musiikin V2) (LAV)",
+   "teksti": "Pariisin musiikki ja luennat tulevat peliin myös silloin, kun äänitaulun ensimmäinen haku epäonnistuu, ilman sovelluksen uudelleenkäynnistystä.",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
+   "tekija": "LAV",
+   "jarj": -22,
+   "omistajalle": "Äänitaulujen haku uusitaan virheen jälkeen, musiikki ja luennat erikseen",
+   "omistaja_vaihe": "ei aloitettu",
+   "ts": 1798110434994,
+   "tilanne": "24.12. 13.0x: PALAUTUS OK lav (sha 23eedfb46, 20261224-aanitaulujen-haku-uusitaan-musiikin-v2-lav)",
+   "valmistui": "24.12."
+  },
+  {
+   "otsikko": "Täysi tahti: kaikki sessiot käyntiin 24.12. (PT)",
+   "teksti": "Omistaja 24.12. klo 12.50: ajetaan täysillä",
+   "lisa": "Roolit hereillä; 20 nähtävyys-, pala- ja kirjurisession avaus estyi etäyhteyden takia, avausviestit luovutukset/avattavat-sessiot-20261224.md",
+   "edistys": 1,
+   "tila": "jonossa",
+   "tekija": "PT",
+   "jarj": 100,
+   "omistajalle": "Kaikki työt käyntiin täydellä tahdilla",
+   "omistaja_vaihe": "kesken",
+   "ts": 1798110851937,
+   "tilanne": "24.12. 13.1x: Omistajan päätös 24.12. klo 13.12: \"avA kaikki sessiot\". Johtaja avaa 20 NAH-, PALA- ja KIRJURI-sessiota sekä KS3:n ja NS2:n; PT luovuttaa apulaisten työt niille. PT:n kontekstiraja tämän kerran 400 k (omistaja 13.11).\n\nAiempi: 24.12. 13.1x: Omistajan päätös 24.12. klo 13.07 (P-261224-35): mahdollisimman paljon sessioita ja apulaisia, jotta token-kiintiöt käytetään huomisiltaan mennessä. Jokainen rooli ajaa vähintään 3 apulaista rinnan ajoa vaatimattomissa töissä. SUUNNITTELU tekee Amsterdamin, Wienin, Rooman ja Lontoon nähtävyyksien kansiot, SK tekstit. Ajot vain jonosta. 99 %:ssa seis.\n\nAiempi: 24.12. 13.1x: P-261224-34: KS-2, Nähtävyysrakentaja ja kolme LUKIJAA käynnissä, viisi apulaista työssä. KS3 ja NS2 avataan, kun omistaja on koneella. Teho xhigh kaikilla tekijöillä, JU high, 25.12. loppuun. Linkki 0.472 ulkona 13.04.\n\nAiempi: 24.12. 13.0x: Omistajan päätös 24.12. klo 13.04 (P-261224-34): lisäsessioiden sulkusääntö pois kokonaan. KS-2 ja kolme LUKIJAA käynnissä; KS3, NS2 ja Nähtävyysrakentaja odottavat avaamista koneella, työt PT:n apulaisilla. Tekijöiden teho xhigh ja JU high 25.12. loppuun.\n\nAiempi: 24.12. 12.5x: Omistajan päätös 24.12. klo 12.55 (P-261224-32): jatketaan 99 %:iin samalla tilillä, omistaja nollaa kiintiön itse. Ei lopetusta 96 %:ssa; 97 %:ssa ennakkotieto, 99 %:ssa kaikki seis ja työ jatkuu nollauksen jälkeen samoissa sessioissa. Kolme apulaista käynnissä."
+  },
+  {
+   "otsikko": "Varjopuolen vaalennus vain nähtävyyksiin: tavalliset talot vanhaan valokaavaan (VS)",
+   "teksti": "Varjopuolen vaalennus vain nähtävyyksiin: tavalliset talot vanhaan valokaavaan",
+   "lisa": "",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "VS",
    "jarj": -36,
    "omistajalle": "Varjopuolen vaalennus vain nähtävyyksiin: tavalliset talot vanhaan valokaavaan",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798105551890
+   "ts": 1798109078172,
+   "tilanne": "24.12. 12.4x: PALAUTUS OK vs (sha 177c09f98, 20261224-varjopuolen-vaalennus-vain-nahtavyyksiin-vs); M3 vihreä portissa 12.43, main 54fffd277",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Kuvat pelin malleista tyylikortteihin ja tyylivisaan mallikatselimella (rakennustyylit T3) (JU)",
@@ -30,13 +660,15 @@
    "otsikko": "Tyylikorttien lähteet: kahdeksan tyylikauden vuodet, tuntomerkit, termit ja … (SK)",
    "teksti": "Kun SUUNNITTELU kirjoittaa tyylikortit ja visakysymykset, jokaisella vuodella, tuntomerkillä, termillä ja esimerkkirakennuksen kaudella on kaksi itsenäistä lähdettä, ja jokainen epävarma kohta on ratkaistu tai nimetty syineen.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "SK",
-   "jarj": -4,
+   "jarj": 0,
    "omistajalle": "Tyylikorttien lähteet: kahdeksan tyylikauden vuodet, tuntomerkit, termit ja esimerkkikohteet",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798103928426
+   "omistaja_vaihe": "kesken",
+   "ts": 1798121640217,
+   "tilanne": "24.12. 16.1x: PALAUTUS OK sk (sha 2c6a19d0d, 20261224-tyylikorttien-lahteet-kahdeksan-tyylikauden-vuodet-tuntomerkit-termit-ja-esimerkkikohteet-rakennustyylit-t2-sk)\n\nAiempi: 24.12. 15.5x: TARKASTUS 52fe57894 KORJATTAVA: rivi auki\n\nAiempi: 24.12. 15.1x: PALAUTUS OK sk (sha 409697d72, 20261224-tyylikorttien-lahteet-kahdeksan-tyylikauden-vuodet-tuntomerkit-termit-ja-esimerkkikohteet-rakennustyylit-t2-sk)",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Tutki rakennusta: yhden mallin katselin ilman kaupunkia, pyöritys, lähennys ja kallistus … (NUI)",
@@ -94,14 +726,14 @@
    "otsikko": "Pariisin asiakorjaukset, rivit 11–18: kierroksen äänet peliin (ÄÄ)",
    "teksti": "Pariisin asiakorjaukset, rivit 11–18: kierroksen äänet peliin",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 4,
+   "tila": "tehty",
    "tekija": "ÄÄ",
    "jarj": -2,
    "omistajalle": "Pariisin korjatut tekstit ja neljä yhtenäistettyä nimeä äänitetään samalla kertaa.",
    "omistaja_vaihe": "kesken",
-   "ts": 1798103485996,
-   "tilanne": "24.12. 11.1x: 24.12. 11.1x: omistaja hyväksyi klo 11.10 kaikki 22 luentaa peliin (P-261224-27). JU ottaa c18d4010c:n palautukseen ja junaan; klo 14 linkkiin vain, jos ei viivästytä.\n\nAiempi: 24.12. 11.0x: P-261224-24 (24.12. klo 10.59): neljän nimen yhtenäistys (3 005 merkkiä) samaan istuntoon 18 oton kanssa. ÄÄ äänittää."
+   "ts": 1798123731100,
+   "tilanne": "24.12. 16.4x: ÄÄ:n osuus valmis: äänet paketissa v39, omistaja hyväksyi 11.10 (P-261224-27). Ei vielä Swift-mainissa: 89cbe404d odottaa JU:n palautusta.\n\nAiempi: 24.12. 11.1x: 24.12. 11.1x: omistaja hyväksyi klo 11.10 kaikki 22 luentaa peliin (P-261224-27). JU ottaa c18d4010c:n palautukseen ja junaan; klo 14 linkkiin vain, jos ei viivästytä.\n\nAiempi: 24.12. 11.0x: P-261224-24 (24.12. klo 10.59): neljän nimen yhtenäistys (3 005 merkkiä) samaan istuntoon 18 oton kanssa. ÄÄ äänittää."
   },
   {
    "otsikko": "Talojen varjopuolen vaalennus pysyy",
@@ -121,13 +753,15 @@
    "otsikko": "iPadin kaksi lukkoa: uuden ja vanhan pelin laiteajot estävät toisensa, asennus vain … (JU)",
    "teksti": "Pelaaja ei näe mitään; kaksi ajoa ei asenna iPadille yhtä aikaa.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "JU",
    "jarj": -15,
    "omistajalle": "IPadin kaksi lukkoa: uuden ja vanhan pelin laiteajot estävät toisensa, asennus vain",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798102284083
+   "ts": 1798112355366,
+   "tilanne": "24.12. 13.3x: PALAUTUS OK ju (sha 42ca30bba, 20261224-ipadin-kaksi-lukkoa-estavat-toisensa-ju)",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Orsayn museo, Institut de France ja Grand Châtelet uusina malleina peliin klo 14 linkkiin … (JU)",
@@ -147,13 +781,15 @@
    "otsikko": "Pariisin asiakorjaukset, erä 1: uudet äänet ja tekstit peliin (ÄÄ)",
    "teksti": "Pariisin asiakorjaukset, erä 1: uudet äänet ja tekstit peliin",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "ÄÄ",
    "jarj": -3,
    "omistajalle": "Pariisin asiakorjaukset, erä 1: uudet äänet ja tekstit peliin",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798102770782
+   "ts": 1798137692994,
+   "tilanne": "24.12. 20.4x: PALAUTUS OK aa (sha 89cbe404d, 20261224-pariisin-asiakorjaukset-aanet-ja-tekstit-aa)\n\nAiempi: 24.12. 16.4x: ÄÄ:n osuus valmis: rivit 1–18 ja 4 nimeä (22 ottoa), paketit v39 ja v40 palvelimella. Koodi 89cbe404d odottaa JU:n palautusta.",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Ikkunoiden kiilto, lasiheijastukset ja veden välke siltojen alle koko kaupunkiin",
@@ -179,13 +815,15 @@
    "otsikko": "Ajojono: etusija vain junan portille tai KK:n merkinnällä, muu ohitus hylätään ja … (JU)",
    "teksti": "Pelaaja ei näe mitään; koneen ajojonossa kukaan ei ohita muita ilman lupaa.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "JU",
    "jarj": -14,
    "omistajalle": "Ajojono: etusija vain junan portille tai :n merkinnällä, muu ohitus hylätään ja",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798102006111
+   "ts": 1798116033751,
+   "tilanne": "24.12. 14.4x: PALAUTUS OK ju (sha 58195e382, 20261224-ajojonon-etusija-vain-portille-tai-kkn-merkinnalla-ju)",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Wikimedian hakuihin yhteysosoite",
@@ -223,28 +861,29 @@
    "otsikko": "Pariisin asiakorjausten uudet luennat, 10 ottoa",
    "teksti": "ÄÄ äänittää rivit 1–10, SK valmistelee tekstit samaan erään",
    "lisa": "P-261224-12. aanityslista-20261224.md rivit 1–10, 4 763 merkkiä, nykyisestä saldosta. Rivit 11–18 odottavat.",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 4,
+   "tila": "tehty",
    "tekija": "ÄÄ",
    "jarj": -1,
    "omistajalle": "Pariisin tekstien asiavirheet korjataan myös ääneen",
    "omistaja_vaihe": "kesken",
    "pyynto": "P-261224-12",
-   "ts": 1798101824907,
-   "tilanne": "24.12. 10.2x: Omistaja 24.12. klo 10.22: kaikki 18 ottoa saa äänittää. Tekstit 1–10 valmiit, 11–18 työn alla."
+   "ts": 1798123731383,
+   "tilanne": "24.12. 16.4x: Valmis osana samaa erää (rivit 1–10), paketti v39. Koodi 89cbe404d odottaa JU:n palautusta.\n\nAiempi: 24.12. 10.2x: Omistaja 24.12. klo 10.22: kaikki 18 ottoa saa äänittää. Tekstit 1–10 valmiit, 11–18 työn alla."
   },
   {
    "otsikko": "CHATin korjauspaketti teksteihin",
    "teksti": "SK: Troija ja Sansibar; KIRJURI Hallstatt: Hallstatt ja Kairo; KIRJURI Wien: Istanbul",
    "lisa": "P-261224-11. Ei lupaa äänitykseen eikä peliin.",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 4,
+   "tila": "tehty",
    "tekija": "SK",
    "jarj": 100,
    "omistajalle": "Tekstien korjaukset: Troija, Sansibar, Hallstatt, Kairo, Istanbul",
    "omistaja_vaihe": "ei aloitettu",
    "pyynto": "P-261224-11",
-   "ts": 1798099690161
+   "ts": 1798135007431,
+   "tilanne": "24.12. 19.5x: SK 24.12. 19.57: tietotekstit olivat jo tehty, 16 avainkohtaa tarkistettu julkaistulta sivulta. Käsikirjoitusten osuus SUUNNITTELULLA."
   },
   {
    "otsikko": "Ruokanosto joka kaupunkiin",
@@ -385,13 +1024,15 @@
    "otsikko": "Pariisin maalialueen paikkaäänet peliin: suihkulähteet, lokit, bukinistit, lehtien … (NUI)",
    "teksti": "Pariisin maalialueen paikkaäänet peliin: suihkulähteet, lokit, bukinistit, lehtien kahina, lasten nauru, laivan torvi ja askeleet soralla ja mukulakivellä omista paikoistaan",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "NUI",
-   "jarj": -39,
+   "jarj": -44,
    "omistajalle": "Pariisin maalialueen paikkaäänet peliin: suihkulähteet, lokit, bukinistit, lehtien kahina, lasten nauru, laivan",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798083120010
+   "ts": 1798127501560,
+   "tilanne": "24.12. 17.5x: PALAUTUS OK nui (sha 05304342f, 20261224-pariisin-maalialueen-paikkaaanet-peliin-nui)",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Pariisin maalialueen paikkaäänet valmiiksi leikattuina (ÄÄ)",
@@ -411,13 +1052,15 @@
    "otsikko": "Siltojen ja Seinen hehku napautuksessa, korostus vanhan pelin hehkuvana viivana (PK)",
    "teksti": "Kun pelaaja napauttaa siltaa tai Seineä, sillan kannen reunat tai joen lähirannat hehkuvat lämpiminä viivoina kortin tai noston ajan. Sama tyyli kaikilla korostettavilla kohteilla.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "PK",
    "jarj": -57,
    "omistajalle": "Siltojen ja Seinen hehku napautuksessa, korostus vanhan pelin hehkuvana viivana",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798081296676
+   "ts": 1798116875398,
+   "tilanne": "24.12. 14.5x: PALAUTUS OK pk (sha c0a955bed, 20261223-siltojen-ja-seinen-hehku-napautuksessa-vanhan-pelin-mukaan-pk)",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Bob-muuntimen alaKimpo vaalentaa halutessa vain nimettyjen aineiden alapinnat (JU)",
@@ -750,12 +1393,12 @@
    "teksti": "Kun pelaaja menee lähelle, kivessä, rappauksessa, katoissa, kaduissa, puussa ja metallissa näkyy kulumista, likaa ja sävyeroja; kauempaa ne häipyvät liukuen.",
    "lisa": "P-261223-55, omistaja 23.12. 22.11. Kansio SUUNNITTELULTA pyydetty 22.3x. Pari Ilman | Kanssa kolmesta pinnasta omistajalle ennen peliä; hinta ms M1-iPadilla.",
    "edistys": 1,
-   "tila": "työn alla",
+   "tila": "jonossa",
    "tekija": "PK",
-   "jarj": -41,
+   "jarj": -61,
    "omistajalle": "Kulumisen jäljet ja vaihtelu kaikkiin pintoihin läheltä",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798099073013
+   "ts": 1798118867230
   },
   {
    "otsikko": "Kaikki irti 25.12. loppuun: kukaan ei seiso",
@@ -922,14 +1565,15 @@
    "otsikko": "Pariisin isoisän merkintä: huhtikuussa 1873 (P-261223-45)",
    "teksti": "Pariisin isoisän merkinnän päiväykseksi vaihdetaan \"Pariisi, huhtikuussa 1873\"; muu teksti ennallaan.",
    "lisa": "Omistaja 23.12. 18.44: \"Kyllä, huhtikuu\". SK teksti, ÄÄ tarkistaa äänitteen.",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 4,
+   "tila": "tehty",
    "tekija": "SK",
    "jarj": -3,
    "omistajalle": "Isoisän Pariisin merkintä huhtikuulle 1873",
    "omistaja_vaihe": "ei aloitettu",
    "pyynto": "P-261223-45",
-   "ts": 1798049496718
+   "ts": 1798124779659,
+   "tilanne": "24.12. 17.0x: Valmis jo 23.12.: PALAUTUS OK swift d740b710c, M 3/3, web-PR 8886 yhdistetty; rivi oli jäänyt auki."
   },
   {
    "otsikko": "Uusien nähtävyysmallien nostokamerat, napautukset ja kaupunkikierroksen pysähdykset … (PK)",
@@ -940,8 +1584,9 @@
    "tekija": "PK",
    "jarj": -53,
    "omistajalle": "Uusien nähtävyysmallien nostokamerat, napautukset ja kaupunkikierroksen pysähdykset kuntoon maalialueella",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798071074237
+   "omistaja_vaihe": "kesken",
+   "ts": 1798125552379,
+   "tilanne": "24.12. 17.1x: Omistaja 24.12. klo 17.16: Eiffelin kameralento kelpaa malliksi [P-261224-48]. PK tekee muut nostot samalla tavalla, sitten metrolinja."
   },
   {
    "otsikko": "Notre-Dame ja Pont Neuf peliin (VIENTI 1, ensimmäinen osa) (JU) · JU 23.12.2026 klo 17.15 (JU)",
@@ -973,14 +1618,14 @@
    "otsikko": "Talojen varjopuoli vaaleammaksi koko kaupungissa: kerroin 1,8, viisto valo ja katon … (VS)",
    "teksti": "Kadulla ja ylhäältä talojen varjoseinät näyttävät valokuvien tavoin valoisilta eivätkä mustilta, mutta varjo erottuu selvästi auringosta myös viistossa valossa. Varjon reuna vaalenee tasaisesti ilman tummaa kehää.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "työn alla",
+   "edistys": 4,
+   "tila": "tehty",
    "tekija": "VS",
    "jarj": -36,
    "omistajalle": "Vain nähtävyyksien varjopuoli on vaaleampi; tavalliset talot palaavat ennalleen.",
    "omistaja_vaihe": "kesken",
-   "ts": 1798102965548,
-   "tilanne": "24.12. 11.0x: P-261224-23 (24.12. klo 10.58) korvaa P-261224-22:n: vaalennus vain nähtävyyksiin, tavalliset talot vanhaan kaavaan. VS rajaa, klo 14 linkkiin, etusija yhdelle täydelle ajolle, mainissa 13.05."
+   "ts": 1798142345824,
+   "tilanne": "24.12. 21.5x: 24.12. 21.58: vain nähtävyyksien varjopuoli vaaleampi, mainissa (177c09f98, korvasi 8e4c2fa71).\n\nAiempi: 24.12. 11.0x: P-261224-23 (24.12. klo 10.58) korvaa P-261224-22:n: vaalennus vain nähtävyyksiin, tavalliset talot vanhaan kaavaan. VS rajaa, klo 14 linkkiin, etusija yhdelle täydelle ajolle, mainissa 13.05."
   },
   {
    "otsikko": "Louvre – Pont Neuf – Notre-Dame, sisältöaukot: 20 hyväksyttyä napautuskorttia (12 siltaa … (SK)",
@@ -1015,14 +1660,15 @@
    "teksti": "SUUNNITTELU kirjoittaa isoisän ja Pulun repliikit ja nostojen käsikirjoitukset. SK hakee lähteet, tarkistaa vuosiluvut kahdesta lähteestä ja kirjoittaa tietotekstit.",
    "lisa": "P-261223-36, -37, -38. Tekstit Johtajalle omistajan näytettäviksi ennen äänitystä ja peliä.",
    "edistys": 1,
-   "tila": "työn alla",
+   "tila": "odottaa",
    "tekija": "SUUNNITTELU",
    "jarj": 100,
    "omistajalle": "Isoisän reitin tekstit: Amsterdam, Wien ja Hallstatt",
    "omistaja_vaihe": "kesken",
-   "tilanne": "23.12. 17.3x: 23.12. klo 17.34: kaikki kolme käsikirjoitusta kirjoitettu (SUUNNITTELU). Wien: KK päätti 7 kohtaa klo 17.25, viety tiedostoon, näytettävissä omistajalle (KK-RIVI 1798039939.253). Hallstatt: isoisä, Pulu ja 9 nostoa, KK-RIVI 1798039794.839 PAATETTAVA (5 kohtaa). Amsterdamin 116 kohtaa SK:lla, Wienin 118 ja Hallstattin 82 kirjurilla. Ei äänitystä eikä vientiä ennen omistajan sanaa.\n\nAiempi: 23.12. 17.3x: 23.12. klo 17.31: kaikki kolme käsikirjoitusta kirjoitettu (SUUNNITTELU). Hallstatt: isoisä, Pulu ja 9 nostoa, 82 tarkistettavaa kohtaa, KK-RIVI 1798039794.839 PAATETTAVA (5 kohtaa). Wien: KK-RIVI 1798039190.436 (7 kohtaa) odottaa. Amsterdamin 116 kohtaa SK:lla, Wienin 118 ja Hallstattin 82 kirjurilla. Ei äänitystä eikä vientiä ennen omistajan sanaa.\n\nAiempi: 23.12. 17.1x: 23.12. klo 17.20: Amsterdam ja Wien kirjoitettu (Wien: isoisä A/B, Pulu, 12 nostoa, 118 tarkistusmerkkiä; KK-RIVI 1798039190.436 PAATETTAVA, 7 kohtaa); väitteet tarkistamatta (SK Amsterdam, kirjuri Wien). Hallstatt seuraavaksi. Ei äänitystä eikä vientiä ennen omistajan sanaa.\n\nAiempi: 23.12. 16.5x: Amsterdamin käsikirjoitus kirjoitettu: isoisä ja Pulu (uusi pari B Yövartiosta, vanha hyväksytty A rinnalla) ja 14 nostoa; Johtajalle luettavaksi (KK-RIVI 1798037561.992: A vai B), SK tarkistaa 116 merkittyä väitettä. Seuraavaksi Wien, sitten Hallstatt.\n\nAiempi: 23.12. 16.4x: Kolme kansiota kirjoitettu: Amsterdam SK:lla (LISAYS.md: käsikirjoitukset SUUNNITTELULLE, P-261223-38), Wien ja Hallstatt kirjureille (P-261223-40). SUUNNITTELU kirjoittaa seuraavaksi isoisän ja Pulun repliikit ja nostojen käsikirjoitukset, Amsterdam ensin.\n\nAiempi: 23.12. 16.3x: Amsterdamin SK-kansio kirjoitettu ja portista läpi (M 7), PT-RIVI 1798036538.739; Wien ja Hallstatt seuraavaksi samalla pohjalla (SUUNNITTELU nollaa välissä)\n\nAiempi: 23.12. 16.3x: Yksi kirjuri kaupunkia kohti (P-261223-40): SK Amsterdam, uudet sessiot Wien ja Hallstatt; työpuut ja aloitusohje valmiit, tehtävänannot tulossa SUUNNITTELULTA\n\nAiempi: 23.12. 16.2x: 23.12. 16.3x: SUUNNITTELU sai jaon; SK:n Amsterdam-kansio ensin",
+   "tilanne": "24.12. 19.5x: SUUNNITTELUN osuus tehty 24.12. (KK 19.24 viety; Wien v3, Hallstatt v3, Istanbul v4); odottaa omistajan sanaa ennen äänitystä ja peliä [P-261223-38]\n\nAiempi: 24.12. 18.0x: Wienin ja Hallstattin käsikirjoitusten uusimmissa versioissa on vielä Johtajan päätettäviä kohtia (tilanne 24.12. iltapäivällä).\n\nAiempi: 23.12. 17.3x: 23.12. klo 17.34: kaikki kolme käsikirjoitusta kirjoitettu (SUUNNITTELU). Wien: KK päätti 7 kohtaa klo 17.25, viety tiedostoon, näytettävissä omistajalle (KK-RIVI 1798039939.253). Hallstatt: isoisä, Pulu ja 9 nostoa, KK-RIVI 1798039794.839 PAATETTAVA (5 kohtaa). Amsterdamin 116 kohtaa SK:lla, Wienin 118 ja Hallstattin 82 kirjurilla. Ei äänitystä eikä vientiä ennen omistajan sanaa.\n\nAiempi: 23.12. 17.3x: 23.12. klo 17.31: kaikki kolme käsikirjoitusta kirjoitettu (SUUNNITTELU). Hallstatt: isoisä, Pulu ja 9 nostoa, 82 tarkistettavaa kohtaa, KK-RIVI 1798039794.839 PAATETTAVA (5 kohtaa). Wien: KK-RIVI 1798039190.436 (7 kohtaa) odottaa. Amsterdamin 116 kohtaa SK:lla, Wienin 118 ja Hallstattin 82 kirjurilla. Ei äänitystä eikä vientiä ennen omistajan sanaa.\n\nAiempi: 23.12. 17.1x: 23.12. klo 17.20: Amsterdam ja Wien kirjoitettu (Wien: isoisä A/B, Pulu, 12 nostoa, 118 tarkistusmerkkiä; KK-RIVI 1798039190.436 PAATETTAVA, 7 kohtaa); väitteet tarkistamatta (SK Amsterdam, kirjuri Wien). Hallstatt seuraavaksi. Ei äänitystä eikä vientiä ennen omistajan sanaa.\n\nAiempi: 23.12. 16.5x: Amsterdamin käsikirjoitus kirjoitettu: isoisä ja Pulu (uusi pari B Yövartiosta, vanha hyväksytty A rinnalla) ja 14 nostoa; Johtajalle luettavaksi (KK-RIVI 1798037561.992: A vai B), SK tarkistaa 116 merkittyä väitettä. Seuraavaksi Wien, sitten Hallstatt.\n\nAiempi: 23.12. 16.4x: Kolme kansiota kirjoitettu: Amsterdam SK:lla (LISAYS.md: käsikirjoitukset SUUNNITTELULLE, P-261223-38), Wien ja Hallstatt kirjureille (P-261223-40). SUUNNITTELU kirjoittaa seuraavaksi isoisän ja Pulun repliikit ja nostojen käsikirjoitukset, Amsterdam ensin.\n\nAiempi: 23.12. 16.3x: Amsterdamin SK-kansio kirjoitettu ja portista läpi (M 7), PT-RIVI 1798036538.739; Wien ja Hallstatt seuraavaksi samalla pohjalla (SUUNNITTELU nollaa välissä)\n\nAiempi: 23.12. 16.3x: Yksi kirjuri kaupunkia kohti (P-261223-40): SK Amsterdam, uudet sessiot Wien ja Hallstatt; työpuut ja aloitusohje valmiit, tehtävänannot tulossa SUUNNITTELULTA\n\nAiempi: 23.12. 16.2x: 23.12. 16.3x: SUUNNITTELU sai jaon; SK:n Amsterdam-kansio ensin",
    "pyynto": "P-261223-38",
-   "ts": 1798039951545
+   "ts": 1798135087517,
+   "este": "SUUNNITTELUN osuus tehty 24.12. (KK 19.24 viety; Wien v3, Hallstatt v3, Istanbul v4); odottaa omistajan sanaa ennen äänitystä ja peliä [P-261223-38]"
   },
   {
    "otsikko": "Notre-Damen sisätila Codexin tekemästä peliin: maailma talteen ja takaisin, yhdeksän … (LAV)",
@@ -1090,9 +1736,9 @@
    "jarj": 100,
    "omistajalle": "Notre-Damen sisälle pääsee uudessa pelissä",
    "omistaja_vaihe": "kesken",
-   "tilanne": "23.12. 16.1x: 23.12. 16.2x: sessio käynnissä (omistaja 16.10, hyväksyi Macilla), tekee tehtäväkansion työtä.\n\nAiempi: 23.12. 16.1x: 23.12. 16.1x: omistaja klo 16.10: \"käynnistä notre-dame- ja iss-sessiot\". Käynnistys odottaa, että hän hyväksyy työpuun kansion luotetuksi Macin ikkunassa; Johtaja yrittää sitten uudelleen.\n\nAiempi: 23.12. 15.5x: 23.12. 15.51: tehtäväkansio kirjoitettu (SUUNNITTELU; M 13): 20261223-notre-damen-sisatila-codexin-tekemasta-peliin-maailma-talteen-ja-takaisin-yhdeksan-pysahdysta-ja-terassin-pariisi-pala. Pohjana Codexin yhdeksän paikan kierros (proto 580d44dc91); ensimmäinen kohta maailma talteen ja takaisin (P-261212-7). Odottaa: PT poistaa ODOTTAA.md:n; käynnistys vaatii omistajan hyväksynnän.\n\nAiempi: 23.12. 15.5x: 23.12. 15.5x: tehtäväkansio on tehty (M 13, TEE 13), työpuu wt/pala-notre-dame-sisa odottaa. Odottaa omistajan hyväksyntää session käynnistykselle Macilla.\n\nAiempi: 23.12. 15.5x: 23.12. 15.51: kansio valmis (SUUNNITTELU; M 13, portti OK koeroolilla, PALA-roolinimen portti hylkää kuten museolla): 20261223-notre-damen-sisatila-codexin-tekemasta-peliin-maailma-talteen-ja-takaisin-yhdeksan-pysahdysta-ja-terassin-pariisi-pala. Pohjana Codexin yhdeksän paikan kierros (proto 580d44dc91); ensimmäinen kohta maailma talteen ja takaisin (P-261212-7). Odottaa: PT poistaa ODOTTAA.md:n; käynnistys vaatii omistajan hyväksynnän.\n\nAiempi: 23.12. 15.3x: 23.12. 15.3x: Työpuu luotu; Suunnittelu tekee tehtäväkansiota. Session käynnistys vaatii omistajan hyväksynnän Macilla",
+   "tilanne": "24.12. 18.0x: Sisätila on rakennettu ja viimeisimpien korjausten uusintatesti odottaa ajovuoroa; kuvat otetaan vasta, kun kirkon uusi ulkomalli on pelissä.\n\nAiempi: 23.12. 16.1x: 23.12. 16.2x: sessio käynnissä (omistaja 16.10, hyväksyi Macilla), tekee tehtäväkansion työtä.\n\nAiempi: 23.12. 16.1x: 23.12. 16.1x: omistaja klo 16.10: \"käynnistä notre-dame- ja iss-sessiot\". Käynnistys odottaa, että hän hyväksyy työpuun kansion luotetuksi Macin ikkunassa; Johtaja yrittää sitten uudelleen.\n\nAiempi: 23.12. 15.5x: 23.12. 15.51: tehtäväkansio kirjoitettu (SUUNNITTELU; M 13): 20261223-notre-damen-sisatila-codexin-tekemasta-peliin-maailma-talteen-ja-takaisin-yhdeksan-pysahdysta-ja-terassin-pariisi-pala. Pohjana Codexin yhdeksän paikan kierros (proto 580d44dc91); ensimmäinen kohta maailma talteen ja takaisin (P-261212-7). Odottaa: PT poistaa ODOTTAA.md:n; käynnistys vaatii omistajan hyväksynnän.\n\nAiempi: 23.12. 15.5x: 23.12. 15.5x: tehtäväkansio on tehty (M 13, TEE 13), työpuu wt/pala-notre-dame-sisa odottaa. Odottaa omistajan hyväksyntää session käynnistykselle Macilla.\n\nAiempi: 23.12. 15.5x: 23.12. 15.51: kansio valmis (SUUNNITTELU; M 13, portti OK koeroolilla, PALA-roolinimen portti hylkää kuten museolla): 20261223-notre-damen-sisatila-codexin-tekemasta-peliin-maailma-talteen-ja-takaisin-yhdeksan-pysahdysta-ja-terassin-pariisi-pala. Pohjana Codexin yhdeksän paikan kierros (proto 580d44dc91); ensimmäinen kohta maailma talteen ja takaisin (P-261212-7). Odottaa: PT poistaa ODOTTAA.md:n; käynnistys vaatii omistajan hyväksynnän.\n\nAiempi: 23.12. 15.3x: 23.12. 15.3x: Työpuu luotu; Suunnittelu tekee tehtäväkansiota. Session käynnistys vaatii omistajan hyväksynnän Macilla",
    "pyynto": "P-261223-32",
-   "ts": 1798035552037
+   "ts": 1798128591683
   },
   {
    "otsikko": "Louvren taidemuseon vierailu uuteen peliin, entistä parempi: salit, teokset, opastettu … (LAV)",
@@ -1132,8 +1778,8 @@
    "omistajalle": "Louvren taidemuseon vierailu uuteen peliin entistä parempana",
    "omistaja_vaihe": "kesken",
    "pyynto": "P-261223-27",
-   "ts": 1798029972658,
-   "tilanne": "23.12. 14.4x: OMISTAJAN PÄÄTÖS 14.34 (P-261223-30): vanha vierailu pohjaksi sellaisenaan (tiedot vanhasta pelistä), kävijähahmot kokonaan uudestaan, liike teosten välillä hiotaan, tila ja kokemus paremmaksi. Kirjattu kansion LISAYS.md:hen (TEE 13–16, M13–M16) ja korttiin museot 13 (PR 8813). Hahmot tehdään ensin pelin omasta ihmiskirjastosta; LUPA AUKI: generointi tai osto vain omistajan luvalla, mitään ei ole tilattu. Työ ei ole alkanut.\n\nAiempi: 23.12. 14.3x: 23.12. 14.4x: museosessio on käynnissä (omistaja hyväksyi kansion Macilla). OMISTAJAN PÄÄTÖS 14.34 (P-261223-30): vanha vierailu pohjaksi, 3D-hahmot käytäville kokonaan uudestaan, liikkeet taulujen välillä hiotaan. Kaikki neljä näyttelyä (P-261223-29).\n\nAiempi: 23.12. 14.2x: 23.12. 14.25: OMISTAJAN PÄÄTÖS (P-261223-29): \"Kaikki neljä kerralla\" = kaikki neljä näyttelyä, 61 pysähdystä. Tehtäväkansio on kirjoitettu: tehtavat/…-kertoja-pala (kopio -lav suljettu). Työ ei ole alkanut: KK käynnistää museosession omistajan seuraavan viestin jälkeen.\n\nAiempi: 23.12. 14.2x: 23.12. 14.25: OMISTAJAN PÄÄTÖS (P-261223-29): \"Kaikki neljä kerralla\" = kaikki neljä näyttelyä, 61 pysähdystä. Kansio valmis: tehtavat/…-kertoja-pala (kopio -lav suljettu). Työ ei ole alkanut: KK käynnistää museosession, kun omistaja kirjoittaa seuraavan viestin.\n\nAiempi: 23.12. 14.2x: OMISTAJAN PÄÄTÖS 23.12. klo 14.01 (P-261223-27). Tehtäväkansio on kirjoitettu (SUUNNITTELU klo 14.23, M 12): tehtavat/20261223-louvren-taidemuseon-vierailu-uuteen-peliin-entista-parempi-salit-teokset-opastettu-kierros-ja-kertoja-pala. Työ ei ole alkanut: odottaa, että PT avaa kansion omalle sessiolle.\n\nAiempi: 23.12. 14.2x: OMISTAJAN PÄÄTÖS 23.12. klo 14.01 (P-261223-27): Louvren taidemuseon vierailu uuteen peliin ja vielä paremmaksi. Tehtäväkansio valmis klo 14.20 (SUUNNITTELU; portti OK, M 12): tehtavat/20261223-louvren-taidemuseon-vierailu-uuteen-peliin-entista-parempi-salit-teokset-opastettu-kierros-ja-kertoja-lav; odottaa, että PT avaa sen omalle sessiolle."
+   "ts": 1798128585568,
+   "tilanne": "24.12. 18.0x: Viides testierä odottaa ajovuoroa; ulkoasu katsotaan julkaisun jälkeen iPadilla.\n\nAiempi: 23.12. 14.4x: OMISTAJAN PÄÄTÖS 14.34 (P-261223-30): vanha vierailu pohjaksi sellaisenaan (tiedot vanhasta pelistä), kävijähahmot kokonaan uudestaan, liike teosten välillä hiotaan, tila ja kokemus paremmaksi. Kirjattu kansion LISAYS.md:hen (TEE 13–16, M13–M16) ja korttiin museot 13 (PR 8813). Hahmot tehdään ensin pelin omasta ihmiskirjastosta; LUPA AUKI: generointi tai osto vain omistajan luvalla, mitään ei ole tilattu. Työ ei ole alkanut.\n\nAiempi: 23.12. 14.3x: 23.12. 14.4x: museosessio on käynnissä (omistaja hyväksyi kansion Macilla). OMISTAJAN PÄÄTÖS 14.34 (P-261223-30): vanha vierailu pohjaksi, 3D-hahmot käytäville kokonaan uudestaan, liikkeet taulujen välillä hiotaan. Kaikki neljä näyttelyä (P-261223-29).\n\nAiempi: 23.12. 14.2x: 23.12. 14.25: OMISTAJAN PÄÄTÖS (P-261223-29): \"Kaikki neljä kerralla\" = kaikki neljä näyttelyä, 61 pysähdystä. Tehtäväkansio on kirjoitettu: tehtavat/…-kertoja-pala (kopio -lav suljettu). Työ ei ole alkanut: KK käynnistää museosession omistajan seuraavan viestin jälkeen.\n\nAiempi: 23.12. 14.2x: 23.12. 14.25: OMISTAJAN PÄÄTÖS (P-261223-29): \"Kaikki neljä kerralla\" = kaikki neljä näyttelyä, 61 pysähdystä. Kansio valmis: tehtavat/…-kertoja-pala (kopio -lav suljettu). Työ ei ole alkanut: KK käynnistää museosession, kun omistaja kirjoittaa seuraavan viestin.\n\nAiempi: 23.12. 14.2x: OMISTAJAN PÄÄTÖS 23.12. klo 14.01 (P-261223-27). Tehtäväkansio on kirjoitettu (SUUNNITTELU klo 14.23, M 12): tehtavat/20261223-louvren-taidemuseon-vierailu-uuteen-peliin-entista-parempi-salit-teokset-opastettu-kierros-ja-kertoja-pala. Työ ei ole alkanut: odottaa, että PT avaa kansion omalle sessiolle.\n\nAiempi: 23.12. 14.2x: OMISTAJAN PÄÄTÖS 23.12. klo 14.01 (P-261223-27): Louvren taidemuseon vierailu uuteen peliin ja vielä paremmaksi. Tehtäväkansio valmis klo 14.20 (SUUNNITTELU; portti OK, M 12): tehtavat/20261223-louvren-taidemuseon-vierailu-uuteen-peliin-entista-parempi-salit-teokset-opastettu-kierros-ja-kertoja-lav; odottaa, että PT avaa sen omalle sessiolle."
   },
   {
    "otsikko": "Kahdeksan nähtävyyttä valmiiksi, oma sessio kullekin, teho xhigh (NAH)",
@@ -1145,9 +1791,9 @@
    "jarj": 100,
    "omistajalle": "Kahdeksan nähtävyyttä valokuvien näköisiksi, kukin omassa sessiossaan",
    "omistaja_vaihe": "kesken",
-   "tilanne": "23.12. 17.1x: 23.12. 17.2x: omistaja haluaa nähdä illan linkissä ainakin yhden uuden nähtävyyden. Linkki odottaa, kunnes Saint-Michel, Notre-Dame ja pappila tai Pont Neuf on läpäissyt tarkistuksen; ennen klo 23, muuten aamulla klo 8 jälkeen. Grand Châtelet tulee kadonneiden rakennusten mukana.\n\nAiempi: 23.12. 17.1x: 23.12. 17.2x: illan linkki lähtee klo 20. Jos Saint-Michel, Notre-Dame ja pappila sekä Pont Neuf eivät ole silloin läpäisseet tarkistusta, ne saavat oman linkin heti sen jälkeen, tänä iltana jos ennen klo 23. Grand Châtelet tulee kadonneiden rakennusten mukana.\n\nAiempi: 23.12. 17.0x: 23.12. 17.1x: omistaja siirsi illan linkin noin klo 20:een, jotta hyväksytyt mallit ehtivät mukaan. Sisällön raja klo 19; JU laskee ja tarkistaa mallit etusijalla. Jos ne eivät läpäise tarkistusta klo 19, linkki lähtee klo 20 ilman niitä.\n\nAiempi: 23.12. 16.5x: 23.12. 17.0x: omistaja hyväksyi klo 16.55 Saint-Michelin, Notre-Damen ja pappilan, Grand Châtelet'n ja Pont Neufin (P-261223-41); JU vie ne peliin tarkistuksen kautta. Conciergerien kuvat omalla paikalla ja Tuileries'n korjattu malli tekeillä\n\nAiempi: 23.12. 17.0x: Pont Neufin kolme lopullista mallia ja talojen varjokoe lähetetty Johtajalle omistajan näytettäväksi. Conciergerien kuvat omalla paikalla tekeillä. Puuttuu: Tuileries'n korjattu malli\n\nAiempi: 23.12. 16.5x: Notre-Damen ja Grand Châtelet'n kuvasarjat lähetetty Johtajalle omistajan näytettäväksi; Grand Châtelet'n malli lopullinen (38c9070c); samoin pappila (b6e72cab), Conciergerie ja Oikeuspalatsi (kuvat otetaan vielä omalla paikallaan). Puuttuu: Tuileries'n korjattu malli ja Pont Neufin kolme mallia\n\nAiempi: 23.12. 16.4x: Fontaine Saint-Michelin kuvasarja näytetty omistajalle; talojen varjokerrointa kokeillaan samalla aukiolla; malli ei ole vielä pelissä\n\nAiempi: 23.12. 16.26: Tuileries'n väri korjattu Louvren mukaiseksi; gallerian päädyissä pihan puolella reikä, korjaus ja uusi muunnos tekeillä\n\nAiempi: 23.12. 15.3x: 23.12. 15.3x: Värit korjataan pelin valoon (Orsay, Sainte-Chapelle; muut tarkistavat). Ensimmäisen hyväksytyn kuvapari omistajalle: Grand Châtelet tai Saint-Michel\n\nAiempi: 23.12. 14.0x: Työn alla. Kahden muoto on tehty (Grand Châtelet, Fontaine Saint-Michel); niiden värit ja valo odottavat JU:n mallikatselinta\n\nAiempi: 23.12. 14.0x: 8 sessiota käynnissä teholla xhigh (13.59); Grand Châtelet, Pont Neuf ja Saint-Michel kirjoittaneet tuloskansion, tarkistamatta\n\nAiempi: 23.12. 13.5x: Muoto tehty: Grand Châtelet ja Fontaine Saint-Michel; värit ja valo odottavat JU:n mallikatselinta",
+   "tilanne": "24.12. 18.0x: Nähtävyyksien viimeisimmät korjaukset ovat osin ajojonossa (muun muassa Notre-Dame, Pont Neuf, Orsay ja Sainte-Chapelle) ja Tuileries’n puiston korjaukset ovat kesken.\n\nAiempi: 23.12. 17.1x: 23.12. 17.2x: omistaja haluaa nähdä illan linkissä ainakin yhden uuden nähtävyyden. Linkki odottaa, kunnes Saint-Michel, Notre-Dame ja pappila tai Pont Neuf on läpäissyt tarkistuksen; ennen klo 23, muuten aamulla klo 8 jälkeen. Grand Châtelet tulee kadonneiden rakennusten mukana.\n\nAiempi: 23.12. 17.1x: 23.12. 17.2x: illan linkki lähtee klo 20. Jos Saint-Michel, Notre-Dame ja pappila sekä Pont Neuf eivät ole silloin läpäisseet tarkistusta, ne saavat oman linkin heti sen jälkeen, tänä iltana jos ennen klo 23. Grand Châtelet tulee kadonneiden rakennusten mukana.\n\nAiempi: 23.12. 17.0x: 23.12. 17.1x: omistaja siirsi illan linkin noin klo 20:een, jotta hyväksytyt mallit ehtivät mukaan. Sisällön raja klo 19; JU laskee ja tarkistaa mallit etusijalla. Jos ne eivät läpäise tarkistusta klo 19, linkki lähtee klo 20 ilman niitä.\n\nAiempi: 23.12. 16.5x: 23.12. 17.0x: omistaja hyväksyi klo 16.55 Saint-Michelin, Notre-Damen ja pappilan, Grand Châtelet'n ja Pont Neufin (P-261223-41); JU vie ne peliin tarkistuksen kautta. Conciergerien kuvat omalla paikalla ja Tuileries'n korjattu malli tekeillä\n\nAiempi: 23.12. 17.0x: Pont Neufin kolme lopullista mallia ja talojen varjokoe lähetetty Johtajalle omistajan näytettäväksi. Conciergerien kuvat omalla paikalla tekeillä. Puuttuu: Tuileries'n korjattu malli\n\nAiempi: 23.12. 16.5x: Notre-Damen ja Grand Châtelet'n kuvasarjat lähetetty Johtajalle omistajan näytettäväksi; Grand Châtelet'n malli lopullinen (38c9070c); samoin pappila (b6e72cab), Conciergerie ja Oikeuspalatsi (kuvat otetaan vielä omalla paikallaan). Puuttuu: Tuileries'n korjattu malli ja Pont Neufin kolme mallia\n\nAiempi: 23.12. 16.4x: Fontaine Saint-Michelin kuvasarja näytetty omistajalle; talojen varjokerrointa kokeillaan samalla aukiolla; malli ei ole vielä pelissä\n\nAiempi: 23.12. 16.26: Tuileries'n väri korjattu Louvren mukaiseksi; gallerian päädyissä pihan puolella reikä, korjaus ja uusi muunnos tekeillä\n\nAiempi: 23.12. 15.3x: 23.12. 15.3x: Värit korjataan pelin valoon (Orsay, Sainte-Chapelle; muut tarkistavat). Ensimmäisen hyväksytyn kuvapari omistajalle: Grand Châtelet tai Saint-Michel\n\nAiempi: 23.12. 14.0x: Työn alla. Kahden muoto on tehty (Grand Châtelet, Fontaine Saint-Michel); niiden värit ja valo odottavat JU:n mallikatselinta\n\nAiempi: 23.12. 14.0x: 8 sessiota käynnissä teholla xhigh (13.59); Grand Châtelet, Pont Neuf ja Saint-Michel kirjoittaneet tuloskansion, tarkistamatta\n\nAiempi: 23.12. 13.5x: Muoto tehty: Grand Châtelet ja Fontaine Saint-Michel; värit ja valo odottavat JU:n mallikatselinta",
    "pyynto": "P-261223-26",
-   "ts": 1798038714825
+   "ts": 1798128585705
   },
   {
    "otsikko": "Kaupunkikierroksen Saint-Michelin puhe uudelleen korjatulla tekstillä (ÄÄ)",
@@ -1173,8 +1819,9 @@
    "tekija": "PALA-KATOT",
    "jarj": -22,
    "omistajalle": "Katot ja katutaso katukuvien näköisiksi alusta loppuun yhtenä työnä: mansardit, kattoikkunat, savupiiput",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798027938400
+   "omistaja_vaihe": "kesken",
+   "ts": 1798128586102,
+   "tilanne": "24.12. 18.0x: Edellisessä ajossa neljä testiä epäonnistui; korjaus on tehty ja uusi ajo odottaa vuoroaan."
   },
   {
    "otsikko": "Kadonneet rakennukset paljastuvat: Tuileries ja Grand Châtelet nousevat tontilleen oikean … (PK)",
@@ -1192,7 +1839,7 @@
   },
   {
    "otsikko": "Sujuvuus 60 kuvaa sekunnissa koodista lukien: mikä maksaa joka ruudulla ja kevennykset … (VS)",
-   "tilanne": "24.12. 02.26: Mainissa 9b973572, M 7/8. M4 auki: GPU matalassa lennossa +34/+103/−13 % (raja +2 %), muisti +32 Mt (raja 30). Seuraavaksi M1-iPadin vertailu d9de0481 | 9b973572.",
+   "tilanne": "24.12. 18.0x: Muistin käyttöä kasvattanut korjaus peruttiin julkaisusta, ja korvaava versio sekä ruudun rajauksen testit ovat vielä testattavina.\n\nAiempi: 24.12. 02.26: Mainissa 9b973572, M 7/8. M4 auki: GPU matalassa lennossa +34/+103/−13 % (raja +2 %), muisti +32 Mt (raja 30). Seuraavaksi M1-iPadin vertailu d9de0481 | 9b973572.",
    "teksti": "Pariisi pyörii M1-iPadilla 60 kuvaa sekunnissa joka näkymässä (nousu, yleiskuva, matala lento, saapumislento, kävely) eikä pelaaja näe yhtään nykäystä, ja kuva on kuvapisteelleen sama kuin ennen. Luet koko ruudun polun koodista, kirjaat jokaisen joka ruudulla tehtävän työn ja siirrät pois ruudulta kaiken, mikä ei muutu joka ruudulla: ruudulla lasketaan vain muuttuva. Työ on valmis vasta, kun kartoitus on kattava, jokainen turha työ on poistettu tai nimetty syineen ja loppuerän luvut ja kuvat sen näyttävät.",
    "lisa": "",
    "edistys": 1,
@@ -1200,8 +1847,8 @@
    "tekija": "PALA-SUJUVUUS",
    "jarj": -36,
    "omistajalle": "Sujuvuus 60 kuvaa sekunnissa koodista lukien: mikä maksaa joka ruudulla ja kevennykset",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798027938740
+   "omistaja_vaihe": "kesken",
+   "ts": 1798128586231
   },
   {
    "otsikko": "Talojen julkisivut katukuvien näköisiksi alusta loppuun yhtenä työnä: ikkunat … (LAV)",
@@ -1212,8 +1859,9 @@
    "tekija": "PALA-JULKISIVUT",
    "jarj": -21,
    "omistajalle": "Talojen julkisivut katukuvien näköisiksi alusta loppuun yhtenä työnä: ikkunat, parvekkeet, listat ja",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798027938893
+   "omistaja_vaihe": "kesken",
+   "ts": 1798128585964,
+   "tilanne": "24.12. 18.0x: Julkisivujen uusimpien muutosten uusintatestit odottavat ajovuoroa."
   },
   {
    "otsikko": "Sillan ja joen napautus: maalialueen silta ja Seine kertovat, mitä ne ovat, samalla … (PK)",
@@ -1239,8 +1887,8 @@
    "jarj": 0,
    "omistajalle": "Kävelysilta Pont des Arts samaksi kuin valokuvissa, yksi työ: avoin kylki, teräskaaret",
    "omistaja_vaihe": "kesken",
-   "ts": 1798025110112,
-   "tilanne": "23.12. 13.2x: Omistaja 23.12. klo 13.06 (P-261223-21): yksi kohde on yksi työ alusta loppuun, kova tavoite, ei väliversioita. Kansio kirjoitettu klo 13.2x ja odottaa (ODOTTAA.md); PT klo 13.2x (P-261223-22): kansio kirjoitetaan vielä uudelle yhteiselle pohjalle, oma Opus-sessio.\n\nAiempi: 23.12. 13.2x: Kansio annettu KS:lle; työ jatkuu haarassa ks/kylki-auki\n\nAiempi: 23.12. 13.2x: Omistaja 23.12. klo 13.06 (P-261223-21): yksi kohde on yksi työ alusta loppuun, kova tavoite, ei väliversioita; omistajalle vain Ennen | Valmis | Valokuva. Kansio valmis (SUUNNITTELU klo 13.2x), ODOTTAA.md: PT avaa."
+   "ts": 1798136013825,
+   "tilanne": "24.12. 20.1x: PT 24.12.: NAH-malli 21f863b2 tekee tämän; viedään yhdessä ns/siltojen-kannet-lidar-haaran kanssa (VIENTI-2 rivit 8 ja 20). KS:n kansio korvattu.\n\nAiempi: 23.12. 13.2x: Omistaja 23.12. klo 13.06 (P-261223-21): yksi kohde on yksi työ alusta loppuun, kova tavoite, ei väliversioita. Kansio kirjoitettu klo 13.2x ja odottaa (ODOTTAA.md); PT klo 13.2x (P-261223-22): kansio kirjoitetaan vielä uudelle yhteiselle pohjalle, oma Opus-sessio.\n\nAiempi: 23.12. 13.2x: Kansio annettu KS:lle; työ jatkuu haarassa ks/kylki-auki\n\nAiempi: 23.12. 13.2x: Omistaja 23.12. klo 13.06 (P-261223-21): yksi kohde on yksi työ alusta loppuun, kova tavoite, ei väliversioita; omistajalle vain Ennen | Valmis | Valokuva. Kansio valmis (SUUNNITTELU klo 13.2x), ODOTTAA.md: PT avaa."
   },
   {
    "otsikko": "Pont Royal valokuvien näköiseksi alusta loppuun yhtenä työnä: pilarien nokka ja … (KS)",
@@ -1305,8 +1953,8 @@
    "omistajalle": "Kahdeksan nähtävyyttä tekeillä yhtä aikaa, valmiit peliin kerralla",
    "omistaja_vaihe": "kesken",
    "pyynto": "P-261223-22",
-   "ts": 1798024795410,
-   "tilanne": "23.12. 13.1x: 8 nähtävyyssessiota käynnissä klo 13.19 alkaen (KK käynnisti omistajan sanalla 13.17). Aineisto tekeillä, mallikatselin JU:lla."
+   "ts": 1798128586370,
+   "tilanne": "24.12. 18.0x: Vapautuville nähtävyyssessioille on jaettu jo uusia kohteita (muun muassa Tower Bridge, Big Ben ja Colosseum).\n\nAiempi: 23.12. 13.1x: 8 nähtävyyssessiota käynnissä klo 13.19 alkaen (KK käynnisti omistajan sanalla 13.17). Aineisto tekeillä, mallikatselin JU:lla."
   },
   {
    "otsikko": "Louvre alusta loppuun yhtenä työnä: muoto, katot, väri, itäsivu ja valo valokuvien mukaan (LAV)",
@@ -1317,9 +1965,10 @@
    "tekija": "LAV",
    "jarj": -18,
    "omistajalle": "Louvre valmiiksi yhdellä kertaa, valokuvien näköiseksi",
-   "omistaja_vaihe": "ei aloitettu",
+   "omistaja_vaihe": "kesken",
    "pyynto": "P-261223-21",
-   "ts": 1798024077700
+   "ts": 1798128348859,
+   "tilanne": "24.12. 18.0x: OMISTAJAN PÄÄTÖS 18.03 (P-261224-51): uusi väri ja muodot saavat mennä peliin, mutta Louvre ei ole valmis; työ jatkuu, kunnes pelikuva ja valokuva näyttävät samasta kulmasta samalta (kivilohkot, saumat, kuluma, patsaat, reliefit, ikkunat, pylväät, tummempi katto, pihan kiveys). Kivi ja ikkunat yhteisinä osina. Valmis vasta omistajan sanasta.\n\nAiempi: 24.12. 17.5x: Omistaja hyväksyi uuden värin 24.12. klo 17.51 [P-261224-50]: kivi, liuske ja sinkki menevät junaan muotojen kanssa. Ennen vientiä korjataan pintasääntö, joka siirsi siltojen pintoja."
   },
   {
    "otsikko": "Siltojen kaaret ja pilarit valokuvien mittoihin: Pont des Artsin kaari ylös kannen alle … (KS)",
@@ -1435,8 +2084,9 @@
    "tekija": "NS",
    "jarj": -30,
    "omistajalle": "Alakatujen luiskat, jatko: Seinen alakatujen ja luiskien viimeiset hypyt, irtopalat ja aukot",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798062964025
+   "omistaja_vaihe": "kesken",
+   "ts": 1798128585835,
+   "tilanne": "24.12. 18.0x: Uusimmat korjaukset luiskiin ja sillanpäihin odottavat ajovuoroa testattaviksi."
   },
   {
    "otsikko": "Maalialueen osille useita laadukkaita valokuvia: lähi ja kauko, valo ja varjo, lähteineen (SK)",
@@ -1636,9 +2286,10 @@
    "tekija": "LAV",
    "jarj": -10,
    "omistajalle": "Conciergerie ja Oikeuspalatsi omaksi malliksi: tornit, jyrkät katot, ikkunat ja Cour du",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798008054082,
-   "este": "Institut de France ensin (KK 23.12. 06.46)"
+   "omistaja_vaihe": "kesken",
+   "ts": 1798136013707,
+   "este": "Institut de France ensin (KK 23.12. 06.46)",
+   "tilanne": "24.12. 20.1x: PT 24.12.: NAH-CONCIERGERIEn mallit tekevät tämän; odottaa JU:n vientiä (VIENTI-2 rivit 6 ja 7). LAVin kansio korvattu."
   },
   {
    "otsikko": "Kuva-ajon lupa: KK:n päätös antaa yhden lisäerän (JU) · JU 23.12.2026 (JU)",
@@ -1673,13 +2324,14 @@
    "teksti": "Jokaisesta avoimesta kohdasta tiedetään, mitä pelaaja näkee nyt ja mitä puuttuu oikeaan paikkaan verrattuna, ja puutteista on valmiit kansiot.",
    "lisa": "",
    "edistys": 1,
-   "tila": "työn alla",
+   "tila": "odottaa",
    "tekija": "LAV",
    "jarj": -9,
    "omistajalle": "Maalialueen avoimet kohdat: Louvren pihat, Conciergerie ja Pont des Arts selvitetään ja",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798010459626,
-   "este": "M2: kolmen kohteen valokuvat odottavat omistajan latauslupaa (KK 23.12. 06.46)"
+   "ts": 1798129209404,
+   "este": "Omistajan lupa valokuviin on saatu; lataus odottaa, että Commons vastaa taas (koe 24.12. klo 18.31).",
+   "tilanne": "24.12. 18.2x: Omistajan lupa valokuviin on saatu; lataus odottaa, että Commons vastaa taas (koe 24.12. klo 18.31)."
   },
   {
    "otsikko": "Kannen tarkennus ja rantojen kyselyt nopeiksi: testisarja ja pelin lataus (JU) · JU … (JU)",
@@ -1738,12 +2390,13 @@
    "teksti": "Pelaaja näkee oikean näköisen tulen. Liekit lyövät ulos jokaisesta palavasta ikkunasta, välillä laiskoina ja välillä pistävinä; savu tunkee ensin kattoluukuista; kun katto on palanut puhki, sen aukoista nousee yhtenäinen liekkinauha ja pudonneen katon alta näkyy elävä tulipeti. Musta savumassa nousee palatsin koko pituudelta ja kallistuu heikossa itätuulessa länteen; sen alapinta hehkuu oranssina palon valosta ja yläosa on tumma yötaivasta vasten. Kipinät nousevat savun mukana kierteellä ja satavat takaisin tuulen alapuolelle; jokainen putoava kattolohko ja räjähdys nostaa kipinäpilven. Sammumisen jälkeen raunioista nousee ohutta harmaata savua. Liekin ydin on valkokeltainen eikä tasaoranssi; kuva pyörii vähintään 60 kuvaa sekunnissa koko kohtauksen ajan; sama tuli toimii mille tahansa rakennukselle pelkällä datalla.",
    "lisa": "",
    "edistys": 1,
-   "tila": "jonossa",
+   "tila": "työn alla",
    "tekija": "VS",
    "jarj": -35,
    "omistajalle": "Liekit, savumassa ja kipinät: liekit ikkunoista ja katon aukoista, musta savu länteen",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798018663315
+   "omistaja_vaihe": "kesken",
+   "ts": 1798142351993,
+   "tilanne": "24.12. 21.5x: 24.12. 21.58: palon savu fd5a0e577 odottaa mittausta Macilla (ajo 66516); savu kevennetään ensin, raja +0,1 ms."
   },
   {
    "otsikko": "Palon käsikirjoitus ja sortuma: tuli päädyistä keskelle, katto putoaa lohkoittain ja … (PK)",
@@ -2049,12 +2702,13 @@
    "teksti": "Kun kamera seisoo ja maan muisti on täynnä, maa asettuu: jono tyhjenee, luonteja ja ylärajan vapautuksia ei enää tule, näkyvä maa on yhtä tarkka tai tarkempi kuin nyt eikä muisti kasva. Liikkuessa uudet laatat tulevat kuten ennen.",
    "lisa": "",
    "edistys": 1,
-   "tila": "työn alla",
+   "tila": "jonossa",
    "tekija": "KS",
-   "jarj": -14,
+   "jarj": -13,
    "omistajalle": "Maan laattoja ei luoda ja vapauteta edestakaisin muistirajalla: seisovassa kuvassa jono tyhjenee",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1798059520196
+   "omistaja_vaihe": "kesken",
+   "ts": 1798141320970,
+   "tilanne": "24.12. 18.0x: Muistirajan korjaus on tehty, mutta sen testit odottavat vielä ajovuoroa."
   },
   {
    "otsikko": "Pariisin nähtävyyskorttien luennat peliin: 80 korttia uudella äänitteellä ja nostolliset … (NUI)",
@@ -2232,14 +2886,13 @@
    "teksti": "Kun pelaaja lentää tai kävelee Pariisissa, kuva näyttää filmille kuvatulta kuten vanhassa pelissä: kirkkaat kohdat hehkuvat pehmeästi, varjot ovat hieman viileät ja valo lämmin, kuvassa on hieno rae ja reunat tummuvat tuskin huomattavasti, ja kaukaisuus pehmenee usvaan. Teksti ja valikot pysyvät terävinä. Jokaisen efektin hinta on mitattu, ja peli pyörii yhä 60 kuvaa sekunnissa.",
    "lisa": "",
    "edistys": 1,
-   "tila": "odottaa",
+   "tila": "jonossa",
    "tekija": "VS",
    "jarj": -14,
    "omistajalle": "Kuvan lisäefektit uuteen peliin: sironta, pehmennys, hehku ja rae",
    "omistaja_vaihe": "kesken",
-   "ts": 1797952926920,
-   "este": "Pariisi 60 ja värin ulostulo ensin mainiin",
-   "tilanne": "22.12. 17.2x: 22.12. 17.2x: Omistaja (P-261222-23): efektit karsittavissa laitetason mukaan, ensin kaikki M1-iPadilla. Kansio päivitetty; odottaa Pariisi 60:tä ja värejä."
+   "ts": 1798119326076,
+   "tilanne": "24.12. 15.3x: 24.12. 15.32: uudet tehosteet vain uusimmille laitteille (tasot 3–4), P-261224-45; SUUNNITTELU tekee suunnitelman, sitten omistajalle\n\nAiempi: 22.12. 17.2x: 22.12. 17.2x: Omistaja (P-261222-23): efektit karsittavissa laitetason mukaan, ensin kaikki M1-iPadilla. Kansio päivitetty; odottaa Pariisi 60:tä ja värejä."
   },
   {
    "otsikko": "Nähtävyysmallit eivät piirry pääkuvaan kahdesti (peilikuvan kerros vain peiliin) (LAV)",
@@ -3927,13 +4580,15 @@
    "otsikko": "Kansien lähipinnan korkeus oikein yhteisessä kork-interpoloinnissa (p3g_r.py): ramppien … (NS)",
    "teksti": "Kansien kävelypinta liittyy ramppeihin sileästi: yhteinen korkeusinterpolointi ei tee ohuita jyrkkiä reunakolmioita, ja väliaikainen lukko 73 / 200 palaa 50 / 159,5:een.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "NS",
    "jarj": -28,
    "omistajalle": "Kansien lähipinnan korkeus oikein yhteisessä kork-interpoloinnissa: ramppien liitosten ohuet jyrkät reunakolmiot pois",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797772432040
+   "ts": 1798129203188,
+   "tilanne": "24.12. 18.2x: Kävelysiltojen ramppien jyrkkä pinta pieneni neljäsosaan ja on mukana pelin uusimmassa koodissa.",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Laitetasojen varjo ja valo: neljän kiinteän tason arvot mittauksesta alueella Louvre … (VS)",
@@ -3958,8 +4613,8 @@
    "jarj": 0,
    "omistajalle": "Pariisin keskusta Louvresta Notre-Damelle valmiiksi ensin, muut sen jälkeen.",
    "omistaja_vaihe": "kesken",
-   "ts": 1797981140328,
-   "tilanne": "23.12. 01.1x: Maalisivu voimassa (P-261223-4), kohdat 1–7. Järjestys: tärkeimmät kohteet todellisiksi, sitten talot katukuvista."
+   "ts": 1798128585303,
+   "tilanne": "24.12. 18.0x: Louvren uusi väri ja muodot ovat menossa peliin, mutta julkisivun kivet, patsaat, ikkunat, katto ja pihan kiveys ovat vielä tekemättä.\n\nAiempi: 23.12. 01.1x: Maalisivu voimassa (P-261223-4), kohdat 1–7. Järjestys: tärkeimmät kohteet todellisiksi, sitten talot katukuvista."
   },
   {
    "otsikko": "Kuormassa heiluvat testit vakaiksi ja KUORMAVARO-lista tyhjäksi: m2KukaanEiJaaUlos ensin … (JU)",
@@ -4147,7 +4802,8 @@
    "tekija": "KS",
    "jarj": -61,
    "pyynto": "P-261220-3",
-   "ts": 1797754534140,
+   "ts": 1798136028459,
+   "tilanne": "24.12. 20.1x: PT 24.12.: 01a83f41f on mainissa, mutta palautus täytti vain M 5/9 (puuttuu M5, M6, M8, M9). Ei suljeta.",
    "este": "sama kuin [-68] Sama katu samana joka kulmasta (SUUNNITTELUN kansio 10.12)"
   },
   {
@@ -5609,8 +6265,9 @@
    "tekija": "NS",
    "jarj": -29,
    "omistajalle": "Alakatujen luiskat c: osan B rajat täyteen: pelaaja kulkee Seinen alakaduilla, luiskilla",
-   "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797775579130
+   "omistaja_vaihe": "kesken",
+   "ts": 1798136013942,
+   "tilanne": "24.12. 20.1x: PT 24.12.: 2e8ded0ba on mainissa, mutta palautus täytti vain M 1/9; jatko kansiossa 20261223-alakatujen-luiskat-jatko. Ei suljeta."
   },
   {
    "otsikko": "Rantamuurin kivien sävyt pelin etäisyyksiltä: kivien sävyerot näkyvät pelin kameralla … (KS2)",
@@ -7333,11 +7990,13 @@
    "otsikko": "Pariisin peruskartta: tiet ja sillat oikein (uusi peli)",
    "teksti": "OMISTAJAN PÄÄTÖS 15.12. 22.30 (P-261215-11): \"Ei tarvitse vertailua. Kaikki kannattaa tuoda Pariisissa paitsi kuumailmapallo tehdään ilman Googlen laattoja. Kannattaa seuraavaksi ehkä yrittää saada peruskartta missä tiet ja sillat oikein. Se ei onnistunut vielä aiemmassa versiossa.\" Työlistan kärkeen [KK 22.3x]; SUUNNITTELU kirjoittaa kansiot.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "SUUNNITTELU",
    "jarj": 0,
-   "ts": 1797366700571
+   "ts": 1798136013479,
+   "tilanne": "24.12. 20.1x: PT 24.12.: suljettu [KK 24.12. 20.12]; perustelu suunnitelmat/20261224-maali-ei-tiedossa-vertailu.md",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Maan ja veden viat yhtenä nippuna: vesi päättyy vesikentän reunaan, kanavan altaat … (KS)",
@@ -9411,15 +10070,15 @@
    "otsikko": "Meren tumman mannerjalustan syy pallolla ja peruskartalla: yksi Mac-ajo, jossa yksi … (VS)",
    "teksti": "Pelaaja ei näe muutosta. Johtaja ja seuraavan kansion tekijä saavat yhden nimen: mikä kerros tummentaa matalan meren, missä tiedostossa ja millä riveillä, ja millä mekanismilla. Sen perusteella korjaus annetaan oikealle roolille yleisenä sääntönä.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "odottaa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "VS",
    "jarj": -2,
    "omistajalle": "Meren tumman mannerjalustan syy pallolla ja peruskartalla: yksi Mac-ajo, jossa yksi kerros",
    "omistaja_vaihe": "ei aloitettu",
-   "ts": 1797188520155,
-   "tilanne": "13.12. 21.0x: P-261213-29 (OMISTAJAN PÄÄTÖS 21.00, KK 21.00): vain 322:n korjaukset jatkuvat; tämä seis KK:n sanaan asti",
-   "este": "P-261213-29 (OMISTAJAN PÄÄTÖS 21.00, KK 21.00): vain 322:n korjaukset jatkuvat; tämä seis KK:n sanaan asti"
+   "ts": 1798136077831,
+   "tilanne": "24.12. 20.1x: PT: suljettu [KK 24.12. 20.1x]: koskee vanhaa peliä (P-261214-1), ei tehty; uuden pallon vika olisi oma rivinsä\n\nAiempi: 13.12. 21.0x: P-261213-29 (OMISTAJAN PÄÄTÖS 21.00, KK 21.00): vain 322:n korjaukset jatkuvat; tämä seis KK:n sanaan asti",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "ISS-sovelluksen irrotus omaksi sovellukseksi",
@@ -9533,15 +10192,16 @@
    "otsikko": "Aloitusruudun kartan karkeuden ja peruskartan häntimisen syy paikallistetaan (NS)",
    "teksti": "OMISTAJAN PÄÄTÖS 13.12. 10.36 (P-261213-8, versio 224.321): aloitusruudun kartta on huonontunut ja peruskartta häntii; paikallistetaan syy nyt. Annettu NS:lle KK:n viestillä 10.40, ei kansiota.",
    "lisa": "",
-   "edistys": 1,
-   "tila": "jonossa",
+   "edistys": 5,
+   "tila": "valmis",
    "tekija": "SUUNNITTELU",
    "jarj": 0,
    "omistajalle": "Etsitään, miksi aloituskartta on karkea ja häntii",
    "omistaja_vaihe": "kesken",
    "pyynto": "P-261213-9",
-   "ts": 1797152841995,
-   "tilanne": "13.12. 11.0x: OMISTAJA 11.07: pallonäkymäkin muuttunut, merialueet rakeisemmat → aloituskartan karkeus liittyy siihen; onko liikkeen pehmennys kartoitettu häntimisen syynä? Häntimistä ollut pitkään, välillä poissa. SUUNNITTELU + NS:n Mac-ajo.\n\nAiempi: 13.12. 10.5x: OMISTAJAN PÄÄTÖS 10.47 (P-261213-9): kartoitus SUUNNITTELULLE (KK antoi 10.52), ei NS."
+   "ts": 1798136013593,
+   "tilanne": "24.12. 20.1x: PT 24.12.: suljettu [KK 24.12. 20.12]; syy paikallistettu 13.12., perustelu suunnitelmat/20261224-maali-ei-tiedossa-vertailu.md\n\nAiempi: 13.12. 11.0x: OMISTAJA 11.07: pallonäkymäkin muuttunut, merialueet rakeisemmat → aloituskartan karkeus liittyy siihen; onko liikkeen pehmennys kartoitettu häntimisen syynä? Häntimistä ollut pitkään, välillä poissa. SUUNNITTELU + NS:n Mac-ajo.\n\nAiempi: 13.12. 10.5x: OMISTAJAN PÄÄTÖS 10.47 (P-261213-9): kartoitus SUUNNITTELULLE (KK antoi 10.52), ei NS.",
+   "valmistui": "24.12."
   },
   {
    "otsikko": "Pariisin lasku alle muistivahdin VIKA-rajan: julkaisun kuvasarja pääsee Pariisin laskun … (NS)",
@@ -56173,7 +56833,7 @@
    "omistaja_versio": "224.308"
   }
  ],
- "ts": 1798106435171,
+ "ts": 1798146931883,
  "vahti": "kunnossa",
  "asiat": [
   {
@@ -56362,6 +57022,28 @@
    "sana": "KK:24.12. klo 9.5x",
    "odottaa": "PALA-JULKISIVUT: 6e24094a ja uusi iPad-pari",
    "sitten": "haara junaan",
+   "merkinnat": [],
+   "suljettu": {
+    "ts": 1798144545509,
+    "naytto": "Johtaja 24.12.2026 klo 22.3x: ehto purettu (S-02), haara 0a5646999 mainiin portin vihreästä, iPad-pari jälkikäteen"
+   }
+  },
+  {
+   "tunnus": "A-261224-2",
+   "avattu": 1798113036892,
+   "kuka": "NS2",
+   "laji": "EHTO",
+   "mita": "Pariisin uudet puut (ns2/vert-galantin-puut): ennen junaa Swift-testit ja pelikuvaparit Père-Lachaise ja Champs-Élysées",
+   "sana": "KK:JOHTAJA 24.12.2026 n. 13.5x",
+   "merkinnat": []
+  },
+  {
+   "tunnus": "A-261224-3",
+   "avattu": 1798118047664,
+   "kuka": "KK",
+   "laji": "EHTO",
+   "mita": "Kaupungin tekstit sivulle vasta, kun joku muu kuin kirjoittaja on lukenut koko kaupungin lukijana (koskee myös Roomaa)",
+   "sana": "omistaja:P-261224-42",
    "merkinnat": []
   }
  ]
