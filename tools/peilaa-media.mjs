@@ -395,12 +395,14 @@ function karsi(laji, avaimet) {
 /**
  * Erän lisenssit, tekijät ja kuvien osoitteet yhdellä kyselyllä.
  * Special:FilePath ohjaa toiselle palvelimelle eikä ovi seuraa ohjauksia,
- * joten pienennöksen osoite kysytään rajapinnasta (iiurlwidth). Palauttaa
+ * joten osoite kysytään rajapinnasta. Se on aina ALKUPERÄINEN: valmiit
+ * pienennökset ovat palvelimella, jolta ovi ei hae (24.12.2026), ja
+ * pienennys tehdään itse (tools/pienenna-kuva.mjs). Palauttaa
  * nimi → { url, lisenssi, tekija }; Commonsista puuttuva nimi jää pois.
  */
-function commonsMeta(nimet, leveys) {
+function commonsMeta(nimet) {
   const { query = {} } = oviJson('https://commons.wikimedia.org/w/api.php?format=json&action=query&redirects=1'
-    + `&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=${leveys}&titles=`
+    + `&prop=imageinfo&iiprop=url|extmetadata&titles=`
     + encodeURIComponent(nimet.map((t) => `File:${t}`).join('|')));
   // Rajapinta vastaa siistityllä nimellä (alaviivat, alkukirjain) ja
   // siirretyn tiedoston uudella nimellä.
@@ -415,13 +417,15 @@ function commonsMeta(nimet, leveys) {
     if (!tieto) continue;
     const m = tieto.extmetadata ?? {};
     ulos.set(nimi, {
-      url: tieto.thumburl ?? tieto.url,
+      url: tieto.url,
       lisenssi: puhdista(m.LicenseShortName?.value),
       tekija: puhdista(m.Artist?.value).slice(0, 120),
     });
   }
   return ulos;
 }
+
+let pienenna = null;
 
 async function lataaKuvat(nimet, alikansio, leveys) {
   const kansio = join(ULOS, alikansio);
@@ -444,8 +448,11 @@ async function lataaKuvat(nimet, alikansio, leveys) {
     });
     let meta = new Map();
     let metaVika = null;
+    // Vasta tässä: äänien peilaus (GitHubin kone) ja tauko eivät tarvitse sharpia. Ennen ensimmäistä pyyntöä: ilman
+    // sharpia haettua kuvaa ei voisi käyttää.
+    if (uudet.length && !wikimediaKiinni()) ({ pienenna } = await import('./pienenna-kuva.mjs'));
     if (uudet.length && !wikimediaKiinni()) {
-      try { meta = commonsMeta(uudet, leveys); } catch (e) { metaVika = oviVirhe(e); }
+      try { meta = commonsMeta(uudet); } catch (e) { metaVika = oviVirhe(e); }
     }
     for (const nimi of uudet) {
       const kohde = peiliKuvaPolku(nimi, alikansio).slice(alikansio.length + 1);
@@ -469,7 +476,7 @@ async function lataaKuvat(nimet, alikansio, leveys) {
       let vika = metaVika ?? (url ? null : 'ei löydy Commonsista');
       if (!vika) {
         try {
-          writeFileSync(polku, ovesta(url));
+          writeFileSync(polku, await pienenna(ovesta(url), leveys));
           vika = kelpaa(polku, null);
         } catch (e) { vika = oviVirhe(e); }
       }
@@ -648,8 +655,8 @@ if (k.eiAania.length) {
 }
 mkdirSync(ULOS, { recursive: true });
 
-if (!VAIN || VAIN === 'kuvat') { karsi('kuvat', k.kuvat); await lataaKuvat(k.kuvat, 'kuvat', 1200); }
-if (!VAIN || VAIN === 'liput') { karsi('liput', k.liput); await lataaKuvat(k.liput, 'liput', 320); }
+if (!VAIN || VAIN === 'kuvat') { karsi('kuvat', k.kuvat); await lataaKuvat(k.kuvat, 'kuvat', 1280); }
+if (!VAIN || VAIN === 'liput') { karsi('liput', k.liput); await lataaKuvat(k.liput, 'liput', 330); }
 if (!VAIN || VAIN === 'aanet') { karsi('aanet', k.aanet); lataaAanet(k.aanet); }
 if (!VAIN || VAIN === 'tekstit') { karsi('tekstit', k.wikit); lataaTekstit(k.wikit); }
 

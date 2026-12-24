@@ -69,7 +69,11 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Mac-ajokoneen valmistelu
-        run: tools/mac-ajovalmis.sh
+        run: tools/mac-ajovalmis.sh --sharp
+
+      # Vain täällä: testien oma kone ei asenna sharpia ja ohittaa nämä.
+      - name: Tarkista kuvien pienennys
+        run: node --test tests/pienenna-kuva.test.mjs
 
       - name: Nouda manifesti ämpäristä
         run: tools/peili-ampari.sh nouda

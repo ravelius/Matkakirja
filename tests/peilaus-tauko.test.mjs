@@ -39,7 +39,7 @@ if (u.hostname === 'upload.wikimedia.org') {
   tulos.query.redirects = [{ from: 'File:Vanha nimi.jpg', to: 'File:Uusi nimi.jpg' }];
   nimet.map((n) => n.replaceAll('_', ' ').replace('Vanha nimi', 'Uusi nimi')).forEach((n, i) => {
     tulos.query.pages[i] = n.includes('Puuttuva') ? { title: n, missing: '' } : { title: n, imageinfo: [{
-      url: 'https://upload.wikimedia.org/taysi', thumburl: 'https://upload.wikimedia.org/' + u.searchParams.get('iiurlwidth') + '/' + encodeURIComponent(n),
+      url: 'https://upload.wikimedia.org/taysi/' + encodeURIComponent(n), thumburl: 'https://thumb.wikimedia.org/' + encodeURIComponent(n),
       extmetadata: { LicenseShortName: { value: 'CC BY 4.0' }, Artist: { value: '<b>Tekijä</b>' } } }] };
   });
   fs.writeFileSync(ulos, JSON.stringify(tulos));
@@ -71,6 +71,9 @@ function peilaa(nimi, { auki, aikaraja, vain, torju = '', yhteys = '', kuvat = [
   for (const k of ['tools', 'js/packs', 'js/linssit', 'media']) mkdirSync(join(puu, k), { recursive: true });
   const linkki = (f) => symlinkSync(join(REPO, f), join(puu, f));
   ['tools/leikkaa-mp3.mjs', 'tools/hae-viitekuvat.mjs', 'js/media.js'].forEach(linkki);
+  // Pienennyksen sijainen (oikea: tests/pienenna-kuva.test.mjs): testien kone ei asenna sharpia.
+  writeFileSync(join(puu, 'tools/pienenna-kuva.mjs'), `import { appendFileSync } from 'node:fs';
+export async function pienenna(alku, leveys) { appendFileSync(process.env.KOE_LOKI, 'pienenna ' + leveys + '\\n'); return Buffer.concat([alku, Buffer.alloc(1)]); }`);
   writeFileSync(join(puu, 'js/packs/valokuvat-flickr.js'), 'export const VALOKUVAT_FLICKR = new Map();');
   writeFileSync(join(puu, 'js/packs/historian-hetket.js'), 'export const HISTORIAN_HETKET = [];');
   for (const f of ['aani-ehdokkaat', 'ui', 'sisaltotaulut', 'fokusnosto', 'packs/africa-artikkelit', 'packs/europe-artikkelit']) writeFileSync(join(puu, `js/${f}.js`), '');
@@ -88,7 +91,7 @@ function peilaa(nimi, { auki, aikaraja, vain, torju = '', yhteys = '', kuvat = [
   // Kummassakin asennossa: curl hakee vain ääniä, Wikimedia kulkee ovesta.
   assert.deepEqual(kutsut.filter((k) => k.startsWith('curl') && !k.includes(AANI)), []);
   return {
-    media, ulos: r.stdout, ovi: kutsut.filter((k) => k.startsWith('ovi')).map((k) => k.slice(4)), curl: kutsut.filter((k) => k.startsWith('curl')),
+    media, kutsut, ulos: r.stdout, ovi: kutsut.filter((k) => k.startsWith('ovi')).map((k) => k.slice(4)), curl: kutsut.filter((k) => k.startsWith('curl')),
     manifesti: JSON.parse(readFileSync(join(media, 'manifesti.json'), 'utf8')),
   };
 }
@@ -120,21 +123,23 @@ test('auki: kuvat, liput ja tekstit ovesta; siistitty ja siirretty nimi löytyv�
   const r = peilaa('auki', { auki: true, kuvat: ['Yksi_kuva.jpg', 'Vanha nimi.jpg', 'Puuttuva.jpg'] });
   for (const n of ['Yksi_kuva.jpg', 'Vanha nimi.jpg']) {
     const { tiedosto, alkuperainen, ...muut } = r.manifesti.kuvat[n];
-    assert.deepEqual(muut, { lisenssi: 'CC BY 4.0', tekija: 'Tekijä', koko: 204 });
+    assert.deepEqual(muut, { lisenssi: 'CC BY 4.0', tekija: 'Tekijä', koko: 205 });
     assert.ok(existsSync(join(r.media, tiedosto))); assert.match(alkuperainen, /Special:FilePath/);
   }
-  assert.equal(r.manifesti.liput['Flag of X.svg'].koko, 204); assert.equal(r.manifesti.kuvat['Puuttuva.jpg'].koko, undefined);
+  assert.equal(r.manifesti.liput['Flag of X.svg'].koko, 205); assert.equal(r.manifesti.kuvat['Puuttuva.jpg'].koko, undefined);
   assert.match(r.ulos, /Virheitä: 1\n.*Puuttuva\.jpg → ei löydy Commonsista/); assert.doesNotMatch(r.ulos, /tauolla/);
   const kuvat = r.ovi.filter((o) => o.includes('upload.wikimedia.org'));
-  assert.equal(kuvat.filter((o) => o.includes('/1200/')).length, 2); assert.equal(kuvat.filter((o) => o.includes('/320/')).length, 1);
+  // Alkuperäiset haetaan ja pienennetään itse; valmiin pienennöksen palvelimelle ei mennä.
+  assert.equal(kuvat.filter((o) => o.includes('/taysi/')).length, 3); assert.ok(!r.ovi.some((o) => /thumb|iiurlwidth/.test(o)));
+  assert.deepEqual(r.kutsut.filter((x) => x.startsWith('pienenna')), ['pienenna 1280', 'pienenna 1280', 'pienenna 330']);
   for (const o of r.ovi) assert.equal(o.endsWith(' --wikimedia-rajapinta'), o.includes('/w/api.php?'), o);
   const teksti = JSON.parse(readFileSync(join(r.media, 'lahteet/oulu.json'), 'utf8'));
   assert.equal(teksti.fi.artikkeli, 'Teksti fi.wikipedia.org'); assert.equal(teksti.en.tiivistelma, 'Teksti en.wikipedia.org');
 });
 
 test('auki, palvelin torjuu kesken: loput odottavat, uutta pyyntöä ei tehdä, oven virhetiedosto ei päädy peiliin', () => {
-  const r = peilaa('torjuu', { auki: true, kuvat: ['A.jpg', 'B.jpg', 'C.jpg'], torju: '/1200/File%3AB.jpg' });
-  assert.deepEqual(r.ovi.map((o) => o.replace(/\?.*/, '')), ['https://commons.wikimedia.org/w/api.php', 'https://upload.wikimedia.org/1200/File%3AA.jpg', 'https://upload.wikimedia.org/1200/File%3AB.jpg']);
+  const r = peilaa('torjuu', { auki: true, kuvat: ['A.jpg', 'B.jpg', 'C.jpg'], torju: '/taysi/File%3AB.jpg' });
+  assert.deepEqual(r.ovi.map((o) => o.replace(/\?.*/, '')), ['https://commons.wikimedia.org/w/api.php', 'https://upload.wikimedia.org/taysi/File%3AA.jpg', 'https://upload.wikimedia.org/taysi/File%3AB.jpg']);
   assert.deepEqual(kuvatiedostot(r), ['a.jpg']); assert.ok(r.manifesti.aanet[AANI].koko > 0);
   assert.match(r.ulos, /Virheitä: 0/); assert.match(r.ulos, /tauolla \(VIRHE HTTP 429;.*\): 4 odottaa/);
 });
@@ -155,7 +160,7 @@ test('Wikimedia peilataan vain Macilla: GitHubin kone hakee äänet, Mac kuvat j
   const lajit = (t) => [...t.matchAll(/peilaa-media\.mjs --ulos media --vain (\S+)/g)].map((m) => m[1]);
   const github = kulku('peilaa.yml'); const mac = kulku('peilaa-macilla.yml');
   assert.match(github, /runs-on: ubuntu-latest/); assert.deepEqual(lajit(github), ['aanet']); assert.match(github, /peili-ampari\.sh vie aanet$/m);
-  assert.match(mac, /runs-on: \[self-hosted, macOS\]/); assert.deepEqual(lajit(mac), ['kuvat', 'liput']); assert.match(mac, /peili-ampari\.sh vie kuvat liput$/m);
+  assert.match(mac, /runs-on: \[self-hosted, macOS\]/); assert.deepEqual(lajit(mac), ['kuvat', 'liput']); assert.match(mac, /mac-ajovalmis\.sh --sharp$/m); assert.match(mac, /peili-ampari\.sh vie kuvat liput$/m);
   // julkinen repo: self-hosted-kone ei saa laueta pushista eikä PR:stä, ja kesken olevaa ajoa ei katkaista
   assert.doesNotMatch(mac, /^\s*(push|pull_request\w*):/m); assert.match(mac, /github\.actor == github\.repository_owner/); assert.match(mac, /cancel-in-progress: false/);
   assert.doesNotMatch(github + mac, /yhteysosoite|wikimedia-yhteys/i);   // osoite vain Macin tiedostosta, ovi lukee sen itse
