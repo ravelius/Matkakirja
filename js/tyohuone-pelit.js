@@ -201,7 +201,7 @@ export const PELIT = {
     },
     {
       nimi: 'Reittipulma',
-      kuvaus: 'Miten tähän kaupunkiin pääsi vuonna 1873 — juna, '
+      kuvaus: 'Miten tähän kaupunkiin pääsi vuosina 1873–1875: juna, '
         + 'höyrylaiva, kameli vai jalan? Kartta ja kolme reittiä, '
         + 'joista yksi oli oikeasti mahdollinen.',
       sopii: 'Matkanteon tarinat ja käännekohdat: kanavat, solat, '
