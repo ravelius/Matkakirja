@@ -17,11 +17,11 @@ SÄÄNNÖT:
 
 EI VIKA:
 - Päiväntasaajan Guinean pääkaupunki on Ciudad de la Paz; Malabo mainitaan esittelyssä.
-- Pyöristetty luku (lähes sata metriä, 1430-luvulla) on päätös, ei epätarkkuus.
-- Pompidou-keskuksen kortin tieto sulkemisesta ja avautumisesta 2030 jää korttiin; se päivitetään vuonna 2030.
+- Pyöristetty luku (lähes sata metriä) on päätös.
+- Pompidou-kortin tieto avautumisesta 2030 jää; päivitys 2030.
 
 TEKOTAPA:
-- Verkkohaku: vain tools/hae-robots.py (robots.txt ensin; kielto pysäyttää haun). Poikkeus [P-261123-33]: Freesound /apiv2/ omistajan tokenilla vain ÄÄ-3:n 19 ääneen; ei selausta, 1 pyyntö ≥ 2 s, 429/403 → seis; CC0 tai CC BY.
+- Verkkohaku: vain tools/hae-robots.py (robots.txt ensin; kielto pysäyttää haun). Wikimedian yhteysosoite vain User-Agentissa, ei gitiin eikä lokiin [P-261224-17]. Poikkeus [P-261123-33]: Freesound /apiv2/ omistajan tokenilla vain ÄÄ-3:n 19 ääneen; ei selausta, 1 pyyntö ≥ 2 s, 429/403 → seis; CC0 tai CC BY.
 - Luettavan tekstin muutos: tools/aanitysjono/tarkista.mjs (jonorivi samaan committiin).
 - Raportit: docs/raportit/ (faktat, seulonnat).
 - Kieli: tekstit-ja-kieli. Havainnekuvan tyyli ja merkintä: tyylikirja. Luvat: lisenssit-ja-lataukset. Ääni: kertojaaanet.
