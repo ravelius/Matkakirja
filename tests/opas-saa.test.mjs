@@ -68,7 +68,7 @@ test('/opas/saa: MET:n ehdot (UA, 4 desimaalia), 15 min välimuisti kaupunkia ko
       'sade_mm_h', 'sumu_pct', 'tila', 'tuulen_suunta_ast', 'tuuli_ms', 'ukkonen'].sort());
     assert.equal(kutsut.length, 1);
     assert.match(kutsut[0].url, /^https:\/\/api\.met\.no\/weatherapi\/locationforecast\/2\.0\/complete\?lat=50\.0871&lon=14\.4208$/);
-    assert.match(kutsut[0].ua, /^Matkakirja-opas\/1\.0 \(.*@/);
+    assert.match(kutsut[0].ua, /^Matkakirja-opas\/1\.0 \(\+https:\/\/matkakirja\.app\)$/);
     assert.equal((await hae('lat=50.09&lon=14.43&kaupunki=praha', NATIIVI, '10.7.0.2')).status, 200);
     assert.equal(kutsut.length, 1, 'sama kaupunki välimuistista');
   });
