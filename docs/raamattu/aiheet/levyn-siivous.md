@@ -9,7 +9,7 @@ SÄÄNNÖT:
 10. Toisen työkalun NAS-kansioon ei kirjoiteta. Codexin tiedostoja (jako/kailua) emme poista: pyyntö Codexin postiin. Siirrämme ja poistamme vain omia (tili koodaus) tiedostoja; soitinkirjastoihin ja muiden tilien tiedostoihin ei kosketa. [P-261217-4] [P-261224-2] [R-12.19]
 11. Käännöskansiossa 2 uusinta ja käytössä oleva appi; lokikansioon kuvat, konsoli, raportti, uusin appi. [R-12.19]
 12. Natiivikoodi GitHub-peiliin tunneittain, NAS:lle öisin; kuntotarkastus valvoo ikää. Ajastuksia muuttaa vain KK; tiedostoja ei siirretä linkeiksi. [P-261112-14]
-13. Levytila haetaan aina ensin ja ajoissa omista vanhoista tiedostoista (tili koodaus). PT siivoaa työpuut säännön 8 mukaan päivittäin, ei vasta rajan alla; levyn luku joka nippuun. Muiden tiedostojen (soitinkirjastot, muut tilit, Codex) poistoa tai siirtoa ei ehdoteta KK:lle eikä omistajalle. [P-261224-2] [P-261224-3]
+13. Levytila haetaan aina ensin ja ajoissa omista vanhoista tiedostoista (tili koodaus). PT siivoaa työpuut säännön 8 mukaan päivittäin, ei vasta rajan alla; levyn luku ja suurimmat jäljellä olevat erät joka nippuun. Tavoite vähintään 110 Gi vapaana, vain omista. [P-261224-5] Muiden tiedostojen (soitinkirjastot, muut tilit, Codex) poistoa tai siirtoa ei ehdoteta KK:lle eikä omistajalle. [P-261224-2] [P-261224-3]
 
 EI VIKA:
 - Siirretyn kansion paikalla T7-linkki.
