@@ -8,7 +8,7 @@
 
 <img src="assets/apuraha/pariisi-kartta-louvre.jpg" alt="Pariisi vinosti ylhäältä: Louvre, Seine ja Cité-saari." width="640">
 
-Sinä olet nuori Fogg. Löydät vintiltä isoisäsi matkalaukun ja matkapäiväkirjan vuodelta 1873. Lähdet hänen jäljilleen maailman ympäri ja etsit aarteita, jotka maailma on unohtanut. Tavoite on kiertää maailma alle 80 päivässä.
+Sinä olet nuori Fogg. Löydät vintiltä isoisäsi matkalaukun ja matkapäiväkirjan vuosilta 1873–1875. Lähdet hänen jäljilleen maailman ympäri ja etsit aarteita, jotka maailma on unohtanut. Tavoite on kiertää maailma alle 80 päivässä.
 
 Maailma on tämän päivän maailma. Vain ulkoasu on vanha: paperia, mustetta ja isoisän ääni.
 
