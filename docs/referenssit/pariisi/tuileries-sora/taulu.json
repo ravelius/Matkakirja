@@ -1,0 +1,129 @@
+{
+  "taso": "pariisi",
+  "laji": "tuileries-sora",
+  "nimi": "Tuileries'n ja Carrousel'n puutarhan sorakäytävät (stabiloitu kalkkikivisora)",
+  "suoja": "ei koske (maan pinta)",
+  "tuntomerkit": [
+    {
+      "teksti": "vaalea, lähes valkoinen kalkkikivisora; auringossa kerma-valkoinen, varjossa harmaanbeige; ei okraa",
+      "etaisyys_m": 30,
+      "pakollinen": true
+    },
+    {
+      "teksti": "pinta tasainen ja tamppautunut, rae hieno (ei irtokiviä näkyvissä 10 m:stä)",
+      "etaisyys_m": 10,
+      "pakollinen": true
+    }
+  ],
+  "mitat": [],
+  "varit": [],
+  "kuluma": [],
+  "sijoitus": "puiston käytävät ja aukiot (OSM surface compacted|fine_gravel|gravel)",
+  "kuvat": [
+    {
+      "id": "k1",
+      "tiedosto": "k1-the-arch-from-the-jardin-des-tuileries-paris-23-.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:The Arch from the Jardin des Tuileries, Paris 23 August 2016.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:The_Arch_from_the_Jardin_des_Tuileries,_Paris_23_August_2016.jpg",
+      "tekija": "Guilhem Vellut from Paris, France",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-24",
+      "sha256": "5c14bccf6a40fb783bb7aafb35755f387916db8ac596c339112a84085d7f067a",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": [
+        80,
+        1000,
+        320,
+        60
+      ],
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067,
+      "soraruudut": {
+        "ilta": [
+          80,
+          1000,
+          320,
+          60
+        ],
+        "varjo": [
+          500,
+          1012,
+          300,
+          50
+        ]
+      },
+      "lainattu": "pariisi/kaari-carrousel k1"
+    },
+    {
+      "id": "k2",
+      "tiedosto": "k2-louvre-rudloff-16.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Louvre Rudloff 16.JPG",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Louvre_Rudloff_16.JPG",
+      "tekija": "Pierre Rudloff",
+      "lisenssi": "CC0",
+      "haettu": "2026-11-24",
+      "sha256": "4771d20d2b641a870d445651efc29efa7bdc19172534ba6d182d463fbb71509c",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": [
+        100,
+        880,
+        560,
+        300
+      ],
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1200,
+      "soraruudut": {
+        "aurinko": [
+          100,
+          880,
+          560,
+          300
+        ]
+      },
+      "lainattu": "pariisi/kaari-carrousel k2"
+    },
+    {
+      "id": "k3",
+      "tiedosto": "k3-arc-de-triomphe-du-carrousel-september-1-2012.jpg",
+      "rooli": "yksityiskohta",
+      "tiedosto_commons": "File:Arc de Triomphe du Carrousel September 1, 2012.jpg",
+      "lahdesivu": "https://commons.wikimedia.org/wiki/File:Arc_de_Triomphe_du_Carrousel_September_1,_2012.jpg",
+      "tekija": "Marko Kudjerski from Toronto, Canada",
+      "lisenssi": "CC BY 2.0",
+      "haettu": "2026-11-24",
+      "sha256": "a6ae5ac797c91838b9e3ad33908e0c1fb61addb7ecf1d1e6a2e3d7dd6883b427",
+      "kuvausetaisyys_m": null,
+      "kohteen_ruutu": [
+        480,
+        900,
+        200,
+        70
+      ],
+      "paikka": null,
+      "suunta": null,
+      "leveys": 1600,
+      "korkeus": 1067,
+      "soraruudut": {
+        "aurinko": [
+          480,
+          900,
+          200,
+          70
+        ]
+      },
+      "lainattu": "pariisi/kaari-carrousel k3"
+    }
+  ],
+  "pelipaikka": null,
+  "kortti": null,
+  "ei_tiedeta": [
+    "soran raekoko ja kerrospaksuus (ei lähdettä)"
+  ],
+  "hyvaksytty": null
+}
