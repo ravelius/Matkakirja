@@ -42,7 +42,8 @@ yrita () {
 }
 
 # Puuttuva manifesti (tyhjä ämpäri) ei ole virhe: tiedostoa ei synny, ja työ alkaa tyhjästä. Muu virhe pysäyttää:
-# tyhjästä jatkaminen hakisi koko aineiston uudestaan.
+# tyhjästä jatkaminen hakisi koko aineiston uudestaan. Siksi vain aws-clin oma koodi (404) tai (NoSuchKey) kelpaa,
+# ei mikä tahansa 404 virhetekstissä (esim. pyynnön tunnisteessa).
 nouda_manifesti () {
   local n=0 loki
   rm -f "$1"
@@ -52,7 +53,7 @@ nouda_manifesti () {
       echo "Manifesti noudettu: $(wc -c < "$1" | tr -d ' ') tavua"
       return 0
     fi
-    if printf '%s' "$loki" | grep -qiE 'does not exist|NoSuchKey|404'; then
+    if printf '%s' "$loki" | grep -qE '\((404|NoSuchKey)\)'; then
       echo 'Ämpärissä ei vielä ole manifesti.json:ia: jatketaan tyhjästä.'
       return 0
     fi
@@ -78,7 +79,10 @@ koesta () {
 case "${1:-}" in
   nouda)
     mkdir -p media
+    rm -f media/manifesti-alku.json
     nouda_manifesti media/manifesti.json
+    # Lähtötilanne talteen: vie erottaa siitä karsitun rivin (oli alussa) kadonneesta (ei ollut).
+    [ ! -f media/manifesti.json ] || cp media/manifesti.json media/manifesti-alku.json
     ;;
   vie)
     shift
@@ -94,15 +98,27 @@ case "${1:-}" in
         --size-only --no-progress --cache-control 'public, max-age=2592000' --cli-connect-timeout 10 --cli-read-timeout 120
     done
     nouda_manifesti media/manifesti-tuore.json
+    # MANIFESTISUOJA: väärä "tyhjä" ei saa pyyhkiä julkaistuja rivejä. peilaa-media.mjs karsii tarkoituksella rivit, joita
+    # peli ei enää käytä, joten pelkkä rivien väheneminen ei ole virhe. Virhe on, jos ämpärin rivi puuttuu omasta
+    # manifestista eikä se ollut mukana ajon alussakaan, tai jos lajilta katoaisivat kaikki rivit.
     node -e '
       const fs = require("node:fs");
-      const [oma, tuore, ulos, ...lajit] = process.argv.slice(1);
+      const [oma, alku, tuore, ulos, ...lajit] = process.argv.slice(1);
       const lue = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
-      const o = lue(oma); const t = fs.existsSync(tuore) ? lue(tuore) : { ...o };
-      for (const l of lajit) t[l] = o[l];
+      const seis = (syy) => { console.log(`::error::Manifestia ei viety: ${syy}`); process.exit(1); };
+      const o = lue(oma); const a = fs.existsSync(alku) ? lue(alku) : null;
+      if (a && !fs.existsSync(tuore)) seis("ajon alussa ämpärissä oli manifesti, nyt sitä ei löydy.");
+      const t = fs.existsSync(tuore) ? lue(tuore) : { ...o };
+      for (const l of lajit) {
+        const omat = o[l] ?? {}; const julkaistut = Object.keys(t[l] ?? {});
+        const kadonneet = julkaistut.filter((x) => !Object.hasOwn(omat, x) && !Object.hasOwn(a?.[l] ?? {}, x));
+        if (kadonneet.length) seis(`${l}: ${kadonneet.length} julkaistua riviä puuttuu, eikä niitä ollut ajon alussakaan (esim. ${kadonneet[0]}).`);
+        if (julkaistut.length && !Object.keys(omat).length) seis(`${l}: kaikki ${julkaistut.length} riviä katoaisivat.`);
+        t[l] = omat;
+      }
       t.luotu = o.luotu;
       fs.writeFileSync(ulos, JSON.stringify(t, null, 1));
-    ' media/manifesti.json media/manifesti-tuore.json media/manifesti-vienti.json "$@"
+    ' media/manifesti.json media/manifesti-alku.json media/manifesti-tuore.json media/manifesti-vienti.json "$@"
     # Lyhyt välimuisti: manifesti muuttuu joka ajolla, ja työhuone lukee sen.
     yrita aws s3 cp media/manifesti-vienti.json "$ampari/manifesti.json" --endpoint-url "$paate" \
       --content-type application/json --cache-control 'public, max-age=300' --cli-connect-timeout 10 --cli-read-timeout 60

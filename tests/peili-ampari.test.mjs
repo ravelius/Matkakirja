@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const REPO = fileURLToPath(new URL('..', import.meta.url));
 const AWS = `#!/bin/bash
 echo "aws $*" >> "$KOE/loki.txt"
-[ -n "$KOE_KATKO" ] && { echo 'fatal error: katko'; exit 1; }
+[ -n "$KOE_KATKO" ] && { echo "fatal error: \${KOE_VIRHE:-katko}"; exit 1; }
 paikallinen () { printf '%s' "\${1/s3:\\/\\/ampari/$KOE/ampari}"; }
 a=$(paikallinen "$3"); b=$(paikallinen "$4")
 if [ "$2" = sync ]; then mkdir -p "$b"; cp -R "$a/." "$b/"; exit 0; fi
@@ -34,11 +34,11 @@ function koe(f) {
 const oma = { luotu: '2026-12-25', kuvat: { A: { tiedosto: 'kuvat/a.jpg', koko: 1 } }, liput: {}, aanet: { vanha: { koko: 1 } }, tekstit: {} };
 
 test('vie: omat lajit omasta, muut tuoreesta manifestista', () => koe(({ k, json, aja, lue }) => {
-  json('media/manifesti.json', oma); writeFileSync(join(k, 'media/kuvat/a.jpg'), 'kuva');
-  json('ampari/manifesti.json', { luotu: '2026-12-24', kuvat: {}, liput: { X: { koko: 2 } }, aanet: { vanha: { koko: 1 }, uusi: { koko: 3 } }, tekstit: {} });
+  json('media/manifesti.json', { ...oma, liput: { X: { koko: 2 } } }); writeFileSync(join(k, 'media/kuvat/a.jpg'), 'kuva');
+  json('ampari/manifesti.json', { luotu: '2026-12-24', kuvat: {}, liput: { X: { koko: 1 } }, aanet: { vanha: { koko: 1 }, uusi: { koko: 3 } }, tekstit: {} });
   const r = aja(['vie', 'kuvat', 'liput']); assert.equal(r.status, 0, r.stdout + r.stderr);
   const m = lue('ampari/manifesti.json');
-  assert.deepEqual([m.kuvat, m.liput, Object.keys(m.aanet), m.luotu], [oma.kuvat, {}, ['vanha', 'uusi'], '2026-12-25']);
+  assert.deepEqual([m.kuvat, m.liput, Object.keys(m.aanet), m.luotu], [oma.kuvat, { X: { koko: 2 } }, ['vanha', 'uusi'], '2026-12-25']);
   assert.ok(existsSync(join(k, 'ampari/kuvat/a.jpg'))); assert.match(r.stdout, /kuvat\/a\.jpg -> 206, CORS 1/);
 }));
 
@@ -53,4 +53,29 @@ test('nouda: puuttuva manifesti ei ole virhe, katko on; puuttuva salaisuus kerro
   assert.notEqual(aja(['nouda'], { KOE_KATKO: '1' }).status, 0);
   const r = aja(['nouda'], { PEILI_TILI: '' }); assert.equal(r.status, 1); assert.match(r.stdout, /PEILI_TILI/);
   assert.equal(aja(['vie', 'tekstit']).status, 2); assert.equal(aja(['vie']).status, 2);
+}));
+
+test('nouda: vain koodi (404) tai (NoSuchKey) on tyhjä ämpäri, ei 404 muualla virhetekstissä', () => koe(({ aja }) => {
+  const nouda = (virhe) => aja(['nouda'], { KOE_KATKO: '1', KOE_VIRHE: virhe }).status;
+  assert.equal(nouda('An error occurred (404) when calling the HeadObject operation: Not Found'), 0);
+  assert.equal(nouda('An error occurred (NoSuchKey) when calling the GetObject operation'), 0);
+  assert.notEqual(nouda('An error occurred (500) when calling the HeadObject operation, request id 7f404a'), 0);
+  assert.notEqual(nouda('Could not connect: host does not exist'), 0);
+}));
+
+test('vie: karsittu rivi saa lähteä, kadonnut ei', () => koe(({ k, json, aja, lue }) => {
+  const rivit = (...n) => Object.fromEntries(n.map((x) => [x, { koko: 1 }]));
+  const ampari = () => json('ampari/manifesti.json', { luotu: '2026-12-24', kuvat: rivit('A', 'B', 'C'), liput: {}, aanet: {}, tekstit: {} });
+  const vie = (kuvat) => { json('media/manifesti.json', { ...oma, kuvat }); return aja(['vie', 'kuvat']); };
+  const ennallaan = (r, syy) => { assert.equal(r.status, 1); assert.match(r.stdout, syy); assert.deepEqual(Object.keys(lue('ampari/manifesti.json').kuvat), ['A', 'B', 'C']); };
+  // Alku oli väärin tyhjä: ajo haki yhden kuvan ja pyyhkisi muut.
+  ampari(); ennallaan(vie(rivit('A')), /kuvat: 2 julkaistua riviä puuttuu.*esim\. B/);
+  // Oikea alku, mutta kaikki rivit katoaisivat.
+  assert.equal(aja(['nouda']).status, 0); ennallaan(vie({}), /kaikki 3 riviä katoaisivat/);
+  // Oikea alku: karsinta poisti rivin B ja ajo lisäsi rivin D.
+  const r = vie(rivit('A', 'C', 'D')); assert.equal(r.status, 0, r.stdout + r.stderr);
+  assert.deepEqual(Object.keys(lue('ampari/manifesti.json').kuvat), ['A', 'C', 'D']);
+  // Manifesti oli alussa mutta ei enää viennissä.
+  assert.equal(aja(['nouda']).status, 0); rmSync(join(k, 'ampari/manifesti.json'));
+  const s = vie(rivit('A')); assert.equal(s.status, 1); assert.match(s.stdout, /nyt sitä ei löydy/); assert.ok(!existsSync(join(k, 'ampari/manifesti.json')));
 }));
