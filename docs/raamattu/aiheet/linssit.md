@@ -14,7 +14,7 @@ SÄÄNNÖT:
 9. Vaikea historia näytetään sellaisena kuin se oli, 13+ sävyllä ja halventamatta; profeettoja ei kuvata tunnistettavina. [R-2.113] [R-2.110]
 10. Keskeneräinen linssi vain kehittäjälle: Linssit › Keskeneräiset. [R-2.74]
 11. Keksinnöt: kello pysähtyy keksinnön vuoteen, valo syttyy sen kaupunkiin ja jää palamaan, pysäkki avaa tiedeliitteen. [R-2.109]
-12. Virta: siirtomaa saa emämaan värin salamana, laivavirrat kantavat lastia; isoisän reitti 1873 kulkee virtojen keskellä. [R-2.112]
+12. Virta: siirtomaa saa emämaan värin salamana, laivavirrat kantavat lastia; isoisän reitti 1873–1875 kulkee virtojen keskellä. [R-2.112]
 13. Ihmisen matka: värivirrat leviävät Afrikasta yhtenä kaarena kertojan lukiessa putkeen; II-versio lisää kohdevalon, sumun ja isommat kuvat. [R-2.114] [R-6.8]
 14. Ajattelija: kipsibysti valokeilassa, kasvot vasta nimen kohdalla, lauseet heijastuvat kasvoille. [R-2.106] [R-2.107]
 15. Radio (natiivi): hämärä topografiakartta yövaloineen, asemat 3D-mastoina, rahina viritettäessä. [R-2.122]

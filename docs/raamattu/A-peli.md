@@ -1,7 +1,7 @@
 # A · Pelin kuvaus (omistaja hyväksyi 12.11.2026 klo 18.09 [P-261112-23]; sama teksti README:n alkuun)
 
 1. Matkakirja on suomenkielinen seikkailupeli 13 vuotta täyttäneille ja aikuisille. Se ei ole lastenpeli.
-2. Pelaaja on nuori Fogg, joka löytää vintiltä isoisänsä matkalaukun ja matkapäiväkirjan vuodelta 1873.
+2. Pelaaja on nuori Fogg, joka löytää vintiltä isoisänsä matkalaukun ja matkapäiväkirjan vuosilta 1873–1875.
 3. Fogg lähtee isoisän jäljille maailman ympäri ja etsii Aarnin luettelon unohdettuja aarteita.
 4. Matka tehdään tämän päivän maailmassa. Vain ulkoasu on vanha: paperia, mustetta ja isoisän ääni.
 5. Pelaaja kulkee kartalla maasta ja kaupungista toiseen, tutkii nähtävyyksiä, kuulee tarinoita ja pelaa matkan varrella pelejä.

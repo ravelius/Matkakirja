@@ -3,7 +3,7 @@
 TAVOITE: Tekstit ovat lyhyitä, eläviä ja ymmärtää kerralla, ja kaupungista jää juttu, jonka kertoo kaverillekin. Peli on 13+-vuotiaille ja aikuisille, ei lastenpeli.
 
 SÄÄNNÖT:
-1. Isoisän teksti on yksityistä vuoden 1873 päiväkirjaa: Horatio kirjoittaa itselleen eikä puhuttele tai neuvo. Siinä on vahva konkreettinen tapahtuma, jonka merkitys avautuu tekstistä. [R-3.6]
+1. Isoisän teksti on yksityistä vuosien 1873–1875 päiväkirjaa: Horatio kirjoittaa itselleen eikä puhuttele tai neuvo. Siinä on vahva konkreettinen tapahtuma, jonka merkitys avautuu tekstistä. [R-3.6]
 2. Pulun teksti tuo paikan nykyhetkeen linnun silmin, rennosti minä–sinä-muodossa; Livia kuuluu siitä ilman kuvaa. [R-3.6]
 3. Kaupunkiparissa on niin kova juttu, että haluaa lukea seuraavankin; tunnelma tai kuriositeetti ei riitä. [R-3.6] [R-3.16]
 4. Sävy vaihtelee ihmetyksestä huumoriin ja haikeuteen; ei väkisin synkentämistä, mystisiä viittauksia eikä siirappia. [R-3.6] [R-3.21]
