@@ -3,7 +3,7 @@
 TAVOITE: Peli etenee joka päivä, myös tilin vaihtuessa. Kevyin riittävä malli.
 
 SÄÄNNÖT:
-1. Omistajan tilit vuorotellen, kukin ~1,5 vrk. [P-261207-37][P-261110-10][P-261128-21][P-261128-25] 96 %:ssa siirtoprompti ja kaikille käsky lopettaa ja tallentaa; kaikkien pysähdyttyä tieto omistajalle, hän vaihtaa tilin. [P-261224-26] Julkaisu vain omistajan sanalla, ei 97 %:n linkkiä. [P-261205-4]
+1. Omistajan tilit vuorotellen, kukin ~1,5 vrk. [P-261207-37][P-261110-10][P-261128-21][P-261128-25] 96 %:ssa siirtoprompti, kaikille käsky lopettaa ja tallentaa; kaikkien pysähdyttyä tieto omistajalle, hän vaihtaa tilin. [P-261224-26] Julkaisu vain omistajan sanalla, ei 97 %:n linkkiä. [P-261205-4]
 2. Viikkoraja ei hidasta eikä pane ketään lepoon, ellei omistaja pyydä (silloin vain nimetty työ). [P-261224-16] 5 h:n nollauduttua normaali tahti: roolilla kaksi tehtävää, yksi apulainen; vain vikoja ja sujuvuutta, ei uutta grafiikkaa eikä ominaisuuksia. Ei tiedoksi-kopioita eikä välitysviestejä. [P-261111-11][P-261125-12][P-261201-36][P-261201-38][P-261204-36][P-261207-63]
 3. Ennen rajaa vain prompti valmiiksi, ei luovutuksia. Raja: päätili 85 %, muut 96 %, vvi-tili 99 % [P-261224-32]. [P-261113-15][P-261118-1][P-261118-3][P-261201-19][P-261207-5][P-261207-63] Omistajan nimeämä vaihto heti. [P-261209-27][P-261219-5][P-261221-1][P-261221-5]
 4. Omistaja kertoo PT:lle tilin vaihtuneen (siirtoprompti.md); PT antaa aloitusohjeen. [R-12.23][P-261128-26][P-261201-17][P-261201-18][P-261201-20][P-261201-21][P-261201-24]
@@ -18,7 +18,7 @@ SÄÄNNÖT:
 13. Tilauksen käyttö ei ole ostamista. Generointiluvat: omistajan-kanssa ja grafiikan-tuotanto. [R-12.24]
 14. Omistajan pyytämien korjausten julkaisuun asti 90 % ei pysäytä eikä vaihda tiliä. [P-261119-34]
 15. Säästö: rajattu tuloste, haku Sonnetilla, turhat taidot pois. [P-261202-18][P-261202-19][P-261202-20] Herätys yksitellen [P-261208-3]. Kulutusvahti (4/vrk) vie hukat KK:lle; SUUNNITTELU vain uuteen ja vaikeaan, rutiini Sonnetilla. [P-261216-2][P-261214-4][P-261208-38]
-16. Vaihdossa lisäsessiot ja tehot jatkavat [P-261224-34]; katto 3 26.12. alkaen [P-261224-26][P-261224-30]. [P-261218-8][P-261219-1]
+16. Vaihdossa lisäsessiot ja tehot jatkavat [P-261224-34][P-261224-35]; katto 3 26.12. [P-261224-26][P-261224-30][P-261218-8][P-261219-1]
 
 EI VIKA:
 - Täysi työtahti viikon lopulla.
