@@ -9,7 +9,7 @@ SÄÄNNÖT:
 4. Joka salissa on opastettu kierros: kamera kulkee itse, kertoja puhuu ja ilmaan piirtyvät vuosiluvut, suuntaukset ja syntykaupungit. Sen voi ohittaa tai pysäyttää teoksen ääreen. [R-2.123]
 5. Teos valitaan kelattavasta nimiluettelosta, ja siirto on pehmeä kaari. Esityksessä ruudulla ovat vain linssien yhteiset napit; ei zoom- eikä info-ohjausnappia. [R-2.127][R-2.70][P-261223-30]
 6. Suurennus tuplanapautuksella tai nipistyksellä n. 2,5-kertaiseksi; kierros odottaa sen ajan. [R-2.127]
-7. Pysähdyksessä teos näkyy kehyksineen kokonaan ja kehys täyttää rajaavan suunnan lähes reunasta reunaan. Taulu ei peity koskaan; jos tila ei riitä, kamera perääntyy pehmeästi. [R-2.128][R-2.130]
+7. Pysähdyksessä kehys täyttää rajaavan suunnan lähes kokonaan, eikä teos kehyksineen peity: kamera vain teoksen tilassa peitotta, ahtaassa lähempänä ja laajemmin (115–120°). [R-2.128][R-2.130]
 8. Joka teoksella on tietokortti Moderni-kirjasimella: tekijä elinvuosineen, nimi, vuosi, tekniikka, koko, museo ja lyhyt esittely. Kierros pysähtyy kortin ajaksi. [R-2.129]
 9. i-nappi on seinällä nimen vieressä, ei teoksen päällä. Kortti avautuu kehyksen yläpuolelle muotokuvarivin kanssa, taululle syttyvien ympyröiden tekstit kehyksen alle. [R-2.130]
 10. Kehykset ovat ebonoituja aaltolistakehyksiä, tärkeimmät kultaisia. Teos saa katosta lämpimän tasaisen kohdevalon ja on seinää kirkkaampi; pysähdyksessä sali himmenee lähes mustaksi. [R-2.131][R-2.132]
