@@ -6,207 +6,207 @@
   "aani": {
     "nimi": "puhe-fokus-matkakirja-dubrovnik.mp3",
     "versio": 2,
-    "tavut": 401702,
-    "sha256": "ad07b0c41047938f5d5b45789ecdd8e9ef1992d346d7cb57b80315b6e1253cee"
+    "tavut": 403373,
+    "sha256": "6ada6b3f6a1df709c4e77148f9c3854c81347d0ea299c29ad7b89e02a4d4e689"
   },
-  "kesto": 25020,
+  "kesto": 25120,
   "sanat": [
     {
       "sana": "Ragusan",
-      "alku": 140,
-      "loppu": 660
+      "alku": 240,
+      "loppu": 760
     },
     {
       "sana": "itäportin",
-      "alku": 740,
-      "loppu": 1320
+      "alku": 840,
+      "loppu": 1420
     },
     {
       "sana": "vieressä",
-      "alku": 1360,
-      "loppu": 1880
+      "alku": 1460,
+      "loppu": 1980
     },
     {
       "sana": "katselin",
-      "alku": 1920,
-      "loppu": 2400
+      "alku": 2020,
+      "loppu": 2500
     },
     {
       "sana": "vanhoja",
-      "alku": 2440,
-      "loppu": 2860
+      "alku": 2540,
+      "loppu": 2960
     },
     {
       "sana": "karanteenirakennuksia",
-      "alku": 2900,
-      "loppu": 4360
+      "alku": 3000,
+      "loppu": 4460
     },
     {
       "sana": "Niissä",
-      "alku": 5720,
-      "loppu": 5980
+      "alku": 5820,
+      "loppu": 6080
     },
     {
       "sana": "merimiehet",
-      "alku": 6020,
-      "loppu": 6580
+      "alku": 6120,
+      "loppu": 6680
     },
     {
       "sana": "olivat",
-      "alku": 6620,
-      "loppu": 6920
+      "alku": 6720,
+      "loppu": 7020
     },
     {
       "sana": "joutuneet",
-      "alku": 6960,
-      "loppu": 7440
+      "alku": 7060,
+      "loppu": 7540
     },
     {
       "sana": "odottamaan",
-      "alku": 7500,
-      "loppu": 8080
+      "alku": 7600,
+      "loppu": 8180
     },
     {
       "sana": "etteivät",
-      "alku": 8420,
-      "loppu": 8840
+      "alku": 8520,
+      "loppu": 8940
     },
     {
       "sana": "toisi",
-      "alku": 8880,
-      "loppu": 9180
+      "alku": 8980,
+      "loppu": 9280
     },
     {
       "sana": "tautia",
-      "alku": 9220,
-      "loppu": 9640
+      "alku": 9320,
+      "loppu": 9740
     },
     {
       "sana": "kaupunkiin",
-      "alku": 9700,
-      "loppu": 10380
+      "alku": 9800,
+      "loppu": 10480
     },
     {
       "sana": "Olin",
-      "alku": 12380,
-      "loppu": 12560
+      "alku": 12480,
+      "loppu": 12660
     },
     {
       "sana": "aina",
-      "alku": 12620,
-      "loppu": 12800
+      "alku": 12720,
+      "loppu": 12900
     },
     {
       "sana": "pitänyt",
-      "alku": 12840,
-      "loppu": 13180
+      "alku": 12940,
+      "loppu": 13280
     },
     {
       "sana": "satamaan",
-      "alku": 13220,
-      "loppu": 13680
+      "alku": 13320,
+      "loppu": 13780
     },
     {
       "sana": "saapumista",
-      "alku": 13740,
-      "loppu": 14420
+      "alku": 13840,
+      "loppu": 14520
     },
     {
       "sana": "matkan",
-      "alku": 14460,
-      "loppu": 14880
+      "alku": 14560,
+      "loppu": 14980
     },
     {
       "sana": "loppuna",
-      "alku": 14920,
-      "loppu": 15480
+      "alku": 15020,
+      "loppu": 15580
     },
     {
       "sana": "Täällä",
-      "alku": 17000,
-      "loppu": 17320
+      "alku": 17100,
+      "loppu": 17420
     },
     {
       "sana": "sen",
-      "alku": 17360,
-      "loppu": 17540
+      "alku": 17460,
+      "loppu": 17640
     },
     {
       "sana": "jälkeen",
-      "alku": 17580,
-      "loppu": 18040
+      "alku": 17680,
+      "loppu": 18140
     },
     {
       "sana": "oli",
-      "alku": 18080,
-      "loppu": 18220
+      "alku": 18180,
+      "loppu": 18320
     },
     {
       "sana": "voinut",
-      "alku": 18260,
-      "loppu": 18560
+      "alku": 18360,
+      "loppu": 18660
     },
     {
       "sana": "alkaa",
-      "alku": 18640,
-      "loppu": 18960
+      "alku": 18740,
+      "loppu": 19060
     },
     {
       "sana": "vaikein",
-      "alku": 19020,
-      "loppu": 19480
+      "alku": 19120,
+      "loppu": 19580
     },
     {
       "sana": "osuus",
-      "alku": 19560,
-      "loppu": 20000
+      "alku": 19660,
+      "loppu": 20100
     },
     {
       "sana": "nähdä",
-      "alku": 21440,
-      "loppu": 21740
+      "alku": 21540,
+      "loppu": 21840
     },
     {
       "sana": "kaupungin",
-      "alku": 21800,
-      "loppu": 22360
+      "alku": 21900,
+      "loppu": 22460
     },
     {
       "sana": "katot",
-      "alku": 22420,
-      "loppu": 22840
+      "alku": 22520,
+      "loppu": 22940
     },
     {
       "sana": "joka",
-      "alku": 22900,
-      "loppu": 23200
+      "alku": 23000,
+      "loppu": 23300
     },
     {
       "sana": "aamu",
-      "alku": 23320,
-      "loppu": 23760
+      "alku": 23420,
+      "loppu": 23860
     },
     {
       "sana": "pääsemättä",
-      "alku": 23820,
-      "loppu": 24400
+      "alku": 23920,
+      "loppu": 24500
     },
     {
       "sana": "niiden",
-      "alku": 24460,
-      "loppu": 24740
+      "alku": 24560,
+      "loppu": 24840
     },
     {
       "sana": "alle",
-      "alku": 24840,
-      "loppu": 25020
+      "alku": 24940,
+      "loppu": 25120
     }
   ],
   "lauseet": [
-    140,
-    5720,
-    12380,
-    17000
+    240,
+    5820,
+    12480,
+    17100
   ],
   "luotu": "2026-09-23T15:39:19.635Z"
 }

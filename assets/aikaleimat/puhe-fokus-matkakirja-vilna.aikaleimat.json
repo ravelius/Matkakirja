@@ -6,178 +6,178 @@
   "aani": {
     "nimi": "puhe-fokus-matkakirja-vilna.mp3",
     "versio": 2,
-    "tavut": 356981,
-    "sha256": "5064c595fd2961b5f0cc71a3e46007ab9a0c466a927e71c1be3972696ba719e1"
+    "tavut": 358652,
+    "sha256": "03ea75af7cc871c29ce3bceb18ee88b297572d345af91bcba912e16257f43682"
   },
-  "kesto": 22220,
+  "kesto": 22320,
   "sanat": [
     {
       "sana": "Vilnassa",
-      "alku": 120,
-      "loppu": 640
+      "alku": 220,
+      "loppu": 740
     },
     {
       "sana": "mies",
-      "alku": 700,
-      "loppu": 920
+      "alku": 800,
+      "loppu": 1020
     },
     {
       "sana": "avasi",
-      "alku": 980,
-      "loppu": 1280
+      "alku": 1080,
+      "loppu": 1380
     },
     {
       "sana": "takkinsa",
-      "alku": 1320,
-      "loppu": 1920
+      "alku": 1420,
+      "loppu": 2020
     },
     {
       "sana": "ja",
-      "alku": 2400,
-      "loppu": 2480
+      "alku": 2500,
+      "loppu": 2580
     },
     {
       "sana": "tarjosi",
-      "alku": 2540,
-      "loppu": 2940
+      "alku": 2640,
+      "loppu": 3040
     },
     {
       "sana": "salakuljetettua",
-      "alku": 2980,
-      "loppu": 3860
+      "alku": 3080,
+      "loppu": 3960
     },
     {
       "sana": "tavaraa",
-      "alku": 3920,
-      "loppu": 4520
+      "alku": 4020,
+      "loppu": 4620
     },
     {
       "sana": "Aapisen",
-      "alku": 5740,
-      "loppu": 6420
+      "alku": 5840,
+      "loppu": 6520
     },
     {
       "sana": "Venäjän",
-      "alku": 8140,
-      "loppu": 8500
+      "alku": 8240,
+      "loppu": 8600
     },
     {
       "sana": "viranomaiset",
-      "alku": 8540,
-      "loppu": 9240
+      "alku": 8640,
+      "loppu": 9340
     },
     {
       "sana": "olivat",
-      "alku": 9280,
-      "loppu": 9560
+      "alku": 9380,
+      "loppu": 9660
     },
     {
       "sana": "kieltäneet",
-      "alku": 9620,
-      "loppu": 10160
+      "alku": 9720,
+      "loppu": 10260
     },
     {
       "sana": "liettuan",
-      "alku": 10220,
-      "loppu": 10740
+      "alku": 10320,
+      "loppu": 10840
     },
     {
       "sana": "painamisen",
-      "alku": 10780,
-      "loppu": 11360
+      "alku": 10880,
+      "loppu": 11460
     },
     {
       "sana": "latinalaisin",
-      "alku": 11460,
-      "loppu": 12100
+      "alku": 11560,
+      "loppu": 12200
     },
     {
       "sana": "kirjaimin",
-      "alku": 12160,
-      "loppu": 12800
+      "alku": 12260,
+      "loppu": 12900
     },
     {
       "sana": "Ostin",
-      "alku": 14700,
-      "loppu": 14980
+      "alku": 14800,
+      "loppu": 15080
     },
     {
       "sana": "kirjan",
-      "alku": 15040,
-      "loppu": 15360
+      "alku": 15140,
+      "loppu": 15460
     },
     {
       "sana": "ja",
-      "alku": 15400,
-      "loppu": 15520
+      "alku": 15500,
+      "loppu": 15620
     },
     {
       "sana": "piilotin",
-      "alku": 15580,
-      "loppu": 16020
+      "alku": 15680,
+      "loppu": 16120
     },
     {
       "sana": "sen",
-      "alku": 16079,
-      "loppu": 16360
+      "alku": 16179,
+      "loppu": 16460
     },
     {
       "sana": "Omassa",
-      "alku": 17540,
-      "loppu": 17880
+      "alku": 17640,
+      "loppu": 17980
     },
     {
       "sana": "aapisessani",
-      "alku": 17960,
-      "loppu": 18680
+      "alku": 18060,
+      "loppu": 18780
     },
     {
       "sana": "samat",
-      "alku": 18760,
-      "loppu": 19060
+      "alku": 18860,
+      "loppu": 19160
     },
     {
       "sana": "kirjaimet",
-      "alku": 19120,
-      "loppu": 19580
+      "alku": 19220,
+      "loppu": 19680
     },
     {
       "sana": "olivat",
-      "alku": 19620,
-      "loppu": 19880
+      "alku": 19720,
+      "loppu": 19980
     },
     {
       "sana": "saaneet",
-      "alku": 19920,
-      "loppu": 20300
+      "alku": 20020,
+      "loppu": 20400
     },
     {
       "sana": "minut",
-      "alku": 20340,
-      "loppu": 20580
+      "alku": 20440,
+      "loppu": 20680
     },
     {
       "sana": "pelkäämään",
-      "alku": 20620,
-      "loppu": 21320
+      "alku": 20720,
+      "loppu": 21420
     },
     {
       "sana": "vain",
-      "alku": 21380,
-      "loppu": 21600
+      "alku": 21480,
+      "loppu": 21700
     },
     {
       "sana": "opettajaa",
-      "alku": 21680,
-      "loppu": 22220
+      "alku": 21780,
+      "loppu": 22320
     }
   ],
   "lauseet": [
-    120,
-    5740,
-    8140,
-    14700,
-    17540
+    220,
+    5840,
+    8240,
+    14800,
+    17640
   ],
   "luotu": "2026-09-23T15:34:30.164Z"
 }

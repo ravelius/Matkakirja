@@ -7,8 +7,8 @@
   "tekstiSha256": "ecd8bb7ab69084fd1d9817e801a11541803f82e05d9fe53fc3098cc592155558",
   "aani": {
     "nimi": "livia-kiova-3.mp3",
-    "tavut": 374325,
-    "sha256": "ba703f0d1b686e6521d6b71bf9699caecee1dea49c164a56862ed64b0c89907b"
+    "tavut": 376206,
+    "sha256": "a55274c76d75ad060d6d7a7fd4c5e6158fffda26e10690ec4b77d33008f739c9"
   },
   "eleet": [
     {
@@ -17,8 +17,8 @@
       "ankkuri": "Kiovan tunnuspuu on hevoskastanja",
       "tarkoitus": "selittaa",
       "voimakkuus": 0.4,
-      "alku": 5080,
-      "loppu": 8620
+      "alku": 5180,
+      "loppu": 8720
     },
     {
       "esiintyma": 1,
@@ -26,8 +26,8 @@
       "ankkuri": "uusia puita raketti-iskun tuhoamien tilalla",
       "tarkoitus": "vakavoituu",
       "voimakkuus": 0.55,
-      "alku": 8620,
-      "loppu": 11880
+      "alku": 8720,
+      "loppu": 11980
     },
     {
       "esiintyma": 1,
@@ -35,8 +35,8 @@
       "ankkuri": "vein yhden oksanhaaraan risun",
       "tarkoitus": "lammin",
       "voimakkuus": 0.45,
-      "alku": 11880,
-      "loppu": 14040
+      "alku": 11980,
+      "loppu": 14140
     },
     {
       "esiintyma": 1,
@@ -44,8 +44,8 @@
       "ankkuri": "Siihen saisi vielä pesän",
       "tarkoitus": "miettiva",
       "voimakkuus": 0.45,
-      "alku": 14040,
-      "loppu": 15340
+      "alku": 14140,
+      "loppu": 15440
     }
   ],
   "lahde": "elava-ilman-kuittia",

@@ -38,9 +38,9 @@ test('William, forced Finnish, name plus unchanged slogan, no tags',()=>{
 test('every asset has an immutable v2 path, a sha256 and a sane duration',()=>{
   const urls=new Set(),shas=new Set();
   for(const [id,row] of Object.entries(SAAPUMISPUHEET)){
-    assert.equal(row.url,`https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/${id}/nimi-iskulause.mp3`);
+    assert.equal(row.url.replace('/aanet/luennat/v42/tiedostot',''),`https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/${id}/nimi-iskulause.mp3`);
     const n=SAAPUMISPUHEET_NIMET[id];
-    assert.equal(n.url,`https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/${id}/nimi.mp3`);
+    assert.equal(n.url.replace('/aanet/luennat/v42/tiedostot',''),`https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/${id}/nimi.mp3`);
     for(const sha of [row.sha256,n.sha256])assert.match(sha,/^[a-f0-9]{64}$/);
     assert.ok(row.duration>1&&row.duration<6,`${id} duration`);
     assert.ok(n.duration>0.4&&n.duration<2,`${id} nameDuration`);

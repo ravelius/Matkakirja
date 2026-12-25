@@ -386,7 +386,7 @@ test('koko repertuaari käyttää muuttumattomia tuotantoavaimia', () => {
   // + 8 liike-esittelyä 29.11.2026.
   assert.equal(Object.keys(LIVIAN_VERSIOIDUT_AANET).length, 45 + 10 + 23 + 10 + 8);
   // Lontoon pulu (15.11.2026): ÄÄ:n omalla tasolla (−17,6 dB) viety kaupunki-intro-v3-kansioon, ei tasoitettu/-alikansiota.
-  const KAUPUNKI_INTRO_V3 = /^aanet\/kaupunki-intro-v3\/pulu-[a-z-]+-3\.mp3$/;
+  const KAUPUNKI_INTRO_V3 = /^(aanet\/luennat\/v42\/tiedostot\/)?aanet\/kaupunki-intro-v3\/pulu-[a-z-]+-3\.mp3$/;
   for (const polku of Object.values(LIVIAN_VERSIOIDUT_AANET)) {
     if (KAUPUNKI_INTRO_V3.test(polku)) continue;
     assert.match(polku, /\/tasoitettu\//);
@@ -408,7 +408,7 @@ test('koko repertuaari käyttää muuttumattomia tuotantoavaimia', () => {
     const indeksi = Number(avain.slice(erotin + 1)) - 1;
     assert.equal(livianAaniOsoite(lahde, indeksi), `${AANI_JUURI}${polku}`, avain);
     // v4-erät soivat tasoitettuina (tools/tasoita-pulu.mjs, 28.9.2026): alikansio tasoitettu/.
-    if (!KAUPUNKI_INTRO_V3.test(polku)) assert.match(polku, /^aanet\/pulu\/versiot\/[0-9a-f]{12}\/pulu-[0-9a-f]{20}\/(tasoitettu\/)?livia-.+\.mp3$/);
+    if (!KAUPUNKI_INTRO_V3.test(polku)) assert.match(polku, /^(aanet\/luennat\/v42\/tiedostot\/)?aanet\/pulu\/versiot\/[0-9a-f]{12}\/pulu-[0-9a-f]{20}\/(tasoitettu\/)?livia-.+\.mp3$/);
     assert.doesNotMatch(livianAaniOsoite(lahde, indeksi), /\?v=/);
     // Kaupunkikuplat -3 ja -4 = pakin kommentti[0] ja [1]; muiden tiivisteet
     // valvoo kuivan ajon testi (kaikki ajan tasalla).
@@ -453,7 +453,7 @@ test('ateena-3 ja sofia-3 soivat v4:llä tasoitettuina ilman [softly]-tagia (par
   assert.equal(LIVIAN_AANITETYT['ateena-3'], '572e0e85');
   assert.equal(LIVIAN_AANITETYT['sofia-3'], '83dd2f15');
   assert.equal(LIVIAN_AANITETYT['pariisi-3'], 'b67b8821');
-  assert.equal(LIVIAN_VERSIOIDUT_AANET['pariisi-3'], 'aanet/kaupunki-intro-v3/pulu-pariisi-3.mp3');
+  assert.equal(LIVIAN_VERSIOIDUT_AANET['pariisi-3'], 'aanet/luennat/v42/tiedostot/aanet/kaupunki-intro-v3/pulu-pariisi-3.mp3');
   assert.ok(LIVIAN_KESTOT['pariisi-3'] > 0);
 });
 

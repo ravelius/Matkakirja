@@ -117,56 +117,56 @@ const AANI_ALIPOLKU = 'audio/';
  * (sama teksti, uudet sana-ajat) ja repon kopio assets/aikaleimat/ päivitetty.
  */
 export const HORATIO_TUOTANTO = Object.freeze({
-  'puhe-fokus-matkakirja-alpit.mp3': Object.freeze({ polku: 'audio/versions/horatio/787070b96f4c/horatio-1d5aa6a08222250d94c8/puhe-fokus-matkakirja-alpit.mp3', kesto: 24.346 }),
-  'puhe-fokus-matkakirja-amsterdam.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-amsterdam.mp3', kesto: 23.876 }),
-  'puhe-fokus-matkakirja-ateena.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-ateena.mp3', kesto: 30.929 }),
-  'puhe-fokus-matkakirja-barcelona.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-barcelona.mp3', kesto: 22.047 }),
-  'puhe-fokus-matkakirja-bergen.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-bergen.mp3', kesto: 23.406 }),
-  'puhe-fokus-matkakirja-berliini.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-berliini.mp3', kesto: 19.958 }),
+  'puhe-fokus-matkakirja-alpit.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/787070b96f4c/horatio-1d5aa6a08222250d94c8/puhe-fokus-matkakirja-alpit.mp3', kesto: 24.346 }),
+  'puhe-fokus-matkakirja-amsterdam.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-amsterdam.mp3', kesto: 23.876 }),
+  'puhe-fokus-matkakirja-ateena.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-ateena.mp3', kesto: 30.929 }),
+  'puhe-fokus-matkakirja-barcelona.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-barcelona.mp3', kesto: 22.047 }),
+  'puhe-fokus-matkakirja-bergen.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-bergen.mp3', kesto: 23.406 }),
+  'puhe-fokus-matkakirja-berliini.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-berliini.mp3', kesto: 20.02 }),
   'puhe-fokus-matkakirja-bryssel.mp3': Object.freeze({ polku: 'audio/puhe-fokus-matkakirja-bryssel-v3.mp3', kesto: 39.549 }),
-  'puhe-fokus-matkakirja-budapest.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-budapest.mp3', kesto: 22.674 }),
-  'puhe-fokus-matkakirja-bukarest.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-bukarest.mp3', kesto: 23.719 }),
-  'puhe-fokus-matkakirja-dublin.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-dublin.mp3', kesto: 22.753 }),
-  'puhe-fokus-matkakirja-dubrovnik.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-dubrovnik.mp3', kesto: 25.078 }),
-  'puhe-fokus-matkakirja-edinburgh.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-edinburgh.mp3', kesto: 22.361 }),
-  'puhe-fokus-matkakirja-firenze.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-firenze.mp3', kesto: 23.327 }),
-  'puhe-fokus-matkakirja-granada.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-granada.mp3', kesto: 22.282 }),
-  'puhe-fokus-matkakirja-helsinki.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-helsinki.mp3', kesto: 23.876 }),
-  'puhe-fokus-matkakirja-islanti.mp3': Object.freeze({ polku: 'audio/versions/horatio/787070b96f4c/horatio-1d5aa6a08222250d94c8/puhe-fokus-matkakirja-islanti.mp3', kesto: 18.051 }),
-  'puhe-fokus-matkakirja-istanbul.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-istanbul.mp3', kesto: 21.081 }),
-  'puhe-fokus-matkakirja-kiova.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-kiova.mp3', kesto: 19.226 }),
-  'puhe-fokus-matkakirja-kobenhavn.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-kobenhavn.mp3', kesto: 24.921 }),
+  'puhe-fokus-matkakirja-budapest.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-budapest.mp3', kesto: 22.674 }),
+  'puhe-fokus-matkakirja-bukarest.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-bukarest.mp3', kesto: 23.719 }),
+  'puhe-fokus-matkakirja-dublin.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-dublin.mp3', kesto: 22.82 }),
+  'puhe-fokus-matkakirja-dubrovnik.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-dubrovnik.mp3', kesto: 25.14 }),
+  'puhe-fokus-matkakirja-edinburgh.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-edinburgh.mp3', kesto: 22.361 }),
+  'puhe-fokus-matkakirja-firenze.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-firenze.mp3', kesto: 23.327 }),
+  'puhe-fokus-matkakirja-granada.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-granada.mp3', kesto: 22.282 }),
+  'puhe-fokus-matkakirja-helsinki.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-helsinki.mp3', kesto: 23.876 }),
+  'puhe-fokus-matkakirja-islanti.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/787070b96f4c/horatio-1d5aa6a08222250d94c8/puhe-fokus-matkakirja-islanti.mp3', kesto: 18.051 }),
+  'puhe-fokus-matkakirja-istanbul.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-istanbul.mp3', kesto: 21.14 }),
+  'puhe-fokus-matkakirja-kiova.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-kiova.mp3', kesto: 19.226 }),
+  'puhe-fokus-matkakirja-kobenhavn.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-kobenhavn.mp3', kesto: 24.921 }),
   'puhe-fokus-matkakirja-kosice.mp3': Object.freeze({ polku: 'audio/puhe-fokus-matkakirja-kosice-v3.mp3', kesto: 43.050 }),
-  'puhe-fokus-matkakirja-krakova.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-krakova.mp3', kesto: 21.002 }),
-  'puhe-fokus-matkakirja-kreeta.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-kreeta.mp3', kesto: 17.868 }),
-  'puhe-fokus-matkakirja-lappi.mp3': Object.freeze({ polku: 'audio/versions/horatio/4ac41585d691/horatio-8270eb898650a10b5b52/puhe-fokus-matkakirja-lappi.mp3', kesto: 22.753 }),
-  'puhe-fokus-matkakirja-lissabon.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-lissabon.mp3', kesto: 22.282 }),
+  'puhe-fokus-matkakirja-krakova.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-krakova.mp3', kesto: 21.002 }),
+  'puhe-fokus-matkakirja-kreeta.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-kreeta.mp3', kesto: 17.868 }),
+  'puhe-fokus-matkakirja-lappi.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/4ac41585d691/horatio-8270eb898650a10b5b52/puhe-fokus-matkakirja-lappi.mp3', kesto: 22.753 }),
+  'puhe-fokus-matkakirja-lissabon.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-lissabon.mp3', kesto: 22.34 }),
   'puhe-fokus-matkakirja-ljubljana.mp3': Object.freeze({ polku: 'audio/puhe-fokus-matkakirja-ljubljana-v3.mp3', kesto: 38.426 }),
-  'puhe-fokus-matkakirja-lontoo.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-lontoo.mp3', kesto: 31.948 }),
+  'puhe-fokus-matkakirja-lontoo.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-lontoo.mp3', kesto: 31.948 }),
   'puhe-fokus-matkakirja-luxemburg.mp3': Object.freeze({ polku: 'audio/puhe-fokus-matkakirja-luxemburg-v3.mp3', kesto: 41.691 }),
-  'puhe-fokus-matkakirja-madrid.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-madrid.mp3', kesto: 24.921 }),
-  'puhe-fokus-matkakirja-marseille.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-marseille.mp3', kesto: 22.518 }),
-  'puhe-fokus-matkakirja-moskova.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-moskova.mp3', kesto: 25.469 }),
-  'puhe-fokus-matkakirja-odessa.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-odessa.mp3', kesto: 17.868 }),
-  'puhe-fokus-matkakirja-oslo.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-oslo.mp3', kesto: 20.036 }),
-  'puhe-fokus-matkakirja-pariisi.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-pariisi.mp3', kesto: 30.354 }),
-  'puhe-fokus-matkakirja-pietari.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-pietari.mp3', kesto: 18.129 }),
-  'puhe-fokus-matkakirja-praha.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-praha.mp3', kesto: 22.988 }),
+  'puhe-fokus-matkakirja-madrid.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-madrid.mp3', kesto: 24.921 }),
+  'puhe-fokus-matkakirja-marseille.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-marseille.mp3', kesto: 22.58 }),
+  'puhe-fokus-matkakirja-moskova.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-moskova.mp3', kesto: 25.469 }),
+  'puhe-fokus-matkakirja-odessa.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-odessa.mp3', kesto: 17.868 }),
+  'puhe-fokus-matkakirja-oslo.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-oslo.mp3', kesto: 20.036 }),
+  'puhe-fokus-matkakirja-pariisi.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-pariisi.mp3', kesto: 30.354 }),
+  'puhe-fokus-matkakirja-pietari.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-pietari.mp3', kesto: 18.129 }),
+  'puhe-fokus-matkakirja-praha.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-praha.mp3', kesto: 22.988 }),
   'puhe-fokus-matkakirja-riika.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-riika.mp3', kesto: 23.719 }),
-  'puhe-fokus-matkakirja-rooma.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-rooma.mp3', kesto: 20.846 }),
+  'puhe-fokus-matkakirja-rooma.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-rooma.mp3', kesto: 20.846 }),
   'puhe-fokus-matkakirja-sarajevo.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-sarajevo.mp3', kesto: 20.036 }),
   'puhe-fokus-matkakirja-sevilla.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-sevilla.mp3', kesto: 24.529 }),
-  'puhe-fokus-matkakirja-sisilia.mp3': Object.freeze({ polku: 'audio/versions/horatio/787070b96f4c/horatio-1d5aa6a08222250d94c8/puhe-fokus-matkakirja-sisilia.mp3', kesto: 25.234 }),
-  'puhe-fokus-matkakirja-sofia.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-sofia.mp3', kesto: 18.599 }),
-  'puhe-fokus-matkakirja-tallinna.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-tallinna.mp3', kesto: 20.036 }),
-  'puhe-fokus-matkakirja-tampere.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-tampere.mp3', kesto: 24.451 }),
-  'puhe-fokus-matkakirja-tromssa.mp3': Object.freeze({ polku: 'audio/versions/horatio/4ac41585d691/horatio-8270eb898650a10b5b52/puhe-fokus-matkakirja-tromssa.mp3', kesto: 22.439 }),
-  'puhe-fokus-matkakirja-tukholma.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-tukholma.mp3', kesto: 19.487 }),
+  'puhe-fokus-matkakirja-sisilia.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/787070b96f4c/horatio-1d5aa6a08222250d94c8/puhe-fokus-matkakirja-sisilia.mp3', kesto: 25.234 }),
+  'puhe-fokus-matkakirja-sofia.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-sofia.mp3', kesto: 18.599 }),
+  'puhe-fokus-matkakirja-tallinna.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-tallinna.mp3', kesto: 20.036 }),
+  'puhe-fokus-matkakirja-tampere.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-tampere.mp3', kesto: 24.451 }),
+  'puhe-fokus-matkakirja-tromssa.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/4ac41585d691/horatio-8270eb898650a10b5b52/puhe-fokus-matkakirja-tromssa.mp3', kesto: 22.439 }),
+  'puhe-fokus-matkakirja-tukholma.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-91c7e2c997078439dee1/puhe-fokus-matkakirja-tukholma.mp3', kesto: 19.487 }),
   'puhe-fokus-matkakirja-valletta.mp3': Object.freeze({ polku: 'audio/puhe-fokus-matkakirja-valletta-v3.mp3', kesto: 36.571 }),
-  'puhe-fokus-matkakirja-varsova.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-varsova.mp3', kesto: 31.556 }),
-  'puhe-fokus-matkakirja-venetsia.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-venetsia.mp3', kesto: 23.327 }),
-  'puhe-fokus-matkakirja-vilna.mp3': Object.freeze({ polku: 'audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-vilna.mp3', kesto: 22.282 }),
-  'puhe-fokus-matkakirja-wien.mp3': Object.freeze({ polku: 'audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-wien.mp3', kesto: 24.529 }),
+  'puhe-fokus-matkakirja-varsova.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-varsova.mp3', kesto: 31.62 }),
+  'puhe-fokus-matkakirja-venetsia.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-623e51c1cd57ec159a43/puhe-fokus-matkakirja-venetsia.mp3', kesto: 23.327 }),
+  'puhe-fokus-matkakirja-vilna.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/439bf050af65/horatio-1c804d7ab293dc259dae/puhe-fokus-matkakirja-vilna.mp3', kesto: 22.34 }),
+  'puhe-fokus-matkakirja-wien.mp3': Object.freeze({ polku: 'aanet/luennat/v42/tiedostot/audio/versions/horatio/6e3a07e879bb/horatio-9c5b6e4dd75608cdbe8e/puhe-fokus-matkakirja-wien.mp3', kesto: 24.58 }),
 });
 
 export const VERSIOIDUT_HORATIO_AANET = Object.freeze(Object.fromEntries(
@@ -194,6 +194,108 @@ export function omaAaniPolku(polku) {
   return osuma ? osuma[1] : null;
 }
 
+/*
+ * V42:N TASOITETUT ÄÄNET MUODOSTETUILLE OSOITTEILLE (Äänittäjä 25.12.2026).
+ *
+ * Voimakkuuskorjatut mp3:t on viety UUSIIN osoitteisiin
+ * aanet/luennat/v42/tiedostot/<vanha polku> (vanhaa avainta ei
+ * ylikirjoiteta). Kirjaimelliset polut on vaihdettu tauluihin
+ * (HORATIO_TUOTANTO, LIVIAN_VERSIOIDUT_AANET, SAAPUMISPUHEET); tässä ovat
+ * ne 76, joiden osoite muodostetaan koodissa rungosta. Vain nämä
+ * ohjataan: muut samanmuotoiset osoitteet pysyvät ennallaan. Uusiksi
+ * äänitetty tiedosto saa uuden nimen ja poistetaan tästä joukosta.
+ */
+export const TASOITETTU_POLKU = 'aanet/luennat/v42/tiedostot/';
+export const TASOITETUT_AANET = new Set([
+  'audio/intro-puhe.mp3',
+  'audio/puhe-africa-saapuminen-kairo.mp3',
+  'audio/puhe-lento-alku.mp3',
+  'aikajana/ihmisen-matka/puhe/denisova.mp3',
+  'aikajana/ihmisen-matka/puhe/omo-kibish.mp3',
+  'aikajana/ihmisen-matka/puhe/pinnacle-point.mp3',
+  'aikajana/ihmisen-matka/puhe/yana.mp3',
+  'aikajana/keksinnot/puhe/1867-alfred-nobel.mp3',
+  'aikajana/keksinnot/puhe/1869-dmitri-mendeleev.mp3',
+  'aikajana/keksinnot/puhe/1873-matkakirjan-vuosi.mp3',
+  'audio/puhe-kaari-aarre-alpit.mp3',
+  'audio/puhe-kaari-aarre-amsterdam.mp3',
+  'audio/puhe-kaari-aarre-ateena.mp3',
+  'audio/puhe-kaari-aarre-barcelona.mp3',
+  'audio/puhe-kaari-aarre-bergen-v3.mp3',
+  'audio/puhe-kaari-aarre-berliini.mp3',
+  'audio/puhe-kaari-aarre-bryssel-v3.mp3',
+  'audio/puhe-kaari-aarre-bukarest.mp3',
+  'audio/puhe-kaari-aarre-dublin.mp3',
+  'audio/puhe-kaari-aarre-edinburgh.mp3',
+  'audio/puhe-kaari-aarre-firenze-v3.mp3',
+  'audio/puhe-kaari-aarre-granada.mp3',
+  'audio/puhe-kaari-aarre-helsinki.mp3',
+  'audio/puhe-kaari-aarre-islanti.mp3',
+  'audio/puhe-kaari-aarre-istanbul.mp3',
+  'audio/puhe-kaari-aarre-kobenhavn.mp3',
+  'audio/puhe-kaari-aarre-kosice-v3.mp3',
+  'audio/puhe-kaari-aarre-krakova.mp3',
+  'audio/puhe-kaari-aarre-kreeta.mp3',
+  'audio/puhe-kaari-aarre-lissabon.mp3',
+  'audio/puhe-kaari-aarre-ljubljana-v3.mp3',
+  'audio/puhe-kaari-aarre-lontoo.mp3',
+  'audio/puhe-kaari-aarre-luxemburg-v3.mp3',
+  'audio/puhe-kaari-aarre-moskova.mp3',
+  'audio/puhe-kaari-aarre-odessa.mp3',
+  'audio/puhe-kaari-aarre-pariisi.mp3',
+  'audio/puhe-kaari-aarre-praha.mp3',
+  'audio/puhe-kaari-aarre-riika.mp3',
+  'audio/puhe-kaari-aarre-rooma.mp3',
+  'audio/puhe-kaari-aarre-sevilla-v3.mp3',
+  'audio/puhe-kaari-aarre-sofia.mp3',
+  'audio/puhe-kaari-aarre-tampere-v3.mp3',
+  'audio/puhe-kaari-aarre-valletta-v3.mp3',
+  'audio/puhe-kaari-aarre-venetsia.mp3',
+  'audio/puhe-kaari-aarre-wien.mp3',
+  'audio/puhe-kaari-kohtaaminen-alpit.mp3',
+  'audio/puhe-kaari-kohtaaminen-amsterdam.mp3',
+  'audio/puhe-kaari-kohtaaminen-ateena.mp3',
+  'audio/puhe-kaari-kohtaaminen-barcelona.mp3',
+  'audio/puhe-kaari-kohtaaminen-bergen-v3.mp3',
+  'audio/puhe-kaari-kohtaaminen-bryssel-v3.mp3',
+  'audio/puhe-kaari-kohtaaminen-bukarest.mp3',
+  'audio/puhe-kaari-kohtaaminen-dublin.mp3',
+  'audio/puhe-kaari-kohtaaminen-dubrovnik.mp3',
+  'audio/puhe-kaari-kohtaaminen-edinburgh.mp3',
+  'audio/puhe-kaari-kohtaaminen-firenze-v3.mp3',
+  'audio/puhe-kaari-kohtaaminen-islanti.mp3',
+  'audio/puhe-kaari-kohtaaminen-kosice-v3.mp3',
+  'audio/puhe-kaari-kohtaaminen-krakova.mp3',
+  'audio/puhe-kaari-kohtaaminen-kreeta.mp3',
+  'audio/puhe-kaari-kohtaaminen-lissabon.mp3',
+  'audio/puhe-kaari-kohtaaminen-ljubljana-v3.mp3',
+  'audio/puhe-kaari-kohtaaminen-luxemburg-v3.mp3',
+  'audio/puhe-kaari-kohtaaminen-madrid.mp3',
+  'audio/puhe-kaari-kohtaaminen-marseille.mp3',
+  'audio/puhe-kaari-kohtaaminen-odessa.mp3',
+  'audio/puhe-kaari-kohtaaminen-pariisi.mp3',
+  'audio/puhe-kaari-kohtaaminen-praha.mp3',
+  'audio/puhe-kaari-kohtaaminen-riika.mp3',
+  'audio/puhe-kaari-kohtaaminen-sevilla-v3.mp3',
+  'audio/puhe-kaari-kohtaaminen-sisilia.mp3',
+  'audio/puhe-kaari-kohtaaminen-tampere-v3.mp3',
+  'audio/puhe-kaari-kohtaaminen-tukholma.mp3',
+  'audio/puhe-kaari-kohtaaminen-valletta-v3.mp3',
+  'audio/puhe-kaari-kohtaaminen-venetsia.mp3',
+  'audio/puhe-kaari-kohtaaminen-wien.mp3',
+]);
+
+/**
+ * Ämpärin osoite v42:n tasoitettuun tiedostoon, jos se on joukossa.
+ * Kyselyversio (?v=) jää pois, koska uusi polku on itse välimuistin
+ * murtaja. Muut osoitteet palautuvat sellaisenaan.
+ */
+export function tasoitettuOsoite(osoite) {
+  if (typeof osoite !== 'string' || !osoite.startsWith(AANI_JUURI)) return osoite;
+  const polku = osoite.slice(AANI_JUURI.length).split(/[?#]/)[0];
+  return TASOITETUT_AANET.has(polku) ? `${AANI_JUURI}${TASOITETTU_POLKU}${polku}` : osoite;
+}
+
 /**
  * Repon oman äänitteen soitto-osoite: AINA ämpäristä.
  *
@@ -214,7 +316,7 @@ export function aaniUrl(polku) {
   const versioituPolku = VERSIOIDUT_HORATIO_AANET[nimi];
   if (versioituPolku) return `${AANI_JUURI}${versioituPolku}`;
   const versio = UUSITUT_AANET[nimi];
-  return `${AANI_JUURI}${AANI_ALIPOLKU}${nimi}${versio ? `?v=${versio}` : ''}`;
+  return tasoitettuOsoite(`${AANI_JUURI}${AANI_ALIPOLKU}${nimi}${versio ? `?v=${versio}` : ''}`);
 }
 
 /*

@@ -425,7 +425,7 @@ test('skeema 1.9: luennat valmiilla ääniosoitteella', async () => {
   const rivit = new Map(JSON.parse(tiedostot.get('kokoelmat/luennat.json')).alkiot.map((r) => [r.id, r]));
   const { aaniUrl } = await import('../js/media.js');
   assert.equal(rivit.get('intro').url, aaniUrl('assets/audio/intro-puhe.mp3'));
-  assert.match(rivit.get('intro').url, /\?v=2$/);
+  assert.match(rivit.get('intro').url, /\/aanet\/luennat\/v42\/tiedostot\/audio\/intro-puhe\.mp3$/);
   const pariisi = rivit.get('matkakirja:pariisi');
   assert.ok(pariisi && /^https:\/\//.test(pariisi.url) && pariisi.teksti && pariisi.paikkarivi);
   assert.equal(rivit.size, 52); // 47 + Bryssel, Košice, Ljubljana, Luxemburg, Valletta (11.10.2026)

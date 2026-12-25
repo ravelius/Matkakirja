@@ -106,7 +106,7 @@ import { fileURLToPath } from 'node:url';
 import {
   AIKALEIMOJEN_VERSIO, laskeSha256, tarkistaAikaleimat, tekstinSha256,
 } from '../js/luentareaktiot.js';
-import { AANI_JUURI, UUSITUT_AANET, aaniUrl } from '../js/media.js';
+import { AANI_JUURI, UUSITUT_AANET, aaniUrl, tasoitettuOsoite } from '../js/media.js';
 import { FOKUSVIRRAT } from '../js/packs/fokusvirrat.js';
 import { MAAILMA } from '../js/packs/maailma.js';
 import { INTRO_TEXT } from '../js/ui-tekstit.js';
@@ -224,7 +224,9 @@ export function avausTyo(id) {
     aaniPolku,
     aaniOsoite: aaniUrl(aaniPolku),
     kohde: `${AIKALEIMAKANSIO}/${json}`,
-    ampariNimi: `${AMPARIN_KANSIO}/${json}`,
+    // Sama avain, josta peli lukee (v42:n tasoitetut äänet: js/media.js tasoitettuOsoite).
+    ampariNimi: tasoitettuOsoite(`${AANI_JUURI}${AMPARIN_KANSIO}/${maara.nimi}`).slice(AANI_JUURI.length)
+      .replace(/\.mp3$/, '.aikaleimat.json'),
     kuittiAani: null,
     reaktiot: [],
   };

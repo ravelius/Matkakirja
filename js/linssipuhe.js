@@ -63,6 +63,7 @@ import { KEKSINTO_KUVAJUURI } from './linssit/keksinnot.js';
 import {
   irrotaMusiikinVahvistin, liitaMusiikkiin, volumeToimii,
 } from './musiikkivahvistin.js';
+import { tasoitettuOsoite } from './media.js';
 
 const pulunKuuntelut = new WeakMap();
 
@@ -312,7 +313,7 @@ export function luennanTiedosto(t) {
  */
 export function luennanOsoite(t, juuri = LINSSILUENTA_JUURI) {
   const nimi = luennanTiedosto(t);
-  return nimi ? `${juuri}/${nimi}` : null;
+  return nimi ? tasoitettuOsoite(`${juuri}/${nimi}`) : null;
 }
 
 /**
@@ -654,7 +655,9 @@ export function soitaLinssiluenta(ui, t, {
   // Radiotilassa ei kaksi ääntä päällekkäin — sama ehto kuin
   // matkakirjaluennalla.
   if (ui.radioModuuli && !ui.radioModuuli.luentaSallittu()) return null;
-  const url = runko ? `${juuri}/${runko}.mp3${versio ? `?v=${versio}` : ''}` : luennanOsoite(t, juuri);
+  const url = runko
+    ? tasoitettuOsoite(`${juuri}/${runko}.mp3${versio ? `?v=${versio}` : ''}`)
+    : luennanOsoite(t, juuri);
   if (!url) return null;
 
   const audio = linssiluennanSoitin(url, puheVoima());

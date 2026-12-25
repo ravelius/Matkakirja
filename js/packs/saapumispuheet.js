@@ -16,108 +16,108 @@ export const SAAPUMISPUHEET = Object.freeze({
     "name": "Ateena",
     "slogan": "Missä keskustelu keksittiin",
     "text": "Ateena. Missä keskustelu keksittiin.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/ateena/nimi-iskulause.mp3",
-    "duration": 3.02,
-    "sha256": "c0f211feb9f5371c1fb5f139cdf743ec460209784868013bca3f779ad3333406",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/ateena/nimi-iskulause.mp3",
+    "duration": 3.12,
+    "sha256": "4f09a4bf03d802fdf9b9484b7cc57f6c654997c67aa6bb152b9fbf405d772756",
     "singleTake": true
   },
   "sofia": {
     "name": "Sofia",
     "slogan": "Kuumat lähteet keskellä kaupunkia",
     "text": "Sofia. Kuumat lähteet keskellä kaupunkia.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/sofia/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/sofia/nimi-iskulause.mp3",
     "duration": 3.58,
-    "sha256": "1b9aa108a9f27feebce1e37bd4cdb61db4500317d017a7c4334eacc4ee25a035",
+    "sha256": "90d30c2e5612c240446feca7ad18373e0fe735ab7eb81c8a1097b2187c91bdfe",
     "singleTake": true
   },
   "istanbul": {
     "name": "Istanbul",
     "slogan": "Kaupunki kahdella mantereella",
     "text": "Istanbul. Kaupunki kahdella mantereella.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/istanbul/nimi-iskulause.mp3",
-    "duration": 3.15,
-    "sha256": "7e37281bcc5aa96407c15f2f46f8f89759061a9af451087f29d2149d18725094",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/istanbul/nimi-iskulause.mp3",
+    "duration": 3.25,
+    "sha256": "883e89e9ffc62f5700898e90958075e2c36724c71c7c6cc887b389f291f1522e",
     "singleTake": true
   },
   "rooma": {
     "name": "Rooma",
     "slogan": "Kaikki tiet, yhä",
     "text": "Rooma. Kaikki tiet, yhä.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/rooma/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/rooma/nimi-iskulause.mp3",
     "duration": 2.84,
-    "sha256": "c815d50fd24b57a512d94021c8ae39acaa740145f053c5041bb5baa3c0a964dd",
+    "sha256": "001e3a021ca3cc3bca562dd7100b2202d76c875045326cd6426d67093bd203ea",
     "singleTake": true
   },
   "bukarest": {
     "name": "Bukarest",
     "slogan": "Idän ja lännen kohtauspaikka",
     "text": "Bukarest. Idän ja lännen kohtauspaikka.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bukarest/nimi-iskulause.mp3",
-    "duration": 3.28,
-    "sha256": "cce7f0e89bb43f755e78c377d251698ae47226ff2258aceac01211dd8912d5e7",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/bukarest/nimi-iskulause.mp3",
+    "duration": 3.38,
+    "sha256": "95684838bd1c237c5230c9ef7b088717a546961a38f6d6251c072eca172e9337",
     "singleTake": true
   },
   "sarajevo": {
     "name": "Sarajevo",
     "slogan": "Vuorten sylissä, kuparin kaikua",
     "text": "Sarajevo. Vuorten sylissä, kuparin kaikua.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/sarajevo/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/sarajevo/nimi-iskulause.mp3",
     "duration": 3.91,
-    "sha256": "205dbc4ddf2916a4906a16f9fdb03178e3b44d0ba14dcd353df2e5b41b18c385",
+    "sha256": "f9f13fcca35c614c596fce3fcaa06fbe1ee8501a091742500695e1390aa15d69",
     "singleTake": true
   },
   "madrid": {
     "name": "Madrid",
     "slogan": "Ylätasangon kirkas pääkaupunki",
     "text": "Madrid. Ylätasangon kirkas pääkaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/madrid/nimi-iskulause.mp3",
-    "duration": 3.36,
-    "sha256": "527b8e25c855b0ff8f02585a55fbd43313a576e6eab9b964b3753d7e74825c47",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/madrid/nimi-iskulause.mp3",
+    "duration": 3.46,
+    "sha256": "847ef82c53d4d0e576d3a8dc00dad66c882989c1228aaadda8db98537c8dfc41",
     "singleTake": true
   },
   "wien": {
     "name": "Wien",
     "slogan": "Valssin ja kahvilan kaupunki",
     "text": "Viin. Valssin ja kahvilan kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/wien/nimi-iskulause.mp3",
-    "duration": 3.16,
-    "sha256": "39eb78e0b68a4f52895f9b3ae8f47537748167df8c52ea4632843bac49d432b2",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/wien/nimi-iskulause.mp3",
+    "duration": 3.26,
+    "sha256": "87c5fa904276982a9c7ab5d515c6942e4f4f9f57fa995e413124c8f3240e1c4f",
     "singleTake": true
   },
   "pariisi": {
     "name": "Pariisi",
     "slogan": "Valojen kaupunki Seinen rannalla",
     "text": "Pariisi. Valojen kaupunki Seinen rannalla.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/pariisi/nimi-iskulause.mp3",
-    "duration": 3.31,
-    "sha256": "b67b1093869637a0e1236001509622f74207572de161315f6d804b8415708053",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/pariisi/nimi-iskulause.mp3",
+    "duration": 3.41,
+    "sha256": "47d65c6ffaccad6fb5bbbb86294efa1174388a0afa3083dfff6670524f03df39",
     "singleTake": true
   },
   "berliini": {
     "name": "Berliini",
     "slogan": "Kaupunki, joka rakentaa itsensä uudelleen",
     "text": "Berliini. Kaupunki, joka rakentaa itsensä uudelleen.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/berliini/nimi-iskulause.mp3",
-    "duration": 4.01,
-    "sha256": "b105356ad16e5516a774efc73efafa3590d5ea655fd658216ef79a07d5d9b082",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/berliini/nimi-iskulause.mp3",
+    "duration": 4.11,
+    "sha256": "0795a5db3957da2af4557f0562504bb32e511141ac076d824d1da0942d22bf79",
     "singleTake": true
   },
   "lontoo": {
     "name": "Lontoo",
     "slogan": "Thamesin varrella, maailman rytmissä",
     "text": "Lontoo. Temsin varrella, maailman rytmissä.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/lontoo/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/lontoo/nimi-iskulause.mp3",
     "duration": 3.7,
-    "sha256": "f0dcd5dce566b7553777362cf490c089157d275017fb272a54eaf16fc418b2c4",
+    "sha256": "057b6228de4b12400446ae58ae338201db6367b3d6ff8d8697faa9c90bd568cd",
     "singleTake": true
   },
   "budapest": {
     "name": "Budapest",
     "slogan": "Kaksi rantaa, yksi kaupunki",
     "text": "Budapest. Kaksi rantaa, yksi kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/budapest/nimi-iskulause.mp3",
-    "duration": 3.41,
-    "sha256": "ac672f85bb9d5c3dfbb4ac9bc1bbcb7eac068cc1e05871f72baaa90cbb92a1a9",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/budapest/nimi-iskulause.mp3",
+    "duration": 3.51,
+    "sha256": "c3c269871ea1e0eb1741dedd9840787f8c5f75ae65a51d9cbb6aa3a77b4c20c2",
     "singleTake": true
   },
   "dubrovnik": {
@@ -133,306 +133,306 @@ export const SAAPUMISPUHEET = Object.freeze({
     "name": "Praha",
     "slogan": "Sadan tornin kaupunki",
     "text": "Praha. Sadan tornin kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/praha/nimi-iskulause.mp3",
-    "duration": 2.51,
-    "sha256": "845f24fa17a9b235f5f9d01097cb88ef725879e7bf18f7a8b15ad1d567328d01",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/praha/nimi-iskulause.mp3",
+    "duration": 2.61,
+    "sha256": "b53305e5a9cec7de1c200bf59246f4cc7937d2bc85dd3ceb2fb6c2fe71c33f65",
     "singleTake": true
   },
   "tukholma": {
     "name": "Tukholma",
     "slogan": "Neljätoista saarta ja meri",
     "text": "Tukholma. Neljätoista saarta ja meri.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/tukholma/nimi-iskulause.mp3",
-    "duration": 2.96,
-    "sha256": "292c8710314fb5e8f0aaa60f6f968c7ac0667951f1b28f30ce7bbd9dc2f9063b",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/tukholma/nimi-iskulause.mp3",
+    "duration": 3.06,
+    "sha256": "04c46deae0d81709b8fe922acd3078479af02a4a2bab8ffd478627fc7035780b",
     "singleTake": true
   },
   "kobenhavn": {
     "name": "Kööpenhamina",
     "slogan": "Pyöräilijöiden ja satujen kaupunki",
     "text": "Kööpenhamina. Pyöräilijöiden ja satujen kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/kobenhavn/nimi-iskulause.mp3",
-    "duration": 3.6,
-    "sha256": "f60a955aa1b675d0684fc5975e8a847d6f8bf11a18d96f9445ebe82db26823e8",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/kobenhavn/nimi-iskulause.mp3",
+    "duration": 3.7,
+    "sha256": "130b3d28cc3ed08c17864a0983405e4b4fe5eb2e629237d52b45ca10ee285443",
     "singleTake": true
   },
   "helsinki": {
     "name": "Helsinki",
     "slogan": "Valkoinen kaupunki meren äärellä",
     "text": "Helsinki. Valkoinen kaupunki meren äärellä.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/helsinki/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/helsinki/nimi-iskulause.mp3",
     "duration": 3.42,
-    "sha256": "4a3aa679765d2e962a8e0b5d19993845dfa49d2c6d42572a800a693a0f5665e3",
+    "sha256": "e314c902ae763e965ee43ecc641de48bdf27e6795abb1276c543dc219963159a",
     "singleTake": true
   },
   "tallinna": {
     "name": "Tallinna",
     "slogan": "Keskiajan muurit, uusi aika",
     "text": "Tallinna. Keskiajan muurit, uusi aika.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/tallinna/nimi-iskulause.mp3",
-    "duration": 3.44,
-    "sha256": "9fd7a62cbc5fb7bd51217d125dedf8f75e5e84011eaaefd95db49042d4e87d61",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/tallinna/nimi-iskulause.mp3",
+    "duration": 3.54,
+    "sha256": "8b84744484612a43068d5861301a349f20e2d59ddb3c92b84292fc5dacba0dd5",
     "singleTake": true
   },
   "sevilla": {
     "name": "Sevilla",
     "slogan": "Appelsiinipuiden ja flamencon kaupunki",
     "text": "Sevilla. Appelsiinipuiden ja flamencon kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/sevilla/nimi-iskulause.mp3",
-    "duration": 3.78,
-    "sha256": "f4510f7f5d3d04153ebb7f3e2e92f4b870f4cbbae70e88aa04729f7d3cdf1528",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/sevilla/nimi-iskulause.mp3",
+    "duration": 3.88,
+    "sha256": "6030cde53b7760d1a35c16127d32a8e0ac7e4e882e96d214fda4a196e7b77e5b",
     "singleTake": true
   },
   "bergen": {
     "name": "Bergen",
     "slogan": "Seitsemän vuoren satama",
     "text": "Bergen. Seitsemän vuoren satama.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bergen/nimi-iskulause.mp3",
-    "duration": 2.58,
-    "sha256": "8059f260b910db7dc1a2dedc95bf6c8aad68503a88f398fcf9349ea513390af8",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/bergen/nimi-iskulause.mp3",
+    "duration": 2.68,
+    "sha256": "05851bdbd25d601614847d7381b5353956534a8b247138369a0b5e24209dfe1f",
     "singleTake": true
   },
   "amsterdam": {
     "name": "Amsterdam",
     "slogan": "Kanavien ja kapeiden talojen kaupunki",
     "text": "Amsterdam. Kanavien ja kapeiden talojen kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/amsterdam/nimi-iskulause.mp3",
-    "duration": 3.69,
-    "sha256": "3ec2b7cc2ec897718808d083473171dbb0882dd172623740ccdb99242444ffd4",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/amsterdam/nimi-iskulause.mp3",
+    "duration": 3.79,
+    "sha256": "f2c33f8b8b45ef388504354eca7bae6c8506f5186e0ad4ea6d8974e315f7bd31",
     "singleTake": true
   },
   "dublin": {
     "name": "Dublin",
     "slogan": "Tarinoiden ja tumman oluen kaupunki",
     "text": "Dublin. Tarinoiden ja tumman oluen kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/dublin/nimi-iskulause.mp3",
-    "duration": 3.58,
-    "sha256": "e4272f49c8e0cedc8cad17326615cb3ff9f3062f85a28a4c65ee6192aa6427ac",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/dublin/nimi-iskulause.mp3",
+    "duration": 3.68,
+    "sha256": "25452102ffafb893e55475e68b56b6ffea15e077a1ef5331a29aac03caf08a0d",
     "singleTake": true
   },
   "edinburgh": {
     "name": "Edinburgh",
     "slogan": "Kallion ja kahden kaupungin pääkaupunki",
     "text": "Edinburg. Kallion ja kahden kaupungin pääkaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/edinburgh/nimi-iskulause.mp3",
-    "duration": 3.82,
-    "sha256": "4886b0ce7c03206219425e0305219f0c26f5db35761513d3256eef91ac84e2ec",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/edinburgh/nimi-iskulause.mp3",
+    "duration": 3.92,
+    "sha256": "d48de23fbd5d7a8882539aa0ca1f2011cebf1f17984ed5645ff8855f677cbeb4",
     "singleTake": true
   },
   "lissabon": {
     "name": "Lissabon",
     "slogan": "Seitsemän kukkulaa, yksi joki",
     "text": "Lissabon. Seitsemän kukkulaa, yksi joki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/lissabon/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/lissabon/nimi-iskulause.mp3",
     "duration": 3.36,
-    "sha256": "451656ffe1e6428cc47966f129a2db4a61bb38adebd014b34e6af0e295668148",
+    "sha256": "874a690589820cc6b0e7700901332b7227e67e5a6a1a2d3a9497e6162b54bca5",
     "singleTake": true
   },
   "riika": {
     "name": "Riika",
     "slogan": "Laulun ja jugendin kaupunki",
     "text": "Riika. Laulun ja jugendin kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/riika/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/riika/nimi-iskulause.mp3",
     "duration": 3.05,
-    "sha256": "6e8d1b7240295daaccad654344affedb2797b6fb27976840fb95ba001b7f6dd7",
+    "sha256": "c0100c6d1a641d6eefb0e5a117f16007fdd48552f5b96c7d065b8c928f528ae3",
     "singleTake": true
   },
   "barcelona": {
     "name": "Barcelona",
     "slogan": "Meren ja Gaudín kaupunki",
     "text": "Barcelona. Meren ja Gaudin kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/barcelona/nimi-iskulause.mp3",
-    "duration": 3.3,
-    "sha256": "e49159a179c11361a07ae576ed85bb9fc95056bb0b28e9e0baf94000aa99a63e",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/barcelona/nimi-iskulause.mp3",
+    "duration": 3.4,
+    "sha256": "2daf5bccfdefeec562ba3614df889b1509f88657407a115ee967135cabc3ea08",
     "singleTake": true
   },
   "firenze": {
     "name": "Firenze",
     "slogan": "Renessanssin syntykaupunki Arnon rannalla",
     "text": "Firentse. Renessanssin syntykaupunki Arnon rannalla.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/firenze/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/firenze/nimi-iskulause.mp3",
     "duration": 3.96,
-    "sha256": "d0d6ee0d7d8c59d7e260e50784e5bb9936e7a752bf8df3f5d89ef374aa086447",
+    "sha256": "891767cc5c382e2657511c1c8c8cca98f4c5d28f61e27a93b60b28ee56b2c8df",
     "singleTake": true
   },
   "venetsia": {
     "name": "Venetsia",
     "slogan": "Kaupunki, jonka kadut ovat vettä",
     "text": "Venetsia. Kaupunki, jonka kadut ovat vettä.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/venetsia/nimi-iskulause.mp3",
-    "duration": 3.42,
-    "sha256": "4ff7e8c86469c4845c18a5ccdef936c855322e9dda78fb18aa1c2f144acb8fef",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/venetsia/nimi-iskulause.mp3",
+    "duration": 3.52,
+    "sha256": "1001d25af63b7cd847866405c7dad3fe5d68c2e547ed0668afca73c7e985355a",
     "singleTake": true
   },
   "marseille": {
     "name": "Marseille",
     "slogan": "Välimeren vanhin satama",
     "text": "Marsei. Välimeren vanhin satama.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/marseille/nimi-iskulause.mp3",
-    "duration": 2.61,
-    "sha256": "3aa44324a032088a1851516438f808a23c8e4d30c1ccb1a17cc1fe924fe3a443",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/marseille/nimi-iskulause.mp3",
+    "duration": 2.71,
+    "sha256": "7d3effeec9160164a4ec4cd8fb82e078520d12efce1fb461d9f36972543d1c6b",
     "singleTake": true
   },
   "oslo": {
     "name": "Oslo",
     "slogan": "Vuonon päässä, metsän reunalla",
     "text": "Oslo. Vuonon päässä, metsän reunalla.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/oslo/nimi-iskulause.mp3",
-    "duration": 3.13,
-    "sha256": "45fc9659cd7723b84fe184d4b988d2426b12cc740c824bc6998faf156a299c84",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/oslo/nimi-iskulause.mp3",
+    "duration": 3.23,
+    "sha256": "62b504cfb3c3f8059170d5f3f99322248c12e826f0c351d88cd82d484980bfb3",
     "singleTake": true
   },
   "tampere": {
     "name": "Tampere",
     "slogan": "Kosken kaupunki kahden järven välissä",
     "text": "Tampere. Kosken kaupunki kahden järven välissä.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/tampere/nimi-iskulause.mp3",
-    "duration": 3.38,
-    "sha256": "0891c1d485b3aaf8cfb8ead73dd1029c9d9b26d35b028661090af48a55865345",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/tampere/nimi-iskulause.mp3",
+    "duration": 3.48,
+    "sha256": "ab3d7562cf2986e451f2859107166441d266b8651ac97ce12387abc81210723b",
     "singleTake": true
   },
   "vilna": {
     "name": "Vilna",
     "slogan": "Barokin ja pihojen kaupunki",
     "text": "Vilna. Barokin ja pihojen kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/vilna/nimi-iskulause.mp3",
-    "duration": 3.19,
-    "sha256": "b60e2068857cdb9036a588188079dbc86e0abe7b26919a9bf32489fbcb45abda",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/vilna/nimi-iskulause.mp3",
+    "duration": 3.29,
+    "sha256": "e2b3f9f442a5f187ab8114dbf6af5646416b5fad741bf0d1248506747131c9ce",
     "singleTake": true
   },
   "granada": {
     "name": "Granada",
     "slogan": "Alhambran ja veden kaupunki",
     "text": "Granada. Alhambran ja veden kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/granada/nimi-iskulause.mp3",
-    "duration": 3.08,
-    "sha256": "d017f0d210288ddf929d754e4c7d90204c5904816ac093ae5d58fdd135547c80",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/granada/nimi-iskulause.mp3",
+    "duration": 3.18,
+    "sha256": "218735d7ff7213d1a9e2306d461255ec2f4cda8d831a359037c75b5ede291c71",
     "singleTake": true
   },
   "kiova": {
     "name": "Kiova",
     "slogan": "Kultaisten kupolien kaupunki Dneprillä",
     "text": "Kiova. Kultaisten kupolien kaupunki Dneprillä.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/kiova/nimi-iskulause.mp3",
-    "duration": 3.45,
-    "sha256": "10be125e30c8598cbc7a3896d09bcd27e2eeed9feea577e780db2fa2f5b13a1f",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/kiova/nimi-iskulause.mp3",
+    "duration": 3.55,
+    "sha256": "442ecd4b6f5d596dc5852a2a9aa9fbe8fccc6e5833adcf8fe2979c77af46c437",
     "singleTake": true
   },
   "krakova": {
     "name": "Krakova",
     "slogan": "Torvensoiton ja torin kaupunki",
     "text": "Krakova. Torvensoiton ja torin kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/krakova/nimi-iskulause.mp3",
-    "duration": 3.15,
-    "sha256": "34fec63e31a574abe734b68e5a1af504b24e9e8c109d7217373acd116f297fd4",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/krakova/nimi-iskulause.mp3",
+    "duration": 3.25,
+    "sha256": "db51ff3c64b468b894c1e589421043993eaac705e2731e1b61402f6932196215",
     "singleTake": true
   },
   "moskova": {
     "name": "Moskova",
     "slogan": "Kremlin muurien kaupunki",
     "text": "Moskova. Kremlin muurien kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/moskova/nimi-iskulause.mp3",
-    "duration": 2.84,
-    "sha256": "c9a70a6a2f6fc9cdf76d7ec57af4a56fb7163b7a1ec3887e9d87bb4501275e93",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/moskova/nimi-iskulause.mp3",
+    "duration": 2.94,
+    "sha256": "8ed8830d996506dbeda9580fb0448d9390630737b8ba8874de700a5016869044",
     "singleTake": true
   },
   "odessa": {
     "name": "Odessa",
     "slogan": "Portaiden kaupunki Mustanmeren rannalla",
     "text": "Odessa. Portaiden kaupunki Mustanmeren rannalla.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/odessa/nimi-iskulause.mp3",
-    "duration": 3.51,
-    "sha256": "bfde799c261ba7c689f00174de30c5d321804fe131ab2f86409dbc07dc946f6a",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/odessa/nimi-iskulause.mp3",
+    "duration": 3.61,
+    "sha256": "7b68fb1eeacef0de4b1905745f4059b120156714e88af856affe3333283d1ea0",
     "singleTake": true
   },
   "pietari": {
     "name": "Pietari",
     "slogan": "Valkoisten öiden kaupunki",
     "text": "Pietari. Valkoisten öiden kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/pietari/nimi-iskulause.mp3",
-    "duration": 2.8,
-    "sha256": "dbb9e57ab17470caa5ba29643117d65bed5c594c693140baeebef39c2eebd16a",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/pietari/nimi-iskulause.mp3",
+    "duration": 2.9,
+    "sha256": "fcf4ae96230204b3d329193ad6633fa98c17a3bf665e198cae9cbe278a0bc7f5",
     "singleTake": true
   },
   "varsova": {
     "name": "Varsova",
     "slogan": "Uudelleen rakennettu vanha kaupunki",
     "text": "Varsova. Uudelleen rakennettu vanha kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/varsova/nimi-iskulause.mp3",
-    "duration": 3.28,
-    "sha256": "8d3e4c6e2016da4b363b5019e5f158801280922b964d5d7c381ae83f4a9e3f73",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/varsova/nimi-iskulause.mp3",
+    "duration": 3.38,
+    "sha256": "d2ed9c15f00efef58ebf21ceec7f4098e64167661375410b9ab060e117cb8f45",
     "singleTake": true
   },
   "kreeta": {
     "name": "Kreeta",
     "slogan": "Saari, jolla myytit syntyivät",
     "text": "Kreeta. Saari, jolla myytit syntyivät.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/kreeta/nimi-iskulause.mp3",
-    "duration": 3.19,
-    "sha256": "e142d3ead713e01af841753152284e558b961403b56af64b01fe151d37301767",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/kreeta/nimi-iskulause.mp3",
+    "duration": 3.29,
+    "sha256": "f28cb5ce73cd583771b31de361ea281eea54c43e49f71c74734076293a3026fe",
     "singleTake": true
   },
   "sisilia": {
     "name": "Sisilia",
     "slogan": "Kolmen kulttuurin kultainen saari",
     "text": "Sisilia. Kolmen kulttuurin kultainen saari.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/sisilia/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/sisilia/nimi-iskulause.mp3",
     "duration": 3.46,
-    "sha256": "3ab2732b59bb8af4ee1119db18f7f3cf8ddf84bab7baa3f3cdc0344e98cfc0ab",
+    "sha256": "3b5afa35b719b1dceb27f9ec0fbc82eda95c234af405ee3bc242c4b1ca600d7c",
     "singleTake": true
   },
   "islanti": {
     "name": "Islanti",
     "slogan": "Tulen ja jään saari",
     "text": "Islanti. Tulen ja jään saari.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/islanti/nimi-iskulause.mp3",
-    "duration": 2.71,
-    "sha256": "3cbbbead909498c0115dda804b5d0bd2ed6bf9bb7d929930836a6ad34b3def52",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/islanti/nimi-iskulause.mp3",
+    "duration": 2.81,
+    "sha256": "8e6bea7687188daf1bdb49bbb132093655ba0d3e8aab868482efdf9a886e7ebd",
     "singleTake": true
   },
   "alpit": {
     "name": "Alpit",
     "slogan": "Jäätikön ja vuorten laakso",
     "text": "Alpit. Jäätikön ja vuorten laakso.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/alpit/nimi-iskulause.mp3",
-    "duration": 2.89,
-    "sha256": "e4f56b6ad0a5aaa1c76d5e565c5131874be44fd39e8f9ba2bf4ca5e251cdcc0c",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/alpit/nimi-iskulause.mp3",
+    "duration": 2.99,
+    "sha256": "151ddf5fe599fa373d91550fc43c131cbfa8e03b938a2a9b3312df0dc1e3a65f",
     "singleTake": true
   },
   "lappi": {
     "name": "Rovaniemi",
     "slogan": "Kahden joen ja revontulten kaupunki",
     "text": "Rovaniemi. Kahden joen ja revontulten kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/lappi/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/lappi/nimi-iskulause.mp3",
     "duration": 3.7,
-    "sha256": "c94b23dea5c808573a1d5f8e8fc1088310f153256e003fdd006237ecd763d49d",
+    "sha256": "f1a447904cdb42c66225f8dcb28f33e0dd5f0bccf4a1e303f063d75474d75cf7",
     "singleTake": true
   },
   "tromssa": {
     "name": "Tromssa",
     "slogan": "Pohjoisen portti ja napapiirin valo",
     "text": "Tromssa. Pohjoisen portti ja napapiirin valo.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/tromssa/nimi-iskulause.mp3",
-    "duration": 3.49,
-    "sha256": "047f4213ef003b11533361127dd936551e0f62dc484d2c7c92c696c92fc5817b",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/tromssa/nimi-iskulause.mp3",
+    "duration": 3.59,
+    "sha256": "c6ff5b69ab2124698376548154f7a7588cf207f611a38ba2b33ddcd98682a230",
     "singleTake": true
   },
   "bryssel": {
     "name": "Bryssel",
     "slogan": "Suuren torin ja sarjakuvien kaupunki",
     "text": "Bryssel. Suuren torin ja sarjakuvien kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bryssel/nimi-iskulause.mp3",
-    "duration": 3.73,
-    "sha256": "ea562c4f55da2dea3e7d2fd7cc8a3386cc18535b12bd74c416d0c228d6874a58",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/bryssel/nimi-iskulause.mp3",
+    "duration": 3.83,
+    "sha256": "f04a130463d5ee746f77a6648b8b83627e76207f823dd317a89c99191f424841",
     "singleTake": true
   },
   "ljubljana": {
     "name": "Ljubljana",
     "slogan": "Lohikäärmeiden ja siltojen kaupunki",
     "text": "Ljubljana. Lohikäärmeiden ja siltojen kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/ljubljana/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/ljubljana/nimi-iskulause.mp3",
     "duration": 3.59,
-    "sha256": "b4450ab677886b85c0b4c0d92a46fdfab16b5f8a57285779d51754cbbb84166a",
+    "sha256": "ca1630adc6e362c6900e0b83350c41736831ee64c2775fcca36ae289e016841f",
     "singleTake": true
   },
   "kosice": {
@@ -448,81 +448,81 @@ export const SAAPUMISPUHEET = Object.freeze({
     "name": "Luxemburg",
     "slogan": "Linnoitus rotkojen reunalla",
     "text": "Luxemburg. Linnoitus rotkojen reunalla.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/luxemburg/nimi-iskulause.mp3",
-    "duration": 3.02,
-    "sha256": "98b05d89d722588f45f8586b4bc78314a250ea1bfdb304ee439c298892fd2233",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/luxemburg/nimi-iskulause.mp3",
+    "duration": 3.12,
+    "sha256": "e4e2c948f673fa57bdca24704ff34b092932dbd7655b79d3db178865bf182a73",
     "singleTake": true
   },
   "valletta": {
     "name": "Valletta",
     "slogan": "Ritarien linnoituskaupunki",
     "text": "Valletta. Ritarien linnoituskaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/valletta/nimi-iskulause.mp3",
-    "duration": 3.23,
-    "sha256": "52a9db87a92349f79b998957a33e6f462603c9927a16c8c2d506e3eaa67ee703",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/valletta/nimi-iskulause.mp3",
+    "duration": 3.33,
+    "sha256": "1f63f5606d6688b02c04760d6025aaa794a5555a9fe8641ca5c692ba4802d004",
     "singleTake": true
   },
   "tirana": {
     "name": "Tirana",
     "slogan": "Värikkäiden talojen kaupunki vuorten juurella",
     "text": "Tirana. Värikkäiden talojen kaupunki vuorten juurella.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/tirana/nimi-iskulause.mp3",
-    "duration": 3.7,
-    "sha256": "492b68c805baf23c50e87f065a9a1ef977a509f02ce02a71e815bfaee81e5afc",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/tirana/nimi-iskulause.mp3",
+    "duration": 3.8,
+    "sha256": "02bac0d0f579c74d468b6d08209736996a84311331442abe70c17c86d84814cd",
     "singleTake": true
   },
   "minsk": {
     "name": "Minsk",
     "slogan": "Leveiden puistokatujen kaupunki",
     "text": "Minsk. Leveiden puistokatujen kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/minsk/nimi-iskulause.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/minsk/nimi-iskulause.mp3",
     "duration": 3.16,
-    "sha256": "d0753a9f51b4d00709b8af80b320349a778a3f43cb7d0781c727922fea261bc6",
+    "sha256": "20df0e81873494af017db7d6719c5face68bec7286a8a8b3997f7982d8a4ce77",
     "singleTake": true
   },
   "zagreb": {
     "name": "Zagreb",
     "slogan": "Yläkaupungin kujat, alakaupungin puistot",
     "text": "Zagreb. Yläkaupungin kujat, alakaupungin puistot.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/zagreb/nimi-iskulause.mp3",
-    "duration": 4.6,
-    "sha256": "dc851d55ce1d20af0ef9ecf7265a502474e0cc77ff5e4ec91b36feef73571d86",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/zagreb/nimi-iskulause.mp3",
+    "duration": 4.7,
+    "sha256": "765d6844bb38bf2b4ccd5876e8cd65ca4e3d6e7826b8f2eb1af8aa4c22d36d14",
     "singleTake": true
   },
   "vaduz": {
     "name": "Vaduz",
     "slogan": "Linna vuoren rinteellä, Reinin laaksossa",
     "text": "Vaduts. Linna vuoren rinteellä, Reinin laaksossa.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/vaduz/nimi-iskulause.mp3",
-    "duration": 4.46,
-    "sha256": "567e1235567744bcc550403097420278e4390700eb7163dc643931beee3d2364",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/vaduz/nimi-iskulause.mp3",
+    "duration": 4.56,
+    "sha256": "ddc79bef53004f664cfee050f7189e1c71617c7750e015b0da10f37b72740040",
     "singleTake": true
   },
   "monaco": {
     "name": "Monaco",
     "slogan": "Ruhtinaskunta kallion ja meren välissä",
     "text": "Monako. Ruhtinaskunta kallion ja meren välissä.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/monaco/nimi-iskulause.mp3",
-    "duration": 3.58,
-    "sha256": "7972550c1c0a991c4d797f7a3aa3d7b1e53ab4c0d495db8c722cdb24d213fef7",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/monaco/nimi-iskulause.mp3",
+    "duration": 3.68,
+    "sha256": "8f626fcf4862648a7f4981f736f21e495fe5e522d9bb940e44cb5136ce5dc553",
     "singleTake": true
   },
   "chisinau": {
     "name": "Chișinău",
     "slogan": "Viiniköynnösten ja puistojen kaupunki",
     "text": "Kišinjov. Viiniköynnösten ja puistojen kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/chisinau/nimi-iskulause.mp3",
-    "duration": 3.72,
-    "sha256": "b349278efc0d0bb00b5c6e93f5b08def711bd7198b53b7960e4c5b95c6caf72d",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/chisinau/nimi-iskulause.mp3",
+    "duration": 3.82,
+    "sha256": "e67d287a4bd03aec69b423d7fde68909fd4777db7369d6c9a0f24b103f617ae0",
     "singleTake": true
   },
   "skopje": {
     "name": "Skopje",
     "slogan": "Kivisillan ja vanhan basaarin kaupunki",
     "text": "Skopje. Kivisillan ja vanhan basaarin kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/skopje/nimi-iskulause.mp3",
-    "duration": 3.675,
-    "sha256": "ffec0fb98f47b8c49a321da8549b2c30e93543f8328fc0ac15379f51e97d8f0e",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/skopje/nimi-iskulause.mp3",
+    "duration": 3.68,
+    "sha256": "067f618bf319645edf7fad98dabbc342af163269134186776833dbab37c7e433",
     "singleTake": true
   },
   "belgrad": {
@@ -538,86 +538,86 @@ export const SAAPUMISPUHEET = Object.freeze({
     "name": "Bern",
     "slogan": "Karhujen ja kellotornin kaupunki",
     "text": "Bern. Karhujen ja kellotornin kaupunki.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bern/nimi-iskulause.mp3",
-    "duration": 3.62,
-    "sha256": "b0589a470950a946915b40cf20145cd5372ba06376666daf2dfdc1f40da7474a",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/bern/nimi-iskulause.mp3",
+    "duration": 3.72,
+    "sha256": "24f6bbaa204e3fdd223a885a59b17afb5f3a4d92931c8ca7213818bc4372dd7e",
     "singleTake": true
   },
   "bratislava": {
     "name": "Bratislava",
     "slogan": "Linna Tonavan yllä",
     "text": "Bratislava. Linna Tonavan yllä.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bratislava/nimi-iskulause.mp3",
-    "duration": 2.74,
-    "sha256": "22f989194185ee4f57c23e3872d10b463dd5d24b7dbb417dce389cb3cb206d60",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/bratislava/nimi-iskulause.mp3",
+    "duration": 2.84,
+    "sha256": "dcdb3fd24eb6da716ec95727f0ab8172ea6d9f1e267649efaafc4600babc71de",
     "singleTake": true
   },
   "podgorica": {
     "name": "Podgorica",
     "slogan": "Jokien kaupunki vuorten juurella",
     "text": "Podgoritsa. Jokien kaupunki vuorten juurella.",
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/podgorica/nimi-iskulause.mp3",
-    "duration": 3.78,
-    "sha256": "455b58276c23a64e7d0a4c29b1b3c20cb030943a1a4011f3c9fa2146f11b74cb",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/podgorica/nimi-iskulause.mp3",
+    "duration": 3.88,
+    "sha256": "56c975f4560bbb46a5f2569a081b01acbd27a9c9d42ac633899adaa7d607c6f9",
     "singleTake": true
   }
 });
 
 export const SAAPUMISPUHEET_NIMET = Object.freeze({
   "ateena": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/ateena/nimi.mp3",
-    "duration": 0.74,
-    "sha256": "efcbeef3c203e8a8e7cae70d3bcfeab75dbc7577adf6f7b981d159ac309aa110"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/ateena/nimi.mp3",
+    "duration": 0.84,
+    "sha256": "30eede64c1fcf2e683bc2949f2d736a3ef4f867e4629dac46a70405ebcdd7f3e"
   },
   "sofia": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/sofia/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/sofia/nimi.mp3",
     "duration": 0.79,
-    "sha256": "1e5d3b5d7250327b6a45709a3ff3b54b7ece20a4079a176827289da54e0f5022"
+    "sha256": "7d790387670811c73438c94b0fd1628f467a226782c6de058bdf8443188e1166"
   },
   "istanbul": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/istanbul/nimi.mp3",
-    "duration": 0.87,
-    "sha256": "fce1b5d5aa614145eab34ac3fb64691d318fe84447e470ff0fd7c3c62bf28be6"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/istanbul/nimi.mp3",
+    "duration": 0.97,
+    "sha256": "b16b2d581c230731439480f436f2d5a4f7b543ddeab873416abe3055d2108fcf"
   },
   "rooma": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/rooma/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/rooma/nimi.mp3",
     "duration": 0.76,
-    "sha256": "371faed50bc434267f9dca4288c32ed639f8552a9b4c21f3f785490fe49d3021"
+    "sha256": "d43cee2eb417e4d47b65bbb3fe3719825199ab893aecb314c9c3b0e625778bc9"
   },
   "bukarest": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bukarest/nimi.mp3",
-    "duration": 1.09,
-    "sha256": "4e61a295f9e2db55b1f15ac53d4b2a2cceb491a2a1cd25bad33fde031a3b89d1"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/bukarest/nimi.mp3",
+    "duration": 1.19,
+    "sha256": "bc538e74712f2061690160b1703604bfa4244b9c761ff8a7fac7a5d04cfd6500"
   },
   "sarajevo": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/sarajevo/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/sarajevo/nimi.mp3",
     "duration": 0.96,
-    "sha256": "f1fa1316d3d817f576dd3fd673ef88fbbced86b67037d628a31ad68f4a4ba46c"
+    "sha256": "b8e5afd66176f3fcfd1c1f0b071407432d06cd8bd8c526e72a2841c4b885e30a"
   },
   "madrid": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/madrid/nimi.mp3",
-    "duration": 0.65,
-    "sha256": "2ca6a7a949c99ede4a5994c12aced3287b12793c1bcc9d067c78bd8ba9d48df0"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/madrid/nimi.mp3",
+    "duration": 0.75,
+    "sha256": "82c1464a57c0a96d83b75daf601b1b666b888237101ab05c3aa2fc2337c3c5ae"
   },
   "wien": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/wien/nimi.mp3",
-    "duration": 0.7,
-    "sha256": "f2ea0cdc04d964095041de4df9195b270a5798f2b595e1edb368ff4107d51446"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/wien/nimi.mp3",
+    "duration": 0.8,
+    "sha256": "d9eb22488143d67d310d836748c65d641dd278e5ee607798dff2100791de0f72"
   },
   "pariisi": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/pariisi/nimi.mp3",
-    "duration": 0.76,
-    "sha256": "63365d2951b1cd04580459927605fd64a285bcb234807b1503194dc6efb542ae"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/pariisi/nimi.mp3",
+    "duration": 0.86,
+    "sha256": "6c7db1cc4114ed163d6decaa2ee53ff001e2a0028c831c1abed27797049911b8"
   },
   "berliini": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/berliini/nimi.mp3",
-    "duration": 0.86,
-    "sha256": "e9d75cf2e82564faac177568f211b37ca660f182df8009b4041d983678035d58"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/berliini/nimi.mp3",
+    "duration": 0.96,
+    "sha256": "35acb3db95553a77bd5a0a728c43504a034c62265087fc39eae2e36e7a41b0b7"
   },
   "lontoo": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/lontoo/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/lontoo/nimi.mp3",
     "duration": 0.83,
-    "sha256": "d06efdde42f495faa161b2904bfff06d8944d98331b829f387ae73bd31bc1bf9"
+    "sha256": "9048824ab6a27f2cf6f5f8bf9db31562bb691a2b6542127278cfbf5ba2aeb836"
   },
   "budapest": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/budapest/nimi.mp3",
@@ -625,9 +625,9 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "942bca0e0c90605df2a4601b7b5d8078401f7bfc3dd3e293a0968bacbf6a0fc0"
   },
   "dubrovnik": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/dubrovnik/nimi.mp3",
-    "duration": 0.8,
-    "sha256": "6fa1ff3026c350382e783cdb52d60cfd6648d5a148bba399e1bb2f43f1f1aa77"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/dubrovnik/nimi.mp3",
+    "duration": 0.9,
+    "sha256": "7f18c880b53bc566cd2aeee953284fffbdfeb4f18f94e19ad7da0bd577cb1339"
   },
   "praha": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/praha/nimi.mp3",
@@ -640,9 +640,9 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "6382245188e84b8fcb0d2ca5d63099120b5adce1f0c778aaa86fc66a04be5a09"
   },
   "kobenhavn": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/kobenhavn/nimi.mp3",
-    "duration": 0.95,
-    "sha256": "076d40eb1aa5c6ebf4aa9912bf3170dd69f6749e2630100647dec547154772a5"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/kobenhavn/nimi.mp3",
+    "duration": 1.05,
+    "sha256": "cf9156735bae982af9e5c4cd374a0d6c4ac8d85aba29fea8e06f7b1a4d2d3f89"
   },
   "helsinki": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/helsinki/nimi.mp3",
@@ -655,14 +655,14 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "eb17d4c390be1fce68ff9a60d2342612cf3876f207d44bfe9bcd3a803893e73d"
   },
   "sevilla": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/sevilla/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/sevilla/nimi.mp3",
     "duration": 0.82,
-    "sha256": "7da89fdd7431df014d742ffef4b32419fddfd39b4a711b13661a05f68501071d"
+    "sha256": "fa7edefb2a251de6e8ae8748c3501ebe3a3cfaea2a375c75ac509fb4cae7a887"
   },
   "bergen": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bergen/nimi.mp3",
-    "duration": 0.75,
-    "sha256": "586484eee360433c96fb6c1df1e24be882f93c224d268e4d2bf7a2c533cc6fe3"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/bergen/nimi.mp3",
+    "duration": 0.85,
+    "sha256": "127a4cb7b013f68d565bc6ac8fc2693837ef2f68e1bb2dae5e0eaa79d4c16177"
   },
   "amsterdam": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/amsterdam/nimi.mp3",
@@ -670,19 +670,19 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "b96b70a1e22de8342c8b0e218de8e4c2d8265baf2f7043e0946a345bd7f9fca5"
   },
   "dublin": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/dublin/nimi.mp3",
-    "duration": 0.75,
-    "sha256": "417d0e74acba84b5d969544ca4512618d8264c405715369a072e5551f9d9a256"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/dublin/nimi.mp3",
+    "duration": 0.85,
+    "sha256": "246e881e93aa46ccc879b681daaa03fa09bef9546e4c21393c3ec58deedf3eb3"
   },
   "edinburgh": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/edinburgh/nimi.mp3",
-    "duration": 0.97,
-    "sha256": "b8e8f72d6d5666eef525d05180e15f700f1af5ffede1213fcbe9e8834a2345e9"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/edinburgh/nimi.mp3",
+    "duration": 1.07,
+    "sha256": "90936024d38eb602906f86bdb4c64e5cc9a7c90c1cb48e251b8666ef608046b6"
   },
   "lissabon": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/lissabon/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/lissabon/nimi.mp3",
     "duration": 0.98,
-    "sha256": "32a8f022e478e88d1267920aaa8bc582ec4904b58efd00ee8785bdcfb66910a7"
+    "sha256": "c46ad5958574f3f6ad3e10d4ec90b09ae914d8ba342ed67d6e240ba4c3028f3e"
   },
   "riika": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/riika/nimi.mp3",
@@ -695,44 +695,44 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "5a0b5d5f8a86b66656684ea07d9fefd80d2561465e9703e6223781d889dfbf24"
   },
   "firenze": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/firenze/nimi.mp3",
-    "duration": 0.811,
-    "sha256": "0524426e36ae6fd7b82abee7b2e11df13c539935127f52175a976ccd99c5aca5"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/firenze/nimi.mp3",
+    "duration": 0.81,
+    "sha256": "ea33c93881c829febd20c2ec129d106e3040492f5fbe5d3f2b0c409da3e9b161"
   },
   "venetsia": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/venetsia/nimi.mp3",
-    "duration": 0.88,
-    "sha256": "9772bcda46947c3fc2ab03e893653a728baef4ce7749fe71c508d5842b7b8ea2"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/venetsia/nimi.mp3",
+    "duration": 0.98,
+    "sha256": "cb0b4b1b945ceec4b1aac28bc7ccd25e0bd9cddbaad63ec024a87c1d9ffdeaa2"
   },
   "marseille": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/marseille/nimi.mp3",
-    "duration": 0.77,
-    "sha256": "5410ece24d6e2701323cd502df5379053bd8c07cf3f56325a3aa267f0982d43f"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/marseille/nimi.mp3",
+    "duration": 0.87,
+    "sha256": "c92aea3b2e60b6581e727c822f2cccd655191f70a7023dbfdc94b626be72ec3d"
   },
   "oslo": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/oslo/nimi.mp3",
-    "duration": 0.59,
-    "sha256": "73ae10a5db82b1ee7ae0405c90a4a86cc91575df965c47989734a5e574368dfb"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/oslo/nimi.mp3",
+    "duration": 0.69,
+    "sha256": "d7458b9838958d8789d052412a9993704be4d10898cfe87d1278f2c2ca6a7a8d"
   },
   "tampere": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/tampere/nimi.mp3",
-    "duration": 0.66,
-    "sha256": "0add37f1e711462e0e8b9eb6e5b8da455a8c1f7e7d4a212753fd237c02cfc9bf"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/tampere/nimi.mp3",
+    "duration": 0.76,
+    "sha256": "e4adbeb6366337fffb3b3f5f5698e1c899fff7012118e68f7edece34dc82f721"
   },
   "vilna": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/vilna/nimi.mp3",
-    "duration": 0.65,
-    "sha256": "ef41e56487f661720b22e0b6b64868aadbcff2d749b9f0f06b68f5e1038f7f2e"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/vilna/nimi.mp3",
+    "duration": 0.75,
+    "sha256": "8df9c0111084e54e8e36e4ff129f2e11d5e01e28e17bb7e9d2ccf9f9fec70934"
   },
   "granada": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/granada/nimi.mp3",
-    "duration": 0.76,
-    "sha256": "123b90ab9ecfaccba2fbc03a5b92890af2305b9c7615cff3d08d4899fd8ef6ea"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/granada/nimi.mp3",
+    "duration": 0.86,
+    "sha256": "ed403f6b31aef3d4ef17d36bc4d4c90d018fef02d2135883986d942b252e1546"
   },
   "kiova": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/kiova/nimi.mp3",
-    "duration": 0.589,
-    "sha256": "aff1abf61f0cdad2038fd1b538df3e116c78dddeb23d12dc578e93009225213a"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/kiova/nimi.mp3",
+    "duration": 0.69,
+    "sha256": "22d815198b8520a965eab9ad32ff0eef857461842a41049f71e67bdbe9eb4e93"
   },
   "krakova": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/krakova/nimi.mp3",
@@ -745,29 +745,29 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "15974606d0ee86ea54ef8f94342aaa9ca8e9f65f9158043edebe95fa20a27e4a"
   },
   "odessa": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/odessa/nimi.mp3",
-    "duration": 0.69,
-    "sha256": "8b818c97ff507f390af5a4645c2351ea93804a8f3a1754eb3447b7812c67add9"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/odessa/nimi.mp3",
+    "duration": 0.79,
+    "sha256": "0a82555c07dddc360f7ab34551f0a57b9ad322026814a23fbaedf1789f746174"
   },
   "pietari": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/pietari/nimi.mp3",
-    "duration": 0.65,
-    "sha256": "d623a092eaf668cf8256c03491946c1be814996bd6a3cecb7d7b10a15d64090c"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/pietari/nimi.mp3",
+    "duration": 0.75,
+    "sha256": "24ec858c1aca7064d446287481a6afe98aeb6b275575e2a3d39e59e3247e9165"
   },
   "varsova": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/varsova/nimi.mp3",
-    "duration": 0.88,
-    "sha256": "20edb20ee1a4dcc8b5d9b15fa38eb0729ae073bdd4f10b2bc9d8daac13f96202"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/varsova/nimi.mp3",
+    "duration": 0.98,
+    "sha256": "fea4de7f74c224c35fda2b42165261dc5adeed23a2fb98fe6787b028f3a08c57"
   },
   "kreeta": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/kreeta/nimi.mp3",
-    "duration": 0.69,
-    "sha256": "4009150631b795534ed4047d82a2deaa2db2df954b5e6ce19ce60e58031315f1"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/kreeta/nimi.mp3",
+    "duration": 0.79,
+    "sha256": "7f248b224d4b3510ca6a1f4c4919d7f3a3adbf33470f287f2a3699ef681715f5"
   },
   "sisilia": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/sisilia/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/sisilia/nimi.mp3",
     "duration": 0.9,
-    "sha256": "e051f8b78b97c91341a1576e5db267d27156d8995226e0a2e78f6a8fabea4c84"
+    "sha256": "42df13ea91e2160489bfa5a75501ce568c6e17b5af8fb37986afda6a6ae8cea7"
   },
   "islanti": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/islanti/nimi.mp3",
@@ -775,19 +775,19 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "f18fc3d11b2e91532bb5616db8abda5bc1e2673a5395c9abe83614e6fd7a8488"
   },
   "alpit": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/alpit/nimi.mp3",
-    "duration": 0.57,
-    "sha256": "3e15f3b8b73ec207017eeb0e11fe2596a668bb852581c116dc1634ef1a9a1b85"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/alpit/nimi.mp3",
+    "duration": 0.67,
+    "sha256": "9fa303d898056320722bf5aceb39b5b12d8cee42984ca205350b48179b69472e"
   },
   "lappi": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/lappi/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/lappi/nimi.mp3",
     "duration": 0.96,
-    "sha256": "40cea64cdcafa42ecc7fb2a45c02103f0916bb2013f018841ea3c17841bcb006"
+    "sha256": "cc81625e66bd1c9f822f687c5686eb7cc85b798d496ce27d4a0128ddd8037be5"
   },
   "tromssa": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/tromssa/nimi.mp3",
-    "duration": 0.7,
-    "sha256": "dafca2784a6fb577aa3fc2c89a989258e60bd935096aa3fc8ef98e2efc19e7a7"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/tromssa/nimi.mp3",
+    "duration": 0.8,
+    "sha256": "33455cf8ecc85a30f49ab72544b316fa2a37f79948ea84ea9aafe55b3d2d0024"
   },
   "bryssel": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bryssel/nimi.mp3",
@@ -795,9 +795,9 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "c23eb82b32e5d1dd0d22901e75b2237d7a9b8089d35e5786c341c987692f0ef5"
   },
   "ljubljana": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/ljubljana/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/ljubljana/nimi.mp3",
     "duration": 0.97,
-    "sha256": "b0e2ad5e47bfb23b451e80aefc49f32964d71a60496e3de27ccc901f5d9a6734"
+    "sha256": "760b8a0d956a2550139e26e568727c76b468a214eec441d1b0939dd3bde2bd67"
   },
   "kosice": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/kosice/nimi.mp3",
@@ -810,9 +810,9 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "e37a3571594a1be1e63a4cee79f0a2292106f8bde463d1769f6f619fe77ca8ec"
   },
   "valletta": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/valletta/nimi.mp3",
-    "duration": 0.811,
-    "sha256": "f96dd1b3968b63fba163af57447c0b8e3b0c5d306927bcd1348644b06b5a89be"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/valletta/nimi.mp3",
+    "duration": 0.91,
+    "sha256": "991223718e3bccd5bba03867b4213d2910d8740f8a43932041d89e5b9233235e"
   },
   "tirana": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/tirana/nimi.mp3",
@@ -820,14 +820,14 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "d9159dcb84cd614a9521b64e24caedbb08e4bfa9c89e919cd9ae945b5cd0336e"
   },
   "minsk": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/minsk/nimi.mp3",
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/minsk/nimi.mp3",
     "duration": 0.61,
-    "sha256": "76d21dc0ed80d162820dc295ce5b6faf3515ef9600a64ddb026024b2e4945db5"
+    "sha256": "7d8b618ba08d8028c7451dbe5f65525e89320b0d16690ce49b06d06bc4afba46"
   },
   "zagreb": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/zagreb/nimi.mp3",
-    "duration": 1.275,
-    "sha256": "67cb0b1bb8e2c70220f575768638876a86c28b1880aeaf78730fa1670365ada0"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/zagreb/nimi.mp3",
+    "duration": 1.38,
+    "sha256": "bb77c73ea09d4a82ebe1cee1fb8d971dfa7e95a3fa7e87302d8db238aa6fc4b4"
   },
   "vaduz": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/vaduz/nimi.mp3",
@@ -835,9 +835,9 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "141ff177d11522b6a73a28d713bc9868bfdda6b8a94be05268d089f2f8855ebf"
   },
   "monaco": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/monaco/nimi.mp3",
-    "duration": 0.67,
-    "sha256": "07c482e9e29598e31cc41256e9e1537bc9deb7141b1eb14cbfda983ad64c7f6e"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/monaco/nimi.mp3",
+    "duration": 0.77,
+    "sha256": "f0945f0a06e9d656f44a78e5a543fb3090bface5936c5d207321fc6ace50e959"
   },
   "chisinau": {
     "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/chisinau/nimi.mp3",
@@ -855,18 +855,18 @@ export const SAAPUMISPUHEET_NIMET = Object.freeze({
     "sha256": "3972943152f824aa4fec8fd6edfd54ad7322b79b69daed85a2917e5399877368"
   },
   "bern": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bern/nimi.mp3",
-    "duration": 0.7,
-    "sha256": "c46de5df26c884a5353dde9401c229ccb08680b80a9370d64ee71570d5167901"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/bern/nimi.mp3",
+    "duration": 0.8,
+    "sha256": "0df0623a4547c395d954c450d425ea866fcf818521f30fae2204b8115481f21b"
   },
   "bratislava": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/bratislava/nimi.mp3",
-    "duration": 0.99,
-    "sha256": "947a51cc90c2b8b4226d39514512dd4a327c308a834ba880184ef089f0d9de6f"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/bratislava/nimi.mp3",
+    "duration": 1.09,
+    "sha256": "c8511922588ec8c8a6a189e265a8baa21f2fc422a05485989b6b01e76d615d1c"
   },
   "podgorica": {
-    "url": "https://media.matkakirja.app/aanet/kaupunkinimet-william-v2/podgorica/nimi.mp3",
-    "duration": 0.88,
-    "sha256": "3560d1d7369e199d35d6802739d6b4d0ebc7ea9003251ca003273d024d2e60e9"
+    "url": "https://media.matkakirja.app/aanet/luennat/v42/tiedostot/aanet/kaupunkinimet-william-v2/podgorica/nimi.mp3",
+    "duration": 0.98,
+    "sha256": "5df92d2f5667bdaf2086129ab5e647516cab700596fe1bf567e031737ab6505e"
   }
 });

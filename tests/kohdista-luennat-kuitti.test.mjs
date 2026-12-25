@@ -112,16 +112,17 @@ test('avausluennat: teksti pelin vakiosta ja osoite äänitteen parina', () => {
   assert.equal(intro.teksti, INTRO_TEXT);
   assert.equal(intro.kaupunki, null);
   assert.equal(intro.aaniOsoite, aaniUrl('assets/audio/intro-puhe.mp3'));
-  assert.equal(intro.ampariNimi, 'audio/intro-puhe.aikaleimat.json');
+  assert.equal(intro.ampariNimi, 'aanet/luennat/v42/tiedostot/audio/intro-puhe.aikaleimat.json');
   assert.equal(intro.kohde, 'assets/aikaleimat/intro-puhe.aikaleimat.json');
   const lento = avausTyo('lento-alku');
   assert.equal(lento.teksti, MAAILMA.texts.flightFirst[0]);
-  assert.equal(lento.ampariNimi, 'audio/puhe-lento-alku.aikaleimat.json');
+  assert.equal(lento.ampariNimi, 'aanet/luennat/v42/tiedostot/audio/puhe-lento-alku.aikaleimat.json');
   // Pelin/natiivin laskema osoite osuu ämpärin avaimeen (kysely ohitetaan).
   for (const tyo of [intro, lento]) {
     const osoite = aikaleimojenOsoite(tyo.aaniPolku);
     assert.equal(osoite.split('?')[0], `${AANI_JUURI}${tyo.ampariNimi}`);
-    assert.match(osoite, new RegExp(`\\?v=${UUSITUT_AANET[tyo.aaniNimi]}$`));
+    // v42:n uusi polku on itse välimuistin murtaja: kyselyversiota ei enää ole.
+    assert.doesNotMatch(osoite, /\?v=/);
   }
   assert.equal(avausTyo('ei-ole'), null);
 });

@@ -6,158 +6,158 @@
   "aani": {
     "nimi": "puhe-fokus-matkakirja-lissabon.mp3",
     "versio": 2,
-    "tavut": 356981,
-    "sha256": "60286af7d6b3d0b249417c6f042267d699401e9468ac20241983784c19e346e6"
+    "tavut": 358652,
+    "sha256": "48e6fbcda94f872b347e1b8ba9ed68252cbfc245f0214c65a064bc3b1d2e9cd9"
   },
-  "kesto": 22220,
+  "kesto": 22320,
   "sanat": [
     {
       "sana": "Lissabonin",
-      "alku": 100,
-      "loppu": 660
+      "alku": 200,
+      "loppu": 760
     },
     {
       "sana": "Carmon",
-      "alku": 780,
-      "loppu": 1220
+      "alku": 880,
+      "loppu": 1320
     },
     {
       "sana": "kirkon",
-      "alku": 1300,
-      "loppu": 1740
+      "alku": 1400,
+      "loppu": 1840
     },
     {
       "sana": "katto",
-      "alku": 1800,
-      "loppu": 2260
+      "alku": 1900,
+      "loppu": 2360
     },
     {
       "sana": "oli",
-      "alku": 2560,
-      "loppu": 2700
+      "alku": 2660,
+      "loppu": 2800
     },
     {
       "sana": "sortunut",
-      "alku": 2760,
-      "loppu": 3280
+      "alku": 2860,
+      "loppu": 3380
     },
     {
       "sana": "vuoden",
-      "alku": 3420,
-      "loppu": 3700
+      "alku": 3520,
+      "loppu": 3800
     },
     {
       "sana": "1755",
-      "alku": 3960,
-      "loppu": 5860
+      "alku": 4060,
+      "loppu": 5960
     },
     {
       "sana": "maanjäristyksessä",
-      "alku": 5920,
-      "loppu": 7060
+      "alku": 6020,
+      "loppu": 7160
     },
     {
       "sana": "Rauniot",
-      "alku": 8900,
-      "loppu": 9300
+      "alku": 9000,
+      "loppu": 9400
     },
     {
       "sana": "oli",
-      "alku": 9360,
-      "loppu": 9460
+      "alku": 9460,
+      "loppu": 9560
     },
     {
       "sana": "säilytetty",
-      "alku": 9520,
-      "loppu": 10060
+      "alku": 9620,
+      "loppu": 10160
     },
     {
       "sana": "muistomerkkinä",
-      "alku": 10120,
-      "loppu": 11060
+      "alku": 10220,
+      "loppu": 11160
     },
     {
       "sana": "Riisuin",
-      "alku": 12540,
-      "loppu": 12920
+      "alku": 12640,
+      "loppu": 13020
     },
     {
       "sana": "ovella",
-      "alku": 12980,
-      "loppu": 13300
+      "alku": 13080,
+      "loppu": 13400
     },
     {
       "sana": "hattuni",
-      "alku": 13340,
-      "loppu": 13780
+      "alku": 13440,
+      "loppu": 13880
     },
     {
       "sana": "vanhasta",
-      "alku": 13840,
-      "loppu": 14260
+      "alku": 13940,
+      "loppu": 14360
     },
     {
       "sana": "tottumuksesta",
-      "alku": 14300,
-      "loppu": 15240
+      "alku": 14400,
+      "loppu": 15340
     },
     {
       "sana": "Kun",
-      "alku": 16780,
-      "loppu": 16900
+      "alku": 16880,
+      "loppu": 17000
     },
     {
       "sana": "sade",
-      "alku": 16960,
-      "loppu": 17200
+      "alku": 17060,
+      "loppu": 17300
     },
     {
       "sana": "alkoi",
-      "alku": 17260,
-      "loppu": 17660
+      "alku": 17360,
+      "loppu": 17760
     },
     {
       "sana": "panin",
-      "alku": 17960,
-      "loppu": 18220
+      "alku": 18060,
+      "loppu": 18320
     },
     {
       "sana": "sen",
-      "alku": 18260,
-      "loppu": 18400
+      "alku": 18360,
+      "loppu": 18500
     },
     {
       "sana": "takaisin",
-      "alku": 18440,
-      "loppu": 19100
+      "alku": 18540,
+      "loppu": 19200
     },
     {
       "sana": "Toivoin",
-      "alku": 20360,
-      "loppu": 20820
+      "alku": 20460,
+      "loppu": 20920
     },
     {
       "sana": "että",
-      "alku": 20880,
-      "loppu": 21040
+      "alku": 20980,
+      "loppu": 21140
     },
     {
       "sana": "tämä",
-      "alku": 21080,
-      "loppu": 21300
+      "alku": 21180,
+      "loppu": 21400
     },
     {
       "sana": "ymmärrettäisiin",
-      "alku": 21380,
-      "loppu": 22220
+      "alku": 21480,
+      "loppu": 22320
     }
   ],
   "lauseet": [
-    100,
-    8900,
-    12540,
-    16780,
-    20360
+    200,
+    9000,
+    12640,
+    16880,
+    20460
   ],
   "luotu": "2026-09-23T15:37:26.969Z"
 }

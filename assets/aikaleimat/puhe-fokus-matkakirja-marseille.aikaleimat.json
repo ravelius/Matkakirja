@@ -6,172 +6,172 @@
   "aani": {
     "nimi": "puhe-fokus-matkakirja-marseille.mp3",
     "versio": 2,
-    "tavut": 360742,
-    "sha256": "afd153e66cff610f77838ceb8c581c79aefa5bfdb8c4698453bdf6352ff342f0"
+    "tavut": 362413,
+    "sha256": "66d850d7d710892ef60b2bd1d48b1730fe62d7b8f3fe0abab419df150f546c48"
   },
-  "kesto": 22440,
+  "kesto": 22540,
   "sanat": [
     {
       "sana": "Marseillen",
-      "alku": 100,
-      "loppu": 580
+      "alku": 200,
+      "loppu": 680
     },
     {
       "sana": "satamassa",
-      "alku": 640,
-      "loppu": 1200
+      "alku": 740,
+      "loppu": 1300
     },
     {
       "sana": "saippuaa",
-      "alku": 1260,
-      "loppu": 1740
+      "alku": 1360,
+      "loppu": 1840
     },
     {
       "sana": "myytiin",
-      "alku": 1800,
-      "loppu": 2200
+      "alku": 1900,
+      "loppu": 2300
     },
     {
       "sana": "tiiliskivinä",
-      "alku": 2260,
-      "loppu": 3060
+      "alku": 2360,
+      "loppu": 3160
     },
     {
       "sana": "kuulemma",
-      "alku": 3900,
-      "loppu": 4260
+      "alku": 4000,
+      "loppu": 4360
     },
     {
       "sana": "koko",
-      "alku": 4300,
-      "loppu": 4540
+      "alku": 4400,
+      "loppu": 4640
     },
     {
       "sana": "maailman",
-      "alku": 4600,
-      "loppu": 5040
+      "alku": 4700,
+      "loppu": 5140
     },
     {
       "sana": "pesuun",
-      "alku": 5100,
-      "loppu": 5700
+      "alku": 5200,
+      "loppu": 5800
     },
     {
       "sana": "Kauppiaan",
-      "alku": 7340,
-      "loppu": 7800
+      "alku": 7440,
+      "loppu": 7900
     },
     {
       "sana": "mustat",
-      "alku": 7860,
-      "loppu": 8200
+      "alku": 7960,
+      "loppu": 8300
     },
     {
       "sana": "kynnet",
-      "alku": 8260,
-      "loppu": 8620
+      "alku": 8360,
+      "loppu": 8720
     },
     {
       "sana": "kertoivat",
-      "alku": 8680,
-      "loppu": 9200
+      "alku": 8780,
+      "loppu": 9300
     },
     {
       "sana": "köysitöistä",
-      "alku": 9260,
-      "loppu": 10040
+      "alku": 9360,
+      "loppu": 10140
     },
     {
       "sana": "Ostin",
-      "alku": 11580,
-      "loppu": 11860
+      "alku": 11680,
+      "loppu": 11960
     },
     {
       "sana": "palan",
-      "alku": 11920,
-      "loppu": 12220
+      "alku": 12020,
+      "loppu": 12320
     },
     {
       "sana": "mutta",
-      "alku": 12780,
-      "loppu": 13020
+      "alku": 12880,
+      "loppu": 13120
     },
     {
       "sana": "terva",
-      "alku": 13100,
-      "loppu": 13440
+      "alku": 13200,
+      "loppu": 13540
     },
     {
       "sana": "kala",
-      "alku": 13680,
-      "loppu": 14080
+      "alku": 13780,
+      "loppu": 14180
     },
     {
       "sana": "ja",
-      "alku": 14140,
-      "loppu": 14220
+      "alku": 14240,
+      "loppu": 14320
     },
     {
       "sana": "suolavesi",
-      "alku": 14280,
-      "loppu": 15020
+      "alku": 14380,
+      "loppu": 15120
     },
     {
       "sana": "seurasivat",
-      "alku": 15100,
-      "loppu": 15600
+      "alku": 15200,
+      "loppu": 15700
     },
     {
       "sana": "majataloon",
-      "alku": 15640,
-      "loppu": 16340
+      "alku": 15740,
+      "loppu": 16440
     },
     {
       "sana": "Maailma",
-      "alku": 18320,
-      "loppu": 18720
+      "alku": 18420,
+      "loppu": 18820
     },
     {
       "sana": "jäi",
-      "alku": 18780,
-      "loppu": 18940
+      "alku": 18880,
+      "loppu": 19040
     },
     {
       "sana": "likaiseksi",
-      "alku": 18980,
-      "loppu": 19700
+      "alku": 19080,
+      "loppu": 19800
     },
     {
       "sana": "käteni",
-      "alku": 20800,
-      "loppu": 21180
+      "alku": 20900,
+      "loppu": 21280
     },
     {
       "sana": "olivat",
-      "alku": 21240,
-      "loppu": 21540
+      "alku": 21340,
+      "loppu": 21640
     },
     {
       "sana": "jo",
-      "alku": 21580,
-      "loppu": 21660
+      "alku": 21680,
+      "loppu": 21760
     },
     {
       "sana": "toista",
-      "alku": 21700,
-      "loppu": 22040
+      "alku": 21800,
+      "loppu": 22140
     },
     {
       "sana": "mieltä",
-      "alku": 22080,
-      "loppu": 22440
+      "alku": 22180,
+      "loppu": 22540
     }
   ],
   "lauseet": [
-    100,
-    7340,
-    11580,
-    18320
+    200,
+    7440,
+    11680,
+    18420
   ],
   "luotu": "2026-09-23T15:37:36.175Z"
 }
