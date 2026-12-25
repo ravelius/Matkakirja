@@ -9723,8 +9723,8 @@ export const MAA_KATEGORIAT = {
             + 'Alue pääsi Unescon maailmanperintöluetteloon 2018.',
           lyhyt: 'Chaîne des Puys on noin 40 km:n tulivuorijono, jonka korkein on 1 465-metrinen Puy de Dôme.',
           selite: 'Chaîne des Puys on noin 40 kilometrin pituinen '
-            + 'tulivuorijono, jossa on 48 tuhkakartiota, kahdeksan '
-            + 'laavakupolia ja 15 maaria; korkein on 1 465-metrinen Puy de '
+            + 'tulivuorijono, jossa on 48 kuonakartiota, kahdeksan '
+            + 'laavakupolia ja 15 räjähdyskraatteria; korkein on 1 465-metrinen Puy de '
             + 'Dôme.',
           lahde: 'Dexter Perkins, Wikimedia Commons (CC0)',
           lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Puy_de_Pariou_and_Puy_de_Dome_(GeoDIL_number_-_2451).jpg',
@@ -9836,7 +9836,7 @@ export const MAA_KATEGORIAT = {
             + 'raahaamalla sen yli ketjumattoa.',
           lyhyt: 'Roland-Garrosin turnaus perustettiin 1891, ja se on vuoden toinen tenniksen Grand Slam.',
           selite: 'Roland-Garrosin turnaus perustettiin 1891, ja se on '
-            + 'vuoden toinen tennisen Grand Slam -kilpailu Australian '
+            + 'vuoden toinen tenniksen Grand Slam -kilpailu Australian '
             + 'avointen jälkeen.',
           lahde: "Agence Rol (BnF Gallica), Wikimedia Commons (PD)",
           lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Court_Philippe_Chatrier_2024.jpg',

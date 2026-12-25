@@ -158,8 +158,7 @@ export const EUROOPAN_KADONNEET = {
         + 'minuutissa, ja 239 metriä pitkän, 52 metrin korkeudessa kulkevan kannen alta laivat pääsevät '
         + 'satamaan. Kori on 20 tonnin painoinen ja pinta-alaltaan 120 neliömetriä. Tornista pääsee '
         + 'portaita ylös näköalatasolle, ja kannella odottaa kalaravintola. Elokuussa 1944 saksalaiset '
-        + 'räjäyttävät sillan Marseillen vapautuksen aikana sataman tukkimiseksi, ja loput kaatuu '
-        + 'syyskuussa 1945.',
+        + 'räjäyttävät sillan Marseillen vapautuksen aikana sataman tukkimiseksi, ja loput kaatuvat syyskuussa 1945.',
       ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1905). Faktat: fr- ja '
         + 'en-Wikipedia, tarkistettu 31.10.2026.',
       url: 'https://en.wikipedia.org/wiki/Marseille_Transporter_Bridge',
@@ -249,7 +248,9 @@ export const EUROOPAN_KADONNEET = {
           osoite: 'https://media.matkakirja.app/kuvat/grand-chatelet-vankila.jpg',
           laji: 'piirros',
           lyhyt: 'Grand Châtelet ja sen portti arkielämän keskellä',
-          lahde: 'Auguste-Sébastien Bénard, Le Grand Châtelet du XVIIIe siècle (akvarelli), Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'Auguste-Sébastien Bénard, Le Grand Châtelet du XVIIIe siècle '
+            + '(akvarelli), Musée Carnavalet / Paris Musées, Wikimedia '
+            + 'Commons (CC0), rajattu',
           tekija: 'Auguste-Sébastien Bénard',
           lisenssi: 'CC0',
           leveys: 1200,
@@ -259,7 +260,8 @@ export const EUROOPAN_KADONNEET = {
           osoite: 'https://media.matkakirja.app/kuvat/grand-chatelet-purku.jpg',
           laji: 'piirros',
           lyhyt: 'Linnakkeen purku 1802 jälkikäteisessä kuvassa',
-          lahde: 'Theodor Josef Hubert Hoffbauer, Démolition du Châtelet, an 10 (1802), Wikimedia Commons (public domain), esirajattu ja rajattu',
+          lahde: 'Theodor Josef Hubert Hoffbauer, Démolition du Châtelet, an 10 '
+            + '(1802), Wikimedia Commons (public domain), rajattu',
           tekija: 'Theodor Josef Hubert Hoffbauer',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -365,7 +367,9 @@ export const EUROOPAN_KADONNEET = {
           osoite: 'https://media.matkakirja.app/kuvat/temple-torni-linnoitus.jpg',
           laji: 'piirros',
           lyhyt: 'Temple-torni ja sen linnoitus 1800-luvun piirroksessa',
-          lahde: 'François Alexandre Pernot, Le Temple (lyijykynäpiirros, Le vieux Paris), Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'François Alexandre Pernot, Le Temple (lyijykynäpiirros, Le '
+            + 'vieux Paris), Musée Carnavalet / Paris Musées, Wikimedia '
+            + 'Commons (CC0), rajattu',
           tekija: 'François Alexandre Pernot',
           lisenssi: 'CC0',
           leveys: 1200,
@@ -375,7 +379,9 @@ export const EUROOPAN_KADONNEET = {
           osoite: 'https://media.matkakirja.app/kuvat/temple-torni-vangiksi.jpg',
           laji: 'piirros',
           lyhyt: 'Kuningasperheen saatto Templeen 13.8.1792',
-          lahde: 'Swebach-Desfontaines / Berthault, Translation de Louis XVI et de sa famille au Temple, 13 août 1792 (kaiverrus), Musée Carnavalet / Paris Musées, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'Swebach-Desfontaines / Berthault, Translation de Louis XVI et '
+            + 'de sa famille au Temple, 13 août 1792 (kaiverrus), Musée '
+            + 'Carnavalet / Paris Musées, Wikimedia Commons (CC0), rajattu',
           tekija: 'Jacques François Joseph Swebach-Desfontaines (piirros), Pierre-Gabriel Berthault (kaiverrus)',
           lisenssi: 'CC0',
           leveys: 1200,
@@ -384,7 +390,7 @@ export const EUROOPAN_KADONNEET = {
         nykyinen: {
           osoite: 'https://media.matkakirja.app/kuvat/temple-torni-nykyinen.jpg',
           laji: 'valokuva',
-          lyhyt: 'Lampi ja vesiputous kaupunkipuistossa Pariisissa',
+          lyhyt: 'Square du Temple -puisto Templen vanhan paikan vieressä',
           lahde: 'Guilhem Vellut, Wikimedia Commons (CC BY 2.0), rajattu',
           tekija: 'Guilhem Vellut',
           lisenssi: 'CC BY 2.0',
@@ -755,7 +761,8 @@ export const EUROOPAN_KADONNEET = {
           osoite: 'https://media.matkakirja.app/kuvat/trocadero-purku.jpg',
           laji: 'valokuva',
           lyhyt: 'Yötyötä Trocadéron purkutyömaalla, helmikuu 1936',
-          lahde: 'Agence Meurisse, helmikuu 1936, Wikimedia Commons / Gallica (Public domain), esirajattu ja rajattu',
+          lahde: 'Agence Meurisse, helmikuu 1936, Wikimedia Commons / Gallica '
+            + '(Public domain), rajattu',
           tekija: 'Agence de presse Meurisse',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -772,10 +779,12 @@ export const EUROOPAN_KADONNEET = {
           korkeus: 800,
         },
       },
-      lahde: 'Matkakirjan oma teksti · lähteinä POP PA00086706, L\'art et l\'industrie de tous les peuples à '
-        + 'l\'Exposition universelle de 1878 (1880), Auditorium de Lyon, Henle, Pariisin kaupungin '
-        + 'Chaillot-sivu, Hérodote, Encyclopædia Universalis, En attendant Nadeau ja INHA (avatut '
-        + 'sivut, tarkistettu 20.11.2026).',
+      lahde: 'Matkakirjan oma teksti · lähteinä Ranskan '
+        + 'kulttuuriperintötietokanta POP, L\'art et l\'industrie de '
+        + 'tous les peuples à l\'Exposition universelle de 1878 (1880), '
+        + 'Auditorium de Lyon, Henle, Pariisin kaupungin Chaillot-sivu, '
+        + 'Hérodote, Encyclopædia Universalis, En attendant Nadeau ja '
+        + 'INHA (avatut sivut, tarkistettu 20.11.2026).',
       kuva: null, ihmeJaksokuva: 'kaiverrus1878', // vanha ihmekuva ihme-trocadero-loistoaika.jpg korvattu noston J1:llä
       lyhyt: 'Kesäpukuiset pariisilaisperheet seisovat kaskadin reunalla ihailemassa palatsin kahta tornia, ja '
         + 'sisällä suuressa salissa soivat vastavihityt urut; viisikymmentäseitsemän vuotta myöhemmin '
@@ -873,7 +882,8 @@ export const EUROOPAN_KADONNEET = {
           osoite: 'https://media.matkakirja.app/kuvat/galerie-des-machines-hevosnayttely.jpg',
           laji: 'valokuva',
           lyhyt: 'Hevosnäyttely Galerie des Machinesissa, 1908',
-          lahde: 'Agence Rol, 1908, Wikimedia Commons / Gallica (Public domain), esirajattu ja rajattu',
+          lahde: 'Agence Rol, 1908, Wikimedia Commons / Gallica (Public '
+            + 'domain), rajattu',
           tekija: 'Agence Rol',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -883,7 +893,7 @@ export const EUROOPAN_KADONNEET = {
           osoite: 'https://media.matkakirja.app/kuvat/galerie-des-machines-halli1900.jpg',
           laji: 'valokuva',
           lyhyt: 'Konehallin pääty ja valaisintorni ennen purkua',
-          lahde: 'Agence Rol, Wikimedia Commons / Gallica (Public domain), esirajattu ja rajattu',
+          lahde: 'Agence Rol, Wikimedia Commons / Gallica (Public domain), rajattu',
           tekija: 'Agence Rol',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -893,7 +903,7 @@ export const EUROOPAN_KADONNEET = {
           osoite: 'https://media.matkakirja.app/kuvat/galerie-des-machines-nykyinen.jpg',
           laji: 'valokuva',
           lyhyt: 'Champ-de-Mars ja Eiffel-torni École Militairelta nähtynä',
-          lahde: 'cherisam, Wikimedia Commons (CC BY-SA 3.0), esirajattu ja rajattu',
+          lahde: 'cherisam, Wikimedia Commons (CC BY-SA 3.0), rajattu',
           tekija: 'cherisam',
           lisenssi: 'CC BY-SA 3.0',
           leveys: 1200,
@@ -927,7 +937,7 @@ export const EUROOPAN_KADONNEET = {
       nappi: 'Pariisin vatsa, jonka tilalle jäi kuoppa',
       laudat: { maailmankartta: { x: 5911.5, y: 1439.4 }, europe: { x: 256.2, y: 608.5 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Lähdeaineisto: docs/raportit/les-halles-nosto-teksti-20261117.md.
-      otsikko: 'Pariisin vatsa, jonka tilalle jäi reikä',
+      otsikko: 'Pariisin vatsa, jonka tilalle jäi kuoppa',
       // Äänet (skeema 1.77; omistaja 21.11.2026 13.09 P-261121-16, KK 13.51): ämpärin äänikansio les-halles/v2 (<aanite>.mp3 + .sanat.json),
       // paketti proto-3d/_valmiit/les-halles-v2-vienti-20261121 (viisi jaksoa, kertoja-N-jaksoN). v1 ei muutu.
       aanikansio: 'les-halles/v2',

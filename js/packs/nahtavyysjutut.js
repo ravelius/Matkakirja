@@ -5228,7 +5228,7 @@ export const NAHTAVYYSJUTUT = {
         { kohta: 'vuonna 1806', vuosi: '1806', selite: 'Napoleonin käsky' },
         { kohta: 'vasta vuonna 1836', vuosi: '1836', selite: 'valmistui' },
         { kohta: 'Vuonna 1919', vuosi: '1919', selite: 'lento kaaren läpi' },
-        { kohta: 'vuonna 1920', vuosi: '1920', selite: 'sotilas tuotiin' },
+        { kohta: 'vuonna 1920', vuosi: '1920', selite: 'tuntematon sotilas' },
         { kohta: 'vuonna 1921', vuosi: '1921', selite: 'haudattiin' },
       ],
       kuvat: [
@@ -5544,7 +5544,10 @@ export const NAHTAVYYSJUTUT = {
     },
     'Notre-Dame': {
       aika: '1163–1345',
-      teksti: 'Notre-Damen katedraalin rakentaminen alkoi vuonna 1163, ja sen valmistuminen kesti yli sata vuotta. Kirkko oli aikansa insinööritaidon huippu, sillä sen kivikattoa kannattelevat ulkopuoliset tukikaaret, niin sanotut lentävät tukipilarit.'
+      teksti: 'Notre-Damen katedraalin rakentaminen alkoi vuonna 1163, ja '
+        + 'sen valmistuminen kesti yli sata vuotta. Kirkko oli aikansa '
+        + 'insinööritaidon huippu, sillä sen kiviholveja tukevat '
+        + 'ulkopuoliset tukikaaret, niin sanotut lentävät tukipilarit.'
         + '\n\n'
         + 'Katedraalissa on tapahtunut historian suuria hetkiä: vuonna 1804 Napoleon kruunasi itsensä keisariksi kirkon alttarilla, ja vuonna 1944 kenraali de Gaulle osallistui samassa kirkossa Pariisin vapautumisen kiitosjumalanpalvelukseen.'
         + '\n\n'
@@ -5552,7 +5555,7 @@ export const NAHTAVYYSJUTUT = {
       vuodet: [
         { kohta: 'vuonna 1163', vuosi: '1163', selite: 'rakennus alkoi' },
         { kohta: 'vuonna 1804', vuosi: '1804', selite: 'Napoleonin kruunaus' },
-        { kohta: 'vuonna 1944', vuosi: '1944', selite: 'de Gaulle kiitti' },
+        { kohta: 'vuonna 1944', vuosi: '1944', selite: 'kiitosmessu' },
         { kohta: 'Huhtikuussa 2019', vuosi: '2019', selite: 'tulipalo' },
         { kohta: 'joulukuussa 2024', vuosi: '2024', selite: 'avattiin uudelleen' },
       ],
@@ -5698,7 +5701,7 @@ export const NAHTAVYYSJUTUT = {
         { kohta: 'vuonna 1637', vuosi: '1637', selite: 'vihittiin' },
         { kohta: 'ehtoollisellaan 1649', vuosi: '1649', selite: 'Ludvigin ehtoollinen' },
         { kohta: 'vuonna 1754', vuosi: '1754', selite: 'julkisivutyö alkoi' },
-        { kohta: 'vuonna 1969', vuosi: '1969', selite: 'tori Rungisiin' },
+        { kohta: 'vuonna 1969', vuosi: '1969', selite: 'muutto Rungisiin' },
       ],
       kuvat: [
         {
@@ -5818,7 +5821,7 @@ export const NAHTAVYYSJUTUT = {
       vuodet: [
         { kohta: 'Vuonna 1670', vuosi: '1670', selite: 'kuningas määräsi' },
         { kohta: 'jo 1674', vuosi: '1674', selite: 'ensimmäiset asukkaat' },
-        { kohta: 'päivän aamuna 1789', vuosi: '1789', selite: 'kiväärit viety' },
+        { kohta: 'päivän aamuna 1789', vuosi: '1789', selite: 'kiväärit viedään' },
         { kohta: 'Vuonna 1840', vuosi: '1840', selite: 'jäännökset tuotiin' },
         { kohta: 'siihen 1861', vuosi: '1861', selite: 'keisari siirrettiin' },
       ],
@@ -5928,7 +5931,7 @@ export const NAHTAVYYSJUTUT = {
         + '\n\n'
         + 'Pariisilaiset eivät pitäneet tornista. Muutama vuosi sen valmistumisen jälkeen keskustan uusien rakennusten korkeutta alettiin rajoittaa, eikä vastaavaa nostettu enää vanhaan Pariisiin. Usein toistetun sanonnan mukaan kaupungin kaunein näköala avautuu tornin huipulta, koska sieltä ei näe itse tornia. Torni oli Ranskan korkein pilvenpiirtäjä vuoteen 2011 asti.',
       vuodet: [
-        { kohta: 'Lokakuussa 1895', vuosi: '1895', selite: 'veturi seinän läpi' },
+        { kohta: 'Lokakuussa 1895', vuosi: '1895', selite: 'veturi kadulle' },
         { kohta: 'vuosina 1969–1973', vuosi: '1969–1973', selite: 'rakennettiin' },
         { kohta: 'vuoteen 2011', vuosi: '2011', selite: 'korkein vuoteen' },
       ],
@@ -5988,7 +5991,8 @@ export const NAHTAVYYSJUTUT = {
           laji: 'piirros',
           lyhyt: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
           selite: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
-          lahde: 'Théodore Charpentier (litografia, kuvana Gourret 1983 -kirjassa), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          lahde: 'Théodore Charpentier (litografia, kuvana Gourret 1983 '
+            + '-kirjassa), Wikimedia Commons (Public domain), rajattu',
           tekija: 'Théodore Charpentier',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -5999,7 +6003,8 @@ export const NAHTAVYYSJUTUT = {
           laji: 'valokuva',
           lyhyt: 'Célestine Galli-Marié Carmenin roolipuvussa',
           selite: 'Célestine Galli-Marié Carmenin roolipuvussa',
-          lahde: 'Atelier Nadar (n. 1875), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          lahde: 'Atelier Nadar (n. 1875), Wikimedia Commons (Public domain), '
+            + 'rajattu',
           tekija: 'Atelier Nadar',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -6046,7 +6051,8 @@ export const NAHTAVYYSJUTUT = {
           laji: 'maalaus',
           lyhyt: 'Marseillen satama noin vuonna 1825',
           selite: 'Marseillen satama noin vuonna 1825',
-          lahde: 'Ambroise Louis Garneray (Commons-tekijäkenttä: McLeod), n. 1825, Wikimedia Commons (Public domain), rajattu',
+          lahde: 'Ambroise Louis Garneray, n. 1825, Wikimedia Commons (Public '
+            + 'domain), rajattu',
           tekija: 'Ambroise Louis Garneray (kuvauksen mukaan; tiedoston tekijäkenttä McLeod)',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -6192,7 +6198,8 @@ export const NAHTAVYYSJUTUT = {
           laji: 'valokuva',
           lyhyt: 'Institut de Francen sisäpiha 1860-luvun puolivälissä',
           selite: 'Institut de Francen sisäpiha 1860-luvun puolivälissä',
-          lahde: 'Charles Marville, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'Charles Marville, Paris Musées / Musée Carnavalet, Wikimedia '
+            + 'Commons (CC0), rajattu',
           tekija: 'Charles Marville (kuvattu 1865-1868)',
           lisenssi: 'CC0',
           leveys: 1200,
@@ -6250,7 +6257,7 @@ export const NAHTAVYYSJUTUT = {
           laji: 'valokuva',
           lyhyt: 'Nadarin ateljeen julkisivu noin vuonna 1860',
           selite: 'Nadarin ateljeen julkisivu noin vuonna 1860',
-          lahde: 'Nadar, Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          lahde: 'Nadar, Wikimedia Commons (Public domain), rajattu',
           tekija: 'Nadar (Gaspard-Félix Tournachon)',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -6259,8 +6266,10 @@ export const NAHTAVYYSJUTUT = {
         {
           osoite: 'https://media.matkakirja.app/kuvat/monet-1874-impression.jpg',
           laji: 'maalaus',
-          lyhyt: 'Claude Monet’n Impression, soleil levant, 1872',
-          selite: 'Claude Monet’n Impression, soleil levant, 1872',
+          lyhyt: 'Claude Monet’n Impressio, auringonnousu (Impression, soleil '
+            + 'levant), 1872',
+          selite: 'Claude Monet’n Impressio, auringonnousu (Impression, soleil '
+            + 'levant), 1872',
           lahde: 'Claude Monet, Wikimedia Commons (Public domain), rajattu',
           tekija: 'Claude Monet',
           lisenssi: 'Public domain',
@@ -6308,7 +6317,9 @@ export const NAHTAVYYSJUTUT = {
           laji: 'maalaus',
           lyhyt: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
           selite: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
-          lahde: 'Jacques Guiaud ja Jules Didier (maalaus; vedoksen kuvaaja tuntematon), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'Jacques Guiaud ja Jules Didier (maalaus; vedoksen kuvaaja '
+            + 'tuntematon), Paris Musées / Musée Carnavalet, Wikimedia '
+            + 'Commons (CC0), rajattu',
           tekija: 'Jacques Guiaud ja Jules Didier (maalaus), valokuvavedos tuntematon',
           lisenssi: 'CC0',
           leveys: 1200,
@@ -6467,7 +6478,8 @@ export const NAHTAVYYSJUTUT = {
           laji: 'valokuva',
           lyhyt: 'Rue de Belleville helmikuussa 1910',
           selite: 'Rue de Belleville helmikuussa 1910',
-          lahde: 'Eugène Gossin, 1910, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'Eugène Gossin, 1910, Paris Musées / Musée Carnavalet, '
+            + 'Wikimedia Commons (CC0), rajattu',
           tekija: 'Eugène Gossin (Musée Carnavalet / Paris Musées)',
           lisenssi: 'CC0',
           leveys: 1200,
@@ -6478,7 +6490,8 @@ export const NAHTAVYYSJUTUT = {
           laji: 'valokuva',
           lyhyt: 'Asuntovaunut Porte de Choisyn luona, 1913',
           selite: 'Asuntovaunut Porte de Choisyn luona, 1913',
-          lahde: 'Eugène Atget, 1913, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'Eugène Atget, 1913, Paris Musées / Musée Carnavalet, '
+            + 'Wikimedia Commons (CC0), rajattu',
           tekija: 'Eugène Atget (Musée Carnavalet / Paris Musées)',
           lisenssi: 'CC0',
           leveys: 1200,
@@ -6553,8 +6566,8 @@ export const NAHTAVYYSJUTUT = {
         {
           osoite: 'https://media.matkakirja.app/kuvat/patonki-1994-nykyinen.jpg',
           laji: 'valokuva',
-          lyhyt: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
-          selite: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
+          lyhyt: 'Élysée-palatsi eli presidentinpalatsi puutarhan puolelta',
+          selite: 'Élysée-palatsi eli presidentinpalatsi puutarhan puolelta',
           lahde: 'Leurent.t, Wikimedia Commons (CC BY-SA 4.0), rajattu',
           tekija: 'Leurent.t',
           lisenssi: 'CC BY-SA 4.0',
@@ -6682,7 +6695,13 @@ export const NAHTAVYYSJUTUT = {
     },
     'Bastilji 1789': {
       nosto: 'hetki-ranskan-vallankumous-bastilji-1789',
-      teksti: 'Bastilji oli keskiaikainen linnoitus Pariisin itäreunalla. Siitä oli tullut valtionvankila, jonne kuningas saattoi lähettää ihmisen kirjeellä ilman oikeudenkäyntiä. Kesällä 1789 hän erotti suositun ministerin Neckerin ja kokosi joukkoja kaupungin ympärille. Heinäkuun 14. aamuna kansa otti Invalidien sotilaskodista yli 30 000 kivääriä, mutta ruutia sillä ei ollut. Sitä uskottiin olevan Bastiljissa.\n\nLinnaa puolusti noin sata sotilasta kuvernööri de Launayn johdolla. Neuvottelut katkesivat, laukaukset alkoivat ja noin sata hyökkääjää kuoli, ennen kuin puolustajat antautuivat illalla. Vankeja oli vain seitsemän. De Launay surmattiin kaupungintalon luona. Samana iltana urakoitsija Palloy aloitti purun luvatta, ja puolentoista vuoden päästä linnasta ei ollut jäljellä mitään.',
+      teksti: 'Bastilji oli keskiaikainen linnoitus Pariisin itäreunalla. '
+        + 'Siitä oli tullut valtionvankila, jonne kuningas saattoi '
+        + 'lähettää ihmisen kirjeellä ilman oikeudenkäyntiä. Kesällä '
+        + '1789 hän erotti suositun ministerin Neckerin ja kokosi '
+        + 'joukkoja kaupungin ympärille. Heinäkuun 14. aamuna kansa otti '
+        + 'Invalidien sotilaskodista noin 30 000 kivääriä, mutta ruutia '
+        + 'sillä ei ollut. Sitä uskottiin olevan Bastiljissa.\n\nLinnaa puolusti noin sata sotilasta kuvernööri de Launayn johdolla. Neuvottelut katkesivat, laukaukset alkoivat ja noin sata hyökkääjää kuoli, ennen kuin puolustajat antautuivat illalla. Vankeja oli vain seitsemän. De Launay surmattiin kaupungintalon luona. Samana iltana urakoitsija Palloy aloitti purun luvatta, ja puolentoista vuoden päästä linnasta ei ollut jäljellä mitään.',
       vuodet: [
         { kohta: 'Kesällä 1789', vuosi: '1789', selite: 'valtaus' },
       ],

@@ -3037,7 +3037,7 @@ export const EUROPE_FACTS = {
     'Pariisin katujen alla kulkee satoja kilometrejä vanhoja kivilouhoksia. Osa niistä on katakombeja, joihin siirrettiin vanhojen hautausmaiden luut 1700-luvulla.',
     'Louvre oli alun perin linnoitus ja kuninkaanlinna. Museoksi se avattiin vasta Ranskan vallankumouksen jälkeen vuonna 1793.',
     {
-      text: 'Kaupunki toipuu piirityksestä ja rakentaa leveitä katuja kujien tilalle. Näyttelyihin pystytetään rautaa ja lasia; kivi kestää, rauta ei.',
+      text: 'Kaupunki toipuu piirityksestä ja rakentaa leveitä katuja kujien tilalle. Näyttelyihin pystytetään rautaa ja lasia.',
       voice: 'isoisa',
     },
   ],

@@ -248,7 +248,9 @@ export const FOKUSVIRTA_PARIISI = {
         laji: 'maalaus',
         lyhyt: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
         selite: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
-        lahde: 'Jacques Guiaud ja Jules Didier (maalaus; vedoksen kuvaaja tuntematon), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        lahde: 'Jacques Guiaud ja Jules Didier (maalaus; vedoksen kuvaaja '
+          + 'tuntematon), Paris Musées / Musée Carnavalet, Wikimedia '
+          + 'Commons (CC0), rajattu',
         tekija: 'Jacques Guiaud ja Jules Didier (maalaus), valokuvavedos tuntematon',
         lisenssi: 'CC0',
         leveys: 1200,
@@ -358,7 +360,7 @@ export const FOKUSVIRTA_PARIISI = {
           laji: 'valokuva',
           lyhyt: 'Nadarin ateljeen julkisivu noin vuonna 1860',
           selite: 'Nadarin ateljeen julkisivu noin vuonna 1860',
-          lahde: 'Nadar, Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          lahde: 'Nadar, Wikimedia Commons (Public domain), rajattu',
           tekija: 'Nadar (Gaspard-Félix Tournachon)',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -367,8 +369,10 @@ export const FOKUSVIRTA_PARIISI = {
         {
           osoite: 'https://media.matkakirja.app/kuvat/monet-1874-impression.jpg',
           laji: 'maalaus',
-          lyhyt: 'Claude Monet’n Impression, soleil levant, 1872',
-          selite: 'Claude Monet’n Impression, soleil levant, 1872',
+          lyhyt: 'Claude Monet’n Impressio, auringonnousu (Impression, soleil '
+            + 'levant), 1872',
+          selite: 'Claude Monet’n Impressio, auringonnousu (Impression, soleil '
+            + 'levant), 1872',
           lahde: 'Claude Monet, Wikimedia Commons (Public domain), rajattu',
           tekija: 'Claude Monet',
           lisenssi: 'Public domain',
@@ -395,7 +399,8 @@ export const FOKUSVIRTA_PARIISI = {
           'Kriitikon pilkkaavasta otsikosta',
         ],
         oikea: 2,
-        fakta: 'Yhdistyksen oikea nimi oli pitkä ja virallinen. '
+        fakta: 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impression, '
+          + 'soleil levant, ja otsikosta tuli liikkeen nimi. '
           + 'Ensimmäiseen näyttelyyn huhtikuussa 1874 osallistui '
           + 'kolmekymmentä taiteilijaa.',
       },
@@ -601,7 +606,8 @@ export const FOKUSVIRTA_PARIISI = {
         laji: 'maalaus',
         lyhyt: 'Marseillen satama noin vuonna 1825',
         selite: 'Marseillen satama noin vuonna 1825',
-        lahde: 'Ambroise Louis Garneray (Commons-tekijäkenttä: McLeod), n. 1825, Wikimedia Commons (Public domain), rajattu',
+        lahde: 'Ambroise Louis Garneray, n. 1825, Wikimedia Commons (Public '
+          + 'domain), rajattu',
         tekija: 'Ambroise Louis Garneray (kuvauksen mukaan; tiedoston tekijäkenttä McLeod)',
         lisenssi: 'Public domain',
         leveys: 1200,
@@ -868,7 +874,8 @@ export const FOKUSVIRTA_PARIISI = {
         laji: 'piirros',
         lyhyt: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
         selite: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
-        lahde: 'Théodore Charpentier (litografia, kuvana Gourret 1983 -kirjassa), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+        lahde: 'Théodore Charpentier (litografia, kuvana Gourret 1983 '
+          + '-kirjassa), Wikimedia Commons (Public domain), rajattu',
         tekija: 'Théodore Charpentier',
         lisenssi: 'Public domain',
         leveys: 1200,
@@ -880,7 +887,8 @@ export const FOKUSVIRTA_PARIISI = {
           laji: 'valokuva',
           lyhyt: 'Célestine Galli-Marié Carmenin roolipuvussa',
           selite: 'Célestine Galli-Marié Carmenin roolipuvussa',
-          lahde: 'Atelier Nadar (n. 1875), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          lahde: 'Atelier Nadar (n. 1875), Wikimedia Commons (Public domain), '
+            + 'rajattu',
           tekija: 'Atelier Nadar',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -1274,8 +1282,8 @@ export const FOKUSVIRTA_PARIISI = {
       valokuva: {
         osoite: 'https://media.matkakirja.app/kuvat/patonki-1994-nykyinen.jpg',
         laji: 'valokuva',
-        lyhyt: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
-        selite: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
+        lyhyt: 'Élysée-palatsi eli presidentinpalatsi puutarhan puolelta',
+        selite: 'Élysée-palatsi eli presidentinpalatsi puutarhan puolelta',
         lahde: 'Leurent.t, Wikimedia Commons (CC BY-SA 4.0), rajattu',
         tekija: 'Leurent.t',
         lisenssi: 'CC BY-SA 4.0',
@@ -1339,7 +1347,8 @@ export const FOKUSVIRTA_PARIISI = {
         laji: 'valokuva',
         lyhyt: 'Rue de Belleville helmikuussa 1910',
         selite: 'Rue de Belleville helmikuussa 1910',
-        lahde: 'Eugène Gossin, 1910, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        lahde: 'Eugène Gossin, 1910, Paris Musées / Musée Carnavalet, '
+          + 'Wikimedia Commons (CC0), rajattu',
         tekija: 'Eugène Gossin (Musée Carnavalet / Paris Musées)',
         lisenssi: 'CC0',
         leveys: 1200,
@@ -1351,7 +1360,8 @@ export const FOKUSVIRTA_PARIISI = {
           laji: 'valokuva',
           lyhyt: 'Asuntovaunut Porte de Choisyn luona, 1913',
           selite: 'Asuntovaunut Porte de Choisyn luona, 1913',
-          lahde: 'Eugène Atget, 1913, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'Eugène Atget, 1913, Paris Musées / Musée Carnavalet, '
+            + 'Wikimedia Commons (CC0), rajattu',
           tekija: 'Eugène Atget (Musée Carnavalet / Paris Musées)',
           lisenssi: 'CC0',
           leveys: 1200,

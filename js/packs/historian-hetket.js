@@ -2158,7 +2158,8 @@ export const HISTORIAN_HETKET = [
         'Kymmenen grammaa',
       ],
       oikea: 0,
-      fakta: 'Curiet eivät hakeneet radiumille patenttia vaan lähettivät '
+      fakta: 'Määrä oli noin kymmenesosagramma. Curiet eivät hakeneet '
+        + 'radiumille patenttia vaan lähettivät '
         + 'näytteitä vapaasti tutkijoille.',
     },
   },
@@ -2660,11 +2661,11 @@ export const HISTORIAN_HETKET = [
         'Lasin mutka pysäytti ilman mukana kulkevan pölyn ja mikrobit',
         'Liemi oli suolattu',
         'Pullo oli tiiviisti suljettu',
-        'Ilma ei ollut vielä keksitty koeaineeksi',
+        'Pullon lasi esti liemen pilaantumisen',
       ],
       oikea: 0,
-      fakta: 'Tiedeakatemia palkitsi Pasteurin kokeet. Viinin kuumennusta '
-        + 'kutsutaan pastöroinniksi.',
+      fakta: 'Mutkaan jäivät pöly ja mikrobit. Tiedeakatemia palkitsi '
+        + 'Pasteurin kokeet. Viinin kuumennusta kutsutaan pastöroinniksi.',
     },
   },
   /*
@@ -4343,11 +4344,13 @@ export const HISTORIAN_HETKET = [
     iso: 'FRA',
     lat: 48.8533, lon: 2.3692,
     kuvaversio: 4,
-    teksti: 'Bastilji oli keskiaikainen linnoitus Pariisin itäreunalla. Siitä oli tullut valtionvankila, jonne '
-      + 'kuningas saattoi lähettää ihmisen kirjeellä ilman oikeudenkäyntiä. Kesällä 1789 hän erotti suositun '
-      + 'ministerin Neckerin ja kokosi joukkoja kaupungin ympärille. Heinäkuun 14. aamuna kansa otti '
-      + 'Invalidien sotilaskodista yli 30 000 kivääriä, mutta ruutia sillä ei ollut. Sitä uskottiin olevan '
-      + 'Bastiljissa.\n\n'
+    teksti: 'Bastilji oli keskiaikainen linnoitus Pariisin itäreunalla. '
+      + 'Siitä oli tullut valtionvankila, jonne kuningas saattoi '
+      + 'lähettää ihmisen kirjeellä ilman oikeudenkäyntiä. Kesällä '
+      + '1789 hän erotti suositun ministerin Neckerin ja kokosi '
+      + 'joukkoja kaupungin ympärille. Heinäkuun 14. aamuna kansa otti '
+      + 'Invalidien sotilaskodista noin 30 000 kivääriä, mutta ruutia '
+      + 'sillä ei ollut. Sitä uskottiin olevan Bastiljissa.\n\n'
       + 'Linnaa puolusti noin sata sotilasta kuvernööri de Launayn johdolla. Neuvottelut katkesivat, '
       + 'laukaukset alkoivat ja noin sata hyökkääjää kuoli, ennen kuin puolustajat antautuivat illalla. '
       + 'Vankeja oli vain seitsemän. De Launay surmattiin kaupungintalon luona. Samana iltana urakoitsija '
@@ -4407,8 +4410,8 @@ export const HISTORIAN_HETKET = [
       + 'kohdekartan piste',
     lehti: { laji: 'kaupunki', avain: 'pariisi' },
     lehtiJohdanto: 'Pariisin kansa hyökkäsi 14. heinäkuuta 1789 Bastiljin '
-      + 'linnoitukseen hakemaan sinne siirrettyä ruutia — linnoituksessa '
-      + 'oli vain seitsemän vankia ja 250 tynnyriä ruutia.',
+      + 'linnoitukseen hakemaan sinne siirrettyä ruutia, jota oli 250 tynnyrillistä. '
+      + 'Vankeja linnoituksessa oli vain seitsemän.',
     lehtiTehtava: {
       kysymys: 'Miksi pariisilaiset marssivat Bastiljiin 14. heinäkuuta '
         + '1789?',

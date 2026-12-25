@@ -357,7 +357,7 @@ export const SOUTHAMERICA_QUESTIONS = {
       correct: 0,
       level: 2,
       hint: 'Päiväntasaajan läheisyys antaa lisävauhtia Maan pyörimisestä.',
-      fact: 'Euroopan avaruusjärjestön laukaisukeskus on Kourousssa, koska päiväntasaajalla Maan pyöriminen antaa kantoraketille ilmaista vauhtia.',
+      fact: 'Euroopan avaruusjärjestön laukaisukeskus on Kouroussa, koska päiväntasaajalla Maan pyöriminen antaa kantoraketille ilmaista vauhtia.',
     },
     {
       q: 'Millä rahalla Ranskan Guayanassa maksetaan?',

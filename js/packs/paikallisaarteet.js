@@ -527,8 +527,8 @@ export const PAIKALLISAARTEET = {
       name: 'Kori tuoreita croissanteja',
       kuva: 'assets/aarteet/paikallis/fra-pieni.jpg',
       fakta: 'Croissant ei ole alkuperältään ranskalainen vaan itävaltalaisen '
-        + 'kipferlin jälkeläinen: wieniläinen leipuri avasi Pariisiin leipomonsa '
-        + '1839, ja siitä lähtien lehtitaikinaleivonnaisia sanotaan Ranskassa '
+        + 'kipferlin jälkeläinen: itävaltalainen yrittäjä avasi Pariisiin wieniläisen leipomon '
+        + '1830-luvun lopulla, ja siitä lähtien lehtitaikinaleivonnaisia sanotaan Ranskassa '
         + 'nimellä viennoiserie. Muoto kertoo raaka-aineen: pelkällä voilla tehty '
         + 'croissant leivotaan tavallisesti suoraksi, margariinilla tehty kaarelle.',
     },
@@ -537,10 +537,11 @@ export const PAIKALLISAARTEET = {
       kuva: 'assets/aarteet/paikallis/fra-iso.jpg',
       fakta: 'Ranskan kruununjalokivet varastettiin Garde-Meublen varastosta '
         + 'syyskuussa 1792 useana yönä peräkkäin, ennen kuin kukaan huomasi mitään. '
-        + 'Osa kivistä saatiin takaisin, mutta moni katosi jäljettömiin: kuninkaan '
-        + 'suuri sininen timantti ilmestyi kaksikymmentä vuotta myöhemmin Lontooseen '
-        + 'uudelleen hiottuna ja tunnetaan nykyään Hope-timanttina. Monen muun '
-        + 'kiven kohtaloa ei tiedetä yhä tänäkään päivänä.',
+        + 'Ludvig XIV:n hankkima suuri Ruspoli-safiiri on nykyään '
+        + 'näytteillä Pariisin luonnontieteellisessä museossa. Kuninkaan '
+        + 'suuri sininen timantti sen sijaan katosi ja ilmestyi '
+        + 'kaksikymmentä vuotta myöhemmin Lontooseen uudelleen hiottuna: '
+        + 'se tunnetaan nyt Hope-timanttina.',
     },
   },
   ESP: {

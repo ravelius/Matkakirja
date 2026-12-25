@@ -2125,7 +2125,7 @@ export const SKANDAALIT = {
         + 'vuosia timantteja. Kuningas kuoli ennen kuin työ valmistui, ja Marie '
         + 'Antoinette kieltäytyi ostamasta kahdesti. Hinta oli kaksi miljoonaa '
         + 'livreä.\n\n'
-        + 'Jeanne de Valois-Saint-Rémy, tunnetumpi nimellä Jeanne de la Motte, '
+        + 'Jeanne de Valois-Saint-Rémy, paremmin tunnettu nimellä Jeanne de la Motte, '
         + 'vakuutti kardinaali de Rohanille olevansa kuningattaren suosiossa. '
         + 'Kirjeenvaihto oli sepitetty: kirjeet kirjoitti Jeannen rakastaja Rétaux '
         + 'de Villette. Elokuussa 1784 Rohan tapasi Versailles\'n puistossa '
@@ -2147,7 +2147,8 @@ export const SKANDAALIT = {
       kuvat: [
         {
           osoite: `${SKANDAALI_KUVAJUURI}skandaali-kaulanauhajuttu-1785-photo-v1.jpg`,
-          lyhyt: 'Jeanne de la Motten juoni vie kuningattaren kaulanauhajutussa syyttömän Marie Antoinetten maineen.',
+          lyhyt: 'Jeanne de la Motten juoni vie syyttömän Marie Antoinetten '
+            + 'maineen.',
           selite: 'Jalokivisepän nuori apulainen ymmärtää ensimmäisenä, ettei '
             + 'kuningattaren nimi näytä oikealta, mutta kardinaali on jo '
             + 'painanut sulkakynän paperiin. Jeanne de la Motte tarvitsee '
@@ -2231,7 +2232,8 @@ export const SKANDAALIT = {
           laji: 'valokuva',
           lyhyt: 'Institut de Francen sisäpiha 1860-luvun puolivälissä',
           selite: 'Institut de Francen sisäpiha 1860-luvun puolivälissä',
-          lahde: 'Charles Marville, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'Charles Marville, Paris Musées / Musée Carnavalet, Wikimedia '
+            + 'Commons (CC0), rajattu',
           lahdeUrl: 'https://commons.wikimedia.org/wiki/File:Cour_de_l\'Institut,_6ème_arrondissement,_Paris,_PH809.jpg',
           tekija: 'Charles Marville (kuvattu 1865-1868)',
           lisenssi: 'CC0',
@@ -2252,8 +2254,8 @@ export const SKANDAALIT = {
         },
       ],
       visa: {
-        kysymys: 'Mikä paljasti järkevälle lukijalle Vrain-Lucasin ’Kleopatran '
-          + 'kirjeet’ väärennöksiksi?',
+        kysymys: 'Mistä Vrain-Lucasin ’Kleopatran kirjeet’ olisi pitänyt heti '
+          + 'arvata väärennöksiksi?',
         vaihtoehdot: [
           'Muste oli kemiallisesti uutta',
           'Kirjeet oli sinetöity väärin',

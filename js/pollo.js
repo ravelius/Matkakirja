@@ -1133,8 +1133,8 @@ export const POLLO_AARRE = {
   nimi: 'Livia',
   selite: 'Columba Livia, kirjekyyhky, liittyy seuraan',
   esittely: 'Laatan alta löytyy Livia — täydeltä nimeltään Columba Livia, '
-    + 'kirjekyyhky, jonka suku on kantanut viestejä Caesarille ja Pariisin '
-    + 'piiritykseen. Hän tuuraa Viisasta Pöllöä, joka palaa aivan pian, ja '
+    + 'kirjekyyhky, jonka suku on kantanut viestejä niin Caesarille kuin '
+    + 'piiritetystä Pariisista. Hän tuuraa Viisasta Pöllöä, joka palaa aivan pian, ja '
     + 'kasvattaa sillä välin sinun untuvikkopöllöäsi. Napauta häntä, kun '
     + 'haluat kysyä jotakin maailmasta.',
 };

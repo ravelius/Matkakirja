@@ -128,9 +128,9 @@ export const PELI = {
   ehdot: 'Peliä saa pelata ja lähdekoodia lukea vapaasti. Julkaisuun, '
     + 'levitykseen, muunnelmiin tai omaan tuotteeseen tarvitaan tekijän '
     + 'kirjallinen lupa.',
-  kolmannet: 'Pelin näyttämät valokuvat, äänet ja tiedot eivät ole tekijän '
-    + 'omaisuutta. Ne ovat avoimilla lisensseillään, ja jokaisen lähde, '
-    + 'tekijä ja lisenssi on merkitty alle sekä pelin sisältötiedostoihin. '
+  kolmannet: 'Kolmansien valokuvat, äänet ja tiedot kuuluvat tekijöilleen, ja niitä '
+    + 'koskevat alla mainitut lisenssit. Jokaisen lähde, tekijä ja lisenssi '
+    + 'on merkitty alle sekä pelin sisältötiedostoihin. '
     + 'Kokoaminen peliin ei muuta niiden lisenssejä.',
   johdanto: 'Peli on saanut inspiraationsa Jules Vernen teoksista, mutta se '
     + 'ei jäljittele niitä eikä sillä ole yhteyttä niiden oikeudenhaltijoihin.',

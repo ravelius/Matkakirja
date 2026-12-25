@@ -110,8 +110,8 @@ export const FOKUSKOHTEET_FRA = [
     // teksti lasketaan jaksoista tiedoston lopussa (Tuileries-koe).
     // Tuileries-koe (KK 11.38): jaksojen lähteet SK:n raportin kohdasta 2 (kaksi itsenäistä lähdettä per väite).
     // Lähdeaineisto: docs/raportit/tuileries-koe-teksti-20261117.md (ei pelaajalle näkyvään tekstiin).
-    lahde: 'Matkakirjan oma teksti · lähteinä napoleon.org, Mérimée PA00099072, paris.fr ja Louvre '
-      + '(tarkistettu 17.11.2026).',
+    lahde: 'Matkakirjan oma teksti · lähteinä napoleon.org, Mérimée, '
+      + 'paris.fr ja Louvre (tarkistettu 17.11.2026).',
     /*
      * JAKSOT (TUILERIES-KOE; omistaja 17.11.2026 klo 10.58 ja 10.51, KK 11.11
      * ja 11.16; suunnitelma scratchpad/keskustelukanava/suunnitelmat/
@@ -893,7 +893,10 @@ export const FOKUSKOHTEET_FRA = [
         osoite: 'https://media.matkakirja.app/kuvat/tarina-sainte-chapelle-1-piha-1200.jpg',
         laji: 'havainnekuva',
         lyhyt: 'Sainte-Chapelle palatsin pihalla',
-        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Rekonstruktio; viitteinä Martinetin 1780-luvun näkymät sekä kappelin rungon valokuvat (Wikimedia Commons, public domain, CC0 ja CC BY-SA 4.0), Centre des monuments nationaux',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; rekonstruktio, viitteinä '
+          + 'Martinetin 1780-luvun näkymät sekä kappelin rungon valokuvat '
+          + '(Wikimedia Commons, public domain, CC0 ja CC BY-SA 4.0), '
+          + 'Centre des monuments nationaux',
         tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
         lisenssi: 'Matkakirjan oma',
         leveys: 1200,
@@ -1467,10 +1470,11 @@ export const FOKUSKOHTEET_FRA = [
         'Lasin mutka pysäytti ilman mukana kulkevan pölyn ja mikrobit',
         'Liemi oli suolattu',
         'Pullo oli tiiviisti suljettu',
-        'Ilma ei ollut vielä keksitty koeaineeksi',
+        'Pullon lasi esti liemen pilaantumisen',
       ],
       oikea: 0,
-      fakta: 'Tiedeakatemia palkitsi Pasteurin kokeet. Viinin kuumennusta kutsutaan pastöroinniksi.',
+      fakta: 'Mutkaan jäivät pöly ja mikrobit. Tiedeakatemia palkitsi '
+        + 'Pasteurin kokeet. Viinin kuumennusta kutsutaan pastöroinniksi.',
     },
   },
   {
@@ -1574,7 +1578,8 @@ export const FOKUSKOHTEET_FRA = [
         osoite: 'https://media.matkakirja.app/kuvat/palais-garnier-palo.jpg',
         laji: 'piirros',
         lyhyt: 'Vanhan oopperatalon palo rue Le Peletierillä',
-        lahde: 'Arthur Hauger (Le Monde illustré, 1873), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        lahde: 'Arthur Hauger (Le Monde illustré, 1873), Paris Musées / Musée '
+          + 'Carnavalet, Wikimedia Commons (CC0), rajattu',
         tekija: 'Arthur Hauger',
         lisenssi: 'CC0',
         leveys: 1200,
