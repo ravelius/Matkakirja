@@ -36154,7 +36154,7 @@ export const MAA_KATEGORIAT = {
           otsikko: 'Vielä ei ole tangoa',
           aika: '1880-luku',
           tiedosto: 'La Boca en 1900.jpg',
-          teksti: 'Kun isoisä kirjoittaa päiväkirjaansa vuonna 1873, '
+          teksti: 'Vuonna 1873, kun isoisä lähtee matkaan, '
               + 'tangoa ei siis ole. Sana tarkoittaa yhä '
               + 'afrikkalaisperäistä tanssitilaisuutta, ja itse tanssi '
               + 'muotoutuu vasta 1880-luvulla Río de la Platan '
@@ -62518,8 +62518,8 @@ export const MAA_KATEGORIAT = {
           otsikko: 'Kapinallinen saapuu laivalla',
           aika: '1873',
           tiedosto: 'Louise-Michel.jpg',
-          teksti: 'Pariisin kommuunin kukistuttua 1871 Ranska tuomitsi tuhansia kommunardeja karkotukseen. Opettaja ja anarkisti Louise Michel nousi vankilaiva Virginien kyytiin elokuussa 1873, ja alus saapui Uuteen-Kaledoniaan neljän kuukauden purjehduksen jälkeen samana vuonna — samana vuonna, jona Foggin isoisä teki oman matkansa. Michel asettui Ducosin niemelle muiden kommunardien joukkoon, opetti lukemaan kanakilapsia ja opiskeli paikallista kasvistoa ja kieliä. Vuonna 1878 hän asettui julkisesti kanakikapinallisten puolelle heidän noustessaan ranskalaista maanhimoa vastaan. Michel armahdettiin ja palasi Ranskaan vasta 1880.',
-          lyhyt: 'Kommunardi Louise Michel karkotettiin Uuteen-Kaledoniaan 1873, isoisän matkavuonna.',
+          teksti: 'Pariisin kommuunin kukistuttua 1871 Ranska tuomitsi tuhansia kommunardeja karkotukseen. Opettaja ja anarkisti Louise Michel nousi vankilaiva Virginien kyytiin elokuussa 1873, ja alus saapui Uuteen-Kaledoniaan neljän kuukauden purjehduksen jälkeen samana vuonna — samana vuonna, jona Foggin isoisä lähti omalle matkalleen. Michel asettui Ducosin niemelle muiden kommunardien joukkoon, opetti lukemaan kanakilapsia ja opiskeli paikallista kasvistoa ja kieliä. Vuonna 1878 hän asettui julkisesti kanakikapinallisten puolelle heidän noustessaan ranskalaista maanhimoa vastaan. Michel armahdettiin ja palasi Ranskaan vasta 1880.',
+          lyhyt: 'Kommunardi Louise Michel karkotettiin Uuteen-Kaledoniaan 1873, isoisän lähtövuonna.',
           selite: 'Muotokuva Louise Michelistä Nouméassa noin 1879–1880, kommunardien karkotusvuosien lopulla.',
           lahde: 'Ranskan kulttuuriministeriö, Wikimedia Commons (PD)',
           wiki: 'Louise Michel',

@@ -131,8 +131,8 @@ export const FOKUSKOHTEET_LBY = [
         + 'hylättiin 600-luvulla, hiekkadyynit peittivät sen — ja juuri '
         + 'siksi se säilyi. Italialaiset arkeologit kaivoivat kaupungin '
         + 'esiin 1920- ja 1930-luvuilla, ja rauniot ovat nyt Välimeren '
-        + 'parhaiten säilyneitä roomalaiskaupunkeja. Isoisän matkan '
-        + 'aikaan vuonna 1873 kokonainen kaupunki nukkui vielä dyynien '
+        + 'parhaiten säilyneitä roomalaiskaupunkeja. Isoisän lähtövuonna '
+        + '1873 kokonainen kaupunki nukkui vielä dyynien '
         + 'alla.',
       lahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa '
         + 'nykymaailmassa',

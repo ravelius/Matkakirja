@@ -63824,7 +63824,7 @@ export const KULTTUURI_KATEGORIAT = {
       johdanto: 'Manhattanin, Brooklynin, Queensin, Bronxin ja Staten Islandin '
         + 'saaristokaupunki Hudsonjoen suulla. Hollantilaiset perustivat sen '
         + 'New Amsterdamiksi 1620-luvulla, englantilaiset nimesivät sen '
-        + 'uudelleen 1664, ja isoisän saapuessa 1873 se oli höyrylaivakauden '
+        + 'uudelleen 1664, ja isoisän lähtövuonna 1873 se oli höyrylaivakauden '
         + 'vilkkain satama.',
       /*
        * KANSIKUVAT jäävät tällä kaupungilla pikkuriviltä piiloon, koska
@@ -64489,7 +64489,7 @@ export const KULTTUURI_KATEGORIAT = {
       johdanto: 'Kapea kannas kahden sataman välissä, viidenkymmenenkolmen '
         + 'tulivuoren päällä — maorien Tāmaki Makaurau, ”Tāmaki jota moni '
         + 'halusi”. Auckland oli Uuden-Seelannin pääkaupunki 1841–1865, ja '
-        + 'isoisän saapuessa 1873 se oli yhä maan vilkkain satama.',
+        + 'isoisän lähtövuonna 1873 se oli yhä maan vilkkain satama.',
       /*
        * KANSIKUVAT jäävät tällä kaupungilla pikkuriviltä piiloon,
        * koska ennenNyt-pari korvaa rivin (js/lehti.js
@@ -64644,7 +64644,7 @@ export const KULTTUURI_KATEGORIAT = {
             + 'tänne 1842. Jo 1840 Port Nicholson — nykyinen Wellington — '
             + 'nähtiin kuitenkin parempana hallintopaikkana, koska se on '
             + 'lähempänä Eteläsaarta, ja 1865 pääkaupunki siirtyi sinne. '
-            + 'Isoisän saapuessa 1873 menetyksestä oli kulunut kahdeksan '
+            + 'Isoisän lähtövuonna 1873 menetyksestä oli kulunut kahdeksan '
             + 'vuotta. Kaupunki kasvoi silti satamansa varassa, ja Auckland '
             + 'pysyi Aucklandin provinssin pääkaupunkina, kunnes koko '
             + 'provinssijärjestelmä lakkautettiin 1876 — kolme vuotta isoisän '
@@ -64887,7 +64887,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'historia',
       nimi: 'Historia',
       johdanto: 'Kannaksesta pääkaupungiksi ja pääkaupungista provinssin '
-        + 'keskukseksi — Aucklandin käänteet osuvat tiheästi isoisän vuoden '
+        + 'keskukseksi — Aucklandin käänteet osuvat tiheästi isoisän lähtövuoden '
         + '1873 ympärille.',
       tehtava: {
         kysymys: 'Minä vuonna Auckland Museum perustettiin?',
@@ -65073,7 +65073,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Buenos Aires',
       johdanto: 'Río de la Platan rannalle noussut satamakaupunki, jonka '
-        + 'nimi tarkoittaa hyviä tuulia. Isoisän vierailun aikaan 1873 se '
+        + 'nimi tarkoittaa hyviä tuulia. Isoisän lähtövuonna 1873 se '
         + 'oli nuoren tasavallan pääkaupunki täynnä eurooppalaisia '
         + 'siirtolaisia — ja tango oli vielä syntymättä.',
       /*
@@ -65747,7 +65747,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Rio de Janeiro',
       johdanto: 'Guanabaran lahden rannalle Sokerileivän ja Corcovadon '
-        + 'vuorten väliin kasvanut satamakaupunki oli isoisän vuonna 1873 '
+        + 'vuorten väliin kasvanut satamakaupunki oli isoisän lähtövuonna 1873 '
         + 'keisari Pedro II:n Brasilian pääkaupunki ja kahvitalouden sydän '
         + '— vaikka orjuus oli yhä laillista.',
       /*
@@ -65869,7 +65869,7 @@ export const KULTTUURI_KATEGORIAT = {
             + 'niin sanotun vapaan kohdun lain: orjuutettujen naisten uudet '
             + 'lapset julistettiin vapaiksi, mutta heidän piti silti '
             + 'palvella äitinsä omistajaa 21-vuotiaaksi asti. Isoisän '
-            + 'saapuessa 1873 laki oli kaksi vuotta voimassa ja yli miljoona '
+            + 'lähtövuonna 1873 laki oli kaksi vuotta voimassa ja yli miljoona '
             + 'ihmistä oli yhä orjia — Brasilia lakkautti orjuuden kokonaan '
             + 'vasta 1888, viimeisenä maana koko Amerikassa.',
           tiedosto: 'Cais do Valongo e da Imperatriz.jpg',
@@ -65900,7 +65900,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Vuori ilman patsasta',
-          teksti: 'Isoisän 1873 näkemä Corcovado oli paljas graniittihuippu '
+          teksti: 'Isoisän näkemä Corcovado oli paljas graniittihuippu '
             + 'ilman patsasta — Kristus-patsas rakennettiin vasta 1922–1931, '
             + 'puoli vuosisataa myöhemmin. Sokerileivän huipulle ei myöskään '
             + 'päässyt köysiradalla: se avattiin 27. lokakuuta 1912. '
@@ -65923,7 +65923,7 @@ export const KULTTUURI_KATEGORIAT = {
             + 'Archer johti työtä, jota teki kuusi orjuutettua henkilöä '
             + 'nimeltä Eleutério, Constantino, Manuel, Mateus, Leopoldo ja '
             + 'Maria. Vuosina 1861–1887 he istuttivat yli 100 000 puuta — '
-            + 'työ oli siis kesken juuri isoisän vierailun aikaan 1873. '
+            + 'työ oli siis kesken juuri isoisän lähtövuonna 1873. '
             + 'Nykyinen Tijucan kansallispuisto on tämän orjatyöllä tehdyn '
             + 'istutuksen tulosta.',
           tiedosto: 'Floresta da Tijuca e Pedra da Gávea ao fundo.jpg',
@@ -66384,7 +66384,7 @@ export const KULTTUURI_KATEGORIAT = {
       nimi: 'Sydney',
       johdanto: 'Satamakaupunki Port Jacksonin poukamien varrella: eoran '
         + 'kansat tunsivat lahden nimellä Warrane kauan ennen brittien '
-        + 'rangaistussiirtokuntaa. Isoisän saapuessa 1873 kullan tuoma '
+        + 'rangaistussiirtokuntaa. Isoisän lähtövuonna 1873 kullan tuoma '
         + 'raha muutti kadut hiekkakivityömaiksi.',
       /*
        * KANSIKUVAT jäävät tällä kaupungilla pikkuriviltä piiloon,
@@ -67516,8 +67516,8 @@ export const KULTTUURI_KATEGORIAT = {
             + 'valmistui noin 1871: se oli kokonaan puuta, siinä oli torni '
             + 'ja siitä avautui näköala sekä kaupunkiin että satamaan. '
             + 'Talon ensimmäinen asukas oli kenraalikuvernööri Sir George '
-            + 'Ferguson Bowen, joka muutti sisään vuonna 1873 — samana '
-            + 'vuonna kuin isoisän matka.',
+            + 'Ferguson Bowen, joka muutti sisään vuonna 1873 — samana vuonna, jona '
+            + 'isoisä lähti matkaan.',
           lyhyt: 'Kuvan Government House on 1910 valmistunut residenssi, ei sama kuin noin 1871 valmistunut edeltäjä.',
           selite: 'Kuvan punakattoinen Government House on nykyinen, 1910 '
             + 'valmistunut residenssi Newtownissa eikä sama talo kuin '
@@ -72288,7 +72288,7 @@ export const KULTTUURI_KATEGORIAT = {
             + '1671; hänen katusuunnitelmansa on päivätty vuoteen 1672. '
             + 'Rue Notre-Dame, Rue Saint-Paul ja Rue Saint-Jacques '
             + 'ohjaavat Vanhan Montrealin liikennettä yhä. Kaksisataa '
-            + 'vuotta myöhemmin, samana vuonna kun isoisä matkusti, '
+            + 'vuotta myöhemmin, samana vuonna, kun isoisä lähti matkaan, '
             + 'kaupunki rakensi oman kaupungintalonsa vanhalle '
             + 'jesuiittapuutarhan paikalle 1873 — viereen, entisen '
             + 'jesuiittakirkon tontille, jäi Place Vauquelin.',
@@ -75465,8 +75465,8 @@ export const KULTTUURI_KATEGORIAT = {
             + 'poispäin järvestä; se onnistui, mutta vain yhden vuodenajan '
             + 'ajaksi. Pysyvä ratkaisu vaati uuden kanavan: Chicago Sanitary '
             + 'and Ship Canal avattiin 2. tammikuuta 1900, ja täysi virtaus '
-            + 'saatiin käyntiin 17. tammikuuta. Kun isoisä kulki kaupungissa '
-            + '1873, ensimmäinen yritys oli mennyt ohi ja joki virtasi taas '
+            + 'saatiin käyntiin 17. tammikuuta. Vuonna 1873, kun '
+            + 'isoisä lähti matkaan, ensimmäinen yritys oli mennyt ohi ja joki virtasi taas '
             + 'vanhaan suuntaansa.',
           lyhyt: 'Chicago-joen suulla oleva sulku päästää veneet Michiganjärvelle.',
           selite: 'Chicago-joen suulla oleva sulku päästää veneet '
@@ -76899,7 +76899,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Katedraali, jota isoisä ei nähnyt',
           tiedosto: 'Militão A. de Azevedo - Álbum Comparativo, 47 - Acervo do Museu Paulista da USP (DR).jpg',
-          teksti: 'Praça da Séllä seisoi isoisän vierailuvuonna 1873 '
+          teksti: 'Praça da Séllä seisoi isoisän lähtövuonna 1873 '
             + 'vaatimaton barokkikirkko vuodelta 1764. Paikalle oli '
             + 'päätetty rakentaa pääkirkko jo 1589, ja se valmistui noin '
             + '1616; kun São Paulosta tehtiin hiippakunnan keskus 1745, '
@@ -80046,7 +80046,7 @@ export const KULTTUURI_KATEGORIAT = {
       johdanto: 'Espanjalaiset karkottivat portugalilaiset Montevideon '
         + 'niemeltä 1724, ja muurien sisään nousi satamakaupunki. Sellaisena, '
         + 'Río de la Platan pohjoisrannan tärkeimpänä kauppapaikkana, isoisä '
-        + 'sen näki 1873.',
+        + 'sen näki.',
       kansikuvat: [
         {
           tiedosto: 'Ciudad Vieja de Montevideo aéreo.jpg',
@@ -80258,7 +80258,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Vuosikymmen ennen isoisää',
           tiedosto: 'Cerro de Montevideo desde la ciudad. Año 1865 (no watermark).jpg',
-          teksti: 'Kun isoisä olisi kävellyt Montevideon kaduilla 1873, '
+          teksti: 'Vuonna 1873, kun isoisä lähti matkaan, '
             + 'kaupunki oli juuri käynyt läpi nopean tekniikkaharppauksen. '
             + 'Vedenalainen lennätinkaapeli yhdisti sen Buenos Airesiin 1866. '
             + 'Vuonna 1867 Plaza Caganchalle pystytettiin Rauhan patsas ja '
@@ -84104,7 +84104,7 @@ export const KULTTUURI_KATEGORIAT = {
             + 'Kenttä valmistui 31. elokuuta 1872: kaksitoista eekkeriä, '
             + 'jonka keskiosa tasoitettiin käsityönä ja kylvettiin '
             + 'koiruoholle. Virallinen avaus koitti vasta lauantaina 13. '
-            + 'joulukuuta 1873, täsmälleen isoisän matkan vuonna. '
+            + 'joulukuuta 1873, täsmälleen isoisän lähtövuonna. '
             + 'Avausottelussa Etelä-Australiassa syntyneiden joukkue kohtasi '
             + 'merentakaisten joukkueen noin 500 katsojan edessä, ja '
             + 'edellisenä päivänä nurmea oli ohennettu 2 000 lampaalla.',
@@ -84882,7 +84882,7 @@ export const KULTTUURI_KATEGORIAT = {
                 + 'päivästä tehtiin vapaapäivä ja kadulla marssittiin, ja '
                 + 'kun talo valmistui syyskuussa 1866, juhlittiin toisella '
                 + 'vapaapäivällä ja tanssiaisilla. Se oli merkki uskosta '
-                + 'parempaan. Isoisän matkan vuonna 1873 Derwentissä käyneet '
+                + 'parempaan. Isoisän lähtövuonna 1873 Derwentissä käyneet '
                 + 'Venäjän sota-alukset vauhdittivat rannikon puolustusta, '
                 + 'ja Battery Pointin vanhat patterit tuomittiin 1878 '
                 + 'käyttökelvottomiksi.',
@@ -84931,8 +84931,8 @@ export const KULTTUURI_KATEGORIAT = {
           '1901',
         ],
         oikea: 1,
-        fakta: 'Isoisä kävi Hobartissa 1873, joten laitos oli hänen '
-          + 'matkansa aikaan yhä toiminnassa — mutta vain neljä vuotta '
+        fakta: 'Vuonna 1873, kun isoisä lähti '
+          + 'matkaan, laitos oli yhä toiminnassa — mutta vain neljä vuotta '
           + 'lisää.',
       },
       nostot: [
@@ -85007,8 +85007,8 @@ export const KULTTUURI_KATEGORIAT = {
             + 'olivat rikkoneet sääntöjä toistuvasti muualla Australiassa. '
             + 'Laitos yhdisti tiukan vartioinnin ja ajan uuden, kuntouttavaksi '
             + 'tarkoitetun rangaistusajattelun, mutta oli yhtä raskas kuin '
-            + 'muutkin siirtomaan pakkotyöleirit. Isoisän käydessä Hobartissa '
-            + '1873 se toimi yhä; ovet menivät kiinni 1877. Läheiselle '
+            + 'muutkin siirtomaan pakkotyöleirit. Isoisän käydessä '
+            + 'Hobartissa se toimi yhä; ovet menivät kiinni 1877. Läheiselle '
             + 'Kuolleiden saarelle on kirjattu 1 646 hautaa, joista vain 180 '
             + 'on merkitty nimellä.',
           lyhyt: 'Port Arthurin rauniot ovat museoalue, jonka tunnetuin rakennus on pyöreä vartiotorni.',
@@ -87575,8 +87575,8 @@ export const KULTTUURI_KATEGORIAT = {
           otsikko: 'Kirjasto isoisän matkavuodelta',
           tiedosto: 'Biblioteca Santiago Severín, Valparaíso 20230901 01.jpg',
           teksti: 'Chilen ensimmäinen valtion luvalla perustettu yleinen '
-            + 'kirjasto avattiin Valparaísossa 27. helmikuuta 1873 – samana '
-            + 'vuonna, jolta isoisän matkapäiväkirja on. Ensimmäisinä '
+            + 'kirjasto avattiin Valparaísossa 27. helmikuuta 1873 – samana vuonna, jona '
+            + 'isoisä lähti matkaan. Ensimmäisinä '
             + 'vuosinaan kokoelma asui oikeustalon vapaissa huoneissa. '
             + 'Nykyinen rakennus nousi 1912–1919 arkkitehtien Arnaldo '
             + 'Barisonin ja Renato Schiavonin piirustuksista, ja se '
@@ -88165,7 +88165,7 @@ export const KULTTUURI_KATEGORIAT = {
             + 'loppuivat ja aukio kasvoi ruohoa kahdeksan vuotta. Anthony '
             + 'Trollope kävi 1872 ja kirjoitti, ettei aukiolla ollut yhtään '
             + 'tiiltä eikä kiveä maanpinnan yläpuolella. Vuonna 1873 — '
-            + 'isoisän matkan vuonna — työ käynnistyi uudelleen, kun '
+            + 'isoisän lähtövuonna — työ käynnistyi uudelleen, kun '
             + 'uusiseelantilainen Benjamin Mountfort otti hankkeen '
             + 'johtoonsa. Hän muokkasi George Gilbert Scottin piirustuksia '
             + 'parvekkein, huippukoristein ja pidemmin pilaririvein. Pääsali '
@@ -90297,8 +90297,8 @@ export const KULTTUURI_KATEGORIAT = {
             + 'sokeria, puuvillaa, tupakkaa ja puutavaraa. Brasiliaan '
             + 'tuotiin kaikkiaan noin neljä miljoonaa orjuutettua '
             + 'afrikkalaista, enemmän kuin mihinkään muualle Amerikan '
-            + 'mantereelle, ja heistä suurin osa päätyi Bahiaan. Kun isoisä '
-            + 'matkusti 1873, orjuus oli Brasiliassa yhä laillista: se '
+            + 'mantereelle, ja heistä suurin osa päätyi Bahiaan. Vuonna 1873, kun '
+            + 'isoisä lähti matkaan, orjuus oli Brasiliassa yhä laillista: se '
             + 'lakkautettiin vasta 13. toukokuuta 1888, viimeisenä Amerikan '
             + 'mantereen maista.',
           lyhyt: 'Salvadorin satamassa on nykyään konttiterminaali, takana avautuu Kaikkien pyhien lahti.',
@@ -90333,8 +90333,8 @@ export const KULTTUURI_KATEGORIAT = {
           otsikko: 'Hissi joka nosti kaupungin 1873',
           tiedosto: 'Elevador Lacerda Salvador Bahia 20211003-6721.jpg',
           teksti: 'Elevador Lacerda rakennettiin 1869–1873 ja avattiin '
-            + 'liikenteelle 1873 – samana vuonna, jolta isoisän '
-            + 'matkapäiväkirja on. Se oli Brasilian ensimmäinen hissi ja se '
+            + 'liikenteelle 1873 – samana vuonna, jona '
+            + 'isoisä lähti matkaan. Se oli Brasilian ensimmäinen hissi ja se '
             + 'kulkee 72 metrin korkeuseron Alakaupungin ja Yläkaupungin '
             + 'väliä. Nimi tulee liikemies Antônio de Lacerdalta, joka '
             + 'johti Bahian kauppayhdistystä. Alun perin hissi toimi '
@@ -91989,7 +91989,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Vuosi, jolloin kolme hanketta valmistui yhtä aikaa',
-          teksti: 'Isoisän matkan vuonna 1873 kolme erillistä '
+          teksti: 'Isoisän lähtövuonna 1873 kolme erillistä '
             + 'Dunedin-hanketta saapui maaliin. Marraskuun 23. päivänä '
             + 'vihittiin käyttöön First Church of Otago; perustuskivi oli '
             + 'laskettu viisi vuotta aiemmin, ja torni huippuineen kohoaa '
@@ -92485,7 +92485,7 @@ export const KULTTUURI_KATEGORIAT = {
             + 'maata maksuksi Yhdysvalloille velatuista korvauksista, ja '
             + 'yli 575 neliökilometriä siitä oli Suvan lähellä. Yhtiö '
             + 'aikoi perustaa puuvillaviljelmän, mutta maaperä ja ilmasto '
-            + 'osoittautuivat sopimattomiksi. Kun isoisä kulki ohi 1873, '
+            + 'osoittautuivat sopimattomiksi. Vuonna 1873, kun isoisä lähti matkaan, '
             + 'seudulla oli vain pieni Suvan kylä: pääkaupunki oli '
             + 'Levuka, eikä Fidži ollut vielä Britannian siirtomaa. '
             + 'Kaupunki syntyi vasta 1877, kun siirtomaaviranomaiset '
@@ -92804,8 +92804,8 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Vuosi, jolloin sisämaassa käytiin sotaa',
-          teksti: 'Samaan aikaan kun isoisän matka vei hänet Fidžin ohi '
-            + '1873, saaren sisämaassa käytiin sotaa. Cakobaun hallitus '
+          teksti: 'Vuonna 1873, kun '
+            + 'isoisä lähti matkaan, saaren sisämaassa käytiin sotaa. Cakobaun hallitus '
             + 'lähetti aseistetun joukon kukistamaan kai colo -heimoja, '
             + 'jotka eivät olleet kääntyneet kristinuskoon eivätkä '
             + 'tunnustaneet Cakobaun valtaa; taustalla oli myös kiista '
@@ -92961,7 +92961,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Cairns',
-      johdanto: 'Cairnsia ei ollut vielä olemassa, kun isoisä matkusti: '
+      johdanto: 'Cairnsia ei ollut vielä olemassa, kun isoisä lähti matkaan: '
         + 'vuonna 1873 paikalla oli retkikunnan leiri Trinity Bayn '
         + 'rannalla, ja kaupunki perustettiin vasta kolme vuotta '
         + 'myöhemmin kultakenttien satamaksi.',
@@ -95016,7 +95016,7 @@ export const KULTTUURI_KATEGORIAT = {
       nostot: [
         {
           otsikko: 'Vuonna 1873 kaupunkia ei ollut',
-          teksti: 'Kun isoisä kulki Salomonsaarten ohi 1873, Honiaraa ei '
+          teksti: 'Vuonna 1873, kun isoisä lähti matkaan, Honiaraa ei '
             + 'ollut olemassa missään muodossa. Britannian protektoraatti '
             + 'julistettiin vasta 1893, eikä saarilla ollut siihen asti '
             + 'minkäänlaista siirtomaahallintoa: rannoilla kävivät '
@@ -95555,7 +95555,7 @@ export const KULTTUURI_KATEGORIAT = {
           otsikko: 'Vuonna 1873 kuntaa ei ollut',
           teksti: 'James Cook kartoitti Efaten 1774 ja nimesi sen '
             + 'Sandwich Islandiksi; retkikunta ei noussut maihin mutta '
-            + 'pani merkille hyvät satamat. Isoisän matkan aikaan 1873 '
+            + 'pani merkille hyvät satamat. Isoisän lähtövuonna 1873 '
             + 'saarella ei ollut kuntaa eikä hallintoa. Santelipuu oli '
             + 'hakattu loppuun 1860-luvun puoliväliin mennessä, mutta '
             + 'valaanpyyntialuksia kävi yhä, lähetyssaarnaajia oli '
@@ -114248,7 +114248,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Isoisän matkavuosi ja löytäjän viimeinen matka',
           teksti:
-            'Samana vuonna 1873, kun isoisä matkasi Zambeziä pitkin, kuoli David Livingstone kaukana putouksilta pohjoisessa, Bangweulun suoseudun laidalla nykyisessä Sambiassa. Hän oli etsinyt vuosia Niilin lähteitä, sairastui malariaan ja sisäiseen verenvuotoon eikä enää jaksanut kävellä. Palvelijat Susi ja Chuma löysivät hänet 1. toukokuuta 1873 polvillaan sängyn vierestä, ikään kuin rukoilemassa. He hautasivat Livingstonen sydämen paikalliseen maahan puun juurelle, muumioivat ruumiin ja kantoivat sitä yli tuhannen mailin matkan rannikolle — matka kesti lähes viisi kuukautta.',
+            'Samana vuonna 1873, kun isoisä lähti matkaan, kuoli David Livingstone kaukana putouksilta pohjoisessa, Bangweulun suoseudun laidalla nykyisessä Sambiassa. Hän oli etsinyt vuosia Niilin lähteitä, sairastui malariaan ja sisäiseen verenvuotoon eikä enää jaksanut kävellä. Palvelijat Susi ja Chuma löysivät hänet 1. toukokuuta 1873 polvillaan sängyn vierestä, ikään kuin rukoilemassa. He hautasivat Livingstonen sydämen paikalliseen maahan puun juurelle, muumioivat ruumiin ja kantoivat sitä yli tuhannen mailin matkan rannikolle — matka kesti lähes viisi kuukautta.',
           tiedosto: 'David Livingstone by Thomas Annan.jpg',
           lyhyt: 'David Livingstonen valokuva vuodelta 1864, yhdeksän vuotta ennen hänen kuolemaansa.',
           selite:
@@ -114586,7 +114586,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Sitka',
       johdanto:
-        'Isoisän saapuessa 1873 Sitka oli yhä sekakielinen rajakaupunki: Venäjän Amerikan entinen pääkaupunki Novoarhangelsk oli myyty Yhdysvalloille vain kuusi vuotta aiemmin, ja kupolikirkot muistuttivat vielä kaikkialla tsaarin ajasta.',
+        'Isoisän lähtövuonna 1873 Sitka oli yhä sekakielinen rajakaupunki: Venäjän Amerikan entinen pääkaupunki Novoarhangelsk oli myyty Yhdysvalloille vain kuusi vuotta aiemmin, ja kupolikirkot muistuttivat vielä kaikkialla tsaarin ajasta.',
       nostot: [
         {
           otsikko: 'Lippu joka vaihtui Linnamäellä',
@@ -115298,12 +115298,12 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Falklandinsaaret',
       johdanto:
-        'Isoisän vuoden 1873 päiväkirjassa Falklandinsaaret olivat kaukainen ja tuulinen etuvartio: Britannia oli palauttanut hallinnon niille jo 1833, ja pieni Port Stanley eli haaksirikkojen, lampaiden ja Kap Hornin purjelaivojen varassa.',
+        'Isoisän päiväkirjassa Falklandinsaaret olivat kaukainen ja tuulinen etuvartio: Britannia oli palauttanut hallinnon niille jo 1833, ja pieni Port Stanley eli haaksirikkojen, lampaiden ja Kap Hornin purjelaivojen varassa.',
       nostot: [
         {
           otsikko: 'Valaanpyytäjien pysähdyspaikka Kap Hornin kupeessa',
           teksti:
-            'Falklandinsaaret sijaitsevat Kap Hornin luoteispuolella, reitillä, jota valaanpyytäjät ja hylkeenpyytäjät kulkivat Tyynellemerelle ja takaisin 1800-luvulla. Saarten suojaisat lahdet tarjosivat purjelaivoille turvapaikan ennen raskasta Kap Hornin kiertämistä ja sen jälkeen, kun myrskyt olivat repineet purjeita ja katkoneet mastoja. Hallinnon keskus siirrettiin avoimelta Port Louisilta suojaisampaan Port Stanleyhin 1840-luvun puolivälissä, ja vuonna 1849 amiraali Edward Fanshawe maalasi satamakylästä akvarellin, joka näyttää vasta muutaman valkoisen mökin rannalla. Isoisän matkalla 1873 kylä oli jo kasvanut suuremmaksi.',
+            'Falklandinsaaret sijaitsevat Kap Hornin luoteispuolella, reitillä, jota valaanpyytäjät ja hylkeenpyytäjät kulkivat Tyynellemerelle ja takaisin 1800-luvulla. Saarten suojaisat lahdet tarjosivat purjelaivoille turvapaikan ennen raskasta Kap Hornin kiertämistä ja sen jälkeen, kun myrskyt olivat repineet purjeita ja katkoneet mastoja. Hallinnon keskus siirrettiin avoimelta Port Louisilta suojaisampaan Port Stanleyhin 1840-luvun puolivälissä, ja vuonna 1849 amiraali Edward Fanshawe maalasi satamakylästä akvarellin, joka näyttää vasta muutaman valkoisen mökin rannalla. Isoisän lähtövuonna 1873 kylä oli jo kasvanut suuremmaksi.',
           tiedosto: 'Edward Gennys Fanshawe, Settlement at Port Stanley, Falkland Islands, May 1849.jpg',
           lyhyt: 'Amiraali Fanshawen akvarelli Port Stanleyn pienestä satamakylästä vuonna 1849.',
           selite:
@@ -115739,7 +115739,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Maailman eteläisin majakka',
           teksti:
-            'Kap Hornin läheisellä Hornosin saarella toimii Chilen laivaston pieni asema, jota merivoimat ovat miehittäneet vuosikymmenten ajan kaikista mahdollisista tuulista huolimatta. Aseman punavalkoinen majakka opastaa nykyään aluksia niemen ohi, ja niemellä itsellään on lisäksi pieni, vain nelimetrinen lasikuituinen valotorni – maailman eteläisin perinteinen majakka. Isoisän aikana 1873 tällaista turvaa ei purjelaivoille vielä ollut: kapteenien piti luottaa täysin omiin mittauksiinsa, tähtiin ja onneen löytääkseen oikean reitin sumun ja myrskyjen keskeltä.',
+            'Kap Hornin läheisellä Hornosin saarella toimii Chilen laivaston pieni asema, jota merivoimat ovat miehittäneet vuosikymmenten ajan kaikista mahdollisista tuulista huolimatta. Aseman punavalkoinen majakka opastaa nykyään aluksia niemen ohi, ja niemellä itsellään on lisäksi pieni, vain nelimetrinen lasikuituinen valotorni – maailman eteläisin perinteinen majakka. Isoisän lähtövuonna 1873 tällaista turvaa ei purjelaivoille vielä ollut: kapteenien piti luottaa täysin omiin mittauksiinsa, tähtiin ja onneen löytääkseen oikean reitin sumun ja myrskyjen keskeltä.',
           tiedosto: 'Cape-horn-phare.jpg',
           lyhyt:
             'Hornosin saaren pieni majakka on maailman eteläisimpiä, mutta isoisän aikana sitä ei vielä ollut.',
@@ -116239,7 +116239,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Valkoinen läiskä kartalla',
           teksti:
-            'Kun isoisä matkusti maailmalla vuonna 1873, Namibin sisämaa oli eurooppalaisille käytännössä valkoinen läiskä kartalla. Alueella ei ollut siirtomaavaltaa eikä juuri teitä, ja harvat lähetyssaarnaajat ja kauppiaat olivat nähneet vain rannikon tuntumaa. Vasta viisi vuotta isoisän matkan jälkeen, 1878, Britannia liitti Walvis Bayn satamakaupungin alueeseensa, ja varsinainen eurooppalainen siirtomaavalta – Saksan Lounais-Afrikka – syntyi vasta 1884. Sitä ennen hiekka-aallot, kivikkoiset tasangot ja vuoret olivat tuntemattomia kaikille paitsi alkuperäisväestölle, joka oli oppinut elämään sen äärimmäisissä oloissa jo vuosituhansien ajan.',
+            'Vuonna 1873, kun isoisä lähti matkaan, Namibin sisämaa oli eurooppalaisille käytännössä valkoinen läiskä kartalla. Alueella ei ollut siirtomaavaltaa eikä juuri teitä, ja harvat lähetyssaarnaajat ja kauppiaat olivat nähneet vain rannikon tuntumaa. Vasta viisi vuotta isoisän matkan jälkeen, 1878, Britannia liitti Walvis Bayn satamakaupungin alueeseensa, ja varsinainen eurooppalainen siirtomaavalta – Saksan Lounais-Afrikka – syntyi vasta 1884. Sitä ennen hiekka-aallot, kivikkoiset tasangot ja vuoret olivat tuntemattomia kaikille paitsi alkuperäisväestölle, joka oli oppinut elämään sen äärimmäisissä oloissa jo vuosituhansien ajan.',
           tiedosto: 'Namib-Naukluft National Park (above Namib Desert Lodge).jpg',
           lyhyt: 'Namibin autio aavikkomaisema, jollaisena eurooppalaiset tunsivat sen 1800-luvulla vain huhuina.',
           selite:
@@ -116563,7 +116563,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Nimi joka vaihtui vasta 1966',
           teksti:
-            'Espanjalainen merenkulkija Juan Fernández löysi saariryhmän vuonna 1574, ja se tunnettiin pitkään nimellä Más a Tierra, ”lähempänä mannerta”. Isoisän vieraillessa Tyynellämerellä vuonna 1873 saarella ei virallisesti ollut vielä mitään tekemistä Daniel Defoen romaanihahmon kanssa: Chilen hallitus nimesi sen Robinson Crusoen saareksi vasta vuonna 1966, houkutellakseen matkailijoita kirjan maineella. Nykyinen pääkylä San Juan Bautista sijaitsee Cumberland-lahden rannalla, ja sen kaduilla seisoo puusta veistetty patsas muistuttamassa nimen alkuperästä.',
+            'Espanjalainen merenkulkija Juan Fernández löysi saariryhmän vuonna 1574, ja se tunnettiin pitkään nimellä Más a Tierra, ”lähempänä mannerta”. Isoisän lähtövuonna 1873 saarella ei virallisesti ollut vielä mitään tekemistä Daniel Defoen romaanihahmon kanssa: Chilen hallitus nimesi sen Robinson Crusoen saareksi vasta vuonna 1966, houkutellakseen matkailijoita kirjan maineella. Nykyinen pääkylä San Juan Bautista sijaitsee Cumberland-lahden rannalla, ja sen kaduilla seisoo puusta veistetty patsas muistuttamassa nimen alkuperästä.',
           tiedosto: 'Robinson Crusoe Island statue of Robinson Crusoe in the town of San Juan Bautista.jpg',
           lyhyt: 'Puusta veistetty Robinson Crusoe -patsas San Juan Bautistan kylässä.',
           selite:
@@ -116638,7 +116638,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Muistolaatta joka odotti isoisää',
           teksti:
-            'Vuonna 1868 brittiläisen fregatti HMS Topazen upseerit kiipesivät saaren korkealle harjanteelle ja kiinnittivät kallioon pronssisen muistolaatan Alexander Selkirkin kunniaksi – paikkaa kutsutaan nykyisin Selkirkin näköalapaikaksi. Laatassa kerrotaan, että skotlantilainen merimies eli saarella täydellisessä yksinäisyydessä neljä vuotta ja neljä kuukautta. Kun isoisä matkusti ohitse vuonna 1873, laatta oli ollut paikallaan jo viisi vuotta, ja saari tunnettiin vielä virallisesti nimellä Más a Tierra – Robinson Crusoen tarina eli tuolloin vasta merimiesten kertomuksissa, ei kartoissa.',
+            'Vuonna 1868 brittiläisen fregatti HMS Topazen upseerit kiipesivät saaren korkealle harjanteelle ja kiinnittivät kallioon pronssisen muistolaatan Alexander Selkirkin kunniaksi – paikkaa kutsutaan nykyisin Selkirkin näköalapaikaksi. Laatassa kerrotaan, että skotlantilainen merimies eli saarella täydellisessä yksinäisyydessä neljä vuotta ja neljä kuukautta. Vuonna 1873, kun isoisä lähti matkaan, laatta oli ollut paikallaan jo viisi vuotta, ja saari tunnettiin vielä virallisesti nimellä Más a Tierra – Robinson Crusoen tarina eli tuolloin vasta merimiesten kertomuksissa, ei kartoissa.',
           tiedosto:
             'Gedenksteen voor Alexander Selkirk 1676 - 1723 opgericht op het onbewoonde eiland in de Stille, SFA005001311.jpg',
           lyhyt: 'Vuonna 1868 kallioon kiinnitetty pronssinen muistolaatta Alexander Selkirkille.',
@@ -117067,7 +117067,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Bountyn jälkeläiset isoisän aikaan',
           teksti:
-            'Kun isoisä purjehti ohi vuonna 1873, pitcairnilaisyhteisö oli asuttanut Norfolkia jo lähes seitsemäntoista vuotta. Osa perheistä oli katunut muuttoa ja palannut Pitcairnille — muun muassa suuri Youngin suku vuosina 1858 ja 1863 — mutta suurin osa jäi ja raivasi tiluksia entisen siirtolan raunioiden keskelle. Yhteisön hengellisenä johtajana ja tuomarina toimi pastori George Hunn Nobbs, joka oli tullut Pitcairnilta laivan mukana ja jonka arvovalta piti pientä saarta koossa vuosikymmenten ajan siirron jälkeen.',
+            'Vuonna 1873, kun isoisä lähti matkaan, pitcairnilaisyhteisö oli asuttanut Norfolkia jo lähes seitsemäntoista vuotta. Osa perheistä oli katunut muuttoa ja palannut Pitcairnille — muun muassa suuri Youngin suku vuosina 1858 ja 1863 — mutta suurin osa jäi ja raivasi tiluksia entisen siirtolan raunioiden keskelle. Yhteisön hengellisenä johtajana ja tuomarina toimi pastori George Hunn Nobbs, joka oli tullut Pitcairnilta laivan mukana ja jonka arvovalta piti pientä saarta koossa vuosikymmenten ajan siirron jälkeen.',
           tiedosto: 'Rev. G.H. Nobbs mutineersofbount00belcuoft 0183.jpg',
           lyhyt: 'Pastori George Hunn Nobbsin muotokuva 1800-luvun valokuvan pohjalta.',
           selite:
@@ -117451,7 +117451,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Isoisän matkavuonna alkanut ylitys',
           teksti:
-            'Samana vuonna 1873, kun isoisä kirjoitti matkapäiväkirjaansa, Britannian maantieteellinen seura lähetti luutnantti Verney Lovett Cameronin Afrikkaan avuksi Livingstonelle. Matkalla Cameron sai tiedon, että Livingstone oli jo kuollut, ja jatkoi silti yksin mantereen halki: Tanganjika-järveltä Kongon ja Sambesin vedenjakajaa pitkin kohti länsirannikkoa. Marraskuun 28. päivänä 1875 hän saapui Atlantin rannalle Benguelan lähellä Angolassa – ensimmäisenä eurooppalaisena, joka oli ylittänyt koko päiväntasaajan Afrikan mereltä merelle.',
+            'Samana vuonna 1873, kun isoisä lähti matkaan, Britannian maantieteellinen seura lähetti luutnantti Verney Lovett Cameronin Afrikkaan avuksi Livingstonelle. Matkalla Cameron sai tiedon, että Livingstone oli jo kuollut, ja jatkoi silti yksin mantereen halki: Tanganjika-järveltä Kongon ja Sambesin vedenjakajaa pitkin kohti länsirannikkoa. Marraskuun 28. päivänä 1875 hän saapui Atlantin rannalle Benguelan lähellä Angolassa – ensimmäisenä eurooppalaisena, joka oli ylittänyt koko päiväntasaajan Afrikan mereltä merelle.',
           tiedosto: 'Tanganjika-Loanda.JPG',
           lyhyt: 'Vuoden 1876 kartta Cameronin reitistä Tanganjika-järveltä Angolan rannikolle.',
           selite:
@@ -117798,7 +117798,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Karthago',
       johdanto:
-        'Isoisän vuonna 1873 Karthago ei ollut avoin muistomerkkipuisto: suurin osa muinaisesta suurkaupungista lepäsi hiekan ja oliivitarhojen alla Tunisinlahden rannalla, odottaen ensimmäisiä järjestelmällisiä kaivauksia.',
+        'Isoisän lähtövuonna 1873 Karthago ei ollut avoin muistomerkkipuisto: suurin osa muinaisesta suurkaupungista lepäsi hiekan ja oliivitarhojen alla Tunisinlahden rannalla, odottaen ensimmäisiä järjestelmällisiä kaivauksia.',
       ennenNyt: [
         {
           tiedosto: 'Tunisie, Carthage, cathédrale et séminaire de St Louis - btv1b53114044m.jpg',
@@ -117852,7 +117852,7 @@ export const KULTTUURI_KATEGORIAT = {
               lyhyt: 'Charles Gülinin vesiväri (1778) Karthagon raunioista ennen järjestelmällisiä kaivauksia.',
               selite: 'Charles Gülinin vesiväri (1778): Karthagon rauniot '
                 + 'ja suolamarskit taustalla, samankaltaisina kuin isoisä '
-                + 'näki ne sata vuotta myöhemmin 1873 — ennen kuin '
+                + 'näki ne sata vuotta myöhemmin — ennen kuin '
                 + 'järjestelmälliset kaivaukset alkoivat 1875.',
               lahde: 'Charles Gülin, Wellcome Collection, Wikimedia Commons (CC BY 4.0)',
             },
@@ -118826,7 +118826,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Länsi-Afrikan vanhin korkeakoulu',
           teksti:
-            'Englannin kirkon lähetysseura perusti Freetowniin vuonna 1827 Fourah Bay Collegen, josta tuli koko Saharan eteläpuolisen Afrikan ensimmäinen korkeakoulu. Sen ensimmäinen oppilas oli poika, joka oli itse vapautettu orjalaivalta ja josta kasvoi myöhemmin Afrikan ensimmäinen anglikaaninen piispa. 1800-luvun puoliväliin mennessä oppilaitos veti opiskelijoita ympäri Länsi-Afrikan rannikkoa, ja Freetownia alettiin kutsua ”Länsi-Afrikan Ateenaksi”. Isoisän vierailun aikaan 1873 koulu oli jo tunnettu oppineisuuden keskus keskellä siirtomaakaupunkia, jonka kaduilla kulki yhtä lailla kauppiaita kuin pappisopiskelijoita.',
+            'Englannin kirkon lähetysseura perusti Freetowniin vuonna 1827 Fourah Bay Collegen, josta tuli koko Saharan eteläpuolisen Afrikan ensimmäinen korkeakoulu. Sen ensimmäinen oppilas oli poika, joka oli itse vapautettu orjalaivalta ja josta kasvoi myöhemmin Afrikan ensimmäinen anglikaaninen piispa. 1800-luvun puoliväliin mennessä oppilaitos veti opiskelijoita ympäri Länsi-Afrikan rannikkoa, ja Freetownia alettiin kutsua ”Länsi-Afrikan Ateenaksi”. Isoisän lähtövuonna 1873 koulu oli jo tunnettu oppineisuuden keskus keskellä siirtomaakaupunkia, jonka kaduilla kulki yhtä lailla kauppiaita kuin pappisopiskelijoita.',
           tiedosto: 'Old building of Fourah Bay College. Cline Town, Freetown, Sierra Leone.jpg',
           lyhyt: 'Fourah Bay Collegen vanha rakennus Cline Townissa Freetownissa.',
           selite:
@@ -119642,7 +119642,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'St. Helena',
-      johdanto: 'St. Helena on pieni tulivuorisaari keskellä eteläistä Atlanttia, yli 1800 kilometrin päässä lähimmästä mantereesta. Isoisän matkan aikaan 1873 saari oli yhä laivaliikenteen tärkeä välietappi ja Napoleonin kohtalon leimaama.',
+      johdanto: 'St. Helena on pieni tulivuorisaari keskellä eteläistä Atlanttia, yli 1800 kilometrin päässä lähimmästä mantereesta. Isoisän lähtövuonna 1873 saari oli yhä laivaliikenteen tärkeä välietappi ja Napoleonin kohtalon leimaama.',
       ennenNyt: [
         {
           tiedosto: 'The drama of Saint Helena (1910) (14777842132).jpg',
@@ -119661,7 +119661,7 @@ export const KULTTUURI_KATEGORIAT = {
       nostot: [
         {
           otsikko: 'Jamestown ahtaassa laaksossa',
-          teksti: 'Saaren ainoa kaupunki Jamestown on rakennettu kapeaan, jyrkkien kallioseinämien väliin puristuvaan laaksoon aivan meren rannalla. Itä-Intian kauppakomppania perusti asutuksen 1600-luvulla, ja 1700-luvulla satamaan pysähtyi vuosittain jopa tuhat laivaa täydentämään vesi- ja ruokavarastojaan matkalla Aasiaan tai sieltä pois. Kapeat kadut, siirtomaa-ajan rakennukset ja jyrkät rinteet ovat säilyneet lähes ennallaan isoisän vuoden 1873 vierailusta lähtien: kaupunki on yhä ainoa tapa nousta laivasta kuivalle maalle satojen kilometrien säteellä.',
+          teksti: 'Saaren ainoa kaupunki Jamestown on rakennettu kapeaan, jyrkkien kallioseinämien väliin puristuvaan laaksoon aivan meren rannalla. Itä-Intian kauppakomppania perusti asutuksen 1600-luvulla, ja 1700-luvulla satamaan pysähtyi vuosittain jopa tuhat laivaa täydentämään vesi- ja ruokavarastojaan matkalla Aasiaan tai sieltä pois. Kapeat kadut, siirtomaa-ajan rakennukset ja jyrkät rinteet ovat säilyneet lähes ennallaan isoisän vierailusta lähtien: kaupunki on yhä ainoa tapa nousta laivasta kuivalle maalle satojen kilometrien säteellä.',
           tiedosto: 'St-Helena-Jamestown-from-above.jpg',
           lyhyt: 'Jamestown on saaren ainoa kaupunki, puristuksissa jyrkkien kallioiden välissä.',
           selite: 'Ilmakuva näyttää Jamestownin ahtaassa laaksossa meren rannalla, ympärillä jyrkät ja paljaat kallioseinämät sekä satama-allas veneineen.',
@@ -119679,7 +119679,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Eteläisen pallonpuoliskon vanhin anglikaanikirkko',
-          teksti: 'Jamestownin harmaa kivikirkko St. James on eteläisen pallonpuoliskon vanhin yhä käytössä oleva anglikaaninen kirkkorakennus: nykyinen rakennus valmistui 1774, edeltäjänsä paikalle vuodelta 1671. Kirkko seisoo yhä samalla paikalla kuin isoisän vieraillessa saarella 1873, kapean pääkadun varrella laakson pohjalla. Napoleonin aikana kirkko oli brittiupseerien ja siirtolaisten kokoontumispaikka; sen kellotapuli purettiin turvallisuussyistä 1980 ja rakennettiin uudelleen vasta vuonna 2020, yli neljäsataa vuotta ensimmäisen kirkon jälkeen.',
+          teksti: 'Jamestownin harmaa kivikirkko St. James on eteläisen pallonpuoliskon vanhin yhä käytössä oleva anglikaaninen kirkkorakennus: nykyinen rakennus valmistui 1774, edeltäjänsä paikalle vuodelta 1671. Kirkko seisoo yhä samalla paikalla kuin isoisän vieraillessa saarella, kapean pääkadun varrella laakson pohjalla. Napoleonin aikana kirkko oli brittiupseerien ja siirtolaisten kokoontumispaikka; sen kellotapuli purettiin turvallisuussyistä 1980 ja rakennettiin uudelleen vasta vuonna 2020, yli neljäsataa vuotta ensimmäisen kirkon jälkeen.',
           tiedosto: 'Saint James Church in Jamestown Saint Helena.jpg',
           lyhyt: 'St. James on eteläisen pallonpuoliskon vanhin yhä toimiva anglikaanikirkko.',
           selite: 'Kuvassa harmaaksi rapattu kivikirkko harjakattoineen ja korkeine torneineen, edessä pieni parkkipaikka autoineen ja taustalla paljas kallioseinämä.',
@@ -119706,7 +119706,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Linnoitus Jamestownin yllä',
-          teksti: 'Jyrkän High Knoll -kukkulan laella kohoava linnoitus vartioi Jamestownia lähes 600 metrin korkeudesta. Itä-Intian kauppakomppania rakensi paikalle pyöreän tornin vuonna 1799 suojaamaan saarta mahdolliselta ranskalaiselta hyökkäykseltä – pelko ei ollut turha, sillä Napoleon oli tuolloin Euroopan mahtavin sotapäällikkö. Isoisän vieraillessa saarella 1873 kukkulalla seisoi vielä tuo vanhempi torni; nykyinen muurien rengas rakennettiin vasta vuotta myöhemmin, 1874, kuninkaallisten insinöörien toimesta. Myöhemmin linnoitukseen suljettiin muun muassa buurisotavankeja.',
+          teksti: 'Jyrkän High Knoll -kukkulan laella kohoava linnoitus vartioi Jamestownia lähes 600 metrin korkeudesta. Itä-Intian kauppakomppania rakensi paikalle pyöreän tornin vuonna 1799 suojaamaan saarta mahdolliselta ranskalaiselta hyökkäykseltä – pelko ei ollut turha, sillä Napoleon oli tuolloin Euroopan mahtavin sotapäällikkö. Isoisän lähtövuonna 1873 kukkulalla seisoi vielä tuo vanhempi torni; nykyinen muurien rengas rakennettiin vasta vuotta myöhemmin, 1874, kuninkaallisten insinöörien toimesta. Myöhemmin linnoitukseen suljettiin muun muassa buurisotavankeja.',
           tiedosto: 'High Knoll Fort on Saint Helena Island, March 2020.jpg',
           lyhyt: 'Linnoitus vartioi Jamestownia kukkulalta lähes 600 metrin korkeudesta.',
           selite: 'Kuvassa vihreän kasvillisuuden takaa kohoava harmaa kivilinnoitus muurihammastuksineen sinistä taivasta vasten.',
@@ -120089,7 +120089,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'napoleon',
       nimi: 'Keisari kalliosaaren vankina',
-      johdanto: 'Napoleon karkotettiin St. Helenalle 1815 Waterloon tappion jälkeen, toista kertaa maanpakoon Elban jälkeen. Keisari eli saarella kuolemaansa asti, ja hänen muistonsa oli isoisän 1873 vierailun aikaan yhä saaren tärkein puheenaihe.',
+      johdanto: 'Napoleon karkotettiin St. Helenalle 1815 Waterloon tappion jälkeen, toista kertaa maanpakoon Elban jälkeen. Keisari eli saarella kuolemaansa asti, ja hänen muistonsa oli isoisän lähtövuonna 1873 yhä saaren tärkein puheenaihe.',
       tehtava: {
         kysymys: 'Minä vuonna Napoleonin maalliset jäänteet siirrettiin takaisin Ranskaan St. Helenalta?',
         vaihtoehdot: ['1821', '1830', '1840', '1858'],
@@ -120150,7 +120150,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Kimberley',
       johdanto:
-        'Isoisän saapuessa Etelä-Afrikkaan 1873 uusi kaivoskaupunki sai sinä vuonna nimensä brittiläisen siirtomaaministerin mukaan – kaksi vuotta aiemmin löydetyt timantit olivat tehneet savannikummusta maailman kuuluisimman kaivoksen.',
+        'Isoisän lähtövuonna 1873 uusi kaivoskaupunki sai sinä vuonna nimensä brittiläisen siirtomaaministerin mukaan – kaksi vuotta aiemmin löydetyt timantit olivat tehneet savannikummusta maailman kuuluisimman kaivoksen.',
       ennenNyt: [
         {
           tiedosto: 'Twee gezichten op de mijn Die Groot Gat te Kimberley Diamond fields-Kimberley mine (titel op object) Diamond fields-Tramway, Kimberley mine (titel op object), RP-F-2001-7-425-25.jpg',
@@ -120181,7 +120181,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Nimi jonka lordi osasi lausua',
           teksti:
-            'Nopeasti kasvaneen kaivosleirin nimi New Rush ei kelvannut siirtomaahallinnolle pitkäksi aikaa. Siirtomaasihteeri J. B. Currey halusi kunnianosoituksen Britannian silloiselle siirtomaaministerille, kreivi Kimberleylle – osin siksi, että tämä pystyisi ainakin kirjoittamaan ja ääntämään oman vaalipiirinsä nimen oikein. Käskykirjeellä 5. heinäkuuta 1873, täsmälleen samana vuonna kun isoisä matkusti Etelä-Afrikassa, New Rushista tuli virallisesti Kimberley. Nimi periytyi näin kaupungille mieheltä, joka ei koskaan itse käynyt kaivoskuopan reunalla.',
+            'Nopeasti kasvaneen kaivosleirin nimi New Rush ei kelvannut siirtomaahallinnolle pitkäksi aikaa. Siirtomaasihteeri J. B. Currey halusi kunnianosoituksen Britannian silloiselle siirtomaaministerille, kreivi Kimberleylle – osin siksi, että tämä pystyisi ainakin kirjoittamaan ja ääntämään oman vaalipiirinsä nimen oikein. Käskykirjeellä 5. heinäkuuta 1873, täsmälleen samana vuonna kun isoisä lähti matkaan, New Rushista tuli virallisesti Kimberley. Nimi periytyi näin kaupungille mieheltä, joka ei koskaan itse käynyt kaivoskuopan reunalla.',
           tiedosto: 'Portrait of John Wodehouse, 1st Earl of Kimberley.jpg',
           lyhyt: 'John Wodehouse, 1. Kimberleyn kreivi, jonka mukaan kaupunki nimettiin 1873.',
           selite:
@@ -120950,7 +120950,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Kap Palmas',
       johdanto:
-        'Kap Palmas on Liberian kaakkoiskärjen kalliopilkka, jonka isoisä näki vuonna 1873 jo osana Liberiaa – vain kuusitoista vuotta aiemmin niemi oli ollut oman pienen tasavallan, Marylandin, pääkaupunki.',
+        'Kap Palmas on Liberian kaakkoiskärjen kalliopilkka, joka oli isoisän lähtövuonna 1873 jo osa Liberiaa – vain kuusitoista vuotta aiemmin niemi oli ollut oman pienen tasavallan, Marylandin, pääkaupunki.',
       ennenNyt: [
         {
           tiedosto: 'HEARD(1898) 50 Church of Harper, Cape Palmas.jpg',
@@ -122640,7 +122640,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Mongo ma Ndemi ja Victorian synty',
           teksti:
-            'Alkuperäisasukkaat duala kutsuivat tulivuorta nimellä Mongo ma Ndemi, ”Suuruuden vuori”. Vuonna 1858 brittiläinen lähetyssaarnaaja Alfred Saker perusti vuoren juurelle, Ambas-lahden rannalle, siirtokunnan nimeltä Victoria: turvapaikan muun muassa vapautetuille orjille sen jälkeen, kun Espanja oli karkottanut protestanttiset lähetystyöntekijät naapurisaarelta Fernando Pósta. Kun isoisä 1873 matkallaan saapui seudulle, Victoria oli vasta 15 vuoden ikäinen nuori satamakaupunki tulivuoren kupeessa.',
+            'Alkuperäisasukkaat duala kutsuivat tulivuorta nimellä Mongo ma Ndemi, ”Suuruuden vuori”. Vuonna 1858 brittiläinen lähetyssaarnaaja Alfred Saker perusti vuoren juurelle, Ambas-lahden rannalle, siirtokunnan nimeltä Victoria: turvapaikan muun muassa vapautetuille orjille sen jälkeen, kun Espanja oli karkottanut protestanttiset lähetystyöntekijät naapurisaarelta Fernando Pósta. Isoisän lähtövuonna 1873 Victoria oli vasta 15 vuoden ikäinen nuori satamakaupunki tulivuoren kupeessa.',
           tiedosto: 'Down Beach Limbe vue aerienne - Ndongere - Sud-Ouest - Cameroun.jpg',
           lyhyt: 'Ilmakuva Limbén rannikkokaupungista ja kalastajavenelaiturista.',
           selite:
@@ -122662,7 +122662,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Elävä tulivuori',
           teksti:
-            'Kamerunvuori on tilavuudeltaan suurin tulivuori koko Saharan eteläpuolisessa Afrikassa, ja se purkautuu keskimäärin 10–20 vuoden välein. Isoisän omana aikana vuori oli erityisen levoton: purkauksia tallennettiin vuosina 1865, 1866, 1868 ja 1871 – siis vain kaksi vuotta ennen isoisän 1873 matkaa. Vuoden 1909 purkaus pelotti myöhemmin jopa Saksan siirtomaahallinnon hetkeksi pois Bueasta Doualaan, ja vuoden 1999 purkauksessa laavavirta pysähtyi vain 200 metrin päähän merestä.',
+            'Kamerunvuori on tilavuudeltaan suurin tulivuori koko Saharan eteläpuolisessa Afrikassa, ja se purkautuu keskimäärin 10–20 vuoden välein. Isoisän omana aikana vuori oli erityisen levoton: purkauksia tallennettiin vuosina 1865, 1866, 1868 ja 1871 – siis vain kaksi vuotta ennen isoisän lähtöä 1873. Vuoden 1909 purkaus pelotti myöhemmin jopa Saksan siirtomaahallinnon hetkeksi pois Bueasta Doualaan, ja vuoden 1999 purkauksessa laavavirta pysähtyi vain 200 metrin päähän merestä.',
           tiedosto: 'Lava Flow from Mt Cameroon 1999 eruption (21562945615).jpg',
           lyhyt: 'Mustaa, jähmettynyttä laavakenttää vuoden 1999 purkauksesta.',
           selite:
@@ -122932,7 +122932,7 @@ export const KULTTUURI_KATEGORIAT = {
               otsikko: 'Ranskalaisen taiteilijan tulkinta paimentolaiselämästä',
               tiedosto: 'Paul-élie dubois, pastorale a hoggar, 1947.jpg',
               lyhyt: 'Paul-Élie Dubois’n maalaus (1947) tulkitsee Ahaggarin paimentolaiselämää ulkopuolisen katseesta.',
-              selite: 'Maalaus on 1900-luvun puolivälin ranskalaisen taiteilijan näkemys tuaregipaimentolaisista, ei isoisän 1873 ajan kuva eikä paikallinen itsekuvaus.',
+              selite: 'Maalaus on 1900-luvun puolivälin ranskalaisen taiteilijan näkemys tuaregipaimentolaisista, ei isoisän ajan kuva eikä paikallinen itsekuvaus.',
               lahde: 'Paul-Élie Dubois (maalaus), Francesco Bini (valokuva), Musée des Années 30, Wikimedia Commons (CC BY-SA 4.0)',
             },
           ],
@@ -123412,7 +123412,7 @@ export const KULTTUURI_KATEGORIAT = {
         vaihtoehdot: ['1836', '1869', '1878', '1898'],
         oikea: 2,
         fakta:
-          'Portugali kielsi orjakaupan lailla jo 1836, mutta orjuus itsessään päättyi sen Afrikan-siirtomaissa vasta 1878 – Mosambikin saarella se oli yhä arkea isoisän vierailun aikaan 1873.',
+          'Portugali kielsi orjakaupan lailla jo 1836, mutta orjuus itsessään päättyi sen Afrikan-siirtomaissa vasta 1878 – Mosambikin saarella se oli yhä arkea isoisän lähtövuonna 1873.',
       },
       nostot: [
         {
@@ -123468,7 +123468,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Darfur',
       johdanto:
-        'Kun isoisä matkusti maailmalla 1873, Darfurin sulttaanikunta Länsi-Sudanissa eli viimeisiä itsenäisiä kuukausiaan: jo seuraavana vuonna egyptiläinen kauppias-sotapäällikkö kaatoi Keira-suvun vuosisataisen Fur-valtakunnan.',
+        'Vuonna 1873, kun isoisä lähti matkaan, Darfurin sulttaanikunta Länsi-Sudanissa eli viimeisiä itsenäisiä kuukausiaan: jo seuraavana vuonna egyptiläinen kauppias-sotapäällikkö kaatoi Keira-suvun vuosisataisen Fur-valtakunnan.',
       ennenNyt: [
         {
           tiedosto: 'Photo Dwelling in the Darfur region 1958 - Touring Club Italiano BBT 072.jpg',
@@ -123817,7 +123817,7 @@ export const KULTTUURI_KATEGORIAT = {
       ],
       nostot: [
         { otsikko: 'Mantereen itäisin kärki',
-          teksti: 'Ras Hafun on sirpinmuotoinen niemi, joka työntyy Guardafui-salmeen Somalian koillisosassa Barin alueella. Se on koko Afrikan mantereen itäisin kohta. Niemi liittyy mantereeseen noin kaksikymmentä kilometriä pitkän ja vain yhdestä kolmeen kilometriä leveän hiekkakannaksen kautta lähellä Foarin kylää. Kalastajakylä sijaitsee itse niemellä, parin kilometrin päässä kannaksesta. Ilmakuvasta paikka näyttää ohuelta, mereen työntyvältä sormelta kahden vedenalueen välissä – juuri tällaista muotoa isoisän kartatkin yrittivät vuonna 1873 tavoittaa.',
+          teksti: 'Ras Hafun on sirpinmuotoinen niemi, joka työntyy Guardafui-salmeen Somalian koillisosassa Barin alueella. Se on koko Afrikan mantereen itäisin kohta. Niemi liittyy mantereeseen noin kaksikymmentä kilometriä pitkän ja vain yhdestä kolmeen kilometriä leveän hiekkakannaksen kautta lähellä Foarin kylää. Kalastajakylä sijaitsee itse niemellä, parin kilometrin päässä kannaksesta. Ilmakuvasta paikka näyttää ohuelta, mereen työntyvältä sormelta kahden vedenalueen välissä – juuri tällaista muotoa isoisän kartatkin yrittivät tavoittaa.',
           tiedosto: 'ISS-57 Kenya and Somalia, Indian Ocean coastline.jpg',
           lyhyt: 'Ras Hafun on koko Afrikan mantereen itäisin kohta.',
           selite: 'Avaruusasemalta otettu kuva näyttää kapean, tummansävyisen niemekkeen työntyvän siniseen mereen paksujen pilvijonojen keskellä; taustalla erottuu maapallon kaareutuva ilmakehä.',
@@ -123918,7 +123918,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Linnake Cépéroun kukkulalla',
           teksti:
-            'Ranskalaiset kauppiaat pystyttivät linnoituksen alkuperäiskansan päällikön, Cépéroun, mukaan nimetylle kukkulalle vuonna 1643, ja sen juurelle kasvoi Cayennen kaupunki. Paikka vaihtoi omistajaa yhä uudelleen: Alankomaiden Länsi-Intian kauppakomppania valtasi sen 1658, Ranska palautti otteensa 1664, Englanti pyyhkäisi ohi 1667 ja Portugalikin miehitti kaupungin vuosina 1809–1815. Vasta 1600-luvun lopulla Ranska vakiinnutti asemansa pysyvästi, ja kaupunki sai virallisen Cayenne-nimensä vasta 1777. Isoisän saapuessa 1873 kukkulan linnoitus oli jo lähes kaksisataavuotias muistomerkki lukuisista vallanvaihdoista.',
+            'Ranskalaiset kauppiaat pystyttivät linnoituksen alkuperäiskansan päällikön, Cépéroun, mukaan nimetylle kukkulalle vuonna 1643, ja sen juurelle kasvoi Cayennen kaupunki. Paikka vaihtoi omistajaa yhä uudelleen: Alankomaiden Länsi-Intian kauppakomppania valtasi sen 1658, Ranska palautti otteensa 1664, Englanti pyyhkäisi ohi 1667 ja Portugalikin miehitti kaupungin vuosina 1809–1815. Vasta 1600-luvun lopulla Ranska vakiinnutti asemansa pysyvästi, ja kaupunki sai virallisen Cayenne-nimensä vasta 1777. Isoisän lähtövuonna 1873 kukkulan linnoitus oli jo lähes kaksisataavuotias muistomerkki lukuisista vallanvaihdoista.',
           tiedosto: 'Fort Cépérou 01.JPG',
           lyhyt: 'Cépéroun kukkulan linnoitusraunio, jonka juurelle Cayennen kaupunki kasvoi 1600-luvulla.',
           selite:
@@ -123929,7 +123929,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Kivi- ja tiilikatedraali',
           teksti:
-            'Cayennen vanha Saint-Nicolas-kirkko käytiin ahtaaksi, ja pappi Nicolas Guiller sekä siirtokunnan hallintomies Pierre Bernard Milius päättivät 1823 rakentaa tilalle uuden kirkon. Peruskivi muurattiin 9. elokuuta 1823, ja rakennustyöt kestivät aina vuoteen 1833 asti kivestä ja tiilestä. Kirkko vihittiin käyttöön 1861, mutta se toimi tavallisena seurakuntakirkkona vielä vuosikymmeniä ennen kuin siitä tuli virallisesti katedraali 1934. Isoisän vieraillessa kaupungissa 1873 kivi- ja tiilirakennus oli jo neljäkymmentä vuotta vanha ja koko siirtokunnan suurin kirkkorakennus.',
+            'Cayennen vanha Saint-Nicolas-kirkko käytiin ahtaaksi, ja pappi Nicolas Guiller sekä siirtokunnan hallintomies Pierre Bernard Milius päättivät 1823 rakentaa tilalle uuden kirkon. Peruskivi muurattiin 9. elokuuta 1823, ja rakennustyöt kestivät aina vuoteen 1833 asti kivestä ja tiilestä. Kirkko vihittiin käyttöön 1861, mutta se toimi tavallisena seurakuntakirkkona vielä vuosikymmeniä ennen kuin siitä tuli virallisesti katedraali 1934. Isoisän lähtövuonna 1873 kivi- ja tiilirakennus oli jo neljäkymmentä vuotta vanha ja koko siirtokunnan suurin kirkkorakennus.',
           tiedosto: 'Cathédrale Saint-Sauveur de Cayenne 01.JPG',
           lyhyt: 'Cayennen katedraalin sisätila kaarikattoineen ja värillisine lasimaalauksineen.',
           selite:
@@ -123973,7 +123973,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Kaupunki meren, joen ja metsän välissä',
           teksti:
-            'Cayennen ilmasto on trooppinen monsuuni-ilmasto: sadetta kertyy vuodessa keskimäärin noin 3500 millimetriä, ja kuiva kausi elo–lokakuussa on lyhyt poikkeus muuten sateisesta vuodesta. Kaupunki on rakennettu Cayenne-joen suistoon entiselle saarelle, ja meri, joki ja sademetsä puristavat sitä joka suunnalta. Isoisän 1873 saapuessa laivalla kaupunki näyttäytyi ensin kosteana usvana ja vasta sitten kattojen ja tornien siluettina rannikolla — näky, joka toistui lähes samanlaisena vielä vuosikymmeniä myöhemmin ilmakuvissa.',
+            'Cayennen ilmasto on trooppinen monsuuni-ilmasto: sadetta kertyy vuodessa keskimäärin noin 3500 millimetriä, ja kuiva kausi elo–lokakuussa on lyhyt poikkeus muuten sateisesta vuodesta. Kaupunki on rakennettu Cayenne-joen suistoon entiselle saarelle, ja meri, joki ja sademetsä puristavat sitä joka suunnalta. Isoisän saapuessa laivalla kaupunki näyttäytyi ensin kosteana usvana ja vasta sitten kattojen ja tornien siluettina rannikolla — näky, joka toistui lähes samanlaisena vielä vuosikymmeniä myöhemmin ilmakuvissa.',
           tiedosto: 'Cayenne town (8331178717).jpg',
           lyhyt: 'Ilmakuva Cayennen rannikkokaupungista sumuisessa, kosteassa ilmassa.',
           selite:
@@ -124193,7 +124193,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Portti joen rannalla',
           teksti:
-            "Vuonna 1858 avattiin Maroni-joen rannalle Saint-Laurent-du-Maronin kuljetusleiri, josta tuli koko rangaistussiirtolajärjestelmän keskus. Kaikki Ranskasta laivalla saapuneet vangit tuotiin ensin tähän leiriin, jossa heidät lajiteltiin ja jaettiin edelleen eri työleireille tai ankarampaan vankeuteen, kuten Îles du Salut'n saarille. Leirillä oli yli kymmenen rakennusta: selliosastoja pihan ympärillä, sairaala, keittiöt, pesula ja jopa kirjasto. Isoisän matkan aikaan 1873 leiri oli toiminut jo viisitoista vuotta ja käsitellyt tuhansia vankeja, jotka kaikki kulkivat saman portin kautta joelta sisään.",
+            "Vuonna 1858 avattiin Maroni-joen rannalle Saint-Laurent-du-Maronin kuljetusleiri, josta tuli koko rangaistussiirtolajärjestelmän keskus. Kaikki Ranskasta laivalla saapuneet vangit tuotiin ensin tähän leiriin, jossa heidät lajiteltiin ja jaettiin edelleen eri työleireille tai ankarampaan vankeuteen, kuten Îles du Salut'n saarille. Leirillä oli yli kymmenen rakennusta: selliosastoja pihan ympärillä, sairaala, keittiöt, pesula ja jopa kirjasto. Isoisän lähtövuonna 1873 leiri oli toiminut jo viisitoista vuotta ja käsitellyt tuhansia vankeja, jotka kaikki kulkivat saman portin kautta joelta sisään.",
           tiedosto: 'Camp de la Transportation, Saint-Laurent-du-Maroni, French Guiana 001.jpg',
           lyhyt: 'Valkoinen vartiokoju Saint-Laurent-du-Maronin kuljetusleirin portilla joen rannalla.',
           selite:
@@ -124654,7 +124654,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Bakerin kausi päättyy, Gordon jatkaa',
           teksti:
-            'Bakerin nelivuotinen kausi Ekvatorian kenraalikuvernöörinä päättyi elokuussa 1873 — juuri samana vuonna, kun isoisä kirjoitti matkapäiväkirjaansa. Hän palasi Kairoon jättäen työnsä jatkajaksi eversti Charles George Gordonin, joka omaksui saman kaksoistehtävän: hallinnon vakiinnuttamisen ja orjakaupan kitkemisen. Bahr el Ghazalin sisäosissa todellista valtaa piti norsunluu- ja orjakauppias, jonka linnoitetut zariba-kauppa-asemat hallitsivat aluetta niin tehokkaasti, että khediivi tunnusti hänet virallisesti alueen kuvernööriksi samana vuonna 1873 — Egypti ei niinkään voittanut kauppiasruhtinaita kuin teki heistä virkamiehiä.',
+            'Bakerin nelivuotinen kausi Ekvatorian kenraalikuvernöörinä päättyi elokuussa 1873 — juuri samana vuonna, kun isoisä lähti matkaan. Hän palasi Kairoon jättäen työnsä jatkajaksi eversti Charles George Gordonin, joka omaksui saman kaksoistehtävän: hallinnon vakiinnuttamisen ja orjakaupan kitkemisen. Bahr el Ghazalin sisäosissa todellista valtaa piti norsunluu- ja orjakauppias, jonka linnoitetut zariba-kauppa-asemat hallitsivat aluetta niin tehokkaasti, että khediivi tunnusti hänet virallisesti alueen kuvernööriksi samana vuonna 1873 — Egypti ei niinkään voittanut kauppiasruhtinaita kuin teki heistä virkamiehiä.',
           tiedosto: 'General C. G. Gordon.jpg',
           lyhyt: 'Kenraali Charles Gordon, Bakerin seuraaja Ekvatorian kuvernöörinä.',
           selite:
@@ -124764,7 +124764,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Sepik',
       johdanto:
-        'Sepik on Uuden-Guinean pisin joki: yli tuhat kilometriä sademetsää ja hylättyjä jokimutkia. Isoisän 1873 matkassa kaikuu tuore huhu miehestä, joka asui rannikolla aseettomana jo kaksi vuotta aiemmin.',
+        'Sepik on Uuden-Guinean pisin joki: yli tuhat kilometriä sademetsää ja hylättyjä jokimutkia. Isoisän lähtövuonna 1873 kiersi tuore huhu miehestä, joka asui rannikolla aseettomana jo kaksi vuotta aiemmin.',
       ennenNyt: [
         {
           tiedosto: 'Ceremonieel huis (tambaran) in het Sepik-gebied op Australisch Nieuw-Guinea, KITLV 153233.tiff',
@@ -125165,7 +125165,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Helmiäinen ennen Broomea',
           teksti:
-            'Kauan ennen kuin kukaan kutsui tätä rannikkoa Broomeksi, alueen Yawuru-kansa keräsi matalikoilta helmiäissimpukoita ja kaiversi niiden kuorista rijejä, ockrilla värjättyjä koruja, jotka kulkivat kauppareittejä pitkin satojen, jopa yli tuhannen kilometrin päähän sisämaahan ja etelään asti. Kun isoisä matkusti maailmalla vuonna 1873, tätä paikkaa ei ollut vielä olemassa minään ”Broomena” – vain rantaviivaa, jota Yawuru oli asuttanut ja hoitanut sukupolvien ajan, ja helmiäissimpukka oli jo silloin rannikon arvokkainta ainesta.',
+            'Kauan ennen kuin kukaan kutsui tätä rannikkoa Broomeksi, alueen Yawuru-kansa keräsi matalikoilta helmiäissimpukoita ja kaiversi niiden kuorista rijejä, ockrilla värjättyjä koruja, jotka kulkivat kauppareittejä pitkin satojen, jopa yli tuhannen kilometrin päähän sisämaahan ja etelään asti. Vuonna 1873, kun isoisä lähti matkaan, tätä paikkaa ei ollut vielä olemassa minään ”Broomena” – vain rantaviivaa, jota Yawuru oli asuttanut ja hoitanut sukupolvien ajan, ja helmiäissimpukka oli jo silloin rannikon arvokkainta ainesta.',
           tiedosto: 'Riji.JPG',
           lyhyt: 'Yawuru-kansan kaivertama riji eli helmiäiskoru, ockrilla värjätty.',
           selite:
@@ -125231,7 +125231,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Kaapeli joka yhdisti mantereet',
           teksti:
-            'Vuonna 1889 merenalainen lennätinkaapeli laskettiin Broomesta noin 1 650 kilometrin päähän Banyuwangiin Jaavalle, ja siitä eteenpäin viesti kulki maayhteyksiä pitkin aina Lontooseen asti – matka, joka isoisän 1873 purjehtineelle laivalle olisi vienyt kuukausia, kutistui parissa tunnissa. Kaapelin rantautumispaikka länsipuolella sai nimen Cable Beach, ja siitä tuli myöhemmin 22 kilometrin pituinen valkohiekkainen ranta, joka on nykyään Broomen tunnetuin maamerkki ja suosittu kamelisafarien näyttämö auringonlaskun aikaan.',
+            'Vuonna 1889 merenalainen lennätinkaapeli laskettiin Broomesta noin 1 650 kilometrin päähän Banyuwangiin Jaavalle, ja siitä eteenpäin viesti kulki maayhteyksiä pitkin aina Lontooseen asti – matka, joka isoisän ajan purjelaivalle olisi vienyt kuukausia, kutistui parissa tunnissa. Kaapelin rantautumispaikka länsipuolella sai nimen Cable Beach, ja siitä tuli myöhemmin 22 kilometrin pituinen valkohiekkainen ranta, joka on nykyään Broomen tunnetuin maamerkki ja suosittu kamelisafarien näyttämö auringonlaskun aikaan.',
           tiedosto: 'Dusk at Cable Beach, Broome, WA, Australia 01.jpg',
           lyhyt: 'Cable Beach auringonlaskussa, nimetty vuoden 1889 lennätinkaapelin mukaan.',
           selite:
@@ -126564,7 +126564,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Neljä vuotta isoisän jälkeen: lanka halki tyhjyyden',
           teksti:
-            'Kun isoisä kirjoitti matkapäiväkirjaansa vuonna 1873, Nullarborin poikki ei kulkenut vielä yhtään pysyvää yhteyttä – vain Eyren 30 vuotta vanha, lähes unohdettu reitti oli tiedossa. Muutos tuli vasta 9. joulukuuta 1877, kun Adelaiden ja Perthin yhdistävä lennätinlinja valmistui kahden vuoden raadannan jälkeen. Linjalla oli kahdeksan toistoasemaa, joista suurin rakennettiin Euclaan: puinen asema, jossa työskenteli aluksi neljä lennätinvirkailijaa. Rakennus laajennettiin 1898 kivestä, mutta hiekkadyynit alkoivat 1890-luvulla peittää koko kylää, kun kaniiniparvet söivät dyynikasvillisuuden paljaaksi – tänään rauniot pilkistävät yhä hiekan alta.',
+            'Vuonna 1873, kun isoisä lähti matkaan, Nullarborin poikki ei kulkenut vielä yhtään pysyvää yhteyttä – vain Eyren 30 vuotta vanha, lähes unohdettu reitti oli tiedossa. Muutos tuli vasta 9. joulukuuta 1877, kun Adelaiden ja Perthin yhdistävä lennätinlinja valmistui kahden vuoden raadannan jälkeen. Linjalla oli kahdeksan toistoasemaa, joista suurin rakennettiin Euclaan: puinen asema, jossa työskenteli aluksi neljä lennätinvirkailijaa. Rakennus laajennettiin 1898 kivestä, mutta hiekkadyynit alkoivat 1890-luvulla peittää koko kylää, kun kaniiniparvet söivät dyynikasvillisuuden paljaaksi – tänään rauniot pilkistävät yhä hiekan alta.',
           tiedosto: 'Old Telegraph Station, Eucla SA. Main homestead slowly being buried by the sand dunes.jpg',
           lyhyt: 'Euclan lennätinaseman rauniot hiekkadyynien keskellä Nullarborin länsireunalla.',
           selite:
@@ -127302,7 +127302,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Filipeiasta Parahybaksi',
           teksti:
-            'Kaupungin nimi vaihtui historian saatossa moneen kertaan. Vuonna 1588 se sai nimekseen Filipeia de Nossa Senhora das Neves kunnianosoituksena Espanjan kuninkaalle Filip II:lle, joka hallitsi tuolloin unionissa myös Portugalia. Vuodesta 1599 alkaen kaupunkia kutsuttiin Parahyba do Norteksi joen mukaan, ja tämä nimi pysyi käytössä yli kolmen vuosisadan ajan – koko isoisän vuoden 1873 matkan yli ja pitkälle 1900-luvulle. Vasta syyskuussa 1930 kaupunki nimettiin uudelleen João Pessoaksi murhatun kuvernöörin muistoksi, kun hänen kuolemansa oli sytyttänyt saman vuoden vallankumouksen. Isoisän päiväkirjassa kaupunki esiintyy siis vielä nimellä Parahyba.',
+            'Kaupungin nimi vaihtui historian saatossa moneen kertaan. Vuonna 1588 se sai nimekseen Filipeia de Nossa Senhora das Neves kunnianosoituksena Espanjan kuninkaalle Filip II:lle, joka hallitsi tuolloin unionissa myös Portugalia. Vuodesta 1599 alkaen kaupunkia kutsuttiin Parahyba do Norteksi joen mukaan, ja tämä nimi pysyi käytössä yli kolmen vuosisadan ajan – koko isoisän matkan yli ja pitkälle 1900-luvulle. Vasta syyskuussa 1930 kaupunki nimettiin uudelleen João Pessoaksi murhatun kuvernöörin muistoksi, kun hänen kuolemansa oli sytyttänyt saman vuoden vallankumouksen. Isoisän päiväkirjassa kaupunki esiintyy siis vielä nimellä Parahyba.',
           tiedosto: 'Centro Histórico de João Pessoa - PB.JPG',
           lyhyt: 'João Pessoan historiallinen keskusta kohoaa Paraíban joen mutkan yllä.',
           selite:
@@ -128934,7 +128934,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Maracaju-vuoret - tasangon raja',
           teksti:
-            'Campo Granden länsipuolella kohoaa Serra de Maracaju, hiekkakivestä muodostunut ylänkö, joka jakaa nykyisen Mato Grosso do Sulin kahtia: idässä avautuu Cerrado-savanni, lännessä alkaa Pantanalin kosteikko. Jyrkät, punertavat kalliojyrkänteet nousevat tasaisen tasangon yllä satojen metrien korkeuteen, ja korkeimmat kohdat lähellä Aquidauanaa yltävät noin 750 metriin. Vuorijono tarjosi vuosisatoja seudun alkuperäiskansoille luonnollisen suoja-alueen, jonne muun muassa Terenat vetäytyivät myös Paraguayn sodan miehitysvuosina 1860-luvulla. Isoisän 1873 matkareitti olisi kulkenut tämän ylängön tuntumassa.',
+            'Campo Granden länsipuolella kohoaa Serra de Maracaju, hiekkakivestä muodostunut ylänkö, joka jakaa nykyisen Mato Grosso do Sulin kahtia: idässä avautuu Cerrado-savanni, lännessä alkaa Pantanalin kosteikko. Jyrkät, punertavat kalliojyrkänteet nousevat tasaisen tasangon yllä satojen metrien korkeuteen, ja korkeimmat kohdat lähellä Aquidauanaa yltävät noin 750 metriin. Vuorijono tarjosi vuosisatoja seudun alkuperäiskansoille luonnollisen suoja-alueen, jonne muun muassa Terenat vetäytyivät myös Paraguayn sodan miehitysvuosina 1860-luvulla. Isoisän matkareitti olisi kulkenut tämän ylängön tuntumassa.',
           tiedosto: 'Serra de Maracaju.jpg',
           lyhyt: 'Serra de Maracajun punertava kalliojyrkänne kohoaa vihreän tasangon yllä.',
           selite:
@@ -129732,7 +129732,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Isoisän aikaan vasta kartalle',
-          teksti: 'Vuonna 1850 brittiläisen HMS Portlandin luutnantti Parkin kiipesi suurin vaivoin saaren lähes pystysuoria rinteitä ylös eikä löytänyt etsimäänsä guanoa – vain kanervamaisia pensaita. Vuonna 1869 Chilen korvetti Chacabuco poimi saarelta ensimmäiset kasvinäytteet, jotka tutkija Rodulfo Amando Philippi tunnisti. Isoisän oman vuoden 1873 matkan tienoilla saari oli siis yhä käytännössä kartoittamaton täplä valtamerellä: vasta lokakuussa 1874 kapteeni Ramón Vidal Gormaz mittasi rannikon tarkasti kaappiveneellä Covadonga, ja ensimmäiset luotettavat kartat julkaistiin vuotta myöhemmin.',
+          teksti: 'Vuonna 1850 brittiläisen HMS Portlandin luutnantti Parkin kiipesi suurin vaivoin saaren lähes pystysuoria rinteitä ylös eikä löytänyt etsimäänsä guanoa – vain kanervamaisia pensaita. Vuonna 1869 Chilen korvetti Chacabuco poimi saarelta ensimmäiset kasvinäytteet, jotka tutkija Rodulfo Amando Philippi tunnisti. Isoisän lähtövuoden 1873 tienoilla saari oli siis yhä käytännössä kartoittamaton täplä valtamerellä: vasta lokakuussa 1874 kapteeni Ramón Vidal Gormaz mittasi rannikon tarkasti kaappiveneellä Covadonga, ja ensimmäiset luotettavat kartat julkaistiin vuotta myöhemmin.',
           tiedosto: 'Plano del grupo de las islas San Félix y San Ambrosio levantado por la Oficialidad de la Goleta Covadonga, al mando del Capitán de la Armada de Chile Ramón Vidal Gormaz, en 1874.png',
           lyhyt: 'Ensimmäinen luotettava kartta saarista syntyi vasta vuonna 1874.',
           selite: 'Käsin piirretty merikartta, joka näyttää sekä San Félixin että San Ambrosion samasta vuoden 1874 mittausmatkasta.',
@@ -129857,7 +129857,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: '1873: rantaviiva joka oli juuri muuttunut amerikkalaiseksi',
-          teksti: 'Isoisä matkusti maailmalla 1873, jolloin Beringinsalmen '
+          teksti: 'Isoisä lähti matkaan 1873, jolloin Beringinsalmen '
             + 'rannikko oli ollut Yhdysvaltain omistuksessa vasta kuusi '
             + 'vuotta. Ulkoministeri William H. Seward oli neuvotellut '
             + 'koko Alaskan ostosta Venäjältä 1867 hintaan 7,2 miljoonaa '
@@ -130900,7 +130900,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Isoisä käveli kullan yli tietämättään',
           tiedosto: 'Paddy Hannan by John McLeod.jpg',
-          teksti: 'Isoisä kulki näillä samoilla tasangoilla vuonna 1873 '
+          teksti: 'Isoisä kulki näillä samoilla tasangoilla '
             + 'tietämättä, että jalkojen alla lepäsi yksi maailman '
             + 'rikkaimmista kultasuonista — se löytyi vasta kaksikymmentä '
             + 'vuotta myöhemmin. Kesäkuussa 1893 kullankaivaja Paddy '
@@ -133052,8 +133052,8 @@ export const KULTTUURI_KATEGORIAT = {
             + 'kaupungin väliin: liberaali León halusi hallita, '
             + 'konservatiivinen Granada ei suostunut siihen. '
             + 'Rakennustyöt kestivät vuosia, ja pääkaupungin asema '
-            + 'vakiintui vasta 1850-luvun lopulla. Isoisän matkatessa '
-            + '1873 Managua oli siis vielä nuori hallintokaupunki, '
+            + 'vakiintui vasta 1850-luvun lopulla. Isoisän '
+            + 'lähtövuonna 1873 Managua oli siis vielä nuori hallintokaupunki, '
             + 'tuskin viisitoistavuotias pääkaupunkina — kalastajakylän '
             + 'maine ei ollut vielä haihtunut, ja järvi näkyi joka '
             + 'kadulta.',
@@ -133528,7 +133528,7 @@ export const KULTTUURI_KATEGORIAT = {
       nostot: [
         {
           otsikko: 'Kaupunki jonka Ranska perusti',
-          teksti: 'São Luís syntyi syyskuussa 1612, kun ranskalainen upseeri Daniel de la Touche, Sieur de la Ravardière, pystytti saarelle Fort Saint-Louis’n ja nimesi paikan kuningas Ludvig XIII:n mukaan. Ranskalaiset haaveilivat mantereen kokoisesta Ranskan Ekvaattorista, mutta unelma jäi lyhyeksi: portugalilaiset karkottivat heidät jo 1615, ja hollantilaiset hallitsivat kaupunkia vielä vuosina 1641–1644. Kun isoisä saapui satamaan 1873, hän astui ainoaan Brasilian osavaltion pääkaupunkiin, jonka Ranska on koskaan perustanut – kadunkulmien ranskalainen, hollantilainen ja portugalilainen kerrostuma näkyy yhä kivikaduilla ja vanhoissa kauppahuoneissa.',
+          teksti: 'São Luís syntyi syyskuussa 1612, kun ranskalainen upseeri Daniel de la Touche, Sieur de la Ravardière, pystytti saarelle Fort Saint-Louis’n ja nimesi paikan kuningas Ludvig XIII:n mukaan. Ranskalaiset haaveilivat mantereen kokoisesta Ranskan Ekvaattorista, mutta unelma jäi lyhyeksi: portugalilaiset karkottivat heidät jo 1615, ja hollantilaiset hallitsivat kaupunkia vielä vuosina 1641–1644. Kun isoisä saapui satamaan, hän astui ainoaan Brasilian osavaltion pääkaupunkiin, jonka Ranska on koskaan perustanut – kadunkulmien ranskalainen, hollantilainen ja portugalilainen kerrostuma näkyy yhä kivikaduilla ja vanhoissa kauppahuoneissa.',
           tiedosto: 'Old town in São Luís, Maranhão, Brazil 01.jpg',
           lyhyt: 'Kivetty kuja nousee portaina São Luísin siirtomaa-ajan vanhassa kaupungissa.',
           selite: 'Kuva on otettu vanhan kaupungin kivikadulta, jonka reunoilla siirtomaa-ajan talot kohoavat parvekkeineen ja kaari-ikkunoineen; kadun päässä portaat nousevat kohti ylempää katutasoa.',
@@ -134280,7 +134280,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'kaupunki',
       nimi: 'Nouméa',
       johdanto:
-        'Nouméa syntyi rangaistussiirtolana Uuden-Kaledonian niemelle 1854, ja isoisän matkan aikaan 1873 kaupunki eli vankityön, kommunardien ja vasta löydetyn nikkelin murroksessa. Sivut kertovat sen ensimmäiset vuosikymmenet.',
+        'Nouméa syntyi rangaistussiirtolana Uuden-Kaledonian niemelle 1854, ja isoisän lähtövuonna 1873 kaupunki eli vankityön, kommunardien ja vasta löydetyn nikkelin murroksessa. Sivut kertovat sen ensimmäiset vuosikymmenet.',
       nostot: [
         {
           otsikko: 'Port-de-France niemen kärjessä',
@@ -134305,7 +134305,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Vankityö rakensi kaupungin',
           teksti:
-            'Toukokuussa 1864 ensimmäiset raskaisiin töihin tuomitut miehet astuivat maihin nelikuisen merimatkan jälkeen. Seuraavien vuosikymmenten aikana Ranska kuljetti Uuteen-Kaledoniaan lähes 22 000 vankia, ja heidän pakkotyönsä muovasi Nouméan katukuvaa: kukkuloita tasoitettiin, teitä louhittiin ja rakennuksia nostettiin palkatta. Vangit majoitettiin erillään kaupungista Île Noun saarelle, mutta heidät soudettiin päivittäin työmaille. Isoisän matkan aikaan 1873 vankisiirtola oli täydessä käynnissä; se lakkautettiin vasta 1900-luvun alkupuolella, ja monet entiset vangit jäivät saarelle vapaina siirtolaisina.',
+            'Toukokuussa 1864 ensimmäiset raskaisiin töihin tuomitut miehet astuivat maihin nelikuisen merimatkan jälkeen. Seuraavien vuosikymmenten aikana Ranska kuljetti Uuteen-Kaledoniaan lähes 22 000 vankia, ja heidän pakkotyönsä muovasi Nouméan katukuvaa: kukkuloita tasoitettiin, teitä louhittiin ja rakennuksia nostettiin palkatta. Vangit majoitettiin erillään kaupungista Île Noun saarelle, mutta heidät soudettiin päivittäin työmaille. Isoisän lähtövuonna 1873 vankisiirtola oli täydessä käynnissä; se lakkautettiin vasta 1900-luvun alkupuolella, ja monet entiset vangit jäivät saarelle vapaina siirtolaisina.',
           tiedosto:
             'Les bagnards sur un chantier de la ville de Noumea, arasement de la butte Conneau.jpg',
           lyhyt: 'Vangit tasoittavat kukkulaa Nouméan rakennustyömaalla.',
@@ -134674,7 +134674,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Melipullista Puerto Montiksi',
           teksti:
-            'Puerto Montt perustettiin virallisesti 12. helmikuuta 1853, kun siirtolaisasiamies Vicente Pérez Rosales valitsi paikan Reloncavín selän rannalta hallituksen Etelä-Chilen asutusohjelmaa varten. Alue tunnettiin mapudungun-kielisellä nimellä Melipulli, ”neljä kukkulaa”, ja metsää oli raivattu tontille jo edellisenä syksynä. Uusi kaupunki sai nimensä presidentti Manuel Monttilta, joka käynnisti saksalaisten siirtolaisten muuton Llanquihuen järven seudulle 1850-luvulla. Kun isoisä kulki tällä rannikolla vuonna 1873, kaupunki oli vasta parikymppinen nuori satama - silti jo Patagonian porttina tunnettu.',
+            'Puerto Montt perustettiin virallisesti 12. helmikuuta 1853, kun siirtolaisasiamies Vicente Pérez Rosales valitsi paikan Reloncavín selän rannalta hallituksen Etelä-Chilen asutusohjelmaa varten. Alue tunnettiin mapudungun-kielisellä nimellä Melipulli, ”neljä kukkulaa”, ja metsää oli raivattu tontille jo edellisenä syksynä. Uusi kaupunki sai nimensä presidentti Manuel Monttilta, joka käynnisti saksalaisten siirtolaisten muuton Llanquihuen järven seudulle 1850-luvulla. Vuonna 1873, kun isoisä lähti matkaan, kaupunki oli vasta parikymppinen nuori satama - silti jo Patagonian porttina tunnettu.',
           tiedosto: 'Chile - Puerto Montt - Panorama.jpg',
           lyhyt: 'Puerto Montt kohoaa mäeltä rantaan, Reloncavín selkä taustalla.',
           selite:
@@ -136365,7 +136365,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Kolmen maan raja ja kartta joka puuttui',
           teksti:
-            'Kun isoisä matkusti vuonna 1873, Iguazún seutu oli eurooppalaisille kartoille lähes tyhjä läiskä – tiheä viidakko ja sen putoukset tunnettiin lähinnä huhupuheina. Espanja ja Portugali olivat kiistelleet samasta rajaseudusta jo 1700-luvun lopulla, ja kiista periytyi Argentiinalle ja Brasilialle: kumpikin vaati samaa, noin 30 000 neliökilometrin Misiones-aluetta putousten ympäriltä. Vasta 1881 hallitukset alkoivat neuvotella rajasta virallisesti, ja kysymys ratkesi 1895, kun presidentti Grover Cleveland toimi välimiehenä ja määräsi rajan kahta jokea pitkin. Nykyään kolmen maan rajat kohtaavat lähellä putouksia, jokien yhtymäkohdassa.',
+            'Vuonna 1873, kun isoisä lähti matkaan, Iguazún seutu oli eurooppalaisille kartoille lähes tyhjä läiskä – tiheä viidakko ja sen putoukset tunnettiin lähinnä huhupuheina. Espanja ja Portugali olivat kiistelleet samasta rajaseudusta jo 1700-luvun lopulla, ja kiista periytyi Argentiinalle ja Brasilialle: kumpikin vaati samaa, noin 30 000 neliökilometrin Misiones-aluetta putousten ympäriltä. Vasta 1881 hallitukset alkoivat neuvotella rajasta virallisesti, ja kysymys ratkesi 1895, kun presidentti Grover Cleveland toimi välimiehenä ja määräsi rajan kahta jokea pitkin. Nykyään kolmen maan rajat kohtaavat lähellä putouksia, jokien yhtymäkohdassa.',
           tiedosto: 'Triple frontera Argentina, Brasil y Paraguay.jpg',
           lyhyt: 'Näköala paikkaan, jossa Argentiinan, Brasilian ja Paraguayn rajat kohtaavat jokien yhtymässä.',
           selite:
@@ -136772,7 +136772,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Isoisän ajan höyrylaiva vuorten yli',
           teksti:
-            'Kun isoisä matkusti Etelä-Amerikassa 1873, Titicaca-järvellä purjehti jo höyrylaiva, jonka matka sinne oli yhtä käänteinen kuin merten takaa. Yavari tilattiin Lontoosta 1861 ja rakennettiin Thames Ironworksin telakalla osina, jotka piti pystyä kantamaan muulin selässä Andien yli – kumpikin sisarusalus purettiin yhteensä 2 766 kappaleeksi. Rautatie kuljetti osat rannikolta sisämaahan, mutta loppumatka Punoon kesti muulien selässä vuosia, ja alkuperäinen urakoitsija jätti työn kesken. Kuljetus jatkui 1868, rungon ensimmäiset levyt niitattiin paikalleen 1869, ja Yavari laskettiin vesille vasta 1870 – kolme vuotta ennen isoisän matkaa.',
+            'Vuonna 1873, kun isoisä lähti matkaan, Titicaca-järvellä purjehti jo höyrylaiva, jonka matka sinne oli yhtä käänteinen kuin merten takaa. Yavari tilattiin Lontoosta 1861 ja rakennettiin Thames Ironworksin telakalla osina, jotka piti pystyä kantamaan muulin selässä Andien yli – kumpikin sisarusalus purettiin yhteensä 2 766 kappaleeksi. Rautatie kuljetti osat rannikolta sisämaahan, mutta loppumatka Punoon kesti muulien selässä vuosia, ja alkuperäinen urakoitsija jätti työn kesken. Kuljetus jatkui 1868, rungon ensimmäiset levyt niitattiin paikalleen 1869, ja Yavari laskettiin vesille vasta 1870 – kolme vuotta ennen isoisän matkaa.',
           tiedosto: 'SS Yavari in Puno, 2002.jpg',
           lyhyt: 'Höyrylaiva Yavari Punon satamassa vuonna 2002.',
           selite:
@@ -138980,7 +138980,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Kivikadut jotka rakennuskielto pelasti',
           teksti:
-            'Presidentti Getúlio Vargas julisti Ouro Preton heinäkuussa 1933 kansallismuistomerkiksi – ensimmäisenä kaupunkina koko Brasiliassa. Päätös suojeli kaupungin jyrkkiä mukulakivikatuja ja siirtomaa-ajan taloja purkamiselta ja ”modernisoinnilta” juuri kun monet muut Brasilian kaupungit revittiin uusiksi. Vuonna 1980 Unesco lisäsi Ouro Preton maailmanperintöluetteloon ensimmäisenä brasilialaisena kohteena. Nykyään kaduilla kulkiessa näkyy sama kaupunkikuva, jonka isoisäkin näki 1873: talot nojaavat toisiinsa jyrkillä rinteillä, ja jokainen mutka paljastaa uuden kirkontornin.',
+            'Presidentti Getúlio Vargas julisti Ouro Preton heinäkuussa 1933 kansallismuistomerkiksi – ensimmäisenä kaupunkina koko Brasiliassa. Päätös suojeli kaupungin jyrkkiä mukulakivikatuja ja siirtomaa-ajan taloja purkamiselta ja ”modernisoinnilta” juuri kun monet muut Brasilian kaupungit revittiin uusiksi. Vuonna 1980 Unesco lisäsi Ouro Preton maailmanperintöluetteloon ensimmäisenä brasilialaisena kohteena. Nykyään kaduilla kulkiessa näkyy sama kaupunkikuva, jonka isoisäkin näki: talot nojaavat toisiinsa jyrkillä rinteillä, ja jokainen mutka paljastaa uuden kirkontornin.',
           tiedosto: 'Vertiginous Streets in Ouro Preto - Minas Gerais - Brazil.jpg',
           lyhyt: 'Jyrkkä mukulakivikatu laskee Ouro Preton siirtomaa-ajan talojen välistä.',
           selite:
@@ -139912,7 +139912,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Kaupunki, jota isoisä ei koskaan nähnyt',
           teksti:
-            'Machu Picchu kohosi vuoristonharjanteelle 1400-luvun puolivälissä, todennäköisesti keisari Pachacutecin käskystä Urubamban laakson valloituksen jälkeen: kausiluonteinen maatila, ei pysyvä pääkaupunki. Espanjalaisten kukistaessa inkavallan 1500-luvulla kaupunki autioitui, tutkijoiden mukaan mahdollisesti tautien ja vallan romahduksen vuoksi. Kun isoisä kirjoitti matkapäiväkirjaansa 1873, Machu Picchu oli yhä täysin tuntematon ulkomaailmalle: vain muutama lähilaakson perhe tiesi raunioista. Hiram Bingham toi paikan maailman tietoisuuteen vasta 1911 – isoisä ei siis koskaan voinut käydä täällä, koska paikka ei vielä ollut kenenkään ulkopuolisen kartalla.',
+            'Machu Picchu kohosi vuoristonharjanteelle 1400-luvun puolivälissä, todennäköisesti keisari Pachacutecin käskystä Urubamban laakson valloituksen jälkeen: kausiluonteinen maatila, ei pysyvä pääkaupunki. Espanjalaisten kukistaessa inkavallan 1500-luvulla kaupunki autioitui, tutkijoiden mukaan mahdollisesti tautien ja vallan romahduksen vuoksi. Vuonna 1873, kun isoisä lähti matkaan, Machu Picchu oli yhä täysin tuntematon ulkomaailmalle: vain muutama lähilaakson perhe tiesi raunioista. Hiram Bingham toi paikan maailman tietoisuuteen vasta 1911 – isoisä ei siis koskaan voinut käydä täällä, koska paikka ei vielä ollut kenenkään ulkopuolisen kartalla.',
           tiedosto: 'Partial view of Machu Picchu in 1911.jpg',
           lyhyt: 'Machu Picchu kasvillisuuden peittämänä heinäkuussa 1911, ennen raivaustöitä.',
           selite:
@@ -140304,7 +140304,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Saari joka irtosi mantereista',
           teksti:
-            'Madagaskar on lähes 1600 kilometriä pitkä ja pinta-alaltaan suurempi kuin Ranska. Se erosi ensin Afrikasta, myöhemmin Intian mantereesta – niin kauan sitten, että suurin osa saaren kasveista ja eläimistä on kehittynyt omaa tietään eikä löydy mistään muualta. Kun isoisä saapui saarelle vuonna 1873, hän astui kuningaskuntaan, jota eurooppalaiset kartat tunsivat vielä huonosti: keskiylängön Merina-kuningaskunta hallitsi pääkaupungistaan Antananarivosta, ja saaren rannikoilla asui kymmeniä muita kansoja omine hallitsijoineen ja tapoineen.',
+            'Madagaskar on lähes 1600 kilometriä pitkä ja pinta-alaltaan suurempi kuin Ranska. Se erosi ensin Afrikasta, myöhemmin Intian mantereesta – niin kauan sitten, että suurin osa saaren kasveista ja eläimistä on kehittynyt omaa tietään eikä löydy mistään muualta. Kun isoisä saapui saarelle, hän astui kuningaskuntaan, jota eurooppalaiset kartat tunsivat vielä huonosti: keskiylängön Merina-kuningaskunta hallitsi pääkaupungistaan Antananarivosta, ja saaren rannikoilla asui kymmeniä muita kansoja omine hallitsijoineen ja tapoineen.',
           tiedosto: 'Tsingy de Bemaraha Strict Nature Reserve.jpg',
           lyhyt: 'Bemarahan tsingy-kalkkikivimuodostuma läntisellä Madagaskarilla.',
           selite:
@@ -140335,7 +140335,7 @@ export const KULTTUURI_KATEGORIAT = {
         {
           otsikko: 'Hopeapalatsi ja pääministerin valta',
           teksti:
-            'Todellinen valta oli 1870-luvun Madagaskarilla pääministerillä, ei kuningattarella. Rainilaiarivony johti hallitusta 31 vuoden ajan ja piti asemansa naimalla peräkkäin kolme hallitsevaa kuningatarta – ensin Rasoherinan, sitten Ranavalona II:n. Hän uudisti maata: pakollinen kouluopetus, englantilaiseen malliin nojaava lakikirja, uudistettu armeija ja oikeuslaitos. Vuonna 1873, samana vuonna kun isoisä matkusti saarella, hän tilasi itselleen Rova-kukkulan alarinteeseen upean Andafiavaratra-palatsin, jota englantilainen arkkitehti William Pool suunnitteli.',
+            'Todellinen valta oli 1870-luvun Madagaskarilla pääministerillä, ei kuningattarella. Rainilaiarivony johti hallitusta 31 vuoden ajan ja piti asemansa naimalla peräkkäin kolme hallitsevaa kuningatarta – ensin Rasoherinan, sitten Ranavalona II:n. Hän uudisti maata: pakollinen kouluopetus, englantilaiseen malliin nojaava lakikirja, uudistettu armeija ja oikeuslaitos. Vuonna 1873, samana vuonna kun isoisä lähti matkaan, hän tilasi itselleen Rova-kukkulan alarinteeseen upean Andafiavaratra-palatsin, jota englantilainen arkkitehti William Pool suunnitteli.',
           tiedosto: 'Andafiavaratra Palace Antananarivo2 2019-10-02 .jpg',
           lyhyt: 'Andafiavaratra, pääministeri Rainilaiarivonyn palatsi vuodelta 1873.',
           selite:
@@ -140717,11 +140717,11 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Sahara',
-      johdanto: 'Sahara on maailman suurin kuuma aavikko, lähes Yhdysvaltain kokoinen hiekka- ja kivikkomeri. Isoisän 1873 päiväkirjassa se on rajaton autius, jonka halki tutkimusmatkailijat etenivät karavaanireittejä pitkin.',
+      johdanto: 'Sahara on maailman suurin kuuma aavikko, lähes Yhdysvaltain kokoinen hiekka- ja kivikkomeri. Isoisän päiväkirjassa se on rajaton autius, jonka halki tutkimusmatkailijat etenivät karavaanireittejä pitkin.',
       nostot: [
         {
           otsikko: 'Maailman suurin kuuma aavikko',
-          teksti: 'Sahara peittää yli 9 miljoonaa neliökilometriä Pohjois-Afrikkaa – alueen kokoinen soisi koko Yhdysvallat. Se on maailman suurin kuuma aavikko, vain Etelämanner ja arktiset seudut ovat sitä laajempia kylminä autiomaina. Yleisestä mielikuvasta poiketen suurin osa Saharasta ei ole hiekkadyynejä vaan kivistä hamada-tasankoa ja paljasta kalliota; hiekkamerten eli ergien osuus koko pinta-alasta on vain murto-osa. Isoisän matkapäiväkirjassa vuodelta 1873 aavikko kuvataan äärettömänä tyhjyytenä, mutta sen halki kulki tuolloinkin vuosisataisia karavaanireittejä kaupungista toiseen.',
+          teksti: 'Sahara peittää yli 9 miljoonaa neliökilometriä Pohjois-Afrikkaa – alueen kokoinen soisi koko Yhdysvallat. Se on maailman suurin kuuma aavikko, vain Etelämanner ja arktiset seudut ovat sitä laajempia kylminä autiomaina. Yleisestä mielikuvasta poiketen suurin osa Saharasta ei ole hiekkadyynejä vaan kivistä hamada-tasankoa ja paljasta kalliota; hiekkamerten eli ergien osuus koko pinta-alasta on vain murto-osa. Isoisän matkapäiväkirjassa aavikko kuvataan äärettömänä tyhjyytenä, mutta sen halki kulki tuolloinkin vuosisataisia karavaanireittejä kaupungista toiseen.',
           tiedosto: 'Sahara satellite hires.jpg',
           lyhyt: 'Sahara avaruudesta kuvattuna ulottuu horisontista toiseen.',
           selite: 'NASA:n satelliittikuva näyttää Saharan hiekka- ja kivikkoalueet ylhäältä, koko aavikon laajuuden hahmottuen kerralla.',

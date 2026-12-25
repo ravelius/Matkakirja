@@ -387,7 +387,7 @@ export const NAKYVAT_KAUPUNGIT_FRA = [
       lisenssiUrl: 'https://creativecommons.org/publicdomain/mark/1.0/',
     },
     esittely: 'Nizza oli ollut Ranskaa vasta kolmetoista vuotta, kun '
-      + 'isoisä kulki ohi 1873. Rantabulevardin olivat kustantaneet '
+      + 'isoisä lähti matkaan 1873. Rantabulevardin olivat kustantaneet '
       + 'englantilaiset talvivieraat 1820-luvulta alkaen, ja '
       + 'paikalliset sanoivat sitä Camin deis Anglésiksi. Nyt sitä '
       + 'riittää seitsemän kilometriä.',

@@ -13238,8 +13238,8 @@ export const KAUPUNKIKARTAT = {
     rajat: { pohjoinen: -22.884, etela: -22.93, lansi: -43.238, ita: -43.158 },
     esittely: 'Kartan alue on Rion vanha keskusta Guanabaran lahden '
       + 'rannalla. Idässä ovat lahti ja satama, joiden takia kaupunki on '
-      + 'juuri tässä, keskellä Centron korttelit, joissa isoisä kulki '
-      + '1873, ja lännessä puisto Quinta da Boa Vista, jossa keisari '
+      + 'juuri tässä, keskellä Centron korttelit, joissa isoisä '
+      + 'kulki, ja lännessä puisto Quinta da Boa Vista, jossa keisari '
       + 'Pedro II asui perheineen. Etelässä kohoavat Santa Teresan '
       + 'rinteet, ja niiden juurelta lähtevät Lapan akveduktin kaaret. '
       + 'Kartan kohteista pääsee lukemaan lisää napauttamalla.',

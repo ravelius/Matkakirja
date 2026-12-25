@@ -884,7 +884,7 @@ export const KEKSINNOT = [
       // Sääntöä noudattava versio 8.9.2026 (kasvot varjossa, sarja r20260905);
       // pohjukkeeton kasvokuva isoisa-kanton-1873-kuva-v1 poistui.
       osoite: 'https://media.matkakirja.app/kohtaamiset/isoisa/isoisa-kanton-aged-r20260905-v1.jpg',
-      lyhyt: 'Isoisä, Kanton, 1873',
+      lyhyt: 'Isoisä, Kanton',
       ulkoinen: true,
       selite: 'Isoisä istuu teehuoneen hämärässä ja seuraa, kuinka '
         + 'teeammattilainen näyttää lehtiä tarjottimelta. Käytössä taittunut '
@@ -907,7 +907,7 @@ export const KEKSINNOT = [
         // Vilkutuskuva (kasvot) poistui 8.9.2026; tilalla pakin Bombayn
         // kuva, jossa isoisä kättelee lautturia selin kameraan.
         osoite: 'https://media.matkakirja.app/kohtaamiset/isoisa/isoisa-bombay-aged-r20260905-v1.jpg',
-        lyhyt: 'Isoisä, Bombay, 1873',
+        lyhyt: 'Isoisä, Bombay',
         ulkoinen: true,
         selite: 'Isoisä kättelee lautturia Bombayn laiturilla. Kuva on hänen '
           + 'matka-arkustaan; kasvot jäävät katoksen varjoon.',

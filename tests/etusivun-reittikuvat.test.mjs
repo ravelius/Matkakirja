@@ -73,13 +73,13 @@ test('jokaisella reitin kaupungilla on kuva', () => {
    * ole Kalkutta: se on palannut varantoon eikä saa enää olla reitillä.
    */
   assert.equal(kartta.get('kolkata').tunnus, 'isoisa-kolkata-route-r20260907-v1');
-  assert.equal(kartta.get('kolkata').kuvateksti, 'Isoisä, Kalkutta, 1873');
+  assert.equal(kartta.get('kolkata').kuvateksti, 'Isoisä, Kalkutta');
   assert.equal(kartta.get('pariisi').tunnus, 'isoisa-pariisi-route-r20260907-v1');
   assert.equal(kartta.get('pariisi').kuvateksti, 'Isoisä, Pariisi, 1873');
   const benares = ETUSIVUN_ISOISAKUVAT.find((k) => k.tunnus === 'isoisa-benares-ghat-more-r20260905-v2');
   assert.equal(benares.kaupunki, null, 'Benares on varannossa, ei Kalkutan jaksolla');
   assert.equal(benares.pieni, undefined, 'pienennetty vedos on vain reitin kaupungeille');
-  assert.equal(benares.kuvateksti, 'Isoisän ottama kuva, Benares, 1873');
+  assert.equal(benares.kuvateksti, 'Isoisän ottama kuva, Benares');
   // Yksi kaupunki, yksi kuva: pakan ensimmäinen osuma voittaa.
   const laskuri = new Map();
   for (const k of ETUSIVUN_ISOISAKUVAT) {
@@ -99,11 +99,11 @@ test('kuvien osoitteet ovat pelin ämpärissä ja kuvateksti on kuvaputken muoto
       `${id}: osoite ei osoita pelin ämpäriin (${kuva.osoite})`);
     assert.match(kuva.osoite, /\.jpg$/, `${id}: kuvaputken vedos on jpg`);
     /*
-     * KUVATEKSTI ON KUVAPUTKEN SANASTA SANAAN, paikka + vuosi (Raamattu:
+     * KUVATEKSTI ON KUVAPUTKEN SANASTA SANAAN, paikka, 1873 vain lähtövuoden paikoissa (Raamattu:
      * ISOISA JAA ARVOITUKSEKSI) — ei koskaan ulkonäön kuvausta.
      */
-    assert.match(kuva.kuvateksti, /^(Isoisä|Isoisän ottama kuva), .+, 1873$/,
-      `${id}: kuvateksti "${kuva.kuvateksti}" ei ole muotoa [Isoisä|Isoisän ottama kuva], paikka, 1873`);
+    assert.match(kuva.kuvateksti, /^(Isoisä|Isoisän ottama kuva), [^0-9]+(, 1873)?$/,
+      `${id}: kuvateksti "${kuva.kuvateksti}" ei ole muotoa [Isoisä|Isoisän ottama kuva], paikka (+ 1873 vain ennen matkan 1874-osuutta)`);
     assert.doesNotMatch(kuva.kuvateksti, /kasvo|parta|silm|hattu|pitkä|lyhyt/i,
       `${id}: kuvateksti kuvailee isoisän ulkonäköä`);
     // Kuvat ovat kuvaputken VAALEITA vinjettikuvia (omistaja: "uusia vaaleita").

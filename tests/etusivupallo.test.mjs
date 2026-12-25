@@ -508,13 +508,13 @@ test('kuvapakan valintasääntö ja kuvatekstit pysyvät ennallaan', () => {
   assert.equal(saapumisenKuva(0), null, 'lähtökaupunki ei tuo kuvaa');
   /*
    * KUVATEKSTI ON KUVAPUTKEN SANASTA SANAAN (omistajan pysyvä sääntö),
-   * muotoa "Isoisä, Aden, 1873" tai "Isoisän ottama kuva, Benares,
-   * 1873": paikka + vuosi, ei koskaan ulkonäön kuvausta (Raamattu:
+   * muotoa "Isoisä, Aden" tai "Isoisän ottama kuva, Benares": paikka
+   * (1873 vain lähtövuoden paikoissa), ei koskaan ulkonäön kuvausta (Raamattu:
    * ISOISA JAA ARVOITUKSEKSI, omistaja 5.9.2026 klo 22.55).
    */
   for (const kuva of ETUSIVUN_ISOISAKUVAT) {
-    assert.match(kuva.kuvateksti, /^(Isoisä, |Isoisän ottama kuva, )?.+, 1873$/,
-      `kuvateksti "${kuva.kuvateksti}" ei ole muotoa [Isoisä, ]paikka, 1873`);
+    assert.match(kuva.kuvateksti, /^(Isoisä, |Isoisän ottama kuva, )?[^0-9]+(, 1873)?$/,
+      `kuvateksti "${kuva.kuvateksti}" ei ole muotoa [Isoisä, ]paikka(, 1873)`);
     assert.doesNotMatch(kuva.kuvateksti, /kasvo|parta|silm|hattu|pitkä|lyhyt/i,
       'lappu ei kuvaile isoisän ulkonäköä (ISOISA JAA ARVOITUKSEKSI)');
     assert.ok(kuva.osoite.startsWith('https://'), 'osoite muodostetaan pakan juuresta');

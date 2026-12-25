@@ -47,19 +47,19 @@ export const ISOISAN_VALOKUVAT = {
     // kehys ja pyöristetyt kulmat jäivät näkyviin, kun leikattiin vain
     // valkoinen tausta pois. Mitattu kuvasta (1536 × 1024).
     rajaus: { x0: 0.13, y0: 0.115, x1: 0.873, y1: 0.866 },
-    selite: 'Isoisä teehuoneen pöydässä Kantonissa 1873. Kulunut cabinet card '
+    selite: 'Isoisä teehuoneen pöydässä Kantonissa. Kulunut cabinet card '
       + 'isoisän matkalaukusta.',
     lahde: 'Matkakirjan havainnekuva',
-    kuvateksti: 'Isoisä, Kanton, 1873',
+    kuvateksti: 'Isoisä, Kanton',
   },
   bombay: {
     osoite: `${ISOISAN_KUVAJUURI}isoisa-bombay-1873-kulunut-v1.jpg`,
     // Sama sisärajaus kuin Kantonissa (4.9.2026): valokuva ilman pahvia.
     rajaus: { x0: 0.125, y0: 0.13, x1: 0.875, y1: 0.873 },
-    selite: 'Isoisä Bombayn satamalaiturilla matka-arkkunsa vieressä 1873. '
+    selite: 'Isoisä Bombayn satamalaiturilla matka-arkkunsa vieressä. '
       + 'Valokuva löytyi matkakirjan välistä.',
     lahde: 'Matkakirjan havainnekuva',
-    kuvateksti: 'Isoisä, Bombay, 1873',
+    kuvateksti: 'Isoisä, Bombay',
   },
   /*
    * ══════════════════════════════════════════════════════════════

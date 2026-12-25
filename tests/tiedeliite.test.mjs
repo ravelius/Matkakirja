@@ -241,7 +241,7 @@ test('jokaisella keksinnön muotokuvalla on lyhyt kuvateksti', () => {
  * unohtunut kenttä näkyy testissä eikä vasta omistajan iPadilla.
  *
  * Merkkipaalu 1873 ei ole keksintöpysäkki: sen kuvakierron lyhyet
- * tekstit ovat isoisäkuvien sarjan muotoa "Isoisä, Kanton, 1873"
+ * tekstit ovat isoisäkuvien sarjan muotoa "Isoisä, Kanton"
  * (js/packs/etusivun-isoisakuvat.js), joten virkesääntö ei koske sitä.
  */
 
@@ -269,7 +269,7 @@ test('jokaisella havainnekuvalla on lyhyt kuvateksti: paikka, vuosi ja yksi virk
   // Merkkipaalun kuvakierto käyttää isoisäkuvien sarjan kuvatekstiä.
   const paalu = KEKSINNOT.find((t) => t.paalu);
   for (const kuva of [paalu.ilmio, ...(paalu.ilmioSarja ?? [])]) {
-    assert.match(kuva.lyhyt, /^Isoisä, .+, 1873$/, 'merkkipaalun lyhyt teksti on sarjan muotoa');
+    assert.match(kuva.lyhyt, /^Isoisä, [^0-9]+(, 1873)?$/, 'merkkipaalun lyhyt teksti on sarjan muotoa');
   }
 });
 
