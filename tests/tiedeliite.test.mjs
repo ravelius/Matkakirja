@@ -11,6 +11,7 @@ import {
   onTiedeliitteenSivu, tiedeliitteenKuvat, tiedeliitteenNaapurit,
 } from '../js/tiedeliite.js';
 import { KEKSINNOT } from '../js/linssit/keksinnot.js';
+import { tarkistaKuvatekstinVuosi } from './apu-kuvatekstin-vuosi.mjs';
 
 const lue = (polku) => readFileSync(new URL(`../${polku}`, import.meta.url), 'utf8');
 const JS = lue('js/tiedeliite.js');
@@ -270,6 +271,7 @@ test('jokaisella havainnekuvalla on lyhyt kuvateksti: paikka, vuosi ja yksi virk
   const paalu = KEKSINNOT.find((t) => t.paalu);
   for (const kuva of [paalu.ilmio, ...(paalu.ilmioSarja ?? [])]) {
     assert.match(kuva.lyhyt, /^Isoisä, [^0-9]+(, 1873)?$/, 'merkkipaalun lyhyt teksti on sarjan muotoa');
+    tarkistaKuvatekstinVuosi(kuva.lyhyt, 'merkkipaalu');
   }
 });
 

@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import * as moduuli from '../js/isoisan-valokuvat.js';
+import { tarkistaKuvatekstinVuosi } from './apu-kuvatekstin-vuosi.mjs';
 
 const { ISOISAN_VALOKUVAT, rajausTyyli, valokuvanKuvateksti } = moduuli;
 
@@ -10,6 +11,7 @@ test('jokaisella isoisän valokuvalla on osoite, selite ja kuvateksti "Isoisä, 
     assert.match(kuva.osoite, /\/kohtaamiset\/isoisa\/isoisa-[a-z0-9-]+\.jpg$/, avain);
     assert.ok(kuva.selite.length > 20, `${avain}: selite`);
     assert.match(valokuvanKuvateksti(kuva), /^Isoisä, [A-ZÅÄÖ][a-zåäö]+(, 1873)?$/, `${avain}: kuvateksti`);
+    tarkistaKuvatekstinVuosi(valokuvanKuvateksti(kuva), avain);
     /*
      * Rajaus on VALINNAINEN (omistaja 5.9.2026 illalla): kuvaputken
      * uusissa kuvissa vinjetti ja paperin reunat ovat jo kuvassa, eikä

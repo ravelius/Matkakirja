@@ -47931,7 +47931,7 @@ export const NAHTAVYYSJUTUT = {
           + 'mutta sitä ei koskaan viety loppuun sellaisenaan.'
           + '\n\n'
           + 'Loppuosa rakennettiin 1873–1876 — juuri isoisän matkan '
-          + 'vuosina — yksinkertaisemmalla uusrenessanssijulkisivulla, '
+          + 'aikoihin — yksinkertaisemmalla uusrenessanssijulkisivulla, '
           + 'jonka piirsivät Kerr sekä julkisten töiden viraston '
           + 'J. J. Clark ja A. E. Johnson. Tullivirkailijat muuttivat '
           + 'pois 1965, minkä jälkeen talossa pitivät toimistoaan '

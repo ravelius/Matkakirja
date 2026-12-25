@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { tarkistaKuvatekstinVuosi } from './apu-kuvatekstin-vuosi.mjs';
 
 /*
  * ETUSIVUN ESIRENDERÖITY PALLO (pallolauta vaihe 5a, omistaja 5.9.2026:
@@ -515,6 +516,7 @@ test('kuvapakan valintasääntö ja kuvatekstit pysyvät ennallaan', () => {
   for (const kuva of ETUSIVUN_ISOISAKUVAT) {
     assert.match(kuva.kuvateksti, /^(Isoisä, |Isoisän ottama kuva, )?[^0-9]+(, 1873)?$/,
       `kuvateksti "${kuva.kuvateksti}" ei ole muotoa [Isoisä, ]paikka(, 1873)`);
+    tarkistaKuvatekstinVuosi(kuva.kuvateksti, kuva.tunnus);
     assert.doesNotMatch(kuva.kuvateksti, /kasvo|parta|silm|hattu|pitkä|lyhyt/i,
       'lappu ei kuvaile isoisän ulkonäköä (ISOISA JAA ARVOITUKSEKSI)');
     assert.ok(kuva.osoite.startsWith('https://'), 'osoite muodostetaan pakan juuresta');

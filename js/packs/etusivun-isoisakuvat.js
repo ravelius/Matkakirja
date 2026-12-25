@@ -31,7 +31,7 @@
  * 22.55): pinon kuvat ovat joko isoisän itsensä ottamia näkymiä
  * vuodelta 1873 tai kuvia, joissa hän on mukana muttei hahmotu täysin
  * (selkä, kaukana, vinjetti, liike). Kasvokuvaa ei ole. Siksi
- * KUVATEKSTI ON PAIKKA + VUOSI ("Bombay, 1873"), ei koskaan
+ * KUVATEKSTI ON PAIKKA ("Bombay"), 1873 vain lähtövuoden paikoissa, ei koskaan
  * henkilökuvaus eikä "Isoisä (kuvassa)" — hän vain kävi
  * mielenkiintoisissa paikoissa ja aika vauhdilla. Sumennus ja haaleus
  * tukevat samaa: hahmo ei saa erottua tarkasti.
@@ -53,8 +53,8 @@
  *                     versio `${ETUSIVUN_PIENET}<kaupunki>.jpg`
  *                     (320 px, laatu 0,8). Etusivun pallo lataa TÄMÄN;
  *                     `osoite` jää lähteeksi ja muihin käyttöihin.
- *   3. `kuvateksti` = SANASTA SANAAN paikka + vuosi, esim.
- *                     'Adenin hiilisatama, 1873'. Ei henkilökuvausta.
+ *   3. `kuvateksti` = SANASTA SANAAN paikka, esim.
+ *                     'Adenin hiilisatama' (1873 vain lähtövuoden paikoissa). Ei henkilökuvausta.
  *   4. `kaupunki`   = se ETUSIVUN_REITIN jakso, jonka laskeutuessa kuva
  *                     tulee pinoon (js/etusivupallo.js ETUSIVUN_REITTI:
  *                     lontoo, pariisi, kairo, mumbai, kolkata,
@@ -138,8 +138,8 @@ export const ISOISAKUVAN_SAVYT = {
 /*
  * KUVAPUTKEN TOIMITUS 5.9.2026 (posti/kuvatoimitus.md 20:05 ja 20:24 UTC,
  * 23 + 4 kuvaa, kohtaamiset/isoisa/). Kuvatekstit ovat kuvaputken
- * sanasta sanaan ("Isoisä, Aden, 1873" tai "Isoisän ottama kuva,
- * Benares, 1873"); selite on kuvaputken arviointikuvaus. Kaikki ovat
+ * sanasta sanaan ("Isoisä, Aden" tai "Isoisän ottama kuva,
+ * Benares"); selite on kuvaputken arviointikuvaus. Kaikki ovat
  * vaaleita vinjettikuvia (savy 'vaalea'), koko kuva paperireunoineen,
  * ei rajausta. Reitin jaksot: Lontoo, Kairo, Bombay, Singapore,
  * Kanton (Hongkongin jakso), Jokohama (Tokion jakso), San Francisco,
@@ -291,7 +291,7 @@ export const ETUSIVUN_ISOISAKUVAT = [
     tunnus: 'isoisa-capetown-aged-r20260905-v1',
     osoite: `${ISOISAN_KUVAJUURI}isoisa-capetown-aged-r20260905-v1.jpg`,
     kuvateksti: 'Isoisä, Kapkaupunki',
-    selite: 'Verkkojen äärellä Pöytävuoren juurella, Kapkaupunki 1873',
+    selite: 'Verkkojen äärellä Pöytävuoren juurella, Kapkaupunki',
     lahde: 'Matkakirjan havainnekuva',
     kaupunki: null,
     savy: 'vaalea',
@@ -308,8 +308,8 @@ export const ETUSIVUN_ISOISAKUVAT = [
   {
     tunnus: 'isoisa-railway-aged-r20260905-v1',
     osoite: `${ISOISAN_KUVAJUURI}isoisa-railway-aged-r20260905-v1.jpg`,
-    kuvateksti: 'Isoisä, Yhdysvaltain länsi, 1873',
-    selite: 'Tauko vaununsillalla sateen jälkeen, Yhdysvaltain länsi 1873',
+    kuvateksti: 'Isoisä, Yhdysvaltain länsi',
+    selite: 'Tauko vaununsillalla sateen jälkeen, Yhdysvaltain länsi',
     lahde: 'Matkakirjan havainnekuva',
     kaupunki: null,
     savy: 'vaalea',
@@ -318,7 +318,7 @@ export const ETUSIVUN_ISOISAKUVAT = [
     tunnus: 'isoisa-varanasi-aged-r20260905-v1',
     osoite: `${ISOISAN_KUVAJUURI}isoisa-varanasi-aged-r20260905-v1.jpg`,
     kuvateksti: 'Isoisä, Varanasi',
-    selite: 'Pieni hahmo Varanasin rantaportailla, 1873',
+    selite: 'Pieni hahmo Varanasin rantaportailla',
     lahde: 'Matkakirjan havainnekuva',
     kaupunki: null,
     savy: 'vaalea',

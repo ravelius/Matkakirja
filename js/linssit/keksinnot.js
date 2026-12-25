@@ -71,7 +71,7 @@
  *                 kuvassa. Sama pari on `ilmioLisa`-kuvalla ja
  *                 merkkipaalun kuvakierrolla (`ilmioSarja`), jonka
  *                 lyhyet tekstit noudattavat isoisäkuvien sarjan
- *                 muotoa "Isoisä, Kanton, 1873"
+ *                 muotoa "Isoisä, Kanton"
  *                 (js/packs/etusivun-isoisakuvat.js `kuvateksti`).
  *
  * Kaikki 25 pysäkkiä on kytketty sekä generoituun muotokuvaan (28

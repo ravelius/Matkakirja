@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, statSync } from 'node:fs';
+import { tarkistaKuvatekstinVuosi } from './apu-kuvatekstin-vuosi.mjs';
 
 /*
  * ETUSIVUN REITTIKUVAT (js/etusivupallo.js, osio REITTIKUVAT PALLON
@@ -104,6 +105,7 @@ test('kuvien osoitteet ovat pelin ämpärissä ja kuvateksti on kuvaputken muoto
      */
     assert.match(kuva.kuvateksti, /^(Isoisä|Isoisän ottama kuva), [^0-9]+(, 1873)?$/,
       `${id}: kuvateksti "${kuva.kuvateksti}" ei ole muotoa [Isoisä|Isoisän ottama kuva], paikka (+ 1873 vain ennen matkan 1874-osuutta)`);
+    tarkistaKuvatekstinVuosi(kuva.kuvateksti, id);
     assert.doesNotMatch(kuva.kuvateksti, /kasvo|parta|silm|hattu|pitkä|lyhyt/i,
       `${id}: kuvateksti kuvailee isoisän ulkonäköä`);
     // Kuvat ovat kuvaputken VAALEITA vinjettikuvia (omistaja: "uusia vaaleita").
