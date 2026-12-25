@@ -4,8 +4,8 @@
   "aika": "2026-12-25T09:21:55.546Z"
  },
  "AIHEET.md": {
-  "sha": "06bd68e95f7051fd",
-  "aika": "2026-12-25T09:25:12.273Z"
+  "sha": "244c929f73d94455",
+  "aika": "2026-12-25T09:25:21.697Z"
  },
  "KIRJASTOT.md": {
   "sha": "d92fbc7bd2208b9c",
@@ -658,5 +658,9 @@
  "paatokset/2026-12/25.md": {
   "sha": "673a2a7e60c544d2",
   "aika": "2026-12-25T09:05:01.168Z"
+ },
+ "aiheet/testflight-ja-app-store.md": {
+  "sha": "5d9fbf01792aae45",
+  "aika": "2026-12-25T09:25:21.697Z"
  }
 }

@@ -75,4 +75,4 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | noston-kohtaukset | Noston kohtaukset | NUI | 1.5 kt | 9.12.2026 |
 | kadut-ja-pinnat | Kadut ja pinnat | NS | 3.0 kt | 9.12.2026 |
 | kansiot-ja-anto | Kansiot ja anto | KK | 2.0 kt | 24.12.2026 |
-| testflight-ja-app-store | TestFlight ja App Store | JU | – | – |
+| testflight-ja-app-store | TestFlight ja App Store | JU | 1.2 kt | 25.12.2026 |
