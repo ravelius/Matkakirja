@@ -6,6 +6,8 @@
 # Tulostus: OK <tavut> | KIELLETTY <syy> | VIRHE <syy>; paluukoodi 0 OK, 1 kielletty tai virhe, 2 käyttövirhe.
 # Säännöt: robots.txt haetaan ja tulkitaan (Allow/Disallow, * ja $) KOLMELLE agenttinimelle: oma, ClaudeBot ja *;
 # jos yksikin kieltää polun, kieltäydytään. robots.txt 404 = ei rajoituksia; muu HTTP-virhe (403, 5xx) = kieltäydytään.
+# TYHJÄ TAI 202 EI OLE HAKU (PT 25.12.2026): 202 tai 2xx ja 0 tavua = "VIRHE EI HAETTU", koodi 1, tulostiedostoon ei kosketa. Sama robots.txt:stä:
+# se on silloin "ei saatu" (kieltäydytään kuten 5xx:stä, ei Panoramax-poikkeusta), ei "ei robots.txt".
 # KIELTO JA YHTEYSVIRHE ERIKSEEN (PT 24.12.2026, KK 19.42): KIELLETTY = sivuston oma kielto, ei koskaan uudelleen. Jos yhteys katkeaa robots.txt:ää
 # luettaessa (URLError, RemoteDisconnected, aikakatkaisu), tulos on VIRHE eikä sivulta haeta mitään. Palvelin saa YHDEN uuden yrityksen, aikaisintaan
 # SEIS_S:n päästä; ennen sitä ja toisen virheen jälkeen ovi kieltäytyy ilman verkkoa. Luettu vastaus nollaa laskurin; toisen virheen jälkeen
@@ -285,11 +287,10 @@ def virheen_tiedot(e):
 # sen OK:na. Virhe = otsake MediaWiki-API-Error tai JSON-vastauksen kenttä error tai errors. Ruuhkavirhe on torjunta: sama seis-aika kuin 429:llä.
 RUUHKA = re.compile(r'too-busy|ratelimited|maxlag', re.I)
 
-def rajapintavirhe(polku, otsakkeet):
-    """(koodi, selitys), jos tallennettu rajapintavastaus on virhe; muuten None."""
+def rajapintavirhe(runko, otsakkeet):
+    """(koodi, selitys), jos rajapintavastaus (tavut) on virhe; muuten None."""
     koodi, info = (otsakkeet.get('MediaWiki-API-Error') or '').strip(), ''
-    try:
-        with open(polku, encoding='utf-8') as f: d = json.load(f)
+    try: d = json.loads(runko.decode('utf-8'))
     except ValueError: d = None   # muu kuin JSON: vain otsake kertoo
     e = (d.get('error') or d.get('errors')) if isinstance(d, dict) else None
     if isinstance(e, list): e = e[0]
@@ -339,6 +340,8 @@ def hae_robots(osoite, ulos=None):
         except Exception as e:
             return None, f"KIELLETTY robots.txt ei auennut ({type(e).__name__}); ei kierretä"
         nollaa_yhteys(alku)
+        if koodi == 202 or not data:
+            return None, f"KIELLETTY robots.txt ei saatu: HTTP {koodi}, {len(data)} tavua{f' {hypyt} ohjauksen jälkeen' if hypyt else ''}; sivulta ei haettu mitään; ei kierretä"
         if hypyt and (koodi != 200 or not robots_muotoinen(teksti)):
             return None, f"KIELLETTY robots.txt {hypyt} ohjauksen jälkeen ei ole robots-muotoinen 200-vastaus ({osoite}); ei kierretä"
         return teksti, None
@@ -457,7 +460,8 @@ def _hae(url, ulos, kuiva, wmf, commons=False):
     robots = f"{u.scheme}://{host}/robots.txt"
     teksti, syy = hae_robots(robots, ulos)
     poikkeus = ''
-    if syy and syy.startswith('KIELLETTY') and u.scheme == 'https' and host.lower() == PANORAMAX_S3:
+    # "ei saatu" (202 tai tyhjä) ei avaa poikkeusta: 202:n runko voisi kieltää
+    if syy and syy.startswith('KIELLETTY') and not syy.startswith('KIELLETTY robots.txt ei saatu') and u.scheme == 'https' and host.lower() == PANORAMAX_S3:
         teksti, poikkeus = '', f' POIKKEUS: Panoramax-kuvapalvelin, robots.txt ei auennut ({syy}) (P-261207-17)'
     elif syy: return 1, syy
     ryh, viive = ryhmat(teksti)
@@ -476,23 +480,32 @@ def _hae(url, ulos, kuiva, wmf, commons=False):
         with pyyda(url, host, d) as r:
             if commons and not (r.headers.get('Content-Type') or '').lower().startswith('image/'):
                 return 1, f"KIELLETTY vastaus ei ole kuva ({r.headers.get('Content-Type')})"
-            os.makedirs(os.path.dirname(os.path.abspath(ulos)), exist_ok=True)
-            koko = 0
-            with open(ulos, 'wb') as f:
-                while True:
-                    osa = r.read(1 << 20)
-                    if not osa: break
-                    koko += len(osa)
-                    if koko > MAX:
-                        f.close(); os.remove(ulos); return 1, "VIRHE yli 200 Mt, keskeytetty"
-                    f.write(osa)
-            virhe = rajapintavirhe(ulos, r.headers) if avain(host) == 'wikimedia' and u.path == '/w/api.php' else None
-            if virhe:
-                os.remove(ulos)   # virhe ei saa näyttää valmiilta vastaukselta seuraavalle ajolle
+            api = avain(host) == 'wikimedia' and u.path == '/w/api.php'
+            def rajapinnan_virherivi(virhe):
                 selitys = f"{virhe[0]}: {virhe[1]}" if virhe[1] else virhe[0]
                 if not RUUHKA.search(virhe[0]): return 1, f"VIRHE rajapinta: {selitys}"
                 # sanat "HTTP 429": kutsujat (hae-viitekuvat.mjs, peilaa-media.mjs) lopettavat haut niistä
                 return 1, f"VIRHE rajapinnan ruuhka, sama kuin HTTP 429: {selitys}{kirjaa_seis(host, virhe[0], r.headers, ruuhka=True)}; ei kierretä"
+            osa = r.read(1 << 20)   # ennen tulostiedoston avaamista: epäonnistunut haku ei luo eikä tyhjennä sitä
+            if r.status == 202 or not osa:
+                virhe = rajapintavirhe(osa, r.headers) if api else None
+                if virhe: return rajapinnan_virherivi(virhe)   # ruuhkan seis-aika kirjataan myös näistä
+                return 1, f"VIRHE EI HAETTU: {'HTTP 202 (vastaus ei ole valmis)' if r.status == 202 else f'tyhjä vastaus (HTTP {r.status}, 0 tavua)'}{virheen_tiedot(r)}; ei tallennettu"
+            os.makedirs(os.path.dirname(os.path.abspath(ulos)), exist_ok=True)
+            koko = 0
+            with open(ulos, 'wb') as f:
+                while osa:
+                    koko += len(osa)
+                    if koko > MAX:
+                        f.close(); os.remove(ulos); return 1, "VIRHE yli 200 Mt, keskeytetty"
+                    f.write(osa)
+                    osa = r.read(1 << 20)
+            virhe = None
+            if api:
+                with open(ulos, 'rb') as f: virhe = rajapintavirhe(f.read(), r.headers)
+            if virhe:
+                os.remove(ulos)   # virhe ei saa näyttää valmiilta vastaukselta seuraavalle ajolle
+                return rajapinnan_virherivi(virhe)
         return 0, f"OK {koko} tavua; robots={'ei robots.txt' if not teksti else 'sallii'}{poikkeus}"
     except OvenEste: raise
     except urllib.error.HTTPError as e:
