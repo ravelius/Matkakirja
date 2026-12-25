@@ -13,7 +13,7 @@ SÄÄNNÖT:
 8. Nollatulle viesti uudelleen; kanava kiinni: Postivahti. [R-7.23][R-12.20]
 9. Jumiin tilanne, vaihtoehdot, suositus; luvat: avaimet-ja-luvat. Hiljaa >30 min: tapahtumat. [R-7.25]
 10. Postivahti (nollausraja: pehmeä 180 k, kova 200 k [P-261225-40]) lähettää vain ohjelmien rivit ja nollatun aloituksen; katsaus 4/vrk: turha laji ohjelmaan [P-261207-30]. [P-261125-3][P-261125-16] Rutiini PT:lle. [P-261207-6][P-261207-7]
-11. Codex-posti postilaatikkohaarassa; vastaamaton 30 min PT, 60 min KK; kuittaamaton tilaus 60 min → KK. [P-261031-1]
+11. Codexille ei töitä, keskeneräisiä ei odoteta, iPad-vuoro vain omistajan sanalla.[P-261226-2] (korvaa [P-261031-1])
 12. Yksi tekijä/ominaisuus myös toisen alueella: varaus.zsh; varattuun ei kosketa. [P-261125-3]
 13. Ennen isoa erää muiden haarat. [R-7.28]
 14. PT ei sovella sokeasti; ehdolla lähde; PT:n ehto pois, jos estää omistajan sanat. [R-7.35][R-9.5]
