@@ -51,7 +51,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | roolit-ja-viestit | Roolit ja viestit | PT | 3.0 kt | 13.12.2026 |
 | omistajan-kanssa | Omistajan kanssa | KK | 3.0 kt | 21.12.2026 |
 | nollaus-ja-luovutus | Nollaus ja luovutus | PT | 3.0 kt | 24.12.2026 |
-| tyolista-ja-karjet | Työlista ja kärjet | KK | 3.0 kt | 24.12.2026 |
+| tyolista-ja-karjet | Työlista ja kärjet | KK | 3.0 kt | 25.12.2026 |
 | agentit-ja-komennot | Agentit ja komennot | PT | 3.0 kt | 21.12.2026 |
 | latausruutu | Latausruutu | NUI | 3.0 kt | 10.12.2026 |
 | kaupungin-pohja | Kaupungin pohja | KS | 3.0 kt | 10.12.2026 |
