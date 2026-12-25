@@ -21,11 +21,12 @@ SÄÄNNÖT:
 16. Käännökset tehdään vasta lukitusta suomesta, ensin englanti, kielikohtaisina paketteina. [R-2.49]
 17. Kaupungin isoisän (kuvan kanssa) ja pulun tekstit mallilla suunnitelmat/20261111-pariisin-tekstit-lopulliset.md: SK luonnostelee, KK lukee, omistajalle lista. [P-261115-1]
 18. Pallokierroksen tekstit vanhaa lyhyemmät, ei isoisää; vedos omistajalle. [P-261225-1]
+19. Pariisin äänitteet korjataan; Kuumailmapallo jää, vety esiin. [P-261225-39]
 
 EI VIKA:
 - Hyväksytty vanha teksti, joka ylittää rajat.
 - Näkyvä tilateksti, kuten Matkalla.
 
 TEKOTAPA:
-- Puheen kieli ja äänitys: kertojaaanet. Kaanon, ajan nimi ja kartan nimi: isoisa-ja-tarina.
-- Faktat: lahteet-ja-tarkistus. Pulun puhetapa: pulu-ja-kysymykset.
+- Puheen kieli ja äänitys: kertojaaanet. Kaanon, ajan ja kartan nimi: isoisa-ja-tarina.
+- Faktat: lahteet-ja-tarkistus. Pulu: pulu-ja-kysymykset.
