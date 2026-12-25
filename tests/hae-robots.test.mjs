@@ -141,6 +141,7 @@ import importlib.util, io, sys, json
 s = importlib.util.spec_from_file_location('h', ${JSON.stringify(TYO)}); h = importlib.util.module_from_spec(s); s.loader.exec_module(h)
 haut = []
 class V(io.BytesIO):
+    status = 200   # kuten oikea HTTP-vastaus; ovi lukee tilan (202 = EI HAETTU)
     headers = {'Content-Type': ${JSON.stringify(tyyppi)}}
 h.TILA = sys.argv[2]
 h.hae_robots = lambda o, ulos=None: ('User-agent: *\\nDisallow: /', None)
