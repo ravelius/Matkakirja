@@ -5221,15 +5221,17 @@ export const NAHTAVYYSJUTUT = {
         + '\n\n'
         + 'Vuonna 1919 lentäjä Charles Godefroy lensi kaksitasokoneellaan kaaren läpi. Temppu oli uskomaton, sillä aukko on vain reilut 14 metriä leveä.'
         + '\n\n'
-        + 'Reilua vuotta myöhemmin kaaren alle haudattiin nimetön ranskalaissotilas muistoksi sodassa kaatuneista: hänet tuotiin sinne vuonna 1920 ja haudattiin vuonna 1921.'
+        + 'Marraskuussa 1920 kaaren alle tuotiin nimetön '
+        + 'ranskalaissotilas muistoksi ensimmäisessä maailmansodassa kaatuneista, ja hänet '
+        + 'haudattiin sinne tammikuussa 1921.'
         + '\n\n'
         + 'Tuntemattoman sotilaan haudalla palaa ikuinen liekki, joka sytytetään uudelleen joka ilta.',
       vuodet: [
         { kohta: 'vuonna 1806', vuosi: '1806', selite: 'Napoleonin käsky' },
         { kohta: 'vasta vuonna 1836', vuosi: '1836', selite: 'valmistui' },
         { kohta: 'Vuonna 1919', vuosi: '1919', selite: 'lento kaaren läpi' },
-        { kohta: 'vuonna 1920', vuosi: '1920', selite: 'tuntematon sotilas' },
-        { kohta: 'vuonna 1921', vuosi: '1921', selite: 'haudattiin' },
+        { kohta: 'Marraskuussa 1920', vuosi: '1920', selite: 'tuntematon sotilas' },
+        { kohta: 'tammikuussa 1921', vuosi: '1921', selite: 'haudattiin' },
       ],
       kuvat: [
         {
@@ -5475,7 +5477,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Panthéon: {
       aika: '1764–1790',
-      teksti: 'Panthéon on Pariisin kirkko, josta tuli suurmiesten hautapaikka. Kuningas Ludvig XV sairastui vakavasti sotaretkellä ja lupasi, että jos hän toipuu, Pariisin suojeluspyhimys Geneviève saa uuden kirkon. Kuningas toipui, ja Soufflot’n suunnitteleman kirkon rakennustyöt alkoivat vuonna 1764.'
+      teksti: 'Panthéon on entinen kirkko, josta tuli suurmiesten hautapaikka. Kuningas Ludvig XV sairastui vakavasti sotaretkellä ja lupasi, että jos hän toipuu, Pariisin suojeluspyhimys Geneviève saa uuden kirkon. Kuningas toipui, ja Soufflot’n suunnitteleman kirkon rakennustyöt alkoivat vuonna 1764.'
         + '\n\n'
         + 'Työ kesti yli neljännesvuosisadan: Soufflot kuoli, ja hänen oppilaansa Jean-Baptiste Rondelet sai kirkon valmiiksi vasta 1790. Vuonna 1791 kansalliskokous määräsi kirkon suurmiesten hautapaikaksi. Ensimmäisenä kryptaan kannettiin kreivi Mirabeau, mutta vuonna 1794 hänet kannettiin ulos, kun hänen salaiset yhteytensä hoviin paljastuivat.'
         + '\n\n'
@@ -5759,7 +5761,8 @@ export const NAHTAVYYSJUTUT = {
     },
     'Place des Vosges': {
       aika: '1612',
-      teksti: 'Place des Vosges on Pariisin vanhin suunniteltu aukio, jonka tilaaja ei elänyt nähdäkseen sitä valmiina. Kuningas Henrik IV määräsi sen rakennettavaksi hovin juhlien ja kävelyn paikaksi, mutta hänet murhattiin vuonna 1610. Aukio vihittiin vuonna 1612 Ludvig XIII:n ja Anna Itävaltalaisen kihlajaisten yhteydessä.'
+      teksti: 'Place des Vosges on Pariisin vanhin suunniteltu aukio. Sen tilaaja ei ehtinyt nähdä sitä '
+        + 'valmiina. Kuningas Henrik IV määräsi sen rakennettavaksi hovin juhlien ja kävelyn paikaksi, mutta hänet murhattiin vuonna 1610. Aukio vihittiin vuonna 1612 Ludvig XIII:n ja Itävallan Annan kihlajaisten yhteydessä.'
         + '\n\n'
         + 'Aukiota ympäröi 36 samanmallista taloa, ja kaikilla on samanlainen punatiilinen julkisivu ja jyrkkä katto. Korkeampina erottuvat kuninkaan ja kuningattaren paviljongit etelä- ja pohjoislaidalla. 1600-luvulla aukiolla järjestettiin turnajaisia.'
         + '\n\n'
@@ -5813,7 +5816,7 @@ export const NAHTAVYYSJUTUT = {
      */
     Invalidit: {
       aika: '1671–1706',
-      teksti: 'Invalidit eli Les Invalides rakennettiin kodiksi sotilaille, jotka sodat olivat jättäneet haavoittuneina ja vanhentuneina kerjäämään Pariisin kaduille. Vuonna 1670 kuningas määräsi kodin rakennettavaksi, ja Libéral Bruantin suunnittelemaan taloon muuttivat ensimmäiset asukkaat jo 1674. Talo oli kuin pieni kaupunki: parhaimmillaan siellä asui useita tuhansia entisiä sotilaita, ja verstaissa tehtiin kenkiä, sukkia ja kuvakudoksia.'
+      teksti: 'Invalidit eli Les Invalides rakennettiin kodiksi sotilaille, jotka sodat olivat jättäneet haavoittuneina ja ikääntyneinä kerjäämään Pariisin kaduille. Vuonna 1670 kuningas määräsi kodin rakennettavaksi, ja Libéral Bruantin suunnittelemaan taloon muuttivat ensimmäiset asukkaat jo 1674. Talo oli kuin pieni kaupunki: parhaimmillaan siellä asui useita tuhansia entisiä sotilaita, ja verstaissa tehtiin kenkiä, sukkia ja kuvakudoksia.'
         + '\n\n'
         + 'Heinäkuun 14. päivän aamuna 1789 kansanjoukko tunkeutui Invalideihin ja vei asevarastosta noin 30 000 kivääriä. Ruutia ei juuri löytynyt, ja sitä lähdettiin hakemaan Bastiljista.'
         + '\n\n'
@@ -6086,7 +6089,8 @@ export const NAHTAVYYSJUTUT = {
     'Bukinistit 1859': {
       nosto: 'nosto-pariisin-bukinistit',
       teksti: 'Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, ja nimi kertoo, mitä laatikoissa '
-        + 'on: ranskan arkikielen sana bouquin tarkoittaa kirjaa. Kulkukauppiaat myivät kirjoja '
+        + 'on: ranskan sana bouquin tarkoittaa vanhaa kirjaa ja arkikielessä '
+        + 'mitä tahansa kirjaa. Kulkukauppiaat myivät kirjoja '
         + 'Pariisin kaduilla jo 1500-luvulta, ja Pont Neufin valmistuttua vuonna 1606 he asettuivat '
         + 'sillalle.'
         + '\n\n'
@@ -6228,7 +6232,8 @@ export const NAHTAVYYSJUTUT = {
         + 'esittääkseen työnsä itse. Ensimmäinen näyttely pidettiin huhtikuussa 1874 valokuvaaja '
         + 'Nadarin ateljeessa, ja mukana oli kolmekymmentä taiteilijaa.'
         + '\n\n'
-        + 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impression, soleil levant ja otsikoi juttunsa '
+        + 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impressio, auringonnousu (Impression, soleil '
+        + 'levant) ja otsikoi juttunsa '
         + '”Impressionistien näyttely”. Pilkkanimi jäi ryhmän nimeksi. Heidän viimeinen yhteinen '
         + 'näyttelynsä pidettiin vuonna 1886.'
         + '\n\n'

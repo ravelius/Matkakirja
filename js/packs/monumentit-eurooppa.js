@@ -171,7 +171,7 @@ export const EUROOPAN_KADONNEET = {
         'Millainen oli Grand Châtelet\'n kuoppasolu la Fosse?',
         'Mitä Grand Châtelet\'n paikalla on?',
       ],
-      korostukset: ['prévôt|prévôtin', 'morgue|morgue'],
+      korostukset: ['päävouti|päävoudin', 'morgue|morgue'],
       nappi: 'Linnake, jonka läpi kulki tie kaupunkiin',
       laudat: { maailmankartta: { x: 5911.6, y: 1439.6 }, europe: { x: 256.3, y: 608.6 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Erä 2 (L5-4, KK 20.11.2026): jaksollinen kuten Palais de l'Industrie; raportti docs/raportit/pariisi-nostot-era2-teksti-20261120.md.
@@ -183,8 +183,8 @@ export const EUROOPAN_KADONNEET = {
           aanite: 'kertoja-1-jakso1',
           kuva: 'linnake',
           teksti: 'Grand Châtelet oli Pariisin vankila- ja oikeuslinnake Seinen oikealla rannalla. Ludvig VI '
-            + 'rakennutti sen kiveksi 1100-luvulla, ja kun kaupungin ympärille alettiin rakentaa muuria vuonna 1190, siitä '
-            + 'tuli prévôtin eli kuninkaan virkamiehen pääpaikka.',
+            + 'rakennutti sen uudelleen kivestä 1100-luvulla, ja kun kaupungin ympärille alettiin rakentaa muuria vuonna 1190, siitä '
+            + 'tuli kuninkaan päävoudin pääpaikka.',
           vuodet: [
             { vuosi: '1190', selite: 'kaupunki muurataan', kohta: 'vuonna 1190' },
           ],
@@ -205,8 +205,9 @@ export const EUROOPAN_KADONNEET = {
           osa: 'tapahtuma',
           aanite: 'kertoja-3-jakso3',
           kuva: 'vankila',
-          teksti: 'Linnakkeessa oli myös ruumishuone, ranskaksi morgue. Sanan sanotaan syntyneen täällä: '
-            + 'vartijat tuijottivat uutta vankia pitkään painaakseen hänen kasvonsa mieleen, jos hän pakenisi. '
+          teksti: 'Linnakkeessa oli myös ruumishuone, ranskaksi morgue. Vanha verbi morguer tarkoitti tuijottamista: vartijat '
+            + 'tuijottivat uutta vankia '
+            + 'pitkään painaakseen hänen kasvonsa mieleen, jos hän pakenisi. '
             + 'Myöhemmin tänne tuotiin tunnistettavaksi löydetyt vainajat.',
         },
         {
@@ -349,7 +350,8 @@ export const EUROOPAN_KADONNEET = {
           osa: 'tanaan',
           aanite: 'kertoja-5-jakso5',
           kuva: 'nykyinen',
-          teksti: 'Tornista ei jäänyt mitään. Sen paikalla kulkee nykyisin Rue Eugène-Spuller kaupunginosan kaupungintalon ja Square du Temple -puiston välissä.',
+          teksti: 'Tornista ei jäänyt mitään. Paikalla kulkee nykyisin Rue Eugène-Spuller, joka erottaa '
+            + 'kaupunginosan kaupungintalon Square du Temple -puistosta.',
         },
       ],
       jaksokuvat: {
@@ -405,7 +407,7 @@ export const EUROOPAN_KADONNEET = {
       kuva: null, ihmeJaksokuva: 'linnoitus', // vanha ihmekuva ihme-temple-torni-loistoaika-v2.jpg korvattu noston J1:llä
       lyhyt: 'Vaatekauppiaat tinkivät kankaista Templen alueella, ja vanha ritaritorni kohoaa torin yllä; '
         + 'muutaman vuoden päästä Napoleon käskee purkaa sen.',
-      selite: 'Vuosisadan vaihteen jälkeen, 1800-luvun alussa, vaatekauppiaat ovat levittäneet pöydilleen takkeja, liinavaatteita ja '
+      selite: '1800-luvun alussa vaatekauppiaat ovat levittäneet pöydilleen takkeja, liinavaatteita ja '
         + 'kangaspakkoja Templen alueella, ja ostajat '
         + 'hieraisevat villaa sormiensa välissä. Temppeliritarit ovat olleet poissa jo puolituhatta vuotta, '
         + 'mutta heidän tornistaan neljine kulmatorneineen on tullut torin maamerkki. Vuodesta 1792 torni '
@@ -454,7 +456,7 @@ export const EUROOPAN_KADONNEET = {
           osa: 'kaanne',
           aanite: 'kertoja-3-jakso3',
           kuva: 'rauniot',
-          teksti: 'Tuli tuhosi freskoja. Rauniot jäivät keskelle Pariisia vuosikymmeniksi. Vuonna 1900 '
+          teksti: 'Tuli tuhosi suurimman osan freskoista. Rauniot jäivät keskelle Pariisia vuosikymmeniksi. Vuonna 1900 '
             + 'maailmannäyttelyä varten niiden paikalle rakennettiin Victor Laloux\'n suunnittelema rautatieasema.',
           hologrammi: 'sammuu',
           hologrammiKohta: 'Tuli tuhosi',
@@ -833,7 +835,7 @@ export const EUROOPAN_KADONNEET = {
           aanite: 'kertoja-2-jakso2',
           kuva: 'loisto',
           teksti: 'Vieraita kuljettivat hallissa liikkuvat sillat. Esillä oli myös Edisonin fonografi, jolla '
-            + 'kuultiin muun muassa Marseillaise.',
+            + 'kuultiin muun muassa Marseljeesi.',
         },
         {
           osa: 'tapahtuma',
@@ -864,7 +866,8 @@ export const EUROOPAN_KADONNEET = {
           osa: 'tanaan',
           aanite: 'kertoja-5-jakso5',
           kuva: 'nykyinen',
-          teksti: 'Hallia ei ole enää. Sen paikka oli Champ-de-Marsin eteläpäässä École Militairen edessä, ja kentän toisessa päässä seisoo yhä Eiffel-torni.',
+          teksti: 'Hallia ei ole enää. Sen paikka oli Champ-de-Marsin eteläpäässä, aivan École '
+            + 'Militairen sotakoulun julkisivun edessä.',
         },
       ],
       jaksokuvat: {
@@ -946,8 +949,7 @@ export const EUROOPAN_KADONNEET = {
           osa: 'tapahtuma',
           kuva: 'marville',
           aanite: 'kertoja-1-jakso1',
-          teksti: 'Les Hallesin hallit olivat Pariisin ruokatori, jonka historia ulottuu 1100-luvulle. Kuningas '
-            + 'Philippe Auguste rakennutti sinne 1183 ensimmäiset katetut hallit.',
+          teksti: 'Les Hallesin hallit olivat Pariisin ruokatori, jonka historia ulottuu 1100-luvulle. Kuningas Filip II August rakennutti sinne 1183 ensimmäiset katetut hallit.',
           vuodet: [
             { vuosi: '1183', selite: 'ensimmäiset hallit', kohta: 'sinne 1183' },
           ],

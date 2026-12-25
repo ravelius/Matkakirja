@@ -309,7 +309,7 @@ const JAKO = [
     symboli: 'sana',
     lahi: true,
     teksti: "Ranskan armeijalle kehitettiin 1800-luvun alussa "
-      + "’yökirjoitus’, kohopistejärjestelmä, jonka avulla sotilaat "
+      + "”yökirjoitus” – kohopistejärjestelmä, jonka avulla sotilaat "
       + 'pystyivät lukemaan viestejä pimeässä sormin. Sen keksijä '
       + 'Charles Barbier toi menetelmän Pariisin sokeainkouluun, '
       + 'jossa kolmevuotiaana isänsä satulasepänverstaassa naskalin '
@@ -348,9 +348,8 @@ const JAKO = [
     nimio: 'Joseph Meister',
     symboli: 'historia',
     lahi: true,
-    teksti: 'Louis Pasteur pelkäsi heinäkuussa 1885 kahta asiaa: '
-      + 'yhdeksänvuotiaan Joseph Meisterin kuolemaa raivotautiin ja '
-      + 'omaa asemaansa, sillä hän oli kemisti eikä laillistettu '
+    teksti: 'Louis Pasteur pelkäsi heinäkuussa 1885, että yhdeksänvuotias Joseph Meister '
+      + 'kuolisi raivotautiin, ja pelkäsi myös asemansa puolesta, sillä hän oli kemisti eikä laillistettu '
       + 'lääkäri eikä olisi saanut hoitaa ketään. Koira oli purrut '
       + 'poikaa pahoin raivotautisena. Pasteur kutsui paikalle kaksi '
       + 'lääkärikollegaa, jotka totesivat pojan kuolevan joka '

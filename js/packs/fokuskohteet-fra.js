@@ -101,7 +101,7 @@ export const FOKUSKOHTEET_FRA = [
       'Mitä palatsin paikalla on nykyään?',
     ],
     // Näkyvät muodot jaksojen tekstistä (Tuileries-koe 17.11.2026).
-    korostukset: ['Katariina de Medici', 'Pariisin kommuuni'],
+    korostukset: ['Katariina de’ Medici', 'Pariisin kommuuni'],
     nappi: 'Palatsi, joka myytiin kivinä',
     laudat: {
       maailmankartta: { x: 5911.1, y: 1439.4 },
@@ -143,7 +143,7 @@ export const FOKUSKOHTEET_FRA = [
         aanite: 'kertoja-1-jakso1',
         kuva: 'loisto',
         teksti: 'Tuileries\'n palatsi oli Ranskan hallitsijoiden koti Pariisissa, ennen kuin se poltettiin ja '
-          + 'myytiin kivinä. Kuningatar Katariina de Medici aloitti sen rakentamisen Louvren viereen vuonna '
+          + 'myytiin kivinä. Kuningatar Katariina de’ Medici aloitti sen rakentamisen Louvren viereen vuonna '
           + '1564, ja palatsi seisoi yli kolmesataa vuotta.',
         vuodet: [
           { vuosi: '1564', selite: 'rakentaminen alkaa', kohta: 'vuonna 1564' },
@@ -542,9 +542,9 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tanaan',
         kuva: 'nyt',
         aanite: 'kertoja-4-jakso5',
-        teksti: 'Linnan paikalla on nyt aukio. Aukion pylväs muistuttaa vuoden 1830 vallankumouksesta, ei '
-          + '1789:stä. Tornin pohjakiviä on koottu Henri-Galli-puistoon, ja metroaseman laiturilla näkyy pala '
-          + 'vallihaudan muuria.',
+        teksti: 'Linnan paikalla on nyt aukio. Aukion pylväs muistuttaa vuoden 1830 vallankumouksesta, ei 1789:stä. Yhden tornin '
+          + 'perustuskiviä on koottu Henri-Galli-puistoon, ja Bastillen metroaseman laiturilla näkyy pala vallihaudan '
+          + 'muuria.',
         vuodet: [
           { vuosi: '1830', selite: 'vallankumous', kohta: '1830' },
         ],
@@ -695,8 +695,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tapahtuma',
         aanite: 'kertoja-3-jakso3',
         kuva: 'nayttely1889',
-        teksti: 'Tornin lupa oli kaksikymmentä vuotta. Vuonna 1898 sen huipulta lähetettiin ensimmäinen '
-          + 'radioyhteys Panthéoniin, ja tornista tuli radioasema, joten sitä ei purettu.',
+        teksti: 'Tornin lupa oli kaksikymmentä vuotta. Vuonna 1898 sen huipulta otettiin radioyhteys Panthéoniin, ja tornista tuli radioasema, joten sitä ei purettu.',
         vuodet: [
           { vuosi: '1898', selite: 'radioyhteys', kohta: 'Vuonna 1898' },
         ],
@@ -850,8 +849,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tanaan',
         aanite: 'kertoja-5-jakso5',
         kuva: 'ikkunat',
-        teksti: 'Sainte-Chapellen ikkunoissa on yhä yli tuhat kohtausta, ja '
-          + 'kappeliin mennään turvatarkastuksen kautta.',
+        teksti: 'Sainte-Chapellen ikkunoissa on yhä yli tuhat kohtausta. Itse kappeli seisoo yhä Cité-saaren pihalla.',
       },
     ],
     /*
@@ -963,8 +961,9 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tapahtuma',
         kuva: 'vaja',
         aanite: 'kertoja-1-jakso1',
-        teksti: 'Curien vaja oli Pariisin fysiikan ja kemian koulun pihalla seissyt vaja, jossa Marie ja Pierre '
-          + 'Curie eristivät radiumin. Se oli ennen ollut ruumiiden leikkelysali.',
+        teksti: 'Curien vaja, jossa Marie ja Pierre Curie eristivät radiumin, '
+          + 'seisoi '
+          + 'Pariisin fysiikan ja kemian koulun pihalla. Se oli ennen ollut ruumiiden leikkelysali.',
       },
       {
         osa: 'tapahtuma',

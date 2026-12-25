@@ -331,7 +331,8 @@ export const FOKUSVIRTA_PARIISI = {
         + 'esittääkseen työnsä itse. Ensimmäinen näyttely pidettiin huhtikuussa 1874 valokuvaaja '
         + 'Nadarin ateljeessa, ja mukana oli kolmekymmentä taiteilijaa.'
         + '\n\n'
-        + 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impression, soleil levant ja otsikoi juttunsa '
+        + 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impressio, auringonnousu (Impression, soleil '
+        + 'levant) ja otsikoi juttunsa '
         + '”Impressionistien näyttely”. Pilkkanimi jäi ryhmän nimeksi. Heidän viimeinen yhteinen '
         + 'näyttelynsä pidettiin vuonna 1886.'
         + '\n\n'
@@ -704,7 +705,8 @@ export const FOKUSVIRTA_PARIISI = {
       },
       lunastus: [
         'Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, ja nimi kertoo, mitä laatikoissa '
-          + 'on: ranskan arkikielen sana bouquin tarkoittaa kirjaa. Kulkukauppiaat myivät kirjoja '
+          + 'on: ranskan sana bouquin tarkoittaa vanhaa kirjaa ja arkikielessä '
+          + 'mitä tahansa kirjaa. Kulkukauppiaat myivät kirjoja '
           + 'Pariisin kaduilla jo 1500-luvulta, ja Pont Neufin valmistuttua vuonna 1606 he asettuivat '
           + 'sillalle.',
         'Vuonna 1649 annettiin määräys, joka kielsi kirjojen myynnin sillalla, ja ennen '
