@@ -27,8 +27,11 @@ def aja(nimi, robots, sivu, koodi, alku, polku='/sivu', wikimedia=False):
             pyydetyt.append(self.path)
             s, runko, *ots = robots if self.path == '/robots.txt' else sivu
             self.send_response(s)
-            for k, v in (ots[0] if ots else {}).items(): self.send_header(k, v)
-            self.send_header('Content-Length', str(len(runko))); self.end_headers(); self.wfile.write(runko)
+            ots = dict(ots[0]) if ots else {}
+            pituus = ots.pop('PITUUS', True)   # False = vastaus ilman Content-Lengthiä
+            for k, v in ots.items(): self.send_header(k, v)
+            if pituus: self.send_header('Content-Length', str(len(runko)))
+            self.end_headers(); self.wfile.write(runko)
         def log_message(self, *a): pass
     p = http.server.ThreadingHTTPServer(('127.0.0.1', 0), K)
     threading.Thread(target=p.serve_forever, daemon=True).start()
@@ -56,13 +59,14 @@ def aja(nimi, robots, sivu, koodi, alku, polku='/sivu', wikimedia=False):
 
 EI = 'VIRHE EI HAETTU'
 aja('tavallinen 200', ROBOTS, (200, b'sisalto'), 0, 'OK 7 tavua; robots=sallii')
+aja('robots 200 aidosti tyhjä', (200, b''), (200, b'sisalto'), 0, 'OK 7 tavua')
 aja('robots 404', (404, b'ei ole'), (200, b'sisalto'), 0, 'OK 7 tavua; robots=ei robots.txt')
 aja('tyhjä 200', ROBOTS, (200, b''), 1, EI)
 aja('tyhjä 204', ROBOTS, (204, b''), 1, EI)
 aja('202 rungolla', ROBOTS, (202, b'odota'), 1, EI)
 aja('202 tyhjänä', ROBOTS, (202, b''), 1, EI)
 for nimi, robots in (('robots 202 rungolla', (202, b'User-agent: *\nDisallow:\n')), ('robots 202 tyhjä', (202, b'')),
-                     ('robots 200 tyhjä', (200, b'')), ('robots 503', (503, b''))):
+                     ('robots 200 tyhjä ilman pituutta', (200, b'', {'PITUUS': False})), ('robots 204 tyhjä', (204, b'')), ('robots 503', (503, b''))):
     alku = 'KIELLETTY ' if robots[0] == 503 else 'KIELLETTY robots.txt ei saatu'   # 503: toinen ajo osuu seis-aikaan
     _, pyydetyt = aja(nimi, robots, (200, b'sisalto'), 1, alku)
     if set(pyydetyt) - {'/robots.txt'}: virheet.append(f'{nimi}: sivua pyydettiin {pyydetyt}')
