@@ -205,7 +205,7 @@ export const EUROOPAN_KADONNEET = {
           osa: 'tapahtuma',
           aanite: 'kertoja-3-jakso3',
           kuva: 'vankila',
-          teksti: 'Linnakkeessa oli myös ruumishuone, ranskaksi morgue. Vanha verbi morguer tarkoitti tuijottamista: vartijat '
+          teksti: 'Linnakkeessa oli myös ruumishuone, ranskaksi morgue. Sana tulee verbistä morguer, tuijottaa: täällä vartijat '
             + 'tuijottivat uutta vankia '
             + 'pitkään painaakseen hänen kasvonsa mieleen, jos hän pakenisi. '
             + 'Myöhemmin tänne tuotiin tunnistettavaksi löydetyt vainajat.',

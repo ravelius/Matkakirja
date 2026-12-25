@@ -849,7 +849,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tanaan',
         aanite: 'kertoja-5-jakso5',
         kuva: 'ikkunat',
-        teksti: 'Sainte-Chapellen ikkunoissa on yhä yli tuhat kohtausta. Itse kappeli seisoo yhä Cité-saaren pihalla.',
+        teksti: 'Sainte-Chapellen ikkunoissa on yhä yli tuhat kohtausta. Itse kappeli seisoo yhä vanhan palatsin pihalla.',
       },
     ],
     /*
