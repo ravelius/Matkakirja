@@ -1615,6 +1615,16 @@
      "toisto": false,
      "korvattu": null,
      "kirjattu": "2026-12-20T14:47:50.455Z"
+    },
+    {
+     "pvm": "25.12.2026",
+     "klo": "16.47",
+     "lahde": "P-261225-34",
+     "sanat": "kuumailmapalloon pitää tuoda samat napit ja tekstitys samalla tavalla kuin vanhassa. nykyinen ei sovi tyylillisesti ja peittää liikaa. olisi hyvä että kun sessiot siirtävät toimintoja niin katsoisivat miten UI on toteutettu vanhassa koska se on mietitty yleensä aika pitkälle ja sitten minulta voi kysyä jos on muutosehdotuksia, joita voi ihan hyvin kyllä laittaa.",
+     "sha": "8eb72e7ea1389f6b",
+     "toisto": true,
+     "korvattu": null,
+     "kirjattu": "2026-12-25T14:48:07.068Z"
     }
    ],
    "muutokset": []
