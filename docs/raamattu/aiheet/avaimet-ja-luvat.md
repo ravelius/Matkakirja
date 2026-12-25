@@ -10,7 +10,7 @@ SÄÄNNÖT:
 5. Sovelluksessa avaimet ja koodit ovat vain laitteen avainnipussa, ei asetuksissa, binäärissä eikä lokissa. Kentät ovat salasanakenttiä vain kehittäjätilassa, ja App Store -käännöksessä ne ovat tyhjät. [R-12.6]
 6. Claude-API laskutetaan omistajan Console-organisaatiosta: omistaja luo avaimen ja tallentaa sen salaisuuteen, Julkaisija vie sen workeriin. Macin vanhaa Claude-avainta ei käytetä. [R-12.7]
 7. Julkaisija saa perua ilman kysymistä vain automaation samana päivänä luomat ylimääräiset varmenteet ja profiilit; vanhojen perumiseen tarvitaan omistajan lupa. Peruminen kirjataan, ja käyttökelpoinen allekirjoitusvarmenne säilyy. [R-10.15]
-8. Lupa-asetusten, avainten ja CLAUDE.md:n muutokseen ei riitä KK:n välittämä päätös: tarvitaan omistajan oma viesti siinä ikkunassa. Myös vanhentuneen tiedon korjaus. [R-7.1] [R-7.45] [P-261224-60]
+8. Lupa-asetusten, avainten ja CLAUDE.md:n muutokseen ei riitä KK:n välittämä päätös: vain omistajan oma viesti siinä ikkunassa. Myös vanhan tiedon korjaus. [R-7.1] [R-7.45] [P-261224-60] [P-261225-32]
 9. Lupa-asetustiedostoja ei viedä committiin. Jos sellainen on jo mainissa, rooli ei korjaa sitä, vaan kertoo KK:lle. [P-261101-1]
 10. Session lupaikkunan hyväksyy vain omistaja sen omassa ikkunassa; PT ei välitä sitä. Tarpeet kootaan yhteen tai käytetään jo ladattua. [R-11.5]
 11. Hylätty lupa tai esto koskee koko toimea: sitä ei muotoilla uudelleen, pilkota eikä ajeta skriptin tai toisen session kautta, ja lukko jää paikalleen. [R-7.25] [P-261105-4]
