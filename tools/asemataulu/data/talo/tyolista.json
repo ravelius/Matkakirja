@@ -47485,7 +47485,7 @@
   },
   {
    "otsikko": "Äänitysten jälkitarkistus pois",
-   "teksti": "Omistaja 08.51: äänityksiä ei muutenkaan pidä tarkistaa. Kortti aaniluvat-ja-aaniportti sääntö 11 [P-261117-16]; ääniohje aani.md PR 6945",
+   "teksti": "Omistaja 08.51: äänityksiä ei muutenkaan pidä tarkistaa. Kortti aaniportti sääntö 11 [P-261117-16]; ääniohje aani.md PR 6945",
    "lisa": "Jäävät: tekstin kuiva-ajo KK:lle, esitekstin leikkaus, tekninen portti ja viennin onnistuminen. aaniportti.py ja vie-paketti.sh eivät vaadi kuunteluraporttia (PT tarkisti).",
    "edistys": 5,
    "tila": "valmis",
@@ -47497,7 +47497,7 @@
   {
    "otsikko": "ÄÄ: Gemini-kuuntelu pois skripteistä",
    "teksti": "Omistaja 08.50: Googlen kuuntelua ei saa käyttää enää koskaan. ÄÄ poistaa Gemini-kuuntelukutsut skripteistä (sokko, numerotarkistus, kuuntele-era, kohdekysy, pakkovalinta)",
-   "lisa": "ÄÄ ehdottaa KK:lle korvaavan tarkistustavan. Kortti aaniluvat-ja-aaniportti sääntö 12, [P-261117-15]. PT tarkisti 17.11.: mikään ajastettu ajo tai käynnissä oleva prosessi ei kutsu Gemini-kuuntelua.",
+   "lisa": "ÄÄ ehdottaa KK:lle korvaavan tarkistustavan. Kortti aaniluvat sääntö 12, [P-261117-15]. PT tarkisti 17.11.: mikään ajastettu ajo tai käynnissä oleva prosessi ei kutsu Gemini-kuuntelua.",
    "edistys": 5,
    "tila": "valmis",
    "ts": 1795299097006,
@@ -49653,7 +49653,7 @@
   },
   {
    "otsikko": "Elevenin puheotot: ei tekoälykuuntelua eikä sanaporttia",
-   "teksti": "Omistaja 22.44: \"Äänitteitä ei kannata tarkastaa. Uskon että eleven on tarkempi kuin se millä niitä kuunnellaan\". KK: pois tekoälykuuntelu, litterointivertailu ja sanaportti puheotoista; tekninen portti, kieli fi ja alignment jäävät; ei koske sävelmäotteita eikä tehosteita. Raamattu P-261115-21, kortti aaniluvat-ja-aaniportti 10–11 (PR 6827).",
+   "teksti": "Omistaja 22.44: \"Äänitteitä ei kannata tarkastaa. Uskon että eleven on tarkempi kuin se millä niitä kuunnellaan\". KK: pois tekoälykuuntelu, litterointivertailu ja sanaportti puheotoista; tekninen portti, kieli fi ja alignment jäävät; ei koske sävelmäotteita eikä tehosteita. Raamattu P-261115-21, kortti aaniportti 10–11 (PR 6827).",
    "lisa": "",
    "edistys": 5,
    "tila": "valmis",

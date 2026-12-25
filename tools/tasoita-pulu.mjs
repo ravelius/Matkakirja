@@ -43,7 +43,7 @@ import { LIVIAN_VERSIOIDUT_AANET } from '../js/liviapuhe.js';
 
 export const PULU_TASO_LUFS = -17.2;
 /*
- * TRUE PEAK ≤ −1 dBTP (kortti aaniluvat-ja-aaniportti 9; KK 30.11.2026 klo 13.31). Vanha limitteri 0,97 päästi huiput
+ * TRUE PEAK ≤ −1 dBTP (kortti aaniportti 9; KK 30.11.2026 klo 13.31). Vanha limitteri 0,97 päästi huiput
  * −0,1 dBTP:hen, ja alimiterin oletus level=true nosti tulosta vielä 1/limit. Nyt limitteri toimii nelinkertaisella
  * näytteenottotaajuudella ilman automaattista tasonnostoa, ja limitteriin hävinnyt äänekkyys korvataan vahvistuksessa.
  */

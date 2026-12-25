@@ -1,7 +1,7 @@
 {
  "aiheet.json": {
-  "sha": "a016103ecf21d67e",
-  "aika": "2026-12-20T11:25:10.552Z"
+  "sha": "466b051407000467",
+  "aika": "2026-12-25T07:35:30.412Z"
  },
  "AIHEET.md": {
   "sha": "6cdd0aed586948ab",
@@ -194,10 +194,6 @@
  "aiheet/musiikki-ja-tehosteet.md": {
   "sha": "1723ed626f612ab3",
   "aika": "2026-12-24T07:28:03.880Z"
- },
- "aiheet/aaniluvat-ja-aaniportti.md": {
-  "sha": "14dbfe7cdca030ba",
-  "aika": "2026-12-23T12:37:07.351Z"
  },
  "aiheet/media-ja-ampari.md": {
   "sha": "7c4bea6f63292049",
@@ -660,7 +656,7 @@
   "aika": "2026-12-24T21:52:48.358Z"
  },
  "paatokset/2026-12/25.md": {
-  "sha": "607bbe890fa35063",
-  "aika": "2026-12-25T07:17:54.525Z"
+  "sha": "14a77b527d357744",
+  "aika": "2026-12-25T07:35:30.412Z"
  }
 }
