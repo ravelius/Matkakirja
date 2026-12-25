@@ -550,7 +550,7 @@ test('suomenkielisistä teksteistä ei puutu ä- ja ö-kirjaimia', async () => {
   const HETKEN_TUNNUS = /-paattyy-1565\b/g;
 
   // NELJÄS POIKKEUS: ämpärin äänikansio (media.matkakirja.app/aanet/...) on tiedostopolku, ei suomea; ämpäri on muuttumaton.
-  const AANET_POLKU = /media\.matkakirja\.app\/aanet\//g;
+  const AANET_POLKU = /media\.matkakirja\.app\/aanet\/(?:luennat\/v\d+\/tiedostot\/aanet\/)?/g;
 
   const kansio = new URL('../js/packs/', import.meta.url).pathname;
   const osumat = [];
