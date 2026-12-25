@@ -1673,6 +1673,28 @@
     }
    ],
    "muutokset": []
+  },
+  {
+   "tunnus": "S-62",
+   "nimi": "TILIEN KÄYTTÖPROSENTTI LUOVUTUKSESSA YHTEISEEN TIEDOSTOON",
+   "roolit": [
+    "kaikki"
+   ],
+   "vartija": "ei vartijaa",
+   "tila": "voimassa",
+   "kerrat": [
+    {
+     "pvm": "25.12.2026",
+     "klo": "16.20",
+     "lahde": "P-261225-33",
+     "sanat": "lisää asennus sivulle näkyviin kaikki claude tilit sähköposteilla nimettynä ja näytä niiden seuraava nollauspäivä ja siihen jäljellä oleva aika sekä viikkokäytön prosentti. jokainen sessio voisi aina luovutuksessa kirjoittaa prosenttiluvun muistiin yhteiseen tiedostoon mistä kaikki voivat sen lukea. joku ohjelma voi varmaan pitää tämän ajantasalla asenna sivulla",
+     "sha": "3b6a62e9eaebbb73",
+     "toisto": false,
+     "korvattu": null,
+     "kirjattu": "2026-12-25T14:21:15.545Z"
+    }
+   ],
+   "muutokset": []
   }
  ]
 }
