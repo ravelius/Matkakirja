@@ -1,6 +1,6 @@
 # AIHEET (generoitu: node tools/kirjaa.mjs; älä muokkaa käsin)
 
-Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
+Aiheita 71 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 
 | Tunnus | Nimi | Vastuu | Koko | Tarkistettu |
 |---|---|---|---|---|
@@ -31,7 +31,6 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | tekstit-ja-kieli | Tekstit ja kieli | SK | 2.9 kt | 12.11.2026 |
 | lahteet-ja-tarkistus | Lähteet ja tarkistus | SK | 3.0 kt | 12.11.2026 |
 | kertojaaanet | Kertojaäänet | ÄÄ | 3.0 kt | 12.11.2026 |
-| aaniluvat-ja-aaniportti | Ääniluvat ja ääniportti | ÄÄ | 1.4 kt | 23.12.2026 |
 | musiikki-ja-tehosteet | Musiikki ja tehosteet | ÄÄ | 3.0 kt | 12.11.2026 |
 | grafiikan-tuotanto | Grafiikan tuotanto | PT | 3.0 kt | 1.12.2026 |
 | mallit-ja-3d | Mallit ja 3D | LAV | 3.0 kt | 10.12.2026 |
@@ -71,7 +70,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | valo-ja-varjot | Valo ja varjot | VS | 3.0 kt | 23.12.2026 |
 | materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.9 kt | 23.12.2026 |
 | aaniluvat | Ääniluvat | ÄÄ | 2.9 kt | 22.12.2026 |
-| aaniportti | Ääniportti | ÄÄ | 1.5 kt | 9.12.2026 |
+| aaniportti | Ääniportti | ÄÄ | 2.2 kt | 25.12.2026 |
 | nostot | Nostot | NUI | 2.9 kt | 9.12.2026 |
 | noston-kohtaukset | Noston kohtaukset | NUI | 1.5 kt | 9.12.2026 |
 | kadut-ja-pinnat | Kadut ja pinnat | NS | 3.0 kt | 9.12.2026 |
