@@ -504,7 +504,7 @@ export const FOKUSVIRTA_ISTANBUL = {
     },
     {
       id: 'camondo',
-      nappi: 'Pankkiiri, joka kuoli isoisän matkavuonna',
+      nappi: 'Pankkiiri, joka kuoli isoisän lähtövuonna',
       otsikko: 'Kreivi Camondo ja köyhien koulu',
       /*
        * Faktat: takyt-istanbul.md, täky 7. Kuolinpäivä, hautajaispäivä,

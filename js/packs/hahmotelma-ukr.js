@@ -962,7 +962,7 @@ export const HAHMOTELMA_UKR = [
     lahi: true,
     kysymykset: [
       'Minä vuonna Askanija-Novan luonnonsuojelualue perustettiin?',
-      'Kuinka vanha Friedrich Falz-Fein oli isoisän matkan aikaan 1873?',
+      'Kuinka vanha Friedrich Falz-Fein oli isoisän lähtövuonna 1873?',
     ],
     korostukset: ['Przewalskinhevosten|Przewalskinhevosten', 'Friedrich Falz-Fein|Friedrich Falz-Fein'],
     nappi: 'Perustaja on vasta kymmenvuotias poika isoisän matkan aikaan',

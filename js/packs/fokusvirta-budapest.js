@@ -594,9 +594,9 @@ export const FOKUSVIRTA_BUDAPEST = {
      */
     kuva: {
       tiedosto: 'Budapest, Lánchíd a budai hídfőtől nézve, 1873-1880 között. - Fortepan 82081.jpg',
-      lyhyt: 'Ketjusilta Budan sillanpäältä vuosien 1873–1880 väliltä, isoisän matkavuonna tai heti sen jälkeen.',
+      lyhyt: 'Ketjusilta Budan sillanpäältä vuosien 1873–1880 väliltä, isoisän lähtövuonna tai heti sen jälkeen.',
       selite: 'Ketjusilta Budan puoleiselta sillanpäältä kuvattuna '
-        + 'vuosien 1873 ja 1880 välillä — isoisän matkavuonna tai aivan '
+        + 'vuosien 1873 ja 1880 välillä — isoisän lähtövuonna tai aivan '
         + 'sen jälkeen.',
       lahde: 'Fortepan / Budapest Főváros Levéltára, Wikimedia Commons '
         + '(public domain)',

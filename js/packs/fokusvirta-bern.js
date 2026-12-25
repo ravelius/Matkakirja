@@ -39,7 +39,7 @@ export const FOKUSVIRTA_BERN = {
           + 'kustannuksella.',
       selite: 'Bundes-Rathaus, nykyinen Bundeshaus West, rakennettiin '
           + '1852–1857 Jakob Friedrich Studerin suunnitelmin. Isoisän '
-          + 'matkavuonna 1873 se oli liittopalatsin ainoa siipi.',
+          + 'lähtövuonna 1873 se oli liittopalatsin ainoa siipi.',
       lahde: 'Carl Durheim, Commons (PD)',
     },
   },

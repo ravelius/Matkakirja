@@ -424,7 +424,7 @@ export const FOKUSVIRTA_MADRID = {
       nappi: 'Neljä johtajaa yhdessätoista kuukaudessa',
       otsikko: 'Tasavallan vuosi',
       teksti: 'Se huuto, jonka kuulit kahviloissa, oli aiheellista. '
-        + 'Tasavallan johdossa vaihtui isoisäsi matkavuonna neljä '
+        + 'Tasavallan johdossa vaihtui isoisäsi lähtövuonna neljä '
         + 'miestä. Estanislao Figueras kesti helmikuusta kesäkuuhun. '
         + 'Francisco Pi y Margall aloitti 11. kesäkuuta ja kesti 37 '
         + 'päivää: hän kieltäytyi tukahduttamasta etelän kapinoita '

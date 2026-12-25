@@ -4612,7 +4612,7 @@ export const LIPPUTIEDOT = {
         + 'käytti Irlannin tasavalta vapaussodassa 1919–1921 ja sen '
         + 'jälkeen vapaavaltio; vuoden 1937 perustuslaki nosti sen '
         + 'lyhyellä pykälällä valtion lipuksi.',
-      'Isoisän matkavuonna 1873 mitään tästä ei ollut. Irlanti oli '
+      'Isoisän lähtövuonna 1873 mitään tästä ei ollut. Irlanti oli '
         + 'osa Yhdistynyttä kuningaskuntaa, ja saaren omana merkkinä '
         + 'liehui vihreä harppulippu. Trikolori oli tuolloin harvinainen '
         + 'salaseurojen tunnus — kuvaavaa on, että sen värijärjestystä '
@@ -4680,7 +4680,7 @@ export const LIPPUTIEDOT = {
         + 'jälkeen 1963, ja vuodesta 1974 saari on ollut jaettu; '
         + 'pohjoisosassa liehuu oma lippunsa, jota Kyproksen tasavalta '
         + 'ja YK:n jäsenmaat Turkkia lukuun ottamatta eivät tunnusta. '
-        + 'Isoisän matkavuonna 1873 saari oli osmanien hallussa; '
+        + 'Isoisän lähtövuonna 1873 saari oli osmanien hallussa; '
         + 'britit ottivat sen hoitoonsa vasta 1878.',
     ],
     versiot: [
@@ -4735,7 +4735,7 @@ export const LIPPUTIEDOT = {
       'Assadin hallinnon kaaduttua joulukuussa 2024 siirtymähallinto '
         + 'palautti itsenäisyyden lipun, ja vuoden 2025 '
         + 'perustuslaillinen julistus vahvisti sen valtion lipuksi '
-        + 'mittasuhteessa 2:3. Isoisän matkavuonna 1873 Syyrialla ei '
+        + 'mittasuhteessa 2:3. Isoisän lähtövuonna 1873 Syyrialla ei '
         + 'ollut omaa lippua lainkaan: alue oli Osmanivaltakunnan '
         + 'Syyrian vilajetti, ja salossa liehui sulttaanin lippu.',
     ],
@@ -4794,7 +4794,7 @@ export const LIPPUTIEDOT = {
         + 'Adenin siirtomaa ja suojelusalueet, ja itsenäistyttyään '
         + '1967 siitä tuli Jemenin kansandemokraattinen tasavalta, '
         + 'arabimaailman ainoa sosialistinen valtio.',
-      'Isoisän matkavuonna 1873 Jemenissä oli kaksi valtaa. Osmanit '
+      'Isoisän lähtövuonna 1873 Jemenissä oli kaksi valtaa. Osmanit '
         + 'olivat juuri palanneet ylängölle ja ottaneet Sanaan '
         + 'haltuunsa, ja etelässä Aden oli ollut brittien tukikohtana '
         + 'vuodesta 1839 — Suezin kanavan avaamisen jälkeen 1869 se '
@@ -4870,7 +4870,7 @@ export const LIPPUTIEDOT = {
         + '14. helmikuuta 2002, jotta kukin kolmio vastaisi yhtä '
         + 'islamin viidestä pilarista. Samana päivänä Bahrainista '
         + 'tuli kuningaskunta.',
-      'Isoisän matkavuonna 1873 saarilla liehui punavalkoinen lippu '
+      'Isoisän lähtövuonna 1873 saarilla liehui punavalkoinen lippu '
         + 'ilman sahalaitaa, ja Bahrain eli helmenkalastuksesta: '
         + 'Persianlahden helmet olivat maailmanmarkkinoiden parhaita '
         + 'siihen asti, kunnes japanilaiset viljellyt helmet '

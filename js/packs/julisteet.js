@@ -93,7 +93,7 @@ export const JULISTEET = {
     kaupunki: 'Moskova',
     otsikko: 'Moskova 1873',
     lyhyt: 'Moskova 1873: vanha pääkaupunki, jonka ensimmäinen hevosraitiotie on tuore.',
-    selite: 'Isoisän matkavuonna Moskova oli keisarikunnan vanha pääkaupunki, '
+    selite: 'Isoisän lähtövuonna Moskova oli keisarikunnan vanha pääkaupunki, '
       + 'jonka hallinto istui Pietarissa — kaupungin ensimmäinen hevosraitiotie '
       + 'oli avattu vasta edellisenä vuonna 1872.',
   },
@@ -111,7 +111,7 @@ export const JULISTEET = {
     kaupunki: 'Kairo',
     otsikko: 'Kairo 1873',
     lyhyt: 'Kairo 1873: velkaantunut Egypti on juuri myymässä Suezin kanavan osakkeitaan.',
-    selite: 'Isoisän matkavuonna sulttaanin firmaani vahvisti khedivi Ismailin '
+    selite: 'Isoisän lähtövuonna sulttaanin firmaani vahvisti khedivi Ismailin '
       + 'Egyptin lähes itsenäiseksi — velkaantunut maa myi Suezin kanavan '
       + 'osakkeensa briteille kaksi vuotta myöhemmin.',
   },
@@ -170,7 +170,7 @@ export const JULISTEET = {
     kaupunki: 'Rooma',
     otsikko: 'Rooma 1873',
     lyhyt: 'Rooma 1873: tuore pääkaupunki, jonka Termini-asema valmistuu vasta ensi vuonna.',
-    selite: 'Isoisän matkavuonna Rooma oli ollut Italian pääkaupunki vasta '
+    selite: 'Isoisän lähtövuonna Rooma oli ollut Italian pääkaupunki vasta '
       + 'kaksi vuotta, ja paavin aikaan aloitettu Terminin pääteasema '
       + 'valmistui vasta seuraavana vuonna.',
   },
@@ -196,7 +196,7 @@ export const JULISTEET = {
     kaupunki: 'Venetsia',
     otsikko: 'Venetsia 1873',
     lyhyt: 'Venetsia 1873: vasta seitsemän vuotta Italiaa, rautatiepenger yhdistää mantereeseen.',
-    selite: 'Isoisän matkavuonna Venetsia oli kuulunut Italiaan vasta '
+    selite: 'Isoisän lähtövuonna Venetsia oli kuulunut Italiaan vasta '
       + 'seitsemän vuotta, ja mantereelta kaupunkiin tultiin vuonna 1846 '
       + 'valmistunutta rautatiepengertä pitkin.',
   },
@@ -283,7 +283,7 @@ export const JULISTEET = {
     kaupunki: 'Marseille',
     otsikko: 'Marseille 1873',
     lyhyt: 'Marseille 1873: Suezin kanava on juuri tehnyt satamasta Ranskan portin itään.',
-    selite: 'Isoisän matkavuonna kukkulan Notre-Dame de la Garde oli vihitty '
+    selite: 'Isoisän lähtövuonna kukkulan Notre-Dame de la Garde oli vihitty '
       + 'vasta yhdeksän vuotta aiemmin 1864, ja vuonna 1869 avattu Suezin '
       + 'kanava oli juuri tehnyt satamasta Ranskan portin itään.',
   },
@@ -292,7 +292,7 @@ export const JULISTEET = {
     kaupunki: 'Lissabon',
     otsikko: 'Lissabon 1873',
     lyhyt: 'Lissabon 1873: hevosraitiovaunut ovat vasta vuoden vanha uutuus.',
-    selite: 'Isoisän matkavuonna Lissabonin hevosraitiovaunut olivat aivan '
+    selite: 'Isoisän lähtövuonna Lissabonin hevosraitiovaunut olivat aivan '
       + 'uusi asia: Carris aloitti liikenteen 18. syyskuuta 1872, vain vuotta '
       + 'aiemmin.',
   },
@@ -328,7 +328,7 @@ export const JULISTEET = {
     kaupunki: 'Krakova',
     otsikko: 'Krakova 1873',
     lyhyt: 'Krakova 1873: Wawel on yhä itävaltalainen kasarmi, ei kuninkaiden linna.',
-    selite: 'Isoisän matkavuonna Puolan kuninkaiden Wawel oli itävaltalainen '
+    selite: 'Isoisän lähtövuonna Puolan kuninkaiden Wawel oli itävaltalainen '
       + 'kasarmi: keisari Frans Joosef käski sotaväen pois linnasta vasta '
       + 'vuonna 1905.',
   },
@@ -337,7 +337,7 @@ export const JULISTEET = {
     kaupunki: 'Varsova',
     otsikko: 'Varsova 1873',
     lyhyt: 'Varsova 1873: Kierbedźin ristikkosilta on Veikselin ensimmäinen teräksinen ylitys.',
-    selite: 'Isoisän matkavuonna Veiksel ylitettiin Kierbedźin siltaa pitkin: '
+    selite: 'Isoisän lähtövuonna Veiksel ylitettiin Kierbedźin siltaa pitkin: '
       + '474 metriä pitkä ristikkosilta avattiin 22. marraskuuta 1864 ja oli '
       + 'Varsovan ensimmäinen teräksinen jokisilta.',
   },
@@ -346,7 +346,7 @@ export const JULISTEET = {
     kaupunki: 'Helsinki',
     otsikko: 'Helsinki 1873',
     lyhyt: 'Helsinki 1873: uusi rata Pietariin sitoo sen keisarikunnan pääkaupunkiin.',
-    selite: 'Isoisän matkavuonna Helsinki oli ollut kolme vuotta kiinni '
+    selite: 'Isoisän lähtövuonna Helsinki oli ollut kolme vuotta kiinni '
       + 'keisarikunnan pääkaupungissa: Riihimäen ja Pietarin välinen rata '
       + 'valmistui 1870.',
   },
@@ -367,7 +367,7 @@ export const JULISTEET = {
     kaupunki: 'Tallinna',
     otsikko: 'Reval 1873',
     lyhyt: 'Reval 1873: Toompea on yhä oma erillinen kaupunkinsa alakaupungin vieressä.',
-    selite: 'Isoisän matkavuonna kaupungin virallinen nimi oli Reval ja '
+    selite: 'Isoisän lähtövuonna kaupungin virallinen nimi oli Reval ja '
       + 'Toompea oli yhä oma erillinen kaupunkinsa — se liitettiin alakaupunkiin '
       + 'vasta vuonna 1877.',
   },
@@ -428,7 +428,7 @@ export const JULISTEET = {
     kaupunki: 'Dubai',
     otsikko: 'Dubai 1873',
     lyhyt: 'Dubai 1873: palmunlehväkylä helmenkalastajille lahden molemmin puolin.',
-    selite: 'Isoisän matkavuonna Dubai oli helmenkalastajakylä lahden '
+    selite: 'Isoisän lähtövuonna Dubai oli helmenkalastajakylä lahden '
       + 'molemmin puolin, ja sen talot olivat palmunlehvistä (barasti) — '
       + 'puolet Bur Dubaista paloi maan tasalle vuoden 1896 tulipalossa.',
   },
@@ -437,7 +437,7 @@ export const JULISTEET = {
     kaupunki: 'Petra',
     otsikko: 'Petra 1873',
     lyhyt: 'Petra 1873: länsimaille vasta kuusikymmentä vuotta tunnettu kalliokaupunki.',
-    selite: 'Isoisän matkavuonna Petra oli ollut länsimaiden tiedossa vasta '
+    selite: 'Isoisän lähtövuonna Petra oli ollut länsimaiden tiedossa vasta '
       + 'kuusikymmentä vuotta: sveitsiläinen Johann Ludwig Burckhardt pääsi '
       + 'beduiinioppaan kanssa kalliokaupunkiin vuonna 1812.',
   },
@@ -446,7 +446,7 @@ export const JULISTEET = {
     kaupunki: 'Medina',
     otsikko: 'Medina 1873',
     lyhyt: 'Medina 1873: Profeetan moskeija on vasta kaksitoista vuotta vanha uudisrakennus.',
-    selite: 'Isoisän matkavuonna Profeetan moskeija oli vasta kaksitoista '
+    selite: 'Isoisän lähtövuonna Profeetan moskeija oli vasta kaksitoista '
       + 'vuotta vanha uudisrakennus: sulttaani Abdülmecidin uudistus alkoi 1849 '
       + 'ja kesti kolmetoista vuotta, ja Vihreä kupoli oli maalattu vihreäksi '
       + 'vuonna 1837.',
@@ -456,7 +456,7 @@ export const JULISTEET = {
     kaupunki: 'Mekka',
     otsikko: 'Mekka 1873',
     lyhyt: 'Mekka 1873: Pyhä moskeija on säilynyt lähes muuttumattomana vuodesta 1629.',
-    selite: 'Isoisän matkavuonna Pyhä moskeija oli yhä siinä asussa, jonka '
+    selite: 'Isoisän lähtövuonna Pyhä moskeija oli yhä siinä asussa, jonka '
       + 'sulttaani Murad IV:n korjaus antoi sille vuonna 1629: kivipylväikkö ja '
       + 'seitsemän minareettia säilyivät lähes kolmesataa vuotta muuttumatta.',
   },
@@ -465,7 +465,7 @@ export const JULISTEET = {
     kaupunki: 'Kappadokia',
     otsikko: 'Kappadokia 1873',
     lyhyt: 'Kappadokia 1873: kalliokirkoissa elettiin yhä, mutta maanalaiset kaupungit ovat unohtuneet.',
-    selite: 'Isoisän matkavuonna tuffikartioiden asunnoissa ja kalliokirkoissa '
+    selite: 'Isoisän lähtövuonna tuffikartioiden asunnoissa ja kalliokirkoissa '
       + 'elettiin yhä, mutta suuret maanalaiset kaupungit olivat unohtuneet — '
       + 'Derinkuyu löytyi vasta 1963, kun talon seinän takaa paljastui huone.',
   },
@@ -474,7 +474,7 @@ export const JULISTEET = {
     kaupunki: 'Persepolis',
     otsikko: 'Persepolis 1873',
     lyhyt: 'Persepolis 1873: matkalaiset kaivertavat nimiään pylväisiin ennen tieteellisiä kaivauksia.',
-    selite: 'Isoisän matkavuonna Dareioksen terassilla kävi vain matkalaisia, '
+    selite: 'Isoisän lähtövuonna Dareioksen terassilla kävi vain matkalaisia, '
       + 'jotka kaiversivat nimensä pylväisiin: ensimmäiset tieteelliset '
       + 'kaivaukset alkoivat vasta 1931.',
   },
@@ -501,7 +501,7 @@ export const JULISTEET = {
     kaupunki: 'Rub al-Khali',
     otsikko: 'Rub al-Khali 1873',
     lyhyt: 'Rub al-Khali 1873: hiekkameren ovat ylittäneet toistaiseksi vain beduiinit.',
-    selite: 'Isoisän matkavuonna hiekkameren yli olivat kulkeneet vain siellä '
+    selite: 'Isoisän lähtövuonna hiekkameren yli olivat kulkeneet vain siellä '
       + 'asuvat beduiinit: ensimmäiset ulkopuolisten dokumentoidut ylitykset '
       + 'tehtiin vasta 1930-luvun alussa.',
   },
@@ -510,7 +510,7 @@ export const JULISTEET = {
     kaupunki: 'Tromssa',
     otsikko: 'Tromssa 1873',
     lyhyt: 'Tromssa 1873: arktisen pyynnin uusi pääpaikka saa juuri oman museonsa.',
-    selite: 'Isoisän matkavuonna Tromssa oli ohittanut Hammerfestin arktisen '
+    selite: 'Isoisän lähtövuonna Tromssa oli ohittanut Hammerfestin arktisen '
       + 'pyynnin pääpaikkana ja saanut edellisenä vuonna 1872 oman museonsa; '
       + 'sen jäämerimiehiä värvättiin myöhemmin lähes joka retkikuntaan.',
   },
@@ -564,7 +564,7 @@ export const JULISTEET = {
     kaupunki: 'Dubrovnik',
     otsikko: 'Ragusa 1873',
     lyhyt: 'Ragusa 1873: entinen kauppatasavalta on nyt Itävallan Dalmatian pikkukaupunki.',
-    selite: 'Isoisän matkavuonna kaupungin virallinen nimi oli Ragusa ja se oli '
+    selite: 'Isoisän lähtövuonna kaupungin virallinen nimi oli Ragusa ja se oli '
       + 'Itävallan Dalmatian kuningaskunnan pikkukaupunki — oma kauppatasavalta '
       + 'oli lakkautettu vuonna 1808.',
   },
@@ -582,7 +582,7 @@ export const JULISTEET = {
     kaupunki: 'Vilna',
     otsikko: 'Vilna 1873',
     lyhyt: 'Vilna 1873: liettuankieliset kirjat kannetaan rajan yli kirjoituskiellon aikana salaa.',
-    selite: 'Isoisän matkavuonna liettuan kielen painaminen latinalaisin '
+    selite: 'Isoisän lähtövuonna liettuan kielen painaminen latinalaisin '
       + 'kirjaimin oli kielletty — kielto oli voimassa 1865–1904, ja kirjat '
       + 'kannettiin rajan yli salaa kirjankantajien selässä.',
   },
@@ -591,7 +591,7 @@ export const JULISTEET = {
     kaupunki: 'Oslo',
     otsikko: 'Christiania 1873',
     lyhyt: 'Christiania 1873: kuningas lakkauttaa Norjan sijaishallitsijan viran.',
-    selite: 'Isoisän matkavuonna kaupungin nimi kirjoitettiin Christiania, ja kuningas '
+    selite: 'Isoisän lähtövuonna kaupungin nimi kirjoitettiin Christiania, ja kuningas '
       + 'Oscar II lakkautti samana vuonna 1873 Norjan sijaishallitsijan viran — '
       + 'askel kohti maan omaa hallitusta.',
   },
@@ -636,7 +636,7 @@ export const JULISTEET = {
     kaupunki: 'Kuwait',
     otsikko: 'Kuwait 1873',
     lyhyt: 'Kuwait 1873: dhow-veistämöt palvelevat Persianlahden ja Intian välistä kauppaa.',
-    selite: 'Isoisän matkavuonna Kuwait oli Persianlahden tärkein dhow-veneiden '
+    selite: 'Isoisän lähtövuonna Kuwait oli Persianlahden tärkein dhow-veneiden '
       + 'veistämö, ja sen rannalla rakennetut alukset kuljettivat suuren osan '
       + 'Intian, Itä-Afrikan ja Punaisenmeren satamien välisestä kaupasta.',
   },
@@ -645,7 +645,7 @@ export const JULISTEET = {
     kaupunki: 'Masqat',
     otsikko: 'Masqat 1873',
     lyhyt: 'Masqat 1873: Sansibarin itsenäistyttyä Omanin merivalta on hiipunut.',
-    selite: 'Isoisän matkavuonna Masqat oli menettänyt valtakuntansa rikkaimman '
+    selite: 'Isoisän lähtövuonna Masqat oli menettänyt valtakuntansa rikkaimman '
       + 'puolen: sulttaani Saidin kuoltua 1856 Sansibarista tuli oma '
       + 'sulttaanikuntansa, ja Omanin merivalta hiipui.',
   },
@@ -663,7 +663,7 @@ export const JULISTEET = {
     kaupunki: 'Izmir',
     otsikko: 'Smyrna 1873',
     lyhyt: 'Smyrna 1873: täältä lähtee nykyisen Turkin ensimmäinen rautatie.',
-    selite: 'Isoisän matkavuonna kaupungin nimi oli lännessä Smyrna ja sieltä '
+    selite: 'Isoisän lähtövuonna kaupungin nimi oli lännessä Smyrna ja sieltä '
       + 'lähti nykyisen Turkin ensimmäinen rautatie: Aydınin rata aloitettiin '
       + '1856 ja saatiin valmiiksi 1867.',
   },
@@ -688,7 +688,7 @@ export const JULISTEET = {
     kaupunki: 'Aleppo',
     otsikko: 'Aleppo 1873',
     lyhyt: 'Aleppo 1873: vilajetin pääkaupungin karavaanikauppa kääntyy laskuun Suezin kanavan myötä.',
-    selite: 'Isoisän matkavuonna Aleppo oli vuonna 1866 perustetun Halepin '
+    selite: 'Isoisän lähtövuonna Aleppo oli vuonna 1866 perustetun Halepin '
       + 'vilajetin pääkaupunki, mutta sen vuosisatainen karavaanikauppa oli '
       + 'kääntynyt laskuun heti Suezin kanavan avauduttua 1869.',
   },
@@ -697,7 +697,7 @@ export const JULISTEET = {
     kaupunki: 'Damaskos',
     otsikko: 'Damaskos 1873',
     lyhyt: 'Damaskos 1873: pyhiinvaelluskaravaanin lähtöpaikka, jonka moskeija on vuosisatoja vanha.',
-    selite: 'Isoisän matkavuonna Damaskos oli osmanien Syyrian vilajetin '
+    selite: 'Isoisän lähtövuonna Damaskos oli osmanien Syyrian vilajetin '
       + 'pääkaupunki ja Mekan-pyhiinvaelluskaravaanin perinteinen lähtöpaikka; '
       + 'sen Umaijadien moskeija oli valmistunut jo vuonna 715.',
   },
@@ -716,7 +716,7 @@ export const JULISTEET = {
     kaupunki: 'Riad',
     otsikko: 'Riad 1873',
     lyhyt: 'Riad 1873: savitiilimuurien pääkaupunkia repii valtataistelu keskeneräisen linnoituksen ympärillä.',
-    selite: 'Isoisän matkavuonna Riad oli savitiilimuurien ympäröimä Nejdin '
+    selite: 'Isoisän lähtövuonna Riad oli savitiilimuurien ympäröimä Nejdin '
       + 'emiraatin pääkaupunki, jota Faisalin poikien valtataistelu repi — '
       + 'Masmakin linnoitusta oli muurattu vuodesta 1865, ja se valmistui '
       + 'vasta 1895.',
@@ -726,7 +726,7 @@ export const JULISTEET = {
     kaupunki: 'Tabriz',
     otsikko: 'Tabriz 1873',
     lyhyt: 'Tabriz 1873: kruununprinssin kaupunki, jonka basaari yhdistää idän ja Mustanmeren kaupan.',
-    selite: 'Isoisän matkavuonna Tabriz oli Persian kruununprinssin '
+    selite: 'Isoisän lähtövuonna Tabriz oli Persian kruununprinssin '
       + 'asuinkaupunki ja maan tärkein kauppapaikka, jonka katetun basaarin '
       + 'kautta kulki idän ja Mustanmeren välinen tavaravirta.',
   },
@@ -744,7 +744,7 @@ export const JULISTEET = {
     kaupunki: 'Isfahan',
     otsikko: 'Isfahan 1873',
     lyhyt: 'Isfahan 1873: safavidien loiston jäänteet, pääkaupunki siirtyi Teheraniin jo sata vuotta sitten.',
-    selite: 'Isoisän matkavuonna Isfahanissa asui enää noin 60 000 ihmistä '
+    selite: 'Isoisän lähtövuonna Isfahanissa asui enää noin 60 000 ihmistä '
       + 'safavidien loiston jäänteissä: Persian pääkaupunki oli siirretty '
       + 'Teheraniin jo vuonna 1775.',
   },
@@ -754,7 +754,7 @@ export const JULISTEET = {
     otsikko: 'Sanaa 1873',
     lyhyt: 'Sanaa 1873: osmanit ovat juuri vallanneet kaupungin Jemenin hallintokeskuksekseen.',
     selite: 'Osmanit valtasivat Sanaan vasta 1872 Ahmed Muhtar Pashan '
-      + 'johdolla, joten isoisän matkavuonna kaupunki oli juuri tullut '
+      + 'johdolla, joten isoisän lähtövuonna kaupunki oli juuri tullut '
       + 'osmanien Jemenin hallintokaupungiksi.',
   },
   aden: {
@@ -1147,7 +1147,7 @@ export const JULISTEET = {
     kaupunki: 'Bergen',
     otsikko: 'Bergen 1873',
     lyhyt: 'Bergen 1873: Bryggenin puukauppiaskaupunki elää nopean kasvun ja taiteen aikaa.',
-    selite: 'Isoisän matkavuonna 1873 Bergen eli nopean kasvun ja taiteen '
+    selite: 'Isoisän lähtövuonna 1873 Bergen eli nopean kasvun ja taiteen '
       + 'aikaa: viulisti Ole Bull oli edellisenä vuonna ostanut Lysøenin '
       + 'saaren, ja pian sen jälkeen Henrik Ibsen pyysi kaupungista lähtöisin '
       + 'olevaa Edvard Griegiä säveltämään musiikin Peer Gynt -näytelmäänsä.',
@@ -1157,7 +1157,7 @@ export const JULISTEET = {
     kaupunki: 'Sevilla',
     otsikko: 'Sevilla 1873',
     lyhyt: 'Sevilla 1873: Giraldan torni ja Guadalquivirin uusi rautasilta.',
-    selite: 'Isoisän matkavuonna Sevilla oli juuri saanut ensimmäisen '
+    selite: 'Isoisän lähtövuonna Sevilla oli juuri saanut ensimmäisen '
       + 'kiinteän siltansa: vuonna 1852 valmistunut Trianan rautasilta '
       + 'korvasi lähes seitsemän vuosisataa palvelleen venesillan '
       + 'Guadalquivir-joen yli.',

@@ -584,7 +584,7 @@ export const EUROPE_QUESTIONS = {
    */
   minsk: [
     {
-      q: 'Mikä oli Minskin asema vuonna 1873, isoisän matkan aikaan?',
+      q: 'Mikä oli Minskin asema isoisän lähtövuonna 1873?',
       options: [
         'Venäjän keisarikunnan Minskin kuvernementin keskus',
         'Puolan kuningaskunnan pääkaupunki',
@@ -738,7 +738,7 @@ export const EUROPE_QUESTIONS = {
   ],
   vaduz: [
     {
-      q: 'Mikä uusi rakennus vihittiin Vaduzissa käyttöön vuonna 1873, isoisän matkavuonna?',
+      q: 'Mikä uusi rakennus vihittiin Vaduzissa käyttöön vuonna 1873, isoisän lähtövuonna?',
       options: [
         'neogoottilainen St. Florinin kirkko',
         'Kunstmuseum Liechtenstein',
@@ -788,7 +788,7 @@ export const EUROPE_QUESTIONS = {
   ],
   monaco: [
     {
-      q: 'Kuka hallitsi Monacoa isoisän matkan aikaan vuonna 1873?',
+      q: 'Kuka hallitsi Monacoa isoisän lähtövuonna 1873?',
       options: [
         'Honoré II',
         'Charles III',
@@ -837,7 +837,7 @@ export const EUROPE_QUESTIONS = {
   ],
   skopje: [
     {
-      q: 'Mikä uusi yhteys valmistui Skopjeen isoisän matkavuonna 1873?',
+      q: 'Mikä uusi yhteys valmistui Skopjeen isoisän lähtövuonna 1873?',
       options: [
         'kanava Egeanmerelle',
         'rautatie Salonikiin',
@@ -885,7 +885,7 @@ export const EUROPE_QUESTIONS = {
   ],
   tirana: [
     {
-      q: 'Mikä seuraavista seisoi jo Tiranassa isoisän matkavuonna 1873?',
+      q: 'Mikä seuraavista seisoi jo Tiranassa isoisän lähtövuonna 1873?',
       options: [
         'Et\'hem Beyn moskeija ja kellotorni',
         'Tiranan pyramidi',
@@ -939,7 +939,7 @@ export const EUROPE_QUESTIONS = {
   ],
   zagreb: [
     {
-      q: 'Mikä seuraavista oli jo olemassa Zagrebissa isoisän matkavuonna 1873?',
+      q: 'Mikä seuraavista oli jo olemassa Zagrebissa isoisän lähtövuonna 1873?',
       options: [
         'Ban Jelačićin ratsastajapatsas Ban Jelačić -aukiolla',
         'Lotrščakin tornin keskipäivän tykki',
@@ -991,7 +991,7 @@ export const EUROPE_QUESTIONS = {
   ],
   bern: [
     {
-      q: 'Mikä seuraavista oli jo olemassa Bernissä isoisän matkavuonna 1873?',
+      q: 'Mikä seuraavista oli jo olemassa Bernissä isoisän lähtövuonna 1873?',
       options: [
         'Bundes-Rathaus eli nykyinen Bundeshaus West',
         'Kupolilla varustettu parlamenttirakennus',
@@ -1045,7 +1045,7 @@ export const EUROPE_QUESTIONS = {
   ],
   podgorica: [
     {
-      q: 'Minkä valtakunnan kaupunki Podgorica oli isoisän matkavuonna 1873?',
+      q: 'Minkä valtakunnan kaupunki Podgorica oli isoisän lähtövuonna 1873?',
       options: [
         'Ottomaanien valtakunnan',
         'Montenegron ruhtinaskunnan',
@@ -1097,7 +1097,7 @@ export const EUROPE_QUESTIONS = {
   ],
   bratislava: [
     {
-      q: 'Millainen silta ylitti Tonavan Pozsonyssa isoisän matkavuonna 1873?',
+      q: 'Millainen silta ylitti Tonavan Pozsonyssa isoisän lähtövuonna 1873?',
       options: [
         'Laivojen varaan rakennettu ponttonisilta',
         'Teräksinen kaarisilta',
@@ -1149,7 +1149,7 @@ export const EUROPE_QUESTIONS = {
   ],
   luxemburg: [
     {
-      q: 'Missä valtiomuodossa Luxemburg on isoisän matkan aikaan vuonna 1873?',
+      q: 'Missä valtiomuodossa Luxemburg on isoisän lähtövuonna 1873?',
       options: [
         'itsenäinen suurherttuakunta henkilöunionissa Alankomaiden kanssa',
         'Preussin maakunta',
@@ -1171,7 +1171,7 @@ export const EUROPE_QUESTIONS = {
       source: 'https://en.wikipedia.org/wiki/Luxembourg_City',
     },
     {
-      q: 'Mitä Luxemburgin kaupungin linnoitukselle tapahtuu isoisän matkan aikaan 1873?',
+      q: 'Mitä Luxemburgin kaupungin linnoitukselle tapahtuu isoisän lähtövuonna 1873?',
       options: [
         'sitä puretaan Lontoon sopimuksen vaatimuksesta',
         'sitä vahvistetaan uusilla tykkitorneilla',
@@ -1336,7 +1336,7 @@ export const EUROPE_QUESTIONS = {
       source: 'https://en.wikipedia.org/wiki/Valletta',
     },
     {
-      q: 'Minkä maan hallinnassa Malta oli isoisän matkan aikaan 1873?',
+      q: 'Minkä maan hallinnassa Malta oli isoisän lähtövuonna 1873?',
       options: ['Ranskan', 'Osmanien valtakunnan', 'Britannian', 'Espanjan'],
       correct: 2,
       level: 2,

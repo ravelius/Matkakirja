@@ -3544,7 +3544,7 @@ export const SKANDAALIT = {
         + 'kun tutkimusten tulokset olivat tulleet julki. Oikeudenkäynnissä '
         + 'syytetyt vapautettiin.'
         + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 tätä skandaalia ei vielä ollut. Banca '
+        + 'Isoisäsi lähtövuonna 1873 tätä skandaalia ei vielä ollut. Banca '
         + 'Romana oli jo olemassa: se oli alun perin paavinvaltion pankki, ja '
         + 'se otti vanhan nimensä Banca Romana takaisin, kun Rooma oli '
         + 'liitetty Italiaan vuonna 1870. Skandaali paljastui vasta noin 20 vuotta myöhemmin, joten '

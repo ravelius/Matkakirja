@@ -131,7 +131,7 @@ const NASONE_VISA = {
   oikea: 0,
   fakta: 'Nasone tarkoittaa isoa nenää, ja nimi tuli vasta myöhemmästä, '
     + 'yhdestä kaarevasta suusta. Turismo Roman ja Acean mukaan ensimmäiset '
-    + 'tulivat vuonna 1874, joten isoisän matkavuonna 1873 niitä ei ehkä '
+    + 'tulivat vuonna 1874, joten isoisän lähtövuonna 1873 niitä ei ehkä '
     + 'vielä ollut.',
 };
 

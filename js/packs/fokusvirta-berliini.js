@@ -260,7 +260,7 @@ export const FOKUSVIRTA_BERLIINI = {
         + 'pylväs sai uuden merkityksen: harjalle lisättiin 8,3 metriä '
         + 'korkea pronssinen Victoria, jota alkuperäisissä '
         + 'suunnitelmissa ei ollut lainkaan. Vihkiäiset pidettiin 2. '
-        + 'syyskuuta 1873, isoisäsi matkavuonna. Berliiniläiset eivät '
+        + 'syyskuuta 1873, isoisäsi lähtövuonna. Berliiniläiset eivät '
         + 'jääneet juhlapuheiden varaan vaan antoivat patsaalle '
         + 'lempinimen Goldelse, Kulta-Liisa, vuonna 1866 ilmestyneen '
         + 'romaanin sankarittaren mukaan. Pylväs ei ole enää siinä, '

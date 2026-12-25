@@ -5,14 +5,9 @@ avain	kaupunki	paketti	kohde	pala	paiva
 359fef2f84bd2dc49dd358312e5c9390	lontoo	takynostot	lontoon-metro-1863	2	2026-11-17
 f72ff0dbf5fcf016c48fb93c516b84d5	wien	nahtavyysjutut	Belvedere	2	2026-11-17
 1fcc31dfb2a946113b10e384766be392	wien	nahtavyysjutut	Hofburg	4	2026-11-17
-62aa392f59886f100bde2038ff038f85	amsterdam	nahtavyysjutut	Yövartio	3	2026-11-17
 92a0d927004c39d89fbc4dfaba33712f	wien	nahtavyysjutut	Taikahuilu	2	2026-11-17
-543f2c8888eed6dcd9c819db2c9babcd	wien	nahtavyysjutut	Lipizzanit	3	2026-11-17
-d4b1eee3f97a4263bdf5dd03e1ad00a4	rooma	nahtavyysjutut	Meta Sudans	3	2026-11-17
-709f055cbf56353560747b4ac6d527bc	rooma	nahtavyysjutut	Banca Romana	3	2026-11-17
 70144d20fa991000e68b79cd481f5a3b	ITA	fokuskohteet	forum-romanum	2	2026-11-17
 d84bd9771453a600a9a7e333f58251d3	lontoo	takynostot	exchange-alleyn-kupla	2	2026-11-17
-015b0c266b38975fe8cad8c9574eb701	amsterdam	nahtavyysjutut	Kapein talo	3	2026-11-17
 b98c9c38630e1e855844efc50a86709c	amsterdam	nahtavyysjutut	Portugalilainen synagoga	2	2026-11-17
 41bc677c4c064b3a70ba3fcf28134b08	ITA	fokuskohteet	trevi	1	2026-11-17
 50533ece677ec1a3f2b70ff0a9badad9	ITA	fokuskohteet	trevi	2	2026-11-17
@@ -93,7 +88,6 @@ b1a0d6183459c9084d14f993ede3c64b	lontoo	nahtavyysjutut	Händel ja Hendrix	3	2026
 3c68c70e800fc3531580e3a0eae870e6	lontoo	nahtavyysjutut	Punch 1662	3	2026-11-22
 9b74d041d0b17f1fac8e512859426cf5	lontoo	nahtavyysjutut	Baird 1926	2	2026-11-22
 45f2265e6c49746af2ca7c4b21ddbe2f	lontoo	takynostot	sahkotin-euston-1837	2	2026-11-22
-fec0d456efc1cbc9913b584a41292740	lontoo	fokusvirta-takyt	vuorovesi	2	2026-11-22
 cfdafaee409ae5739829476b569ca1e0	lontoo	fokusvirta-takyt	cheapside	2	2026-11-22
 4e5d58f914f38268421bcaa7f64109b6	amsterdam	nahtavyysjutut	Keskusrautatieasema	1	2026-11-22
 5edf6b7009f015fddbc90d9a6e0bf40a	amsterdam	nahtavyysjutut	Anne Frankin talo	1	2026-11-22
@@ -154,7 +148,6 @@ e33fe2446297ab1b545c48c42c5717b3	bergen	nahtavyysjutut	Kaupunginkirjasto	1	2026-
 39790d2bc06715ab13bee99ab500f59d	berliini	nahtavyysjutut	Museosaari	1	2026-11-22
 d68e896867f677a4e0a747419a063613	berliini	nahtavyysjutut	Tv-torni	1	2026-11-22
 6063b4c23948e20659c7e8865c37e6a5	berliini	nahtavyysjutut	East Side Gallery	1	2026-11-22
-53f0c43db3458d53113394182d9622ce	berliini	nahtavyysjutut	Kulta-Liisa	1	2026-11-22
 0fa0346c0ecccf7851808934697181b9	berliini	nahtavyysjutut	Radialsystem V	1	2026-11-22
 137bd136a392edb142681f1ae4b3cb3c	berliini	nahtavyysjutut	Lehmän hinnalla	1	2026-11-22
 f5896414534788595b8833f2e296e870	berliini	nahtavyysjutut	Berliinin karhu	1	2026-11-22
@@ -206,7 +199,6 @@ c5bf83a6498f7feeee5167ebd1cff283	chisinau	nahtavyysjutut	Tapani Suuren keskuspui
 5a9fffe8ca42614453c8bc17a5d94c95	chisinau	nahtavyysjutut	Kaupungintalo	1	2026-11-22
 3f12c2003d787c08c444a937477fe329	chisinau	nahtavyysjutut	Măzărache-kirkko	1	2026-11-22
 d60d9fb38befd6c3e41c714f027e8d48	chisinau	nahtavyysjutut	Ciuflea-luostari	1	2026-11-22
-690a5701582615de0cebe6186d62266a	chisinau	nahtavyysjutut	Kansallinen historiamuseo	1	2026-11-22
 6c181fa510dab1d6233e268dc584def7	dublin	nahtavyysjutut	Guinness-panimo	1	2026-11-22
 ddba84690b3431cde3895708def88d3f	dublin	nahtavyysjutut	Patrickin katedraali	1	2026-11-22
 95f865b12cd467d5e37132eb3146d3cb	dublin	nahtavyysjutut	Dublinin linna	1	2026-11-22
@@ -337,7 +329,6 @@ ae318175f254c89a66dd292e184fc282	lontoo	nahtavyysjutut	Queen's House	1	2026-11-2
 7a6b6e20d22ed2cc24e7f9ceed518fb9	lontoo	nahtavyysjutut	Lontoon silmä	1	2026-11-22
 19d809c8eecf2bbf3684cef4a74b454c	lontoo	nahtavyysjutut	Pyhän Paavalin katedraali	1	2026-11-22
 30d04400d19b5612398569e070c7bdc9	lontoo	nahtavyysjutut	Tower Bridge	1	2026-11-22
-b8664ecee40d0581c6f704cc19d50c5d	lontoo	nahtavyysjutut	Millennium Bridgen portaat	1	2026-11-22
 1ada699f198e7eec87b3f79e227f5c52	lontoo	nahtavyysjutut	Vanha London Bridge	1	2026-11-22
 7f7c2b2bce0610b50096e9834325bd9a	lontoo	nahtavyysjutut	Exchange Alley	1	2026-11-22
 77c0cfdf929fb75637d46626010697ef	lontoo	nahtavyysjutut	Dickensin pubi	1	2026-11-22
@@ -370,7 +361,6 @@ cdc032d7941b692dc08c17b08d88c2bb	madrid	nahtavyysjutut	Prado-museo	1	2026-11-22
 4acf1ce7fbb14a0dbe7bd7b0474d889e	madrid	nahtavyysjutut	Alcalán portti	1	2026-11-22
 45cdc066576c9be490fefef38a3aa1c5	madrid	nahtavyysjutut	Casa de Fieras	1	2026-11-22
 d4ed9af1d30d40f3ba5b03e765bacca1	madrid	nahtavyysjutut	Gran Vía	1	2026-11-22
-61a80f50cd0e86e32ef80d9dfaf15428	madrid	nahtavyysjutut	Tasavallan vuosi	1	2026-11-22
 a24ca67f4110d2553008ada7cdebc24e	madrid	nahtavyysjutut	Filipin patsas	1	2026-11-22
 b3f04caff47c35143c3f7e4f9dcb7edc	madrid	nahtavyysjutut	Baldomera	1	2026-11-22
 dbbb5b0e9148b45936a4c75573bb33c9	madrid	nahtavyysjutut	Tapaskierros	1	2026-11-22
@@ -384,8 +374,6 @@ b31c30a0dba1ea80850e9ca1d8499580	marseille	nahtavyysjutut	Notre-Dame de la Garde
 ebfd56bc94076e962f085ca81b0ecb0d	marseille	nahtavyysjutut	Saint-Charlesin asema	1	2026-11-22
 dc6a20722b3199a080ae93194c5d630b	minsk	nahtavyysjutut	Kolminaisuuden esikaupunki	1	2026-11-22
 fb03d9bc70d2755e7e08a57d4c21cc26	minsk	nahtavyysjutut	Pyhän Hengen katedraali	1	2026-11-22
-19a39c9d74dabf278787d7a8b449fd24	minsk	nahtavyysjutut	Neitsyt Marian arkkikatedraali	1	2026-11-22
-4011f986052ff7dae331fc8d95d0f72d	minsk	nahtavyysjutut	Punainen kirkko	1	2026-11-22
 0194c76e91b45ffd5bc69e1a011c5699	minsk	nahtavyysjutut	Kyynelten saari	1	2026-11-22
 5542884d57a83d37815aaa27a194fdd0	minsk	nahtavyysjutut	Voitonaukio	1	2026-11-22
 dbc3936f36c46b50b0dd054a17be7177	minsk	nahtavyysjutut	Gorki-puisto	1	2026-11-22
@@ -446,9 +434,6 @@ d44212e9dadbfedfc9bdd9ffcfab2582	pietari	nahtavyysjutut	Talvipalatsi	1	2026-11-2
 18bd9c3397392a3c4f87df6df74bf984	podgorica	nahtavyysjutut	Sahat kula -kellotorni	1	2026-11-22
 cf16408c8150ff7677547ea17a21859c	podgorica	nahtavyysjutut	Ribnican linnoitus	1	2026-11-22
 ac85f5e160c2dd93740dd27ff69440b4	podgorica	nahtavyysjutut	Vanha silta Ribnican yli	1	2026-11-22
-f40d0db007821bcb16b74d053f16b8d5	podgorica	nahtavyysjutut	Itsenäisyydenaukio	1	2026-11-22
-45bc6fe6e12086c7012070956075b810	podgorica	nahtavyysjutut	Millennium-silta	1	2026-11-22
-ae58d036ddb297c81db4d99a0be892bb	podgorica	nahtavyysjutut	Kristuksen ylösnousemuksen katedraali	1	2026-11-22
 d0e4ddb1361ca10c45f6dde08521aac8	praha	nahtavyysjutut	Petřínin näkötorni	1	2026-11-22
 1115af5408d95186c9d9833bbcb2b8cb	praha	nahtavyysjutut	Prahan linna	1	2026-11-22
 c102d24f0e057f81353f8c5ac8eebcde	praha	nahtavyysjutut	Kaarlensilta	1	2026-11-22
@@ -523,14 +508,8 @@ aff660b0feea5e6807642424a96d9fe1	tampere	nahtavyysjutut	Finlaysonin tehdasalue	1
 85d024b9d9e95159755312a250e649ca	tampere	nahtavyysjutut	Amurin työläismuseokortteli	1	2026-11-22
 ec80873ddeea13dfdee994076afbbf52	tampere	nahtavyysjutut	Finlayson	1	2026-11-22
 4c19ddde37d6673d41afb364193f608b	tampere	nahtavyysjutut	Tuomiokirkko	1	2026-11-22
-44fd79656f68e6c09b551af2e534af49	tirana	nahtavyysjutut	Skanderbeg-aukio	1	2026-11-22
-17161dbd7a2fa304d41de90455f79225	tirana	nahtavyysjutut	Et'hem Beyn moskeija	1	2026-11-22
-aa67bfc657d2b2ab995a97091686328a	tirana	nahtavyysjutut	Tiranan kellotorni	1	2026-11-22
 6f7e6c3b44e11e923ceab5d9c1dcb79d	tirana	nahtavyysjutut	Tiranan linnoitus	1	2026-11-22
 cff1ab97f369fd58e712dad1009bcdbc	tirana	nahtavyysjutut	Tabakkien silta	1	2026-11-22
-6e82b00fcbc48015e695cc8e9e6490dd	tirana	nahtavyysjutut	Kokonozin moskeija	1	2026-11-22
-e12e7727d49c2f3ccdef0940d9682709	tirana	nahtavyysjutut	Tiranan pyramidi	1	2026-11-22
-4d01480aa32b012c30bd3999573c2994	tirana	nahtavyysjutut	Rinian puisto	1	2026-11-22
 c63d2c1b50a23dacda2645c682a42aa1	tromssa	nahtavyysjutut	Polaarimuseo	1	2026-11-22
 56f7d28e4332662d7445d7f29900cd99	tromssa	nahtavyysjutut	Tromssan silta	1	2026-11-22
 997c1761aea38e69861ffc1c0e56484f	tromssa	nahtavyysjutut	Tromssan tuomiokirkko	1	2026-11-22
@@ -599,11 +578,8 @@ c7ac661efdb140abb48176bb1163ed5c	wien	nahtavyysjutut	Vuoristovesijohto	1	2026-11
 495b36fae1ef5d1fdc1dbe93ae795a55	wien	nahtavyysjutut	Lipizzanit	1	2026-11-22
 e719a0873770e6ff6b25c6171888ffe6	wien	nahtavyysjutut	Taikahuilu	1	2026-11-22
 80bfa092bedea14251b83fd0bcb60797	wien	nahtavyysjutut	Tonava kaunoinen	1	2026-11-22
-0274d0d0c268838d06247093c6b4ab42	zagreb	nahtavyysjutut	Kivinen portti	1	2026-11-22
 701ec964e3399352aeae8e5b861841b8	zagreb	nahtavyysjutut	Lotrščakin torni	1	2026-11-22
 b5c2bc28637db95bc3abd3249d89e673	zagreb	nahtavyysjutut	Zagrebin tuomiokirkko	1	2026-11-22
-4c4990ab45aeca8b8e43298d27d9d05c	zagreb	nahtavyysjutut	Zrinjevac	1	2026-11-22
-33edd393ad98e4b0095bb67bdec7fac8	zagreb	nahtavyysjutut	Taidepaviljonki	1	2026-11-22
 70a281207531cb02498f08bed7284134	AUT	skandaalit	shakkiturkkilainen	1	2026-11-22
 92c6f3c5078f31bba3b55037ad154880	AUT	skandaalit	klimtin-tiedekuntamaalaukset	1	2026-11-22
 4f49260f7721fbad6331eea6600ec4de	AUT	skandaalit	salieran-varkaus	1	2026-11-22
@@ -652,7 +628,6 @@ d5477211f4082ffb4ba1ef6fb1cc047c	ISL	skandaalit	koirapaivien-kuningas	1	2026-11-
 b936748cdf7c968c403f1b44cd4a92ae	ISL	skandaalit	siivettoman-ruokin-loppu	1	2026-11-22
 c0f7b112a200170e3248c19ebf682402	ISL	skandaalit	baskivainot-1615	1	2026-11-22
 4850a8f75e21d3c61f3572e16581d723	ITA	skandaalit	modiglianin-paat-1984	1	2026-11-22
-59a5832907122452596e6c3a344ccd81	ITA	skandaalit	banca-romana-1893	1	2026-11-22
 f0f9d944190baf01e1f543dda4a5e42a	ITA	skandaalit	cagliostro-san-leo	1	2026-11-22
 bccf59a8c9b9254408793776f162e28a	LTU	skandaalit	barbora-salainen-avioliitto	1	2026-11-22
 21c82dd801ce99a3e1d71d68a75981f4	LTU	skandaalit	lituanican-viimeinen-lento	1	2026-11-22
@@ -863,10 +838,8 @@ e068cef3ba3e086e2013fdf77419f233	sarajevo	fokusvirta-takyt	inat-kuca	1	2026-11-2
 529c4f91c0e5028011f732b06ad17c22	sarajevo	fokusvirta-takyt	villihevoset	1	2026-11-22
 741585e695474c5ba5eb4ea862ee8406	madrid	fokusvirta-takyt	casadefieras	1	2026-11-22
 ce670f129e8feeece9f662a0eb74ce5c	madrid	fokusvirta-takyt	felipe	1	2026-11-22
-a826b84959b38f64a6fe9e8372f077bb	madrid	fokusvirta-takyt	tasavalta	1	2026-11-22
 3fcf714d0e1b9ed4aedf002d049c16de	wien	fokusvirta-takyt	sahko	1	2026-11-22
 e75b511f5783faff8af3cff5da467011	wien	fokusvirta-takyt	kauriit	1	2026-11-22
-40bc4c1bd9e52e920dce3e7bae79fd5f	berliini	fokusvirta-takyt	kultaliisa	1	2026-11-22
 e05e3c6dd9d25fe8dd7c5d20a8785f8a	berliini	fokusvirta-takyt	viemarit	1	2026-11-22
 57bda9a8c452a678b7837c8c9dfdcca0	berliini	fokusvirta-takyt	karhu	1	2026-11-22
 2decfa30094afeb7439b2029bda5176f	lontoo	fokusvirta-takyt	vuorovesi	1	2026-11-22
@@ -1095,7 +1068,6 @@ f26423b673ab5d119e656d52053cc434	ITA	fokuskohteet	matera	1	2026-11-22
 6d295fd4ff9e79b7a2a71cc9b1cfb760	ITA	fokuskohteet	dolomiitit	1	2026-11-22
 73b8858845899815b0196db1fbe49da1	ITA	fokuskohteet	etna	1	2026-11-22
 4bf340e01a26240654ccc70c32c22f6e	ITA	fokuskohteet	milano	1	2026-11-22
-592e338414a6e372326ae26d5d518fad	ITA	fokuskohteet	torino	1	2026-11-22
 888dd63c941f05db6592c95fed24454e	ITA	fokuskohteet	comojarvi	1	2026-11-22
 f175b90b540f0775d057c71315000411	ITA	fokuskohteet	po	1	2026-11-22
 3db9f13ac5ecc619d8d45a2c99e67f23	ITA	fokuskohteet	sardinia	1	2026-11-22
@@ -1103,7 +1075,6 @@ f175b90b540f0775d057c71315000411	ITA	fokuskohteet	po	1	2026-11-22
 3009617f91cac6396e61c4c1a9de8355	ITA	fokuskohteet	colosseum	1	2026-11-22
 561b6c31374dd057a1cde6c01af05c4f	ROU	fokuskohteet	bran	1	2026-11-22
 d8976ac1bdfc29714a72296ba99b1e84	ROU	fokuskohteet	sighisoara	1	2026-11-22
-e3a1aff24f298b11ba62785e51235236	ROU	fokuskohteet	peles	1	2026-11-22
 0d118dfa8ae782bcc35aeba3891ec620	ROU	fokuskohteet	transfagarasan	1	2026-11-22
 74ec8dd632e2f8da9eac325d8561e3b0	ROU	fokuskohteet	tonavan-suisto	1	2026-11-22
 47ed45fe65277d0c8a442feb3f5ab0ec	ROU	fokuskohteet	iloinen-hautausmaa	1	2026-11-22
@@ -2503,3 +2474,30 @@ bbd08e16c1f455900984a7097cc4e868	pariisi	nahtavyysjutut	Riemukaari	3	2026-12-02
 01af0c854c7603170c4210e0e7ab6e03	pariisi	nahtavyysjutut	Riemukaari	4	2026-12-02
 eb438ea489955abb1432a2c189f42867	lontoo	nahtavyysjutut	Millennium Bridgen portaat	1	2026-12-24
 e032a6520a1ffb502a9e6b4f1280f78b	lontoo	fokusvirta-takyt	vuorovesi	2	2026-12-24
+ffd3b471ae2f5b55046fd758c06018e1	amsterdam	nahtavyysjutut	Kapein talo	3	2026-12-25
+cc5def03bf680dc5d788355429cb80de	amsterdam	nahtavyysjutut	Yövartio	3	2026-12-25
+b9841bbc31738f77e962c4a2bd2a47eb	berliini	nahtavyysjutut	Kulta-Liisa	1	2026-12-25
+ca8ed66d75fac0756e66983f675661b9	chisinau	nahtavyysjutut	Kansallinen historiamuseo	1	2026-12-25
+7978e2745dfba6e65672a49a17591eb3	madrid	nahtavyysjutut	Tasavallan vuosi	1	2026-12-25
+31ebbfe85c9481fe30f060a722298424	minsk	nahtavyysjutut	Neitsyt Marian arkkikatedraali	1	2026-12-25
+24167dac6ebf56d7799a9c6a153019d9	minsk	nahtavyysjutut	Punainen kirkko	1	2026-12-25
+ca7277ed2ad6a98c38c11caa4990eb54	podgorica	nahtavyysjutut	Itsenäisyydenaukio	1	2026-12-25
+a6461c1cc1b73672d448049a96c841c9	podgorica	nahtavyysjutut	Millennium-silta	1	2026-12-25
+6a0f8b4239df01ca32e81a83e5e67b21	podgorica	nahtavyysjutut	Kristuksen ylösnousemuksen katedraali	1	2026-12-25
+ef920931a641718d297af98cff1a44bb	rooma	nahtavyysjutut	Meta Sudans	3	2026-12-25
+73493a8a7d7a7590cb45010b093b7d31	rooma	nahtavyysjutut	Banca Romana	3	2026-12-25
+f6e5f250b8ffd523af815afdc84d708e	tirana	nahtavyysjutut	Skanderbeg-aukio	1	2026-12-25
+376634b25df305c3d979a989018e58b2	tirana	nahtavyysjutut	Et'hem Beyn moskeija	1	2026-12-25
+fed9eefae4ff80ed8a88b2e9bf20d058	tirana	nahtavyysjutut	Tiranan kellotorni	1	2026-12-25
+8d905c4deb7cede9d61e964dceb3dc62	tirana	nahtavyysjutut	Kokonozin moskeija	1	2026-12-25
+896dd3abff0d21e48ca72f7111b27285	tirana	nahtavyysjutut	Tiranan pyramidi	1	2026-12-25
+edea4a0c0d0c82a7be6f7f176be18765	tirana	nahtavyysjutut	Rinian puisto	1	2026-12-25
+98c36da15e6615bf478062ea896d90e9	wien	nahtavyysjutut	Lipizzanit	3	2026-12-25
+89b03e76a55a040f8860014fce1f685a	zagreb	nahtavyysjutut	Kivinen portti	1	2026-12-25
+f3d2b7a947ab64d5eb6d8cc7380bfca4	zagreb	nahtavyysjutut	Zrinjevac	1	2026-12-25
+82c5d18f02d8287f0fc7cfcfd43f1f69	zagreb	nahtavyysjutut	Taidepaviljonki	1	2026-12-25
+892b74ff4215302546219811a7685591	ITA	skandaalit	banca-romana-1893	1	2026-12-25
+20689d4c9ab3cc9ff4dce498ffa3d362	madrid	fokusvirta-takyt	tasavalta	1	2026-12-25
+fff75db80d1febe0c4a44cead245d8ba	berliini	fokusvirta-takyt	kultaliisa	1	2026-12-25
+7084b6dcc47c9c1ebfe8b74dae464e4c	ITA	fokuskohteet	torino	1	2026-12-25
+6afc3cc6afdebab22ccf64d9d15c6691	ROU	fokuskohteet	peles	1	2026-12-25

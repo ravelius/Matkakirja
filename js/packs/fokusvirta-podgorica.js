@@ -36,7 +36,7 @@ export const FOKUSVIRTA_PODGORICA = {
       lyhyt: 'Sahat kula, ottomaanien aikainen kellotorni Podgorican '
           + 'vanhassa kaupungissa.',
       selite: 'Sahat kula valmistui vuonna 1667 Stara Varošiin, joten torni '
-          + 'seisoi jo isoisän matkavuonna 1873.',
+          + 'seisoi jo isoisän lähtövuonna 1873.',
       lahde: 'Colomen, Commons (CC BY-SA 4.0)',
     },
   },

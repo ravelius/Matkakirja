@@ -68,7 +68,7 @@ export const TYOLISTA = [
       + 'loaded camels for scale.',
     kaupunki: 'Aleppo',
     otsikko: 'Aleppo 1873',
-    selite: 'Isoisän matkavuonna Aleppo oli vuonna 1866 perustetun Halepin '
+    selite: 'Isoisän lähtövuonna Aleppo oli vuonna 1866 perustetun Halepin '
       + 'vilajetin pääkaupunki, mutta sen vuosisatainen karavaanikauppa oli '
       + 'kääntynyt laskuun heti Suezin kanavan avauduttua 1869.',
   },
@@ -88,7 +88,7 @@ export const TYOLISTA = [
       + 'tiny period figures, mules and camels for scale.',
     kaupunki: 'Damaskos',
     otsikko: 'Damaskos 1873',
-    selite: 'Isoisän matkavuonna Damaskos oli osmanien Syyrian vilajetin '
+    selite: 'Isoisän lähtövuonna Damaskos oli osmanien Syyrian vilajetin '
       + 'pääkaupunki ja Mekan-pyhiinvaelluskaravaanin perinteinen '
       + 'lähtöpaikka; sen Umaijadien moskeija oli valmistunut jo vuonna 715.',
   },
@@ -131,7 +131,7 @@ export const TYOLISTA = [
       + 'for scale.',
     kaupunki: 'Riad',
     otsikko: 'Riad 1873',
-    selite: 'Isoisän matkavuonna Riad oli savitiilimuurien ympäröimä Nejdin '
+    selite: 'Isoisän lähtövuonna Riad oli savitiilimuurien ympäröimä Nejdin '
       + 'emiraatin pääkaupunki, jota Faisalin poikien valtataistelu repi — '
       + 'Masmakin linnoitusta oli muurattu vuodesta 1865, ja se valmistui '
       + 'vasta 1895.',
@@ -152,7 +152,7 @@ export const TYOLISTA = [
       + 'for scale.',
     kaupunki: 'Tabriz',
     otsikko: 'Tabriz 1873',
-    selite: 'Isoisän matkavuonna Tabriz oli Persian kruununprinssin '
+    selite: 'Isoisän lähtövuonna Tabriz oli Persian kruununprinssin '
       + 'asuinkaupunki ja maan tärkein kauppapaikka, jonka katetun basaarin '
       + 'kautta kulki idän ja Mustanmeren välinen tavaravirta.',
   },
@@ -192,7 +192,7 @@ export const TYOLISTA = [
       + 'towers in the fields for scale.',
     kaupunki: 'Isfahan',
     otsikko: 'Isfahan 1873',
-    selite: 'Isoisän matkavuonna Isfahanissa asui enää noin 60 000 ihmistä '
+    selite: 'Isoisän lähtövuonna Isfahanissa asui enää noin 60 000 ihmistä '
       + 'safavidien loiston jäänteissä: Persian pääkaupunki oli siirretty '
       + 'Teheraniin jo vuonna 1775.',
   },
@@ -213,7 +213,7 @@ export const TYOLISTA = [
     kaupunki: 'Sanaa',
     otsikko: 'Sanaa 1873',
     selite: 'Osmanit valtasivat Sanaan vasta 1872 Ahmed Muhtar Pashan '
-      + 'johdolla, joten isoisän matkavuonna kaupunki oli juuri tullut '
+      + 'johdolla, joten isoisän lähtövuonna kaupunki oli juuri tullut '
       + 'osmanien Jemenin hallintokaupungiksi.',
   },
   {
@@ -333,7 +333,7 @@ export const TYOLISTA = [
       + 'geographical anchor, with tiny period figures and camels for scale.',
     kaupunki: 'Tripoli',
     otsikko: 'Tripoli 1873',
-    selite: 'Isoisän matkavuonna Tripoli oli osmanien Tripolitanian '
+    selite: 'Isoisän lähtövuonna Tripoli oli osmanien Tripolitanian '
       + 'vilajetin pääkaupunki — suora hallinto oli palautettu 1835 — ja '
       + 'Saharan halki kulkevien karavaanien viimeinen Välimeren-satama.',
   },
@@ -353,7 +353,7 @@ export const TYOLISTA = [
       + 'tiny period figures, sledges and horse teams for scale.',
     kaupunki: 'Jekaterinburg',
     otsikko: 'Jekaterinburg 1873',
-    selite: 'Isoisän matkavuonna Jekaterinburgin rahapajassa lyötiin yhä '
+    selite: 'Isoisän lähtövuonna Jekaterinburgin rahapajassa lyötiin yhä '
       + 'valtaosa Venäjän keisarikunnan liikkeessä olleista kolikoista; paja '
       + 'suljettiin 1876.',
   },
@@ -374,7 +374,7 @@ export const TYOLISTA = [
       + 'scale.',
     kaupunki: 'Novosibirsk',
     otsikko: 'Novonikolajevsk 1897',
-    selite: 'Novosibirskia ei ollut isoisän matkavuonna olemassa: kylä syntyi '
+    selite: 'Novosibirskia ei ollut isoisän lähtövuonna olemassa: kylä syntyi '
       + '1893 Siperian radan Ob-sillan työmaalle, sai nimen Novonikolajevsk '
       + '1895, ja silta valmistui keväällä 1897.',
   },
@@ -394,7 +394,7 @@ export const TYOLISTA = [
       + 'anchor, with tiny period figures, horse teams and dogs for scale.',
     kaupunki: 'Irkutsk',
     otsikko: 'Irkutsk 1873',
-    selite: 'Isoisän matkavuonna Irkutsk oli Itä-Siperian kenraalikuvernöörin '
+    selite: 'Isoisän lähtövuonna Irkutsk oli Itä-Siperian kenraalikuvernöörin '
       + 'puinen pääkaupunki, joka rikastui Kiahtan teekaravaaneista — suuri '
       + 'osa siitä paloi heinäkuun 1879 tulipalossa.',
   },
@@ -414,7 +414,7 @@ export const TYOLISTA = [
       + 'figures, sledges and dogs for scale.',
     kaupunki: 'Jakutsk',
     otsikko: 'Jakutsk 1873',
-    selite: 'Isoisän matkavuonna Jakutsk oli vuonna 1632 Lenan rannalle '
+    selite: 'Isoisän lähtövuonna Jakutsk oli vuonna 1632 Lenan rannalle '
       + 'perustettu hirsikaupunki, joka oli kasvanut turkiskaupan ja '
       + 'Koillis-Siperian hallinnon keskukseksi keskelle ikiroutaa.',
   },
@@ -434,7 +434,7 @@ export const TYOLISTA = [
       + 'anchor, with tiny period figures, reindeer and sled dogs for scale.',
     kaupunki: 'Magadan',
     otsikko: 'Ohotanmeren rannikko 1873',
-    selite: 'Magadania ei ollut isoisän matkavuonna olemassa — kaupunki '
+    selite: 'Magadania ei ollut isoisän lähtövuonna olemassa — kaupunki '
       + 'perustettiin Nagajevin lahden rannalle vasta 1929 — joten juliste '
       + 'kuvaa sitä Ohotanmeren rannikkoa, jolla evenit paimensivat poroja ja '
       + 'valaanpyytäjät purjehtivat.',
@@ -497,7 +497,7 @@ export const TYOLISTA = [
     kaupunki: 'Vladivostok',
     otsikko: 'Vladivostok 1873',
     selite: 'Siperian laivueen päätukikohta siirrettiin Nikolajevskista '
-      + 'Vladivostokiin 1871, mutta isoisän matkavuonna paikka oli yhä '
+      + 'Vladivostokiin 1871, mutta isoisän lähtövuonna paikka oli yhä '
       + 'hirsinen varuskuntakylä — kaupunkioikeudet tulivat vasta 1880.',
   },
   {
@@ -560,7 +560,7 @@ export const TYOLISTA = [
     otsikko: 'Singapore 1873',
     selite: 'Suezin kanavan avaaminen 1869 käänsi höyrylaivaliikenteen '
       + 'Singaporen kautta, ja Straits Settlements oli siirretty Lontoon '
-      + 'suoraan hallintaan 1867 — satama oli isoisän matkavuonna '
+      + 'suoraan hallintaan 1867 — satama oli isoisän lähtövuonna '
       + 'Kaakkois-Aasian vilkkain.',
   },
   {
@@ -642,7 +642,7 @@ export const TYOLISTA = [
       + 'figures and laden porters for scale.',
     kaupunki: 'Kathmandu',
     otsikko: 'Kathmandu 1873',
-    selite: 'Isoisän matkavuonna Nepal oli Rana-pääministerien suljettu '
+    selite: 'Isoisän lähtövuonna Nepal oli Rana-pääministerien suljettu '
       + 'valtakunta, jonne ulkomaalaisia päästettiin vain harvoin; '
       + 'Kathmandun kaupunkikuvaa hallitsivat Durbar-aukion pagodit ja '
       + '1830-luvulla pystytetty Dharahara-torni.',
@@ -664,7 +664,7 @@ export const TYOLISTA = [
       + 'scale.',
     kaupunki: 'Astana',
     otsikko: 'Akmolinsk 1873',
-    selite: 'Astana oli isoisän matkavuonna Akmolinsk: Ishimin rannalle 1830 '
+    selite: 'Astana oli isoisän lähtövuonna Akmolinsk: Ishimin rannalle 1830 '
       + 'perustettu linnoituskylä, joka sai kaupunkioikeudet 1832 ja eli '
       + 'arojen karavaanireittien risteyksestä.',
   },
@@ -686,7 +686,7 @@ export const TYOLISTA = [
     kaupunki: 'Kanton',
     otsikko: 'Kanton 1873',
     selite: 'Kanton oli ollut vuoteen 1842 asti Kiinan ainoa ulkomaankaupalle '
-      + 'avoin satama, ja isoisän matkavuonna länsimaiset kauppahuoneet '
+      + 'avoin satama, ja isoisän lähtövuonna länsimaiset kauppahuoneet '
       + 'asuivat yhä Shamianin saarella, joka oli pengerretty jokeen '
       + '1850-luvun lopulla.',
   },
@@ -875,7 +875,7 @@ export const TYOLISTA = [
       + 'figures, donkeys and camels for scale.',
     kaupunki: 'Kashgar',
     otsikko: 'Kashgar 1873',
-    selite: 'Isoisän matkavuonna Kashgar oli Jakub Begin itsenäisen '
+    selite: 'Isoisän lähtövuonna Kashgar oli Jakub Begin itsenäisen '
       + 'Jettišarin pääkaupunki: kapina oli irrottanut sen Kiinasta 1865, ja '
       + 'Qing-armeija otti alueen takaisin vasta 1877.',
   },
@@ -939,7 +939,7 @@ export const TYOLISTA = [
       + 'and camels for scale.',
     kaupunki: 'Kabul',
     otsikko: 'Kabul 1873',
-    selite: 'Isoisän matkavuonna Kabulia hallitsi emiiri Sher Ali Khan Bala '
+    selite: 'Isoisän lähtövuonna Kabulia hallitsi emiiri Sher Ali Khan Bala '
       + 'Hissarin linnoituksesta, joka tuhoutui osittain 1879 toisen '
       + 'brittiläis-afgaanisodan alettua.',
   },
@@ -960,7 +960,7 @@ export const TYOLISTA = [
       + 'figures, catamaran rafts and bullock carts for scale.',
     kaupunki: 'Chennai',
     otsikko: 'Madras 1873',
-    selite: 'Isoisän matkavuonna Madrasissa ei ollut satamaa lainkaan: laivat '
+    selite: 'Isoisän lähtövuonna Madrasissa ei ollut satamaa lainkaan: laivat '
       + 'ankkuroivat kauas rannasta ja lasti tuotiin maihin ommelluilla '
       + 'masula-veneillä — aallonmurtajien muuraus alkoi vasta 1876.',
   },

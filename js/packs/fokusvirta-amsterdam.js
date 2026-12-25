@@ -1290,7 +1290,7 @@ export const FOKUSVIRTA_AMSTERDAM = {
         'Singel 7:n talon takajulkisivu on vain noin metrin levyinen, mutta '
           + 'etuosa on selvästi leveämpi, joten kapein koko talo on silti Oude '
           + 'Hoogstraatilla.',
-        'Isoisäsi matkavuonna 1873 talo oli jo seissyt paikallaan yli sata '
+        'Isoisäsi lähtövuonna 1873 talo oli jo seissyt paikallaan yli sata '
           + 'vuotta: talon ensimmäinen arkistomaininta on vuodelta 1738. Nykyään siinä on teekauppa.',
       ],
       lahde: 'Matkakirjan oma teksti · lähteinä iAmsterdam, Het Kleinste Huis, DutchReview, Amsterdam Oude Stad, '
@@ -1509,7 +1509,7 @@ export const FOKUSVIRTA_AMSTERDAM = {
           + 'reunalta. Eniten katosi vasemmalta, ja palasia ei ole koskaan löydetty. '
           + 'Gerrit Lundensin pieni 1600-luvun kopio näyttää, miltä koko taulu '
           + 'näytti.',
-        'Isoisäsi matkavuonna 1873 taulu oli Trippenhuisissa '
+        'Isoisäsi lähtövuonna 1873 taulu oli Trippenhuisissa '
           + 'Kloveniersburgwalilla, sillä nykyinen Rijksmuseum avattiin vasta 1885; '
           + 'nykyään taulu on siellä. Pinnalla oli paksu, tummunut lakka; osa siitä poistettiin vasta 1946–47 ja loput 1975–76.',
       ],

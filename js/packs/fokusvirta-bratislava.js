@@ -35,7 +35,7 @@ export const FOKUSVIRTA_BRATISLAVA = {
       tiedosto: 'View of Bratislava from Nový most, 20210727 1012 0262.jpg',
       lyhyt: 'Bratislavan vanha kaupunki ja linna Tonavan rannalla.',
       selite: 'Bratislavan linna ja vanha kaupunki Tonavan varrella. Linna '
-          + 'paloi 1811 ja oli yhä raunio isoisän matkavuonna 1873.',
+          + 'paloi 1811 ja oli yhä raunio isoisän lähtövuonna 1873.',
       lahde: 'Jakub Hałun, Commons (CC BY-SA 4.0)',
     },
   },

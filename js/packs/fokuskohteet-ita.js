@@ -149,7 +149,7 @@ export const FOKUSKOHTEET_ITA = [
       + 'Funiculà”. Viimeksi vuori purkautui 1944.',
     lahde: 'en-Wikipedia "Mount Vesuvius", johdanto ja osiot '
       + 'purkaushistoriasta sekä "Funicular" (tarkistettu 25.8.2026); '
-      + 'virke isoisän matkavuodesta on aineiston koostajan '
+      + 'virke isoisän lähtövuodesta on aineiston koostajan '
       + 'ajoituspäätelmä, ei suora lainaus.',
     // Aineiston tarkistama tiedosto (4329×3004): kraaterin reuna.
     kuva: {
@@ -619,7 +619,7 @@ export const FOKUSKOHTEET_ITA = [
       + 'vuosina 1861–1865 — sitä ennen Savoijin herttuakunnan ja '
       + 'Sardinian kuningaskunnan keskus, ja siksi sitä on kutsuttu '
       + 'Italian vapauden kehdoksi. Kaupungin tunnus, Mole '
-      + 'Antonelliana, oli isoisän matkavuonna vasta työmaa: se '
+      + 'Antonelliana, oli isoisän lähtövuonna vasta työmaa: se '
       + 'aloitettiin 1863 synagogaksi ja valmistui vasta 1889, '
       + 'arkkitehtinsa kuoltua. Nykyään siinä toimii elokuvamuseo.',
     lahde: 'en-Wikipedia "Turin", johdanto, ja en-Wikipedia "Mole '

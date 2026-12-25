@@ -212,14 +212,14 @@ export const FOKUSKOHTEET_ROU = [
     ],
     korostukset: ['Carol I'],
     /* Valintakuplan painike. Lupaus on isoisän matkavuosi. */
-    nappi: 'Peruskivi isoisän matkavuonna',
+    nappi: 'Peruskivi isoisän lähtövuonna',
     // 45,35984 N / 25,54265 E — en-Wikipedia "Peleș Castle".
     laudat: {
       maailmankartta: { x: 6684.8, y: 1586.9 },
       europe: { x: 701.6, y: 700.6 },
     },
     teksti: 'Peruskivi laskettiin 22. elokuuta 1873 — täsmälleen isoisän '
-      + 'matkavuonna. Carol I oli ihastunut vuoristomaisemaan jo 1866 ja '
+      + 'lähtövuonna. Carol I oli ihastunut vuoristomaisemaan jo 1866 ja '
       + 'osti Kruunulle viisi neliökilometriä maata 1872; linna valmistui '
       + 'lopullisesti vasta 1914, ja vihkiäisiä vietettiin 1883. Siitä tuli '
       + 'maailman ensimmäinen linna, joka toimi kokonaan omalla, paikan '

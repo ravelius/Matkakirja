@@ -35,7 +35,7 @@ export const FOKUSVIRTA_TIRANA = {
       lyhyt: 'Et\'hem Beyn moskeija ja kellotorni Skanderbeg-aukion laidalla '
           + 'yöllä.',
       selite: 'Et\'hem Beyn moskeija valmistui 1819 tai 1821 ja kellotorni '
-          + '1820-luvulla, joten molemmat seisoivat jo isoisän matkavuonna '
+          + '1820-luvulla, joten molemmat seisoivat jo isoisän lähtövuonna '
           + '1873.',
       lahde: 'Liridon, Commons (CC0)',
     },

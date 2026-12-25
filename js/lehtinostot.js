@@ -102,7 +102,7 @@ export const KAUPUNKILEHDEN_SIIRTYNEET = [
   {
     kaupunki: 'wien',
     sivu: 'tiede',
-    vanhaVirke: 'Isoisän matkavuonna Wien avasi maailmannäyttelyn ja '
+    vanhaVirke: 'Isoisän lähtövuonna Wien avasi maailmannäyttelyn ja '
       + 'vuoristovesijohdon. Näyttelyhallissa sattui myös vahinko, joka '
       + 'muutti tehtaat: kone pyörähti väärään suuntaan.',
     kohdekartta: ['syvennys-wien-vesijohto'],
@@ -169,7 +169,7 @@ export const KAUPUNKILEHDEN_SIIRTYNEET = [
   {
     kaupunki: 'pariisi',
     sivu: 'historia',
-    vanhaVirke: 'Isoisän matkavuoden Pariisi oli yhä piirityksen ja palon '
+    vanhaVirke: 'Isoisän lähtövuoden Pariisi oli yhä piirityksen ja palon '
       + 'jäljiltä auki. Samat vuodet jättivät kaupunkiin kyyhkypostin, '
       + 'palatsin rauniot ja maalaussuunnan, jonka nimi oli alun perin '
       + 'pilkkaa.',

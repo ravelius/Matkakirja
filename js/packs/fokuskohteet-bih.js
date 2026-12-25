@@ -550,7 +550,7 @@ export const FOKUSKOHTEET_BIH = [
     lahde: 'en-Wikipedia "Banja Luka", johdanto ja osiot "Name", "Roman '
       + 'times" ja "Ottoman rule" (tarkistettu 25.8.2026). Lähde ei anna '
       + 'luostarin perustamisvuotta, joten teksti sanoo vain 1800-luvulla '
-      + '— sitä ei saa sitoa isoisän matkavuoteen.',
+      + '— sitä ei saa sitoa isoisän lähtövuoteen.',
     // Commons 25.8.2026: 1152×864, CC BY-SA 4.0, 130309p, 19.7.2019,
     // kuvaus "Vrbas river pictured from southern wall of Kastel fortress".
     // HUOM: melko pieni — riittää pop-upiin, ei koko ruudun kuvaksi.

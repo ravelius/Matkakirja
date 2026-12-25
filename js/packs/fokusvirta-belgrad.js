@@ -36,7 +36,7 @@ export const FOKUSVIRTA_BELGRAD = {
       tiedosto: 'Belgrade – Kalemegdan (2021) 02.jpg',
       lyhyt: 'Belgradin linnoitus ja Kalemegdan nykyään.',
       selite: 'Linnoituksen edustan kentältä alettiin muotoilla Kalemegdanin '
-          + 'puistoa 1860-luvun lopulla. Isoisän matkavuonna 1873 '
+          + 'puistoa 1860-luvun lopulla. Isoisän lähtövuonna 1873 '
           + 'istutukset olivat vielä kesken.',
       lahde: 'Imeao, Commons (CC0)',
     },

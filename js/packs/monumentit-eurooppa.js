@@ -1196,7 +1196,7 @@ export const EUROOPAN_KADONNEET = {
         + 'haju keskiaikaisten tornien varjoon, geton taloihin asti. Kun saneeraus alkaa, kalahalli '
         + 'puretaan ja pystytetään uudelleen toiseen paikkaan, ja 1890-luvun puoliväliin mennessä tori ja '
         + 'sen ympäristö ovat poissa.',
-      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän matkavuosi). '
+      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän lähtövuosi). '
         + 'Faktat: en-Wikipedia ”Piazza della Repubblica, Florence” ja it-Wikipedia ”Mercato Vecchio '
         + '(Firenze)”, tarkistettu 31.10.2026.',
       url: 'https://en.wikipedia.org/wiki/Piazza_della_Repubblica,_Florence',
@@ -1334,9 +1334,9 @@ export const EUROOPAN_KADONNEET = {
       lahde: 'Matkakirjan oma Porto di Ripetta -kortti (nahtavyysjutut.js; lähteinä en-Wikipedia ja Innamorati di Roma), '
         + 'tarkistettu 17.11.2026.',
       kuva: 'ihme-porto-di-ripetta-1865.jpg',
-      lyhyt: 'Porto di Ripetta Tiberin rannalla noin vuonna 1865; satama oli paikallaan vielä isoisän vuonna 1873.',
+      lyhyt: 'Porto di Ripetta Tiberin rannalla noin vuonna 1865; satama oli paikallaan vielä isoisän lähtövuonna 1873.',
       selite: 'Noin vuonna 1865 otettu valokuva Porto di Ripettasta Tiberin rannalla. Satama oli paikallaan vielä '
-        + 'isoisän vuonna 1873, ja se purettiin 1800-luvun lopulla tulvamuurien tieltä.',
+        + 'isoisän lähtövuonna 1873, ja se purettiin 1800-luvun lopulla tulvamuurien tieltä.',
       ihmeLahde: 'Valokuva: tuntematon italialainen valokuvaaja, noin 1865, Zeno.org / Wikimedia Commons (public domain). '
         + 'Faktat: Matkakirjan Porto di Ripetta -kortti (en-Wikipedia ja Innamorati di Roma).',
       url: 'https://en.wikipedia.org/wiki/Porto_di_Ripetta',
@@ -1957,7 +1957,7 @@ export const EUROOPAN_KADONNEET = {
         + 'Yläkerroksissa ovat rautatiepäällikön ja asemapäällikön asunnot, ja ikkunoissa loistaa '
         + 'kaasuvalo. Vanhasta asemasta tulee lopulta liian pieni, ja se puretaan joulukuussa 1918, kun '
         + 'Saarisen asema on valmis.',
-      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän matkavuosi). '
+      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän lähtövuosi). '
         + 'Faktat: fi-Wikipedia ”Helsingin päärautatieasema” ja en-Wikipedia ”Helsinki Central Station”, '
         + 'tarkistettu 31.10.2026.',
       url: 'https://fi.wikipedia.org/wiki/Helsingin_p%C3%A4%C3%A4rautatieasema',
@@ -2732,7 +2732,7 @@ export const EUROOPAN_KADONNEET = {
         + 'jo nimeltä, ja julkiset hirtykset on lopetettu viisi vuotta aiemmin. Vankila on ollut paikallaan '
         + 'lähes seitsemän vuosisataa, ja muurin takaa kuuluu avainten kalina. Vuonna 1902 vankila '
         + 'suljetaan, se puretaan 1904 mennessä, ja suuri osa paikasta jää Old Baileylle.',
-      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän matkavuosi). '
+      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän lähtövuosi). '
         + 'Faktat: en-Wikipedia "Newgate Prison", osiot "History", "Executions" ja "Closure", tarkistettu '
         + '31.10.2026.',
       url: 'https://en.wikipedia.org/wiki/Newgate_Prison',
@@ -2814,7 +2814,7 @@ export const EUROOPAN_KADONNEET = {
         + 'junat saapuvat Birminghamista, ja jokainen sinne matkaava kulkee muistomerkin ohi. Höyryveturin '
         + 'vihellys kaikuu dooristen pylväiden välistä. Vuonna 1961 portti puretaan käsin ilman räjähteitä, '
         + 'ja sen kivet jäävät joenpohjaan, kunnes ne löydetään 1994.',
-      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän matkavuosi). '
+      ihmeLahde: 'Matkakirjan havainnekuva: kohde loistoaikansa asussa omana aikanaan (1873, isoisän lähtövuosi). '
         + 'Faktat: en-Wikipedia "Euston Arch", osiot "Architecture and construction", "Removal" ja '
         + '"Remains", tarkistettu 31.10.2026.',
       url: 'https://en.wikipedia.org/wiki/Euston_Arch',

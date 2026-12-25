@@ -766,7 +766,7 @@ export const NAHTAVYYSJUTUT = {
         + 'voittanut myös Itävallan ja Ranskan, ja pylväs sai uuden '
         + 'merkityksen: harjalle lisättiin 8,3 metriä korkea pronssinen '
         + 'Victoria, jota alkuperäisissä suunnitelmissa ei ollut lainkaan. '
-        + 'Vihkiäiset pidettiin 2. syyskuuta 1873, isoisäsi matkavuonna. '
+        + 'Vihkiäiset pidettiin 2. syyskuuta 1873, isoisäsi lähtövuonna. '
         + 'Berliiniläiset eivät jääneet juhlapuheiden varaan vaan antoivat '
         + 'patsaalle lempinimen Goldelse, Kulta-Liisa, vuonna 1866 ilmestyneen '
         + 'romaanin sankarittaren mukaan. Pylväs ei ole enää siinä, missä se '
@@ -1855,7 +1855,7 @@ export const NAHTAVYYSJUTUT = {
     'Tasavallan vuosi': {
       nosto: 'syvennys-madrid-tasavalta',
       teksti: 'Se huuto, jonka kuulit kahviloissa, oli aiheellista. Tasavallan '
-        + 'johdossa vaihtui isoisäsi matkavuonna neljä miestä. Estanislao '
+        + 'johdossa vaihtui isoisäsi lähtövuonna neljä miestä. Estanislao '
         + 'Figueras kesti helmikuusta kesäkuuhun. Francisco Pi y Margall aloitti '
         + '11. kesäkuuta ja kesti 37 päivää: hän kieltäytyi tukahduttamasta '
         + 'etelän kapinoita aseilla, koska kapinalliset noudattivat hänen omaa '
@@ -4739,12 +4739,12 @@ export const NAHTAVYYSJUTUT = {
         + 'Steiermarkista, ja ratsastuskoulun mukaan ne siirtyvät noin nelivuotiaina '
         + 'koulutukseen Heldenbergiin tai Wieniin.'
         + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 koulu toimi hovin ratsastuskouluna samassa '
+        + 'Isoisäsi lähtövuonna 1873 koulu toimi hovin ratsastuskouluna samassa '
         + 'salissa, mutta hevoset eivät vielä tulleet Piberistä: Piberin siitostila oli perustettu jo 1798, mutta lipizzanien kasvatus siirtyi sinne vasta 1920. Ratsastuskoulun mukaan hevoset tulivat ennen Lipizzan '
         + 'hovitallista nykyisessä Sloveniassa.',
       vuodet: [
         { kohta: 'rakennettiin 1729 ja 1735', vuosi: '1729–1735', selite: 'sali rakennettiin' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
+        { kohta: 'lähtövuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
         { kohta: 'jo 1798', vuosi: '1798', selite: 'Piber perustettiin' },
         { kohta: 'vasta 1920', vuosi: '1920', selite: 'siirto Piberiin' },
       ],
@@ -7851,10 +7851,10 @@ export const NAHTAVYYSJUTUT = {
         + 'etuosa on selvästi leveämpi, joten kapein koko talo on silti Oude '
         + 'Hoogstraatilla.'
         + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 talo oli jo seissyt paikallaan yli sata '
+        + 'Isoisäsi lähtövuonna 1873 talo oli jo seissyt paikallaan yli sata '
         + 'vuotta: talon ensimmäinen arkistomaininta on vuodelta 1738. Nykyään siinä on teekauppa.',
       vuodet: [
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
+        { kohta: 'lähtövuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
         { kohta: 'vuodelta 1738', vuosi: '1738', selite: 'arkistomaininta' },
       ],
       kuvat: [
@@ -7985,13 +7985,13 @@ export const NAHTAVYYSJUTUT = {
         + 'Gerrit Lundensin pieni 1600-luvun kopio näyttää, miltä koko taulu '
         + 'näytti.'
         + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 taulu oli Trippenhuisissa '
+        + 'Isoisäsi lähtövuonna 1873 taulu oli Trippenhuisissa '
         + 'Kloveniersburgwalilla, sillä nykyinen Rijksmuseum avattiin vasta 1885; '
         + 'nykyään taulu on siellä. Pinnalla oli paksu, tummunut lakka; osa siitä poistettiin vasta 1946–47 ja loput 1975–76.',
       vuodet: [
         { kohta: 'vuonna 1642', vuosi: '1642', selite: 'Rembrandt valmisti' },
         { kohta: 'Vuonna 1715', vuosi: '1715', selite: 'taulu siirrettiin' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
+        { kohta: 'lähtövuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
         { kohta: 'vasta 1885', vuosi: '1885', selite: 'nykyinen avattiin' },
         { kohta: 'vasta 1946–47', vuosi: '1946–47', selite: 'lakkaa poistettiin' },
         { kohta: 'loput 1975–76', vuosi: '1975–76', selite: 'kunnostus' },
@@ -10812,7 +10812,7 @@ export const NAHTAVYYSJUTUT = {
         + 'kun tutkimusten tulokset olivat tulleet julki. Oikeudenkäynnissä '
         + 'syytetyt vapautettiin.'
         + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 tätä skandaalia ei vielä ollut. Banca '
+        + 'Isoisäsi lähtövuonna 1873 tätä skandaalia ei vielä ollut. Banca '
         + 'Romana oli jo olemassa: se oli alun perin paavinvaltion pankki, ja '
         + 'se otti vanhan nimensä Banca Romana takaisin, kun Rooma oli '
         + 'liitetty Italiaan vuonna 1870. Skandaali paljastui vasta noin 20 vuotta myöhemmin, joten '
@@ -10821,7 +10821,7 @@ export const NAHTAVYYSJUTUT = {
         { kohta: 'vuodenvaihteessa 1892–1893', vuosi: '1892–1893', selite: 'skandaali paljastui' },
         { kohta: 'Vuonna 1893', vuosi: '1893', selite: 'Banca d’Italia' },
         { kohta: 'vuonna 1926', vuosi: '1926', selite: 'ainoa setelipankki' },
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
+        { kohta: 'lähtövuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
         { kohta: 'vuonna 1870', vuosi: '1870', selite: 'Rooma liitettiin' },
       ],
       kuvat: [
@@ -11079,10 +11079,10 @@ export const NAHTAVYYSJUTUT = {
         + 'Suihkulähdettä ei ole enää, mutta sen pohjapiirros on yhä '
         + 'näkyvissä Konstantinuksen kaaren edessä, ja ääriviivat merkittiin purun jälkeen vaaleammalla kivellä.'
         + '\n\n'
-        + 'Isoisäsi matkavuonna 1873 tiilinen kartio seisoi vielä rauniona '
+        + 'Isoisäsi lähtövuonna 1873 tiilinen kartio seisoi vielä rauniona '
         + 'Colosseumin vieressä. Siitä on kuvia vuosilta 1858–1890, ja purku tuli vasta vuonna 1936.',
       vuodet: [
-        { kohta: 'matkavuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
+        { kohta: 'lähtövuonna 1873', vuosi: '1873', selite: 'isoisän matka' },
         { kohta: 'vuosilta 1858–1890', vuosi: '1858–1890', selite: 'valokuvia' },
         { kohta: 'vuonna 1936', vuosi: '1936', selite: 'purku' },
       ],
@@ -11437,9 +11437,9 @@ export const NAHTAVYYSJUTUT = {
       kuvat: [
         {
           tiedosto: 'Krakow - Wawel and Old Town from balloon.jpg',
-          lyhyt: 'Wawelin kukkula kohoaa Veikselin rannalla, ja se oli isoisän matkavuonna itävaltalainen kasarmi.',
+          lyhyt: 'Wawelin kukkula kohoaa Veikselin rannalla, ja se oli isoisän lähtövuonna itävaltalainen kasarmi.',
           selite: 'Wawelin kukkula kohoaa Veikselin rannalla vanhankaupungin '
-            + 'eteläpuolella, ja se oli isoisän matkavuonna itävaltalainen '
+            + 'eteläpuolella, ja se oli isoisän lähtövuonna itävaltalainen '
             + 'kasarmi.',
           lahde: 'Ingo Mehling, Wikimedia Commons (CC BY-SA 4.0)',
         },
@@ -65322,7 +65322,7 @@ export const NAHTAVYYSJUTUT = {
           lyhyt: 'Tivolin linna valokuvassa vuodelta 1873.',
           selite: 'Tivolin linna ja sen puutarhaportaat Wilhelm Schulzen '
             + 'valokuvassa vuodelta 1873, samana vuonna kun isoisä '
-            + 'matkusti: rakennus on jo Radetzkyn uusklassisessa asussa.',
+            + 'lähti matkaan: rakennus on jo Radetzkyn uusklassisessa asussa.',
           lahde: 'Wilhelm Schulze, Wikimedia Commons (PD)',
         },
       ],
@@ -65377,7 +65377,7 @@ export const NAHTAVYYSJUTUT = {
           + 'kivettiin.'
           + '\n\n'
           + 'Wolfin ja Čopin kadun välissä seisova Hauptmannin talo '
-          + 'rakennettiin juuri vuonna 1873, isoisän matkan vuonna. Muu '
+          + 'rakennettiin juuri vuonna 1873, isoisän lähtövuonna. Muu '
           + 'aukio muuttui perusteellisesti vuoden 1895 maanjäristyksen '
           + 'jälkeen: Max Fabiani suunnitteli sen neljän kadun '
           + 'solmukohdaksi, ja vaurioituneiden keskiaikaisten talojen '
@@ -65887,7 +65887,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Kansallinen historiamuseo': {
       aika: '1837 ja 1987',
-      teksti: 'Moldovan kansallinen arkeologia- ja historiamuseo toimii talossa, jonka julkisivu perustuu vuonna 1837 valmistuneeseen rakennukseen. Alkuperäinen talo tehtiin kaupunginduuman päämajaksi, ja vuonna 1842 siitä tuli poikien lukio numero 1. Isoisän matkavuonna 1873 rakennus oli siis lukio, ei museo.\n\nVuoden 1977 maanjäristys vahingoitti rakennusta niin pahoin, ettei sitä voitu korjata. Se purettiin, ja uusi rakennus valmistui 1987 vanhan julkisivun mukaan eklektiseen tyyliin.\n\nMuseo perustettiin 21.12.1983. Pihassa on Kapitolinuksen naaraasuden kopio, ja osoite on 31 Augusti 1989 -katu 121A.',
+      teksti: 'Moldovan kansallinen arkeologia- ja historiamuseo toimii talossa, jonka julkisivu perustuu vuonna 1837 valmistuneeseen rakennukseen. Alkuperäinen talo tehtiin kaupunginduuman päämajaksi, ja vuonna 1842 siitä tuli poikien lukio numero 1. Isoisän lähtövuonna 1873 rakennus oli siis lukio, ei museo.\n\nVuoden 1977 maanjäristys vahingoitti rakennusta niin pahoin, ettei sitä voitu korjata. Se purettiin, ja uusi rakennus valmistui 1987 vanhan julkisivun mukaan eklektiseen tyyliin.\n\nMuseo perustettiin 21.12.1983. Pihassa on Kapitolinuksen naaraasuden kopio, ja osoite on 31 Augusti 1989 -katu 121A.',
       kuvat: [
         {
           tiedosto: 'Museum of History (AP4L0086 1PS) (28922487610).jpg',
@@ -65926,7 +65926,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Neitsyt Marian arkkikatedraali': {
       aika: '1700–1710',
-      teksti: 'Neitsyt Marian nimen arkkikatedraali on barokkikirkko, joka valmistui 1710 jesuiittakollegion kirkkona. Jesuiittajärjestö lakkautettiin 1773, ja palo 1797 vaati kunnostuksen. Isoisän matkavuonna 1873 kirkko oli jo vanha, ja hiippakunta oli lakkautettu 1869.\n\nHiippakunta palautettiin marraskuussa 1917, mutta kirkko suljettiin 1934 ja kellotornit purettiin 1951. Kirkko palautettiin käyttöön 1993, kunnostettiin 1997, ja sille hankittiin uudet urut 2005. Hiippakunnan lakkauttamisesta 1869 sen palauttamiseen 1917 kului lähes puoli vuosisataa, ja kellotornien purkamisesta 1951 kirkon palauttamiseen 1993 yli neljä vuosikymmentä.\n\nKatedraali sijaitsee Vapauden aukion laidalla. Siitä näkee uudelleen rakennetulle vanhalle raatihuoneelle.',
+      teksti: 'Neitsyt Marian nimen arkkikatedraali on barokkikirkko, joka valmistui 1710 jesuiittakollegion kirkkona. Jesuiittajärjestö lakkautettiin 1773, ja palo 1797 vaati kunnostuksen. Isoisän lähtövuonna 1873 kirkko oli jo vanha, ja hiippakunta oli lakkautettu 1869.\n\nHiippakunta palautettiin marraskuussa 1917, mutta kirkko suljettiin 1934 ja kellotornit purettiin 1951. Kirkko palautettiin käyttöön 1993, kunnostettiin 1997, ja sille hankittiin uudet urut 2005. Hiippakunnan lakkauttamisesta 1869 sen palauttamiseen 1917 kului lähes puoli vuosisataa, ja kellotornien purkamisesta 1951 kirkon palauttamiseen 1993 yli neljä vuosikymmentä.\n\nKatedraali sijaitsee Vapauden aukion laidalla. Siitä näkee uudelleen rakennetulle vanhalle raatihuoneelle.',
       kuvat: [
         {
           tiedosto: 'Minsk Catholic Mary church.jpg',
@@ -65938,7 +65938,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Punainen kirkko': {
       aika: '1905–1910',
-      teksti: 'Punainen kirkko eli Pyhien Simeonin ja Helenan kirkko on uusromaaninen. Sen suunnittelivat arkkitehdit Tomasz Pajzderski ja Władysław Marconi, peruskivi muurattiin lähteistä riippuen 1905 tai 1906, ja kirkko vihittiin 1910. Tiilet tuotiin Częstochowasta ja kattotiilet Włocławekista. Isoisän matkavuonna 1873 kirkkoa ei ollut vielä olemassa.\n\nRahoittaja oli Edward Woyniłłowicz, ja kirkko nimettiin hänen kahden kuolleen lapsensa, Szymonin ja Helenan, muistoksi. Vuonna 1903 noin 2 000 katolilaista oli anonut tonttia kirkolle.\n\nKirkko suljettiin 1932 ja sitä käytettiin muun muassa elokuvateatterina. Se palautettiin kirkolle 1990. Lähteen mukaan sen siluetti on suosittu matkamuistoissa.',
+      teksti: 'Punainen kirkko eli Pyhien Simeonin ja Helenan kirkko on uusromaaninen. Sen suunnittelivat arkkitehdit Tomasz Pajzderski ja Władysław Marconi, peruskivi muurattiin lähteistä riippuen 1905 tai 1906, ja kirkko vihittiin 1910. Tiilet tuotiin Częstochowasta ja kattotiilet Włocławekista. Isoisän lähtövuonna 1873 kirkkoa ei ollut vielä olemassa.\n\nRahoittaja oli Edward Woyniłłowicz, ja kirkko nimettiin hänen kahden kuolleen lapsensa, Szymonin ja Helenan, muistoksi. Vuonna 1903 noin 2 000 katolilaista oli anonut tonttia kirkolle.\n\nKirkko suljettiin 1932 ja sitä käytettiin muun muassa elokuvateatterina. Se palautettiin kirkolle 1990. Lähteen mukaan sen siluetti on suosittu matkamuistoissa.',
       kuvat: [
         {
           tiedosto: 'Church of Saints Simon and Helena (Aug 2019).jpg',
@@ -66014,7 +66014,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Itsenäisyydenaukio': {
       aika: 'uudistettu 2006',
-      teksti: 'Itsenäisyydenaukio on Podgorican keskusaukio Nova Varošissa, uuden kaupungin hallinnollisessa ja sosiokulttuurisessa sydämessä. Isoisän matkavuonna 1873 Nova Varošia ei vielä ollut, joten aukiotakaan ei ollut.\n\nVuoteen 2006 aukion nimi oli Ivan Milutinovićin aukio. Montenegron itsenäistymisvuonna 2006 aukio uusittiin kokonaan: sitä laajennettiin, päällystettiin ja siitä tehtiin autoton alue, ja sille rakennettiin iso keskussuihkulähde, kolonnadit ja vesikanavat sekä istutettiin palmuja.\n\nAukion laidalla on kaupunginkirjasto ja valtion galleria Art. Aukiota reunustavat Slobode- ja Njegoševa-kadut ovat kävelykatuja.',
+      teksti: 'Itsenäisyydenaukio on Podgorican keskusaukio Nova Varošissa, uuden kaupungin hallinnollisessa ja sosiokulttuurisessa sydämessä. Isoisän lähtövuonna 1873 Nova Varošia ei vielä ollut, joten aukiotakaan ei ollut.\n\nVuoteen 2006 aukion nimi oli Ivan Milutinovićin aukio. Montenegron itsenäistymisvuonna 2006 aukio uusittiin kokonaan: sitä laajennettiin, päällystettiin ja siitä tehtiin autoton alue, ja sille rakennettiin iso keskussuihkulähde, kolonnadit ja vesikanavat sekä istutettiin palmuja.\n\nAukion laidalla on kaupunginkirjasto ja valtion galleria Art. Aukiota reunustavat Slobode- ja Njegoševa-kadut ovat kävelykatuja.',
       kuvat: [
         {
           tiedosto: 'Podgorica - Independence Square PG.jpg',
@@ -66026,14 +66026,14 @@ export const NAHTAVYYSJUTUT = {
     },
     'Millennium-silta': {
       aika: '2005',
-      teksti: 'Millennium-silta on vinoköysisilta Moračan yli. Se avattiin liikenteelle 13.7.2005, Montenegron kansallispäivänä, ja se yhdistää Ivan Crnojevićin bulevardin ja 13. heinäkuuta -kadun. Isoisän matkavuonna 1873 siltaa ei ollut, ja Moračan yli kuljettiin muilla silloilla.\n\nSillan suunnittelijat ovat Marjan Pipenbaher (Ponting Bridges) ja Mladen Ulićević, ja rakentaja oli slovenialainen Primorje. Pituutta sillalla on 173 metriä, ja pylon nousee 57 metriä tien yläpuolelle. Kaksitoista köyttä kantaa kantta, ja 24 muuta kiinnittyy vastapainoihin.\n\nSillan kustannus oli noin 7 miljoonaa euroa. Siinä on kaksi ajokaistaa sekä jalkakäytävä kumpaankin suuntaan.',
+      teksti: 'Millennium-silta on vinoköysisilta Moračan yli. Se avattiin liikenteelle 13.7.2005, Montenegron kansallispäivänä, ja se yhdistää Ivan Crnojevićin bulevardin ja 13. heinäkuuta -kadun. Isoisän lähtövuonna 1873 siltaa ei ollut, ja Moračan yli kuljettiin muilla silloilla.\n\nSillan suunnittelijat ovat Marjan Pipenbaher (Ponting Bridges) ja Mladen Ulićević, ja rakentaja oli slovenialainen Primorje. Pituutta sillalla on 173 metriä, ja pylon nousee 57 metriä tien yläpuolelle. Kaksitoista köyttä kantaa kantta, ja 24 muuta kiinnittyy vastapainoihin.\n\nSillan kustannus oli noin 7 miljoonaa euroa. Siinä on kaksi ajokaistaa sekä jalkakäytävä kumpaankin suuntaan.',
       kuvat: [
       ],
       lahde: 'Wikipedia',
     },
     'Kristuksen ylösnousemuksen katedraali': {
       aika: '1993–2013',
-      teksti: 'Kristuksen ylösnousemuksen katedraali on Montenegron ja Rannikon metropoliitan kirkko, Serbian kirkon alainen. Sen rakentaminen alkoi vuonna 1993 Predrag Ristićin suunnitelmin, ja se pyhitettiin vuonna 2013 Milanon ediktin 1 700-vuotisjuhlan yhteydessä. Isoisän matkavuonna 1873 katedraalia ei vielä ollut.\n\nArkkitehtuurissa on kaksi tornia ja näkyvä kaari, ja esikuvana oli keskiaikainen Pyhän Tryfonin katedraali Kotorissa. Siinä on romaanisia, italialaisia ja bysanttilaisia vaikutteita. Sisätilat ovat täynnä kultataustaisia ikonimaalauksia, ja lattiat ovat marmoria.\n\nPyhitykseen osallistui useita patriarkkoja, muun muassa Serbian patriarkka Irinej ja ekumeeninen patriarkka Bartolomeos. Metropoliitta Amfilohije Radović, joka toimi tehtävässä 1990–2020, haudattiin katedraalin kryptaan vuonna 2020.',
+      teksti: 'Kristuksen ylösnousemuksen katedraali on Montenegron ja Rannikon metropoliitan kirkko, Serbian kirkon alainen. Sen rakentaminen alkoi vuonna 1993 Predrag Ristićin suunnitelmin, ja se pyhitettiin vuonna 2013 Milanon ediktin 1 700-vuotisjuhlan yhteydessä. Isoisän lähtövuonna 1873 katedraalia ei vielä ollut.\n\nArkkitehtuurissa on kaksi tornia ja näkyvä kaari, ja esikuvana oli keskiaikainen Pyhän Tryfonin katedraali Kotorissa. Siinä on romaanisia, italialaisia ja bysanttilaisia vaikutteita. Sisätilat ovat täynnä kultataustaisia ikonimaalauksia, ja lattiat ovat marmoria.\n\nPyhitykseen osallistui useita patriarkkoja, muun muassa Serbian patriarkka Irinej ja ekumeeninen patriarkka Bartolomeos. Metropoliitta Amfilohije Radović, joka toimi tehtävässä 1990–2020, haudattiin katedraalin kryptaan vuonna 2020.',
       kuvat: [
       ],
       lahde: 'Wikipedia',
@@ -66133,7 +66133,7 @@ export const NAHTAVYYSJUTUT = {
   tirana: {
     'Skanderbeg-aukio': {
       aika: '1910-luvulla, uudistettu 2017',
-      teksti: 'Skanderbeg-aukio on Tiranan pääaukio, ja sen pinta-ala on noin neljä hehtaaria. Aukio on nimetty Albanian kansallissankarin Skanderbegin mukaan, ja sitä hallitsee hänen monumenttinsa, jonka kuvanveistäjä oli Odhise Paskali. Itävaltalaiset rakensivat julkisen aukion paikalle 1910-luvulla, joten isoisän matkavuonna 1873 aukiota ei vielä ollut.\n\nKaupungin suunnitelman laati ensin Armando Brasini 1925, ja sitä jatkoi Florestano Di Fausto uusrenessanssityylillä. Gherardo Bosio päivitti pääsuunnitelman 1939. Kuningaskunnan aikana aukiolla oli liikenneympyrä ja suihkulähde.\n\nAukio uudistettiin jalankulkualueeksi 51N4E-toimiston ja Anri Salan suunnitelman mukaan, ja se valmistui vuonna 2017. Se sai Euroopan julkisen kaupunkitilan palkinnon 2018. Aukion ympärillä ovat oopperatalo, kansalliskirjasto, kansallinen historiallinen museo, Et\'hem Beyn moskeija, kellotorni ja kaupungintalo.',
+      teksti: 'Skanderbeg-aukio on Tiranan pääaukio, ja sen pinta-ala on noin neljä hehtaaria. Aukio on nimetty Albanian kansallissankarin Skanderbegin mukaan, ja sitä hallitsee hänen monumenttinsa, jonka kuvanveistäjä oli Odhise Paskali. Itävaltalaiset rakensivat julkisen aukion paikalle 1910-luvulla, joten isoisän lähtövuonna 1873 aukiota ei vielä ollut.\n\nKaupungin suunnitelman laati ensin Armando Brasini 1925, ja sitä jatkoi Florestano Di Fausto uusrenessanssityylillä. Gherardo Bosio päivitti pääsuunnitelman 1939. Kuningaskunnan aikana aukiolla oli liikenneympyrä ja suihkulähde.\n\nAukio uudistettiin jalankulkualueeksi 51N4E-toimiston ja Anri Salan suunnitelman mukaan, ja se valmistui vuonna 2017. Se sai Euroopan julkisen kaupunkitilan palkinnon 2018. Aukion ympärillä ovat oopperatalo, kansalliskirjasto, kansallinen historiallinen museo, Et\'hem Beyn moskeija, kellotorni ja kaupungintalo.',
       kuvat: [
         {
           tiedosto: 'Tirana - Skanderbeg Square (Sheshi Skënderbej) - by Pudelek.jpg',
@@ -66146,7 +66146,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Et\'hem Beyn moskeija': {
       aika: '1790-luvulta 1819–1821',
-      teksti: 'Virallisesti Haji Et\'hem Beyn moskeija on sunnalaismoskeija, jonka rakentaminen alkoi 1791 tai 1794 Molla Beyn johdolla. Se valmistui 1819 tai 1821 hänen poikansa Haxhi Ethem Beyn aikana, joten isoisän matkavuonna 1873 moskeija oli seissyt jo yli viisikymmentä vuotta. Rakennuksessa on kupolilla katettu neliöpohjainen rukoushuone, pohjoispuolinen portiikki ja minareetti.\n\nJulkisivun ja sisätilan seinämaalauksissa on puita, vesiputouksia ja siltoja, ja useimmat kohtaukset ovat mielikuvitusmaisemia. Moskeija ja viereinen kellotorni muodostavat rakennuskokonaisuuden. Sen edessä oli vanha basaari ja idässä Sulejman Pashan moskeija vuodelta 1614, joka tuhoutui toisessa maailmansodassa.\n\nKommunistiajan uskonnonvastaisen politiikan aikana moskeija suljettiin, julistettiin kulttuurimonumentiksi ja kunnostettiin kommunistiajan kuluessa. 1990-luvun alussa tuhannet ihmiset astuivat sisään lippujen kanssa, ja moskeija avattiin uskonnolliseen käyttöön.',
+      teksti: 'Virallisesti Haji Et\'hem Beyn moskeija on sunnalaismoskeija, jonka rakentaminen alkoi 1791 tai 1794 Molla Beyn johdolla. Se valmistui 1819 tai 1821 hänen poikansa Haxhi Ethem Beyn aikana, joten isoisän lähtövuonna 1873 moskeija oli seissyt jo yli viisikymmentä vuotta. Rakennuksessa on kupolilla katettu neliöpohjainen rukoushuone, pohjoispuolinen portiikki ja minareetti.\n\nJulkisivun ja sisätilan seinämaalauksissa on puita, vesiputouksia ja siltoja, ja useimmat kohtaukset ovat mielikuvitusmaisemia. Moskeija ja viereinen kellotorni muodostavat rakennuskokonaisuuden. Sen edessä oli vanha basaari ja idässä Sulejman Pashan moskeija vuodelta 1614, joka tuhoutui toisessa maailmansodassa.\n\nKommunistiajan uskonnonvastaisen politiikan aikana moskeija suljettiin, julistettiin kulttuurimonumentiksi ja kunnostettiin kommunistiajan kuluessa. 1990-luvun alussa tuhannet ihmiset astuivat sisään lippujen kanssa, ja moskeija avattiin uskonnolliseen käyttöön.',
       kuvat: [
         {
           tiedosto: 'Ethem Bey mosque, Tirana (by Pudelek).jpg',
@@ -66159,7 +66159,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Tiranan kellotorni': {
       aika: '1822 tai 1830',
-      teksti: 'Kellotorni on ottomaanien aikainen kulttuuriperintökohde, joka tunnistettiin ensimmäisen kerran 1940-luvulla. Et\'hem Bey rakennutti tornin minareetin jälkeen, ja valmistumista juhlisti runoilija Shaban Hulusi Bey Toptani kronogrammilla. Valmistumisvuosi on lähteen mukaan 1822 tai 1830, joten torni seisoi jo isoisän matkavuonna 1873.\n\nTorni on yli 30 metriä korkea ja neliöpohjainen, ja sen kivet tuotiin Priskën kukkuloilta. Se sai nykyisen ulkoasunsa vuoden 1928 remontissa, mutta ensimmäinen kerros on alkuperäinen. Pohjoisseinän kiviriviin on veistetty reliefit: lohikäärme ja kasvikuvio. Kellon kunnossapidosta huolehti vuoteen 1973 asti Tufina-suku.\n\nTornin varhaisin kuvadokumentti on Edward Learin kaksi akvarellia syyskuulta 1848. Laaja kunnostus valmistui vuonna 2010. Ramadanin ja bajramin aikaan tornin ja moskeijan minareetin väliin ripustetaan toisinaan mahya-valoja.',
+      teksti: 'Kellotorni on ottomaanien aikainen kulttuuriperintökohde, joka tunnistettiin ensimmäisen kerran 1940-luvulla. Et\'hem Bey rakennutti tornin minareetin jälkeen, ja valmistumista juhlisti runoilija Shaban Hulusi Bey Toptani kronogrammilla. Valmistumisvuosi on lähteen mukaan 1822 tai 1830, joten torni seisoi jo isoisän lähtövuonna 1873.\n\nTorni on yli 30 metriä korkea ja neliöpohjainen, ja sen kivet tuotiin Priskën kukkuloilta. Se sai nykyisen ulkoasunsa vuoden 1928 remontissa, mutta ensimmäinen kerros on alkuperäinen. Pohjoisseinän kiviriviin on veistetty reliefit: lohikäärme ja kasvikuvio. Kellon kunnossapidosta huolehti vuoteen 1973 asti Tufina-suku.\n\nTornin varhaisin kuvadokumentti on Edward Learin kaksi akvarellia syyskuulta 1848. Laaja kunnostus valmistui vuonna 2010. Ramadanin ja bajramin aikaan tornin ja moskeijan minareetin väliin ripustetaan toisinaan mahya-valoja.',
       kuvat: [
         {
           tiedosto: 'Tirana-Clock Tower.JPG',
@@ -66198,7 +66198,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Kokonozin moskeija': {
       aika: '1750',
-      teksti: 'Virallisesti Mahmut Agë Kokonozin moskeija tunnetaan myös nimellä Uuden basaarin moskeija. Nimi tulee ottomaanien aikaisesta aga-arvonimestä. Moskeija rakennettiin 1750 ottomaanien aikana, joten isoisän matkavuonna 1873 se oli seissyt jo yli sata vuotta.\n\nKommunistiajan uskonnonvastainen politiikka kosketti myös tätä moskeijaa: 1960-luvulla se suljettiin ja muutettiin ruokavarastoksi, myöhemmin tupakkakaupaksi. Lähteen mukaan se on silti yksi harvoista moskeijoista, jotka selvisivät kommunistiajasta. Moskeija avattiin uudelleen 1990-luvun alussa, ja nimensä mukaisesti se kuuluu yhä Uuden basaarin ympäristöön.',
+      teksti: 'Virallisesti Mahmut Agë Kokonozin moskeija tunnetaan myös nimellä Uuden basaarin moskeija. Nimi tulee ottomaanien aikaisesta aga-arvonimestä. Moskeija rakennettiin 1750 ottomaanien aikana, joten isoisän lähtövuonna 1873 se oli seissyt jo yli sata vuotta.\n\nKommunistiajan uskonnonvastainen politiikka kosketti myös tätä moskeijaa: 1960-luvulla se suljettiin ja muutettiin ruokavarastoksi, myöhemmin tupakkakaupaksi. Lähteen mukaan se on silti yksi harvoista moskeijoista, jotka selvisivät kommunistiajasta. Moskeija avattiin uudelleen 1990-luvun alussa, ja nimensä mukaisesti se kuuluu yhä Uuden basaarin ympäristöön.',
       kuvat: [
         {
           tiedosto: 'Pazari i Ri, Tirana Albania 2017.jpg',
@@ -66211,7 +66211,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Tiranan pyramidi': {
       aika: '1988, uudistettu 2023',
-      teksti: 'Pyramidi avattiin vuonna 1988 museona, ja sen suunnittelivat muun muassa Pranvera Hoxha ja Klement Kolaneci. Kompleksin pinta-ala on noin 1,7 hehtaaria. Isoisän matkavuonna 1873 sitä ei ollut vielä olemassa.\n\nVuoden 1991 jälkeen rakennus toimi konferenssi- ja näyttelykeskuksena, ja osaa on käytetty 2000-luvun alusta television ja radion lähetyskeskuksena. Purkusuunnitelmia tehtiin useita: historioitsija Ardian Klosi keräsi vetoomukseen tuhansia allekirjoituksia. 2010-luvun lopulla ilmoitettiin, ettei rakennusta puretakaan vaan kunnostetaan.\n\nArkkitehtitoimisto MVRDV muutti rakennuksen nuorten teknologiakeskus TUMO Tiranaksi. Alkuperäinen betonirakenne säilytettiin, ja siihen lisättiin portaat, kattoikkunat ja värikkäitä uusia elementtejä. Huipulle voi kävellä portaita pitkin.',
+      teksti: 'Pyramidi avattiin vuonna 1988 museona, ja sen suunnittelivat muun muassa Pranvera Hoxha ja Klement Kolaneci. Kompleksin pinta-ala on noin 1,7 hehtaaria. Isoisän lähtövuonna 1873 sitä ei ollut vielä olemassa.\n\nVuoden 1991 jälkeen rakennus toimi konferenssi- ja näyttelykeskuksena, ja osaa on käytetty 2000-luvun alusta television ja radion lähetyskeskuksena. Purkusuunnitelmia tehtiin useita: historioitsija Ardian Klosi keräsi vetoomukseen tuhansia allekirjoituksia. 2010-luvun lopulla ilmoitettiin, ettei rakennusta puretakaan vaan kunnostetaan.\n\nArkkitehtitoimisto MVRDV muutti rakennuksen nuorten teknologiakeskus TUMO Tiranaksi. Alkuperäinen betonirakenne säilytettiin, ja siihen lisättiin portaat, kattoikkunat ja värikkäitä uusia elementtejä. Huipulle voi kävellä portaita pitkin.',
       kuvat: [
         {
           tiedosto: 'Pyramid of Tirana 1.jpg',
@@ -66224,7 +66224,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Rinian puisto': {
       aika: '1950',
-      teksti: 'Rinian puisto eli Parku Rinia, nuorisopuisto, on Tiranan keskeinen yleinen puisto. Se rakennettiin noin 1950 kommunistiajalla, pinta-ala on noin kolme hehtaaria ja se sijaitsee noin 500 metrin päässä keskusaukiolta. Isoisän matkavuonna 1873 puistoa ei ollut.\n\nPuisto alkoi saada ironisesti nimen Taiwan, ja sen länsireunan terassoitu valkoinen Taivani-keskus on nimetty sen mukaan. Keskuksessa on kahviloita, ravintoloita, suihkulähteitä ja keilarata kellarissa. Vuoden 1991 jälkeen puiston ympärille nousi luvattomia rakennuksia, ja vuoden 2000 siivouksessa niitä purettiin runsaasti.\n\nJoka vuosi 14. maaliskuuta vietetään Kesäpäivää eli Dita e Verësiä, joka merkitsee talven päättymistä ja luonnon heräämistä. Pääjuhla on Elbasanissa, mutta Tiranassa järjestetään tapahtumia ja sirkusesityksiä Rinian puistossa.',
+      teksti: 'Rinian puisto eli Parku Rinia, nuorisopuisto, on Tiranan keskeinen yleinen puisto. Se rakennettiin noin 1950 kommunistiajalla, pinta-ala on noin kolme hehtaaria ja se sijaitsee noin 500 metrin päässä keskusaukiolta. Isoisän lähtövuonna 1873 puistoa ei ollut.\n\nPuisto alkoi saada ironisesti nimen Taiwan, ja sen länsireunan terassoitu valkoinen Taivani-keskus on nimetty sen mukaan. Keskuksessa on kahviloita, ravintoloita, suihkulähteitä ja keilarata kellarissa. Vuoden 1991 jälkeen puiston ympärille nousi luvattomia rakennuksia, ja vuoden 2000 siivouksessa niitä purettiin runsaasti.\n\nJoka vuosi 14. maaliskuuta vietetään Kesäpäivää eli Dita e Verësiä, joka merkitsee talven päättymistä ja luonnon heräämistä. Pääjuhla on Elbasanissa, mutta Tiranassa järjestetään tapahtumia ja sirkusesityksiä Rinian puistossa.',
       kuvat: [
         {
           tiedosto: 'Rinia Park Tirana (1).jpg',
@@ -66239,7 +66239,7 @@ export const NAHTAVYYSJUTUT = {
   zagreb: {
     'Kivinen portti': {
       aika: '1200-luku',
-      teksti: 'Kivinen portti on ainoa säilynyt Gradecin neljästä kaupunginportista; muut olivat Mesnička, Opatička ja Dverce. Se rakennettiin 1200-luvulla osana Gradecin muureja, ja nykyilmeensä se sai myöhemmin. Isoisän matkavuonna 1873 portti oli yhä kaupunginportti Yläkaupungin itälaidalla.\n\nToukokuun lopussa 1731 syttyi tulipalo Pyhän Joosefin seminaarissa, ja se levisi Yläkaupunkiin ja Kaptoliin. Kolmantena päivänä raunioista löytyi vahingoittumaton Neitsyt Marian maalaus, josta vain puinen kehys oli palanut. Hurskas leski rakennutti maalaukselle pienen alttarin portin holvin alle.\n\nKivinen portti esiintyy August Šenoan romaanissa Zlatarevo zlato, ja holvin syvennyksessä on Dora Krupićin pieni patsas. Kardinaali Kuharić julisti Kivisen portin Neitsyt Marian Zagrebin suojeluspyhimykseksi 31.5.1991.',
+      teksti: 'Kivinen portti on ainoa säilynyt Gradecin neljästä kaupunginportista; muut olivat Mesnička, Opatička ja Dverce. Se rakennettiin 1200-luvulla osana Gradecin muureja, ja nykyilmeensä se sai myöhemmin. Isoisän lähtövuonna 1873 portti oli yhä kaupunginportti Yläkaupungin itälaidalla.\n\nToukokuun lopussa 1731 syttyi tulipalo Pyhän Joosefin seminaarissa, ja se levisi Yläkaupunkiin ja Kaptoliin. Kolmantena päivänä raunioista löytyi vahingoittumaton Neitsyt Marian maalaus, josta vain puinen kehys oli palanut. Hurskas leski rakennutti maalaukselle pienen alttarin portin holvin alle.\n\nKivinen portti esiintyy August Šenoan romaanissa Zlatarevo zlato, ja holvin syvennyksessä on Dora Krupićin pieni patsas. Kardinaali Kuharić julisti Kivisen portin Neitsyt Marian Zagrebin suojeluspyhimykseksi 31.5.1991.',
       kuvat: [
         {
           tiedosto: 'Puerta de Piedra, Zagreb, Croacia, 2014-04-20, DD 02.JPG',
@@ -66278,7 +66278,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Zrinjevac: {
       aika: '1800-luvun alkupuoli',
-      teksti: 'Zrinjevac eli virallisesti Nikola Šubić Zrinski -aukio on 12 540 neliömetrin puisto-aukio Alakaupungissa. Karjamarkkina siirrettiin sen paikalle 1800-luvun alkupuolella. Isoisän matkavuonna 1873 puiston musiikkipaviljonkia ei vielä ollut, sillä se tuli 1891 Eduard Pristerin lahjoituksena.\n\nAukio kuuluu Lenucin vihreään hevosenkenkään, Alakaupungin aukioiden ketjuun. Lähteen mukaan ketjussa on seitsemän aukiota. Eteläosassa on merkittävien kroatialaisten rintakuvat, muiden muassa Julije Klovićin ja Ivan Mažuranićin.\n\nAukion ympärillä on arkeologinen museo lännessä, Kroatian tiedeakatemia ja Strossmayerin vanhojen mestarien galleria etelässä sekä korkein oikeus pohjoisessa. Moderni galleria on toiminut Vranyczanyn palatsissa Zrinjevacin laidalla vuodesta 1934.',
+      teksti: 'Zrinjevac eli virallisesti Nikola Šubić Zrinski -aukio on 12 540 neliömetrin puisto-aukio Alakaupungissa. Karjamarkkina siirrettiin sen paikalle 1800-luvun alkupuolella. Isoisän lähtövuonna 1873 puiston musiikkipaviljonkia ei vielä ollut, sillä se tuli 1891 Eduard Pristerin lahjoituksena.\n\nAukio kuuluu Lenucin vihreään hevosenkenkään, Alakaupungin aukioiden ketjuun. Lähteen mukaan ketjussa on seitsemän aukiota. Eteläosassa on merkittävien kroatialaisten rintakuvat, muiden muassa Julije Klovićin ja Ivan Mažuranićin.\n\nAukion ympärillä on arkeologinen museo lännessä, Kroatian tiedeakatemia ja Strossmayerin vanhojen mestarien galleria etelässä sekä korkein oikeus pohjoisessa. Moderni galleria on toiminut Vranyczanyn palatsissa Zrinjevacin laidalla vuodesta 1934.',
       kuvat: [
         {
           tiedosto: 'Zrinjevac Park, Zagreb, May 2025.jpg',
@@ -66291,7 +66291,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Taidepaviljonki: {
       aika: '1898',
-      teksti: 'Taidepaviljonki valmistui Zagrebin näyttelytilaksi 1898. Maalari Vlaho Bukovac esitti ajatuksen 1895, ja Budapestin vuosituhatnäyttelyyn 1896 pystytettiin esivalmistetun rautarungon varaan paviljonki, jotta se voitaisiin siirtää Zagrebiin. Rakennuksen uuden version suunnittelivat wieniläiset Fellner ja Helmer. Isoisän matkavuonna 1873 paviljonkia ei vielä ollut.\n\nAvajaiset olivat 15.12.1898. Lähteen mukaan paviljonki on Kaakkois-Euroopan vanhin galleria. Se on järjestänyt satoja näyttelyitä, joissa on ollut esillä muiden muassa Rodinin, Miron ja Warholin töitä.\n\nRakennus sijaitsee Tomislav-aukion pohjoislaidalla päärautatieaseman edessä. Julkisivun rintakuvat esittävät idässä Klovićia, Medulićia ja Carpaccioa sekä lännessä Michelangeloa, Raffaelloa ja Tizianoa. Lasikatto kunnostettiin 2000-luvulla, ja paviljonki vaurioitui vuoden 2020 järistyksessä, joten avoinnaolo kannattaa tarkistaa.',
+      teksti: 'Taidepaviljonki valmistui Zagrebin näyttelytilaksi 1898. Maalari Vlaho Bukovac esitti ajatuksen 1895, ja Budapestin vuosituhatnäyttelyyn 1896 pystytettiin esivalmistetun rautarungon varaan paviljonki, jotta se voitaisiin siirtää Zagrebiin. Rakennuksen uuden version suunnittelivat wieniläiset Fellner ja Helmer. Isoisän lähtövuonna 1873 paviljonkia ei vielä ollut.\n\nAvajaiset olivat 15.12.1898. Lähteen mukaan paviljonki on Kaakkois-Euroopan vanhin galleria. Se on järjestänyt satoja näyttelyitä, joissa on ollut esillä muiden muassa Rodinin, Miron ja Warholin töitä.\n\nRakennus sijaitsee Tomislav-aukion pohjoislaidalla päärautatieaseman edessä. Julkisivun rintakuvat esittävät idässä Klovićia, Medulićia ja Carpaccioa sekä lännessä Michelangeloa, Raffaelloa ja Tizianoa. Lasikatto kunnostettiin 2000-luvulla, ja paviljonki vaurioitui vuoden 2020 järistyksessä, joten avoinnaolo kannattaa tarkistaa.',
       kuvat: [
         {
           tiedosto: 'Umjetnički paviljon, Zagreb.jpg',
@@ -66306,7 +66306,7 @@ export const NAHTAVYYSJUTUT = {
   andorralavella: {
     'Casa de la Vall': {
       aika: '1500-luvun loppu',
-      teksti: 'Casa de la Vall on historiallinen talo Andorra la Vellan vanhassa keskustassa, ja se toimi Andorran parlamentin, General Councilin, paikkana vuoteen 2011. Busquetsin suku rakennutti sen kartanoksi ja puolustustorniksi 1500-luvun lopulla, ja pääoven yläpuolisessa vaakunassa on vuosiluku 1580. Talo seisoo kalliolla, josta avautuu näkymä Valira-joen laaksoon.\n\nAndorran yleiskokous osti talon 1700-luvun alussa ja kokoontui siellä vuodesta 1702. Sisällä on oikeussali, neuvostosali ja pyhälle Ermengolille omistettu kappeli sekä seitsemän avaimen kaappi, jossa on lukko jokaiselle Andorran seurakunnalle. Kulmassa on kyyhkyslän muotoinen torni, ja pihassa on creu de terme.\n\nIsoisän matkavuonna 1873 talo oli ollut parlamentin käytössä noin 170 vuotta. Peruskorjauksessa 1960-luvulla ulkorappaus poistettiin ja taloon lisättiin torni. Talo on kuvattu Andorran yhden euron kolikossa.',
+      teksti: 'Casa de la Vall on historiallinen talo Andorra la Vellan vanhassa keskustassa, ja se toimi Andorran parlamentin, General Councilin, paikkana vuoteen 2011. Busquetsin suku rakennutti sen kartanoksi ja puolustustorniksi 1500-luvun lopulla, ja pääoven yläpuolisessa vaakunassa on vuosiluku 1580. Talo seisoo kalliolla, josta avautuu näkymä Valira-joen laaksoon.\n\nAndorran yleiskokous osti talon 1700-luvun alussa ja kokoontui siellä vuodesta 1702. Sisällä on oikeussali, neuvostosali ja pyhälle Ermengolille omistettu kappeli sekä seitsemän avaimen kaappi, jossa on lukko jokaiselle Andorran seurakunnalle. Kulmassa on kyyhkyslän muotoinen torni, ja pihassa on creu de terme.\n\nIsoisän lähtövuonna 1873 talo oli ollut parlamentin käytössä noin 170 vuotta. Peruskorjauksessa 1960-luvulla ulkorappaus poistettiin ja taloon lisättiin torni. Talo on kuvattu Andorran yhden euron kolikossa.',
       kuvat: [
         {
           tiedosto: 'Casa de la Vall, Andorra la Vieja, Andorra, 2013-12-30, DD 01.JPG',
@@ -66318,7 +66318,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Sant Esteven kirkko': {
       aika: '1000-1100-luku',
-      teksti: 'Sant Esteven kirkko on roomalaiskatolinen kirkko, joka seisoo Plaça del Príncep Benlloch -aukiolla Andorra la Vellassa. Se rakennettiin 1000-1100-luvuilla romaanisessa tyylissä. Kirkko on säilyttänyt alkuperäisen puoliympyrän muotoisen apsiksensa, joka on lähteen mukaan ruhtinaskunnan suurin, sekä 1100-luvun alttaritaulun.\n\nKirkko oli olemassa jo isoisän matkavuonna 1873, mutta sitä on muutettu sen jälkeen. Arkkitehti Josep Puig i Cadafalch muotoili kellotornin ja sivusisäänkäynnin uudelleen 1940-luvulla, ja 1960-luvulla kirkkoon rakennettiin uusi nave.\n\nKirkossa oli freskoja, jotka poistettiin pääosin 1900-luvun alussa; osa niistä on nykyisin Museu Nacional d\'Art de Catalunyassa Barcelonassa ja osa Espai Columbassa. Sisällä on kaksi barokkialttaritaulua, joiden aiheet ovat Johannes Kastaja ja pyhä Lucia. Kirkko kuuluu Andorran kulttuuriperintörekisteriin.',
+      teksti: 'Sant Esteven kirkko on roomalaiskatolinen kirkko, joka seisoo Plaça del Príncep Benlloch -aukiolla Andorra la Vellassa. Se rakennettiin 1000-1100-luvuilla romaanisessa tyylissä. Kirkko on säilyttänyt alkuperäisen puoliympyrän muotoisen apsiksensa, joka on lähteen mukaan ruhtinaskunnan suurin, sekä 1100-luvun alttaritaulun.\n\nKirkko oli olemassa jo isoisän lähtövuonna 1873, mutta sitä on muutettu sen jälkeen. Arkkitehti Josep Puig i Cadafalch muotoili kellotornin ja sivusisäänkäynnin uudelleen 1940-luvulla, ja 1960-luvulla kirkkoon rakennettiin uusi nave.\n\nKirkossa oli freskoja, jotka poistettiin pääosin 1900-luvun alussa; osa niistä on nykyisin Museu Nacional d\'Art de Catalunyassa Barcelonassa ja osa Espai Columbassa. Sisällä on kaksi barokkialttaritaulua, joiden aiheet ovat Johannes Kastaja ja pyhä Lucia. Kirkko kuuluu Andorran kulttuuriperintörekisteriin.',
       kuvat: [
         {
           tiedosto: 'Iglesia de San Esteve, Andorra la Vieja, Andorra, 2013-12-30, DD 02.JPG',
@@ -66342,7 +66342,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Pont de la Margineda': {
       aika: '1300-1400-luku',
-      teksti: 'Pont de la Margineda on keskiaikainen kivisilta Santa Coloman kylässä Andorra la Vellan seurakunnassa. Lähteen mukaan se on rakennettu 1300-1400-luvulla, ja se ylittää Gran Valiran. Silta on noin 3,5 km:n päässä vanhasta keskustasta, ja Gran Valira muodostuu kahden vuoristopuron yhtymästä Escaldes–Engordanyssä.\n\nSillan seinät ovat graniittia, ja kaarikivet on tehty pimssistä keveyden vuoksi. Silta kuuluu Andorran kulttuuriperintörekisteriin. Andorran romaanisen taiteen kohteiden joukossa mainitaan Margineda- ja Escalls-sillat.\n\nIsoisän matkavuonna 1873 silta oli seissyt jo satoja vuosia. Lähteet eivät kerro sen myöhemmästä rakennushistoriasta.',
+      teksti: 'Pont de la Margineda on keskiaikainen kivisilta Santa Coloman kylässä Andorra la Vellan seurakunnassa. Lähteen mukaan se on rakennettu 1300-1400-luvulla, ja se ylittää Gran Valiran. Silta on noin 3,5 km:n päässä vanhasta keskustasta, ja Gran Valira muodostuu kahden vuoristopuron yhtymästä Escaldes–Engordanyssä.\n\nSillan seinät ovat graniittia, ja kaarikivet on tehty pimssistä keveyden vuoksi. Silta kuuluu Andorran kulttuuriperintörekisteriin. Andorran romaanisen taiteen kohteiden joukossa mainitaan Margineda- ja Escalls-sillat.\n\nIsoisän lähtövuonna 1873 silta oli seissyt jo satoja vuosia. Lähteet eivät kerro sen myöhemmästä rakennushistoriasta.',
       kuvat: [
         {
           tiedosto: 'Puente de la Margineda, Santa Coloma, Andorra, 2013-12-30, DD 05.JPG',
@@ -66354,7 +66354,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Caldea: {
       aika: '1994',
-      teksti: 'Caldea on kylpyläkeskus Escaldes–Engordanyssä, joka sijaitsee Andorra la Vellan vieressä ja kuuluu samaan kaupunkialueeseen. Se valmistui 1994, ja rakennuksessa on 18 kerrosta. Lähteen mukaan Caldea on yksi Euroopan suurimmista kylpylöistä ja Andorran korkein rakennus, 80 metriä korkea.\n\nEscaldes-Engordany erotettiin omaksi kunnakseen 1978, ja Caldea kuuluu sen alueeseen. Andorran palvelutalous alkoi 1800-luvun uudistusten jälkeen rakentaa hotelleja, kylpylöitä, teitä ja lennätinlinjoja.\n\nIsoisän matkavuonna 1873 Caldeaa ei vielä ollut, sillä rakennus valmistui vasta 1994. Kylpyläkeskus on kaupunkialueen nykyaikaisia rakennuksia vastapainona vanhan keskustan romaanisille kirkoille.',
+      teksti: 'Caldea on kylpyläkeskus Escaldes–Engordanyssä, joka sijaitsee Andorra la Vellan vieressä ja kuuluu samaan kaupunkialueeseen. Se valmistui 1994, ja rakennuksessa on 18 kerrosta. Lähteen mukaan Caldea on yksi Euroopan suurimmista kylpylöistä ja Andorran korkein rakennus, 80 metriä korkea.\n\nEscaldes-Engordany erotettiin omaksi kunnakseen 1978, ja Caldea kuuluu sen alueeseen. Andorran palvelutalous alkoi 1800-luvun uudistusten jälkeen rakentaa hotelleja, kylpylöitä, teitä ja lennätinlinjoja.\n\nIsoisän lähtövuonna 1873 Caldeaa ei vielä ollut, sillä rakennus valmistui vasta 1994. Kylpyläkeskus on kaupunkialueen nykyaikaisia rakennuksia vastapainona vanhan keskustan romaanisille kirkoille.',
       kuvat: [
         {
           tiedosto: 'Caldea 20231205 122111.jpg',
@@ -66419,7 +66419,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Bundesplatz: {
       aika: '1991–2004',
-      teksti: 'Bundesplatzin länsikolmannes on entisen toisen kaupunginmuurin vallihaudan paikalla. Nimenä oli Parlamentplatz vuoteen 1909, ja vuosikymmenien ajan aukio toimi pysäköintialueena.\n\nKansallinen kilpailu järjestettiin 1991, ja voittaja oli ehdotus Platz als Platz. Aukio valmistui 31.7.2004 ja vihittiin 1.8.2004. Hanke palkittiin 2006 Yhdysvaltain arkkitehtiyhdistyksen kaupunkisuunnittelupalkinnolla. Kivilaatoituksen länsiosassa on 26 vesisuihkua, yksi kutakin kantonia kohti.\n\nIsoisän matkavuonna 1873 nykyistä parlamenttirakennusta ei vielä ollut, ja aukion laidalla oli 1820-luvulla rakennettu kasino.',
+      teksti: 'Bundesplatzin länsikolmannes on entisen toisen kaupunginmuurin vallihaudan paikalla. Nimenä oli Parlamentplatz vuoteen 1909, ja vuosikymmenien ajan aukio toimi pysäköintialueena.\n\nKansallinen kilpailu järjestettiin 1991, ja voittaja oli ehdotus Platz als Platz. Aukio valmistui 31.7.2004 ja vihittiin 1.8.2004. Hanke palkittiin 2006 Yhdysvaltain arkkitehtiyhdistyksen kaupunkisuunnittelupalkinnolla. Kivilaatoituksen länsiosassa on 26 vesisuihkua, yksi kutakin kantonia kohti.\n\nIsoisän lähtövuonna 1873 nykyistä parlamenttirakennusta ei vielä ollut, ja aukion laidalla oli 1820-luvulla rakennettu kasino.',
       kuvat: [
         {
           tiedosto: 'Bern Bundesplatz view from above IMG 4365.JPG',
@@ -66734,7 +66734,7 @@ export const NAHTAVYYSJUTUT = {
           + 'Imagine Peace Tower, joka sytytetään vuosittain Lennonin '
           + 'syntymäpäivän 9.10. ja kuolinpäivän 8.12. välillä.'
         + '\n\n'
-          + 'Isoisän matkavuonna 1873 saari oli vielä asuttu.',
+          + 'Isoisän lähtövuonna 1873 saari oli vielä asuttu.',
       kuvat: [
         {
           tiedosto: 'Viðey island.jpg',
@@ -66894,7 +66894,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Schalunin linnanraunio': {
       aika: '1100-luvun loppu',
-      teksti: 'Schalunin linnanraunio, puhekielessä Wildschloss eli linna erämaassa, on Vaduzin kunnan alueella vuorilla noin kilometrin koilliseen keskustasta. Linna rakennettiin todennäköisesti 1100-luvun lopulla, ja ensimmäinen kirjallinen maininta on vuodelta 1237, jolloin nimenä oli Schalun.\n\nKaivaukset ovat tuottaneet vähän löytöjä, ja linna on voitu tyhjentää ja polttaa myöhemmin. Parhaiten ovat säilyneet suuri sali ja osa vartiotornia. Linna siirtyi 1700-luvulla ruhtinaan omistukseen, ja kunnalle se tuli 1933.\n\nLähteet eivät kuvaa linnan tilaa isoisän matkavuonna 1873. Nykyään raunio on vapaasti avoin, ja sinne pääsee jalan tai pyörällä paikallista polkua pitkin.',
+      teksti: 'Schalunin linnanraunio, puhekielessä Wildschloss eli linna erämaassa, on Vaduzin kunnan alueella vuorilla noin kilometrin koilliseen keskustasta. Linna rakennettiin todennäköisesti 1100-luvun lopulla, ja ensimmäinen kirjallinen maininta on vuodelta 1237, jolloin nimenä oli Schalun.\n\nKaivaukset ovat tuottaneet vähän löytöjä, ja linna on voitu tyhjentää ja polttaa myöhemmin. Parhaiten ovat säilyneet suuri sali ja osa vartiotornia. Linna siirtyi 1700-luvulla ruhtinaan omistukseen, ja kunnalle se tuli 1933.\n\nLähteet eivät kuvaa linnan tilaa isoisän lähtövuonna 1873. Nykyään raunio on vapaasti avoin, ja sinne pääsee jalan tai pyörällä paikallista polkua pitkin.',
       kuvat: [
         {
           tiedosto: 'Schalun Castle.jpg',
@@ -66914,7 +66914,7 @@ export const NAHTAVYYSJUTUT = {
   abudhabi: {
     'Qasr Al Hosn': {
       aika: '1700-luvulta',
-      teksti: 'Qasr Al Hosn on linnake ja museo Abu Dhabin keskustassa. Nykyinen muotonsa on peräisin 1930-luvun lopun laajennuksesta, joka lähteen mukaan rahoitettiin ensimmäisen öljylupasopimuksen tuloilla. Se oli emiirin palatsi ja hallituspaikka vuoteen 1966.\n\nKoska nykyinen muoto syntyi vasta 1930-luvun lopun laajennuksessa, isoisän matkavuonna 1873 linnake oli pienempi. Nimi Valkoinen linnake ei ole alkuperäinen: linnake maalattiin kirkkaan valkoiseksi vasta 1900-luvun lopun kunnostuksissa.\n\nNykyään Qasr Al Hosn on museo ja kulttuurikohde, joka avattiin uudelleen 2010-luvun lopulla pitkän entisöinnin jälkeen. Sen vieressä on Abu Dhabin kulttuurisäätiö, ja koko alueeseen kuuluu myös käsityöpaja House of Artisans.',
+      teksti: 'Qasr Al Hosn on linnake ja museo Abu Dhabin keskustassa. Nykyinen muotonsa on peräisin 1930-luvun lopun laajennuksesta, joka lähteen mukaan rahoitettiin ensimmäisen öljylupasopimuksen tuloilla. Se oli emiirin palatsi ja hallituspaikka vuoteen 1966.\n\nKoska nykyinen muoto syntyi vasta 1930-luvun lopun laajennuksessa, isoisän lähtövuonna 1873 linnake oli pienempi. Nimi Valkoinen linnake ei ole alkuperäinen: linnake maalattiin kirkkaan valkoiseksi vasta 1900-luvun lopun kunnostuksissa.\n\nNykyään Qasr Al Hosn on museo ja kulttuurikohde, joka avattiin uudelleen 2010-luvun lopulla pitkän entisöinnin jälkeen. Sen vieressä on Abu Dhabin kulttuurisäätiö, ja koko alueeseen kuuluu myös käsityöpaja House of Artisans.',
       kuvat: [
         {
           tiedosto: 'Qasr al Hosn.jpg',
@@ -66926,7 +66926,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Qasr Al Watan': {
       aika: '2010-luvun loppu',
-      teksti: 'Qasr Al Watan eli Kansakunnan palatsi on Arabiemiirikuntien presidentin palatsi. Sitä käytetään juhla- ja valtiovierailuihin sekä ministerineuvoston tarpeisiin, eikä se ole asuinkäytössä.\n\nRakennus valmistui 2010-luvun lopulla ja avattiin yleisölle maaliskuussa 2019. Julkisivu on valkoista graniittia ja kalkkikiveä, ja sisällä on iso kupoli sekä kristallikruunu. Palatsin Great Hallin itäsiivessä on House of Knowledge, jossa on esillä diplomaattilahjoja ja jonka kirjastossa on tuhansia teoksia.\n\nIsoisän matkavuonna 1873 palatsia ei vielä ollut. Lähteen mukaan hallitsijan pysyvä asuinpaikka oli tuolloin linnake Qasr Al Hosn,.',
+      teksti: 'Qasr Al Watan eli Kansakunnan palatsi on Arabiemiirikuntien presidentin palatsi. Sitä käytetään juhla- ja valtiovierailuihin sekä ministerineuvoston tarpeisiin, eikä se ole asuinkäytössä.\n\nRakennus valmistui 2010-luvun lopulla ja avattiin yleisölle maaliskuussa 2019. Julkisivu on valkoista graniittia ja kalkkikiveä, ja sisällä on iso kupoli sekä kristallikruunu. Palatsin Great Hallin itäsiivessä on House of Knowledge, jossa on esillä diplomaattilahjoja ja jonka kirjastossa on tuhansia teoksia.\n\nIsoisän lähtövuonna 1873 palatsia ei vielä ollut. Lähteen mukaan hallitsijan pysyvä asuinpaikka oli tuolloin linnake Qasr Al Hosn,.',
       kuvat: [
         {
           tiedosto: 'Qasr Al Watan 13.jpg',
@@ -66938,7 +66938,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Emirates Palace': {
       aika: '2005',
-      teksti: 'Emirates Palace on viiden tähden hotelli Cornichen eteläpäässä. Se avattiin vuonna 2005, ja sen suunnitteli arkkitehtitoimisto WATG. Rakennuksessa on islamilaisen rakennustaiteen elementtejä, kuten symmetriaa ja geometrisia kuvioita, sekä keskikupoli ja kymmeniä pienempiä kupoleita.\n\nHotellilla on oma ranta ja marina. Lähteen mukaan sitä pidetään hotellina myös suosittuna nähtävyytenä. Palatsilla on rooli myös taidehistoriassa: Louvre Abu Dhabin kokoelman ensimmäinen esittely oli täällä 2000-luvun lopulla, vuosia ennen museon avaamista.\n\nIsoisän matkavuonna 1873 tällaista rakennusta ei ollut. Cornichen paikalla oli lähteen mukaan ennen 1970-lukua ranta, jolla dhow-alukset ankkuroituivat, ja öljy löydettiin vasta 1900-luvun puolivälin tienoilla.',
+      teksti: 'Emirates Palace on viiden tähden hotelli Cornichen eteläpäässä. Se avattiin vuonna 2005, ja sen suunnitteli arkkitehtitoimisto WATG. Rakennuksessa on islamilaisen rakennustaiteen elementtejä, kuten symmetriaa ja geometrisia kuvioita, sekä keskikupoli ja kymmeniä pienempiä kupoleita.\n\nHotellilla on oma ranta ja marina. Lähteen mukaan sitä pidetään hotellina myös suosittuna nähtävyytenä. Palatsilla on rooli myös taidehistoriassa: Louvre Abu Dhabin kokoelman ensimmäinen esittely oli täällä 2000-luvun lopulla, vuosia ennen museon avaamista.\n\nIsoisän lähtövuonna 1873 tällaista rakennusta ei ollut. Cornichen paikalla oli lähteen mukaan ennen 1970-lukua ranta, jolla dhow-alukset ankkuroituivat, ja öljy löydettiin vasta 1900-luvun puolivälin tienoilla.',
       kuvat: [
         {
           tiedosto: 'Emirates Palace - 55482143859.jpg',
@@ -66950,7 +66950,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Etihad Towers': {
       aika: '2010-luku',
-      teksti: 'Etihad Towers on viiden tornin kokonaisuus Emirates Palacea vastapäätä. Tornien korkeudet ovat suunnilleen 200–300 metriä, ja niissä on toimistoja, asuntoja ja hotelli. Lähteen mukaan toinen torneista on yksi kaupungin korkeimmista, ja sen yläkerroksessa on katselutaso.\n\n2010-luvun alussa tornit otettiin käyttöön, ja hotelli avattiin pian sen jälkeen. Kokonaisuus kuuluu siihen rakennusryhmään, joka on antanut Abu Dhabin länsirannalle sen tämänhetkisen siluetin. Tornit ovat esiintyneet myös elokuvassa Furious 7, jossa autolla ajetaan tornien läpi.\n\nIsoisän matkavuonna 1873 tällä kohdalla ei seissyt yhtään tällaista rakennusta: rannikolla oli asutus, ja korkeat tornit kuuluvat öljyn jälkeiseen aikaan.',
+      teksti: 'Etihad Towers on viiden tornin kokonaisuus Emirates Palacea vastapäätä. Tornien korkeudet ovat suunnilleen 200–300 metriä, ja niissä on toimistoja, asuntoja ja hotelli. Lähteen mukaan toinen torneista on yksi kaupungin korkeimmista, ja sen yläkerroksessa on katselutaso.\n\n2010-luvun alussa tornit otettiin käyttöön, ja hotelli avattiin pian sen jälkeen. Kokonaisuus kuuluu siihen rakennusryhmään, joka on antanut Abu Dhabin länsirannalle sen tämänhetkisen siluetin. Tornit ovat esiintyneet myös elokuvassa Furious 7, jossa autolla ajetaan tornien läpi.\n\nIsoisän lähtövuonna 1873 tällä kohdalla ei seissyt yhtään tällaista rakennusta: rannikolla oli asutus, ja korkeat tornit kuuluvat öljyn jälkeiseen aikaan.',
       kuvat: [
       ],
       lahde: 'Wikipedia',
@@ -66959,7 +66959,7 @@ export const NAHTAVYYSJUTUT = {
   amman: {
     'Suuri temppeli': {
       aika: '100-luku',
-      teksti: 'Suuri temppeli kohoaa linnavuoren ylätasanteella. Se rakennettiin 100-luvun jälkipuoliskolla, kun Arabian provinssia hallitsi kuvernööri Geminius Marcianus, samoihin aikoihin kuin Rooman teatteri.\n\nNimi Herkuleen temppeli on lähteen mukaan epätarkka, koska jumaluutta ei tunneta varmasti. Arkkitraavin kirjoituksessa mainitaan Herkuleen pyhäkkö ja juhlapaikka, mikä tukee Herkules-tulkintaa, mutta kirjoituksen tulkinnasta on esitetty myös epäilyjä.\n\nIsoisän matkavuonna 1873 linnavuori oli lähteen mukaan hylätty rauniokasa; kaivauksia on tehty 1920-luvulta alkaen, ja iso osa kukkulasta on yhä kaivamatta.',
+      teksti: 'Suuri temppeli kohoaa linnavuoren ylätasanteella. Se rakennettiin 100-luvun jälkipuoliskolla, kun Arabian provinssia hallitsi kuvernööri Geminius Marcianus, samoihin aikoihin kuin Rooman teatteri.\n\nNimi Herkuleen temppeli on lähteen mukaan epätarkka, koska jumaluutta ei tunneta varmasti. Arkkitraavin kirjoituksessa mainitaan Herkuleen pyhäkkö ja juhlapaikka, mikä tukee Herkules-tulkintaa, mutta kirjoituksen tulkinnasta on esitetty myös epäilyjä.\n\nIsoisän lähtövuonna 1873 linnavuori oli lähteen mukaan hylätty rauniokasa; kaivauksia on tehty 1920-luvulta alkaen, ja iso osa kukkulasta on yhä kaivamatta.',
       kuvat: [
         {
           tiedosto: 'Sunrise over the Temple of Hercules.jpg',
@@ -66972,7 +66972,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Umaijadien palatsi': {
       aika: '700-luku',
-      teksti: 'Umaijadien palatsi on linnavuoren ylätason pohjoisosassa. Sen rakennutti lähteen mukaan kalifi Hisham ibn Abd al-Malik, joka hallitsi 700-luvun alkupuoliskolla, ja rakennuksen on oletettu olleen hallintorakennus tai umaijadivirkamiehen asuinpaikka.\n\nKompleksiin kuuluu vastaanottosali, useita kokoushuoneita ja pylväikkötie. Arkkitehtuuri yhdistää bysanttilaista, sassanidista ja selvästi islamilaista tyyliä. Palatsin eteläpuolella on moskeija, jonka pylväsmetsä-malli esiintyy lähteen mukaan yleensä vain Persiassa ja Mesopotamiassa, ja lähellä on suuri vesisäiliö, joka toimitti vettä kylpylöihin ja muihin tiloihin.\n\nPalatsi rapistui abbasidien ja fatimidien aikana, ja kaupunkia oli jo aiemmin vaurioittanut voimakas maanjäristys 700-luvun puolivälissä. Isoisän matkavuonna 1873 paikka oli lähteen mukaan rauniona, ja kaivauksia on tehty 1920-luvulta alkaen.',
+      teksti: 'Umaijadien palatsi on linnavuoren ylätason pohjoisosassa. Sen rakennutti lähteen mukaan kalifi Hisham ibn Abd al-Malik, joka hallitsi 700-luvun alkupuoliskolla, ja rakennuksen on oletettu olleen hallintorakennus tai umaijadivirkamiehen asuinpaikka.\n\nKompleksiin kuuluu vastaanottosali, useita kokoushuoneita ja pylväikkötie. Arkkitehtuuri yhdistää bysanttilaista, sassanidista ja selvästi islamilaista tyyliä. Palatsin eteläpuolella on moskeija, jonka pylväsmetsä-malli esiintyy lähteen mukaan yleensä vain Persiassa ja Mesopotamiassa, ja lähellä on suuri vesisäiliö, joka toimitti vettä kylpylöihin ja muihin tiloihin.\n\nPalatsi rapistui abbasidien ja fatimidien aikana, ja kaupunkia oli jo aiemmin vaurioittanut voimakas maanjäristys 700-luvun puolivälissä. Isoisän lähtövuonna 1873 paikka oli lähteen mukaan rauniona, ja kaivauksia on tehty 1920-luvulta alkaen.',
       kuvat: [
         {
           tiedosto: 'Amman citadel - Umayyad Palace entrance.jpg',
@@ -66985,7 +66985,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Rooman teatteri': {
       aika: '100-luku',
-      teksti: 'Rooman teatteri on rakennettu rinteeseen Jabal al-Joufahin juurelle linnavuorta vastapäätä. Siinä oli useita tuhansia paikkoja, ja jyrkkä katsomo on jaettu vaakasuoriin osiin. Kreikankielinen kirjoitus yhdistää teatterin keisari Antoninus Piuksen aikaan, ja hän hallitsi 100-luvun puolivälissä.\n\nTeatteri on suunnattu pohjoiseen, jotta aurinko ei lähteen mukaan häikäisisi katsojia. Lähteen mukaan ylimmille riveille kuuluu ja näkyy erinomaisesti jyrkän rakenteen ansiosta. Sivuovien takana ovat Jordan Folklore Museum ja Museum of Popular Tradition. Nykyään teatteri on kulttuuritapahtumien käytössä, ja esimerkiksi Al-Balad Music Festival järjestetään siellä ja viereisessä odeonissa.\n\nIsoisän matkavuonna 1873 teatteri oli rauniona. Kun tšerkessit asettuivat sen viereen 1870-luvun lopulla, he rakensivat talonsa teatterin kivistä.',
+      teksti: 'Rooman teatteri on rakennettu rinteeseen Jabal al-Joufahin juurelle linnavuorta vastapäätä. Siinä oli useita tuhansia paikkoja, ja jyrkkä katsomo on jaettu vaakasuoriin osiin. Kreikankielinen kirjoitus yhdistää teatterin keisari Antoninus Piuksen aikaan, ja hän hallitsi 100-luvun puolivälissä.\n\nTeatteri on suunnattu pohjoiseen, jotta aurinko ei lähteen mukaan häikäisisi katsojia. Lähteen mukaan ylimmille riveille kuuluu ja näkyy erinomaisesti jyrkän rakenteen ansiosta. Sivuovien takana ovat Jordan Folklore Museum ja Museum of Popular Tradition. Nykyään teatteri on kulttuuritapahtumien käytössä, ja esimerkiksi Al-Balad Music Festival järjestetään siellä ja viereisessä odeonissa.\n\nIsoisän lähtövuonna 1873 teatteri oli rauniona. Kun tšerkessit asettuivat sen viereen 1870-luvun lopulla, he rakensivat talonsa teatterin kivistä.',
       kuvat: [
         {
           tiedosto: 'Roman theater of Amman 01.jpg',
@@ -66998,7 +66998,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Odeon: {
       aika: '100-luku',
-      teksti: 'Odeon on pieni teatteri Hashemite Plazan itälaidalla. Se on pieni, ja se rakennettiin 100-luvulla samoihin aikoihin viereisen suuren teatterin kanssa. Kaksi katsomoa sijaitsevat lähellä toisiaan: suuri teatteri Hashemite Plazan eteläpuolella ja pieni odeon plazan itäpuolella.\n\nArkeologien arvion mukaan odeon oli peitetty puukatolla tai tilapäisellä kangaskatoksella. Rakennus on kunnostettu äskettäin yhdessä nymfaionin kanssa, ja nykyään siellä pidetään konsertteja. Lähteen mukaan tunnetuin niistä on Al-Balad Music Festival, joka järjestetään Rooman teatterissa ja odeonissa.\n\nIsoisän matkavuonna 1873 laakso, jossa odeon sijaitsee, oli lähteen mukaan autio rauniopaikka, jossa kävivät vain viljelijät ja beduiinit.',
+      teksti: 'Odeon on pieni teatteri Hashemite Plazan itälaidalla. Se on pieni, ja se rakennettiin 100-luvulla samoihin aikoihin viereisen suuren teatterin kanssa. Kaksi katsomoa sijaitsevat lähellä toisiaan: suuri teatteri Hashemite Plazan eteläpuolella ja pieni odeon plazan itäpuolella.\n\nArkeologien arvion mukaan odeon oli peitetty puukatolla tai tilapäisellä kangaskatoksella. Rakennus on kunnostettu äskettäin yhdessä nymfaionin kanssa, ja nykyään siellä pidetään konsertteja. Lähteen mukaan tunnetuin niistä on Al-Balad Music Festival, joka järjestetään Rooman teatterissa ja odeonissa.\n\nIsoisän lähtövuonna 1873 laakso, jossa odeon sijaitsee, oli lähteen mukaan autio rauniopaikka, jossa kävivät vain viljelijät ja beduiinit.',
       kuvat: [
         {
           tiedosto: 'Amman Odeon 03.jpg',
@@ -67011,7 +67011,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Nymfaion: {
       aika: '100-luku',
-      teksti: 'Nymfaion oli roomalaisen Philadelphian julkinen suihkulähde, josta on säilynyt osa. Se rakennettiin samoihin aikoihin teatterin ja odeonin kanssa, ja se sijaitsi Seil-puron vieressä. Lähteen mukaan siinä oli arviolta useiden satojen neliömetrien allas, joka täytettiin jatkuvasti vedellä.\n\nNykyisin nymfaionin jäänteet ovat Ibn al-Atheer- ja Quraysh-katujen risteyksessä alakaupungin keskellä. Forum sijaitsi lähteen mukaan nykyisen Hashemite Plazan paikalla. Kunnostus alkoi 2010-luvun puolivälissä: työhön osallistui arkeologian opiskelijoita ja ammattilaisia useasta jordanialaisesta yliopistosta, ja rahoittajana oli Yhdysvaltain suurlähetystö.\n\nPuro peitettiin 1900-luvulla, ja sen paikalla kulkee nykyään katu. Isoisän matkavuonna 1873 laakso oli lähteen mukaan autio rauniopaikka, ja asutus levisi sen päälle ja ympärille vasta 1870-luvun lopun jälkeen.',
+      teksti: 'Nymfaion oli roomalaisen Philadelphian julkinen suihkulähde, josta on säilynyt osa. Se rakennettiin samoihin aikoihin teatterin ja odeonin kanssa, ja se sijaitsi Seil-puron vieressä. Lähteen mukaan siinä oli arviolta useiden satojen neliömetrien allas, joka täytettiin jatkuvasti vedellä.\n\nNykyisin nymfaionin jäänteet ovat Ibn al-Atheer- ja Quraysh-katujen risteyksessä alakaupungin keskellä. Forum sijaitsi lähteen mukaan nykyisen Hashemite Plazan paikalla. Kunnostus alkoi 2010-luvun puolivälissä: työhön osallistui arkeologian opiskelijoita ja ammattilaisia useasta jordanialaisesta yliopistosta, ja rahoittajana oli Yhdysvaltain suurlähetystö.\n\nPuro peitettiin 1900-luvulla, ja sen paikalla kulkee nykyään katu. Isoisän lähtövuonna 1873 laakso oli lähteen mukaan autio rauniopaikka, ja asutus levisi sen päälle ja ympärille vasta 1870-luvun lopun jälkeen.',
       kuvat: [
         {
           tiedosto: 'Amman Nymphaeum 0138.jpg',
@@ -67024,7 +67024,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Suuri Husseinin moskeija': {
       aika: '1920-luku',
-      teksti: 'Suuri Husseinin moskeija on perjantaimoskeija alakaupungissa ja lähteen mukaan yksi kaupungin vanhimmista moskeijoista. Se sijaitsee vanhemman moskeijan paikalla; alkuperäinen Omari-moskeija rakennettiin lähteen mukaan umaijadien aikana bysanttilaisen basilikan paikalle.\n\nAl-Muqaddasi kuvasi 900-luvulla kaupungin kaunista moskeijaa, jonka lattia oli mosaiikkia. Brittiläinen tutkija Charles Warren kuvasi paikalla ollutta vanhaa moskeijaa 1860-luvulla, ja C. R. Conder valokuvasi sen 1880-luvun alussa. Tšerkessiasutuksen jälkeen rukoussali tyhjennettiin ja katto rakennettiin uudelleen.\n\nNykyinen moskeija rakennettiin 1920-luvulla emiiri Abdullahin määräyksestä, ja se nimettiin hänen isänsä Sharif Hussein bin Alin mukaan. Se oli yksi emiirikunnan perustamisen jälkeisistä ensimmäisistä uusista rakennuksista. Isoisän matkavuoden molemmin puolin paikalla oli yhä vanha moskeija.',
+      teksti: 'Suuri Husseinin moskeija on perjantaimoskeija alakaupungissa ja lähteen mukaan yksi kaupungin vanhimmista moskeijoista. Se sijaitsee vanhemman moskeijan paikalla; alkuperäinen Omari-moskeija rakennettiin lähteen mukaan umaijadien aikana bysanttilaisen basilikan paikalle.\n\nAl-Muqaddasi kuvasi 900-luvulla kaupungin kaunista moskeijaa, jonka lattia oli mosaiikkia. Brittiläinen tutkija Charles Warren kuvasi paikalla ollutta vanhaa moskeijaa 1860-luvulla, ja C. R. Conder valokuvasi sen 1880-luvun alussa. Tšerkessiasutuksen jälkeen rukoussali tyhjennettiin ja katto rakennettiin uudelleen.\n\nNykyinen moskeija rakennettiin 1920-luvulla emiiri Abdullahin määräyksestä, ja se nimettiin hänen isänsä Sharif Hussein bin Alin mukaan. Se oli yksi emiirikunnan perustamisen jälkeisistä ensimmäisistä uusista rakennuksista. Isoisän lähtövuoden molemmin puolin paikalla oli yhä vanha moskeija.',
       kuvat: [
         {
           tiedosto: 'Grand Husseini Mosque na 2026 (2).jpg',
@@ -67037,7 +67037,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Duke\'s Diwan': {
       aika: '1920-luku',
-      teksti: 'Duke\'s Diwan on historiallinen talo King Faisal Streetillä, joka lähteen mukaan kuuluu kaupungin vanhimpiin rakennuksiin. Talo rakennettiin 1920-luvulla, ja Transjordanian hallitus vuokrasi sen lähteen mukaan Ammanin ensimmäiseksi postitoimistoksi. Posti toimi talossa 1940-luvulle asti.\n\nSen jälkeen talossa toimi hetken valtiovarainministeriö, ja 1900-luvun jälkipuoliskolla se oli Haifa-hotelli. Vuosituhannen vaihteessa Mamdouh Bisharat vuokrasi talon estääkseen sen purkamisen. Diwan on arabiaksi huone, joka on aina avoin vieraille.\n\nNykyään talossa on antiikkia, valokuvia ja 1920-luvun huonekaluja, ja siellä järjestetään musiikki-, maalaus-, kirjallisuus- ja runotapahtumia. King Faisal Street oli emiirikunnan aikana kaupungin keskeisimpiä katuja. Isoisän matkavuonna 1873 taloa ei ollut vielä rakennettu.',
+      teksti: 'Duke\'s Diwan on historiallinen talo King Faisal Streetillä, joka lähteen mukaan kuuluu kaupungin vanhimpiin rakennuksiin. Talo rakennettiin 1920-luvulla, ja Transjordanian hallitus vuokrasi sen lähteen mukaan Ammanin ensimmäiseksi postitoimistoksi. Posti toimi talossa 1940-luvulle asti.\n\nSen jälkeen talossa toimi hetken valtiovarainministeriö, ja 1900-luvun jälkipuoliskolla se oli Haifa-hotelli. Vuosituhannen vaihteessa Mamdouh Bisharat vuokrasi talon estääkseen sen purkamisen. Diwan on arabiaksi huone, joka on aina avoin vieraille.\n\nNykyään talossa on antiikkia, valokuvia ja 1920-luvun huonekaluja, ja siellä järjestetään musiikki-, maalaus-, kirjallisuus- ja runotapahtumia. King Faisal Street oli emiirikunnan aikana kaupungin keskeisimpiä katuja. Isoisän lähtövuonna 1873 taloa ei ollut vielä rakennettu.',
       kuvat: [
         {
           tiedosto: 'Diwan al Duq.jpg',
@@ -67052,7 +67052,7 @@ export const NAHTAVYYSJUTUT = {
   baku: {
     Neitotorni: {
       aika: '1100-luku',
-      teksti: 'Neitotorni on lieriömäinen, kahdeksankerroksinen torni vanhankaupungin rannan puolella. Sen korkeus on lähteestä ja mittauspuolesta riippuen noin 28–31 metriä ja perushalkaisija noin 16–16,5 metriä, ja seinät ovat alaosassa useita metrejä paksut. Torni on rakennettu kallion päälle, ja sen perustuksista on löytynyt korkeita puupalkkeja. Etelämuurin kufi-kirjoituksessa mainitaan nimi Qubbeye Masud ibn Davud; häntä on pidetty arkkitehtina, mutta kirjoitus ei välttämättä tarkoita tornin rakentajaa.\n\nTornin ikä on kiistanalainen. Yleisesti sen ajoitetaan 1100-luvulle, mutta osa tutkijoista pitää perustuksia ja alimpia kerroksia paljon vanhempina. Lähteen mukaan tornista kerrotaan useita legendoja, joista tunnetuin kertoo tulenpunatukkaisesta neidosta, joka pelasti kaupunkilaiset.\n\nIsoisän matkavuonna 1873 torni seisoi vanhankaupungin muurien rannan puolella, ja Venäjä oli valtauksen jälkeen korjannut muureja ja laajentanut linnoitusta. Meri on lähteen mukaan sittemmin vetäytynyt, ja tornin edustalle on syntynyt maakaistale. Nykyään tornissa on museo, ja katolta näkyvät vanhankaupungin kujat, minareetit ja Bakunlahti.',
+      teksti: 'Neitotorni on lieriömäinen, kahdeksankerroksinen torni vanhankaupungin rannan puolella. Sen korkeus on lähteestä ja mittauspuolesta riippuen noin 28–31 metriä ja perushalkaisija noin 16–16,5 metriä, ja seinät ovat alaosassa useita metrejä paksut. Torni on rakennettu kallion päälle, ja sen perustuksista on löytynyt korkeita puupalkkeja. Etelämuurin kufi-kirjoituksessa mainitaan nimi Qubbeye Masud ibn Davud; häntä on pidetty arkkitehtina, mutta kirjoitus ei välttämättä tarkoita tornin rakentajaa.\n\nTornin ikä on kiistanalainen. Yleisesti sen ajoitetaan 1100-luvulle, mutta osa tutkijoista pitää perustuksia ja alimpia kerroksia paljon vanhempina. Lähteen mukaan tornista kerrotaan useita legendoja, joista tunnetuin kertoo tulenpunatukkaisesta neidosta, joka pelasti kaupunkilaiset.\n\nIsoisän lähtövuonna 1873 torni seisoi vanhankaupungin muurien rannan puolella, ja Venäjä oli valtauksen jälkeen korjannut muureja ja laajentanut linnoitusta. Meri on lähteen mukaan sittemmin vetäytynyt, ja tornin edustalle on syntynyt maakaistale. Nykyään tornissa on museo, ja katolta näkyvät vanhankaupungin kujat, minareetit ja Bakunlahti.',
       kuvat: [
         {
           tiedosto: 'Torre de la Doncella, Baku, Azerbaiyán, 2016-09-26, DD 212-214 HDR.jpg',
@@ -67065,7 +67065,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Širvanšahien palatsi': {
       aika: '1400-luku',
-      teksti: 'Širvanšahien palatsi kohoaa vanhankaupungin kukkulalla. Päärakennus aloitettiin 1411, ja se oli alun perin kaksikerroksinen rakennus, jossa oli useita kymmeniä huoneita ja kapeita kierreportaita. Kompleksiin kuuluvat Divan-khana, hautaholvit, hovimoskeija minareetteineen, Seyyid Yahya Bakuvin mausoleumi, itäportaali eli Muradin portti, vesisäiliö ja kylpylän jäänteet. Shirvanshah Khalilullah I haudattiin perheineen palatsin alueelle.\n\nSafavidit valtasivat Bakun 1501, ja osmanit saivat kaupungin haltuunsa 1578. Palatsi oli tyhjillään 1600-luvulta, ja Venäjän joukkojen pommitus vaurioitti sen kaakkoisjulkisivua 1723, kun Pietari Suuren käskystä Bakua vallattiin.\n\nIsoisän matkavuonna 1873 palatsi oli Venäjän sotilasosaston hallussa. Osasto oli 1800-luvulla tehnyt siihen osittaisen kunnostuksen ja muuttanut tiloja varastoiksi. Kei-Kubad-moskeija tuhoutui 1900-luvun alussa, ja kunnostustöitä tehtiin neuvostoaikana. Museo-suojelualueeksi palatsi julistettiin 1960-luvulla, ja restaurointi alkoi uudelleen 1990-luvulla.',
+      teksti: 'Širvanšahien palatsi kohoaa vanhankaupungin kukkulalla. Päärakennus aloitettiin 1411, ja se oli alun perin kaksikerroksinen rakennus, jossa oli useita kymmeniä huoneita ja kapeita kierreportaita. Kompleksiin kuuluvat Divan-khana, hautaholvit, hovimoskeija minareetteineen, Seyyid Yahya Bakuvin mausoleumi, itäportaali eli Muradin portti, vesisäiliö ja kylpylän jäänteet. Shirvanshah Khalilullah I haudattiin perheineen palatsin alueelle.\n\nSafavidit valtasivat Bakun 1501, ja osmanit saivat kaupungin haltuunsa 1578. Palatsi oli tyhjillään 1600-luvulta, ja Venäjän joukkojen pommitus vaurioitti sen kaakkoisjulkisivua 1723, kun Pietari Suuren käskystä Bakua vallattiin.\n\nIsoisän lähtövuonna 1873 palatsi oli Venäjän sotilasosaston hallussa. Osasto oli 1800-luvulla tehnyt siihen osittaisen kunnostuksen ja muuttanut tiloja varastoiksi. Kei-Kubad-moskeija tuhoutui 1900-luvun alussa, ja kunnostustöitä tehtiin neuvostoaikana. Museo-suojelualueeksi palatsi julistettiin 1960-luvulla, ja restaurointi alkoi uudelleen 1990-luvulla.',
       kuvat: [
         {
           tiedosto: 'Palace of the Shirvanshahs, Baku (Şirvanşahlar sarayı).jpg',
@@ -67078,7 +67078,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Juma-moskeija': {
       aika: '1100-luku ja 1899',
-      teksti: 'Bakun ensimmäinen Jame-moskeija rakennettiin 1100-luvulla paikalle, jolle se rakennettiin useita kertoja uudelleen. Kirjoituksen mukaan Amir Sharaf al-Din Mahmud määräsi sen kunnostettavaksi 709 AH eli 1309–1310. Stalaktiittikoristeinen minaretti rakennettiin pohjoisseinälle 1437, ja pihassa oli 1400-luvun medresan huoneita, joista yksi on säilynyt.\n\nNykyinen moskeija rakennettiin 1899 kauppias ja hyväntekijä Haji Sheikhali Agha Dadashovin rahoituksella. Lähteen mukaan rakennuksessa on jälkiä zarathustralaisesta temppelistä, ja yksi tutkija uskoi sen nousseen tulenpalvojien temppelin jäänteille.\n\nIsoisän matkavuonna 1873 nykyistä moskeijaa ei vielä ollut, vaan paikalla oli vanha Jame-moskeija. Neuvostoaikana rakennus toimi kilimimuseona, ja sen jälkeen se palasi moskeijakäyttöön. Se restauroitiin täysin 2000-luvulla.',
+      teksti: 'Bakun ensimmäinen Jame-moskeija rakennettiin 1100-luvulla paikalle, jolle se rakennettiin useita kertoja uudelleen. Kirjoituksen mukaan Amir Sharaf al-Din Mahmud määräsi sen kunnostettavaksi 709 AH eli 1309–1310. Stalaktiittikoristeinen minaretti rakennettiin pohjoisseinälle 1437, ja pihassa oli 1400-luvun medresan huoneita, joista yksi on säilynyt.\n\nNykyinen moskeija rakennettiin 1899 kauppias ja hyväntekijä Haji Sheikhali Agha Dadashovin rahoituksella. Lähteen mukaan rakennuksessa on jälkiä zarathustralaisesta temppelistä, ja yksi tutkija uskoi sen nousseen tulenpalvojien temppelin jäänteille.\n\nIsoisän lähtövuonna 1873 nykyistä moskeijaa ei vielä ollut, vaan paikalla oli vanha Jame-moskeija. Neuvostoaikana rakennus toimi kilimimuseona, ja sen jälkeen se palasi moskeijakäyttöön. Se restauroitiin täysin 2000-luvulla.',
       kuvat: [
         {
           tiedosto: 'Juma Mosque (Baku) 14.JPG',
@@ -67091,7 +67091,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Vanhankaupungin muurit ja Shemakhan portti': {
       aika: '1000–1100-luku',
-      teksti: 'Bakun vanhakaupunki on muurien ympäröimä, ja lähteen mukaan Bakuun ja sen ympäristöön rakennettiin 1100–1300-luvuilla massiivisia linnoituksia. Keskiajan monumentteja ovat Synyg Galan minaretti 1000-luvulta, muurit ja tornit 1000–1100-luvulta sekä Multanin karavaaniseraiji ja Haji Gayyibin kylpylä 1400-luvulta. Vanhakaupunki jaettiin asuinalueisiin, joista Gemichiler oli laivanrakentajien ja Noyutchuler öljytyöläisten.\n\nVenäjä valtasi Bakun 1806, ja muureja korjattiin ja linnoitusta laajennettiin pian sen jälkeen. Muureille sijoitettiin kymmeniä tykkejä. Alun perin muureissa oli kaksi porttia, Salyan ja Shemakha.\n\nIsoisän matkavuonna 1873 muurit olivat vielä pitkälti ennallaan, mutta merenpuoleinen osa oli purettu 1800-luvun puolivälissä. Kivet myytiin, ja tuotto käytettiin bulevardin rakentamiseen. Bulevardin ensimmäiset suihkulähteet ilmestyivät 1860-luvulla. Taghiyevin portti avattiin vasta 1800-luvun lopulla. Vanhakaupunki oli 2000-luvulla jonkin aikaa UNESCOn vaaralistalla.',
+      teksti: 'Bakun vanhakaupunki on muurien ympäröimä, ja lähteen mukaan Bakuun ja sen ympäristöön rakennettiin 1100–1300-luvuilla massiivisia linnoituksia. Keskiajan monumentteja ovat Synyg Galan minaretti 1000-luvulta, muurit ja tornit 1000–1100-luvulta sekä Multanin karavaaniseraiji ja Haji Gayyibin kylpylä 1400-luvulta. Vanhakaupunki jaettiin asuinalueisiin, joista Gemichiler oli laivanrakentajien ja Noyutchuler öljytyöläisten.\n\nVenäjä valtasi Bakun 1806, ja muureja korjattiin ja linnoitusta laajennettiin pian sen jälkeen. Muureille sijoitettiin kymmeniä tykkejä. Alun perin muureissa oli kaksi porttia, Salyan ja Shemakha.\n\nIsoisän lähtövuonna 1873 muurit olivat vielä pitkälti ennallaan, mutta merenpuoleinen osa oli purettu 1800-luvun puolivälissä. Kivet myytiin, ja tuotto käytettiin bulevardin rakentamiseen. Bulevardin ensimmäiset suihkulähteet ilmestyivät 1860-luvulla. Taghiyevin portti avattiin vasta 1800-luvun lopulla. Vanhakaupunki oli 2000-luvulla jonkin aikaa UNESCOn vaaralistalla.',
       kuvat: [
         {
           tiedosto: 'Walls of the fortress of the Baku Old City (Azerbaijan) - 10-12centuries6.jpg',
@@ -67104,7 +67104,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Taza Pirin moskeija': {
       aika: '1905–1914',
-      teksti: 'Taza Pirin moskeija rakennettiin 1905–1914 Nabat Khanum Ashurbeyovan rakennuttamana ja rahoittamana. Arkkitehti oli Eugeniusz Skibiński. Moskeija seisoo 1300–1400-luvun pyhimyksen Abu Seyid Abdullan haudan paikalla, ja se oli ensimmäinen Bakun uskonnollinen rakennus, jossa käytettiin valkoista kiveä. Sisäpinta-ala on 1 400 neliömetriä.\n\nHankkeeseen osallistui myös Zeynalabdin Taghiyev. Balkanin sota ja viranomaisvalvonta hidastivat rakentamista. Moskeija suljettiin vallankumouksen yhteydessä, ja sitä käytettiin elokuvateatterina ja jyväaittana. Moskeijaksi se palasi 1900-luvun puolivälissä, ja restaurointi tehtiin 2000-luvulla.\n\nIsoisän matkavuonna 1873 moskeijaa ei vielä ollut, vaan paikalla oli vain pyhimyksen hautapaikka.',
+      teksti: 'Taza Pirin moskeija rakennettiin 1905–1914 Nabat Khanum Ashurbeyovan rakennuttamana ja rahoittamana. Arkkitehti oli Eugeniusz Skibiński. Moskeija seisoo 1300–1400-luvun pyhimyksen Abu Seyid Abdullan haudan paikalla, ja se oli ensimmäinen Bakun uskonnollinen rakennus, jossa käytettiin valkoista kiveä. Sisäpinta-ala on 1 400 neliömetriä.\n\nHankkeeseen osallistui myös Zeynalabdin Taghiyev. Balkanin sota ja viranomaisvalvonta hidastivat rakentamista. Moskeija suljettiin vallankumouksen yhteydessä, ja sitä käytettiin elokuvateatterina ja jyväaittana. Moskeijaksi se palasi 1900-luvun puolivälissä, ja restaurointi tehtiin 2000-luvulla.\n\nIsoisän lähtövuonna 1873 moskeijaa ei vielä ollut, vaan paikalla oli vain pyhimyksen hautapaikka.',
       kuvat: [
         {
           tiedosto: 'Təzəpir məscidinin Mərkəzi parkdan görünüşü.jpg',
@@ -67117,7 +67117,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Bakun bulevardi': {
       aika: '1900-luvun alku',
-      teksti: 'Bakun bulevardi on merenrantapromenadi, jonka pituus on nykyään noin neljä kilometriä. Municipal Horticultural Commission päätti 1900-luvun alussa istuttaa meren rantaan puita ja pensaita, ja puolalainen insinööri Kazimierz Skurewicz suunnitteli penkereen. Pitkään toisella puolella olivat kartanot ja toisella meri, eikä alueella ollut puita, joten multaa tuotiin muualta. Mammad Hassan Hajinski paransi puistoa myöhemmin. Kilpailun voitti ehdotus Zvezda eli Tähti, jossa oli uimala, ravintola ja tusina paviljonkia, ja työt valmistuivat 1910-luvun alussa.\n\nPuolalaisen arkkitehdin Józef Plośkon suunnittelema Phenomenon-rakennus valmistui 1910-luvulla kasinoksi, elokuvateatteriksi ja ravintolaksi, ja nykyään siinä toimii nukketeatteri. Laskuvarjotorni rakennettiin 1930-luvulla ja kunnostettiin 2000-luvun lopulla. Bulevardi julistettiin kansallispuistoksi 1990-luvun lopulla.\n\nIsoisän matkavuonna 1873 bulevardia ei vielä ollut. Muurien merenpuoleinen osa oli kuitenkin purettu 1800-luvun puolivälissä ja kivien myynnistä saadut rahat osoitettu bulevardin rakentamiseen, ja ensimmäiset suihkulähteet ilmestyivät 1860-luvulla.',
+      teksti: 'Bakun bulevardi on merenrantapromenadi, jonka pituus on nykyään noin neljä kilometriä. Municipal Horticultural Commission päätti 1900-luvun alussa istuttaa meren rantaan puita ja pensaita, ja puolalainen insinööri Kazimierz Skurewicz suunnitteli penkereen. Pitkään toisella puolella olivat kartanot ja toisella meri, eikä alueella ollut puita, joten multaa tuotiin muualta. Mammad Hassan Hajinski paransi puistoa myöhemmin. Kilpailun voitti ehdotus Zvezda eli Tähti, jossa oli uimala, ravintola ja tusina paviljonkia, ja työt valmistuivat 1910-luvun alussa.\n\nPuolalaisen arkkitehdin Józef Plośkon suunnittelema Phenomenon-rakennus valmistui 1910-luvulla kasinoksi, elokuvateatteriksi ja ravintolaksi, ja nykyään siinä toimii nukketeatteri. Laskuvarjotorni rakennettiin 1930-luvulla ja kunnostettiin 2000-luvun lopulla. Bulevardi julistettiin kansallispuistoksi 1990-luvun lopulla.\n\nIsoisän lähtövuonna 1873 bulevardia ei vielä ollut. Muurien merenpuoleinen osa oli kuitenkin purettu 1800-luvun puolivälissä ja kivien myynnistä saadut rahat osoitettu bulevardin rakentamiseen, ja ensimmäiset suihkulähteet ilmestyivät 1860-luvulla.',
       kuvat: [
         {
           tiedosto: 'Promenade, Baku (P1090242).jpg',
@@ -67132,7 +67132,7 @@ export const NAHTAVYYSJUTUT = {
   beirut: {
     'Raouchén Kyyhkyskalliot': {
       aika: 'Luonnonmuodostelma',
-      teksti: 'Raouché on Beirutin länsireunalla sijaitseva asuin- ja liikekaupunginosa, jonka edustalla kohoaa rannikolta kaksi kalliota. Kalliot tunnetaan nimellä Kyyhkyskalliot (Pigeons\' Rock) tai Raouchén kallio, ja ne ovat luonnonmuodostelma.\n\nCorniche-rantabulevardi nousee Raouchén kohdalla korkeimmilleen meren yläpuolelle, ja kaupunginosa on rakennettu valkoisen kalkkikivijyrkänteen päälle. Jyrkänteen reunaa seuraavan Avenue de Parisin varrella on kahviloita ja ravintoloita. Lähteen mukaan kalliot ovat tunnistettava luonnonmaamerkki.\n\nSeudun rannoilta on löytynyt alueen vanhimmat todisteet ihmisasutuksesta, piikiviä ja yksinkertaisia kivityökaluja, jotka ovat esillä American University of Beirutin arkeologisessa museossa. Kalliot olivat paikallaan jo isoisän matkavuonna 1873.',
+      teksti: 'Raouché on Beirutin länsireunalla sijaitseva asuin- ja liikekaupunginosa, jonka edustalla kohoaa rannikolta kaksi kalliota. Kalliot tunnetaan nimellä Kyyhkyskalliot (Pigeons\' Rock) tai Raouchén kallio, ja ne ovat luonnonmuodostelma.\n\nCorniche-rantabulevardi nousee Raouchén kohdalla korkeimmilleen meren yläpuolelle, ja kaupunginosa on rakennettu valkoisen kalkkikivijyrkänteen päälle. Jyrkänteen reunaa seuraavan Avenue de Parisin varrella on kahviloita ja ravintoloita. Lähteen mukaan kalliot ovat tunnistettava luonnonmaamerkki.\n\nSeudun rannoilta on löytynyt alueen vanhimmat todisteet ihmisasutuksesta, piikiviä ja yksinkertaisia kivityökaluja, jotka ovat esillä American University of Beirutin arkeologisessa museossa. Kalliot olivat paikallaan jo isoisän lähtövuonna 1873.',
       kuvat: [
         {
           tiedosto: 'Beirut-Rouche rock.jpg',
@@ -67145,7 +67145,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Beirutin kansallismuseo': {
       aika: '1930-luku',
-      teksti: 'Beirutin kansallismuseo on Libanonin tärkein arkeologinen museo. Rakennus on ranskalaistyylistä egyptiläistä uusklassismia, ja sen suunnittelivat arkkitehdit Antoine Nahas ja Pierre Leprince-Ringuet. Materiaalina on libanonilainen okran värinen kalkkikivi, ja keskiosassa on lasikatto, joka tuo päivänvalon sisään.\n\nRakentaminen alkoi 1930-luvun alussa, ja museo avattiin virallisesti 1940-luvun alussa. Tontin antoi kaupunki, ja se sijaitsee Beirutin hipodromin lähellä. Kokoelmassa on lähteen mukaan suuri määrä esineitä, pääosin antiikin ja keskiajan löytöjä, ja esillä on esineitä esihistoriasta mamelukkien aikaan.\n\nAlakerran gallerian kokoelmiin kuuluu foinikialaisia ihmishahmoisia sarkofageja sekä Neitsyt Marian kuva, jonka lähde ajoittaa 200-luvulle ja jonka mukaan se on yksi vanhimmista löydetyistä Marian kuvauksista. Isoisän matkavuonna 1873 museota ei vielä ollut, sillä rakennus valmistui vasta 1900-luvulla.',
+      teksti: 'Beirutin kansallismuseo on Libanonin tärkein arkeologinen museo. Rakennus on ranskalaistyylistä egyptiläistä uusklassismia, ja sen suunnittelivat arkkitehdit Antoine Nahas ja Pierre Leprince-Ringuet. Materiaalina on libanonilainen okran värinen kalkkikivi, ja keskiosassa on lasikatto, joka tuo päivänvalon sisään.\n\nRakentaminen alkoi 1930-luvun alussa, ja museo avattiin virallisesti 1940-luvun alussa. Tontin antoi kaupunki, ja se sijaitsee Beirutin hipodromin lähellä. Kokoelmassa on lähteen mukaan suuri määrä esineitä, pääosin antiikin ja keskiajan löytöjä, ja esillä on esineitä esihistoriasta mamelukkien aikaan.\n\nAlakerran gallerian kokoelmiin kuuluu foinikialaisia ihmishahmoisia sarkofageja sekä Neitsyt Marian kuva, jonka lähde ajoittaa 200-luvulle ja jonka mukaan se on yksi vanhimmista löydetyistä Marian kuvauksista. Isoisän lähtövuonna 1873 museota ei vielä ollut, sillä rakennus valmistui vasta 1900-luvulla.',
       kuvat: [
         {
           tiedosto: 'Beirut National Museum, Main Entrance, March 2017.jpg',
@@ -67158,7 +67158,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Sursock-museo': {
       aika: '1912',
-      teksti: 'Sursock-museo on moderni- ja nykytaiteen museo huvilassa Rmeilin kaupunginosassa Rue Sursockilla. Huvilan rakennutti vuonna 1912 aatelismies Nicolas Ibrahim Sursock, joka määräsi testamentissaan sen muutettavaksi museoksi. Hän kuoli vuonna 1952, ja huvila periytyi Beirutin kaupungille.\n\nRakennuksessa on italialaisia eli venetsialaisia ja osmanien arkkitehtuurin vaikutteita, ja se on yksi harvoista säilyneistä saman aikakauden huviloista Beirutissa. Museo avattiin 1960-luvun alussa näyttelyllä, jossa oli nykyisten libanonilaistaiteilijoiden töitä. Pysyvään kokoelmaan kuuluu satoja teoksia 1800- ja 1900-luvuilta: maalauksia, veistoksia ja grafiikkaa, myös japanilaisia puupiirroksia ja islamilaista taidetta.\n\nMuseon tilat ovat kasvaneet moninkertaisiksi, kun puutarhan alle rakennettiin uusia maanalaisia kerroksia. Ulkopuolella on esillä Youssef Hoyekin veistos Les Pleureuses eli itkevät naiset, joka oli alun perin Marttyyrien aukion muistomerkki. Sursock-suku oli yksi 1800-luvun kauppasuvuista, mutta isoisän matkavuonna 1873 huvilaa ei vielä ollut.',
+      teksti: 'Sursock-museo on moderni- ja nykytaiteen museo huvilassa Rmeilin kaupunginosassa Rue Sursockilla. Huvilan rakennutti vuonna 1912 aatelismies Nicolas Ibrahim Sursock, joka määräsi testamentissaan sen muutettavaksi museoksi. Hän kuoli vuonna 1952, ja huvila periytyi Beirutin kaupungille.\n\nRakennuksessa on italialaisia eli venetsialaisia ja osmanien arkkitehtuurin vaikutteita, ja se on yksi harvoista säilyneistä saman aikakauden huviloista Beirutissa. Museo avattiin 1960-luvun alussa näyttelyllä, jossa oli nykyisten libanonilaistaiteilijoiden töitä. Pysyvään kokoelmaan kuuluu satoja teoksia 1800- ja 1900-luvuilta: maalauksia, veistoksia ja grafiikkaa, myös japanilaisia puupiirroksia ja islamilaista taidetta.\n\nMuseon tilat ovat kasvaneet moninkertaisiksi, kun puutarhan alle rakennettiin uusia maanalaisia kerroksia. Ulkopuolella on esillä Youssef Hoyekin veistos Les Pleureuses eli itkevät naiset, joka oli alun perin Marttyyrien aukion muistomerkki. Sursock-suku oli yksi 1800-luvun kauppasuvuista, mutta isoisän lähtövuonna 1873 huvilaa ei vielä ollut.',
       kuvat: [
         {
           tiedosto: 'The Sursock Museum façade.jpg',
@@ -67171,7 +67171,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Marttyyrien aukio': {
       aika: '1700-luvulta',
-      teksti: 'Marttyyrien aukio on Beirutin historiallinen pääaukio. Sen vanhin nimi on Sahat al-Burj eli Tornin aukio. Aukio oli kaupunginmuurin ulkopuolinen avoin tori, ja muinainen Burj al-Kashefin vartiotorni merkitsi sen ulkoreunaa.\n\nAukion nimi on vaihtunut useita kertoja. 1700-luvulla se sai nimen Place du Canon Burj-tornin lähelle sijoitetun venäläisen tykin mukaan, ja myöhemmin se tunnettiin nimellä Place des Canons. Sulttaani Abdul Hamid II:n mukaan sitä kutsuttiin Hamidiyyeh-aukioksi, ja nuorturkkilaisten vallankumouksen jälkeen Vapauden aukioksi. Nykyisen nimensä aukio sai 1930-luvulla muistoksi teloitetuille nationalisteille, jotka edustivat eri uskontokuntia.\n\nIsoisän matkavuonna 1873 aukio tunnettiin nimellä Place des Canons, ja kunta uudisti sen kaupungin pääkokoontumispaikaksi 1870-luvun lopulla. Aukiota katsoi Petit Serail, kuvernöörin virka-asunto. Ratikka tuli aukiolle 1900-luvun alussa, ja 1950-luvulla siitä tuli bussi- ja taksiterminaali sekä elokuvateattereiden ja kahviloiden paikka.',
+      teksti: 'Marttyyrien aukio on Beirutin historiallinen pääaukio. Sen vanhin nimi on Sahat al-Burj eli Tornin aukio. Aukio oli kaupunginmuurin ulkopuolinen avoin tori, ja muinainen Burj al-Kashefin vartiotorni merkitsi sen ulkoreunaa.\n\nAukion nimi on vaihtunut useita kertoja. 1700-luvulla se sai nimen Place du Canon Burj-tornin lähelle sijoitetun venäläisen tykin mukaan, ja myöhemmin se tunnettiin nimellä Place des Canons. Sulttaani Abdul Hamid II:n mukaan sitä kutsuttiin Hamidiyyeh-aukioksi, ja nuorturkkilaisten vallankumouksen jälkeen Vapauden aukioksi. Nykyisen nimensä aukio sai 1930-luvulla muistoksi teloitetuille nationalisteille, jotka edustivat eri uskontokuntia.\n\nIsoisän lähtövuonna 1873 aukio tunnettiin nimellä Place des Canons, ja kunta uudisti sen kaupungin pääkokoontumispaikaksi 1870-luvun lopulla. Aukiota katsoi Petit Serail, kuvernöörin virka-asunto. Ratikka tuli aukiolle 1900-luvun alussa, ja 1950-luvulla siitä tuli bussi- ja taksiterminaali sekä elokuvateattereiden ja kahviloiden paikka.',
       kuvat: [
         {
           tiedosto: 'Martyrs Square (48706314).jpg',
@@ -67184,14 +67184,14 @@ export const NAHTAVYYSJUTUT = {
     },
     'Mohammad Al-Aminin moskeija': {
       aika: '2000-luku',
-      teksti: 'Mohammad Al-Aminin moskeija on sunnalaisuuden moskeija Beirutin keskustassa, ja sitä kutsutaan myös Siniseksi moskeijaksi. Sen suunnitteli Azmi Fakhoury, ja tyyli muistuttaa osmanien aikaista arkkitehtuuria. Kupoleissa on vaaleansinistä laattaa, ja moskeijaan mahtuu tuhansia rukoilijoita.\n\nMoskeija vihittiin käyttöön 2000-luvulla. Paikalla oli 1800-luvulla zawiya eli sufilaisluostari, jonka vieressä toimi tori. Rakennustyön aikana kaivauksissa paljastui osa roomalaisen kaupungin pääkadun Decumanus Maximuksen päällysteestä ja pylväistä.\n\nMoskeija seisoo aivan Pyhän Yrjänän maroniittikatedraalin vieressä. Isoisän matkavuonna 1873 nykyistä moskeijaa ei vielä ollut.',
+      teksti: 'Mohammad Al-Aminin moskeija on sunnalaisuuden moskeija Beirutin keskustassa, ja sitä kutsutaan myös Siniseksi moskeijaksi. Sen suunnitteli Azmi Fakhoury, ja tyyli muistuttaa osmanien aikaista arkkitehtuuria. Kupoleissa on vaaleansinistä laattaa, ja moskeijaan mahtuu tuhansia rukoilijoita.\n\nMoskeija vihittiin käyttöön 2000-luvulla. Paikalla oli 1800-luvulla zawiya eli sufilaisluostari, jonka vieressä toimi tori. Rakennustyön aikana kaivauksissa paljastui osa roomalaisen kaupungin pääkadun Decumanus Maximuksen päällysteestä ja pylväistä.\n\nMoskeija seisoo aivan Pyhän Yrjänän maroniittikatedraalin vieressä. Isoisän lähtövuonna 1873 nykyistä moskeijaa ei vielä ollut.',
       kuvat: [
       ],
       lahde: 'Wikipedia',
     },
     'Pyhän Yrjänän maroniittikatedraali': {
       aika: '1800-luvun loppu',
-      teksti: 'Pyhän Yrjänän maroniittikatedraali on maroniittien Beirutin arkkihiippakunnan katedraali keskustassa. Nykyinen kolmilaivainen basilika rakennettiin 1800-luvun lopulla arkkipiispa Joseph Debsin johdolla 1700-luvun puolivälissä rakennetun pienemmän Pyhän Yrjänän kirkon paikalle.\n\nUusklassisen julkisivun suunnitteli italialainen arkkitehti Giuseppe Maggiore, ja sisätila muistuttaa Santa Maria Maggioren basilikaa Roomassa. Katossa on kullattu kassettikatto, ja seinissä on stukkia ja marmoria. Rakentamisessa käytettiin roomalaisia pylväitä Beit Meryn Deir El Qalaan temppelistä.\n\nEsipihan alta on säilytetty hellenistinen rakennelma, osa roomalaista pylväskatua ja osmanien aikainen muuri. Uusi kellotorni on noin 70 metriä korkea, ja lähteen mukaan arkkipiispa kertoi sen korkeuden vastaavan viereisen moskeijan minareetteja uskontojen välisen sovun viestinä. Isoisän matkavuonna 1873 nykyistä katedraalia ei vielä ollut.',
+      teksti: 'Pyhän Yrjänän maroniittikatedraali on maroniittien Beirutin arkkihiippakunnan katedraali keskustassa. Nykyinen kolmilaivainen basilika rakennettiin 1800-luvun lopulla arkkipiispa Joseph Debsin johdolla 1700-luvun puolivälissä rakennetun pienemmän Pyhän Yrjänän kirkon paikalle.\n\nUusklassisen julkisivun suunnitteli italialainen arkkitehti Giuseppe Maggiore, ja sisätila muistuttaa Santa Maria Maggioren basilikaa Roomassa. Katossa on kullattu kassettikatto, ja seinissä on stukkia ja marmoria. Rakentamisessa käytettiin roomalaisia pylväitä Beit Meryn Deir El Qalaan temppelistä.\n\nEsipihan alta on säilytetty hellenistinen rakennelma, osa roomalaista pylväskatua ja osmanien aikainen muuri. Uusi kellotorni on noin 70 metriä korkea, ja lähteen mukaan arkkipiispa kertoi sen korkeuden vastaavan viereisen moskeijan minareetteja uskontojen välisen sovun viestinä. Isoisän lähtövuonna 1873 nykyistä katedraalia ei vielä ollut.',
       kuvat: [
         {
           tiedosto: "Berytus ruins and St. George Maronite Cathedral, Beirut.jpg",
@@ -67204,7 +67204,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Nejmehin aukio': {
       aika: '1920-luku',
-      teksti: 'Nejmehin aukio eli Place de l\'Étoile on Beirutin keskustan pääaukio. Ranskalaiset purkivat 1920-luvulla vanhat basaarit ja muuttivat alueen nykyaikaiseksi kaupunginosaksi, ja aukio tunnetaan art deco -arkkitehtuuristaan.\n\nAukion kaunistus on 1930-luvun kellotorni, jonka lahjoitti libanonilaistaustainen siirtolainen Michel Abed. Parlamenttirakennuksen suunnitteli Mardiros Altounian, joka suunnitteli myös kellotornin. Rakennus yhdistää Beaux-Arts-tyylin paikallisiin piirteisiin, kuten kaksois- ja kolmoiskaariin, ja sen julkisivu on kalkkikiveä.\n\nAukion kreikkalainen Pyhän Yrjänän katedraali valmistui 1700-luvulla, ja sen alla on maanalainen museo, jossa on usean samalle paikalle rakennetun kirkon kerrostumia. Aukiota tunnetaan kyyhkysistään. Isoisän matkavuonna 1873 nykyistä aukiota ei vielä ollut: alueella oli vanhoja basaareja.',
+      teksti: 'Nejmehin aukio eli Place de l\'Étoile on Beirutin keskustan pääaukio. Ranskalaiset purkivat 1920-luvulla vanhat basaarit ja muuttivat alueen nykyaikaiseksi kaupunginosaksi, ja aukio tunnetaan art deco -arkkitehtuuristaan.\n\nAukion kaunistus on 1930-luvun kellotorni, jonka lahjoitti libanonilaistaustainen siirtolainen Michel Abed. Parlamenttirakennuksen suunnitteli Mardiros Altounian, joka suunnitteli myös kellotornin. Rakennus yhdistää Beaux-Arts-tyylin paikallisiin piirteisiin, kuten kaksois- ja kolmoiskaariin, ja sen julkisivu on kalkkikiveä.\n\nAukion kreikkalainen Pyhän Yrjänän katedraali valmistui 1700-luvulla, ja sen alla on maanalainen museo, jossa on usean samalle paikalle rakennetun kirkon kerrostumia. Aukiota tunnetaan kyyhkysistään. Isoisän lähtövuonna 1873 nykyistä aukiota ei vielä ollut: alueella oli vanhoja basaareja.',
       kuvat: [
         {
           tiedosto: 'Beirut, Central District, Nejmeh Square.jpg',
@@ -67217,7 +67217,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Suuri Serail': {
       aika: '1800-luku',
-      teksti: 'Suuri Serail eli al-Sarāy al-Kabir, hallituspalatsi, kohoaa kukkulalla Beirutin keskustassa, ja nykyään se on Libanonin pääministerin virkapaikka. Rakennus syntyi osmanien sotilas- ja siviilihallinnon päämajaksi, ja beirutilaiset kutsuivat sitä nimellä Al-Quishleh eli varuskunta.\n\nLinnoittaminen alkoi 1800-luvun puolivälissä, ja rakennukseen lisättiin toinen kerros. Sulttaani Abdülazizin määräämä sotilassairaala valmistui 1860-luvulla. Isoisän matkavuonna 1873 rakennus oli siis jo olemassa kasarmina ja sotilashallinnon rakennuksena, mutta lopullisen muotonsa se sai vasta myöhemmissä muutoksissa 1800-luvun lopulla.\n\nSuunnittelu noudatti osmanien uuden sotilasjärjestyksen arkkitehtuuria, ja korkealla sijaitseva vaatimaton julkisivu jäljittelee Istanbulin Selimiye-kasarmia. Ranskalaiset muuttivat rakennuksen Ylikomissariaatiksi 1900-luvun alussa. Lähellä on Hamidiyyeh-kellotorni, joka rakennettiin 1800-luvun lopulla.',
+      teksti: 'Suuri Serail eli al-Sarāy al-Kabir, hallituspalatsi, kohoaa kukkulalla Beirutin keskustassa, ja nykyään se on Libanonin pääministerin virkapaikka. Rakennus syntyi osmanien sotilas- ja siviilihallinnon päämajaksi, ja beirutilaiset kutsuivat sitä nimellä Al-Quishleh eli varuskunta.\n\nLinnoittaminen alkoi 1800-luvun puolivälissä, ja rakennukseen lisättiin toinen kerros. Sulttaani Abdülazizin määräämä sotilassairaala valmistui 1860-luvulla. Isoisän lähtövuonna 1873 rakennus oli siis jo olemassa kasarmina ja sotilashallinnon rakennuksena, mutta lopullisen muotonsa se sai vasta myöhemmissä muutoksissa 1800-luvun lopulla.\n\nSuunnittelu noudatti osmanien uuden sotilasjärjestyksen arkkitehtuuria, ja korkealla sijaitseva vaatimaton julkisivu jäljittelee Istanbulin Selimiye-kasarmia. Ranskalaiset muuttivat rakennuksen Ylikomissariaatiksi 1900-luvun alussa. Lähellä on Hamidiyyeh-kellotorni, joka rakennettiin 1800-luvun lopulla.',
       kuvat: [
         {
           tiedosto: 'Grand Serail, Government Palace, Beirut.jpg',
@@ -67232,7 +67232,7 @@ export const NAHTAVYYSJUTUT = {
   jerevan: {
     'Tasavallan aukio': {
       aika: '1926–1977',
-      teksti: 'Tasavallan aukio on Jerevanin keskusaukio. Siihen kuuluvat soikea liikenneympyrä, jonka keskellä oleva kivikuvio on tehty näyttämään perinteiseltä armenialaiselta matolta, sekä puolisuunnikkaan muotoinen osa, jossa on allas ja musiikkisuihkulähteet. Uudistetut suihkulähteet avattiin 2000-luvun lopulla.\n\nAukiota ympäröi viisi pääasiassa vaaleanpunaisesta ja keltaisesta tuffista tehtyä uusklassista rakennusta: hallituksen talo, historiamuseo ja kansallisgalleria, hotelli sekä kaksi entistä ministeriörakennusta. Aukion suunnitteli arkkitehti Alexander Tamanian vuoden 1924 yleissuunnitelmassa, rakentaminen alkoi 1926 hallituksen talosta, ja viimeinen rakennus, kansallisgalleria, valmistui 1977. Aukio on ollut myös nimeltään Leninin aukio, kunnes kaupunginvaltuusto nimesi sen Tasavallan aukioksi 1990-luvun taitteessa.\n\nIsoisän matkavuonna 1873 aukiota ei vielä ollut, vaan paikalla oli vanhaa Erivania. 2000-luvun alun kunnostuksessa tehdyissä kaivauksissa löytyi 1700–1800-lukujen kellareita ja tuffista tehtyjä vesiputkia, jotka ajoitetaan 800–1000-luvuille.',
+      teksti: 'Tasavallan aukio on Jerevanin keskusaukio. Siihen kuuluvat soikea liikenneympyrä, jonka keskellä oleva kivikuvio on tehty näyttämään perinteiseltä armenialaiselta matolta, sekä puolisuunnikkaan muotoinen osa, jossa on allas ja musiikkisuihkulähteet. Uudistetut suihkulähteet avattiin 2000-luvun lopulla.\n\nAukiota ympäröi viisi pääasiassa vaaleanpunaisesta ja keltaisesta tuffista tehtyä uusklassista rakennusta: hallituksen talo, historiamuseo ja kansallisgalleria, hotelli sekä kaksi entistä ministeriörakennusta. Aukion suunnitteli arkkitehti Alexander Tamanian vuoden 1924 yleissuunnitelmassa, rakentaminen alkoi 1926 hallituksen talosta, ja viimeinen rakennus, kansallisgalleria, valmistui 1977. Aukio on ollut myös nimeltään Leninin aukio, kunnes kaupunginvaltuusto nimesi sen Tasavallan aukioksi 1990-luvun taitteessa.\n\nIsoisän lähtövuonna 1873 aukiota ei vielä ollut, vaan paikalla oli vanhaa Erivania. 2000-luvun alun kunnostuksessa tehdyissä kaivauksissa löytyi 1700–1800-lukujen kellareita ja tuffista tehtyjä vesiputkia, jotka ajoitetaan 800–1000-luvuille.',
       kuvat: [
         {
           tiedosto: 'Yerevan, Musical fountain, Republic Square, Armenia.jpg',
@@ -67245,7 +67245,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Sininen moskeija': {
       aika: '1765–1766',
-      teksti: 'Sininen moskeija rakennettiin 1765–66 Erivanin kaanikunnan hallitsijan Hoseyn Ali Khanin tilauksesta kaupungin pääasialliseksi perjantaimoskeijaksi. Kun venäläiset valtasivat kaupungin 1827, se oli suurin kahdeksasta Jerevanin moskeijasta. Minaretti oli 1800-luvun Jerevanin korkein rakennelma.\n\nMoskeijassa toimi 1700-luvun lopulta madrasa, ja saksalainen August von Haxthausen kuvasi 1840-luvulla koulun, jossa joukko poikia opiskeli persiaa. Länsimaiset matkailijat H. F. B. Lynch ja Luigi Villari kutsuivat moskeijaa nimellä Gök Jami, ’taivaansininen moskeija’. Laatoitus tehtiin 1800-luvun lopulla, ja rakennus uudistettiin 1900-luvun alussa.\n\nIsoisän matkavuonna 1873 moskeija oli toiminnassa. 1920-luvulta se ei enää toiminut uskonnollisena laitoksena, ja sisäpihan teehuoneessa kävi kirjailijoita ja taiteilijoita, muun muassa Yeghishe Charents, Martiros Saryan ja William Saroyan. Restauroinnin jälkeen 1990-luvulla se on ollut jälleen uskonnollisessa käytössä, ja sen yhteydessä on Persian kielen kirjasto, joka avattiin 2010-luvulla.',
+      teksti: 'Sininen moskeija rakennettiin 1765–66 Erivanin kaanikunnan hallitsijan Hoseyn Ali Khanin tilauksesta kaupungin pääasialliseksi perjantaimoskeijaksi. Kun venäläiset valtasivat kaupungin 1827, se oli suurin kahdeksasta Jerevanin moskeijasta. Minaretti oli 1800-luvun Jerevanin korkein rakennelma.\n\nMoskeijassa toimi 1700-luvun lopulta madrasa, ja saksalainen August von Haxthausen kuvasi 1840-luvulla koulun, jossa joukko poikia opiskeli persiaa. Länsimaiset matkailijat H. F. B. Lynch ja Luigi Villari kutsuivat moskeijaa nimellä Gök Jami, ’taivaansininen moskeija’. Laatoitus tehtiin 1800-luvun lopulla, ja rakennus uudistettiin 1900-luvun alussa.\n\nIsoisän lähtövuonna 1873 moskeija oli toiminnassa. 1920-luvulta se ei enää toiminut uskonnollisena laitoksena, ja sisäpihan teehuoneessa kävi kirjailijoita ja taiteilijoita, muun muassa Yeghishe Charents, Martiros Saryan ja William Saroyan. Restauroinnin jälkeen 1990-luvulla se on ollut jälleen uskonnollisessa käytössä, ja sen yhteydessä on Persian kielen kirjasto, joka avattiin 2010-luvulla.',
       kuvat: [
         {
           tiedosto: 'Dome of Blue Mosque, Yerevan, Armenia.jpg',
@@ -67258,7 +67258,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Pyhän Sargiksen katedraali': {
       aika: '1835–1842',
-      teksti: 'Pyhän Sargiksen katedraali on Armenian apostolisen kirkon Araratin hiippakunnan keskus. Nykyinen kirkko rakennettiin 1835–1842 Hrazdanin vasemmalle rannalle Kentronin alueelle, ja se seisoi Dzoragyughin kylän yläosan vieressä vastapäätä vanhaa Erivanin linnoitusta.\n\nPaikalla oli alkukristillisestä ajasta lähtien erakkoluostari, jonka kirkot olivat pyhien Sargiksen, Georgin ja Jaakobin kirkot. Vuoden 1679 maanjäristys tuhosi sen, ja se rakennettiin uudelleen katolikos Nahabetin aikana 1600-luvun lopulla.\n\nIsoisän matkavuonna 1873 kirkko oli jo valmiina. Nykyinen ulkoasu on myöhempi: kunnostus tehtiin Rafayel Israyelianin suunnitelman mukaan 1970-luvulla, jolloin julkisivu verhoiltiin Anin oranssilla tuffilla ja vanha kupoli korvattiin korkeammalla. Kellotorni valmistui 2000-luvun vaihteessa, ja kunnostuksen rahoittivat Lontoossa asuvat lahjoittajat Sarkis Kurkjian poikineen.',
+      teksti: 'Pyhän Sargiksen katedraali on Armenian apostolisen kirkon Araratin hiippakunnan keskus. Nykyinen kirkko rakennettiin 1835–1842 Hrazdanin vasemmalle rannalle Kentronin alueelle, ja se seisoi Dzoragyughin kylän yläosan vieressä vastapäätä vanhaa Erivanin linnoitusta.\n\nPaikalla oli alkukristillisestä ajasta lähtien erakkoluostari, jonka kirkot olivat pyhien Sargiksen, Georgin ja Jaakobin kirkot. Vuoden 1679 maanjäristys tuhosi sen, ja se rakennettiin uudelleen katolikos Nahabetin aikana 1600-luvun lopulla.\n\nIsoisän lähtövuonna 1873 kirkko oli jo valmiina. Nykyinen ulkoasu on myöhempi: kunnostus tehtiin Rafayel Israyelianin suunnitelman mukaan 1970-luvulla, jolloin julkisivu verhoiltiin Anin oranssilla tuffilla ja vanha kupoli korvattiin korkeammalla. Kellotorni valmistui 2000-luvun vaihteessa, ja kunnostuksen rahoittivat Lontoossa asuvat lahjoittajat Sarkis Kurkjian poikineen.',
       kuvat: [
         {
           tiedosto: 'Saint Sarkis Cathedral, Yerevan 25.jpg',
@@ -67271,7 +67271,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Zoravorin kirkko': {
       aika: '1693–94',
-      teksti: 'Zoravor Surp Astvatsatsin on kupoliton kolminaavinen basilika Shaharin vanhassa kaupunginosassa, jossa oli aiemmin apostoli Ananiaan hauta ja kappeli. Nimi Zoravor tarkoittaa ’voimakas’, ja se lisättiin, koska kirkossa säilytettiin 1200-luvun Zoravor-Raamattua.\n\n1600-luvun alkupuoliskolla munkki Movses Syunetsi rakensi paikalle luostarikompleksin jerevanilaisten rahoituksella katolikos Pilipoksen aikana, ja vuoden 1679 maanjäristys tuhosi sen. Nykyinen kirkko rakennettiin 1693–94 samalle paikalle jerevanilaisen kauppiaan Khoja Panosin lahjoituksella. Sisä- ja ulkoasu ovat yksinkertaiset, ja ulkoseinillä on 1600-luvun khachkar-ristikiviä.\n\nIsoisän matkavuonna 1873 kirkko oli olemassa, mutta Pyhän Ananiaan kappeli sen koillispuolella rakennettiin vasta 1800-luvun lopulla. Neuvostoaikana kirkkoa käytettiin muihin tarkoituksiin; se palautettiin kirkolle 1970-luvulla ja kunnostettiin täysin.',
+      teksti: 'Zoravor Surp Astvatsatsin on kupoliton kolminaavinen basilika Shaharin vanhassa kaupunginosassa, jossa oli aiemmin apostoli Ananiaan hauta ja kappeli. Nimi Zoravor tarkoittaa ’voimakas’, ja se lisättiin, koska kirkossa säilytettiin 1200-luvun Zoravor-Raamattua.\n\n1600-luvun alkupuoliskolla munkki Movses Syunetsi rakensi paikalle luostarikompleksin jerevanilaisten rahoituksella katolikos Pilipoksen aikana, ja vuoden 1679 maanjäristys tuhosi sen. Nykyinen kirkko rakennettiin 1693–94 samalle paikalle jerevanilaisen kauppiaan Khoja Panosin lahjoituksella. Sisä- ja ulkoasu ovat yksinkertaiset, ja ulkoseinillä on 1600-luvun khachkar-ristikiviä.\n\nIsoisän lähtövuonna 1873 kirkko oli olemassa, mutta Pyhän Ananiaan kappeli sen koillispuolella rakennettiin vasta 1800-luvun lopulla. Neuvostoaikana kirkkoa käytettiin muihin tarkoituksiin; se palautettiin kirkolle 1970-luvulla ja kunnostettiin täysin.',
       kuvat: [
         {
           tiedosto: 'Surp Zoravor Astvatsatsin Church.JPG',
@@ -67284,7 +67284,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Oopperatalo: {
       aika: '1930-luku–1953',
-      teksti: 'Virallisesti rakennus on Alexander Spendiaryanin kansallinen akateeminen ooppera- ja balettiteatteri, mutta paikalliset sanovat sitä yksinkertaisesti Operaksi. Perustuskivi laskettiin 1930-luvun alussa, ja teatteri avattiin 1933 Spendiaryanin oopperalla Almast. Rakennuksen suunnitteli Alexander Tamanian; salin rakentaminen valmistui 1939 ja koko rakennus 1953.\n\nTalossa on kaksi salia: Aram Khachaturianin konserttisali sekä Spendiaryanin ooppera- ja balettisali, ja kummassakin on yli tuhat paikkaa. Teatterin ensimmäinen balettiesitys oli Tšaikovskin Joutsenlampi, ja ensimmäinen armenialainen baletti oli Khachaturianin Onni, josta syntyi Gayane. Armen Tigranianin ooppera Anoush on ollut ohjelmistossa teatterin alkuvuosista asti.\n\nIsoisän matkavuonna 1873 oopperataloa ei vielä ollut. Rakennuksen eteläpuolella on Vapaudenaukio, jossa seisovat Tumanyanin ja Spendiaryanin patsaat, ja Joutsenjärvi rakennettiin 1960-luvun alussa muodoltaan Sevan-järveä muistuttavaksi.',
+      teksti: 'Virallisesti rakennus on Alexander Spendiaryanin kansallinen akateeminen ooppera- ja balettiteatteri, mutta paikalliset sanovat sitä yksinkertaisesti Operaksi. Perustuskivi laskettiin 1930-luvun alussa, ja teatteri avattiin 1933 Spendiaryanin oopperalla Almast. Rakennuksen suunnitteli Alexander Tamanian; salin rakentaminen valmistui 1939 ja koko rakennus 1953.\n\nTalossa on kaksi salia: Aram Khachaturianin konserttisali sekä Spendiaryanin ooppera- ja balettisali, ja kummassakin on yli tuhat paikkaa. Teatterin ensimmäinen balettiesitys oli Tšaikovskin Joutsenlampi, ja ensimmäinen armenialainen baletti oli Khachaturianin Onni, josta syntyi Gayane. Armen Tigranianin ooppera Anoush on ollut ohjelmistossa teatterin alkuvuosista asti.\n\nIsoisän lähtövuonna 1873 oopperataloa ei vielä ollut. Rakennuksen eteläpuolella on Vapaudenaukio, jossa seisovat Tumanyanin ja Spendiaryanin patsaat, ja Joutsenjärvi rakennettiin 1960-luvun alussa muodoltaan Sevan-järveä muistuttavaksi.',
       kuvat: [
         {
           tiedosto: 'Ópera, Ereván, Armenia, 2016-10-03, DD 13.jpg',
@@ -67297,7 +67297,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Kaskadi: {
       aika: '1970-luku–2009',
-      teksti: 'Kaskadi on portaikkokompleksi, joka yhdistää keskustan Kanaker-Zeytunin kukkuloihin ja kuuluu Tamanianin kaupunkisuunnitelmassa määriteltyyn akseliin. Siinä on useita terasseja, satoja askelmia noin 300 metrin matkalla ja sisäpuolella liukuportaat. Rakenne on maidonvalkoista tuffia ja travertiinia, ja koristeissa on khachkar-ristikivien, viiniköynnösten, granaattiomenoiden ja elämänpuun aiheita.\n\nArkkitehdit Jim Torosyan, Sargis Gurzadyan ja Aslan Mkhitaryan alkoivat suunnitella portaikkoa 1970-luvun alussa. Rakentaminen alkoi lähteiden mukaan 1970- tai 1980-luvulla, ja se keskeytyi 1980-luvun lopulla; hallitus päätti 2000-luvun alussa saattaa kompleksin loppuun, ja sisälle avattiin Cafesjian Center for the Arts 2009.\n\nIsoisän matkavuonna 1873 Kaskadia ei vielä ollut. Sisällä on muun muassa Khanjyan-galleria, jossa on Grigor Khanjyanin triptyykki Armenian historia, sekä Sasuntsi Davit -galleria, jossa on Artashes Hovsepyanin reliefejä armenialaisesta eepoksesta. Keväästä alkusyksyyn portailla pidetään klassisen musiikin ja jazzin konsertteja.',
+      teksti: 'Kaskadi on portaikkokompleksi, joka yhdistää keskustan Kanaker-Zeytunin kukkuloihin ja kuuluu Tamanianin kaupunkisuunnitelmassa määriteltyyn akseliin. Siinä on useita terasseja, satoja askelmia noin 300 metrin matkalla ja sisäpuolella liukuportaat. Rakenne on maidonvalkoista tuffia ja travertiinia, ja koristeissa on khachkar-ristikivien, viiniköynnösten, granaattiomenoiden ja elämänpuun aiheita.\n\nArkkitehdit Jim Torosyan, Sargis Gurzadyan ja Aslan Mkhitaryan alkoivat suunnitella portaikkoa 1970-luvun alussa. Rakentaminen alkoi lähteiden mukaan 1970- tai 1980-luvulla, ja se keskeytyi 1980-luvun lopulla; hallitus päätti 2000-luvun alussa saattaa kompleksin loppuun, ja sisälle avattiin Cafesjian Center for the Arts 2009.\n\nIsoisän lähtövuonna 1873 Kaskadia ei vielä ollut. Sisällä on muun muassa Khanjyan-galleria, jossa on Grigor Khanjyanin triptyykki Armenian historia, sekä Sasuntsi Davit -galleria, jossa on Artashes Hovsepyanin reliefejä armenialaisesta eepoksesta. Keväästä alkusyksyyn portailla pidetään klassisen musiikin ja jazzin konsertteja.',
       kuvat: [
         {
           tiedosto: '2014 Erywań, Kaskady (18).jpg',
@@ -67310,7 +67310,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Matenadaran: {
       aika: '1900-luvun puoliväli',
-      teksti: 'Matenadaran on armenialaisten käsikirjoitusten arkisto. Harmaalla basaltilla verhoiltu rakennus kohoaa Mashtotsin kadun koillispäähän ja muodostaa kadun näköalan päätteen. Sen suunnitteli kaupungin ylikaupunginarkkitehti Mark Grigorian, ja rakentaminen kesti 1900-luvun puolivälissä useita vuosia. Julkisivun esikuvana on Anin Pyhien apostolien kirkon 1100-luvun eteishallin itäjulkisivu.\n\nEdessä seisovat Mashtotsin ja hänen oppilaansa Koryunin patsas sekä keskiaikaisten oppineiden patsaat, jotka edustavat muun muassa käsikirjoitusten kuvitusta, filosofiaa, kosmologiaa ja historiaa. Sisäänkäynnin aulassa on Van Khachaturin mosaiikki Avarayrin taistelusta ja portaikon ympärillä kolmen aikakauden seinämaalaus. Uusi rakennus arkkitehti Arthur Meschianin suunnittelemana vihittiin käyttöön 2010-luvun alussa.\n\nIsoisän matkavuonna 1873 Matenadarania ei vielä ollut, ja käsikirjoitukset olivat Etchmiadzinissa. Kävijöitä oli yli satatuhatta vuodessa 2010-luvun lopulla.',
+      teksti: 'Matenadaran on armenialaisten käsikirjoitusten arkisto. Harmaalla basaltilla verhoiltu rakennus kohoaa Mashtotsin kadun koillispäähän ja muodostaa kadun näköalan päätteen. Sen suunnitteli kaupungin ylikaupunginarkkitehti Mark Grigorian, ja rakentaminen kesti 1900-luvun puolivälissä useita vuosia. Julkisivun esikuvana on Anin Pyhien apostolien kirkon 1100-luvun eteishallin itäjulkisivu.\n\nEdessä seisovat Mashtotsin ja hänen oppilaansa Koryunin patsas sekä keskiaikaisten oppineiden patsaat, jotka edustavat muun muassa käsikirjoitusten kuvitusta, filosofiaa, kosmologiaa ja historiaa. Sisäänkäynnin aulassa on Van Khachaturin mosaiikki Avarayrin taistelusta ja portaikon ympärillä kolmen aikakauden seinämaalaus. Uusi rakennus arkkitehti Arthur Meschianin suunnittelemana vihittiin käyttöön 2010-luvun alussa.\n\nIsoisän lähtövuonna 1873 Matenadarania ei vielä ollut, ja käsikirjoitukset olivat Etchmiadzinissa. Kävijöitä oli yli satatuhatta vuodessa 2010-luvun lopulla.',
       kuvat: [
         {
           tiedosto: 'Մատենադարան, Երևան - Matenadaran, Yerevan (2019) 45.jpg',
@@ -67323,7 +67323,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Englantilainen puisto': {
       aika: '1800-luvun puoliväli',
-      teksti: 'Englantilainen puisto on yksi Jerevanin vanhimmista puistoista. Lähteiden mukaan se on peräisin 1800-luvun puolivälistä. Puisto sijaitsee Kentronin alueella Italian kadun varrella aivan Tasavallan aukion eteläpuolella.\n\nPuistoa uusittiin usein ensimmäiseen maailmansotaan asti, ja 1900-luvun alussa siinä oli suuri kunnostus. Siellä pelattiin 1920-luvun alussa Armenian modernin historian ensimmäinen jalkapallo-ottelu Jerevanin ja Aleksandropolin joukkueiden välillä. 2000-luvun alussa uusi Italian katu jakoi puiston kahtia, ja erotettu osa kunnostettiin erilliseksi puistoksi.\n\nIsoisän matkavuonna 1873 puisto oli todennäköisesti jo olemassa. Puiston laidalla sijaitsee Sundukyanin akateeminen teatteri, ja keskellä olevat suihkulähteet ovat suosittu hääkuvauspaikka.',
+      teksti: 'Englantilainen puisto on yksi Jerevanin vanhimmista puistoista. Lähteiden mukaan se on peräisin 1800-luvun puolivälistä. Puisto sijaitsee Kentronin alueella Italian kadun varrella aivan Tasavallan aukion eteläpuolella.\n\nPuistoa uusittiin usein ensimmäiseen maailmansotaan asti, ja 1900-luvun alussa siinä oli suuri kunnostus. Siellä pelattiin 1920-luvun alussa Armenian modernin historian ensimmäinen jalkapallo-ottelu Jerevanin ja Aleksandropolin joukkueiden välillä. 2000-luvun alussa uusi Italian katu jakoi puiston kahtia, ja erotettu osa kunnostettiin erilliseksi puistoksi.\n\nIsoisän lähtövuonna 1873 puisto oli todennäköisesti jo olemassa. Puiston laidalla sijaitsee Sundukyanin akateeminen teatteri, ja keskellä olevat suihkulähteet ovat suosittu hääkuvauspaikka.',
       kuvat: [
         {
           tiedosto: 'English Park of Yerevan 05.jpg',
@@ -67338,7 +67338,7 @@ export const NAHTAVYYSJUTUT = {
   manama: {
     'Bab Al Bahrain': {
       aika: '1940-luvun lopulta',
-      teksti: 'Bab Al Bahrain eli Bahrainin portti on valkoinen porttirakennus Customs Squaren eli Tullitorin laidalla Manaman liikealueella. Se on Manaman soukin pääsisäänkäynti. Lähteen mukaan rakennus avattiin 1940-luvun lopulla, ja sen suunnitteli Bahrainin hallitsijan brittiläinen neuvonantaja Charles Belgrave.\n\nRakennusta on uudistettu useaan otteeseen, viimeksi 2010-luvulla, jolloin julkisivut ja sisätilat kunnostettiin. Pohjakerroksessa toimivat nykyään matkailuneuvonta ja käsityökauppa. Portin ympärille on kertynyt kauppoja ja kahviloita: lähteen mukaan Naseef Cafe oli maan ensimmäinen jäätelökauppa, ja aukio on lähteen mukaan alueen ensimmäinen virallinen julkinen tila.\n\nIsoisän matkavuonna 1873 porttia ei vielä ollut. Lähteen mukaan kaupunki rajoittui historiallisesti soukiin ja etelässä olevaan linnakkeeseen.',
+      teksti: 'Bab Al Bahrain eli Bahrainin portti on valkoinen porttirakennus Customs Squaren eli Tullitorin laidalla Manaman liikealueella. Se on Manaman soukin pääsisäänkäynti. Lähteen mukaan rakennus avattiin 1940-luvun lopulla, ja sen suunnitteli Bahrainin hallitsijan brittiläinen neuvonantaja Charles Belgrave.\n\nRakennusta on uudistettu useaan otteeseen, viimeksi 2010-luvulla, jolloin julkisivut ja sisätilat kunnostettiin. Pohjakerroksessa toimivat nykyään matkailuneuvonta ja käsityökauppa. Portin ympärille on kertynyt kauppoja ja kahviloita: lähteen mukaan Naseef Cafe oli maan ensimmäinen jäätelökauppa, ja aukio on lähteen mukaan alueen ensimmäinen virallinen julkinen tila.\n\nIsoisän lähtövuonna 1873 porttia ei vielä ollut. Lähteen mukaan kaupunki rajoittui historiallisesti soukiin ja etelässä olevaan linnakkeeseen.',
       kuvat: [
         {
           tiedosto: 'Bab Al Bahrain, Manama, Baréin, 2024-08-18, DD 72.jpg',
@@ -67350,7 +67350,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Manaman souk': {
       aika: 'vanha basaari',
-      teksti: 'Manaman souk on pääkaupungin vanha basaari, joka sijaitsee kaupungin pohjoisosassa vanhan kaupungin ja liikealueen välissä. Pääsisäänkäynti on Bab Al Bahrain. Lähteen mukaan kaupunki rajoittui historiallisesti soukiin ja etelässä olevaan linnakkeeseen.\n\nSouk on kapeiden kujien verkko, jossa myydään matkamuistoja, kultaa ja koruja sekä räätälin palveluita. Alue on jaettu uuteen jalankulkualueeseen ja vanhaan osaan, jossa on sekä autotie että jalkakäytävät; uudistettu alue avattiin yleisölle 2010-luvulla. Keskustassa on lähteen mukaan myös pieniä työpajoja ja kauppiaita, ja alueella on maan ainoa synagoga.\n\nIsoisän matkavuonna 1873 Manama oli helmenpyynnin ja kaupan satamakaupunki. Vuosina 1911–12 Manamassa kävi lähteen mukaan kymmeniä höyrylaivoja, enimmäkseen brittiläisiä, ja tuontitavaroina mainitaan riisi, tekstiilit, kahvi, taatelit, tee ja tupakka.',
+      teksti: 'Manaman souk on pääkaupungin vanha basaari, joka sijaitsee kaupungin pohjoisosassa vanhan kaupungin ja liikealueen välissä. Pääsisäänkäynti on Bab Al Bahrain. Lähteen mukaan kaupunki rajoittui historiallisesti soukiin ja etelässä olevaan linnakkeeseen.\n\nSouk on kapeiden kujien verkko, jossa myydään matkamuistoja, kultaa ja koruja sekä räätälin palveluita. Alue on jaettu uuteen jalankulkualueeseen ja vanhaan osaan, jossa on sekä autotie että jalkakäytävät; uudistettu alue avattiin yleisölle 2010-luvulla. Keskustassa on lähteen mukaan myös pieniä työpajoja ja kauppiaita, ja alueella on maan ainoa synagoga.\n\nIsoisän lähtövuonna 1873 Manama oli helmenpyynnin ja kaupan satamakaupunki. Vuosina 1911–12 Manamassa kävi lähteen mukaan kymmeniä höyrylaivoja, enimmäkseen brittiläisiä, ja tuontitavaroina mainitaan riisi, tekstiilit, kahvi, taatelit, tee ja tupakka.',
       kuvat: [
         {
           tiedosto: 'Manama Bab al-Bahrain Souq 1.jpg',
@@ -67362,7 +67362,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Bahrain Financial Harbour': {
       aika: '2000-luvun alusta',
-      teksti: 'Bahrain Financial Harbour on kaupallinen rantakompleksi Manaman pohjoisrannalla King Faisal Highwayn varrella. Se on rakennettu pääosin täytemaalle entisen Manaman laiturin paikalle. Rakentaminen alkoi 2000-luvun alussa, ja tornit valmistuivat 2000-luvun puolivälissä.\n\nKompleksin kaksi päätornia ovat yli 250 metriä korkeat, ja niissä on yli 50 kerrosta. Torneissa toimii pankkeja ja kansainvälisiä yrityksiä. Harbour Gate -rakennuksessa toimii Bahrainin pörssi. Finanssikriisi viivästytti joitakin hankkeen osia.\n\nIsoisän matkavuonna 1873 kompleksia ei vielä ollut.',
+      teksti: 'Bahrain Financial Harbour on kaupallinen rantakompleksi Manaman pohjoisrannalla King Faisal Highwayn varrella. Se on rakennettu pääosin täytemaalle entisen Manaman laiturin paikalle. Rakentaminen alkoi 2000-luvun alussa, ja tornit valmistuivat 2000-luvun puolivälissä.\n\nKompleksin kaksi päätornia ovat yli 250 metriä korkeat, ja niissä on yli 50 kerrosta. Torneissa toimii pankkeja ja kansainvälisiä yrityksiä. Harbour Gate -rakennuksessa toimii Bahrainin pörssi. Finanssikriisi viivästytti joitakin hankkeen osia.\n\nIsoisän lähtövuonna 1873 kompleksia ei vielä ollut.',
       kuvat: [
         {
           tiedosto: 'Manama Bahrain Financial Harbour Panoramablick 4.jpg',
@@ -67374,7 +67374,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Bahrain World Trade Center': {
       aika: '2000-luvun lopulta',
-      teksti: 'Bahrain World Trade Center sijaitsee King Faisal Highwayn lähellä Bahrain Financial Harbourin tuntumassa. Kaksi purjeen muotoista tornia valmistui 2000-luvun lopulla, ja turbiinit käynnistyivät ensimmäisen kerran 2000-luvun lopulla. Rakennuksen alakerrassa on ostoskeskus.\n\nTornien välisissä silloissa on tuuliturbiineja. Lähteen mukaan turbiinien odotetaan pyörivän noin puolet ajasta, ja niiden tarkoitus on tuottaa osa tornien sähköstä. Rakennus on voittanut kestävän rakentamisen palkintoja, muun muassa LEAF Award -palkinnon.\n\nIsoisän matkavuonna 1873 tornia ei ollut, sillä rakennus valmistui vasta 2000-luvun lopulla.',
+      teksti: 'Bahrain World Trade Center sijaitsee King Faisal Highwayn lähellä Bahrain Financial Harbourin tuntumassa. Kaksi purjeen muotoista tornia valmistui 2000-luvun lopulla, ja turbiinit käynnistyivät ensimmäisen kerran 2000-luvun lopulla. Rakennuksen alakerrassa on ostoskeskus.\n\nTornien välisissä silloissa on tuuliturbiineja. Lähteen mukaan turbiinien odotetaan pyörivän noin puolet ajasta, ja niiden tarkoitus on tuottaa osa tornien sähköstä. Rakennus on voittanut kestävän rakentamisen palkintoja, muun muassa LEAF Award -palkinnon.\n\nIsoisän lähtövuonna 1873 tornia ei ollut, sillä rakennus valmistui vasta 2000-luvun lopulla.',
       kuvat: [
         {
           tiedosto: 'Manama Bahrain World Trade Centre & Bahrain Financial Harbour 1.jpg',
@@ -67386,7 +67386,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Beit Al Quran': {
       aika: '1980-luvulta',
-      teksti: 'Beit Al Quran eli Koraanin talo on islamilaisen taiteen monitoimikeskus Hooran kaupunginosassa. Rakentaminen alkoi 1980-luvulla, ja museo avattiin 1990-luvun kynnyksellä. Kompleksiin kuuluvat moskeija, kirjasto, auditorio, koraanikoulu ja museo, jossa on useita näyttelysaleja.\n\nKokoelman ydin on liikemies Abdul Latif Jassim Kanoon oma käsikirjoituskokoelma, jonka hän lahjoitti museolle. Lähteen mukaan rahoitus tuli kokonaan lahjoituksina valtionpäämiehistä koululaisiin. Rakennuksen ulkoasu perustuu 1100-luvun moskeijaan. Kirjastossa on lähteen mukaan kymmeniä tuhansia kirjoja ja käsikirjoituksia, ja kokoelma kattaa kalligrafiaperinteen varhaisimmilta vuosisadoilta nykypäivään.\n\nIsoisän matkavuonna 1873 talo ei ollut vielä olemassa.',
+      teksti: 'Beit Al Quran eli Koraanin talo on islamilaisen taiteen monitoimikeskus Hooran kaupunginosassa. Rakentaminen alkoi 1980-luvulla, ja museo avattiin 1990-luvun kynnyksellä. Kompleksiin kuuluvat moskeija, kirjasto, auditorio, koraanikoulu ja museo, jossa on useita näyttelysaleja.\n\nKokoelman ydin on liikemies Abdul Latif Jassim Kanoon oma käsikirjoituskokoelma, jonka hän lahjoitti museolle. Lähteen mukaan rahoitus tuli kokonaan lahjoituksina valtionpäämiehistä koululaisiin. Rakennuksen ulkoasu perustuu 1100-luvun moskeijaan. Kirjastossa on lähteen mukaan kymmeniä tuhansia kirjoja ja käsikirjoituksia, ja kokoelma kattaa kalligrafiaperinteen varhaisimmilta vuosisadoilta nykypäivään.\n\nIsoisän lähtövuonna 1873 talo ei ollut vielä olemassa.',
       kuvat: [
         {
           tiedosto: 'Beit Al Quran 001.tiff',
@@ -67398,14 +67398,14 @@ export const NAHTAVYYSJUTUT = {
     },
     'Bahrainin kansallismuseo': {
       aika: '1988',
-      teksti: 'Bahrainin kansallismuseo avattiin vuonna 1988, ja se on lähteen mukaan maan suurin julkinen museo. Sen suunnittelivat tanskalaiset arkkitehdit Krohn & Hartvig Rasmussen, ja rakennus seisoo keinotekoisella niemellä Muharraqin saarta vastapäätä. Museossa on useita pysyviä näyttelysaleja.\n\nDilmunin salissa on leimasinsinettejä sekä Barbarin temppelin ja Saarin löytöjä, ja museossa on esillä jäljennös Durand-kivestä. Tylos–islamin sali käsittelee hellenististä aikaa ja islamin aikaa 700-luvulta, ja siellä on esillä Khamisin moskeijan esineitä. Perinteisten ammattien salissa on jäljennös perinteisestä soukista, ja Dilmun-hautojen salissa on A\'alista siirretty ja museossa uudelleen koottu hautakumpu.\n\nIsoisän matkavuonna 1873 museota ei vielä ollut; se on rakennettu keinotekoiselle niemelle.',
+      teksti: 'Bahrainin kansallismuseo avattiin vuonna 1988, ja se on lähteen mukaan maan suurin julkinen museo. Sen suunnittelivat tanskalaiset arkkitehdit Krohn & Hartvig Rasmussen, ja rakennus seisoo keinotekoisella niemellä Muharraqin saarta vastapäätä. Museossa on useita pysyviä näyttelysaleja.\n\nDilmunin salissa on leimasinsinettejä sekä Barbarin temppelin ja Saarin löytöjä, ja museossa on esillä jäljennös Durand-kivestä. Tylos–islamin sali käsittelee hellenististä aikaa ja islamin aikaa 700-luvulta, ja siellä on esillä Khamisin moskeijan esineitä. Perinteisten ammattien salissa on jäljennös perinteisestä soukista, ja Dilmun-hautojen salissa on A\'alista siirretty ja museossa uudelleen koottu hautakumpu.\n\nIsoisän lähtövuonna 1873 museota ei vielä ollut; se on rakennettu keinotekoiselle niemelle.',
       kuvat: [
       ],
       lahde: 'Wikipedia',
     },
     'Al-Fatih-suurmoskeija': {
       aika: '1980-luvulta',
-      teksti: 'Al-Fatih-suurmoskeija sijaitsee Juffairin kaupunginosassa Al Fateh Highwayn vieressä, ja se rakennettiin 1980-luvulla. Moskeija on nimetty Ahmed Al Fatehin kunniaksi, ja siinä on tilaa tuhansille rukoilijoille.\n\nSisätiloissa lattia on italialaista marmoria, kattokruunu on tehty Itävallassa ja ovet ovat intialaista tiikkiä. Kufi-kalligrafiaa on kauttaaltaan. Moskeijan keskuksen kirjastossa on tuhansia kirjoja. Moskeija on avoinna kävijöille kaikkina päivinä paitsi perjantaina, ja kierroksia järjestetään useilla kielillä.\n\nIsoisän matkavuonna 1873 moskeijaa ei ollut.',
+      teksti: 'Al-Fatih-suurmoskeija sijaitsee Juffairin kaupunginosassa Al Fateh Highwayn vieressä, ja se rakennettiin 1980-luvulla. Moskeija on nimetty Ahmed Al Fatehin kunniaksi, ja siinä on tilaa tuhansille rukoilijoille.\n\nSisätiloissa lattia on italialaista marmoria, kattokruunu on tehty Itävallassa ja ovet ovat intialaista tiikkiä. Kufi-kalligrafiaa on kauttaaltaan. Moskeijan keskuksen kirjastossa on tuhansia kirjoja. Moskeija on avoinna kävijöille kaikkina päivinä paitsi perjantaina, ja kierroksia järjestetään useilla kielillä.\n\nIsoisän lähtövuonna 1873 moskeijaa ei ollut.',
       kuvat: [
       ],
       lahde: 'Wikipedia',
@@ -67414,7 +67414,7 @@ export const NAHTAVYYSJUTUT = {
   tbilisi: {
     'Narikalan linnoitus': {
       aika: '300-luvulta; nykyiset linnoitteet 1600-luvulta tai vanhempia',
-      teksti: 'Narikala on muinainen linnoitus Tbilisin ja Kuran yllä, jyrkällä kukkulalla rikkikylpylöiden ja kasvitieteellisen puutarhan välissä. Ensimmäinen kirjallinen maininta on 300-luvulta kuningas Varaz-Bakurin ajalta, ja legendan mukaan linnoituksen rakensi kuningas Vakhtang I Gorgasali. Umayyadit laajensivat sitä 600-luvulla, ja kuningas Davit Rakentaja rakennutti sitä edelleen. Mongolit antoivat sille nimen Narin Qala, pieni linnoitus.\n\nNykyiset linnoitteet ovat pääosin 1600-luvun tai sitä aiempaa rakentamista. Muurien ympäröimässä linnoituksessa on kaksi osaa, ja alapihalla on Pyhän Nikolauksen kirkko, joka on uusi rakennus tulipalossa tuhoutuneen vanhan kirkon tilalla.\n\nOsia linnoituksesta oli purettu vuoden 1827 maanjäristyksen jälkeen. Isoisän matkavuonna 1873 linnoitus oli siis osin vaurioitunut. 2010-luvulta sinne on noussut gondolihissi Rike-puistosta.',
+      teksti: 'Narikala on muinainen linnoitus Tbilisin ja Kuran yllä, jyrkällä kukkulalla rikkikylpylöiden ja kasvitieteellisen puutarhan välissä. Ensimmäinen kirjallinen maininta on 300-luvulta kuningas Varaz-Bakurin ajalta, ja legendan mukaan linnoituksen rakensi kuningas Vakhtang I Gorgasali. Umayyadit laajensivat sitä 600-luvulla, ja kuningas Davit Rakentaja rakennutti sitä edelleen. Mongolit antoivat sille nimen Narin Qala, pieni linnoitus.\n\nNykyiset linnoitteet ovat pääosin 1600-luvun tai sitä aiempaa rakentamista. Muurien ympäröimässä linnoituksessa on kaksi osaa, ja alapihalla on Pyhän Nikolauksen kirkko, joka on uusi rakennus tulipalossa tuhoutuneen vanhan kirkon tilalla.\n\nOsia linnoituksesta oli purettu vuoden 1827 maanjäristyksen jälkeen. Isoisän lähtövuonna 1873 linnoitus oli siis osin vaurioitunut. 2010-luvulta sinne on noussut gondolihissi Rike-puistosta.',
       kuvat: [
         {
           tiedosto: '2014 Tbilisi, Ruiny twierdzy Narikala (02).jpg',
@@ -67426,7 +67426,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Metekhin kirkko': {
       aika: '1200-luvulta',
-      teksti: 'Metekhin kirkko on Neitsyt Marian kuolonuneen kirkko, jonka kuningas Demetrios II rakennutti 1200-luvulla. Se seisoo kalliolla Kuran yllä, ja nimi tarkoittaa palatsin ympäristöä; nimi on peräisin 1100-luvulta. Perinteen mukaan Vakhtang rakensi alueelle kirkon ja linnakkeen, mutta mikään niistä ei säilynyt mongolien hyökkäyksestä. Nykyinen kirkko on tiilestä ja veistetystä kivestä, ja siinä on useita ulkonevia apsiksia ja vapaita pilareita kupolin alla.\n\nKuningas Rostom linnoitti alueen, ja Venäjän vallan aikana kirkko oli kasarmina. Linnake purettiin 1800-luvun alussa ja tilalle rakennettiin vankila, joka toimi vielä Neuvostoaikana. Isoisän matkavuonna 1873 paikalla siis toimi vankila.\n\nKirkko palautettiin patriarkaatille ja otettiin uudelleen käyttöön 1900-luvun lopulla. Vakhtang I Gorgaslanin ratsastajapatsas pystytettiin 1900-luvulla, ja Kuran yli vievä betonisilta rakennettiin vanhojen siltojen paikalle.',
+      teksti: 'Metekhin kirkko on Neitsyt Marian kuolonuneen kirkko, jonka kuningas Demetrios II rakennutti 1200-luvulla. Se seisoo kalliolla Kuran yllä, ja nimi tarkoittaa palatsin ympäristöä; nimi on peräisin 1100-luvulta. Perinteen mukaan Vakhtang rakensi alueelle kirkon ja linnakkeen, mutta mikään niistä ei säilynyt mongolien hyökkäyksestä. Nykyinen kirkko on tiilestä ja veistetystä kivestä, ja siinä on useita ulkonevia apsiksia ja vapaita pilareita kupolin alla.\n\nKuningas Rostom linnoitti alueen, ja Venäjän vallan aikana kirkko oli kasarmina. Linnake purettiin 1800-luvun alussa ja tilalle rakennettiin vankila, joka toimi vielä Neuvostoaikana. Isoisän lähtövuonna 1873 paikalla siis toimi vankila.\n\nKirkko palautettiin patriarkaatille ja otettiin uudelleen käyttöön 1900-luvun lopulla. Vakhtang I Gorgaslanin ratsastajapatsas pystytettiin 1900-luvulla, ja Kuran yli vievä betonisilta rakennettiin vanhojen siltojen paikalle.',
       kuvat: [
         {
           tiedosto: '2014 Tbilisi, Cerkiew Metechi (02).jpg',
@@ -67438,7 +67438,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Abanotubanin rikkikylpylät': {
       aika: 'legendan mukaan 400-luvulta; kylpylät kirjattu 1200-luvulla',
-      teksti: 'Abanotubani on kylpyläkaupunginosa Mtkvarin itärannalla Narikalan juurella, Metekhin vastapäätä. Nimi tarkoittaa kirjaimellisesti kylpylän aluetta. Legendan mukaan juuri tähän kuninkaan haukka putosi, ja kuumat lähteet johtivat uuden pääkaupungin perustamiseen. Kaupungin nimikin tulee lämpimistä, rikkipitoisista lähteistä.\n\nKylpylät ovat kaupungin vanhimpia tunnettuja paikkoja: 1200-luvun loppuun mennessä Tbilisissä oli kirjattu kymmeniä kylpylöitä, ja ne olivat muslimiasukkaille ilmaisia. Alueen tunnistaa pienistä kupoleista, jotka kohoavat maanpinnalta. Isoisän matkavuonna 1873 kylpylöillä oli siis takanaan vuosisatojen historia.\n\nAlueen vieressä on turkkilainen sunnimoskeija. Abanotubani kuuluu hallinnollisesti Krtsanisin piiriin.',
+      teksti: 'Abanotubani on kylpyläkaupunginosa Mtkvarin itärannalla Narikalan juurella, Metekhin vastapäätä. Nimi tarkoittaa kirjaimellisesti kylpylän aluetta. Legendan mukaan juuri tähän kuninkaan haukka putosi, ja kuumat lähteet johtivat uuden pääkaupungin perustamiseen. Kaupungin nimikin tulee lämpimistä, rikkipitoisista lähteistä.\n\nKylpylät ovat kaupungin vanhimpia tunnettuja paikkoja: 1200-luvun loppuun mennessä Tbilisissä oli kirjattu kymmeniä kylpylöitä, ja ne olivat muslimiasukkaille ilmaisia. Alueen tunnistaa pienistä kupoleista, jotka kohoavat maanpinnalta. Isoisän lähtövuonna 1873 kylpylöillä oli siis takanaan vuosisatojen historia.\n\nAlueen vieressä on turkkilainen sunnimoskeija. Abanotubani kuuluu hallinnollisesti Krtsanisin piiriin.',
       kuvat: [
         {
           tiedosto: '2014 Tbilisi, Łaźnie siarkowe w Abanotubani (01).jpg',
@@ -67450,7 +67450,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Siionin katedraali': {
       aika: '500–600-luvuilta; nykyinen rakenne 1100-luvulta',
-      teksti: 'Siionin katedraali on Georgian kirkon Neitsyt Marian kuolonuneen katedraali Sionin kadulla. Nimi tulee Siionin vuoresta Jerusalemissa. Alkuperäinen kirkko rakennettiin lähteen mukaan 500–600-luvuilla, ja keskiaikaisten kronikoiden mukaan rakentamisen aloitti jo kuningas Vakhtang Gorgasali. Kuningas Davit Rakentaja rakennutti kirkon uudelleen 1100-luvulla, ja nykyisen rakenteen peruselementit ovat tältä ajalta. Lähteet antavat nykyiselle rakenteelle eri ajoituksia; peruselementit ovat 1100-luvulta.\n\nKatedraali on kärsinyt vaurioita monta kertaa vihollisten hyökkäyksissä ja maanjäristyksessä, viimeksi Persian hyökkäyksessä 1795. Kellotorni on 1400-luvulta, ja se on palautettu nykyiseen asuunsa 1900-luvulla. Keltainen tuffi on tuotu Bolnisista, ja alttarin vasemmalla puolella on viiniköynnösristi, joka muistuttaa Pyhän Ninon rististä.\n\nIsoisän matkavuonna 1873 katedraalin sisäasu oli jo muuttunut: Grigori Gagarin maalasi seinämaalausten sarjan ja suunnitteli kivisen ikonostaasin 1800-luvun puolivälissä, ja osa keskiaikaisista freskoista katosi. Katedraali oli maan pääkatedraali ja katolikos-patriarkan istuin, kunnes Pyhän Kolminaisuuden katedraali vihittiin 2000-luvun alussa.',
+      teksti: 'Siionin katedraali on Georgian kirkon Neitsyt Marian kuolonuneen katedraali Sionin kadulla. Nimi tulee Siionin vuoresta Jerusalemissa. Alkuperäinen kirkko rakennettiin lähteen mukaan 500–600-luvuilla, ja keskiaikaisten kronikoiden mukaan rakentamisen aloitti jo kuningas Vakhtang Gorgasali. Kuningas Davit Rakentaja rakennutti kirkon uudelleen 1100-luvulla, ja nykyisen rakenteen peruselementit ovat tältä ajalta. Lähteet antavat nykyiselle rakenteelle eri ajoituksia; peruselementit ovat 1100-luvulta.\n\nKatedraali on kärsinyt vaurioita monta kertaa vihollisten hyökkäyksissä ja maanjäristyksessä, viimeksi Persian hyökkäyksessä 1795. Kellotorni on 1400-luvulta, ja se on palautettu nykyiseen asuunsa 1900-luvulla. Keltainen tuffi on tuotu Bolnisista, ja alttarin vasemmalla puolella on viiniköynnösristi, joka muistuttaa Pyhän Ninon rististä.\n\nIsoisän lähtövuonna 1873 katedraalin sisäasu oli jo muuttunut: Grigori Gagarin maalasi seinämaalausten sarjan ja suunnitteli kivisen ikonostaasin 1800-luvun puolivälissä, ja osa keskiaikaisista freskoista katosi. Katedraali oli maan pääkatedraali ja katolikos-patriarkan istuin, kunnes Pyhän Kolminaisuuden katedraali vihittiin 2000-luvun alussa.',
       kuvat: [
         {
           tiedosto: 'Sioni Cathedral, Tbilisi. Western façade with the main entrance.jpg',
@@ -67474,7 +67474,7 @@ export const NAHTAVYYSJUTUT = {
     },
     Vapaudenaukio: {
       aika: 'Venäjän vallan ajalta; nimi Vapaudenaukio 1900-luvulta',
-      teksti: 'Vapaudenaukio on aukio keskustassa Rustaveli-kadun itäpäässä. Sieltä haarautuu useita katuja, kuten Rustaveli, Pushkin ja Kote Apkhazi. Aukion pohjoispuolella on pieni puistikko suihkulähteineen ja Pushkinin rintakuva, ja Tbilisin kaupunginvaltuusto toimii aukiolla.\n\nAukion nimi on vaihdellut. Venäjän vallan aikana, siis myös isoisän matkavuonna 1873, se oli Erivanin aukio. Nimi tuli kenraali Ivan Paskevichin mukaan, joka sai kreivin arvon Erivanin valtauksesta. Ensimmäisen Georgian tasavallan perustamisen aikaan aukio sai nimekseen Vapaudenaukio, ja Neuvostoaikana sitä kutsuttiin Berian ja Leninin aukioksi.\n\n2000-luvulla aukiolle paljastettiin Vapauden muistomerkki, jossa Pyhä Yrjö surmaa lohikäärmettä. Sen on tehnyt kuvanveistäjä Zurab Tsereteli.',
+      teksti: 'Vapaudenaukio on aukio keskustassa Rustaveli-kadun itäpäässä. Sieltä haarautuu useita katuja, kuten Rustaveli, Pushkin ja Kote Apkhazi. Aukion pohjoispuolella on pieni puistikko suihkulähteineen ja Pushkinin rintakuva, ja Tbilisin kaupunginvaltuusto toimii aukiolla.\n\nAukion nimi on vaihdellut. Venäjän vallan aikana, siis myös isoisän lähtövuonna 1873, se oli Erivanin aukio. Nimi tuli kenraali Ivan Paskevichin mukaan, joka sai kreivin arvon Erivanin valtauksesta. Ensimmäisen Georgian tasavallan perustamisen aikaan aukio sai nimekseen Vapaudenaukio, ja Neuvostoaikana sitä kutsuttiin Berian ja Leninin aukioksi.\n\n2000-luvulla aukiolle paljastettiin Vapauden muistomerkki, jossa Pyhä Yrjö surmaa lohikäärmettä. Sen on tehnyt kuvanveistäjä Zurab Tsereteli.',
       kuvat: [
         {
           tiedosto: 'Freedom Square, Tbilisi (50497944841).jpg',
@@ -67486,7 +67486,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Kansallinen kasvitieteellinen puutarha': {
       aika: 'varhaisemmista kuninkaallisista puutarhoista; virallisesti 1845',
-      teksti: 'Kansallinen kasvitieteellinen puutarha sijaitsee Tsavkisis-Tskalin rotkossa Sololakin vuoriston etelärinteillä. Lähteen mukaan sen pinta-ala on yli sata hehtaaria. Jean Chardin kuvasi alueen 1600-luvulla kuninkaallisina puutarhoina, ja myös Tournefort ja prinssi Vakhushtin kartta mainitsevat sen.\n\nPersian hyökkäyksessä 1795 puutarha ryöstettiin, mutta se elvytettiin 1800-luvun alussa ja perustettiin virallisesti 1845. Isoisän matkavuonna 1873 puutarha oli siis ollut virallisesti perustettu jo lähes kolme vuosikymmentä. 1800-luvun lopulla se toimi kasvistokeskuksena, ja sitä laajennettiin länteen.\n\nEntisen muslimihautausmaan alue liitettiin puutarhaan 1900-luvun puolivälissä; säilyneiden hautojen joukossa on azerbaidžanilaisen kirjailijan Mirza Fatali Akhundovin hauta. Pääsisäänkäynti on Narikalan linnoituksen juurella, ja kävely- ja pyöräreitit valmistuivat 2010-luvulla.',
+      teksti: 'Kansallinen kasvitieteellinen puutarha sijaitsee Tsavkisis-Tskalin rotkossa Sololakin vuoriston etelärinteillä. Lähteen mukaan sen pinta-ala on yli sata hehtaaria. Jean Chardin kuvasi alueen 1600-luvulla kuninkaallisina puutarhoina, ja myös Tournefort ja prinssi Vakhushtin kartta mainitsevat sen.\n\nPersian hyökkäyksessä 1795 puutarha ryöstettiin, mutta se elvytettiin 1800-luvun alussa ja perustettiin virallisesti 1845. Isoisän lähtövuonna 1873 puutarha oli siis ollut virallisesti perustettu jo lähes kolme vuosikymmentä. 1800-luvun lopulla se toimi kasvistokeskuksena, ja sitä laajennettiin länteen.\n\nEntisen muslimihautausmaan alue liitettiin puutarhaan 1900-luvun puolivälissä; säilyneiden hautojen joukossa on azerbaidžanilaisen kirjailijan Mirza Fatali Akhundovin hauta. Pääsisäänkäynti on Narikalan linnoituksen juurella, ja kävely- ja pyöräreitit valmistuivat 2010-luvulla.',
       kuvat: [
         {
           tiedosto: 'Waterfall on the Tsavkisistsqali river in the National Botanical Gardens, Tbilisi.jpg',
@@ -67506,7 +67506,7 @@ export const NAHTAVYYSJUTUT = {
   ramallah: {
     'Al-Manaran aukio': {
       aika: '1900-luku',
-      teksti: 'Al-Manaran aukio (arabiaksi Maydan al-Manara) on Ramallahin keskusaukio ja lähteen mukaan yksi Palestiinan tunnetuista julkisista tiloista. Isoisän matkavuonna 1873 aukiota ei vielä ollut: paikalla kulki multatie, joka yhdisti Ramallahin ja viereisen al-Birehin. Tie sai 1900-luvun alussa yhä enemmän merkitystä, ja 1930-luvulla Ramallah ja al-Bireh yhdistettiin sähköverkkoon. Katuvalojen kytkintaulu asetettiin tolppaan tien varteen, ja paikkaa alettiin kutsua al-Manaraksi eli majakaksi.\n\n1950-luvun alussa tolppa korvattiin muistomerkillä, jossa kivipylvään ympärillä oli viisi leijonaa; ne edustivat viittä sukua, jotka kaikki polveutuvat Rashid al-Haddadinin suvusta. Leijonat ovat lähteen mukaan perinteisiä rohkeuden, voiman ja ylpeyden symboleita, ja nykyisessä muistomerkissä ne ovat pylvään juurella suihkulähteen ja kukkapenkkien ympärillä. Muistomerkki rakennettiin myöhemmin uudelleen alkuperäisen mallin mukaan, ja työ valmistui vuoden 2000 paikkeilla.\n\nAukion laidalla toimii Silwadi-mehubaari, ja Hisbeh-tuoretori on lähellä aukiota.',
+      teksti: 'Al-Manaran aukio (arabiaksi Maydan al-Manara) on Ramallahin keskusaukio ja lähteen mukaan yksi Palestiinan tunnetuista julkisista tiloista. Isoisän lähtövuonna 1873 aukiota ei vielä ollut: paikalla kulki multatie, joka yhdisti Ramallahin ja viereisen al-Birehin. Tie sai 1900-luvun alussa yhä enemmän merkitystä, ja 1930-luvulla Ramallah ja al-Bireh yhdistettiin sähköverkkoon. Katuvalojen kytkintaulu asetettiin tolppaan tien varteen, ja paikkaa alettiin kutsua al-Manaraksi eli majakaksi.\n\n1950-luvun alussa tolppa korvattiin muistomerkillä, jossa kivipylvään ympärillä oli viisi leijonaa; ne edustivat viittä sukua, jotka kaikki polveutuvat Rashid al-Haddadinin suvusta. Leijonat ovat lähteen mukaan perinteisiä rohkeuden, voiman ja ylpeyden symboleita, ja nykyisessä muistomerkissä ne ovat pylvään juurella suihkulähteen ja kukkapenkkien ympärillä. Muistomerkki rakennettiin myöhemmin uudelleen alkuperäisen mallin mukaan, ja työ valmistui vuoden 2000 paikkeilla.\n\nAukion laidalla toimii Silwadi-mehubaari, ja Hisbeh-tuoretori on lähellä aukiota.',
       kuvat: [
         {
           tiedosto: '2010-08 Ramallah 22.jpg',
@@ -67519,7 +67519,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Pyhän perheen kirkko': {
       aika: '1910-luku',
-      teksti: 'Pyhän perheen kirkko on Ramallahin latinalaiskatolinen kirkko. Isoisän matkavuonna 1873 kirkkoa ei vielä ollut: latinalaiskatolinen yhteisö oli pieni, ja messu vietettiin talossa. Katolisia asettui Ramallahiin 1800-luvun jälkipuoliskolla sen jälkeen, kun Pyhän Joosefin sisaret ja Rosary-sisaret olivat perustaneet kouluja. Kirkon rakentamislupa myönnettiin vasta useita vuosikymmeniä myöhemmin, ja rakentaminen alkoi 1910-luvun alussa ottomaanien viranomaisten luvalla.\n\nKirkon yhteydessä on pappila, luostari ja koulu. Katolinen kirkko on kaupungin toiseksi suurin kristillinen kirkkokunta, ja Pyhän Joosefin tyttökoulu ja Al-Ahliyyah College ovat katolisia kouluja.',
+      teksti: 'Pyhän perheen kirkko on Ramallahin latinalaiskatolinen kirkko. Isoisän lähtövuonna 1873 kirkkoa ei vielä ollut: latinalaiskatolinen yhteisö oli pieni, ja messu vietettiin talossa. Katolisia asettui Ramallahiin 1800-luvun jälkipuoliskolla sen jälkeen, kun Pyhän Joosefin sisaret ja Rosary-sisaret olivat perustaneet kouluja. Kirkon rakentamislupa myönnettiin vasta useita vuosikymmeniä myöhemmin, ja rakentaminen alkoi 1910-luvun alussa ottomaanien viranomaisten luvalla.\n\nKirkon yhteydessä on pappila, luostari ja koulu. Katolinen kirkko on kaupungin toiseksi suurin kristillinen kirkkokunta, ja Pyhän Joosefin tyttökoulu ja Al-Ahliyyah College ovat katolisia kouluja.',
       kuvat: [
         {
           tiedosto: '2010-08 Ramallah 56.jpg',
@@ -67532,7 +67532,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Ramallahin Friends-koulut': {
       aika: '1860-luvun loppu',
-      teksti: 'Ramallahin Friends-koulut ovat amerikkalaisten kveekarien perustamia. Isoisän matkavuonna 1873 tyttöjen koulutyö oli jo alkanut: Jones-pariskunta aloitti sen 1860-luvun lopulla, ja koulun myöhempi nimi oli Ramallahin tyttöjen koulutuskoti. Koulu syntyi ottomaanien aikana Jerusalemin hallintoalueella. Poikien koulun rakentaminen alkoi 1900-luvun alussa. Alakoulun kampus, entinen tyttökoulu, on vanhan kaupungin keskustan lähellä, ja yläkoulun kampus, entinen poikakoulu, on al-Birehin puolella.\n\nKoulu on avoin tytöille ja pojille, ja opetus on arabiaksi ja englanniksi; nykyään koulut tarjoavat kansainvälistä IB-ohjelmaa. Entisiin oppilaisiin kuuluvat kansanperinteen tutkija Widad Kawar, joka on tutkinut palestiinalaisia pukuja, sekä kirjailija ja historioitsija Serene Husseini Shahid.',
+      teksti: 'Ramallahin Friends-koulut ovat amerikkalaisten kveekarien perustamia. Isoisän lähtövuonna 1873 tyttöjen koulutyö oli jo alkanut: Jones-pariskunta aloitti sen 1860-luvun lopulla, ja koulun myöhempi nimi oli Ramallahin tyttöjen koulutuskoti. Koulu syntyi ottomaanien aikana Jerusalemin hallintoalueella. Poikien koulun rakentaminen alkoi 1900-luvun alussa. Alakoulun kampus, entinen tyttökoulu, on vanhan kaupungin keskustan lähellä, ja yläkoulun kampus, entinen poikakoulu, on al-Birehin puolella.\n\nKoulu on avoin tytöille ja pojille, ja opetus on arabiaksi ja englanniksi; nykyään koulut tarjoavat kansainvälistä IB-ohjelmaa. Entisiin oppilaisiin kuuluvat kansanperinteen tutkija Widad Kawar, joka on tutkinut palestiinalaisia pukuja, sekä kirjailija ja historioitsija Serene Husseini Shahid.',
       kuvat: [
         {
           tiedosto: 'Ramallah Friends Schools2.JPG',
@@ -67545,7 +67545,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Kulttuuripalatsi ja Mahmoud Darwish -museo': {
       aika: '2000-luku',
-      teksti: 'Ramallahin Kulttuuripalatsi (Ramallah Cultural Palace) avattiin 2000-luvun alussa. Isoisän matkavuonna 1873 kukkulalla ei vielä ollut kumpaakaan rakennusta. Lähteen mukaan palatsi on Palestiinan hallinnoimilla alueilla ainoa laatuaan oleva kulttuurikeskus: siellä on noin 700-paikkainen sali, kokoushuoneita, näyttelysaleja ja elokuvatiloja. Hankkeen toteuttivat yhdessä Palestiinan hallinto, YK:n kehitysohjelma UNDP ja Japanin hallitus, ja palatsi on kaupungin pääpaikka esityksille ja konserteille.\n\nPalatsin viereen kukkulan laelle on haudattu runoilija Mahmoud Darwish, jonka muistolle on Ramallahissa museo ja mausoleumi. Museo on aivan palatsin lähellä, kadun toisella puolella.',
+      teksti: 'Ramallahin Kulttuuripalatsi (Ramallah Cultural Palace) avattiin 2000-luvun alussa. Isoisän lähtövuonna 1873 kukkulalla ei vielä ollut kumpaakaan rakennusta. Lähteen mukaan palatsi on Palestiinan hallinnoimilla alueilla ainoa laatuaan oleva kulttuurikeskus: siellä on noin 700-paikkainen sali, kokoushuoneita, näyttelysaleja ja elokuvatiloja. Hankkeen toteuttivat yhdessä Palestiinan hallinto, YK:n kehitysohjelma UNDP ja Japanin hallitus, ja palatsi on kaupungin pääpaikka esityksille ja konserteille.\n\nPalatsin viereen kukkulan laelle on haudattu runoilija Mahmoud Darwish, jonka muistolle on Ramallahissa museo ja mausoleumi. Museo on aivan palatsin lähellä, kadun toisella puolella.',
       kuvat: [
         {
           tiedosto: 'Mahmoud Darwish Museum IMG 4086.jpg',
@@ -67558,7 +67558,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Tell en-Nasbeh': {
       aika: 'rautakausi',
-      teksti: 'Tell en-Nasbeh on pieni muinainen kumpu heti Ramallahin eteläpuolella, ja se on yksi kolmesta kohteesta, jotka usein yhdistetään Raamatun Mispaan; muut ehdokkaat ovat Nabi Samwil ja Shuafat. Isoisän matkavuonna 1873 kohdetta ei vielä ollut kaivettu.\n\nKumpu sijaitsi muinaisen tien varrella Jerusalemista pohjoiseen, ja rautakaudella se oli Juudan pohjoinen rajalinnoitus. Rautakaudella paikka oli muurein ja massiivisin kaupunginportein ympäröity asutus, ja babylonialaisten aikaan Jerusalemin tuhon jälkeen Mispa nousi lähteen mukaan alueen hallintokeskukseksi. Kaivauksia tehtiin 1920- ja 1930-luvuilla yhdysvaltalaisen William Frederic Badèn johdolla, ja ne olivat lähteen mukaan yksi alueen varhaisimmista tieteellisistä kaivauksista. Löydöt, tuhansia esineitä, ovat Badèn museossa Berkeleyssä. Kukkulan ympäri voi kävellä.',
+      teksti: 'Tell en-Nasbeh on pieni muinainen kumpu heti Ramallahin eteläpuolella, ja se on yksi kolmesta kohteesta, jotka usein yhdistetään Raamatun Mispaan; muut ehdokkaat ovat Nabi Samwil ja Shuafat. Isoisän lähtövuonna 1873 kohdetta ei vielä ollut kaivettu.\n\nKumpu sijaitsi muinaisen tien varrella Jerusalemista pohjoiseen, ja rautakaudella se oli Juudan pohjoinen rajalinnoitus. Rautakaudella paikka oli muurein ja massiivisin kaupunginportein ympäröity asutus, ja babylonialaisten aikaan Jerusalemin tuhon jälkeen Mispa nousi lähteen mukaan alueen hallintokeskukseksi. Kaivauksia tehtiin 1920- ja 1930-luvuilla yhdysvaltalaisen William Frederic Badèn johdolla, ja ne olivat lähteen mukaan yksi alueen varhaisimmista tieteellisistä kaivauksista. Löydöt, tuhansia esineitä, ovat Badèn museossa Berkeleyssä. Kukkulan ympäri voi kävellä.',
       kuvat: [
         {
           tiedosto: 'Tel a-Nasba.jpg',
@@ -67571,7 +67571,7 @@ export const NAHTAVYYSJUTUT = {
     },
     'Al-Kasaba-teatteri': {
       aika: 'vuosituhannen vaihde',
-      teksti: 'Al-Kasaba (arabiaksi القصبة) on teatteri ja elokuva-arkisto, Al-Kasaba Theatre and Cinematheque, Ramallahin keskustassa lähellä Al-Manaran aukiota ja Khalil Sakakini -kulttuurikeskusta. Isoisän matkavuonna 1873 sitä ei vielä ollut: toiminta alkoi vasta vuonna 1970 Jerusalemissa, ja Ramallahin teatteri ja elokuvateatteri avattiin vuosituhannen vaihteessa entisen elokuvateatterin tiloihin.\n\nLähteen mukaan Al-Kasaba on yksi harvoista alueen paikoista, joissa palestiinalaiset taiteilijat, näyttelijät ja elokuvantekijät voivat tuottaa ja esittää töitään. Sen salit tarjoavat tilan sekä palestiinalaisille että kansainvälisille esitysryhmille, ja siellä esitetään näytelmiä, tanssia, elokuvia ja konsertteja sekä järjestetään konferensseja.\n\nTeatteri on yksi Ramallahin kulttuuripaikoista Kulttuuripalatsin ja Khalil Sakakini -kulttuurikeskuksen rinnalla.',
+      teksti: 'Al-Kasaba (arabiaksi القصبة) on teatteri ja elokuva-arkisto, Al-Kasaba Theatre and Cinematheque, Ramallahin keskustassa lähellä Al-Manaran aukiota ja Khalil Sakakini -kulttuurikeskusta. Isoisän lähtövuonna 1873 sitä ei vielä ollut: toiminta alkoi vasta vuonna 1970 Jerusalemissa, ja Ramallahin teatteri ja elokuvateatteri avattiin vuosituhannen vaihteessa entisen elokuvateatterin tiloihin.\n\nLähteen mukaan Al-Kasaba on yksi harvoista alueen paikoista, joissa palestiinalaiset taiteilijat, näyttelijät ja elokuvantekijät voivat tuottaa ja esittää töitään. Sen salit tarjoavat tilan sekä palestiinalaisille että kansainvälisille esitysryhmille, ja siellä esitetään näytelmiä, tanssia, elokuvia ja konsertteja sekä järjestetään konferensseja.\n\nTeatteri on yksi Ramallahin kulttuuripaikoista Kulttuuripalatsin ja Khalil Sakakini -kulttuurikeskuksen rinnalla.',
       kuvat: [
         {
           tiedosto: 'Théâtre Al-Kasaba en 2017.jpg',

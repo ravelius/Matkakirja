@@ -3151,7 +3151,7 @@ export const EUROPE_VALOKUVAT = {
     vuosi: 'nykyisin',
     lahde: 'Kiwiev, Commons (CC0)',
     lyhyt: 'Bratislavan linna kohoaa vanhan kaupungin yläpuolella kukkulalla.',
-    selite: 'Linna paloi raunioksi 1811 ja oli yhä raunio isoisän matkavuonna 1873, ja sitä kunnostettiin 1950-luvulta alkaen.',
+    selite: 'Linna paloi raunioksi 1811 ja oli yhä raunio isoisän lähtövuonna 1873, ja sitä kunnostettiin 1950-luvulta alkaen.',
   },
   chisinau: {
     tiedosto: 'Arco del triunfo, Chisináu, Moldavia, 2023-11-03, DD 27.jpg',
@@ -3185,7 +3185,7 @@ export const EUROPE_VALOKUVAT = {
     vuosi: '2015',
     lahde: 'Liridon, Commons (CC0)',
     lyhyt: 'Et\'hem Beyn moskeija ja kellotorni muodostavat Skanderbeg-aukion historiallisen kulmauksen.',
-    selite: 'Moskeija valmistui 1819 tai 1821 ja kellotorni 1822 tai 1830, joten molemmat seisoivat jo isoisän matkavuonna 1873.',
+    selite: 'Moskeija valmistui 1819 tai 1821 ja kellotorni 1822 tai 1830, joten molemmat seisoivat jo isoisän lähtövuonna 1873.',
   },
   zagreb: {
     tiedosto: 'Kamenita vrata 29102016-002.jpg',
@@ -3305,7 +3305,7 @@ export const EUROPE_VALOKUVAT = {
     vuosi: '1900',
     lahde: 'Underwood & Underwood, Commons (PD)',
     lyhyt: 'Häät Ramallahissa noin vuonna 1900: väkijoukko kokoontuu, kun morsian saapuu sulhasen talolle.',
-    selite: 'Kuva on Underwood & Underwoodin stereokuva, jossa kyläläisiä seisoo puun ja kivimuurin luona morsiamen saapuessa. Isoisän matkavuonna 1873 Ramallah oli vielä kivitalojen kylä, jonka asukkaat olivat enimmäkseen kreikkalaisen riituksen kristittyjä.',
+    selite: 'Kuva on Underwood & Underwoodin stereokuva, jossa kyläläisiä seisoo puun ja kivimuurin luona morsiamen saapuessa. Isoisän lähtövuonna 1873 Ramallah oli vielä kivitalojen kylä, jonka asukkaat olivat enimmäkseen kreikkalaisen riituksen kristittyjä.',
     uusi: {
       tiedosto: '2010-08 Ramallah 43.jpg',
       lahde: 'Ralf Lotys (Sicherlich), Commons (CC BY 3.0)',

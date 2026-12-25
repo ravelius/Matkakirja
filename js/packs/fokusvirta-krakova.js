@@ -744,9 +744,9 @@ export const FOKUSVIRTA_KRAKOVA = {
        */
       kuva: {
         tiedosto: 'Krakow - Wawel and Old Town from balloon.jpg',
-        lyhyt: 'Wawelin kukkula Veikselin rannalla oli isoisän matkavuonna itävaltalainen kasarmi.',
+        lyhyt: 'Wawelin kukkula Veikselin rannalla oli isoisän lähtövuonna itävaltalainen kasarmi.',
         selite: 'Wawelin kukkula kohoaa Veikselin rannalla vanhankaupungin '
-          + 'eteläpuolella, ja se oli isoisän matkavuonna itävaltalainen '
+          + 'eteläpuolella, ja se oli isoisän lähtövuonna itävaltalainen '
           + 'kasarmi.',
         lahde: 'Ingo Mehling, Wikimedia Commons (CC BY-SA 4.0)',
       },

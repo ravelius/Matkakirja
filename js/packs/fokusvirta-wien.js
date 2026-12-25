@@ -886,7 +886,7 @@ export const FOKUSVIRTA_WIEN = {
       kysymykset: [
         'Miksi Praterin jättiratas rakennettiin?',
         'Mitä rattaalle tapahtui vuonna 1944?',
-        'Millainen oli Rotunde, joka seisoi Praterissa isoisän matkavuonna 1873?',
+        'Millainen oli Rotunde, joka seisoi Praterissa isoisän lähtövuonna 1873?',
       ],
       visa: {
         kysymys: 'Milloin Praterin jättiratas valmistui?',
@@ -921,7 +921,7 @@ export const FOKUSVIRTA_WIEN = {
           + 'onnea tuomaan. Nykyään nuoret oriit tulevat Piberin siitostallista '
           + 'Steiermarkista, ja ratsastuskoulun mukaan ne siirtyvät noin nelivuotiaina '
           + 'koulutukseen Heldenbergiin tai Wieniin.',
-        'Isoisäsi matkavuonna 1873 koulu toimi hovin ratsastuskouluna samassa '
+        'Isoisäsi lähtövuonna 1873 koulu toimi hovin ratsastuskouluna samassa '
           + 'salissa, mutta hevoset eivät vielä tulleet Piberistä: Piberin siitostila oli perustettu jo 1798, mutta lipizzanien kasvatus siirtyi sinne vasta 1920. Ratsastuskoulun mukaan hevoset tulivat ennen Lipizzan '
           + 'hovitallista nykyisessä Sloveniassa.',
       ],

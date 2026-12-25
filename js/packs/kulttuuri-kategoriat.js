@@ -2993,7 +2993,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'tiede',
       nimi: 'Tiede ja tekniikka',
-      johdanto: 'Isoisän matkavuonna Wien avasi maailmannäyttelyn ja '
+      johdanto: 'Isoisän lähtövuonna Wien avasi maailmannäyttelyn ja '
         + 'vuoristovesijohdon. Näyttelyhallissa sattui myös vahinko, joka '
         + 'muutti tehtaat: kone pyörähti väärään suuntaan.',
       /*
@@ -6927,7 +6927,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'historia',
       nimi: 'Historia',
-      johdanto: 'Isoisän matkavuoden Pariisi oli yhä piirityksen ja palon '
+      johdanto: 'Isoisän lähtövuoden Pariisi oli yhä piirityksen ja palon '
         + 'jäljiltä auki. Samat vuodet jättivät kaupunkiin kyyhkypostin, '
         + 'palatsin rauniot ja maalaussuunnan, jonka nimi oli alun perin '
         + 'pilkkaa.',
@@ -12922,7 +12922,7 @@ export const KULTTUURI_KATEGORIAT = {
           otsikko: 'Kupoli, joka seisoi 75 vuotta ja purettiin',
           tiedosto: 'Granada- View into the lion court of the Alhambra (SM stf113).png',
           teksti: 'Leijonapihan kummassakin päässä on pieni paviljonki. '
-            + 'Isoisän matkavuonna itäisen paviljongin päällä oli pyöreä, '
+            + 'Isoisän lähtövuonna itäisen paviljongin päällä oli pyöreä, '
             + 'keramiikkalaatoilla päällystetty kupoli, ja se näytti '
             + 'kuuluvan taloon. Se oli neljätoista vuotta vanha: sen oli '
             + 'nostanut siihen vuonna 1859 arkkitehti Rafael Contreras, '
@@ -15122,7 +15122,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'historia',
       nimi: 'Historia',
-      johdanto: 'Kukkula, jota isoisän matkavuonna käytettiin itävaltalaisena '
+      johdanto: 'Kukkula, jota isoisän lähtövuonna käytettiin itävaltalaisena '
         + 'kasarmina, ja kaivos, jonka pohjalle veistettiin kirkkosali '
         + 'siitä, mikä oli louhittu pois.',
       nostot: [
@@ -15140,9 +15140,9 @@ export const KULTTUURI_KATEGORIAT = {
             + 'rahoitettiin yleisellä keräyksellä, ja lahjoittajien nimet '
             + 'kaiverrettiin tiiliin, joista muurattiin muuri pohjoisen '
             + 'portin lähelle. Ne ovat siellä yhä ja niitä voi lukea.',
-          lyhyt: 'Wawelin kukkula Veikselin rannalla oli isoisän matkavuonna itävaltalainen kasarmi.',
+          lyhyt: 'Wawelin kukkula Veikselin rannalla oli isoisän lähtövuonna itävaltalainen kasarmi.',
           selite: 'Wawelin kukkula kohoaa Veikselin rannalla vanhankaupungin '
-            + 'eteläpuolella, ja se oli isoisän matkavuonna itävaltalainen '
+            + 'eteläpuolella, ja se oli isoisän lähtövuonna itävaltalainen '
             + 'kasarmi.',
           lahde: 'Ingo Mehling, Wikimedia Commons (CC BY-SA 4.0)',
         },
@@ -19951,7 +19951,7 @@ export const KULTTUURI_KATEGORIAT = {
       nimi: 'Historia',
       johdanto: 'Kaupungin alla on roomalainen areena, sen laidalla 1200-luvun '
         + 'freskot ja sen keskustassa aukko siinä, mihin seitsemän moskeijaa '
-        + 'seisoi vielä isoisän matkavuonna.',
+        + 'seisoi vielä isoisän lähtövuonna.',
       nostot: [
         {
           otsikko: 'Areena löytyi hotellin perustuksista',
@@ -27044,7 +27044,7 @@ export const KULTTUURI_KATEGORIAT = {
                 + 'kesän aikana noin viisisataa kullankaivajaa — '
                 + 'valtavasti seudulle, jossa asui muutenkin vain '
                 + 'harvakseltaan väkeä. Kruunu perusti joen varteen '
-                + 'oman valvonta-asemansa. Isoisän matkan aikaan 1873 '
+                + 'oman valvonta-asemansa. Isoisän lähtövuonna 1873 '
                 + 'ryntäys oli vielä käynnissä.',
               kuva: { tiedosto: 'Kultala 1874.jpg', lyhyt: 'Vuoden 1874 kartta esittää Ivalojoen kulta-aluetta, jonka ryntäys alkoi 1870 kaivoslain jälkeen.', selite: 'Vuoden 1874 kartta esittää Ivalojoen kulta-aluetta, jossa ryntäys alkoi 1870 kaivoslain hyväksymisen jälkeen.', lahde: 'Geologian tutkimuskeskus, Wikimedia Commons (PD)' },
             },
@@ -28134,7 +28134,7 @@ export const KULTTUURI_KATEGORIAT = {
             + 'Uutinen levisi nopeasti Euroopassa ja herätti myötätuntoa '
             + 'kreetalaisten asialle Ranskassa, Britanniassa ja '
             + 'Yhdysvalloissa asti, vaikka kapina lopulta kukistettiin. '
-            + 'Isoisän matkan aikaan 1873 tapahtuma on yhä tuore muisto, '
+            + 'Isoisän lähtövuonna 1873 tapahtuma on yhä tuore muisto, '
             + 'ja luostarin pihalla seisoo edelleen räjähdyksen '
             + 'jäljiltä ammuttu, kuulien lävistämä tuulimylly.',
           lyhyt: 'Arkadin luostarin puolustajat räjäyttivät ruutivarastonsa mieluummin kuin antautuivat 1866.',
@@ -30502,7 +30502,7 @@ export const KULTTUURI_KATEGORIAT = {
       id: 'musiikki',
       nimi: 'Musiikki',
       johdanto: 'Joka viides vuosi kymmenettuhannet laulajat kokoontuvat '
-        + 'Riikaan perinteeseen, joka alkoi isoisän omana matkavuonna '
+        + 'Riikaan perinteeseen, joka alkoi isoisän omana lähtövuonna '
         + '1873 ja on nykyään Unescon suojelema.',
       tehtava: {
         kysymys: 'Minä vuonna ensimmäinen yleinen laulujuhla järjestettiin Riiassa?',
@@ -30513,12 +30513,12 @@ export const KULTTUURI_KATEGORIAT = {
       },
       nostot: [
         {
-          otsikko: 'Juhla, joka syntyi isoisän matkavuonna',
+          otsikko: 'Juhla, joka syntyi isoisän lähtövuonna',
           tiedosto: 'Latvian song festival by Dainis Matisons, 2008.jpg',
           teksti: 'Ensimmäinen yleinen latvialainen laulujuhla '
             + 'järjestettiin Riiassa kesäkuussa 1873 — täsmälleen '
-            + 'samana vuonna, jona isoisä kirjoitti oman matkansa '
-            + 'muistiin. Tapahtuman järjesti opettajakoulun johtaja '
+            + 'samana vuonna, jona isoisä lähti matkaan'
+            + '. Tapahtuman järjesti opettajakoulun johtaja '
             + 'Jānis Cimze yhdessä paikallisten laulukuorojen kanssa, '
             + 'ja se kokosi yhteen satoja laulajia eri puolilta '
             + 'Latvian maaseutua.'
@@ -41677,7 +41677,7 @@ export const KULTTUURI_KATEGORIAT = {
                 + '2000-luvun alussa, ja siihen kuului yli sata '
                 + 'kaksikymmentä assyrialaista irakilaissisarta. Vuosiluku '
                 + '1873 on tässä kirjassa muutenkin tuttu — se on isoisän '
-                + 'matkavuosi, ja samoihin aikoihin Mosulissa alettiin '
+                + 'lähtövuosi, ja samoihin aikoihin Mosulissa alettiin '
                 + 'painaa kirjoja.',
               kuva: {
                 tiedosto: 'Ibn al-Atheer Printing House-University of Mosul.jpg',
@@ -68140,7 +68140,7 @@ export const KULTTUURI_KATEGORIAT = {
                 + 'sähköyhtiö Sevillana de Electricidad perustettiin '
                 + '1894 ja Plaza de Armasin rautatieasema vihittiin '
                 + '1901. Väkiluku oli 112 529 vuonna 1857 ja 133 247 '
-                + 'vuonna 1877 — isoisän matkavuosi osui juuri näiden '
+                + 'vuonna 1877 — isoisän lähtövuosi osui juuri näiden '
                 + 'kahden laskennan väliin.',
             },
             {
@@ -70624,8 +70624,8 @@ export const KULTTUURI_KATEGORIAT = {
             + 'ohi. Metsästäjät ja paimenet tunsivat rotkot jo kauan, mutta '
             + 'järjestäytynyt vuoristomatkailu näille seuduille alkoi vasta '
             + 'Unkarin Karpaattiseuran (Magyarországi Kárpátegyesület) perustamisen '
-            + 'jälkeen — seura syntyi Popradissa vuonna 1873, isoisän matkan '
-            + 'aikoihin. Nykyisin tunnetut tikapuu- ja ketjupolut rotkoihin '
+            + 'jälkeen — seura syntyi Popradissa vuonna 1873, isoisän lähtövuonna'
+            + '. Nykyisin tunnetut tikapuu- ja ketjupolut rotkoihin '
             + 'rakennettiin vasta seuraavina vuosikymmeninä, joten isoisän matkan '
             + 'aikaan rotkot ovat yhä lähes koskemattomia.',
           lyhyt: 'Slovenský rajn kalkkikivirotko, jossa polku kulkee tikapuita '
@@ -140852,7 +140852,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Belgrad',
-      johdanto: 'Belgrad on Savan ja Tonavan kulmauksessa kohoavan kalliorinteen ”valkoinen kaupunki”. Isoisän matkavuonna 1873 se oli Serbian ruhtinaskunnan pääkaupunki, jonka vanha ottomaaniasu oli väistymässä Wienin mallisten katujen tieltä.',
+      johdanto: 'Belgrad on Savan ja Tonavan kulmauksessa kohoavan kalliorinteen ”valkoinen kaupunki”. Isoisän lähtövuonna 1873 se oli Serbian ruhtinaskunnan pääkaupunki, jonka vanha ottomaaniasu oli väistymässä Wienin mallisten katujen tieltä.',
       kansikuvat: [
         {
           tiedosto: 'Confluence of the Danube and Sava rivers - Belgrade Fortress (13808328374).jpg',
@@ -140903,7 +140903,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Kaupunki rakennetaan uusiksi',
-          teksti: 'Isoisän matkavuonna 1873 Belgrad oli keskellä muutosta. Ottomaanien varuskunta lähti Kalemegdanin linnoituksesta 18. huhtikuuta 1867, ja kaupunkisuunnittelija Emilijan Josimović laati samana vuonna suunnitelman, jossa mutkaiset kadut korvattiin ruutukaavalla. Knez Mihailovan katua alettiin rakentaa keväällä 1869. Sitä ennen paikalla oli vain lyhyt Delijska-katu, joka on lähteen mukaan ainoa ottomaanikaudelta nimensä säilyttänyt Belgradin katu. Kansallisteatteri nousi Stambolin portin paikalle, ja portti oli purettu vuonna 1866.',
+          teksti: 'Isoisän lähtövuonna 1873 Belgrad oli keskellä muutosta. Ottomaanien varuskunta lähti Kalemegdanin linnoituksesta 18. huhtikuuta 1867, ja kaupunkisuunnittelija Emilijan Josimović laati samana vuonna suunnitelman, jossa mutkaiset kadut korvattiin ruutukaavalla. Knez Mihailovan katua alettiin rakentaa keväällä 1869. Sitä ennen paikalla oli vain lyhyt Delijska-katu, joka on lähteen mukaan ainoa ottomaanikaudelta nimensä säilyttänyt Belgradin katu. Kansallisteatteri nousi Stambolin portin paikalle, ja portti oli purettu vuonna 1866.',
           tiedosto: 'National Theatre in Belgrade (DSC04616).jpg',
           lyhyt: 'Kansallisteatteri rakennettiin Stambolin portin paikalle, ja sen peruskivi muurattiin vuonna 1868.',
           selite: 'Teatteri oli Tasavallan aukion ensimmäinen suuri rakennus, ja muutto uusiin tiloihin tehtiin vuonna 1869.',
@@ -141080,7 +141080,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Bratislava',
-      johdanto: 'Bratislava oli isoisän matkavuonna 1873 Pozsony eli Pressburg, Unkarin vanha kruunajaiskaupunki Tonavan rannalla, ja sen yläpuolella kohonnut linna oli palanut raunioksi. Nykyään se on Slovakian pääkaupunki, ja Wieniin on sieltä junalla noin tunti.',
+      johdanto: 'Bratislava oli isoisän lähtövuonna 1873 Pozsony eli Pressburg, Unkarin vanha kruunajaiskaupunki Tonavan rannalla, ja sen yläpuolella kohonnut linna oli palanut raunioksi. Nykyään se on Slovakian pääkaupunki, ja Wieniin on sieltä junalla noin tunti.',
       kansikuvat: [
         {
           tiedosto: 'View of Bratislava from Nový most, 20210727 1012 0262.jpg',
@@ -141113,7 +141113,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Kaupunki, jossa valtiopäivät päättyivät',
-          teksti: 'Unkarin valtiopäivät kokoontuivat Pressburgissa 1500-luvun puolivälistä vuoteen 1848, tosin välillä keskeytyksin. Vuonna 1843 ne julistivat unkarin kielen lainsäädännön, hallinnon ja opetuksen viralliseksi kieleksi. Keväällä 1848 kuningas Ferdinand V allekirjoitti Primasin palatsissa lait, joihin kuului maaorjuuden lakkauttaminen. Se oli viimeinen Pressburgissa kokoontunut valtiopäivä, ja sen jälkeen päivät siirtyivät Pestiin. Samassa palatsissa, peilisalissa, oli allekirjoitettu vuonna 1805 Pressburgin rauha. Isoisän matkavuonna 1873 kaupunkiin pääsi jo junalla sekä Wieniin että Pestiin.',
+          teksti: 'Unkarin valtiopäivät kokoontuivat Pressburgissa 1500-luvun puolivälistä vuoteen 1848, tosin välillä keskeytyksin. Vuonna 1843 ne julistivat unkarin kielen lainsäädännön, hallinnon ja opetuksen viralliseksi kieleksi. Keväällä 1848 kuningas Ferdinand V allekirjoitti Primasin palatsissa lait, joihin kuului maaorjuuden lakkauttaminen. Se oli viimeinen Pressburgissa kokoontunut valtiopäivä, ja sen jälkeen päivät siirtyivät Pestiin. Samassa palatsissa, peilisalissa, oli allekirjoitettu vuonna 1805 Pressburgin rauha. Isoisän lähtövuonna 1873 kaupunkiin pääsi jo junalla sekä Wieniin että Pestiin.',
           tiedosto: 'Palacio primacial, Bratislava, Eslovaquia, 2020-02-01, DD 30.jpg',
           lyhyt: 'Primasin palatsi, jossa kuningas allekirjoitti vuoden 1848 lait.',
           selite: 'Primasin palatsi valmistui 1778–1781, ja sen peilisalissa solmittiin Pressburgin rauha 1805.',
@@ -141122,7 +141122,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Kaupunki kolmella nimellä',
-          teksti: 'Isoisän matkavuonna 1873 kaupunki oli virallisesti Pozsony, koska se kuului Unkarin kuningaskuntaan. Saksankielinen Pressburg oli silti tuttu nimi. Slovakiksi se oli Prešporok. Nimi Pozsony mainitaan lähteen mukaan ensimmäisen kerran Pannonhalman luostarin perustamiskirjassa noin vuodelta 1002. Nykyisen nimen Bratislava katsotaan lähteen mukaan syntyneen, kun tutkija Šafárik tulkitsi vanhan lähteen nimen Braslav muotoon Bratislav. Nimi tuli viralliseksi maaliskuussa 1919. Vuoden 1910 väestöstä 42 prosenttia puhui saksaa, 41 unkaria ja 15 slovakkia, ja monet osasivat kahta tai kolmea kieltä.',
+          teksti: 'Isoisän lähtövuonna 1873 kaupunki oli virallisesti Pozsony, koska se kuului Unkarin kuningaskuntaan. Saksankielinen Pressburg oli silti tuttu nimi. Slovakiksi se oli Prešporok. Nimi Pozsony mainitaan lähteen mukaan ensimmäisen kerran Pannonhalman luostarin perustamiskirjassa noin vuodelta 1002. Nykyisen nimen Bratislava katsotaan lähteen mukaan syntyneen, kun tutkija Šafárik tulkitsi vanhan lähteen nimen Braslav muotoon Bratislav. Nimi tuli viralliseksi maaliskuussa 1919. Vuoden 1910 väestöstä 42 prosenttia puhui saksaa, 41 unkaria ja 15 slovakkia, ja monet osasivat kahta tai kolmea kieltä.',
           tiedosto: 'Pozsony.jpg',
           lyhyt: 'Pozsony eli Pressburg, Unkarin kuningaskunnan kaupunki Tonavan rannalla 1800-luvulla.',
           selite: 'Pozsony oli kaupungin virallinen nimi Unkarin kuningaskunnan aikana, ja saksaksi sitä sanottiin Pressburgiksi.',
@@ -141131,7 +141131,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Rautatie tuli siltaa aiemmin',
-          teksti: 'Bratislavan teollistuminen alkoi lähteen mukaan 1830-luvulla, kun Tonavalla alkoi säännöllinen höyrylaivaliikenne. Vuonna 1840 Pressburgista Svätý Juriin avattiin Unkarin kuningaskunnan hevosrautatie, ja höyryveturirata Wieniin valmistui 1840-luvun lopulla sekä Pestiin 1850-luvun alussa. Pysyvää siltaa Tonavan yli ei silti ollut: Starý most rakennettiin vasta 1891. Isoisän matkavuonna 1873 junalla oli voinut matkustaa jo yli kaksikymmentä vuotta. 1870-luvulla perustettiin kemiantehdas, josta tuli nykyinen Istrochem.',
+          teksti: 'Bratislavan teollistuminen alkoi lähteen mukaan 1830-luvulla, kun Tonavalla alkoi säännöllinen höyrylaivaliikenne. Vuonna 1840 Pressburgista Svätý Juriin avattiin Unkarin kuningaskunnan hevosrautatie, ja höyryveturirata Wieniin valmistui 1840-luvun lopulla sekä Pestiin 1850-luvun alussa. Pysyvää siltaa Tonavan yli ei silti ollut: Starý most rakennettiin vasta 1891. Isoisän lähtövuonna 1873 junalla oli voinut matkustaa jo yli kaksikymmentä vuotta. 1870-luvulla perustettiin kemiantehdas, josta tuli nykyinen Istrochem.',
           tiedosto: 'Bratislava Stary Most R03.jpg',
           lyhyt: 'Starý most Tonavan yli, jonka ensimmäinen pysyvä silta valmistui 1891.',
           selite: 'Kuvassa on Starý most; kaupungin ensimmäinen pysyvä Tonavan silta valmistui 1891, vaikka junat Wieniin ja Pestiin kulkivat jo 1840- ja 1850-luvun taitteessa.',
@@ -141314,7 +141314,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Chișinău',
-      johdanto: 'Chișinău kasvoi lähteen ääreen rakennetusta luostarikylästä Bessarabian keskukseksi. Isoisän matkavuonna 1873 se oli Venäjän keisarikunnan kaupunki, jonka keskuspuisto oli perustettu jo 1800-luvun alussa.',
+      johdanto: 'Chișinău kasvoi lähteen ääreen rakennetusta luostarikylästä Bessarabian keskukseksi. Isoisän lähtövuonna 1873 se oli Venäjän keisarikunnan kaupunki, jonka keskuspuisto oli perustettu jo 1800-luvun alussa.',
       kansikuvat: [
         {
           tiedosto: 'Arcul de Triumf din Chișinău și clădirea Guvernului 01 - February - 2019 17.16.24 55.jpg',
@@ -141356,7 +141356,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Rautatie tulee',
-          teksti: 'Isoisän matkavuonna 1873 kaupunki oli jo saanut rautatien. Yhteys Tiraspoliin avattiin elokuussa 1871, ja 1870-luvun puolivälissä rata ulottui Unghenin kautta Romaniaan. Romanian-yhteys rakennettiin valmistautumaan Venäjän–Turkin sotaan 1877–1878, ja kaupunki oli hyökkäyksen pääkokoontumisalue. Pormestari Carol Schmidt johti kaupunkia 1800-luvun lopulta 1900-luvun alkuun, ja häntä muistetaan kaupungin uudistajana. Kaupungin asukasluku oli noin 92 000 vuonna 1862 ja 108 483 vuonna 1897. Kaupungintalo valmistui vasta noin 1901.',
+          teksti: 'Isoisän lähtövuonna 1873 kaupunki oli jo saanut rautatien. Yhteys Tiraspoliin avattiin elokuussa 1871, ja 1870-luvun puolivälissä rata ulottui Unghenin kautta Romaniaan. Romanian-yhteys rakennettiin valmistautumaan Venäjän–Turkin sotaan 1877–1878, ja kaupunki oli hyökkäyksen pääkokoontumisalue. Pormestari Carol Schmidt johti kaupunkia 1800-luvun lopulta 1900-luvun alkuun, ja häntä muistetaan kaupungin uudistajana. Kaupungin asukasluku oli noin 92 000 vuonna 1862 ja 108 483 vuonna 1897. Kaupungintalo valmistui vasta noin 1901.',
           tiedosto: 'Chisinau Railstation 2.JPG',
           lyhyt: 'Keskusrautatieasemalla on kansainvälinen pääte.',
           selite: 'Ensimmäinen rata kaupungista avattiin vuonna 1871, ja yhteys Romaniaan valmistui 1870-luvun puolivälissä.',
@@ -141548,7 +141548,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Minsk',
-      johdanto: 'Minsk on Valko-Venäjän pääkaupunki, ja sen ensimmäinen maininta on vuodelta 1067. Isoisän matkavuonna 1873 se oli vilkas kuvernementtikaupunki rautateiden risteyksessä.',
+      johdanto: 'Minsk on Valko-Venäjän pääkaupunki, ja sen ensimmäinen maininta on vuodelta 1067. Isoisän lähtövuonna 1873 se oli vilkas kuvernementtikaupunki rautateiden risteyksessä.',
       kansikuvat: [
         {
           tiedosto: 'Holy Spirit Cathedral in Minsk.jpg',
@@ -141569,7 +141569,7 @@ export const KULTTUURI_KATEGORIAT = {
       nostot: [
         {
           otsikko: 'Rautatie risteää',
-          teksti: 'Isoisän matkavuonna 1873 Minskistä oli tulossa ratasolmu. Moskova–Brest-rata kulki kaupungin kautta jo vuodesta 1871, ja tammikuussa 1873 avattiin uuden Libava–Romny-radan Vilnan ja Minskin välinen osa; rata Itämeren rannalla sijaitsevasta Libavasta eli nykyisestä Liepājasta Romnyyn valmistui kokonaan 1874. Radat risteävät yhä Minsk-Pasažyrskin asemalla, joka rakennettiin 1873 nimellä Vilenski Vazkal, Vilnan asema. Aseman ensimmäinen rakennus oli puuta, ja se purettiin 1890 ja korvattiin kivirakennuksella. Sodassa asema tuhoutui kokonaan, mutta se rakennettiin uudelleen 1945–46, ja nykyinen rakennus rakennettiin 1991–2002. Lähteen mukaan Minsk on maan suurin liikennesolmu. Vuoteen 1900 mennessä kaupungissa oli 58 tehdasta.',
+          teksti: 'Isoisän lähtövuonna 1873 Minskistä oli tulossa ratasolmu. Moskova–Brest-rata kulki kaupungin kautta jo vuodesta 1871, ja tammikuussa 1873 avattiin uuden Libava–Romny-radan Vilnan ja Minskin välinen osa; rata Itämeren rannalla sijaitsevasta Libavasta eli nykyisestä Liepājasta Romnyyn valmistui kokonaan 1874. Radat risteävät yhä Minsk-Pasažyrskin asemalla, joka rakennettiin 1873 nimellä Vilenski Vazkal, Vilnan asema. Aseman ensimmäinen rakennus oli puuta, ja se purettiin 1890 ja korvattiin kivirakennuksella. Sodassa asema tuhoutui kokonaan, mutta se rakennettiin uudelleen 1945–46, ja nykyinen rakennus rakennettiin 1991–2002. Lähteen mukaan Minsk on maan suurin liikennesolmu. Vuoteen 1900 mennessä kaupungissa oli 58 tehdasta.',
           tiedosto: 'Minsk railroad station 2.jpg',
           selite: 'Nykyinen Minsk-Pasažyrskin asemarakennus valmistui 2002; ensimmäinen asemarakennus on vuodelta 1873.',
           lahde: 'Redline, Wikimedia Commons (PD)',
@@ -141719,7 +141719,7 @@ export const KULTTUURI_KATEGORIAT = {
       nostot: [
         {
           otsikko: 'Kirjasto, lehti ja teatteri 1800-luvulla',
-          teksti: 'Minskin ensimmäinen julkinen kirjasto avattiin lähteen mukaan 1836, ja vuotta myöhemmin, 1837, kaupunki sai palokunnan. Ensimmäinen paikallinen sanomalehti, Minskije gubernskije vedomosti, ilmestyi 1838, ja ensimmäinen teatteri perustettiin 1844. Alle kymmenessä vuodessa kaupunkiin syntyi siis kirjastojen, lehtien ja näyttämötaiteen perusta, ja pääkadut ja aukiot oli päällystetty kivellä samalla vuosikymmenellä. Isoisän matkavuonna 1873 nämä laitokset oli jo perustettu. Nykyään Minskissä on lähteen mukaan 11 teatteria ja 16 museota sekä yli sata kirjastoa.',
+          teksti: 'Minskin ensimmäinen julkinen kirjasto avattiin lähteen mukaan 1836, ja vuotta myöhemmin, 1837, kaupunki sai palokunnan. Ensimmäinen paikallinen sanomalehti, Minskije gubernskije vedomosti, ilmestyi 1838, ja ensimmäinen teatteri perustettiin 1844. Alle kymmenessä vuodessa kaupunkiin syntyi siis kirjastojen, lehtien ja näyttämötaiteen perusta, ja pääkadut ja aukiot oli päällystetty kivellä samalla vuosikymmenellä. Isoisän lähtövuonna 1873 nämä laitokset oli jo perustettu. Nykyään Minskissä on lähteen mukaan 11 teatteria ja 16 museota sekä yli sata kirjastoa.',
           tiedosto: 'Mienskaja ratuša. Менская ратуша (H. Hierasimovič, 1839).jpg',
           selite: 'Minskin raatihuone oli keskustassa jo 1800-luvulla, kun kaupunkiin avattiin ensimmäinen kirjasto.',
           lahde: 'H. Herasimovič, Wikimedia Commons (PD)',
@@ -141753,7 +141753,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Podgorica',
-      johdanto: 'Podgorica kasvoi kukkulan juurelle kahden joen yhtymäkohtaan, ja isoisän matkavuonna 1873 se oli vielä ottomaanien kaupunki Ribnican rannalla. Vanhasta kaupungista on jäljellä Stara Varoš kellotorneineen, moskeijoineen ja kapeine katuineen, sillä suuri osa kaupungista tuhoutui sodassa ja rakennettiin uudelleen.',
+      johdanto: 'Podgorica kasvoi kukkulan juurelle kahden joen yhtymäkohtaan, ja isoisän lähtövuonna 1873 se oli vielä ottomaanien kaupunki Ribnican rannalla. Vanhasta kaupungista on jäljellä Stara Varoš kellotorneineen, moskeijoineen ja kapeine katuineen, sillä suuri osa kaupungista tuhoutui sodassa ja rakennettiin uudelleen.',
       kansikuvat: [
         {
           tiedosto: 'Podgorica, panorama.jpg',
@@ -141960,7 +141960,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Skopje',
-      johdanto: 'Isoisän matkavuonna 1873 Skopje oli ottomaanien Üsküb, kivisiltojen ja basaarien kaupunki, jonka asemarata oli juuri valmistunut. Kaupungin juuret ulottuvat roomalaiseen Scupiin, ja Vardarin laaksossa on koettu monta maanjäristystä: 518, 1555 ja 1963.',
+      johdanto: 'Isoisän lähtövuonna 1873 Skopje oli ottomaanien Üsküb, kivisiltojen ja basaarien kaupunki, jonka asemarata oli juuri valmistunut. Kaupungin juuret ulottuvat roomalaiseen Scupiin, ja Vardarin laaksossa on koettu monta maanjäristystä: 518, 1555 ja 1963.',
       kansikuvat: [
         {
           tiedosto: 'Skopje view from Kale 3.jpg',
@@ -142000,7 +142000,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Üsküb ja rautatie 1873',
-          teksti: 'Isoisän matkavuonna 1873 Skopje oli ottomaanien Üsküb, ja samana vuonna valmistui Skopje–Salonika-rautatie. Asema rakennettiin Vardarin eteläpuolelle, ja rata toi lähteiden mukaan lisää matkustajia. 1800-luvun alkupuolella Bitola ja Štip olivat Skopjea suurempia, mutta vuosisadan puolivälin jälkeen kaupunki alkoi toipua. 1800-luvun lopulla Skopjesta tuli Kosovon vilayetin pääkaupunki. Vuosisadan vaihteessa Skopjen kaupungissa oli noin 30 000 asukasta. 1900-luvun alussa talouden perustana olivat värjäys, kankaankudonta, nahkurintyö, rautatyö sekä viini- ja jauhotuotanto.',
+          teksti: 'Isoisän lähtövuonna 1873 Skopje oli ottomaanien Üsküb, ja samana vuonna valmistui Skopje–Salonika-rautatie. Asema rakennettiin Vardarin eteläpuolelle, ja rata toi lähteiden mukaan lisää matkustajia. 1800-luvun alkupuolella Bitola ja Štip olivat Skopjea suurempia, mutta vuosisadan puolivälin jälkeen kaupunki alkoi toipua. 1800-luvun lopulla Skopjesta tuli Kosovon vilayetin pääkaupunki. Vuosisadan vaihteessa Skopjen kaupungissa oli noin 30 000 asukasta. 1900-luvun alussa talouden perustana olivat värjäys, kankaankudonta, nahkurintyö, rautatyö sekä viini- ja jauhotuotanto.',
           tiedosto: 'Skopje Isak Bey Turbe Aladja Mosque 1917.JPG',
           lyhyt: 'Ishak Beyn moskeija eli Aladža rakennettiin 1438 Vanhan basaarin pohjoisosaan.',
           selite: 'Ishak Beyn moskeija eli Aladža rakennettiin 1438 Vanhan basaarin pohjoisosaan.',
@@ -142172,7 +142172,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Tirana',
-      johdanto: 'Isoisän matkavuonna 1873 Tirana oli ottomaanien aikainen basaarikaupunki, jossa Et\'hem Beyn moskeija ja kellotorni jo kohosivat. Pääkaupungiksi se julistettiin väliaikaisesti vasta 1920 ja pysyvästi 1925, ja nykyisen keskustansa se sai 1900-luvun suunnitelmista.',
+      johdanto: 'Isoisän lähtövuonna 1873 Tirana oli ottomaanien aikainen basaarikaupunki, jossa Et\'hem Beyn moskeija ja kellotorni jo kohosivat. Pääkaupungiksi se julistettiin väliaikaisesti vasta 1920 ja pysyvästi 1925, ja nykyisen keskustansa se sai 1900-luvun suunnitelmista.',
       kansikuvat: [
         {
           tiedosto: 'Tirana from South.jpg',
@@ -142406,7 +142406,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Zagreb',
-      johdanto: 'Zagreb on Kroatian pääkaupunki, joka kasvoi kahdesta kukkulasta ja jonka nykyinen ilme syntyi vuoden 1880 maanjäristyksen jälkeen. Isoisän matkavuonna 1873 kaupunki oli vielä entisellään: raitiotietä ja tuomiokirkon kaksoistorneja ei ollut, mutta rautatie ja Ban Jelačićin patsas jo olivat.',
+      johdanto: 'Zagreb on Kroatian pääkaupunki, joka kasvoi kahdesta kukkulasta ja jonka nykyinen ilme syntyi vuoden 1880 maanjäristyksen jälkeen. Isoisän lähtövuonna 1873 kaupunki oli vielä entisellään: raitiotietä ja tuomiokirkon kaksoistorneja ei ollut, mutta rautatie ja Ban Jelačićin patsas jo olivat.',
       kansikuvat: [
         {
           tiedosto: 'Zagreb, Panorama 002.jpg',
@@ -142439,7 +142439,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Tykki, joka ampuu keskipäivällä',
-          teksti: 'Lotrščakin torni rakennettiin osana Gradecin muureja, jotka valmistuivat 1260-luvulla, puolustamaan eteläistä Dverce-porttia. Nimi tulee latinan sanoista campana latrunculorum, varkaiden kello: kello soi merkiksi porttien sulkemisesta. Dverce-portti purettiin 1812 kävelykadun tieltä, ja 1857 romanttisessa restauroinnissa torniin lisättiin kaksi kerrosta. Keskipäivän tykki ammuttiin ensimmäisen kerran 1.1.1877, joten isoisän matkavuonna 1873 sitä ei vielä ollut. Laukaukset keskeytyivät ensimmäisen maailmansodan ajaksi ja jatkuivat 1927.',
+          teksti: 'Lotrščakin torni rakennettiin osana Gradecin muureja, jotka valmistuivat 1260-luvulla, puolustamaan eteläistä Dverce-porttia. Nimi tulee latinan sanoista campana latrunculorum, varkaiden kello: kello soi merkiksi porttien sulkemisesta. Dverce-portti purettiin 1812 kävelykadun tieltä, ja 1857 romanttisessa restauroinnissa torniin lisättiin kaksi kerrosta. Keskipäivän tykki ammuttiin ensimmäisen kerran 1.1.1877, joten isoisän lähtövuonna 1873 sitä ei vielä ollut. Laukaukset keskeytyivät ensimmäisen maailmansodan ajaksi ja jatkuivat 1927.',
           tiedosto: 'Lotrščak Tower, Zagreb.jpg',
           lyhyt: 'Lotrščakin torni on osa Gradecin muureja ja Zagrebin keskipäivän tykin koti.',
           selite: 'Lotrščakin torni rakennettiin Gradecin eteläisen portin puolustukseksi, ja nykyisin siellä on näköalatasanne.',
@@ -142596,7 +142596,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Alaston kaivo muurin sisässä',
-          teksti: 'Ivan Meštrović teki Elämän kaivon (Zdenac života) 1905, ja se asennettiin kansallisteatterin eteen Kroatian tasavallan aukiolle 1912. Kaivo sijoitettiin muurien ympäröimään syvennykseen, jotta alastomat vartalot eivät lähteen mukaan herättäisi konservatiivisessa Zagrebissa hämmästystä ja arvostelua. Teatterin keltaisen rakennuksen suunnittelivat Fellner ja Helmer, ja se avattiin 1895 keisari Franz Joseph I:n läsnä ollessa. Isoisän matkavuonna 1873 rakennusta ei vielä ollut.',
+          teksti: 'Ivan Meštrović teki Elämän kaivon (Zdenac života) 1905, ja se asennettiin kansallisteatterin eteen Kroatian tasavallan aukiolle 1912. Kaivo sijoitettiin muurien ympäröimään syvennykseen, jotta alastomat vartalot eivät lähteen mukaan herättäisi konservatiivisessa Zagrebissa hämmästystä ja arvostelua. Teatterin keltaisen rakennuksen suunnittelivat Fellner ja Helmer, ja se avattiin 1895 keisari Franz Joseph I:n läsnä ollessa. Isoisän lähtövuonna 1873 rakennusta ei vielä ollut.',
           tiedosto: 'Croatian National Theater, Zagreb 01.jpg',
           lyhyt: 'Kroatian kansallisteatterin keltainen talo avattiin 1895.',
           selite: 'Rakennuksen suunnittelivat Fellner ja Helmer, ja sen edustalla on Ivan Meštrovićin Elämän kaivo.',
@@ -142887,7 +142887,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Pääkaupunki, jota ei nimetty',
-          teksti: 'Liittokokouksen edustajien enemmistö valitsi 28.11.1848 Bernin Sveitsin hallituksen kotipaikaksi Zürichin ja Luzernin edelle. Lähteen mukaan syinä olivat se, ettei valta keskittyisi talousvoimalle Zürichille, että katolinen ja konservatiivinen Luzern oli ollut Sonderbundissa ja että Bern sijaitsi keskeisemmin ja lähempänä ranskankielisiä kantoneja. Perustuslaki ei silti nimeä Berniä virallisesti pääkaupungiksi. Ensimmäinen liittopalatsi, nykyinen Bundeshaus West, rakennettiin 1852–1857 kaupungin kustannuksella. Isoisän matkavuonna 1873 se oli vasta kuusitoista vuotta vanha.',
+          teksti: 'Liittokokouksen edustajien enemmistö valitsi 28.11.1848 Bernin Sveitsin hallituksen kotipaikaksi Zürichin ja Luzernin edelle. Lähteen mukaan syinä olivat se, ettei valta keskittyisi talousvoimalle Zürichille, että katolinen ja konservatiivinen Luzern oli ollut Sonderbundissa ja että Bern sijaitsi keskeisemmin ja lähempänä ranskankielisiä kantoneja. Perustuslaki ei silti nimeä Berniä virallisesti pääkaupungiksi. Ensimmäinen liittopalatsi, nykyinen Bundeshaus West, rakennettiin 1852–1857 kaupungin kustannuksella. Isoisän lähtövuonna 1873 se oli vasta kuusitoista vuotta vanha.',
           tiedosto: 'Bern, Federal Palace, 1857.jpg',
           lyhyt: 'Ensimmäinen liittopalatsi valmistui 1857 kaupungin kustannuksella.',
           selite: 'Ensimmäinen liittopalatsi, nykyinen Bundeshaus West, rakennettiin 1852–1857 kaupungin kustannuksella.',
@@ -143121,7 +143121,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Kaksi kaupunkia pois, vero pois',
-          teksti: 'Menton ja Roquebrune ostettiin Grimaldien haltuun 1346 ja 1355, ja ne kasvattivat ruhtinaskunnan alueen moninkertaiseksi. Kaupunkien asukkaat kyllästyivät verotukseen ja julistautuivat vapaiksi kaupungeiksi 1848. Charles III luopui vaatimuksesta, ja Ranska maksoi hänelle neljä miljoonaa frangia. Ranskan ja Monacon sopimus 1861 vahvisti Monacon suvereniteetin, mutta ruhtinaskunnasta jäi jäljelle vain pieni osa entisestä alueesta. Isoisän matkavuonna 1873 Monaco oli siis jo menettänyt nämä kaupungit. Vuodesta 1869 asukkailta ei ole kerätty tuloveroa, ja Monacosta tuli rikkaiden suosima paikka.',
+          teksti: 'Menton ja Roquebrune ostettiin Grimaldien haltuun 1346 ja 1355, ja ne kasvattivat ruhtinaskunnan alueen moninkertaiseksi. Kaupunkien asukkaat kyllästyivät verotukseen ja julistautuivat vapaiksi kaupungeiksi 1848. Charles III luopui vaatimuksesta, ja Ranska maksoi hänelle neljä miljoonaa frangia. Ranskan ja Monacon sopimus 1861 vahvisti Monacon suvereniteetin, mutta ruhtinaskunnasta jäi jäljelle vain pieni osa entisestä alueesta. Isoisän lähtövuonna 1873 Monaco oli siis jo menettänyt nämä kaupungit. Vuodesta 1869 asukkailta ei ole kerätty tuloveroa, ja Monacosta tuli rikkaiden suosima paikka.',
           tiedosto: 'Plan de Menton - btv1b53061965j.jpg',
           lyhyt: 'Menton kuului Monacon ruhtinaille 1300-luvulta, kunnes Monaco luopui siitä 1861.',
           selite: 'Menton on Ranskan Rivieran kaupunki, jonka Monacon ruhtinaat hankkivat 1300-luvulla ja jonka he menettivät 1800-luvun puolivälissä.',
@@ -143325,7 +143325,7 @@ export const KULTTUURI_KATEGORIAT = {
       nostot: [
         {
           otsikko: 'Kupu kuuman veden säiliöiden päällä',
-          teksti: 'Perlan on luonnontieteellinen museo Öskjuhlíð-kukkulan laella, ja sen lasikupu lepää kuuden kaukolämpöveden säiliön päällä. Kukkulalle rakennettiin ensimmäinen kuuman veden säiliö 1939 ja seuraavien kahden vuosikymmenen aikana viisi lisäsäiliötä. Säiliöt purettiin ja rakennettiin uudelleen 1980-luvun lopulla, ja rakennus avattiin yleisölle 21.6.1991. Osa säiliöistä on yhä kuuman veden käytössä, yhdessä on jääluola, joka on 100 metriä pitkä ja tehty useista sadoista tonneista jäätä, lunta ja tuhkaa, ja yksi on muutettu planetaarioksi. Isoisän matkavuonna 1873 kukkulalla ei vielä ollut säiliöitä.',
+          teksti: 'Perlan on luonnontieteellinen museo Öskjuhlíð-kukkulan laella, ja sen lasikupu lepää kuuden kaukolämpöveden säiliön päällä. Kukkulalle rakennettiin ensimmäinen kuuman veden säiliö 1939 ja seuraavien kahden vuosikymmenen aikana viisi lisäsäiliötä. Säiliöt purettiin ja rakennettiin uudelleen 1980-luvun lopulla, ja rakennus avattiin yleisölle 21.6.1991. Osa säiliöistä on yhä kuuman veden käytössä, yhdessä on jääluola, joka on 100 metriä pitkä ja tehty useista sadoista tonneista jäätä, lunta ja tuhkaa, ja yksi on muutettu planetaarioksi. Isoisän lähtövuonna 1873 kukkulalla ei vielä ollut säiliöitä.',
           tiedosto: '20190623 Perlan 8841 (48469867211).jpg',
           lyhyt: 'Perlan on luonnontieteellinen museo Öskjuhlíð-kukkulalla.',
           selite: 'Museon säiliöt rakennettiin alun perin kuuman veden varastoiksi, ja museo avattiin yleisölle 21.6.1991.',
@@ -143352,7 +143352,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Norjassa valmistettu talo ja ensimmäinen radioyhteys',
-          teksti: 'Höfði on vuonna 1909 pystytetty talo, joka tunnetaan Reaganin ja Gorbatšovin kokouksen paikkana 1986. Talo valmistettiin osina Norjassa, kuljetettiin Islantiin ja pystytettiin Ranskan konsulille Jean-Paul Brillouinille, ja lähteen mukaan siinä näkyy jugendin vaikutus. Paikalla tehtiin 26.6.1905 Islannin ensimmäinen radioyhteys ulkomaille. Aloitteen teki runoilija ja liikemies Einar Benediktsson, joka asui talossa myöhemmin 1910-luvulla. Isoisän matkavuonna 1873 sekä talo että antenni olivat vielä tulevaisuutta.',
+          teksti: 'Höfði on vuonna 1909 pystytetty talo, joka tunnetaan Reaganin ja Gorbatšovin kokouksen paikkana 1986. Talo valmistettiin osina Norjassa, kuljetettiin Islantiin ja pystytettiin Ranskan konsulille Jean-Paul Brillouinille, ja lähteen mukaan siinä näkyy jugendin vaikutus. Paikalla tehtiin 26.6.1905 Islannin ensimmäinen radioyhteys ulkomaille. Aloitteen teki runoilija ja liikemies Einar Benediktsson, joka asui talossa myöhemmin 1910-luvulla. Isoisän lähtövuonna 1873 sekä talo että antenni olivat vielä tulevaisuutta.',
           tiedosto: 'Höfði mvp.jpg',
           lyhyt: 'Höfði on vuonna 1909 pystytetty talo Reykjavíkissa.',
           selite: 'Talo oli 1930-luvun lopulta 1950-luvun alkuun Britannian lähetystön käytössä, ja kaupunki osti sen 1958.',
@@ -143768,7 +143768,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Ostos, josta ruhtinaskunta syntyi',
-          teksti: 'Liechtensteinin suku halusi paikan keisarikunnan valtiopäivillä, mutta sillä ei ollut maata suoraan keisarin alaisuudessa. Siksi se osti Schellenbergin herruuden 1699 ja Vaduzin kreivikunnan 1712 Hohenemsin suvulta. Vaduzin kreivikunta oli muodostettu jo 1342 Werdenbergin kreivikunnan osana, ja markkinaoikeudet kylälle oli antanut keisari Rudolf II 1592. Ruhtinaat eivät asuneet ostetulla maalla: lähteen mukaan suvereenin ruhtinaan ensimmäinen vierailu oli vasta 1842. Isoisän matkavuonna 1873 ruhtinas asui siis yhä muualla, ja vakituinen asuinpaikka siirtyi Vaduzin linnaan vasta 1938.',
+          teksti: 'Liechtensteinin suku halusi paikan keisarikunnan valtiopäivillä, mutta sillä ei ollut maata suoraan keisarin alaisuudessa. Siksi se osti Schellenbergin herruuden 1699 ja Vaduzin kreivikunnan 1712 Hohenemsin suvulta. Vaduzin kreivikunta oli muodostettu jo 1342 Werdenbergin kreivikunnan osana, ja markkinaoikeudet kylälle oli antanut keisari Rudolf II 1592. Ruhtinaat eivät asuneet ostetulla maalla: lähteen mukaan suvereenin ruhtinaan ensimmäinen vierailu oli vasta 1842. Isoisän lähtövuonna 1873 ruhtinas asui siis yhä muualla, ja vakituinen asuinpaikka siirtyi Vaduzin linnaan vasta 1938.',
           tiedosto: 'Anton Florian v Liechtenstein.jpg',
           lyhyt: 'Ruhtinas Anton Florian von Liechtenstein, jonka kunniaksi Kaarle VI vahvisti ruhtinaskunnan nimen.',
           selite: 'Ruhtinaskunta sai nimensä Liechtensteinin suvulta, ei kaupungilta, ja siitä tuli keisarikunnan suvereeni jäsen 1719.',
@@ -143943,7 +143943,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Perustuslaki 1862 ja ensimmäiset maapäivät',
-          teksti: 'Vuoden 1862 perustuslain valmisteli pääosin Karl Schädler, ja se vahvistettiin 26.9.1862. Se oli pitkälti Vorarlbergin perustuslain mallinen ja loi kansalaisvapaudet sekä ensimmäistä kertaa maapäivät eli Landtagin. Taustalla olivat 1848–1849 vallankumoukset: kansankomitea asetti 1848 kolmihenkisen johtokunnan ja perustuslakineuvosto perustettiin samana vuonna, mutta ruhtinas Aloys II palautti yksinvallan 1852. Kunnallislaki 1864 antoi Vaduzille pormestarin ja kunnanvaltuuston. Isoisän matkavuonna 1873 maa oli siis vasta opetellut uutta järjestystä.',
+          teksti: 'Vuoden 1862 perustuslain valmisteli pääosin Karl Schädler, ja se vahvistettiin 26.9.1862. Se oli pitkälti Vorarlbergin perustuslain mallinen ja loi kansalaisvapaudet sekä ensimmäistä kertaa maapäivät eli Landtagin. Taustalla olivat 1848–1849 vallankumoukset: kansankomitea asetti 1848 kolmihenkisen johtokunnan ja perustuslakineuvosto perustettiin samana vuonna, mutta ruhtinas Aloys II palautti yksinvallan 1852. Kunnallislaki 1864 antoi Vaduzille pormestarin ja kunnanvaltuuston. Isoisän lähtövuonna 1873 maa oli siis vasta opetellut uutta järjestystä.',
           tiedosto: 'Landtag of Liechtenstein 1931.jpg',
           lyhyt: 'Maapäivät eli Landtag perustettiin ensimmäisen kerran vuoden 1862 perustuslailla.',
           selite: 'Maapäivät eli Landtag on Liechtensteinin parlamentti, ja kuva on vuodelta 1931.',
@@ -143962,7 +143962,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Abu Dhabi',
-      johdanto: 'Abu Dhabi on saarikaupunki Persianlahdella, ja sen nimen selitetään tarkoittavan gasellin isää. Isoisän matkavuonna 1873 rannikolla oli asutus linnakkeineen ja helmenpyynti oli keskeinen elinkeino; moskeijat, sillat ja museot tulivat vasta myöhemmin.',
+      johdanto: 'Abu Dhabi on saarikaupunki Persianlahdella, ja sen nimen selitetään tarkoittavan gasellin isää. Isoisän lähtövuonna 1873 rannikolla oli asutus linnakkeineen ja helmenpyynti oli keskeinen elinkeino; moskeijat, sillat ja museot tulivat vasta myöhemmin.',
       kansikuvat: [
         {
           tiedosto: 'Skyline of Abu Dhabi at sunset.jpg',
@@ -144160,7 +144160,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Amman',
-      johdanto: 'Amman on rakentunut kukkuloille, joilla on asuttu jo noin 9 000 vuotta sitten, mutta jotka olivat isoisän matkavuonna 1873 autioina. Vanha kaupunki on kasvanut linnavuoren, roomalaisen teatterin ja katetun puron ympärille.',
+      johdanto: 'Amman on rakentunut kukkuloille, joilla on asuttu jo noin 9 000 vuotta sitten, mutta jotka olivat isoisän lähtövuonna 1873 autioina. Vanha kaupunki on kasvanut linnavuoren, roomalaisen teatterin ja katetun puron ympärille.',
       kansikuvat: [
         {
           tiedosto: 'Amman citadel 4.jpg',
@@ -144341,7 +144341,7 @@ export const KULTTUURI_KATEGORIAT = {
       nostot: [
         {
           otsikko: 'Autio rinne',
-          teksti: 'Keskiajalla Ammanin asema nousi hetkeksi: mamelukkikaudella Balqan piirin pääkaupunki siirrettiin Ammaniin, ja emiiri Sirghitmish osti kaupungin, siirsi sinne tuomioistuimet, hallinnon ja torit sekä rahoitti rakennustöitä. Hänen kuolemansa jälkeen kaupunki ja sen maat vaihtoivat omistajaa, ja tuotto väheni. Myöhäiskeskiajalta 1870-luvun loppuun Amman oli lähteen mukaan hylätty paikka, jossa asuivat kausiluontoisesti viljelijät ja beduiinit. Ottomaanien valtakunta liitti seudun itseensä 1500-luvun alussa, ja Transjordanian poliittisena keskuksena toimi pitkälti al-Salt. Isoisän matkavuonna 1873 Amman oli tällainen rauniopaikka.',
+          teksti: 'Keskiajalla Ammanin asema nousi hetkeksi: mamelukkikaudella Balqan piirin pääkaupunki siirrettiin Ammaniin, ja emiiri Sirghitmish osti kaupungin, siirsi sinne tuomioistuimet, hallinnon ja torit sekä rahoitti rakennustöitä. Hänen kuolemansa jälkeen kaupunki ja sen maat vaihtoivat omistajaa, ja tuotto väheni. Myöhäiskeskiajalta 1870-luvun loppuun Amman oli lähteen mukaan hylätty paikka, jossa asuivat kausiluontoisesti viljelijät ja beduiinit. Ottomaanien valtakunta liitti seudun itseensä 1500-luvun alussa, ja Transjordanian poliittisena keskuksena toimi pitkälti al-Salt. Isoisän lähtövuonna 1873 Amman oli tällainen rauniopaikka.',
           tiedosto: 'Amman Citadel 140.JPG',
           lyhyt: 'Linnavuoren Ayyubid-vartiotorni on peräisin keskiajalta.',
           selite: 'Ayyubid-vartiotorni on keskiajalta, ja sen eteläjulkisivussa on käytetty Suuren temppelin pylväsosia.',
@@ -144604,7 +144604,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Beirut',
-      johdanto: 'Beirut on kaivojen kaupunki: nimi tulee foinikian sanasta, joka tarkoittaa kaivoja, ja kaupunki on ollut asuttu yli viisi tuhatta vuotta. Isoisän matkavuonna 1873 Beirut oli kasvava satamakaupunki, ja 1800-luvun jälkipuoliskolla sieltä vietiin silkkiä Eurooppaan, ja kukkulalla opetti jo koulu, josta tuli myöhemmin yliopisto.',
+      johdanto: 'Beirut on kaivojen kaupunki: nimi tulee foinikian sanasta, joka tarkoittaa kaivoja, ja kaupunki on ollut asuttu yli viisi tuhatta vuotta. Isoisän lähtövuonna 1873 Beirut oli kasvava satamakaupunki, ja 1800-luvun jälkipuoliskolla sieltä vietiin silkkiä Eurooppaan, ja kukkulalla opetti jo koulu, josta tuli myöhemmin yliopisto.',
       kansikuvat: [
         {
           tiedosto: "Pigeon Rocks at sunset, Beirut, Lebanon.jpg",
@@ -144646,7 +144646,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Silkkiä ja koulu kukkulalla',
-          teksti: 'Isoisän matkavuonna 1873 Beirut oli kasvava satama- ja kauppakaupunki. Egyptin Ibrahim Pashan vallattua Akkon vuonna 1832 kaupunki oli alkanut elpyä, ja 1800-luvun jälkipuoliskolla se solmi tiiviit kauppayhteydet Eurooppaan, erityisesti Ranskaan. Lähteen mukaan eurooppalainen kiinnostus libanonilaiseen silkkiin ja muihin vientituotteisiin muutti Beirutin merkittäväksi satamaksi ja kauppakeskukseksi. Syrian Protestant College oli avattu vuonna 1866, ja sen kampuksen ensimmäiset rakennukset otettiin käyttöön 1870-luvun alussa. Université Saint-Joseph perustettiin 1800-luvun jälkipuoliskolla.',
+          teksti: 'Isoisän lähtövuonna 1873 Beirut oli kasvava satama- ja kauppakaupunki. Egyptin Ibrahim Pashan vallattua Akkon vuonna 1832 kaupunki oli alkanut elpyä, ja 1800-luvun jälkipuoliskolla se solmi tiiviit kauppayhteydet Eurooppaan, erityisesti Ranskaan. Lähteen mukaan eurooppalainen kiinnostus libanonilaiseen silkkiin ja muihin vientituotteisiin muutti Beirutin merkittäväksi satamaksi ja kauppakeskukseksi. Syrian Protestant College oli avattu vuonna 1866, ja sen kampuksen ensimmäiset rakennukset otettiin käyttöön 1870-luvun alussa. Université Saint-Joseph perustettiin 1800-luvun jälkipuoliskolla.',
           tiedosto: 'American University of Beirut - College hall (9691111395).jpg',
           lyhyt: 'American University of Beirutin College Hall.',
           selite: 'College Hall kuuluu American University of Beirutin kampukseen, joka kasvoi Syrian Protestant Collegen pohjalta.',
@@ -144826,7 +144826,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Jerevan',
-      johdanto: 'Isoisän matkavuonna 1873 Jerevan tunnettiin nimellä Erivan ja oli vielä matala savitalojen kaupunki Hrazdanin rotkon äärellä. Nykyinen vaaleanpunertava tuffikaupunki syntyi 1920-luvun suunnitelman pohjalta, mutta kaupungin juuret ovat Erebunin linnoituksessa vuodelta 782 eaa.',
+      johdanto: 'Isoisän lähtövuonna 1873 Jerevan tunnettiin nimellä Erivan ja oli vielä matala savitalojen kaupunki Hrazdanin rotkon äärellä. Nykyinen vaaleanpunertava tuffikaupunki syntyi 1920-luvun suunnitelman pohjalta, mutta kaupungin juuret ovat Erebunin linnoituksessa vuodelta 782 eaa.',
       kansikuvat: [
         {
           tiedosto: 'Yerevan skyline at dawn.jpg',
@@ -144859,7 +144859,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Erivan 1800-luvulla',
-          teksti: 'Isoisän matkavuonna 1873 Jerevan oli Erivanin kuvernementin keskus Venäjän keisarikunnassa, johon kaupunki oli siirtynyt 1827–28. Lähteiden mukaan vanha Erivan oli pieni kaupunki, jossa oli kapeita katuja ja kujia sekä yksikerroksisia savitaloja tasakattoineen. Kaupungin keskusta oli Shahar ja kauppa-alue Ghantar, ja asuinosia olivat muun muassa Kond ja Dzoragyugh. Hrazdanin rotkon rannalla oli ottomaanien 1582–83 rakentama Erivanin linnoitus, jonka venäläiset olivat vallanneet lokakuussa 1827. Muutos alkoi pian: kaupunkiin perustettiin 1870-luvulla ensimmäinen kirjapaino.',
+          teksti: 'Isoisän lähtövuonna 1873 Jerevan oli Erivanin kuvernementin keskus Venäjän keisarikunnassa, johon kaupunki oli siirtynyt 1827–28. Lähteiden mukaan vanha Erivan oli pieni kaupunki, jossa oli kapeita katuja ja kujia sekä yksikerroksisia savitaloja tasakattoineen. Kaupungin keskusta oli Shahar ja kauppa-alue Ghantar, ja asuinosia olivat muun muassa Kond ja Dzoragyugh. Hrazdanin rotkon rannalla oli ottomaanien 1582–83 rakentama Erivanin linnoitus, jonka venäläiset olivat vallanneet lokakuussa 1827. Muutos alkoi pian: kaupunkiin perustettiin 1870-luvulla ensimmäinen kirjapaino.',
           tiedosto: 'Ararat. 6, Bazar d\'Erivan - (mission) G. Bapst ; (photogr.) Bapst ; (photogr. reprod. par) Molteni (pour la conférence donnée par) Bapst - btv1b53101419s.jpg',
           lyhyt: 'Erivanin basaari ranskalaisen Germain Bapstin retkikunnan vedoksessa.',
           selite: 'Vedos on ranskalaisen Germain Bapstin retkikunnan kuvasarjasta ja esittää Erivanin basaaria ennen Tamanianin yleissuunnitelman aikaisia purkuja.',
@@ -145046,7 +145046,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Manama',
-      johdanto: 'Manama on kauppasatama, jonka nimi mainitaan kirjoissa ensi kerran 1300-luvulla. Isoisän matkavuonna 1873 se oli helmenpyynnin ja kaupan satamakaupunki.',
+      johdanto: 'Manama on kauppasatama, jonka nimi mainitaan kirjoissa ensi kerran 1300-luvulla. Isoisän lähtövuonna 1873 se oli helmenpyynnin ja kaupan satamakaupunki.',
       kansikuvat: [
         {
           tiedosto: 'Manama Skyline of West Manama 2.jpg',
@@ -145067,7 +145067,7 @@ export const KULTTUURI_KATEGORIAT = {
       nostot: [
         {
           otsikko: 'Nimi, jonka merkitystä ei tiedetä varmasti',
-          teksti: 'Manaman nimen merkitystä ei tiedetä varmasti. Joidenkin tulkintojen mukaan se tulee arabian sanasta el-Menâme, joka tarkoittaa lepopaikkaa tai unien paikkaa, mutta myös persialainen juuri on mahdollinen, ja selitys on epävarma. Nimi mainitaan kaupunkina ensi kerran käsikirjoituksessa, joka ajoitetaan 1300-luvulle, ja varhaisimpien mainintojen aikaan Bahrain oli Hormuzin kuningaskunnan sivuvaltio. Portugalilaiset valtasivat Bahrainin 1500-luvun alussa. Isoisän matkavuonna 1873 Manama oli helmenpyynnin ja kaupan satamakaupunki, jonka hallitsija oli solminut Britannian kanssa rauhan- ja ystävyyssopimuksen vuonna 1861.',
+          teksti: 'Manaman nimen merkitystä ei tiedetä varmasti. Joidenkin tulkintojen mukaan se tulee arabian sanasta el-Menâme, joka tarkoittaa lepopaikkaa tai unien paikkaa, mutta myös persialainen juuri on mahdollinen, ja selitys on epävarma. Nimi mainitaan kaupunkina ensi kerran käsikirjoituksessa, joka ajoitetaan 1300-luvulle, ja varhaisimpien mainintojen aikaan Bahrain oli Hormuzin kuningaskunnan sivuvaltio. Portugalilaiset valtasivat Bahrainin 1500-luvun alussa. Isoisän lähtövuonna 1873 Manama oli helmenpyynnin ja kaupan satamakaupunki, jonka hallitsija oli solminut Britannian kanssa rauhan- ja ystävyyssopimuksen vuonna 1861.',
           tiedosto: '1771 Bonne Map of Arabia - Geographicus - Arabia-bonne-1771.jpg',
           selite: 'Rigobert Bonnen ranskankielinen Arabian niemimaan kartta vuodelta 1771.',
           lahde: 'Rigobert Bonne, Wikimedia Commons (PD)',
@@ -145240,7 +145240,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Tbilisi',
-      johdanto: 'Tbilisi sai nimensä lämpimistä lähteistään, ja se oli Kura-joen rinteillä suuri kaupunki jo isoisän matkavuonna 1873, jolloin sitä kutsuttiin Tiflisiksi. Vanhoissa kortteleissa kirkot, kylpylät ja linnoitus seisovat vierekkäin, ja kaupunki on rakennettu uudestaan monta kertaa.',
+      johdanto: 'Tbilisi sai nimensä lämpimistä lähteistään, ja se oli Kura-joen rinteillä suuri kaupunki jo isoisän lähtövuonna 1873, jolloin sitä kutsuttiin Tiflisiksi. Vanhoissa kortteleissa kirkot, kylpylät ja linnoitus seisovat vierekkäin, ja kaupunki on rakennettu uudestaan monta kertaa.',
       kansikuvat: [
         {
           tiedosto: 'Narikala, Tiflis, Georgia, 2016-09-29, DD 148-150 HDR.jpg',
@@ -145264,9 +145264,9 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Tiflis, Kaukasian kaupunki',
-          teksti: 'Isoisän matkavuonna 1873 Tbilisiä kutsuttiin Tiflisiksi. Venäjän keisarikunta oli liittänyt Kartli-Kakhetin kuningaskunnan itseensä 1801, ja Venäjän vallan aikana 1801–1917 Tiflis oli Kaukasian hallintopaikka; vuonna 1846 perustetun Tiflisin kuvernementin se oli pääkaupunki. Pääväylä oli Golovin-katu, nykyinen Rustaveli-katu, jolle käskynhaltijat asettuivat asumaan. Maaorjuus oli lakkautettu ja maan ensimmäinen rautatie Tbilisistä Potiin oli avattu 1872, joten rautatie oli kaupungissa vielä aivan uusi. Hevosraitiotietä ei ollut, sillä se alkoi vasta 1800-luvun loppupuolella.',
+          teksti: 'Isoisän lähtövuonna 1873 Tbilisiä kutsuttiin Tiflisiksi. Venäjän keisarikunta oli liittänyt Kartli-Kakhetin kuningaskunnan itseensä 1801, ja Venäjän vallan aikana 1801–1917 Tiflis oli Kaukasian hallintopaikka; vuonna 1846 perustetun Tiflisin kuvernementin se oli pääkaupunki. Pääväylä oli Golovin-katu, nykyinen Rustaveli-katu, jolle käskynhaltijat asettuivat asumaan. Maaorjuus oli lakkautettu ja maan ensimmäinen rautatie Tbilisistä Potiin oli avattu 1872, joten rautatie oli kaupungissa vielä aivan uusi. Hevosraitiotietä ei ollut, sillä se alkoi vasta 1800-luvun loppupuolella.',
           tiedosto: 'Piotr Veretschagin-Tiflis.jpg',
-          selite: 'Piotr Vereštšaginin maalaus Tiflisistä on vuosilta 1873–1874, isoisän matkavuoden ajalta.',
+          selite: 'Piotr Vereštšaginin maalaus Tiflisistä on vuosilta 1873–1874, isoisän matkan ajalta.',
           lahde: 'Piotr Petrovitch Veretschagin, Wikimedia Commons (PD)',
           wiki: 'History of Tbilisi',
         },
@@ -145448,7 +145448,7 @@ export const KULTTUURI_KATEGORIAT = {
     {
       id: 'kaupunki',
       nimi: 'Ramallah',
-      johdanto: 'Isoisän matkavuonna 1873 Ramallah oli vielä kivitalojen kylä Jerusalemin pohjoispuolella, noin 870 metrin korkeudessa Juudean vuoristossa. Nykyään kaupunki on tunnettu kahviloistaan, museoistaan ja kulttuuritapahtumistaan, ja siellä toimii Palestiinan hallinnon keskeisiä toimielimiä.',
+      johdanto: 'Isoisän lähtövuonna 1873 Ramallah oli vielä kivitalojen kylä Jerusalemin pohjoispuolella, noin 870 metrin korkeudessa Juudean vuoristossa. Nykyään kaupunki on tunnettu kahviloistaan, museoistaan ja kulttuuritapahtumistaan, ja siellä toimii Palestiinan hallinnon keskeisiä toimielimiä.',
       kansikuvat: [
         {
           tiedosto: 'Ramallah Sunset.jpg',
@@ -145481,7 +145481,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           otsikko: 'Kivitalojen kylä isoisän aikaan',
-          teksti: 'Isoisän matkavuonna 1873 Ramallah oli vielä kivitalojen kylä Jerusalemin alueella. Amerikkalainen Edward Robinson kirjasi seudulla käydessään 1830-luvulla, että asukkaat olivat kreikkalaisen riituksen kristittyjä; väkeä oli arviolta alle tuhat. Kylä maksoi veroa viljana Jerusalemin pyhälle alueelle. 1800-luvun lopulla Palestine Exploration Fund kuvasi kylää suureksi kristityksi kyläksi, jossa oli hyvin rakennettuja kivitaloja korkealla harjanteella ja näkymä länteen merelle asti.',
+          teksti: 'Isoisän lähtövuonna 1873 Ramallah oli vielä kivitalojen kylä Jerusalemin alueella. Amerikkalainen Edward Robinson kirjasi seudulla käydessään 1830-luvulla, että asukkaat olivat kreikkalaisen riituksen kristittyjä; väkeä oli arviolta alle tuhat. Kylä maksoi veroa viljana Jerusalemin pyhälle alueelle. 1800-luvun lopulla Palestine Exploration Fund kuvasi kylää suureksi kristityksi kyläksi, jossa oli hyvin rakennettuja kivitaloja korkealla harjanteella ja näkymä länteen merelle asti.',
           tiedosto: '2010-08 Ramallah 11.jpg',
           lyhyt: 'Kivinen asuinrakennus kaari-ikkunoineen ja tiilikattoineen Ramallahissa.',
           selite: 'Kuvan talo on kivirakenteinen; 1800-luvun lopulla kylää kuvattiin hyvin rakennettujen kivitalojen kyläksi.',
