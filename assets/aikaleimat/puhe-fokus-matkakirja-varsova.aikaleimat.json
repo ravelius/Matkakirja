@@ -6,231 +6,231 @@
   "aani": {
     "nimi": "puhe-fokus-matkakirja-varsova.mp3",
     "versio": 2,
-    "tavut": 505356,
-    "sha256": "b84a215535d352a8bf5e0c46ae29a500391f8af2b4ef88141fb2b0e425fb2d7e"
+    "tavut": 507027,
+    "sha256": "c74c605cec43c68d74ba60c45d8e4aa733685555be0c5e64535a1ef66541042e"
   },
-  "kesto": 31500,
+  "kesto": 31600,
   "sanat": [
     {
       "sana": "Varsovan",
-      "alku": 60,
-      "loppu": 500
+      "alku": 160,
+      "loppu": 600
     },
     {
       "sana": "matkaoppaani",
-      "alku": 540,
-      "loppu": 1340
+      "alku": 640,
+      "loppu": 1440
     },
     {
       "sana": "oli",
-      "alku": 1400,
-      "loppu": 1540
+      "alku": 1500,
+      "loppu": 1640
     },
     {
       "sana": "painettu",
-      "alku": 1600,
-      "loppu": 2040
+      "alku": 1700,
+      "loppu": 2140
     },
     {
       "sana": "Venäjän",
-      "alku": 2100,
-      "loppu": 2520
+      "alku": 2200,
+      "loppu": 2620
     },
     {
       "sana": "santarmien",
-      "alku": 2580,
-      "loppu": 3180
+      "alku": 2680,
+      "loppu": 3280
     },
     {
       "sana": "kirjapainossa",
-      "alku": 3240,
-      "loppu": 4200
+      "alku": 3340,
+      "loppu": 4300
     },
     {
       "sana": "Siinä",
-      "alku": 5620,
-      "loppu": 5820
+      "alku": 5720,
+      "loppu": 5920
     },
     {
       "sana": "oli",
-      "alku": 5880,
-      "loppu": 6000
+      "alku": 5980,
+      "loppu": 6100
     },
     {
       "sana": "nähtävyyksiä",
-      "alku": 6040,
-      "loppu": 6880
+      "alku": 6140,
+      "loppu": 6980
     },
     {
       "sana": "ja",
-      "alku": 6920,
-      "loppu": 7020
+      "alku": 7020,
+      "loppu": 7120
     },
     {
       "sana": "passisääntöjä",
-      "alku": 7060,
-      "loppu": 8080
+      "alku": 7160,
+      "loppu": 8180
     },
     {
       "sana": "Tsaarin",
-      "alku": 9320,
-      "loppu": 9700
+      "alku": 9420,
+      "loppu": 9800
     },
     {
       "sana": "linnoitusta",
-      "alku": 9760,
-      "loppu": 10400
+      "alku": 9860,
+      "loppu": 10500
     },
     {
       "sana": "piirtäessäni",
-      "alku": 10440,
-      "loppu": 11320
+      "alku": 10540,
+      "loppu": 11420
     },
     {
       "sana": "sotilas",
-      "alku": 11400,
-      "loppu": 11800
+      "alku": 11500,
+      "loppu": 11900
     },
     {
       "sana": "tuli",
-      "alku": 11840,
-      "loppu": 12020
+      "alku": 11940,
+      "loppu": 12120
     },
     {
       "sana": "katsomaan",
-      "alku": 12060,
-      "loppu": 12560
+      "alku": 12160,
+      "loppu": 12660
     },
     {
       "sana": "olkani",
-      "alku": 12660,
-      "loppu": 13000
+      "alku": 12760,
+      "loppu": 13100
     },
     {
       "sana": "yli",
-      "alku": 13080,
-      "loppu": 13340
+      "alku": 13180,
+      "loppu": 13440
     },
     {
       "sana": "Selitin",
-      "alku": 14840,
-      "loppu": 15200
+      "alku": 14940,
+      "loppu": 15300
     },
     {
       "sana": "olevani",
-      "alku": 15240,
-      "loppu": 15620
+      "alku": 15340,
+      "loppu": 15720
     },
     {
       "sana": "brittiläinen",
-      "alku": 15640,
-      "loppu": 16260
+      "alku": 15740,
+      "loppu": 16360
     },
     {
       "sana": "laivaston",
-      "alku": 16320,
-      "loppu": 16840
+      "alku": 16420,
+      "loppu": 16940
     },
     {
       "sana": "kartanpiirtäjä",
-      "alku": 16880,
-      "loppu": 17840
+      "alku": 16980,
+      "loppu": 17940
     },
     {
       "sana": "Hän",
-      "alku": 19440,
-      "loppu": 19560
+      "alku": 19540,
+      "loppu": 19660
     },
     {
       "sana": "haki",
-      "alku": 19600,
-      "loppu": 19820
+      "alku": 19700,
+      "loppu": 19920
     },
     {
       "sana": "toisen",
-      "alku": 19880,
-      "loppu": 20220
+      "alku": 19980,
+      "loppu": 20320
     },
     {
       "sana": "sotilaan",
-      "alku": 20260,
-      "loppu": 20840
+      "alku": 20360,
+      "loppu": 20940
     },
     {
       "sana": "Sana",
-      "alku": 22160,
-      "loppu": 22480
+      "alku": 22260,
+      "loppu": 22580
     },
     {
       "sana": "entinen",
-      "alku": 22620,
-      "loppu": 23200
+      "alku": 22720,
+      "loppu": 23300
     },
     {
       "sana": "muistui",
-      "alku": 23280,
-      "loppu": 23640
+      "alku": 23380,
+      "loppu": 23740
     },
     {
       "sana": "mieleeni",
-      "alku": 23680,
-      "loppu": 24120
+      "alku": 23780,
+      "loppu": 24220
     },
     {
       "sana": "vasta",
-      "alku": 24160,
-      "loppu": 24420
+      "alku": 24260,
+      "loppu": 24520
     },
     {
       "sana": "vartiotuvassa",
-      "alku": 24460,
-      "loppu": 25500
+      "alku": 24560,
+      "loppu": 25600
     },
     {
       "sana": "Illalla",
-      "alku": 27600,
-      "loppu": 27900
+      "alku": 27700,
+      "loppu": 28000
     },
     {
       "sana": "sain",
-      "alku": 27940,
-      "loppu": 28140
+      "alku": 28040,
+      "loppu": 28240
     },
     {
       "sana": "passini",
-      "alku": 28180,
-      "loppu": 28580
+      "alku": 28280,
+      "loppu": 28680
     },
     {
       "sana": "takaisin",
-      "alku": 28620,
-      "loppu": 29240
+      "alku": 28720,
+      "loppu": 29340
     },
     {
       "sana": "Piirros",
-      "alku": 30440,
-      "loppu": 30960
+      "alku": 30540,
+      "loppu": 31060
     },
     {
       "sana": "jäi",
-      "alku": 31040,
-      "loppu": 31200
+      "alku": 31140,
+      "loppu": 31300
     },
     {
       "sana": "heille",
-      "alku": 31240,
-      "loppu": 31500
+      "alku": 31340,
+      "loppu": 31600
     }
   ],
   "lauseet": [
-    60,
-    5620,
-    9320,
-    14840,
-    19440,
-    22160,
-    27600,
-    30440
+    160,
+    5720,
+    9420,
+    14940,
+    19540,
+    22260,
+    27700,
+    30540
   ],
   "luotu": "2026-09-23T15:34:44.867Z"
 }

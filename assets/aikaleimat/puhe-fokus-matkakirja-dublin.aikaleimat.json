@@ -6,168 +6,168 @@
   "aani": {
     "nimi": "puhe-fokus-matkakirja-dublin.mp3",
     "versio": 2,
-    "tavut": 364504,
-    "sha256": "255d6db3314cb5635683ada2eadaa43c10ee42d55542d428456790e0bf01be71"
+    "tavut": 366175,
+    "sha256": "f5cb88bcb489bc872539cbe6bebe41fe9323f74be8b7c02347551e4326642546"
   },
-  "kesto": 22700,
+  "kesto": 22800,
   "sanat": [
     {
       "sana": "Guinnessin",
-      "alku": 100,
-      "loppu": 620
+      "alku": 200,
+      "loppu": 720
     },
     {
       "sana": "panimon",
-      "alku": 660,
-      "loppu": 1080
+      "alku": 760,
+      "loppu": 1180
     },
     {
       "sana": "vuokrasopimus",
-      "alku": 1140,
-      "loppu": 2180
+      "alku": 1240,
+      "loppu": 2280
     },
     {
       "sana": "oli",
-      "alku": 2280,
-      "loppu": 2440
+      "alku": 2380,
+      "loppu": 2540
     },
     {
       "sana": "tehty",
-      "alku": 2480,
-      "loppu": 2800
+      "alku": 2580,
+      "loppu": 2900
     },
     {
       "sana": "yhdeksäksituhanneksi",
-      "alku": 2900,
-      "loppu": 4080
+      "alku": 3000,
+      "loppu": 4180
     },
     {
       "sana": "vuodeksi",
-      "alku": 4120,
-      "loppu": 4680
+      "alku": 4220,
+      "loppu": 4780
     },
     {
       "sana": "Sellainen",
-      "alku": 6160,
-      "loppu": 6600
+      "alku": 6260,
+      "loppu": 6700
     },
     {
       "sana": "vaatii",
-      "alku": 6660,
-      "loppu": 7020
+      "alku": 6760,
+      "loppu": 7120
     },
     {
       "sana": "uskoa",
-      "alku": 7140,
-      "loppu": 7520
+      "alku": 7240,
+      "loppu": 7620
     },
     {
       "sana": "olueen",
-      "alku": 7600,
-      "loppu": 8060
+      "alku": 7700,
+      "loppu": 8160
     },
     {
       "sana": "tai",
-      "alku": 8640,
-      "loppu": 8900
+      "alku": 8740,
+      "loppu": 9000
     },
     {
       "sana": "janoon",
-      "alku": 8960,
-      "loppu": 9520
+      "alku": 9060,
+      "loppu": 9620
     },
     {
       "sana": "Portilla",
-      "alku": 11440,
-      "loppu": 11920
+      "alku": 11540,
+      "loppu": 12020
     },
     {
       "sana": "mies",
-      "alku": 12020,
-      "loppu": 12300
+      "alku": 12120,
+      "loppu": 12400
     },
     {
       "sana": "vieritti",
-      "alku": 12340,
-      "loppu": 12780
+      "alku": 12440,
+      "loppu": 12880
     },
     {
       "sana": "tynnyreitä",
-      "alku": 12840,
-      "loppu": 13360
+      "alku": 12940,
+      "loppu": 13460
     },
     {
       "sana": "kärryille",
-      "alku": 13420,
-      "loppu": 14060
+      "alku": 13520,
+      "loppu": 14160
     },
     {
       "sana": "Kysyin",
-      "alku": 15300,
-      "loppu": 15740
+      "alku": 15400,
+      "loppu": 15840
     },
     {
       "sana": "loppuuko",
-      "alku": 16120,
-      "loppu": 16660
+      "alku": 16220,
+      "loppu": 16760
     },
     {
       "sana": "työ",
-      "alku": 16700,
-      "loppu": 16900
+      "alku": 16800,
+      "loppu": 17000
     },
     {
       "sana": "koskaan",
-      "alku": 16960,
-      "loppu": 17540
+      "alku": 17060,
+      "loppu": 17640
     },
     {
       "sana": "Hän",
-      "alku": 19360,
-      "loppu": 19500
+      "alku": 19460,
+      "loppu": 19600
     },
     {
       "sana": "katsoi",
-      "alku": 19540,
-      "loppu": 19880
+      "alku": 19640,
+      "loppu": 19980
     },
     {
       "sana": "minua",
-      "alku": 19920,
-      "loppu": 20180
+      "alku": 20020,
+      "loppu": 20280
     },
     {
       "sana": "pitkään",
-      "alku": 20240,
-      "loppu": 20720
+      "alku": 20340,
+      "loppu": 20820
     },
     {
       "sana": "ja",
-      "alku": 21120,
-      "loppu": 21200
+      "alku": 21220,
+      "loppu": 21300
     },
     {
       "sana": "vieritti",
-      "alku": 21240,
-      "loppu": 21700
+      "alku": 21340,
+      "loppu": 21800
     },
     {
       "sana": "seuraavan",
-      "alku": 21760,
-      "loppu": 22300
+      "alku": 21860,
+      "loppu": 22400
     },
     {
       "sana": "tynnyrin",
-      "alku": 22340,
-      "loppu": 22700
+      "alku": 22440,
+      "loppu": 22800
     }
   ],
   "lauseet": [
-    100,
-    6160,
-    11440,
-    15300,
-    19360
+    200,
+    6260,
+    11540,
+    15400,
+    19460
   ],
   "luotu": "2026-09-23T15:37:23.171Z"
 }

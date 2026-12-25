@@ -6,184 +6,184 @@
   "aani": {
     "nimi": "puhe-fokus-matkakirja-wien.mp3",
     "versio": 2,
-    "tavut": 392925,
-    "sha256": "1dabb2270789d4ad41787051fca80a73ceabf9d0f1f7f5973538da4af57daf1f"
+    "tavut": 394178,
+    "sha256": "556df6a873a02b7759ab9b15de79dfc51c2dea9aa3238a961cca50375ffb4b82"
   },
-  "kesto": 24460,
+  "kesto": 24560,
   "sanat": [
     {
       "sana": "Wienin",
-      "alku": 120,
-      "loppu": 520
+      "alku": 220,
+      "loppu": 620
     },
     {
       "sana": "maailmannäyttelyssä",
-      "alku": 580,
-      "loppu": 1660
+      "alku": 680,
+      "loppu": 1760
     },
     {
       "sana": "kone",
-      "alku": 2040,
-      "loppu": 2260
+      "alku": 2140,
+      "loppu": 2360
     },
     {
       "sana": "painoi",
-      "alku": 2400,
-      "loppu": 2760
+      "alku": 2500,
+      "loppu": 2860
     },
     {
       "sana": "sanomalehteä",
-      "alku": 2820,
-      "loppu": 3640
+      "alku": 2920,
+      "loppu": 3740
     },
     {
       "sana": "Lehti",
-      "alku": 5220,
-      "loppu": 5520
+      "alku": 5320,
+      "loppu": 5620
     },
     {
       "sana": "vakuutti",
-      "alku": 5560,
-      "loppu": 6120
-    },
-    {
-      "sana": "että",
-      "alku": 6160,
+      "alku": 5660,
       "loppu": 6220
     },
     {
+      "sana": "että",
+      "alku": 6260,
+      "loppu": 6320
+    },
+    {
       "sana": "kolerapuheet",
-      "alku": 6280,
-      "loppu": 6980
+      "alku": 6380,
+      "loppu": 7080
     },
     {
       "sana": "olivat",
-      "alku": 7020,
-      "loppu": 7300
+      "alku": 7120,
+      "loppu": 7400
     },
     {
       "sana": "liioittelua",
-      "alku": 7340,
-      "loppu": 8220
+      "alku": 7440,
+      "loppu": 8320
     },
     {
       "sana": "Majatalossa",
-      "alku": 9760,
-      "loppu": 10400
+      "alku": 9860,
+      "loppu": 10500
     },
     {
       "sana": "aamiaista",
-      "alku": 10480,
-      "loppu": 11000
+      "alku": 10580,
+      "loppu": 11100
     },
     {
       "sana": "tarjoillut",
-      "alku": 11040,
-      "loppu": 11560
+      "alku": 11140,
+      "loppu": 11660
     },
     {
       "sana": "nainen",
-      "alku": 11600,
-      "loppu": 11940
+      "alku": 11700,
+      "loppu": 12040
     },
     {
       "sana": "sairastui",
-      "alku": 12000,
-      "loppu": 12660
+      "alku": 12100,
+      "loppu": 12760
     },
     {
       "sana": "Käskin",
-      "alku": 14080,
-      "loppu": 14420
+      "alku": 14180,
+      "loppu": 14520
     },
     {
       "sana": "tuoda",
-      "alku": 14460,
-      "loppu": 14700
+      "alku": 14560,
+      "loppu": 14800
     },
     {
       "sana": "arkkuni",
-      "alku": 14780,
-      "loppu": 15180
+      "alku": 14880,
+      "loppu": 15280
     },
     {
       "sana": "alas",
-      "alku": 15260,
-      "loppu": 15480
+      "alku": 15360,
+      "loppu": 15580
     },
     {
       "sana": "heti",
-      "alku": 15540,
-      "loppu": 15920
+      "alku": 15640,
+      "loppu": 16020
     },
     {
       "sana": "Kantaja",
-      "alku": 17180,
-      "loppu": 17560
+      "alku": 17280,
+      "loppu": 17660
     },
     {
       "sana": "seisoi",
-      "alku": 17600,
-      "loppu": 17960
+      "alku": 17700,
+      "loppu": 18060
     },
     {
       "sana": "ovella",
-      "alku": 18060,
-      "loppu": 18340
+      "alku": 18160,
+      "loppu": 18440
     },
     {
       "sana": "ja",
-      "alku": 18380,
-      "loppu": 18480
+      "alku": 18480,
+      "loppu": 18580
     },
     {
       "sana": "kysyi",
-      "alku": 18540,
-      "loppu": 18880
+      "alku": 18640,
+      "loppu": 18980
     },
     {
       "sana": "tarvitsisiko",
-      "alku": 19440,
-      "loppu": 20260
+      "alku": 19540,
+      "loppu": 20360
     },
     {
       "sana": "nainen",
-      "alku": 20300,
-      "loppu": 20640
+      "alku": 20400,
+      "loppu": 20740
     },
     {
       "sana": "lääkäriä",
-      "alku": 20680,
-      "loppu": 21340
+      "alku": 20780,
+      "loppu": 21440
     },
     {
       "sana": "Olin",
-      "alku": 22980,
-      "loppu": 23140
+      "alku": 23080,
+      "loppu": 23240
     },
     {
       "sana": "ajatellut",
-      "alku": 23220,
-      "loppu": 23660
+      "alku": 23320,
+      "loppu": 23760
     },
     {
       "sana": "vain",
-      "alku": 23700,
-      "loppu": 23880
+      "alku": 23800,
+      "loppu": 23980
     },
     {
       "sana": "lähtöäni",
-      "alku": 23920,
-      "loppu": 24460
+      "alku": 24020,
+      "loppu": 24560
     }
   ],
   "lauseet": [
-    120,
-    5220,
-    9760,
-    14080,
-    17180,
-    22980
+    220,
+    5320,
+    9860,
+    14180,
+    17280,
+    23080
   ],
   "luotu": "2026-09-23T15:35:36.201Z"
 }

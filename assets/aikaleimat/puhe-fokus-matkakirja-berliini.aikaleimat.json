@@ -6,153 +6,153 @@
   "aani": {
     "nimi": "puhe-fokus-matkakirja-berliini.mp3",
     "versio": 2,
-    "tavut": 319782,
-    "sha256": "3da927e995f02d6bdadf62603b133975ea862773dc7344b728f93f3dac94556d"
+    "tavut": 321453,
+    "sha256": "e503f163b82ad9ca7622d9e16f45965765044e930c22dba24ad6b7aaef372ca0"
   },
-  "kesto": 19900,
+  "kesto": 20000,
   "sanat": [
     {
       "sana": "Berliinin",
-      "alku": 140,
-      "loppu": 640
+      "alku": 240,
+      "loppu": 740
     },
     {
       "sana": "lennätintoimistossa",
-      "alku": 680,
-      "loppu": 1940
+      "alku": 780,
+      "loppu": 2040
     },
     {
       "sana": "sähkösanoma",
-      "alku": 2320,
-      "loppu": 3000
+      "alku": 2420,
+      "loppu": 3100
     },
     {
       "sana": "suljettiin",
-      "alku": 3060,
-      "loppu": 3580
+      "alku": 3160,
+      "loppu": 3680
     },
     {
       "sana": "kapseliin",
-      "alku": 3640,
-      "loppu": 4360
+      "alku": 3740,
+      "loppu": 4460
     },
     {
       "sana": "Paineilma",
-      "alku": 5540,
-      "loppu": 6180
+      "alku": 5640,
+      "loppu": 6280
     },
     {
       "sana": "vei",
-      "alku": 6320,
-      "loppu": 6480
+      "alku": 6420,
+      "loppu": 6580
     },
     {
       "sana": "sen",
-      "alku": 6540,
-      "loppu": 6720
+      "alku": 6640,
+      "loppu": 6820
     },
     {
       "sana": "katujen",
-      "alku": 6780,
-      "loppu": 7220
+      "alku": 6880,
+      "loppu": 7320
     },
     {
       "sana": "alla",
-      "alku": 7320,
-      "loppu": 7540
+      "alku": 7420,
+      "loppu": 7640
     },
     {
       "sana": "kulkevaa",
-      "alku": 7600,
-      "loppu": 8140
+      "alku": 7700,
+      "loppu": 8240
     },
     {
       "sana": "putkea",
-      "alku": 8180,
-      "loppu": 8640
+      "alku": 8280,
+      "loppu": 8740
     },
     {
       "sana": "pitkin",
-      "alku": 8680,
-      "loppu": 9040
+      "alku": 8780,
+      "loppu": 9140
     },
     {
       "sana": "pörssiin",
-      "alku": 9100,
-      "loppu": 9760
+      "alku": 9200,
+      "loppu": 9860
     },
     {
       "sana": "Virkailija",
-      "alku": 11560,
-      "loppu": 12100
+      "alku": 11660,
+      "loppu": 12200
     },
     {
       "sana": "kysyi",
-      "alku": 12160,
-      "loppu": 12520
+      "alku": 12260,
+      "loppu": 12620
     },
     {
       "sana": "oliko",
-      "alku": 12580,
-      "loppu": 12820
+      "alku": 12680,
+      "loppu": 12920
     },
     {
       "sana": "minulla",
-      "alku": 12880,
-      "loppu": 13200
+      "alku": 12980,
+      "loppu": 13300
     },
     {
       "sana": "jotakin",
-      "alku": 13260,
-      "loppu": 13660
+      "alku": 13360,
+      "loppu": 13760
     },
     {
       "sana": "lähetettävää",
-      "alku": 13720,
-      "loppu": 14600
+      "alku": 13820,
+      "loppu": 14700
     },
     {
       "sana": "Ei",
-      "alku": 16239,
-      "loppu": 16360
+      "alku": 16339,
+      "loppu": 16460
     },
     {
       "sana": "vielä",
-      "alku": 16420,
-      "loppu": 16720
+      "alku": 16520,
+      "loppu": 16820
     },
     {
       "sana": "Halusin",
-      "alku": 17720,
-      "loppu": 18040
+      "alku": 17820,
+      "loppu": 18140
     },
     {
       "sana": "nähdä",
-      "alku": 18080,
-      "loppu": 18300
+      "alku": 18180,
+      "loppu": 18400
     },
     {
       "sana": "seuraavankin",
-      "alku": 18360,
-      "loppu": 19040
+      "alku": 18460,
+      "loppu": 19140
     },
     {
       "sana": "kapselin",
-      "alku": 19080,
-      "loppu": 19500
+      "alku": 19180,
+      "loppu": 19600
     },
     {
       "sana": "lähtevän",
-      "alku": 19540,
-      "loppu": 19900
+      "alku": 19640,
+      "loppu": 20000
     }
   ],
   "lauseet": [
-    140,
-    5540,
-    11560,
-    16239,
-    17720
+    240,
+    5640,
+    11660,
+    16339,
+    17820
   ],
   "luotu": "2026-09-23T15:35:39.722Z"
 }

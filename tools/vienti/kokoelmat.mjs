@@ -36,7 +36,7 @@ import { maarajaRivit, MAARAJOJEN_TOLERANSSI } from './maarajat.mjs';
 import { lueMaakuntarajat, MAAKUNTARAJOJEN_TOLERANSSI } from './maakuntarajat.mjs';
 import { MAAILMANKARTAN_NIMET } from '../../js/packs/maailmankartta-nimet.js';
 import { ratkaiseMedia, sivustoReitit } from './media.mjs';
-import { aaniUrl, horatioAanenKesto, musaPolku, PEILI_JUURI } from '../../js/media.js';
+import { aaniUrl, horatioAanenKesto, musaPolku, PEILI_JUURI, tasoitettuOsoite } from '../../js/media.js';
 import { aikaleimojenOsoite, ratkaiseAnkkurit, AIKALEIMOJEN_VERSIO } from '../../js/luentareaktiot.js';
 import { livianEleidenOsoite } from '../../js/livia-puheeleet-lataus.js';
 import { livianPuheeleenTiedot, livianLuentareaktionTiedot } from '../../js/livia-tilanteet.js';
@@ -1019,7 +1019,7 @@ function linssiluennat(hae) {
     // välinäytökset ja loppu eivät.
     const puheet = kaarenPuheet(kaari).map((p) => ({
       avain: p.avain, runko: p.runko,
-      url: `${juuri}/${p.runko}.mp3${p.avain === 'esittely' && p.teksti ? `?v=${puheenTiiviste(p.teksti)}` : ''}`,
+      url: tasoitettuOsoite(`${juuri}/${p.runko}.mp3${p.avain === 'esittely' && p.teksti ? `?v=${puheenTiiviste(p.teksti)}` : ''}`),
     }));
     tulos[tunnus] = { juuri, pysakit, puheet };
   }

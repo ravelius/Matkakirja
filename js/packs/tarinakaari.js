@@ -93,14 +93,14 @@ export function kaariLuentaSoi(kohde, osa) {
  * sis. 0,7 s hiljaisen hännän).
  */
 export const KAARI_AANITTEET_V3 = Object.freeze({
-  bryssel: { kohtaaminen: 24.660, aarre: 16.901 },
+  bryssel: { kohtaaminen: 24.720, aarre: 16.960 },
   kosice: { kohtaaminen: 23.615, aarre: 15.935 },
-  ljubljana: { kohtaaminen: 19.696, aarre: 17.450 },
-  luxemburg: { kohtaaminen: 23.850, aarre: 19.696 },
-  valletta: { kohtaaminen: 19.775, aarre: 17.528 },
-  bergen: { kohtaaminen: 17.711, aarre: 18.573 },
-  firenze: { kohtaaminen: 21.864, aarre: 15.856 },
-  sevilla: { kohtaaminen: 18.416, aarre: 17.136 },
+  ljubljana: { kohtaaminen: 19.760, aarre: 17.450 },
+  luxemburg: { kohtaaminen: 23.920, aarre: 19.760 },
+  valletta: { kohtaaminen: 19.775, aarre: 17.600 },
+  bergen: { kohtaaminen: 17.760, aarre: 18.573 },
+  firenze: { kohtaaminen: 21.920, aarre: 15.920 },
+  sevilla: { kohtaaminen: 18.480, aarre: 17.136 },
   tampere: { kohtaaminen: 19.148, aarre: 18.887 },
 });
 
