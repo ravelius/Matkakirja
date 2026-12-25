@@ -26,7 +26,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | talous-ja-pisteet | Talous ja pisteet | PK | 2.5 kt | 12.11.2026 |
 | kohtaamiset-ja-reaktiot | Kohtaamiset ja reaktiot | SK | 2.8 kt | 12.11.2026 |
 | pelit-ja-minipelit | Pelit ja minipelit | PK | 2.8 kt | 12.11.2026 |
-| ui-pohjat | UI-pohjat | NUI | 3.0 kt | 23.12.2026 |
+| ui-pohjat | UI-pohjat | NUI | 3.0 kt | 26.12.2026 |
 | tyylikirja | Tyylikirja | NUI | 3.0 kt | 12.11.2026 |
 | tekstit-ja-kieli | Tekstit ja kieli | SK | 3.0 kt | 12.11.2026 |
 | lahteet-ja-tarkistus | Lähteet ja tarkistus | SK | 3.0 kt | 12.11.2026 |
