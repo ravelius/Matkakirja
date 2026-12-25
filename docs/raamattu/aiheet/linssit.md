@@ -1,6 +1,6 @@
 # linssit · vastuu VS · tarkistettu 12.11.2026
 
-TAVOITE: Linssi: kartan animoitu katsaus: vuosiluvut juoksevat minkä tahansa vuosisadan läpi. Kerran opittu tapa pätee kaikkiin.
+TAVOITE: Linssi: kartan animoitu katsaus, vuosiluvut juoksevat minkä tahansa vuosisadan läpi. Kerran opittu tapa pätee kaikkiin.
 
 SÄÄNNÖT:
 1. Linssit: koko maailma; maanosarajaukset vain kartalla. [R-2.60]
