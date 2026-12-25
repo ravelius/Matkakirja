@@ -1,11 +1,11 @@
 {
  "aiheet.json": {
-  "sha": "a016103ecf21d67e",
-  "aika": "2026-12-20T11:25:10.552Z"
+  "sha": "466b051407000467",
+  "aika": "2026-12-25T07:35:30.412Z"
  },
  "AIHEET.md": {
-  "sha": "6cdd0aed586948ab",
-  "aika": "2026-12-25T07:11:57.171Z"
+  "sha": "adf748f3a2217e70",
+  "aika": "2026-12-25T08:28:57.296Z"
  },
  "KIRJASTOT.md": {
   "sha": "d92fbc7bd2208b9c",
@@ -32,8 +32,8 @@
   "aika": "2026-12-24T08:25:52.497Z"
  },
  "aiheet/kartta-ja-pallo.md": {
-  "sha": "d59c6ddf23b701e2",
-  "aika": "2026-12-16T05:57:40.550Z"
+  "sha": "3e914cd0f1f9d3a6",
+  "aika": "2026-12-25T08:28:57.296Z"
  },
  "aiheet/kartan-merkit-ja-nimet.md": {
   "sha": "f8e96533054065ec",
@@ -64,8 +64,8 @@
   "aika": "2026-12-24T22:43:26.699Z"
  },
  "aiheet/kertojaaanet.md": {
-  "sha": "bbc3329ffa58137c",
-  "aika": "2026-12-24T09:02:13.687Z"
+  "sha": "05c79f39d2f55414",
+  "aika": "2026-12-25T07:35:48.377Z"
  },
  "aiheet/mallit-ja-3d.md": {
   "sha": "5232297cd0e6c557",
@@ -108,8 +108,8 @@
   "aika": "2026-12-24T21:50:24.761Z"
  },
  "aiheet/lisenssit-ja-lataukset.md": {
-  "sha": "f3a062a975e79698",
-  "aika": "2026-12-25T07:11:57.171Z"
+  "sha": "692f4b8d35f2717c",
+  "aika": "2026-12-25T07:35:56.776Z"
  },
  "aiheet/roolit-ja-viestit.md": {
   "sha": "deb9bea70bfef3df",
@@ -192,12 +192,8 @@
   "aika": "2026-12-09T19:29:48.124Z"
  },
  "aiheet/musiikki-ja-tehosteet.md": {
-  "sha": "1723ed626f612ab3",
-  "aika": "2026-12-24T07:28:03.880Z"
- },
- "aiheet/aaniluvat-ja-aaniportti.md": {
-  "sha": "14dbfe7cdca030ba",
-  "aika": "2026-12-23T12:37:07.351Z"
+  "sha": "b3cd8dc6b8c8a477",
+  "aika": "2026-12-25T07:35:52.388Z"
  },
  "aiheet/media-ja-ampari.md": {
   "sha": "7c4bea6f63292049",
@@ -552,16 +548,16 @@
   "aika": "2026-12-24T16:17:25.053Z"
  },
  "aiheet/aaniluvat.md": {
-  "sha": "1af6f1d9af26870e",
-  "aika": "2026-12-22T15:44:23.643Z"
+  "sha": "8c904b9c45a2b649",
+  "aika": "2026-12-25T07:35:44.162Z"
  },
  "aiheet/materiaalit-ja-pinnat.md": {
   "sha": "7d10fa9c0c047c3f",
   "aika": "2026-12-23T20:14:37.086Z"
  },
  "aiheet/aaniportti.md": {
-  "sha": "1baebffd9e672c81",
-  "aika": "2026-12-09T19:30:48.318Z"
+  "sha": "e266e0590b01466c",
+  "aika": "2026-12-25T07:35:39.844Z"
  },
  "aiheet/nostot.md": {
   "sha": "adefe537a01ac2ec",
@@ -660,7 +656,7 @@
   "aika": "2026-12-24T21:52:48.358Z"
  },
  "paatokset/2026-12/25.md": {
-  "sha": "607bbe890fa35063",
-  "aika": "2026-12-25T07:17:54.525Z"
+  "sha": "673a2a7e60c544d2",
+  "aika": "2026-12-25T09:05:01.168Z"
  }
 }

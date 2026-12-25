@@ -25,7 +25,7 @@ EI VIKA:
 - Olavinlinnan loppumusiikki on vapaa kappale, ei Lyria-raita.
 
 TEKOTAPA:
-- Luvat, tasoitus, LUFS, portti, ei tarkistuskuuntelua: aaniluvat-ja-aaniportti. Puhe: kertojaaanet.
+- Luvat, tasoitus, LUFS, portti, ei tarkistuskuuntelua: aaniluvat ja aaniportti. Puhe: kertojaaanet.
 - Soundly: haku taustalla soundly://search/ [P-261121-38], vienti ÄÄ:n koneohjauksella [P-261130-1]; Freesound OAuthilla; muut lähteet ja robots.txt: lisenssit-ja-lataukset.
 - Ryhmäkertoimet worker /mikseri/tasot: katso ennen tason nostoa.
 - Kaupunkien pisteäänet: ElavaKaupunki (hae ennen uutta äänijärjestelmää).

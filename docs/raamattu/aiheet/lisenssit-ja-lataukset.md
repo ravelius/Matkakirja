@@ -22,4 +22,4 @@ EI VIKA:
 
 TEKOTAPA:
 - LAHTEET.md, vie-paketti.sh --kuiva.
-- Kortit: omistajan-kanssa, aaniluvat-ja-aaniportti, oikeudet-ja-ansainta.
+- Kortit: omistajan-kanssa, aaniluvat, aaniportti, oikeudet-ja-ansainta.

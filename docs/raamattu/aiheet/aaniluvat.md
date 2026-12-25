@@ -1,6 +1,6 @@
 # aaniluvat · vastuu ÄÄ · tarkistettu 22.12.2026
 
-TAVOITE: Jokainen maksullinen ääniajo (puhe, generoitu musiikki, tekoälytehosteet) on luvallinen, määrältään ja hinnaltaan tiedossa. Jaettu kortista aaniluvat-ja-aaniportti. [KK 9.12.2026]
+TAVOITE: Jokainen maksullinen ääniajo (puhe, generoitu musiikki, tekoälytehosteet) on luvallinen, määrältään ja hinnaltaan tiedossa. Jaettu yhteiskortista, jonka loput ovat nyt kortissa aaniportti. [KK 9.12.2026]
 
 SÄÄNNÖT:
 1. Puheäänityksen ajon (kertojan äänite: sääntö 14) alle 3 % kuukauden kiintiöstä luvittaa ja tarkastaa KK, myös uusinnan, koeoton ja uuden äänen. Iso lista ajetaan osissa portti kerrallaan; portin hylkäämän palan uusinta kuuluu samaan ajoon, muuta rooli ei hyväksy itse; kulutus KK:lle jälkikäteen. [R-5.1] [R-5.2] [P-261112-17]
