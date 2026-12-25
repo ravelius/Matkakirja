@@ -1,11 +1,11 @@
-# tilit-ja-kiintio · vastuu PT · tarkistettu 24.12.2026
+# tilit-ja-kiintio · vastuu PT · tarkistettu 25.12.2026
 
 TAVOITE: Peli etenee joka päivä, myös tilinvaihdossa. Kevyin riittävä malli.
 
 SÄÄNNÖT:
 1. Omistajan tilit vuorotellen, kukin ~1,5 vrk. [P-261207-37][P-261110-10][P-261128-21][P-261128-25] 96 %:ssa siirtoprompti, kaikille käsky lopettaa ja tallentaa; kaikki seisovat: tieto omistajalle, hän vaihtaa. [P-261224-26] Julkaisu vain omistajan sanalla, ei 97 %:n linkkiä. [P-261205-4]
-2. Viikkoraja ei hidasta eikä pane ketään lepoon, ellei omistaja pyydä (silloin vain nimetty työ). [P-261224-16] 5 h:n nollauduttua normaali tahti: roolilla kaksi tehtävää, yksi apulainen; vain vikoja ja sujuvuutta, ei uutta grafiikkaa, ominaisuuksia. Ei tiedoksi-kopioita, välitysviestejä. [P-261111-11][P-261125-12][P-261201-36][P-261201-38][P-261204-36][P-261207-63]
-3. Ennen rajaa vain prompti valmiiksi, ei luovutuksia. Raja: päätili 85 %, muut 96 %, vvi-tili 99 %, sitten me-tili [P-261224-32][P-261224-56]. Me-tililtä päätilille. [P-261225-14] [P-261113-15][P-261118-1][P-261118-3][P-261201-19][P-261207-5][P-261207-63] Omistajan nimeämä vaihto heti. [P-261209-27][P-261219-5][P-261221-1][P-261221-5]
+2. Päätilille vaihdosta hillitty: 2,5 %/h, maanantaista 2,2 [P-261225-17]. Muuten viikkoraja ei hidasta, ellei omistaja pyydä. [P-261224-16] Roolilla kaksi tehtävää, yksi apulainen; vain vikoja ja sujuvuutta, ei uutta grafiikkaa, ominaisuuksia. Ei tiedoksi-kopioita, välitysviestejä. [P-261111-11][P-261125-12][P-261201-36][P-261201-38][P-261204-36][P-261207-63]
+3. Ennen rajaa vain prompti valmiiksi, ei luovutuksia. Raja: päätili 80 %, muut 96 %; klik-tili lopetettu [P-261225-17][P-261224-32][P-261224-56]. Me-tililtä päätilille. [P-261225-14] [P-261113-15][P-261118-1][P-261118-3][P-261201-19][P-261207-5][P-261207-63] Omistajan nimeämä vaihto heti. [P-261209-27][P-261219-5][P-261221-1][P-261221-5]
 4. Omistaja kertoo vaihdon PT:lle (siirtoprompti.md); PT antaa aloitusohjeen. [R-12.23][P-261128-26][P-261201-17][P-261201-18][P-261201-20][P-261201-21][P-261201-24]
 5. Käyttöraja kysytään vain tilinvaihdossa. [R-12.21]
 6. Vanhat sessiot jatkavat nollattuina, muuten arkistoon ja uudet. [R-12.23]
