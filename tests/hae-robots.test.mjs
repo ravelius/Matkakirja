@@ -118,6 +118,8 @@ test('robots.txt:n 3xx-ohjaus seurataan; kelpaa vain 200 + robots-muotoinen (KK 
   r = await aja('--kuiva', U('/julkinen')); assert.equal(r.code, 1); assert.match(r.out, /yli 5 uudelleenohjausta/);
   robots = { status: 302, body: '', location: '/ohjaus4' };
   r = await aja('--kuiva', U('/julkinen')); assert.equal(r.code, 0, r.out);
+  kohde = { status: 200, body: '' };   // tyhjä ohjauksen jälkeen ei ole aidosti tyhjä robots.txt
+  r = await aja('--kuiva', U('/julkinen')); assert.equal(r.code, 1); assert.match(r.out, /ei saatu: HTTP 200, 0 tavua 5 ohjauksen/);
   robots = { status: 200, body: '' }; kohde = { status: 200, body: '' };
 });
 

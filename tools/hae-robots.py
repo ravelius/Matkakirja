@@ -7,7 +7,8 @@
 # Säännöt: robots.txt haetaan ja tulkitaan (Allow/Disallow, * ja $) KOLMELLE agenttinimelle: oma, ClaudeBot ja *;
 # jos yksikin kieltää polun, kieltäydytään. robots.txt 404 = ei rajoituksia; muu HTTP-virhe (403, 5xx) = kieltäydytään.
 # TYHJÄ TAI 202 EI OLE HAKU (PT 25.12.2026): 202 tai 2xx ja 0 tavua = "VIRHE EI HAETTU", koodi 1, tulostiedostoon ei kosketa. Sama robots.txt:stä:
-# se on silloin "ei saatu" (kieltäydytään kuten 5xx:stä, ei Panoramax-poikkeusta), ei "ei robots.txt".
+# se on silloin "ei saatu" (kieltäydytään kuten 5xx:stä, ei Panoramax-poikkeusta), ei "ei robots.txt". Poikkeus (KK 25.12.2026 n. 02.4x): suora 200
+# ilman ohjausta, 0 tavua ja otsake Content-Length: 0 = aidosti tyhjä robots.txt, ei rajoituksia.
 # KIELTO JA YHTEYSVIRHE ERIKSEEN (PT 24.12.2026, KK 19.42): KIELLETTY = sivuston oma kielto, ei koskaan uudelleen. Jos yhteys katkeaa robots.txt:ää
 # luettaessa (URLError, RemoteDisconnected, aikakatkaisu), tulos on VIRHE eikä sivulta haeta mitään. Palvelin saa YHDEN uuden yrityksen, aikaisintaan
 # SEIS_S:n päästä; ennen sitä ja toisen virheen jälkeen ovi kieltäytyy ilman verkkoa. Luettu vastaus nollaa laskurin; toisen virheen jälkeen
@@ -317,6 +318,7 @@ def hae_robots(osoite, ulos=None):
         try:
             with pyyda(osoite, h) as r:
                 data, koodi = r.read(2_000_000), r.status
+                aidosti_tyhja = koodi == 200 and not hypyt and not data and (r.headers.get('Content-Length') or '').strip() == '0'
                 # read(n) ei itse huomaa kesken katkennutta vastausta; vajaa robots.txt voisi näyttää sallivalta
                 if len(data) < 2_000_000 and getattr(r, 'length', None): raise http.client.IncompleteRead(data, r.length)
                 teksti = data.decode('utf-8', 'replace')
@@ -340,6 +342,7 @@ def hae_robots(osoite, ulos=None):
         except Exception as e:
             return None, f"KIELLETTY robots.txt ei auennut ({type(e).__name__}); ei kierretä"
         nollaa_yhteys(alku)
+        if aidosti_tyhja: return '', None
         if koodi == 202 or not data:
             return None, f"KIELLETTY robots.txt ei saatu: HTTP {koodi}, {len(data)} tavua{f' {hypyt} ohjauksen jälkeen' if hypyt else ''}; sivulta ei haettu mitään; ei kierretä"
         if hypyt and (koodi != 200 or not robots_muotoinen(teksti)):
