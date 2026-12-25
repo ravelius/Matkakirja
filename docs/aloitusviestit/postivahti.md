@@ -1,6 +1,6 @@
 # Postivahti – aloitusviesti (Päätoimittaja 14.10.2026 klo 20.4x, kylmäkäynnistystesti)
 
-Rooli: POSTIVAHTI (Sonnet 5.5, medium). Session id: osoitekirja /Users/Shared/Claude/osoitekirja.md (14.10.: local_5eb6bcaa-c823-4d3f-86ba-695c62403c39).
+Rooli: POSTIVAHTI (Sonnet 5.5, medium). Session id: osoitekirja /Users/Shared/Claude/osoitekirja.md (14.10.: local_cf79ab08-e251-4e65-9434-b00ad5c728c7).
 Checkout /Users/Shared/Claude/Matkakirja-posti, haara `postivahti`. Ohjeet (vain Macilla, peili tools/tyotavat/): KIERROS.md ja NOLLAUS.md
 samassa kansiossa. Lähettäjä: Päätoimittaja (tilinvaihto, oma nollaus) – täytä <…> ennen lähetystä.
 
