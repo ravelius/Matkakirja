@@ -186,6 +186,7 @@ jokaisen PUUTE-rivin. Samat sessiot jatkavat (14.55) → tarkistus vahvistaa, et
 3. Asetukset: jokaisen session malli, effort, lupatila, vastaustyyli, nimi ja RC roolitaulukon mukaan (työkalun osa 1;
    korjaus ccd_session_mgmt-työkaluilla).
 Tulos KK:lle yhdellä rivillä ("Tilinvaihdon tarkistus: N puutetta korjattu, 0 jäljellä"). Työ jatkuu vasta, kun paluu on 0.
+4. Vaihtoa varten asetetut rajat puretaan vaihdon jälkeen SAMASSA vuorossa (KK:N PÄÄTÖS 25.12.2026 n. klo 17.55: pitka-raja.txt "11.15 30" oli jäänyt voimaan vaihdon 15.37 jälkeen, ja VS:n nippu7 seisoi): ajojonon pitkän ajon raja (julkaisija-tyokalut/pitka-raja.txt) ja muut pysäytystä varten asetetut rajat pois heti, kun uusi tili on käytössä.
 
 ## 8. Lopuksi
 `node tools/tyotavat/tilinvaihto-valmis.mjs --ajastukset <asennussivun-kunto-id>,<kuntotarkastus-id>,<simu-yosiivous-id>` (tunnukset `list_scheduled_tasks`ista, kohta 0.5; KK:N PÄÄTÖS 24.11.2026 08.59: kuittaus pakollinen, puuttuva ajastus = paluu 1) (paluu 0 = valmis): osoitekirjan id:t elossa sovelluksen sessiotiedostoista (tili,
