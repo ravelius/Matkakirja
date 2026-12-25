@@ -15,15 +15,15 @@ SÄÄNNÖT:
 10. Web-repon sisältö-, raportti-, ohje-PR:t PT vihreinä. [R-10.12][P-261109-1]
 11. Palaute-erä junaan pääosan todennuttua; PT loput. [R-10.9]
 12. → testflight-ja-app-store. [R-10.14]
-13. → testflight-ja-app-store. [R-10.8]
-14. → testflight-ja-app-store. [R-10.8]
+13. = 12. [R-10.8]
+14. = 12. [R-10.8]
 15. Osoittimet yhteisiä: vanhalle osaamaton data uuteen; vastaus vain lisäten. [R-9.8]
 16. Osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien JU PT:n kuittauksella. [R-10.14]
 17. Portti erinä (1 käännös + sarja, punainen puolitetaan); sisältö (teksti, ääni, malli, data) kevyesti, koodi täyteen; Macin kuva-ajo vain ulkonäkötyölle, ≤ 1 pari/kansio + omistajan kortin pari; ulkonäkö iPadilta nippuna versiosta. [P-261225-3] ≤ 1 jonoajo/tekijä, uusi työ siihen. [P-261225-10] Juna ajon jälkeen kuva-ajojen ohi, >10 min osiin. Päättömät testit rinnan. [P-261114-4]
-18. Asenna: ylinnä Valmiina seuraavaan versioon, uusin ylimpänä [P-261202-17]; ei välilehtiä, ei Odottaa sinua [P-261222-31]; otsikot väkäsellä; julkaisun kello, muutosmäärä; ulkoasu päätös 76. [P-261219-15]
+18. Asenna: ylinnä Valmiina seuraavaan versioon, uusin ylimpänä [P-261202-17]; ei välilehtiä, ei Odottaa sinua [P-261222-31]; otsikot väkäsellä; julkaisun kello, muutosmäärä; ulkoasu päätös 76. [P-261219-15] Alla Tulossa: palautettu, ei mainissa, tila. [P-261225-35]
 19. Joka työllä selkokielinen omistajan rivi, tekijä lihavoitu; sivu-tila.py vahtii. [P-261219-16][P-261223-35]
 20. Uuden pelin kuvake = vanhan; ei ehdokkaita. [P-261222-30]
-21. → testflight-ja-app-store. [P-261211-18]
+21. = 7. [P-261211-18]
 
 EI VIKA:
 - Vanhempaa ei voi asentaa.
