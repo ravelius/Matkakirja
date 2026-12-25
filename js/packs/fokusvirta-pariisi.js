@@ -772,12 +772,12 @@ export const FOKUSVIRTA_PARIISI = {
         'Kuinka kauan bukinistit ovat olleet Seinen rannoilla?',
         'Mihin bukinistit asettuivat, kun Pont Neuf valmistui?',
       ],
-      // Quai Voltaire, 48,859 N / 2,33075 E (esittelypaikoista, vaihtoehto A).
+      // Quai de Montebello, 48,8518329 N / 2,3493746 E (sama piste kuin kohtaamispiste; PT 25.12.2026).
       paikka: {
         nimi: 'Bukinistit 1859',
         laudat: {
-          maailmankartta: { x: 5911.1, y: 1439.5 },
-          europe: { x: 256, y: 608.6 },
+          maailmankartta: { x: 5911.6, y: 1439.8 },
+          europe: { x: 256.3, y: 608.8 },
         },
       },
     },
