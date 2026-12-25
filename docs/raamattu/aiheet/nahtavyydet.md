@@ -1,7 +1,7 @@
 # nahtavyydet · vastuu KS · tarkistettu 25.12.2026
 TAVOITE: Kaukaa tunnistuva, oikea.
 SÄÄNNÖT:
-1. Oikea koko, muoto; kaukaa erottaa väri, ääriviiva, kyltti.[R-2.204][P-261204-19]
+1. Oikea koko, muoto; kaukaa erottaa väri, ääriviiva, kyltti, ei koko.[R-2.204][P-261204-19]
 2. Raivaus vain pohja, talot viereen.[R-2.204]
 3. Yhteispohja: silti oma uusittava malli.[R-2.206]
 4. Lähimaasto ei malliin (oma mäki, kallio kyllä), puut erikseen, ei talon alla.[R-2.206][P-261124-12][P-261201-7]
@@ -11,7 +11,7 @@ SÄÄNNÖT:
 8. Uudet koodilla (Bob: bob-koe/OHJE.md, ei peliin) oikein mitoin[P-261223-8]; turhat Tripot pois, muut koodiksi skaalaamatta kaupungin vuorolla (Pariisi ensin); nostossa ei suurene.[R-2.213][R-2.204][P-261206-11][P-261206-13]
 9. Pallolla oma vain heikon, sumean Googlen tilalle (piiloon; korkeus mallista); Eiffel, Tukholman kaupungintalo Googlen. Piirretyllä oma Eiffel.[R-2.91][R-2.92][P-261201-8]
 10. Uusi/korjattu malli ennen junaa: 4 suunnan esityskuvat (110–145 m).[R-2.204]
-11. Ilman piirrosta värikartta: 6–8 (≤15) kohdetta numeroympyröin, ei miniatyyrejä. Uudelle lähteellinen juttu.[R-2.140]
+11. Ilman piirrosta värikartta: 6–8 (≤15) kohdetta numeroympyröin, ei miniatyyrejä. Uudelle kuratoitu lähteellinen juttu.[R-2.140]
 12. Louvre: vesi huipusta altaaseen; ei läheltä harmaa, valokuvamainen; valmis omistajan sanasta.[P-261224-50][P-261224-51][P-261122-28][P-261122-44][P-261123-7]
 13. Seine 6–8 m kadun alle: kivimuurit, alalaiturit, portaat; sitten katupinta, talosyvyys.[P-261122-50]
 14. Sillat: ensin Pont Royal rinnakkain; muut: pilarilisäkkeille porrashattu, lika, ikä, holvikivet kaaren alle.[P-261130-27]
@@ -21,6 +21,6 @@ SÄÄNNÖT:
 18. Pariisin osat (Opus): kova tavoite, vapaat kädet, kohde kerralla, ei väliversioita, xhigh; vanhat valokuvat ensin, Codexin havainnekuvat; kirjasto tyyleittäin; VS: nopeus; Bob päivitetään mallin aluksi. ND:n sisus erikseen.[P-261223-32][P-261223-14][P-261223-15][P-261223-16][P-261223-17][P-261223-18][P-261223-21][P-261223-22][P-261223-26][P-261223-49][P-261225-2]
 19. Tekstit uusiksi (vanha peli aineistoa); ennen sivua ei-kirjoittaja lukee kaupungin; malli Lontoo, Siina.[P-261224-42]
 20. Sisällä veto jää liukumaan. ND: ovinapautus, peli kysyy sisään; portaatta; siirtymäkuva omistajalta.[P-261225-41]
-21. Codexin kierros siirretään 1:1, ei uudelleensuunnittelua: 580d44dc91 (Unity-C#, NotreDame*.cs) → Swift: samat napit, tekstit, luvut; lista EROLISTA-CODEX-20261226.md; poikkea vain omistajan vioissa.[P-261225-47][KK 26.12. 00.0x]
+21. Codexin kierros siirretään 1:1, ei uudelleensuunnittelua: 580d44dc91 (Unity-C# NotreDame*.cs) →Swift: samat napit, tekstit, luvut; lista EROLISTA-CODEX-20261226.md; poikkea vain omistajan vioissa.[P-261225-47]
 EI VIKA: Tripon muoto (ND:n tornit) korvaukseen asti; lasipyramidi läpinäkyy[P-261221-10]
 TEKOTAPA: mallit-ja-3d, grafiikan-tuotanto, valmiin-maaritelma, kartan-merkit-ja-nimet, google-laatat-ja-ehdot. Piirretty: RAKENNUSPERIAATE.md, nyt docs/moduulit/kaupungit.md. Esityskuva: talo 1/3 leveä.
