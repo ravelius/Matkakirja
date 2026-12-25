@@ -1,17 +1,17 @@
 # linssit · vastuu VS · tarkistettu 12.11.2026
 
-TAVOITE: Linssi on kartalla avautuva animoitu katsaus, jossa vuosiluvut juoksevat minkä tahansa vuosisadan läpi. Pelaaja oppii linssin tavan kerran, ja se pätee kaikkiin.
+TAVOITE: Linssi on kartan animoitu katsaus, jossa vuosiluvut juoksevat minkä tahansa vuosisadan läpi. Tapa opitaan kerran, ja se pätee kaikkiin.
 
 SÄÄNNÖT:
-1. Linssit sisältöineen kattavat koko maailman; maanosarajaukset koskevat vain karttaa. [R-2.60]
-2. Uusi linssi aloitetaan vain omistajan valinnasta; valittu: mittaus tummalla kartalla (meripihka/vihreä), matka-aika 1873/nyt. [R-2.59] [P-261127-8] [P-261127-9] [P-261127-10] [P-261127-11] [P-261127-12]
+1. Linssit kattavat koko maailman; maanosarajaukset koskevat vain karttaa. [R-2.60]
+2. Uusi linssi vain omistajan valinnasta; valittu: mittaus tummalla kartalla (meripihka/vihreä), matka-aika 1873/nyt. [R-2.59] [P-261127-8] [P-261127-9] [P-261127-10] [P-261127-11] [P-261127-12]
 3. Linssi avautuu, missä aihe merkitsee eniten. Aineisto käsin tarkistettu; kerralla ≤ 2–3 kerrosta. [R-2.63] [R-2.59]
 4. Linssi on oma näkymä: kartan korostukset, nostot ja muut äänet pysähtyvät; kehys palaa liukumalla, ei häivyttäen. Suljettu linssi ei kuluta resursseja. [R-2.71] [R-2.61]
 5. Avaus mustan tai aloitusnäkymän takana, nimikyltti ~3 s. Poistu palauttaa kartalle samaan tilaan; vahvistus vain, jos keskeneräistä menetetään. [R-2.70]
 6. Oikeassa yläkulmassa yksi nappiryhmä: ☰ (linssin rivit, alimpana Poistu) ja tarvittaessa ⚙ (säädöt, Tekstitys, äänitasot). [R-2.70]
 7. Esityksessä näkyvät vain toisto/tauko, kertoja ja tekstitys; tauko pysäyttää kerronnan, kameran ja ajan. Napit himmenevät ~5 s:ssa mutta toimivat. [R-2.70]
-8. Animaatiolinsseillä yhteinen kello: pelaaja käynnistää, ele keskeyttää. Moottorit: aikajana, alue (liukuvat värialueet), virta (hiukkasvirrat). [R-2.66] [R-2.111] [R-2.112]
-9. Vaikea historia näytetään sellaisena kuin se oli, 13+ sävyllä ja halventamatta; profeettoja ei kuvata tunnistettavina. [R-2.113] [R-2.110]
+8. Animaatiolinsseillä yhteinen kello: pelaaja käynnistää, ele keskeyttää. Moottorit: aikajana, alue, virta. [R-2.66] [R-2.111] [R-2.112]
+9. Vaikea historia näytetään todenmukaisena, 13+ sävyllä ja halventamatta; profeettoja ei kuvata tunnistettavina. [R-2.113] [R-2.110]
 10. Keskeneräinen linssi vain kehittäjälle: Linssit › Keskeneräiset. [R-2.74]
 11. Keksinnöt: kello pysähtyy keksinnön vuoteen, valo syttyy sen kaupunkiin ja jää palamaan, pysäkki avaa tiedeliitteen. [R-2.109]
 12. Virta: siirtomaa saa emämaan värin salamana, laivavirrat kantavat lastia; isoisän reitti 1873–1875 kulkee virtojen keskellä. [R-2.112]
@@ -21,13 +21,14 @@ SÄÄNNÖT:
 16. Topografia: koko pallo reliefinä ilman pelin elementtejä ja musiikkia. [R-2.118]
 17. Maapallon tila ja datalinssit: vain avointa dataa attribuutioineen (lisenssit-ja-lataukset). [R-2.119] [R-2.120]
 18. Astronautin kamera: aseman valokuvat vihreinä pisteinä pallolla (iss-ja-avaruus). [R-2.115]
+19. Vanhan aloitus ja linssit uuteen peliin: SUUNNITTELUN järjestys- ja pohjaehdotus Johtajalle ennen kansioita; maalin rinnalla, ei edelle. [P-261225-13]
 
 EI VIKA:
-- Linssissä ei ole erillistä rastia.
+- Ei erillistä rastia.
 - Orjat kuulutetaan lastina kuten tee ja sokeri.
 - Isoisää ei tunnisteta Keksintöjen 1873-pysäkillä.
 
 TEKOTAPA:
-- Luettelo ja tila: docs/linssikatalogi.md.
-- Kortit: kamera (liike), ui-pohjat (napit), musiikki-ja-tehosteet (aikajanan musiikki).
+- Tila: docs/linssikatalogi.md.
+- Kortit: kamera, ui-pohjat, musiikki-ja-tehosteet.
 - Datalähteet: TerriaJS-palvelut [P-261124-31]
