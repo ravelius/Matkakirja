@@ -137,11 +137,6 @@
       "ÄÄ"
     ],
     [
-      "aaniluvat-ja-aaniportti",
-      "Ääniluvat ja ääniportti",
-      "ÄÄ"
-    ],
-    [
       "musiikki-ja-tehosteet",
       "Musiikki ja tehosteet",
       "ÄÄ"
@@ -360,6 +355,11 @@
       "kansiot-ja-anto",
       "Kansiot ja anto",
       "KK"
+    ],
+    [
+      "testflight-ja-app-store",
+      "TestFlight ja App Store",
+      "JU"
     ]
   ]
 }

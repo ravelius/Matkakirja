@@ -1,11 +1,11 @@
 {
  "aiheet.json": {
-  "sha": "a016103ecf21d67e",
-  "aika": "2026-12-20T11:25:10.552Z"
+  "sha": "1b72ff371ecd4e8f",
+  "aika": "2026-12-25T09:21:55.546Z"
  },
  "AIHEET.md": {
-  "sha": "6cdd0aed586948ab",
-  "aika": "2026-12-25T07:11:57.171Z"
+  "sha": "155e04aa751229bd",
+  "aika": "2026-12-25T09:52:06.901Z"
  },
  "KIRJASTOT.md": {
   "sha": "d92fbc7bd2208b9c",
@@ -16,8 +16,8 @@
   "aika": "2026-12-10T06:27:45.694Z"
  },
  "aiheet/juna-ja-julkaisu.md": {
-  "sha": "72d4db77ea84e0fc",
-  "aika": "2026-12-25T03:51:59.673Z"
+  "sha": "f3cf53c140915364",
+  "aika": "2026-12-25T09:25:12.273Z"
  },
  "aiheet/juoksupeli.md": {
   "sha": "79fd6382eea67dd5",
@@ -32,8 +32,8 @@
   "aika": "2026-12-24T08:25:52.497Z"
  },
  "aiheet/kartta-ja-pallo.md": {
-  "sha": "d59c6ddf23b701e2",
-  "aika": "2026-12-16T05:57:40.550Z"
+  "sha": "01882e1ec8edfa6e",
+  "aika": "2026-12-25T09:21:34.122Z"
  },
  "aiheet/kartan-merkit-ja-nimet.md": {
   "sha": "f8e96533054065ec",
@@ -64,8 +64,8 @@
   "aika": "2026-12-24T22:43:26.699Z"
  },
  "aiheet/kertojaaanet.md": {
-  "sha": "bbc3329ffa58137c",
-  "aika": "2026-12-24T09:02:13.687Z"
+  "sha": "05c79f39d2f55414",
+  "aika": "2026-12-25T07:35:48.377Z"
  },
  "aiheet/mallit-ja-3d.md": {
   "sha": "5232297cd0e6c557",
@@ -76,8 +76,8 @@
   "aika": "2026-12-24T08:09:23.060Z"
  },
  "aiheet/saapuminen-ja-intro.md": {
-  "sha": "407ce5e22aeb1ef2",
-  "aika": "2026-12-22T07:08:59.474Z"
+  "sha": "521d866e8ce1dcb4",
+  "aika": "2026-12-25T09:52:06.901Z"
  },
  "aiheet/ui-pohjat.md": {
   "sha": "d143f14093f11570",
@@ -108,8 +108,8 @@
   "aika": "2026-12-24T21:50:24.761Z"
  },
  "aiheet/lisenssit-ja-lataukset.md": {
-  "sha": "f3a062a975e79698",
-  "aika": "2026-12-25T07:11:57.171Z"
+  "sha": "692f4b8d35f2717c",
+  "aika": "2026-12-25T07:35:56.776Z"
  },
  "aiheet/roolit-ja-viestit.md": {
   "sha": "deb9bea70bfef3df",
@@ -124,16 +124,16 @@
   "aika": "2026-12-24T12:18:36.719Z"
  },
  "aiheet/tyolista-ja-karjet.md": {
-  "sha": "baf97714a911113d",
-  "aika": "2026-12-24T10:53:33.935Z"
+  "sha": "0fda6de585aee1b4",
+  "aika": "2026-12-25T09:39:57.959Z"
  },
  "aiheet/agentit-ja-komennot.md": {
   "sha": "10a02f4ea744b412",
   "aika": "2026-12-24T05:41:32.678Z"
  },
  "aiheet/tilit-ja-kiintio.md": {
-  "sha": "849760ca3b402411",
-  "aika": "2026-12-24T17:09:26.244Z"
+  "sha": "2389b117fdf8f712",
+  "aika": "2026-12-25T09:51:38.036Z"
  },
  "aiheet/kaupungit.md": {
   "sha": "ffebb5a062258230",
@@ -164,8 +164,8 @@
   "aika": "2026-12-23T12:55:35.906Z"
  },
  "aiheet/linssit.md": {
-  "sha": "b7951df2cb105797",
-  "aika": "2026-12-24T16:31:42.924Z"
+  "sha": "ab11083173a476ba",
+  "aika": "2026-12-25T09:21:41.785Z"
  },
  "aiheet/pelit-ja-minipelit.md": {
   "sha": "7d27df099eef158f",
@@ -192,12 +192,8 @@
   "aika": "2026-12-09T19:29:48.124Z"
  },
  "aiheet/musiikki-ja-tehosteet.md": {
-  "sha": "1723ed626f612ab3",
-  "aika": "2026-12-24T07:28:03.880Z"
- },
- "aiheet/aaniluvat-ja-aaniportti.md": {
-  "sha": "14dbfe7cdca030ba",
-  "aika": "2026-12-23T12:37:07.351Z"
+  "sha": "b3cd8dc6b8c8a477",
+  "aika": "2026-12-25T07:35:52.388Z"
  },
  "aiheet/media-ja-ampari.md": {
   "sha": "7c4bea6f63292049",
@@ -552,20 +548,20 @@
   "aika": "2026-12-24T16:17:25.053Z"
  },
  "aiheet/aaniluvat.md": {
-  "sha": "1af6f1d9af26870e",
-  "aika": "2026-12-22T15:44:23.643Z"
+  "sha": "8c904b9c45a2b649",
+  "aika": "2026-12-25T07:35:44.162Z"
  },
  "aiheet/materiaalit-ja-pinnat.md": {
   "sha": "7d10fa9c0c047c3f",
   "aika": "2026-12-23T20:14:37.086Z"
  },
  "aiheet/aaniportti.md": {
-  "sha": "1baebffd9e672c81",
-  "aika": "2026-12-09T19:30:48.318Z"
+  "sha": "e266e0590b01466c",
+  "aika": "2026-12-25T07:35:39.844Z"
  },
  "aiheet/nostot.md": {
-  "sha": "adefe537a01ac2ec",
-  "aika": "2026-12-24T15:19:01.289Z"
+  "sha": "8ef145419e44bea1",
+  "aika": "2026-12-25T09:22:36.366Z"
  },
  "aiheet/noston-kohtaukset.md": {
   "sha": "f4a1a11f7c7b4a50",
@@ -660,7 +656,11 @@
   "aika": "2026-12-24T21:52:48.358Z"
  },
  "paatokset/2026-12/25.md": {
-  "sha": "607bbe890fa35063",
-  "aika": "2026-12-25T07:17:54.525Z"
+  "sha": "cac56a11691a6bc1",
+  "aika": "2026-12-25T10:32:07.909Z"
+ },
+ "aiheet/testflight-ja-app-store.md": {
+  "sha": "5d9fbf01792aae45",
+  "aika": "2026-12-25T09:25:21.697Z"
  }
 }
