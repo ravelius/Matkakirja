@@ -40,7 +40,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | lataus-ja-kaynnistys | Lataus ja käynnistys | NS | 3.0 kt | 13.12.2026 |
 | media-ja-ampari | Media ja ämpäri | JU | 3.0 kt | 30.11.2026 |
 | arkkitehtuuri-ja-kirjastot | Arkkitehtuuri ja kirjastot | NS | 3.7 kt | 6.12.2026 |
-| lisenssit-ja-lataukset | Lisenssit ja lataukset | PT | 3.0 kt | 23.12.2026 |
+| lisenssit-ja-lataukset | Lisenssit ja lataukset | PT | 3.0 kt | 25.12.2026 |
 | oikeudet-ja-ansainta | Oikeudet ja ansainta | KK | 3.0 kt | 25.12.2026 |
 | testit | Testit | NS | 3.0 kt | 24.12.2026 |
 | valmiin-maaritelma | Valmiin määritelmä | KK | 3.0 kt | 7.12.2026 |
