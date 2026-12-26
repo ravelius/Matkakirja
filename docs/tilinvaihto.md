@@ -73,7 +73,7 @@ Omistaja 13.04: "Tarkoitus tehdä maksimi määrä töitä … pitää käyttä�
 
 ## 0.7 Ajot ja mittaukset säästäen (OMISTAJAN PÄÄTÖS 26.12.2026 klo 23.19, P-261226-30: "kirjaa tuo käytäntö ylös jotta säilyy tilinvaihdossa")
 1. Saman kysymyksen mittaukset yhteen käännökseen (epäillyt käynnistysargumentteina) ja yhteen iPad-istuntoon; puolituksen käännökset yhtenä eränä.
-2. --skip-build-testit lyhyinä 3. paikalle; lähdesäännöt ohi raskaan jonon; raskaita ajoja enintään 2.
+2. --skip-build-testit lyhyinä 3. paikalle; lähdesäännöt ohi raskaan jonon; raskaita ajoja enintään 2. Tarkennus (OMISTAJAN PÄÄTÖS 26.12.2026 klo 23.22): "siis tämä: Hyväksyin korjauksen: nämä lyhyet ajot pääsevät omalle kolmannelle paikalleen, ja raskaita ajoja on edelleen enintään kaksi rinnan." Toteutus: julkaisija-tyokalut/kaannosvuoro.py.
 3. Pilviajot vain omistajan valinnalla.
 Sama JU:n ajojono-ohjeessa (uusi JU ei pura). Kortti juna-ja-julkaisu 13.
 
