@@ -9,21 +9,20 @@ SÄÄNNÖT:
 4. Ennen linkkiä: ehjä käännös (testit 2), aloituskuva, sisältö, media palvelimella, Uutta-rivi. [P-261201-3] JU:n kuvasarja (ylä-/matalalento, lasku, katselupaikka, lepo, paluu taustalta). [P-261212-18]
 5. Linkistä rivi tekijälle, PT:lle; KK:lle ehdosta, omistajan asiasta. Omistajalle kerran/versio, sisältö. Asennussivu läpi. [P-261129-32]
 6. Linkki aikataulussa (6, 14, 19, 22) KK:n sanalla; lisälinkki omistajan sanalla [P-261208-8]; hänen korjauksensa heti junasta [P-261209-9]. [P-261206-27] Ihmiset, autot, veneet pois [P-261224-55].
-7. → testflight-ja-app-store. [P-261209-10]
+7. → testflight-ja-app-store. [P-261209-10][P-261211-18]
 8. Osittaista julkaisua ei ehdoteta; viivästävä osa kärkeen. "Heti" ohittaa ehdot, ajot ilman testejä; ehdollinen täytyttyä; suoraan peliin = ilman kuvia, linkki omalla käskyllä. NYT-kuvan korjauspyyntö: KK heti, Kesken-riviksi. [P-261119-35]
 9. Versio junasta. [R-10.1]
 10. Web-repon sisältö-, raportti-, ohje-PR:t PT vihreinä. [R-10.12][P-261109-1]
 11. Palaute-erä junaan pääosan todennuttua; PT loput. [R-10.9]
-12. → testflight-ja-app-store. [R-10.14]
-13. = 12. [R-10.8]
-14. = 12. [R-10.8]
+12. = 7. [R-10.14]
+13. Ajot ja mittaukset: tilinvaihto.md 0.7 [P-261226-30]
+14. = 7. [R-10.8]
 15. Osoittimet yhteisiä: vanhalle osaamaton data uuteen; vastaus vain lisäten. [R-9.8]
 16. Osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien JU PT:n kuittauksella. [R-10.14]
 17. Portti erinä (1 käännös + sarja, punainen puolitetaan); sisältö (teksti, ääni, malli, data) kevyesti, koodi täyteen; Macin kuva-ajo vain ulkonäkötyölle, ≤ 1 pari/kansio + omistajan kortin pari; ulkonäkö iPadilta nippuna versiosta. [P-261225-3] ≤ 1 jonoajo/tekijä, uusi työ siihen. [P-261225-10] Juna ajon jälkeen kuva-ajojen ohi, >10 min osiin. Päättömät testit rinnan. [P-261114-4]
 18. Asenna: ylinnä Valmiina seuraavaan versioon, uusin ylimpänä [P-261202-17]; ei välilehtiä, ei Odottaa sinua [P-261222-31]; otsikot väkäsellä; julkaisun kello, muutosmäärä; ulkoasu päätös 76. [P-261219-15] Alla Tulossa: palautettu, ei mainissa, tila. [P-261225-35]
 19. Joka työllä selkokielinen omistajan rivi, tekijä lihavoitu; sivu-tila.py vahtii. [P-261219-16][P-261223-35]
 20. Uuden pelin kuvake = vanhan; ei ehdokkaita. [P-261222-30]
-21. = 7. [P-261211-18]
 
 EI VIKA:
 - Vanhempaa ei voi asentaa.
