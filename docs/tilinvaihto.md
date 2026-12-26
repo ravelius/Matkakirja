@@ -32,6 +32,9 @@ Lyhenteet: S = /Users/Shared/Claude, F = S/Matkakirja-fable/scratchpad. "Vain Ma
    - tilin lisäosat: web-artifacts-builder, Unity, unity-perf (Raamattu, UUSI TILI TARKISTAA);
    - tilaustaso (Max, Opus 1M) ja push-ilmoitukset pois tilin asetuksista (EI PUSH-ILMOITUKSIA 14.10.);
    - jos sallinnat puuttuvat (kohta 6): `bash /Users/Shared/Claude/Matkakirja-fable/tools/tyotavat/palauta-sallinnat.sh`.
+2b. LIITTIMET TAKAISIN tilinvaihdon alkaessa (omistaja 26.12.2026 klo 10.3x, P-261226-12: "Kytke kaikki pois ja laita takaisin tilin vaihdon alkaessa"):
+   PT tai KK kytkee jokaisen listan liittimen päälle (mcp__ccd_connectors__set_session_connector_enabled, enabled true, id:llä; koko tilin kytkin)
+   listasta /Users/Shared/Claude/luovutukset/liittimet-pois-20261226.md (15 kpl). Työn aikana liittimet ovat pois (~18–19 k/aloitus säästö).
 3. Kirjaa tili: raja 98 % joka tilillä, päätili 80 % (omistaja 25.12.2026, P-261225-17; aiemmin 85 %, S-40, P-261201-19; tilitaulukko siirtoprompti.md). Kirjaus lokiin
    (`node tools/raamattu-kirjaa.mjs "TILINVAIHTO …"`) ja F/asemataulu/osoitteet.md:n taulukkoon; Postivahdille, kun se on luotu.
 4. NOLLAUSAJAT [KK 13.12.2026 22.40]: kirjaa joka tilinvaihdossa kohdetilin viikkokiintiön nollausaika (get_usage) tähän listaan ja siirtoprompti.md:n A-osaan.
