@@ -38,3 +38,4 @@ Polut swift-repon Sources/-kansiosta ilman .swift-päätettä. "tarkistamatta 19
 | matkan-kupla-ja-jono-swift | Kokoonpano/{Matkajono,Nakymat/MatkakulunKytkenta}, Palat/Matkakulu | Matkan hinnan kupla ja tapahtumajono. (tarkistamatta 19.12.) | matka | PK |
 | rahan-pilleri-swift | Palat/Tilanne | Rahan pilleri ruudulla. (tarkistamatta 19.12.) | kaikki pelinäkymät | NUI |
 | aloitus-ja-paavalikko-swift | Palat/{Aloitus,Paavalikko,Asetukset}, Kokoonpano/Asetuslohko | Aloitusruutu, päävalikko ja asetukset. (tarkistamatta 19.12.) | koko peli | NUI |
+| kierroksen-metrolinja-swift | Palat/Kierros/{Metrolinja,Kierros}, Kokoonpano/Nakymat/Kierrosnakyma | Kierroksen pysähdykset metrolinjana reunassa: tila, napautus, sormiselaus, Edellinen/Seuraava, kuljettu viiva ja pysähdystila. Vanha: OpasValikko, OpasMetrolinja | kaupunkikierros | PK, NUI |
