@@ -19,7 +19,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | iss-ja-avaruus | ISS ja avaruus | VS | 2.7 kt | 23.12.2026 |
 | isoisa-ja-tarina | Isoisä ja tarina | SK | 3.0 kt | 24.12.2026 |
 | pulu-ja-kysymykset | Pulu ja kysymykset | SK | 3.0 kt | 21.12.2026 |
-| lehti-ja-nostot | Lehti ja nostot | NUI | 2.3 kt | 20.12.2026 |
+| lehti-ja-nostot | Lehti ja nostot | NUI | 2.4 kt | 20.12.2026 |
 | saapuminen-ja-intro | Saapuminen ja intro | NUI | 3.0 kt | 25.12.2026 |
 | matkustus-ja-reitit | Matkustus ja reitit | PK | 3.0 kt | 12.11.2026 |
 | aarteet | Aarteet | PK | 3.0 kt | 17.11.2026 |
@@ -65,7 +65,7 @@ Aiheita 72 / 72. Kortti ≤ 3 kt. Ovi: node tools/kirjaa.mjs hae "<sanat>".
 | tarinan-kuvat | Tarinan kuvat | NUI | 2.5 kt | 6.12.2026 |
 | levyn-siivous | Levyn siivous | PT | 3.0 kt | 24.12.2026 |
 | iphonen-asettelu | iPhonen asettelu | NUI | 0.9 kt | 7.12.2026 |
-| intro | Intro | NUI | 1.3 kt | 8.12.2026 |
+| intro | Intro | NUI | 1.4 kt | 8.12.2026 |
 | saatimet | Säätimet ja kytkimet | KK | 1.3 kt | 8.12.2026 |
 | valo-ja-varjot | Valo ja varjot | VS | 3.0 kt | 23.12.2026 |
 | materiaalit-ja-pinnat | Materiaalit ja pinnat | VS | 1.9 kt | 23.12.2026 |
