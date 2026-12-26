@@ -17,12 +17,13 @@ SÄÄNNÖT:
 13. Vahdit: tools/kunto/VAHDIT.md; lopetettu heti pois. [R-7.41]
 14. Asennussivun osiot väkäsen takana; Iso kaari Jonossa-otsikon alla. [P-261123-68]
 16. Säätimet ja kytkimet: kortti saatimet 1-4. [P-261208-29]
-20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja UI vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 muut kaupungit seis erän jälkeen [P-261225-18][P-261224-31]; lisäsessiot kulutusrajoissa [P-261225-38] [P-261220-18][P-261220-19]. Louvre, Pont Neuf, Notre-Dame ensin [P-261220-11]: vanha peli tarkistuslista, ei maali [P-261223-2]; uusi kansio vain maalin kohtiin 1-7 (K/suunnitelmat/*-maali-*) [P-261223-4]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet viimeiseksi; muut elävän kaupungin kansiot varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta katso vanha peli; äänitteet vanhasta, ei generointia (poikkeus: aaniluvat 15)
+20. Työjärjestys (lukittu): 1 sujuvuus 60 kuvaa/s · 2 nostot ja kamera-ajot loppuun vanhasta · 3 napit ja UI vanhasta · 4 omistajan uusimmat viat · 5 tiet, varjot, joen reuna · 6 talot katukuvista · 7 muu Pariisi · 8 muut kaupungit seis erän jälkeen [P-261225-18][P-261224-31]; lisäsessiot kulutusrajoissa [P-261225-38][P-261220-18][P-261220-19]. Louvre, Pont Neuf, Notre-Dame ensin [P-261220-11]: vanha peli tarkistuslista, ei maali [P-261223-2]; uusi kansio vain maalin kohtiin 1-7 (K/suunnitelmat/*-maali-*) [P-261223-4]. Ihmiset, autot (myös pysäköidyt, kaksipyöräiset) ja veneet viimeiseksi; muut elävän kaupungin kansiot varastossa, anto ei nosta kärkeen; aloitettu vaihtuu työn rajalla [P-261219-18][P-261220-17]. Ennen kansiota, päätöstä ja palautusta katso vanha peli; äänitteet vanhasta, ei generointia (poikkeus: aaniluvat 15)
 22. Opus-roolin kansio 6-8 h: liittyvät aloittamattomat yhteen, yksi palautus; Mac-ajot erän lopussa; väliajo vain luvun vaatiessa. [P-261221-21]
 23. Commons-vertailukuvat LAV, vain Saint-Michelin puhe; ei Äänet-kytkintä [P-261223-10]
+24. Uusin TreeGen [P-261226-32]
 
 EI VIKA:
-- Kärjen ulkopuolinen odottaa.
+- = 5.
 
 TEKOTAPA:
 - Rivit: tools/asemataulu/tyolista.py; järjestys: K/jarjestys.md.
