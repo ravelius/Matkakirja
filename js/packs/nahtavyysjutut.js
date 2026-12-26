@@ -5551,7 +5551,7 @@ export const NAHTAVYYSJUTUT = {
         + 'insinööritaidon huippu, sillä sen kiviholveja tukevat '
         + 'ulkopuoliset tukikaaret, niin sanotut lentävät tukipilarit.'
         + '\n\n'
-        + 'Katedraalissa on tapahtunut historian suuria hetkiä: vuonna 1804 Napoleon kruunasi itsensä keisariksi kirkon alttarilla, ja vuonna 1944 kenraali de Gaulle osallistui samassa kirkossa Pariisin vapautumisen kiitosjumalanpalvelukseen.'
+        + 'Katedraalissa on tapahtunut historian suuria hetkiä: vuonna 1804 Napoleon kruunasi itsensä keisariksi kirkon alttarin edessä, ja vuonna 1944 kenraali de Gaulle osallistui samassa kirkossa Pariisin vapautumisen kiitosjumalanpalvelukseen.'
         + '\n\n'
         + 'Huhtikuussa 2019 katedraalin vintillä syttyi tulipalo, joka tuhosi vanhan puukaton ja tornihuipun. Palomiehet onnistuivat kuitenkin pelastamaan tornit ja julkisivun, ja ruusuikkunatkin säilyivät. Katedraali avattiin yleisölle uudelleen joulukuussa 2024, alle kuusi vuotta palon jälkeen.',
       vuodet: [
@@ -5633,7 +5633,7 @@ export const NAHTAVYYSJUTUT = {
     // Tekstit sanatarkasti SK:n korjatuista korteista (KK 13.53 ja 22.03, PR 6712/6728/6729; Pompidou ilman kuvaa, KK 21.59): docs/raportit/kohdekortit-pariisi-vaikeampi-20261113.md (lähteet siellä).
     'Tour Saint-Jacques': {
       aika: '1509–1523',
-      teksti: 'Tour Saint-Jacques on Pariisin keskustassa seisova kellotorni, joka on ainoa jäljellä oleva osa kirkosta. Torni rakennettiin 1509–1523 keskiaikaisen Saint-Jacques-de-la-Boucherien kirkon kellotorniksi Grande Boucherien, Pariisin teurastajien kaupunginosan, keskelle.'
+      teksti: 'Tour Saint-Jacques on Pariisin keskustassa seisova kellotorni, joka on ainoa jäljellä oleva osa kirkosta. Torni rakennettiin 1509–1523 keskiaikaiselle Saint-Jacques-de-la-Boucherien kirkolle teurastajien korttelin keskelle.'
         + '\n\n'
         + '1790-luvun vallankumouksessa kirkko myytiin louhokseksi, ja sen kivet kelpasivat rakennusaineeksi. Kellotorni säästyi: kaupan ehtona kerrotaan olleen, ettei tornia saa purkaa. Huipulla seisonut pyhä Jaakob tuhoutui, ja nykyinen patsas on tehty 1800-luvulla. Vuonna 1836 Pariisin kaupunki osti tornin, ja 1850-luvulla sen ympärille tehtiin puisto, kun Haussmannin työt avasivat Rue de Rivolin tornin eteen.'
         + '\n\n'
@@ -5695,13 +5695,13 @@ export const NAHTAVYYSJUTUT = {
       aika: '1532–1637',
       teksti: 'Saint-Eustache on Pariisin kirkko, jonka rakenne on goottilaista mutta koristeet renessanssia. Paikalla oli 1200-luvun alussa rakennettu vaatimaton kappeli. Uutta kirkkoa alettiin rakentaa vuonna 1532, ja se vihittiin vuonna 1637, yli sata vuotta myöhemmin.'
         + '\n\n'
-        + 'Kirkossa on kastettu Richelieu ja Molière, ja nuori Ludvig XIV kävi siellä ensimmäisellä ehtoollisellaan 1649. Länsijulkisivua alettiin rakentaa uudelleen vuonna 1754, mutta uusi julkisivu jäi kesken. 1790-luvun vallankumouksessa kirkko suljettiin ja siitä tehtiin Maanviljelyksen temppeli.'
+        + 'Kirkossa on kastettu Richelieu ja Molière, ja nuori Ludvig XIV sai siellä ensimmäisen ehtoollisensa 1649. Länsijulkisivua alettiin rakentaa uudelleen vuonna 1754, mutta uusi julkisivu jäi kesken. 1790-luvun vallankumouksessa kirkko suljettiin ja siitä tehtiin Maanviljelyksen temppeli.'
         + '\n\n'
         + 'Arkkitehti Victor Baltard johti kirkon korjausta 1800-luvun puolivälissä. Kirkko seisoo Les Hallesin, Pariisin entisen ruokatorin, vieressä: tori siirrettiin Rungisiin vuonna 1969.',
       vuodet: [
         { kohta: 'vuonna 1532', vuosi: '1532', selite: 'rakennus alkoi' },
         { kohta: 'vuonna 1637', vuosi: '1637', selite: 'vihittiin' },
-        { kohta: 'ehtoollisellaan 1649', vuosi: '1649', selite: 'Ludvigin ehtoollinen' },
+        { kohta: 'ehtoollisensa 1649', vuosi: '1649', selite: 'Ludvigin ehtoollinen' },
         { kohta: 'vuonna 1754', vuosi: '1754', selite: 'julkisivutyö alkoi' },
         { kohta: 'vuonna 1969', vuosi: '1969', selite: 'muutto Rungisiin' },
       ],
@@ -6098,7 +6098,7 @@ export const NAHTAVYYSJUTUT = {
         + 'vallankumousta myyjiä oli jo noin 300. Sana bouquiniste kirjattiin ensi kertaa vuoden 1752 '
         + 'sanakirjaan.'
         + '\n\n'
-        + 'Heitä koskeva erityismääräys annettiin 10. lokakuuta 1859: myyjät saivat jäädä rannoille, '
+        + 'Bukinisteja koskeva määräys annettiin 10. lokakuuta 1859: myyjät saivat jäädä rannoille, '
         + 'mutta laatikot piti silti kantaa pois joka ilta. Laatikot sai jättää kaiteeseen vasta vuonna '
         + '1891, ja vuoden 1900 tienoilla niille tuli nykyinen tummanvihreä väri, sama kuin junanvaunuissa.'
         + '\n\n'
@@ -6301,7 +6301,7 @@ export const NAHTAVYYSJUTUT = {
         + 'valokuvaaja René Dagron, joka oli saanut vuonna 1859 patentin mikrovalokuvaukselle.'
         + '\n\n'
         + 'Kun preussilaiset sulkivat Pariisin syyskuussa 1870, lennätinlangat ja Seinen pohjassa '
-        + 'kulkenut salakaapeli katkaistiin. Lähes ainoa reitti kaupunkiin päin oli kirjekyyhky, ja '
+        + 'kulkenut salakaapeli katkaistiin. Kaupunkiin päin viestit toi enää lähinnä kirjekyyhky, ja '
         + 'kyyhkyt vietiin ulos ilmapalloilla.'
         + '\n\n'
         + 'Sopimus Dagronin kanssa allekirjoitettiin marraskuun alussa. Hän pienensi viestit '
@@ -6396,7 +6396,7 @@ export const NAHTAVYYSJUTUT = {
         + '\n\n'
         + 'Tornin huipulla seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala '
         + 'orjantappurakruunua. Ensin sitä luultiin tuhoutuneeksi, mutta se löytyi seuraavana päivänä '
-        + 'raunioista lommoilla. Onnea oli muutenkin: kuusitoista patsasta oli nostettu katolta '
+        + 'raunioista lommoille painuneena. Onnea oli muutenkin: kuusitoista patsasta oli nostettu katolta '
         + 'korjattavaksi vain päiviä ennen paloa.'
         + '\n\n'
         + 'Ensimmäinen messu palon jälkeen pidettiin kesäkuussa 2019 kypärät päässä. Uusi kullattu '

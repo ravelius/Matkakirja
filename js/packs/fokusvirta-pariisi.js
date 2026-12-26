@@ -227,7 +227,7 @@ export const FOKUSVIRTA_PARIISI = {
         + 'valokuvaaja René Dagron, joka oli saanut vuonna 1859 patentin mikrovalokuvaukselle.'
         + '\n\n'
         + 'Kun preussilaiset sulkivat Pariisin syyskuussa 1870, lennätinlangat ja Seinen pohjassa '
-        + 'kulkenut salakaapeli katkaistiin. Lähes ainoa reitti kaupunkiin päin oli kirjekyyhky, ja '
+        + 'kulkenut salakaapeli katkaistiin. Kaupunkiin päin viestit toi enää lähinnä kirjekyyhky, ja '
         + 'kyyhkyt vietiin ulos ilmapalloilla.'
         + '\n\n'
         + 'Sopimus Dagronin kanssa allekirjoitettiin marraskuun alussa. Hän pienensi viestit '
@@ -701,7 +701,7 @@ export const FOKUSVIRTA_PARIISI = {
           'Peittää ne purjekankaalla',
         ],
         oikea: 0,
-        fakta: 'Laatikot sai jättää kaiteeseen vasta vuonna 1891.',
+        fakta: 'Vasta vuodesta 1891 laatikot sai jättää yöksi kaiteelle.',
       },
       lunastus: [
         'Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, ja nimi kertoo, mitä laatikoissa '
@@ -712,7 +712,7 @@ export const FOKUSVIRTA_PARIISI = {
         'Vuonna 1649 annettiin määräys, joka kielsi kirjojen myynnin sillalla, ja ennen '
           + 'vallankumousta myyjiä oli jo noin 300. Sana bouquiniste kirjattiin ensi kertaa vuoden 1752 '
           + 'sanakirjaan.',
-        'Heitä koskeva erityismääräys annettiin 10. lokakuuta 1859: myyjät saivat jäädä rannoille, '
+        'Bukinisteja koskeva määräys annettiin 10. lokakuuta 1859: myyjät saivat jäädä rannoille, '
           + 'mutta laatikot piti silti kantaa pois joka ilta. Laatikot sai jättää kaiteeseen vasta vuonna '
           + '1891, ja vuoden 1900 tienoilla niille tuli nykyinen tummanvihreä väri, sama kuin junanvaunuissa.',
         'Nyt yli 200 bukinistia myy vanhoja kirjoja kolmen kilometrin matkalla, ja vuonna 2019 heidän '
@@ -1127,7 +1127,7 @@ export const FOKUSVIRTA_PARIISI = {
           + 'Katon alla paloi tammirungoista tehty kattotuolisto, joka oli pääosin 1200-luvulta.',
         'Tornin huipulla seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala '
           + 'orjantappurakruunua. Ensin sitä luultiin tuhoutuneeksi, mutta se löytyi seuraavana päivänä '
-          + 'raunioista lommoilla. Onnea oli muutenkin: kuusitoista patsasta oli nostettu katolta '
+          + 'raunioista lommoille painuneena. Onnea oli muutenkin: kuusitoista patsasta oli nostettu katolta '
           + 'korjattavaksi vain päiviä ennen paloa.',
         'Ensimmäinen messu palon jälkeen pidettiin kesäkuussa 2019 kypärät päässä. Uusi kullattu '
           + 'kukko asennettiin tornin huipulle 16. joulukuuta 2023, ja sen sisään pantiin samat '
@@ -1193,7 +1193,7 @@ export const FOKUSVIRTA_PARIISI = {
         kysymys: 'Tornin huipulla seisonut kukko luultiin ensin '
           + 'tuhoutuneeksi. Miten sille kävi?',
         vaihtoehdot: [
-          'Se löytyi seuraavana päivänä raunioista lommoilla',
+          'Se löytyi seuraavana päivänä raunioista lommoille painuneena',
           'Se sulaa löydettiin holvin raunioista',
           'Siitä jäi jäljelle vain pyhäinjäännökset',
         ],

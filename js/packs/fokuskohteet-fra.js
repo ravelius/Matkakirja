@@ -363,7 +363,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tapahtuma',
         aanite: 'kertoja-3-jakso3',
         teksti: 'Kukaan ei huomannut mitään ennen seuraavaa päivää. Silloin maalari tuli kopioimaan taulua ja '
-          + 'löysi tyhjän seinän. Poliisi pidätti runoilija Guillaume Apollinairen, ja Pablo Picasso joutui '
+          + 'löysi tyhjän seinän. Poliisi pidätti syyttömän runoilijan Guillaume Apollinairen, ja Pablo Picasso joutui '
           + 'epäillyksi.',
       },
       {
@@ -809,7 +809,7 @@ export const FOKUSKOHTEET_FRA = [
         aanite: 'kertoja-1-jakso1',
         kuva: 'piha',
         teksti: 'Sainte-Chapelle on kappeli Cité-saaren palatsin pihalla. Kuningas Ludvig IX rakennutti sen '
-          + 'säilyttämään Kristuksen orjantappurakruunua, ja se vihittiin vuonna 1248. Samassa palatsissa '
+          + 'säilyttämään Kristuksen omana pidettyä orjantappurakruunua, ja se vihittiin vuonna 1248. Samassa palatsissa '
           + 'ratkaistiin kuningattaren kaulanauhajuttu.',
         vuodet: [
           { vuosi: '1248', selite: 'kappeli vihitään', kohta: 'vuonna 1248' },
@@ -839,8 +839,8 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'kaanne',
         aanite: 'kertoja-4-jakso4',
         kuva: 'parlamentti',
-        teksti: 'Oikeudenkäynti pidettiin Pariisin parlamentissa. Toukokuussa 1786 kardinaali vapautettiin, ja '
-          + 'Jeanne leimattiin varkaaksi ja vietiin vankilaan. Kuningattaren maine kärsi.',
+        teksti: 'Toukokuussa 1786 Pariisin parlamentissa kardinaali vapautettiin, ja '
+          + 'Jeanne sai varkaan polttomerkin ja vietiin vankilaan. Kuningattaren maine kärsi.',
         vuodet: [
           { vuosi: '1786', selite: 'Rohan vapautetaan', kohta: 'Toukokuussa 1786' },
         ],

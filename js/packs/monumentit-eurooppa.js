@@ -175,7 +175,7 @@ export const EUROOPAN_KADONNEET = {
       nappi: 'Linnake, jonka läpi kulki tie kaupunkiin',
       laudat: { maailmankartta: { x: 5911.6, y: 1439.6 }, europe: { x: 256.3, y: 608.6 } },
       // teksti lasketaan jaksoista (ks. ihmeKohde). Erä 2 (L5-4, KK 20.11.2026): jaksollinen kuten Palais de l'Industrie; raportti docs/raportit/pariisi-nostot-era2-teksti-20261120.md.
-      otsikko: 'Linnake, josta tuli ruumishuone',
+      otsikko: 'Linnake, jossa oli ruumishuone',
       aanikansio: 'grand-chatelet/v2',
       jaksot: [
         {
@@ -193,9 +193,9 @@ export const EUROOPAN_KADONNEET = {
           osa: 'tapahtuma',
           aanite: 'kertoja-2-jakso2',
           kuva: 'vankila',
-          teksti: 'Vankeina olivat François Villon, Molière velkojen takia vuonna 1645 ja rosvopäällikkö '
-            + 'Cartouche vuonna 1721. Linnakkeen kuoppasolu, la Fosse, kapeni alaspäin kuin kartio, eikä '
-            + 'vanki voinut seistä eikä maata kunnolla.',
+          teksti: 'Vankeina olivat runoilija François Villon, Molière velkojen takia vuonna 1645 ja rosvopäällikkö '
+            + 'Cartouche vuonna 1721. Kuoppasolu la Fosse kapeni alaspäin, eikä vanki voinut siinä seistä '
+            + 'eikä maata kunnolla.',
           vuodet: [
             { vuosi: '1645', selite: 'Molière vangiksi', kohta: 'vuonna 1645' },
             { vuosi: '1721', selite: 'Cartouche vangiksi', kohta: 'vuonna 1721' },
