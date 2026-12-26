@@ -4,8 +4,8 @@
   "aika": "2026-12-25T09:21:55.546Z"
  },
  "AIHEET.md": {
-  "sha": "523c47e6114d3f42",
-  "aika": "2026-12-26T13:44:58.409Z"
+  "sha": "bc58f9657fb875e9",
+  "aika": "2026-12-26T17:16:27.216Z"
  },
  "KIRJASTOT.md": {
   "sha": "d92fbc7bd2208b9c",
@@ -44,8 +44,8 @@
   "aika": "2026-12-13T13:48:07.617Z"
  },
  "aiheet/lehti-ja-nostot.md": {
-  "sha": "8a7360f8a65654ee",
-  "aika": "2026-12-20T11:24:57.811Z"
+  "sha": "f62222e58517455d",
+  "aika": "2026-12-26T17:16:27.216Z"
  },
  "aiheet/pulu-ja-kysymykset.md": {
   "sha": "82d9ff428acc92a0",
@@ -80,8 +80,8 @@
   "aika": "2026-12-25T12:09:22.902Z"
  },
  "aiheet/ui-pohjat.md": {
-  "sha": "d8a47c99f064c906",
-  "aika": "2026-12-26T07:44:56.711Z"
+  "sha": "f4ec36e8a0bbc8c9",
+  "aika": "2026-12-26T17:16:22.526Z"
  },
  "aiheet/testit.md": {
   "sha": "fe45b113c2a6c2db",
@@ -160,8 +160,8 @@
   "aika": "2026-12-25T14:57:30.389Z"
  },
  "aiheet/museot.md": {
-  "sha": "53f4588ad84ed243",
-  "aika": "2026-12-25T17:48:44.905Z"
+  "sha": "91f5c098726dec55",
+  "aika": "2026-12-26T17:02:14.714Z"
  },
  "aiheet/linssit.md": {
   "sha": "3f019a2d13b6f3cb",
@@ -624,8 +624,8 @@
   "aika": "2026-12-22T22:48:15.472Z"
  },
  "KIRJASTOT-swift-peli.md": {
-  "sha": "87e9cabb692dfeb2",
-  "aika": "2026-12-26T13:44:58.409Z"
+  "sha": "4d2afa16dd4f069b",
+  "aika": "2026-12-26T15:55:32.652Z"
  },
  "KIRJASTOT-swift-tekniikka.md": {
   "sha": "1d15873d4773fc57",
@@ -664,7 +664,7 @@
   "aika": "2026-12-25T09:25:21.697Z"
  },
  "paatokset/2026-12/26.md": {
-  "sha": "97dfc2b7f120834c",
-  "aika": "2026-12-26T15:38:57.989Z"
+  "sha": "824fddf001c5a373",
+  "aika": "2026-12-26T17:00:07.775Z"
  }
 }
