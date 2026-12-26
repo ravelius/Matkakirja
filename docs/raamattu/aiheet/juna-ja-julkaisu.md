@@ -15,7 +15,7 @@ SÄÄNNÖT:
 10. Web-repon sisältö-, raportti-, ohje-PR:t PT vihreinä. [R-10.12][P-261109-1]
 11. Palaute-erä junaan pääosan todennuttua; PT loput. [R-10.9]
 12. = 7. [R-10.14]
-13. Ajot ja mittaukset: tilinvaihto.md 0.7 [P-261226-30]
+13. Ajot: tilinvaihto.md 0.7 [P-261226-30][P-261226-31]
 14. = 7. [R-10.8]
 15. Osoittimet yhteisiä: vanhalle osaamaton data uuteen; vastaus vain lisäten. [R-9.8]
 16. Osoitin vaihtuu päähaaraan yhdistäessä; mallipakettien JU PT:n kuittauksella. [R-10.14]
