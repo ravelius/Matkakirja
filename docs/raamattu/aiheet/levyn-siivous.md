@@ -12,7 +12,7 @@ SÄÄNNÖT:
 13. Levytila haetaan aina ensin ja ajoissa omista vanhoista tiedostoista (tili koodaus). PT siivoaa työpuut säännön 8 mukaan päivittäin, ei vasta rajan alla; levyn luku ja suurimmat jäljellä olevat erät joka nippuun. Tavoite vähintään 110 Gi vapaana, vain omista. [P-261224-5] Muiden tiedostojen (soitinkirjastot, muut tilit, Codex) poistoa tai siirtoa ei ehdoteta KK:lle eikä omistajalle. [P-261224-2] [P-261224-3]
 
 EI VIKA:
-- Siirretyn kansion paikalla T7-linkki. T7:lle myös omat puut ja lokit, uusin puu ensin: siirra-puu-t7.zsh, siirra-lokit-t7.py. [P-261224-61] [P-261224-62] [P-261224-63]
+- Siirretyn kansion paikalla T7-linkki. T7:lle myös omat puut ja lokit, uusin puu ensin: siirra-puu-t7.zsh, siirra-lokit-t7.py. [P-261224-61] [P-261224-62] [P-261224-63] [P-261226-6: vain puut, joita käynnissä oleva sessio ei käytä]
 
 TEKOTAPA:
 - Siirrot tools/levy/ika_kartoitus.py, siirra_t7.py; yöllä simu_yosiivous.py.
