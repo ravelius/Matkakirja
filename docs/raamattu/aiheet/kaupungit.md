@@ -17,9 +17,9 @@ SÄÄNNÖT:
 23. Talo-osat katukuvista (Louvre-Notre-Dame ensin), kaikki kerrokset: tyylikausi, yleisyys, värit kirjastoon, pienet palat[P-261209-32][P-261220-17]
 24. Puut kerralla uusiksi: laji paikasta, tapa tutkien; tiheä metsä pintana[P-261215-7][P-261218-4][-5]
 25. Portaat samasta talosta; vaihto: virhe ≤1 px[P-261215-15]
-26. Vaalennus nähtävyyksiin, ei taloihin, oikeasta valosta (kaaret tummat); veden välke, lasin heijastus paljon, myös nähtävyydet[P-261224-20][-21][-23]
+26. Vaalennus nähtävyyksiin, ei taloihin, oikeasta valosta (kaaret tummat); veden välke, lasin heijastus paljon, myös nähtävyydet[P-261224-20][-23]
 27. Pilvet valokuvamaisiksi; M1 60 fps[P-261225-46]
-28. Laskeutumispisteet kävelyyn parhaille paikoille, muualle ei; vanhan näköalapaikat mukaan; suunnitelma omistajalle ensin[P-261226-14][-15]
+28. Laskeutumispisteet 4, näköalapaikat 3, isoisän silmin Pont Neufillä; kävely vain pisteiden alueilla ≤ 150 m[P-261226-14][-15][-17]
 EI VIKA:
 - Kortin pieni herokuva
 TEKOTAPA:
