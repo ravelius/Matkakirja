@@ -75,6 +75,7 @@ Omistaja 13.04: "Tarkoitus tehdä maksimi määrä töitä … pitää käyttä�
 1. Saman kysymyksen mittaukset yhteen käännökseen (epäillyt käynnistysargumentteina) ja yhteen iPad-istuntoon; puolituksen käännökset yhtenä eränä.
 2. --skip-build-testit lyhyinä 3. paikalle; lähdesäännöt ohi raskaan jonon; raskaita ajoja enintään 2. Tarkennus (OMISTAJAN PÄÄTÖS 26.12.2026 klo 23.22): "siis tämä: Hyväksyin korjauksen: nämä lyhyet ajot pääsevät omalle kolmannelle paikalleen, ja raskaita ajoja on edelleen enintään kaksi rinnan." Toteutus: julkaisija-tyokalut/kaannosvuoro.py.
 3. Pilviajot vain omistajan valinnalla.
+4. Codexin paikka (OMISTAJAN PÄÄTÖS 26.12.2026 klo 23.32, P-261226-31: "codexille pitää varata toinen raskas käännöspaikka jos sillä on jonossa asioita"): kahdesta raskaasta paikasta toinen on Codexin aina, kun Codexilla on ajoja jonossa; muuten molemmat talon. Katto 2 ja lyhyiden 3. paikka ennallaan.
 Sama JU:n ajojono-ohjeessa (uusi JU ei pura). Kortti juna-ja-julkaisu 13.
 
 ## 1. Kaikki sessiot nollataan heti aluksi (omistaja 30.10.2026 klo 19.22; Raamattu 7.37)
