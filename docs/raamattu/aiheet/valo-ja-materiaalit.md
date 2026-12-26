@@ -13,6 +13,7 @@ SÄÄNNÖT:
 8. Sää: kortti valo-ja-varjot 8. [R-2.99]
 9. Taivas, kaupungin valo ja varjot: kortti valo-ja-varjot 9. [P-261208-5]
 10. Yö ja ilta: kortti valo-ja-varjot 10. [R-2.101]
+11. Veden välke holveissa: sillan holvin alapinta veden yllä saa auringon välkkeen joesta kaikkiin siltoihin yhdellä yleisellä säännöllä datasta, ei silta kerrallaan; vaalennus vain oikeasta valon lähteestä (P-261224-21). [P-261226-11]
 
 EI VIKA:
 - Ks. uudet kortit.
