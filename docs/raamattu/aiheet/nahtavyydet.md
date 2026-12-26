@@ -17,10 +17,10 @@ SÄÄNNÖT:
 14. Sillat: ensin Pont Royal rinnakkain; muut: pilarilisäkkeille porrashattu, lika, ikä, holvikivet kaaren alle.[P-261130-27]
 15. Tarinan kuva vasta kohdassaan; mainitusta (kaiverrus) kuva; esittely väljä.[P-261202-25]
 16. Kohteen (myös haetun) teksti, lisätieto napauttamatta (maksu oikeudet-ja-ansainta 3).[P-261204-14][P-261204-18]
-17. Codex ei tee mitään (korvaa [P-261211-34]); näkymät, ND:n terassikin, oikeasta pelistä.[P-261226-2] Esittelyt: PK.[P-261226-26] ND:n kohta napauttaen tieto + 3D-malli, vähän lappuja.[P-261226-27]
+17. Codex ei tee mitään (korvaa [P-261211-34]); näkymät, ND:n terassikin, oikeasta pelistä.[P-261226-2] Esittelyt: PK.[P-261226-26] ND:n kohta napauttaen tieto + 3D-malli; vähemmän lappuja.[P-261226-27]
 18. Pariisin osat (Opus): kova tavoite, vapaat kädet, kohde kerralla, ei väliversioita, xhigh; vanhat valokuvat ensin, Codexin havainnekuvat; kirjasto tyyleittäin; VS: nopeus; Bob päivitys ensin. ND:n sisus erikseen.[P-261223-32][P-261223-14][P-261223-15][P-261223-16][P-261223-17][P-261223-18][P-261223-21][P-261223-22][P-261223-26][P-261223-49][P-261225-2]
 19. Tekstit uusiksi (vanha peli aineistoa); ennen sivua ei-kirjoittaja lukee kaupungin; malli Lontoo, Siina.[P-261224-42]
-20. ND: aukiolta kävellen sisään saumatta.[P-261225-41][P-261226-27][P-261226-29]
+20. Sisällä veto liukuu. ND: aukiolta kävellen sisään saumatta.[P-261225-41][P-261226-27]
 21. Codexin kierros 1:1, ei uusiksi: 580d44dc91 (Unity-C#)→Swift: samat napit, tekstit, luvut, erolistalla; poikkea vain omistajan vioissa.[P-261225-47]
 EI VIKA: Tripon muoto (ND:n tornit) korvaukseen asti; lasipyramidi läpinäkyy[P-261221-10]
 TEKOTAPA: mallit-ja-3d, grafiikan-tuotanto, valmiin-maaritelma, kartan-merkit-ja-nimet, google-laatat-ja-ehdot. Piirto: docs/moduulit/kaupungit.md. Esityskuva: talo 1/3 leveä.
