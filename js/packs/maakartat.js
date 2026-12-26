@@ -5452,8 +5452,9 @@ export const KAUPUNKIKARTAT = {
         nosto: 'nosto-kirahvin-kavelymatka',
       },
       {
-        // KK 20.52 12.11.2026 (vaihtoehto A): Pariisin aarretehtävän vihje osoittaa tähän (Quai Voltaire).
-        nimi: 'Bukinistit 1859', merkki: 'tiimalasi', tarinapaikka: true, tyyppi: 'ilmio', lat: 48.859, lon: 2.33075,
+        // KK 20.52 12.11.2026 (vaihtoehto A): Pariisin aarretehtävän vihje osoittaa tähän.
+        // PT/Johtaja 25.12.2026 klo 20.28: yksi ranta, Quai de Montebello (Coletten kohtaamispiste); ennen Quai Voltaire.
+        nimi: 'Bukinistit 1859', merkki: 'tiimalasi', tarinapaikka: true, tyyppi: 'ilmio', lat: 48.8518329, lon: 2.3493746,
         nosto: 'nosto-pariisin-bukinistit',
       },
       {

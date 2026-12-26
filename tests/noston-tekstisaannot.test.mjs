@@ -119,7 +119,7 @@ test('erät 1 ja 2 (17 jaksollista): neljä tai viisi jaksoa, pituus 700–1 000
   const b = kaikki.find((x) => x.id === 'bastilji');
   assert.equal(b.aanikansio, 'bastilji/v2');
   assert.deepEqual(b.jaksot.map((x) => x.aanite), ['kertoja-1-jakso1', 'kertoja-2-jakso3', 'kertoja-3-jakso4', 'kertoja-4-jakso5']);
-  assert.equal(merkkeja(b.jaksot.map((x) => x.teksti).join('\n\n')), 915, 'Bastiljin äänitettyjen palojen yhteispituus muuttui');
+  assert.equal(merkkeja(b.jaksot.map((x) => x.teksti).join('\n\n')), 934, 'Bastiljin äänitettyjen palojen yhteispituus muuttui'); // 915 → 934: P-261225-39 (omistaja: korjaa äänitetyt tekstit)
   assert.ok(b.jaksot[0].teksti.startsWith('Bastilji rakennettiin 1300-luvun lopulla vartioimaan Pariisin itäistä porttia'));
   assert.ok(b.jaksot[2].teksti.startsWith('Purku alkoi jo samana iltana.'));
 });
@@ -157,7 +157,7 @@ test('erä 2 (9 tarinapaikkaa): kappalemuoto, 3–4 kappaletta, 700–1 000 merk
   // M6: visan vastaus kuuluu yhä tekstiin.
   const teksti = (x) => (x.id === 'vrain-lucas-kirjevaarennokset' ? `${x.kortti} ${x.teksti}` : (x.teksti ?? x.lunastus.join('\n\n')));
   const vastaus = { kyyhkyposti: 'mikrofilm', impressionistit: 'otsikoi', 'kirahvin-kavelymatka': 'liian vaarallisena',
-    'pariisin-bukinistit': 'kantaa pois joka ilta', 'carmenin-ensi-ilta': 'Wienissä', 'notre-damen-kukko': 'raunioista lommoilla',
+    'pariisin-bukinistit': 'kantaa pois joka ilta', 'carmenin-ensi-ilta': 'Wienissä', 'notre-damen-kukko': 'raunioista lommoille painuneena',
     'pariisin-patonki': 'presidentinpalatsille', 'vrain-lucas-kirjevaarennokset': 'ranskaksi' };
   for (const x of kentat) {
     if (!vastaus[x.id]) continue;

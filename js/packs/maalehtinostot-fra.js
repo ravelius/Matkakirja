@@ -289,8 +289,7 @@ const JAKO = [
       },
     },
     visa: {
-      kysymys: 'Mitkä kolme eläintä matkustivat ensimmäisessä '
-        + 'ilmapallolennossa?',
+      kysymys: 'Mitkä kolme eläintä olivat ilmapallon ensimmäiset matkustajat?',
       vaihtoehdot: [
         'Lammas, ankka ja kukko',
         'Koira, kissa ja kana',
@@ -310,7 +309,7 @@ const JAKO = [
     symboli: 'sana',
     lahi: true,
     teksti: "Ranskan armeijalle kehitettiin 1800-luvun alussa "
-      + "’yökirjoitus’, kohopistejärjestelmä, jonka avulla sotilaat "
+      + "”yökirjoitus” – kohopistejärjestelmä, jonka avulla sotilaat "
       + 'pystyivät lukemaan viestejä pimeässä sormin. Sen keksijä '
       + 'Charles Barbier toi menetelmän Pariisin sokeainkouluun, '
       + 'jossa kolmevuotiaana isänsä satulasepänverstaassa naskalin '
@@ -349,9 +348,8 @@ const JAKO = [
     nimio: 'Joseph Meister',
     symboli: 'historia',
     lahi: true,
-    teksti: 'Louis Pasteur pelkäsi heinäkuussa 1885 kahta asiaa: '
-      + 'yhdeksänvuotiaan Joseph Meisterin kuolemaa raivotautiin ja '
-      + 'omaa asemaansa, sillä hän oli kemisti eikä laillistettu '
+    teksti: 'Louis Pasteur pelkäsi heinäkuussa 1885, että yhdeksänvuotias Joseph Meister '
+      + 'kuolisi raivotautiin, ja pelkäsi myös asemansa puolesta, sillä hän oli kemisti eikä laillistettu '
       + 'lääkäri eikä olisi saanut hoitaa ketään. Koira oli purrut '
       + 'poikaa pahoin raivotautisena. Pasteur kutsui paikalle kaksi '
       + 'lääkärikollegaa, jotka totesivat pojan kuolevan joka '
@@ -403,13 +401,9 @@ const JAKO = [
     teksti: "Bordeaux'n eteläpuolella kohoava Dune du Pilat on "
       + 'Euroopan korkein hiekkadyyni — vuonna 2018 mitattuna 106,6 '
       + 'metriä korkea, lähes kolme kilometriä pitkä, hiekkaa '
-      + 'yhteensä kuusikymmentä miljoonaa kuutiometriä. Toisen '
-      + 'maailmansodan aikaiset saksalaiset bunkkerit rakennettiin '
-      + 'aikanaan maan tasalle, mutta dyyni on siitä lähtien '
-      + 'vaeltanut hitaasti sisämaahan ja hautautunut osittain omaan '
-      + 'hiekkaansa, joten osa bunkkereista näkyy nyt korkealla '
-      + 'rinteessä puoliksi hiekan peitossa. Dyyni nielee alleen myös '
-      + 'mäntymetsää ja teitä. Vielä 1930-luvulla paikkaa kutsuttiin '
+      + 'yhteensä kuusikymmentä miljoonaa kuutiometriä. Dyyni vaeltaa hitaasti sisämaahan päin ja on haudannut alleen '
+      + 'taloja, teitä ja osia toisen maailmansodan aikaisesta '
+      + 'saksalaisten Atlantin vallista. Myös mäntymetsä saa väistyä. Vielä 1930-luvulla paikkaa kutsuttiin '
       + 'nimellä Les Sabloneys, uudet hiekat.',
     // -1,21166667 E / 44,59 N — en-Wikipedia "Dune of Pilat",
     // prop=coordinates (haettu 14.9.2026). Dyyni on tekstissä nimeltä.

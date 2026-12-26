@@ -227,7 +227,7 @@ export const FOKUSVIRTA_PARIISI = {
         + 'valokuvaaja René Dagron, joka oli saanut vuonna 1859 patentin mikrovalokuvaukselle.'
         + '\n\n'
         + 'Kun preussilaiset sulkivat Pariisin syyskuussa 1870, lennätinlangat ja Seinen pohjassa '
-        + 'kulkenut salakaapeli katkaistiin. Lähes ainoa reitti kaupunkiin päin oli kirjekyyhky, ja '
+        + 'kulkenut salakaapeli katkaistiin. Kaupunkiin päin viestit toi enää lähinnä kirjekyyhky, ja '
         + 'kyyhkyt vietiin ulos ilmapalloilla.'
         + '\n\n'
         + 'Sopimus Dagronin kanssa allekirjoitettiin marraskuun alussa. Hän pienensi viestit '
@@ -248,7 +248,9 @@ export const FOKUSVIRTA_PARIISI = {
         laji: 'maalaus',
         lyhyt: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
         selite: 'Kyyhkynen lentoon Pariisin kattojen yllä, 1870-71',
-        lahde: 'Jacques Guiaud ja Jules Didier (maalaus; vedoksen kuvaaja tuntematon), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        lahde: 'Jacques Guiaud ja Jules Didier (maalaus; vedoksen kuvaaja '
+          + 'tuntematon), Paris Musées / Musée Carnavalet, Wikimedia '
+          + 'Commons (CC0), rajattu',
         tekija: 'Jacques Guiaud ja Jules Didier (maalaus), valokuvavedos tuntematon',
         lisenssi: 'CC0',
         leveys: 1200,
@@ -329,7 +331,8 @@ export const FOKUSVIRTA_PARIISI = {
         + 'esittääkseen työnsä itse. Ensimmäinen näyttely pidettiin huhtikuussa 1874 valokuvaaja '
         + 'Nadarin ateljeessa, ja mukana oli kolmekymmentä taiteilijaa.'
         + '\n\n'
-        + 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impression, soleil levant ja otsikoi juttunsa '
+        + 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impressio, auringonnousu (Impression, soleil '
+        + 'levant) ja otsikoi juttunsa '
         + '”Impressionistien näyttely”. Pilkkanimi jäi ryhmän nimeksi. Heidän viimeinen yhteinen '
         + 'näyttelynsä pidettiin vuonna 1886.'
         + '\n\n'
@@ -358,7 +361,7 @@ export const FOKUSVIRTA_PARIISI = {
           laji: 'valokuva',
           lyhyt: 'Nadarin ateljeen julkisivu noin vuonna 1860',
           selite: 'Nadarin ateljeen julkisivu noin vuonna 1860',
-          lahde: 'Nadar, Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          lahde: 'Nadar, Wikimedia Commons (Public domain), rajattu',
           tekija: 'Nadar (Gaspard-Félix Tournachon)',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -367,8 +370,10 @@ export const FOKUSVIRTA_PARIISI = {
         {
           osoite: 'https://media.matkakirja.app/kuvat/monet-1874-impression.jpg',
           laji: 'maalaus',
-          lyhyt: 'Claude Monet’n Impression, soleil levant, 1872',
-          selite: 'Claude Monet’n Impression, soleil levant, 1872',
+          lyhyt: 'Claude Monet’n Impressio, auringonnousu (Impression, soleil '
+            + 'levant), 1872',
+          selite: 'Claude Monet’n Impressio, auringonnousu (Impression, soleil '
+            + 'levant), 1872',
           lahde: 'Claude Monet, Wikimedia Commons (Public domain), rajattu',
           tekija: 'Claude Monet',
           lisenssi: 'Public domain',
@@ -395,7 +400,8 @@ export const FOKUSVIRTA_PARIISI = {
           'Kriitikon pilkkaavasta otsikosta',
         ],
         oikea: 2,
-        fakta: 'Yhdistyksen oikea nimi oli pitkä ja virallinen. '
+        fakta: 'Kriitikko Louis Leroy ivasi Monet’n maalausta Impression, '
+          + 'soleil levant, ja otsikosta tuli liikkeen nimi. '
           + 'Ensimmäiseen näyttelyyn huhtikuussa 1874 osallistui '
           + 'kolmekymmentä taiteilijaa.',
       },
@@ -601,7 +607,8 @@ export const FOKUSVIRTA_PARIISI = {
         laji: 'maalaus',
         lyhyt: 'Marseillen satama noin vuonna 1825',
         selite: 'Marseillen satama noin vuonna 1825',
-        lahde: 'Ambroise Louis Garneray (Commons-tekijäkenttä: McLeod), n. 1825, Wikimedia Commons (Public domain), rajattu',
+        lahde: 'Ambroise Louis Garneray, n. 1825, Wikimedia Commons (Public '
+          + 'domain), rajattu',
         tekija: 'Ambroise Louis Garneray (kuvauksen mukaan; tiedoston tekijäkenttä McLeod)',
         lisenssi: 'Public domain',
         leveys: 1200,
@@ -694,17 +701,18 @@ export const FOKUSVIRTA_PARIISI = {
           'Peittää ne purjekankaalla',
         ],
         oikea: 0,
-        fakta: 'Laatikot sai jättää kaiteeseen vasta vuonna 1891.',
+        fakta: 'Vasta vuodesta 1891 laatikot sai jättää yöksi kaiteelle.',
       },
       lunastus: [
         'Seinen rantamuurin kirjakauppiaita kutsutaan bukinisteiksi, ja nimi kertoo, mitä laatikoissa '
-          + 'on: ranskan arkikielen sana bouquin tarkoittaa kirjaa. Kulkukauppiaat myivät kirjoja '
+          + 'on: ranskan sana bouquin tarkoittaa vanhaa kirjaa ja arkikielessä '
+          + 'mitä tahansa kirjaa. Kulkukauppiaat myivät kirjoja '
           + 'Pariisin kaduilla jo 1500-luvulta, ja Pont Neufin valmistuttua vuonna 1606 he asettuivat '
           + 'sillalle.',
         'Vuonna 1649 annettiin määräys, joka kielsi kirjojen myynnin sillalla, ja ennen '
           + 'vallankumousta myyjiä oli jo noin 300. Sana bouquiniste kirjattiin ensi kertaa vuoden 1752 '
           + 'sanakirjaan.',
-        'Heitä koskeva erityismääräys annettiin 10. lokakuuta 1859: myyjät saivat jäädä rannoille, '
+        'Bukinisteja koskeva määräys annettiin 10. lokakuuta 1859: myyjät saivat jäädä rannoille, '
           + 'mutta laatikot piti silti kantaa pois joka ilta. Laatikot sai jättää kaiteeseen vasta vuonna '
           + '1891, ja vuoden 1900 tienoilla niille tuli nykyinen tummanvihreä väri, sama kuin junanvaunuissa.',
         'Nyt yli 200 bukinistia myy vanhoja kirjoja kolmen kilometrin matkalla, ja vuonna 2019 heidän '
@@ -764,12 +772,12 @@ export const FOKUSVIRTA_PARIISI = {
         'Kuinka kauan bukinistit ovat olleet Seinen rannoilla?',
         'Mihin bukinistit asettuivat, kun Pont Neuf valmistui?',
       ],
-      // Quai Voltaire, 48,859 N / 2,33075 E (esittelypaikoista, vaihtoehto A).
+      // Quai de Montebello, 48,8518329 N / 2,3493746 E (sama piste kuin kohtaamispiste; PT 25.12.2026).
       paikka: {
         nimi: 'Bukinistit 1859',
         laudat: {
-          maailmankartta: { x: 5911.1, y: 1439.5 },
-          europe: { x: 256, y: 608.6 },
+          maailmankartta: { x: 5911.6, y: 1439.8 },
+          europe: { x: 256.3, y: 608.8 },
         },
       },
     },
@@ -868,7 +876,8 @@ export const FOKUSVIRTA_PARIISI = {
         laji: 'piirros',
         lyhyt: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
         selite: 'Opéra-Comiquen toinen Salle Favart, rakennettu 1840',
-        lahde: 'Théodore Charpentier (litografia, kuvana Gourret 1983 -kirjassa), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+        lahde: 'Théodore Charpentier (litografia, kuvana Gourret 1983 '
+          + '-kirjassa), Wikimedia Commons (Public domain), rajattu',
         tekija: 'Théodore Charpentier',
         lisenssi: 'Public domain',
         leveys: 1200,
@@ -880,7 +889,8 @@ export const FOKUSVIRTA_PARIISI = {
           laji: 'valokuva',
           lyhyt: 'Célestine Galli-Marié Carmenin roolipuvussa',
           selite: 'Célestine Galli-Marié Carmenin roolipuvussa',
-          lahde: 'Atelier Nadar (n. 1875), Wikimedia Commons (Public domain), esirajattu ja rajattu',
+          lahde: 'Atelier Nadar (n. 1875), Wikimedia Commons (Public domain), '
+            + 'rajattu',
           tekija: 'Atelier Nadar',
           lisenssi: 'Public domain',
           leveys: 1200,
@@ -1117,7 +1127,7 @@ export const FOKUSVIRTA_PARIISI = {
           + 'Katon alla paloi tammirungoista tehty kattotuolisto, joka oli pääosin 1200-luvulta.',
         'Tornin huipulla seisoi kukko, jonka sisään oli suljettu pyhäinjäännöksiä, muun muassa pala '
           + 'orjantappurakruunua. Ensin sitä luultiin tuhoutuneeksi, mutta se löytyi seuraavana päivänä '
-          + 'raunioista lommoilla. Onnea oli muutenkin: kuusitoista patsasta oli nostettu katolta '
+          + 'raunioista lommoille painuneena. Onnea oli muutenkin: kuusitoista patsasta oli nostettu katolta '
           + 'korjattavaksi vain päiviä ennen paloa.',
         'Ensimmäinen messu palon jälkeen pidettiin kesäkuussa 2019 kypärät päässä. Uusi kullattu '
           + 'kukko asennettiin tornin huipulle 16. joulukuuta 2023, ja sen sisään pantiin samat '
@@ -1183,7 +1193,7 @@ export const FOKUSVIRTA_PARIISI = {
         kysymys: 'Tornin huipulla seisonut kukko luultiin ensin '
           + 'tuhoutuneeksi. Miten sille kävi?',
         vaihtoehdot: [
-          'Se löytyi seuraavana päivänä raunioista lommoilla',
+          'Se löytyi seuraavana päivänä raunioista lommoille painuneena',
           'Se sulaa löydettiin holvin raunioista',
           'Siitä jäi jäljelle vain pyhäinjäännökset',
         ],
@@ -1274,8 +1284,8 @@ export const FOKUSVIRTA_PARIISI = {
       valokuva: {
         osoite: 'https://media.matkakirja.app/kuvat/patonki-1994-nykyinen.jpg',
         laji: 'valokuva',
-        lyhyt: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
-        selite: 'Suihkulähde ja palatsin puutarhajulkisivu Pariisissa',
+        lyhyt: 'Élysée-palatsi eli presidentinpalatsi puutarhan puolelta',
+        selite: 'Élysée-palatsi eli presidentinpalatsi puutarhan puolelta',
         lahde: 'Leurent.t, Wikimedia Commons (CC BY-SA 4.0), rajattu',
         tekija: 'Leurent.t',
         lisenssi: 'CC BY-SA 4.0',
@@ -1339,7 +1349,8 @@ export const FOKUSVIRTA_PARIISI = {
         laji: 'valokuva',
         lyhyt: 'Rue de Belleville helmikuussa 1910',
         selite: 'Rue de Belleville helmikuussa 1910',
-        lahde: 'Eugène Gossin, 1910, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        lahde: 'Eugène Gossin, 1910, Paris Musées / Musée Carnavalet, '
+          + 'Wikimedia Commons (CC0), rajattu',
         tekija: 'Eugène Gossin (Musée Carnavalet / Paris Musées)',
         lisenssi: 'CC0',
         leveys: 1200,
@@ -1351,7 +1362,8 @@ export const FOKUSVIRTA_PARIISI = {
           laji: 'valokuva',
           lyhyt: 'Asuntovaunut Porte de Choisyn luona, 1913',
           selite: 'Asuntovaunut Porte de Choisyn luona, 1913',
-          lahde: 'Eugène Atget, 1913, Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+          lahde: 'Eugène Atget, 1913, Paris Musées / Musée Carnavalet, '
+            + 'Wikimedia Commons (CC0), rajattu',
           tekija: 'Eugène Atget (Musée Carnavalet / Paris Musées)',
           lisenssi: 'CC0',
           leveys: 1200,

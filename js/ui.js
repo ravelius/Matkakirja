@@ -20072,7 +20072,8 @@ export class UI {
     this.typeText(
       document.getElementById('winner-text'),
       `Rahat loppuivat ${paikka}, matkan ${loppu.paiva}. päivänä. `
-        + `Laukussa ${p.finds?.length ?? 0} löytöä${maat.size ? ` ${maat.size} maasta` : ''} ja ${p.stars ?? 0} unohdettua aarretta.`,
+        + `Laukussa ${p.finds?.length ?? 0} ${p.finds?.length === 1 ? 'löytö' : 'löytöä'}${maat.size ? ` ${maat.size} maasta` : ''} `
+        + `ja ${p.stars ?? 0} ${p.stars === 1 ? 'unohdettu aarre' : 'unohdettua aarretta'}.`,
       'winner',
     );
     const roamBtn = document.getElementById('winner-roam');

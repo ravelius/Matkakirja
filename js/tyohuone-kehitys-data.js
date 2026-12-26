@@ -429,7 +429,7 @@ export const KAARI_PAKETIT = {
       kysymys: {
         // Vihje: tarinapaikka, jonka jutusta vastaus löytyy (= kohdekartan kohteen `nosto`).
         lahde: 'nosto-pariisin-bukinistit',
-        vihje: 'Kysyn sinulta Seinen rannan kirjakauppiaista. Etsi tiimalasi Quai Voltairen rantamuurilta.',
+        vihje: 'Kysyn sinulta Seinen rannan kirjakauppiaista. Etsi tiimalasi Quai de Montebellon rantamuurilta.',
         q: 'Seinen rannalla kirjoja on myyty laatikoista vuosisatoja. '
           + 'Mistä myyjien nimi bukinisti tulee?',
         vaihtoehdot: [

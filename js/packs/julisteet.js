@@ -128,7 +128,7 @@ export const JULISTEET = {
     tiedosto: 'tuotanto/tuot-pariisi.png',
     kaupunki: 'Pariisi',
     otsikko: 'Pariisi 1889',
-    lyhyt: 'Pariisi 1889: maailmannäyttely avaa juuri valmistuneen, maailman korkeimman Eiffel-tornin.',
+    lyhyt: 'Pariisi 1889: maailmannäyttely esittelee juuri valmistuneen, maailman korkeimman Eiffel-tornin.',
     selite: 'Maailmannäyttely avattiin 6. toukokuuta 1889, ja sitä varten '
       + 'rakennettu Eiffel-torni oli valmistuessaan maailman korkein '
       + 'rakennelma.',

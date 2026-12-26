@@ -6249,8 +6249,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           tiedosto: 'Paris skyline from the observation deck of the Montparnasse tower, July 2015.jpg',
-          selite: 'Montparnassen torni rakennettiin 1969–1973, ja se on yhä '
-            + 'Pariisin kaupungin korkein rakennus.',
+          selite: 'Montparnassen torni rakennettiin 1969–1973, ja se on yhä Pariisin kantakaupungin korkein pilvenpiirtäjä.',
           lahde: 'Joe deSousa, Wikimedia Commons (CC0)',
         },
       ],
@@ -6282,7 +6281,7 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           ampari: 'herokoe/hero-pariisi-eiffel.jpg',
-          lyhyt: 'Eiffel-torni rakennettiin 1889 väliaikaiseksi mutta pysyi korkeimpana kolme vuosikymmentä.',
+          lyhyt: 'Eiffel-torni rakennettiin 1889 väliaikaiseksi mutta pysyi korkeimpana neljä vuosikymmentä.',
           selite: 'Eiffel-torni rakennettiin vuoden 1889 '
             + 'maailmannäyttelyyn väliaikaiseksi, ja siitä tuli '
             + 'maailman korkein rakennelma neljäksi vuosikymmeneksi.',
@@ -6290,9 +6289,10 @@ export const KULTTUURI_KATEGORIAT = {
         },
         {
           ampari: 'herokoe/hero-pariisi-notre-dame.jpg',
-          lyhyt: 'Notre-Damea rakennettiin lähes 200 vuotta vuodesta 1163, ja se avattiin uudelleen 2024.',
-          selite: 'Notre-Damen katedraalia rakennettiin lähes '
-            + 'kaksisataa vuotta vuodesta 1163, ja vuoden 2019 '
+          lyhyt: 'Notre-Damea rakennettiin vuodesta 1163 yli sata vuotta, ja se '
+            + 'avattiin uudelleen 2024.',
+          selite: 'Notre-Damen katedraalia rakennettiin vuodesta 1163 yli sata '
+            + 'vuotta, ja vuoden 2019 '
             + 'tulipalon jälkeen se entisöitiin ja avattiin uudelleen '
             + '2024.',
           lahde: 'Matkakirjan havainnekuva',
@@ -6312,9 +6312,9 @@ export const KULTTUURI_KATEGORIAT = {
            * kahdella Sonnet-vaiheella.
            */
           ampari: 'saapumisintro/paris/20261013-uudet-6-8-v2/paris-6-nakoala-intro-v2.png',
-          lyhyt: 'Triumfikaaren aukiolta lähtee tähtenä kaksitoista avenuea, ja yksi niistä on '
+          lyhyt: 'Riemukaaren aukiolta lähtee tähtenä kaksitoista avenuea, ja yksi niistä on '
             + 'Champs-Élysées.',
-          selite: 'Triumfikaari vihittiin käyttöön 1836, kolmekymmentä vuotta rakennustöiden alun '
+          selite: 'Riemukaari vihittiin käyttöön 1836, kolmekymmentä vuotta rakennustöiden alun '
             + 'jälkeen. Terassille noustaan 284 askelmaa, ja ylhäältä aukeaa näkymä kaupungin '
             + 'katoille.',
           lahde: 'Matkakirjan havainnekuva',
@@ -6395,7 +6395,7 @@ export const KULTTUURI_KATEGORIAT = {
             + 'rakennettiin vuoden 1889 maailmannäyttelyyn väliaikaiseksi.',
           lahde: 'Benh LIEU SONG, Wikimedia Commons (public domain)',
         },
-        kappale: 'Pariisi on yllättävän pieni: kehäbulevardin sisään mahtuu '
+        kappale: 'Pariisi on yllättävän pieni: kehätien sisään mahtuu '
           + 'vain runsaat sata neliökilometriä, ja kaupungin halki kävelee '
           + 'päivässä. Kadut on tehty istumista varten, ja yhden kahvin '
           + 'hinnalla saa terassipaikan pitkäksi aikaa. Kaupunki jakautuu '
@@ -6469,7 +6469,8 @@ export const KULTTUURI_KATEGORIAT = {
                 },
                 {
                   tiedosto: 'Metro station entrance (édicule Guimard) Porte Dauphine Paris 16e 001.jpg',
-                  lyhyt: 'Guimardin valurautaiset metron sisäänkäynnit säilyivät lasikattoisina Porte Dauphinen asemalla.',
+                  lyhyt: 'Porte Dauphinen asemalla on säilynyt Guimardin lasikattoinen '
+                    + 'metron sisäänkäynti.',
                   selite: 'Hector Guimard piirsi metron sisäänkäynnit '
                     + 'valurautaisista vakio-osista, ja Porte Dauphinen '
                     + 'asemalla on säilynyt niistä lasikatteinen malli.',
@@ -6477,7 +6478,8 @@ export const KULTTUURI_KATEGORIAT = {
                 },
                 {
                   tiedosto: 'Street sign avenue de Tourville Paris.jpg',
-                  lyhyt: 'Emaloitu kadunnimikyltti (1890) muistaa amiraali ja marsalkka Tourvillea, 1642–1701.',
+                  lyhyt: 'Emaloitu kadunnimikyltti (1890) kertoo amiraali ja marsalkka '
+                    + 'Tourvillesta (1642–1701).',
                   selite: 'Emaloitu kadunnimikyltti vuodelta 1890 kertoo '
                     + 'myös, kuka nimen takana on: amiraali ja Ranskan '
                     + 'marsalkka Tourville, 1642–1701.',
@@ -6489,7 +6491,7 @@ export const KULTTUURI_KATEGORIAT = {
               otsikko: 'Seine',
               teksti: 'Seinen rannat ovat kaupungin pisin kävelyreitti. Jokea '
                 + 'reunustavat kivimuurit, ja niiden päällä seisovat '
-                + 'vihreät peltilaatikot: bouquinistit myyvät niistä '
+                + 'vihreät peltilaatikot: bukinistit myyvät niistä '
                 + 'käytettyjä kirjoja, vanhoja lehtiä ja julisteita, ja '
                 + 'ammattikunta on ollut rannoilla 1500-luvulta asti. '
                 + 'Kauppiaita on parisensataa ja laatikoita satoja, ja ne '
@@ -6703,7 +6705,7 @@ export const KULTTUURI_KATEGORIAT = {
               {
                 mita: 'Iltatunnelma',
                 tahdet: 2,
-                selite: 'Terassit ja katulyhdyt kantavat pitkälle, mutta '
+                selite: 'Illat jatkuvat terasseilla pitkään, mutta '
                   + 'viimeinen metro menee jo puoli kahdelta.',
               },
               {
@@ -6741,12 +6743,11 @@ export const KULTTUURI_KATEGORIAT = {
               },
               {
                 otsikko: 'Jonot',
-                teksti: 'Kärkikohteisiin jonotetaan: Eiffel-tornille voi mennä '
-                  + 'tunteja aamullakin, ja museokortti on olemassa juuri '
+                teksti: 'Kärkikohteisiin jonotetaan: Eiffel-tornilla jonotus voi kestää tunteja aamullakin, ja museokortti on olemassa juuri '
                   + 'jonojen takia.',
               },
               {
-                otsikko: 'Elokuun sulut',
+                otsikko: 'Elokuussa suljettu',
                 teksti: 'Elokuussa noin puolet pariisilaisista on itse '
                   + 'lomalla, ja moni pieni kauppa ja ravintola on kiinni.',
               },
@@ -6875,7 +6876,8 @@ export const KULTTUURI_KATEGORIAT = {
             + 'raadissa istuu ammattilaisia, toimittajia ja arvottuja tavallisia pariisilaisia. Voittaja saa rahapalkinnon ja yhden '
             + 'velvollisuuden: hän toimittaa presidentinpalatsin leivät '
             + 'seuraavan vuoden ajan.',
-          lyhyt: 'Pariisi on järjestänyt vuodesta 1994 kilpailun parhaasta patongista presidentin leipojaksi.',
+          lyhyt: 'Pariisi on vuodesta 1994 järjestänyt patonkikilpailun, jonka '
+            + 'voittaja leipoo presidentille.',
           selite: 'Pariisi on järjestänyt vuodesta 1994 kilpailun parhaasta '
             + 'perinteisestä patongista, ja voittaja toimittaa '
             + 'presidentinpalatsin leivät seuraavan vuoden ajan.',
@@ -6993,8 +6995,8 @@ export const KULTTUURI_KATEGORIAT = {
           'Kymmenen grammaa',
         ],
         oikea: 0,
-        fakta: 'Curiet eivät hakeneet radiumille patenttia vaan lähettivät '
-          + 'näytteitä vapaasti tutkijoille.',
+        fakta: 'Määrä oli noin kymmenesosagramma. Curiet eivät hakeneet '
+          + 'radiumille patenttia vaan lähettivät näytteitä vapaasti tutkijoille.',
       },
       nostot: [
         {
@@ -7142,11 +7144,11 @@ export const KULTTUURI_KATEGORIAT = {
           'Lasin mutka pysäytti ilman mukana kulkevan pölyn ja mikrobit',
           'Liemi oli suolattu',
           'Pullo oli tiiviisti suljettu',
-          'Ilma ei ollut vielä keksitty koeaineeksi',
+          'Pullon lasi esti liemen pilaantumisen',
         ],
         oikea: 0,
-        fakta: 'Tiedeakatemia palkitsi Pasteurin kokeet. Viinin kuumennusta '
-          + 'kutsutaan pastöroinniksi.',
+        fakta: 'Mutkaan jäivät pöly ja mikrobit. Tiedeakatemia palkitsi Pasteurin '
+          + 'kokeet. Viinin kuumennusta kutsutaan pastöroinniksi.',
       },
       nostot: [
         {
@@ -7283,8 +7285,8 @@ export const KULTTUURI_KATEGORIAT = {
       nimi: 'Historian hetki',
       otsikko: 'Historian hetki: Bastilji 1789',
       johdanto: 'Pariisin kansa hyökkäsi 14. heinäkuuta 1789 Bastiljin '
-        + 'linnoitukseen hakemaan sinne siirrettyä ruutia — linnoituksessa oli '
-        + 'vain seitsemän vankia ja 250 tynnyriä ruutia.',
+        + 'linnoitukseen hakemaan sinne siirrettyä ruutia, jota oli 250 '
+        + 'tynnyrillistä. Vankeja linnoituksessa oli vain seitsemän.',
       tehtava: {
         kysymys: 'Miksi pariisilaiset marssivat Bastiljiin 14. heinäkuuta 1789?',
         vaihtoehdot: [
@@ -7308,7 +7310,7 @@ export const KULTTUURI_KATEGORIAT = {
             + 'ihmisen kirjeellä ilman oikeudenkäyntiä. Kesällä 1789 hän erotti '
             + 'suositun ministerin Neckerin ja kokosi joukkoja kaupungin '
             + 'ympärille. Heinäkuun 14. aamuna kansa otti Invalidien '
-            + 'sotilaskodista yli 30 000 kivääriä, mutta ruutia sillä ei ollut. '
+            + 'sotilaskodista noin 30 000 kivääriä, mutta ruutia sillä ei ollut. '
             + 'Sitä uskottiin olevan Bastiljissa.\n\nLinnaa puolusti noin sata '
             + 'sotilasta kuvernööri de Launayn johdolla. Neuvottelut katkesivat, '
             + 'laukaukset alkoivat ja noin sata hyökkääjää kuoli, ennen kuin '

@@ -101,7 +101,7 @@ export const FOKUSKOHTEET_FRA = [
       'Mitä palatsin paikalla on nykyään?',
     ],
     // Näkyvät muodot jaksojen tekstistä (Tuileries-koe 17.11.2026).
-    korostukset: ['Katariina de Medici', 'Pariisin kommuuni'],
+    korostukset: ['Katariina de’ Medici', 'Pariisin kommuuni'],
     nappi: 'Palatsi, joka myytiin kivinä',
     laudat: {
       maailmankartta: { x: 5911.1, y: 1439.4 },
@@ -110,8 +110,8 @@ export const FOKUSKOHTEET_FRA = [
     // teksti lasketaan jaksoista tiedoston lopussa (Tuileries-koe).
     // Tuileries-koe (KK 11.38): jaksojen lähteet SK:n raportin kohdasta 2 (kaksi itsenäistä lähdettä per väite).
     // Lähdeaineisto: docs/raportit/tuileries-koe-teksti-20261117.md (ei pelaajalle näkyvään tekstiin).
-    lahde: 'Matkakirjan oma teksti · lähteinä napoleon.org, Mérimée PA00099072, paris.fr ja Louvre '
-      + '(tarkistettu 17.11.2026).',
+    lahde: 'Matkakirjan oma teksti · lähteinä napoleon.org, Mérimée, '
+      + 'paris.fr ja Louvre (tarkistettu 17.11.2026).',
     /*
      * JAKSOT (TUILERIES-KOE; omistaja 17.11.2026 klo 10.58 ja 10.51, KK 11.11
      * ja 11.16; suunnitelma scratchpad/keskustelukanava/suunnitelmat/
@@ -143,7 +143,7 @@ export const FOKUSKOHTEET_FRA = [
         aanite: 'kertoja-1-jakso1',
         kuva: 'loisto',
         teksti: 'Tuileries\'n palatsi oli Ranskan hallitsijoiden koti Pariisissa, ennen kuin se poltettiin ja '
-          + 'myytiin kivinä. Kuningatar Katariina de Medici aloitti sen rakentamisen Louvren viereen vuonna '
+          + 'myytiin kivinä. Kuningatar Katariina de’ Medici aloitti sen rakentamisen Louvren viereen vuonna '
           + '1564, ja palatsi seisoi yli kolmesataa vuotta.',
         vuodet: [
           { vuosi: '1564', selite: 'rakentaminen alkaa', kohta: 'vuonna 1564' },
@@ -363,7 +363,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tapahtuma',
         aanite: 'kertoja-3-jakso3',
         teksti: 'Kukaan ei huomannut mitään ennen seuraavaa päivää. Silloin maalari tuli kopioimaan taulua ja '
-          + 'löysi tyhjän seinän. Poliisi pidätti runoilija Guillaume Apollinairen, ja Pablo Picasso joutui '
+          + 'löysi tyhjän seinän. Poliisi pidätti syyttömän runoilijan Guillaume Apollinairen, ja Pablo Picasso joutui '
           + 'epäillyksi.',
       },
       {
@@ -542,9 +542,9 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tanaan',
         kuva: 'nyt',
         aanite: 'kertoja-4-jakso5',
-        teksti: 'Linnan paikalla on nyt aukio. Aukion pylväs muistuttaa vuoden 1830 vallankumouksesta, ei '
-          + '1789:stä. Tornin pohjakiviä on koottu Henri-Galli-puistoon, ja metroaseman laiturilla näkyy pala '
-          + 'vallihaudan muuria.',
+        teksti: 'Linnan paikalla on nyt aukio. Aukion pylväs muistuttaa vuoden 1830 vallankumouksesta, ei 1789:stä. Yhden tornin '
+          + 'perustuskiviä on koottu Henri-Galli-puistoon, ja Bastillen metroaseman laiturilla näkyy pala vallihaudan '
+          + 'muuria.',
         vuodet: [
           { vuosi: '1830', selite: 'vallankumous', kohta: '1830' },
         ],
@@ -695,8 +695,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tapahtuma',
         aanite: 'kertoja-3-jakso3',
         kuva: 'nayttely1889',
-        teksti: 'Tornin lupa oli kaksikymmentä vuotta. Vuonna 1898 sen huipulta lähetettiin ensimmäinen '
-          + 'radioyhteys Panthéoniin, ja tornista tuli radioasema, joten sitä ei purettu.',
+        teksti: 'Tornin lupa oli kaksikymmentä vuotta. Vuonna 1898 sen huipulta otettiin radioyhteys Panthéoniin, ja tornista tuli radioasema, joten sitä ei purettu.',
         vuodet: [
           { vuosi: '1898', selite: 'radioyhteys', kohta: 'Vuonna 1898' },
         ],
@@ -810,7 +809,7 @@ export const FOKUSKOHTEET_FRA = [
         aanite: 'kertoja-1-jakso1',
         kuva: 'piha',
         teksti: 'Sainte-Chapelle on kappeli Cité-saaren palatsin pihalla. Kuningas Ludvig IX rakennutti sen '
-          + 'säilyttämään Kristuksen orjantappurakruunua, ja se vihittiin vuonna 1248. Samassa palatsissa '
+          + 'säilyttämään Kristuksen omana pidettyä orjantappurakruunua, ja se vihittiin vuonna 1248. Samassa palatsissa '
           + 'ratkaistiin kuningattaren kaulanauhajuttu.',
         vuodet: [
           { vuosi: '1248', selite: 'kappeli vihitään', kohta: 'vuonna 1248' },
@@ -840,8 +839,8 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'kaanne',
         aanite: 'kertoja-4-jakso4',
         kuva: 'parlamentti',
-        teksti: 'Oikeudenkäynti pidettiin Pariisin parlamentissa. Toukokuussa 1786 kardinaali vapautettiin, ja '
-          + 'Jeanne leimattiin varkaaksi ja vietiin vankilaan. Kuningattaren maine kärsi.',
+        teksti: 'Toukokuussa 1786 Pariisin parlamentissa kardinaali vapautettiin, ja '
+          + 'Jeanne sai varkaan polttomerkin ja vietiin vankilaan. Kuningattaren maine kärsi.',
         vuodet: [
           { vuosi: '1786', selite: 'Rohan vapautetaan', kohta: 'Toukokuussa 1786' },
         ],
@@ -850,8 +849,7 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tanaan',
         aanite: 'kertoja-5-jakso5',
         kuva: 'ikkunat',
-        teksti: 'Sainte-Chapellen ikkunoissa on yhä yli tuhat kohtausta, ja '
-          + 'kappeliin mennään turvatarkastuksen kautta.',
+        teksti: 'Sainte-Chapellen ikkunoissa on yhä yli tuhat kohtausta. Itse kappeli seisoo yhä vanhan palatsin pihalla.',
       },
     ],
     /*
@@ -893,7 +891,10 @@ export const FOKUSKOHTEET_FRA = [
         osoite: 'https://media.matkakirja.app/kuvat/tarina-sainte-chapelle-1-piha-1200.jpg',
         laji: 'havainnekuva',
         lyhyt: 'Sainte-Chapelle palatsin pihalla',
-        lahde: 'Tekoälyllä tuotettu havainnekuva; Matkakirjan havainnekuva. Rekonstruktio; viitteinä Martinetin 1780-luvun näkymät sekä kappelin rungon valokuvat (Wikimedia Commons, public domain, CC0 ja CC BY-SA 4.0), Centre des monuments nationaux',
+        lahde: 'Tekoälyllä tuotettu havainnekuva; rekonstruktio, viitteinä '
+          + 'Martinetin 1780-luvun näkymät sekä kappelin rungon valokuvat '
+          + '(Wikimedia Commons, public domain, CC0 ja CC BY-SA 4.0), '
+          + 'Centre des monuments nationaux',
         tekija: 'Matkakirja (tekoälyllä tuotettu havainnekuva)',
         lisenssi: 'Matkakirjan oma',
         leveys: 1200,
@@ -960,8 +961,9 @@ export const FOKUSKOHTEET_FRA = [
         osa: 'tapahtuma',
         kuva: 'vaja',
         aanite: 'kertoja-1-jakso1',
-        teksti: 'Curien vaja oli Pariisin fysiikan ja kemian koulun pihalla seissyt vaja, jossa Marie ja Pierre '
-          + 'Curie eristivät radiumin. Se oli ennen ollut ruumiiden leikkelysali.',
+        teksti: 'Curien vaja, jossa Marie ja Pierre Curie eristivät radiumin, '
+          + 'seisoi '
+          + 'Pariisin fysiikan ja kemian koulun pihalla. Se oli ennen ollut ruumiiden leikkelysali.',
       },
       {
         osa: 'tapahtuma',
@@ -1467,10 +1469,11 @@ export const FOKUSKOHTEET_FRA = [
         'Lasin mutka pysäytti ilman mukana kulkevan pölyn ja mikrobit',
         'Liemi oli suolattu',
         'Pullo oli tiiviisti suljettu',
-        'Ilma ei ollut vielä keksitty koeaineeksi',
+        'Pullon lasi esti liemen pilaantumisen',
       ],
       oikea: 0,
-      fakta: 'Tiedeakatemia palkitsi Pasteurin kokeet. Viinin kuumennusta kutsutaan pastöroinniksi.',
+      fakta: 'Mutkaan jäivät pöly ja mikrobit. Tiedeakatemia palkitsi '
+        + 'Pasteurin kokeet. Viinin kuumennusta kutsutaan pastöroinniksi.',
     },
   },
   {
@@ -1574,7 +1577,8 @@ export const FOKUSKOHTEET_FRA = [
         osoite: 'https://media.matkakirja.app/kuvat/palais-garnier-palo.jpg',
         laji: 'piirros',
         lyhyt: 'Vanhan oopperatalon palo rue Le Peletierillä',
-        lahde: 'Arthur Hauger (Le Monde illustré, 1873), Paris Musées / Musée Carnavalet, Wikimedia Commons (CC0), esirajattu ja rajattu',
+        lahde: 'Arthur Hauger (Le Monde illustré, 1873), Paris Musées / Musée '
+          + 'Carnavalet, Wikimedia Commons (CC0), rajattu',
         tekija: 'Arthur Hauger',
         lisenssi: 'CC0',
         leveys: 1200,
