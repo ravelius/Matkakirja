@@ -71,6 +71,12 @@ Omistaja 13.04: "Tarkoitus tehdä maksimi määrä töitä … pitää käyttä�
 - TARKISTA ENSIMMÄISESSÄ KATSAUKSESSA uudella tilillä ja sen jälkeen joka katsauksessa: (1) idle-luku ja ajojonon pituus, raja säädetään yllä olevan mukaan; (2) kukaan ei aja jonon ohi; (3) jonossa odottava sessio tekee sillä välin muuta (koodin luku, apulaiset, seuraava erä), ei odota tyhjänä; (4) samaa käännöstä ei ajeta kahdesti: liittyvät muutokset yhteen erään (kohta 95, P-261221-21).
 - VOIMASSA 25.12.2026 loppuun. 26.12. Johtaja medium ja sessioiden määrä alas: luvut KYSYTÄÄN omistajalta silloin (P-261224-26); tämä kohta kirjoitetaan sen vastauksen mukaan uusiksi.
 
+## 0.7 Ajot ja mittaukset säästäen (OMISTAJAN PÄÄTÖS 26.12.2026 klo 23.19, P-261226-30: "kirjaa tuo käytäntö ylös jotta säilyy tilinvaihdossa")
+1. Saman kysymyksen mittaukset yhteen käännökseen (epäillyt käynnistysargumentteina) ja yhteen iPad-istuntoon; puolituksen käännökset yhtenä eränä.
+2. --skip-build-testit lyhyinä 3. paikalle; lähdesäännöt ohi raskaan jonon; raskaita ajoja enintään 2.
+3. Pilviajot vain omistajan valinnalla.
+Sama JU:n ajojono-ohjeessa (uusi JU ei pura). Kortti juna-ja-julkaisu 13.
+
 ## 1. Kaikki sessiot nollataan heti aluksi (omistaja 30.10.2026 klo 19.22; Raamattu 7.37)
 SIIRTOPROMPTI (omistaja 3.11.2026 klo 16.31, pysyvä): "kirjautumisohjeita ei tarvitse, riittää pelkkä siirtoprompti. tärkeää että seuraava tili tyhjentää clear komennolla sessiot ja käyttää niitä samoja mikäli mahdollista tai jos luo uudet niin sitten arkistoi ne vanhat automaattisesti. puhdista itse alussa aina päätoimittajan mille välitän siirtopromptin" – omistajalle ei anneta kirjautumisohjeita; PT tyhjentää itsensä KK:n pyynnöstä ennen siirtopromptin antamista (sovellus ei salli KK:n tyhjentää PT:tä: clear_session vain oma tai itse käynnistetty; PT: RC pois → clear_session self, KK tarkistaa list_events = 0; KK 3.11.), ja uuden tilin PT tyhjentää ensin kaikki sessiot ja käyttää samoja id:itä, tai luo uudet ja arkistoi vanhat kysymättä. TOTEUTUS (PT 3.11.2026 16.4x): toisen tilin sessiot eivät näy uudella tilillä, mutta uuden tilin omat aiemmat roolisessiot näkyvät; ne tyhjenevät send_messagella "lataa clear_session ja kutsu self" (list_events = 0), ja niiden id:t viedään osoitekirjaan paivita-idt.mjs:llä; arkistoitavaa ei jää.
 Omistaja: "tilinvaihdossa pitää nollata heti aluksi kaikki sessiot". Tämä on vaihdon ENSIMMÄINEN ASKEL heti tilin jälkeen
