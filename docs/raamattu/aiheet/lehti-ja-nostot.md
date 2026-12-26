@@ -27,6 +27,8 @@ SÄÄNNÖT:
 22. Tarinan kuvat: kortti nostot 22. [P-261121-16]
 23. Noston pinnaus ja nostopalkki (siirretty ui-pohjat 6:sta): Nosto pinnautuu aina, Pulun chatissa pin. Pinnattu (yksi) pienenee palkiksi oikealle ylös kartan liikkuessa (otsikko, tauko/jatka, ✕); napautus palauttaa, puhe jatkuu; uusi luenta/linssi päättää. Nostopalkki: pieni reunaväli, alla etenemispalkki, ✕/toisto myös vuosiluvuissa, muutokset animoituvat, asettelu nostot 24[R-4.12][P-261109-3][P-261223-48,-50,-51,-59,-60]
 
+24. Nostot: koko rakennus napautettava, ei pelkkä kyltti; kyltti ilman viivaa kohteeseen, häipyy noston alkaessa; enintään 2 kylttiä ruudulla koko kaupungissa. [P-261227-1]
+
 EI VIKA:
 - Saapuessa ei avaudu lehteä.
 
