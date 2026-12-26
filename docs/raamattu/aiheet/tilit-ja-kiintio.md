@@ -9,7 +9,7 @@ SÄÄNNÖT:
 4. Omistaja kertoo vaihdon PT:lle (siirtoprompti.md); PT antaa aloitusohjeen. [R-12.23][P-261128-26][P-261201-24]
 5. Käyttöraja kysytään vain tilinvaihdossa. [R-12.21]
 6. Vanhat sessiot jatkavat nollattuina, muuten arkistoon ja uudet. [R-12.23]
-7. Sallinnat ja hookit palautetaan, avaimia ei kysytä; tililtä toiselle vain kirjatut luvat. [P-261117-59] Päätilillä liittimet pois käyttöönotossa, takaisin vaihdon alussa (tilinvaihto.md 2b). [P-261226-13]
+7. Sallinnat ja hookit palautetaan, avaimia ei kysytä; tililtä toiselle vain kirjatut luvat. [P-261117-59] Liittimet pois jokaisen roolin aloituksessa, takaisin vaihdon alussa (tilinvaihto.md 2b). [P-261226-13][-16]
 8. Lopuksi tarkistus, ohjeiden koe; rivi KK:lle. [R-12.23]
 9. Opus enintään high [P-261225-19][P-261207-10][P-261222-9]; NS, JU, PT medium [P-261207-60], LAV medium kokeena [P-261221-26]. Lisäsessiot lepoon [P-261225-27]. Postivahti, Sisältökirjuri, Laitetestaaja, Äänittäjä Sonnetilla. [R-7.9][R-7.4][P-261123-67]
 10. Max vain uuden suunnitteluun ja vaikeaan juurisyyhyn. JU high vain CI-vikaan. [R-7.9]
