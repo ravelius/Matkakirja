@@ -2,12 +2,12 @@
 TAVOITE: Kevyt UI, sama kaikkialla, ei peitä karttaa
 SÄÄNNÖT:
 1. Ikkunat/kortit/paneelit/valikot kirjaston pohjista, ei omaa tyyliä; puuttuvan päättää KK, hyväksytty käy vastaaviin kysymättä[R-4.1][R-4.2][R-4.11][P-261111-5]
-2. Yksi kirjaston nappisarja (tavallinen/ensisijainen/pieni/kuvake; lepo/painettu/pois), malli vanha peli, Codex; omistajan lukittua vain se, testi kieltää omat. Kultainen päänappi etenee/peruuttamaton, haamunappi sivu-, viivarivi listavalinta[R-4.8][P-261225-45]
+2. Yksi kirjaston nappisarja (tavallinen/ensisijainen/pieni/kuvake; lepo/painettu/pois), malli vanha peli [P-261226-7]; omistajan lukittua vain se, testi kieltää omat. Kultainen päänappi etenee/peruuttamaton, haamunappi sivu-, viivarivi listavalinta[R-4.8][P-261225-45]
 3. Kortti kohteen vieressä, ≤45% ruutua, pitkä sisältö vierii[R-4.4][R-4.15]
 4. Tummennus: selailu ei, harkinta kevyt, panos tumma reunasumennus[R-4.9]
 5. Sulku: selailu ✕/ohinapautus, harkinta napit/ohinapautus (valinta vain napit), panos vain oma toiminto; nosto/Pulun chat ✕/asetuksella karttanapautus[R-4.10]
 6. Nosto pinnautuu aina, Pulun chatissa pin. Pinnattu (yksi) pienenee palkiksi oikealle ylös kartan liikkuessa (otsikko, tauko/jatka, ✕); napautus palauttaa, puhe jatkuu; uusi luenta/linssi päättää. Nostopalkki: pieni reunaväli, alla etenemispalkki, ✕/toisto myös vuosiluvuissa, muutokset animoituvat, asettelu nostot 24[R-4.12][P-261109-3][P-261223-48,-50,-51,-59,-60]
-7. Pinta aukeaa heti avaajan suunnasta, sulkeutuu samaa tietä <250ms, ei hyppyjä; pienennetty sisällön kokoinen[R-4.15][R-4.14][R-4.16][P-261204-23]
+7. Pinta aukeaa avaajan suunnasta, sulkeutuu samaa tietä <250ms, ei hyppyjä; pienennetty sisällön kokoinen[R-4.15][R-4.14][R-4.16][P-261204-23]
 8. Puheen tekstitys vain pelaajan valinnasta (linssit/pelit), matkakirjan sivu tekstiä. Nimikyltti saavuttaessa ~3s, info-/nimilaput vain napautuksesta[R-4.13][R-2.70] Napautetun paikan lappu/alakortti: haku → nimi, tiedot itse/puuteilmoitus[P-261204-38]
 9. Säädöt (aika/vuodenaika/LIVE/nimet/pilvet) vain ⚙[R-2.73]
 10. ☰ sama joka laitteella/asennossa: oikea yläkulma Dynamic Islandin tasolla, läpikuultava, vain pelin ympärykset. Linssit/pelit: Linssit-nappi/laukku. Keskeneräiset/työhuone vain kehittäjälle. Yläreuna muuten tyhjä: ei Applen tilariviä eikä omaa palkkia toistaiseksi, raha/päivä vain muuttuessa[P-261221-18][R-4.32][R-2.62][R-2.74][R-13.51]
